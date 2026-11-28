@@ -764,7 +764,10 @@ const livePhotos = async () => {
   const ev = String(event || ''); if (!ev || !/soccer/.test(String(SPORT[league] || ''))) return;
   if (LIVEPH[ev] && Date.now() - LIVEPH[ev].t < (LIVEPH[ev].n >= 18 ? 600000 : 60000)) return;      // thin line-ups: look again every minute
   try {
-    const feed = await J('https://scorebuzz.net/api/live/football.json'), row = (feed.m || []).find((r) => r.fx && String(r.u || '').replace(/\/$/, '').endsWith('-' + ev));
+    const feed = await J('https://scorebuzz.net/api/live/football.json'), sp = String(SITEFIX[ev]?.p || '').replace(/^\/|\/$/g, ''),
+      // 28 Nov 2026: many match pages now carry the site's own id, not ESPN's ("man-utd-vs-brentford-7404376373"), so no row matched and
+      // every football stream showed shirts instead of photos. The page the tracker found for this game (siteFind) names the row.
+      row = (feed.m || []).find((r) => { const u = String(r.u || '').replace(/^\/|\/$/g, ''); return r.fx && (u.endsWith('-' + ev) || (sp && u === sp)); });
     if (!row) return;
     const md = await J('https://scorebuzz.net/api/live/md-' + row.fx + '.json'), teams = {};
     for (const side of ['h', 'a']) { const t = md[side] || {}, ps = {};
@@ -775,7 +778,7 @@ const livePhotos = async () => {
   } catch (e) { /* keep what we have */ }
 };
 const loadPhotos = async () => { try { const j = await J('https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/player_photos.json?t=' + Date.now()); const mine = {}; for (const k in LIVEPH) mine[k] = LIVEPH[k]; PHOTOS = Object.assign({}, j, mine); } catch (e) { /* keep */ } };
-loadPhotos(); setInterval(loadPhotos, 300000); setTimeout(livePhotos, 4000); setInterval(livePhotos, 60000);
+loadPhotos(); setInterval(loadPhotos, 300000); setTimeout(livePhotos, 4000); setTimeout(livePhotos, 15000); setInterval(livePhotos, 60000);
 if (SLOT) { slotTick(); setInterval(slotTick, 60000); setInterval(tick, POLL); }
 else if (!event) $('app').innerHTML = '<div class="err">Add ?league=nba|nhl|epl|laliga|…&event=&lt;ESPN game id&gt; or ?slot=N</div>'; else { tick(); setInterval(tick, REPLAY ? 4500 : POLL); }
 })();
