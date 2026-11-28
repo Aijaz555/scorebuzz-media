@@ -1,14 +1,4 @@
 {
- "401873038": {
-  "slot": "7",
-  "league": "nfl",
-  "game": "Falcons v Bengals",
-  "url": "https://scorebuzz.net/american-football/nfl/falcons-vs-bengals-401873038/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 44)",
-  "at": "2026-11-08T17:05:05+00:00"
- },
  "401876412": {
   "slot": "14",
   "league": "ligue1",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 88)",
   "at": "2026-11-28T23:01:36+00:00"
+ },
+ "401892811": {
+  "slot": "11",
+  "league": "nhl",
+  "game": "Panthers v Lightning",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/panthers-vs-lightning-401892811/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 77)",
+  "at": "2026-11-28T23:10:27+00:00"
  }
 }
