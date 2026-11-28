@@ -184,12 +184,14 @@ const SITE = { champ: 'football/championship', eredivisie: 'football/eredivisie'
 // always <ESPN short names>-<ESPN id>. The site shortens some names ("melbourne-c") and uses its other feed's id for some games
 // ("le-n-vs-cruz-azul-7707398737"). So: try the usual address; if the site says 404, read the league page and take the link for
 // this game (same id, else the same two teams in the same order). p: null = looking, '' = none (built-in tracker shows; retried).
-const SITEFIX = {};
+const SITEFIX = {}, BADIMG = (window.BADIMG = {});      // BADIMG is read by the pictures' own onerror, so it sits on window
 async function siteFind(id, guess, hub, home, away) {
   const set = (p) => { SITEFIX[id] = { p, t: Date.now() }; };
   let ok = null;
   try { ok = (await fetch(`https://scorebuzz.net/${guess}`, { cache: 'no-store' })).ok; } catch { /* network trouble: keep the usual address */ }
-  if (ok !== false) return set(guess);
+  // 29 Nov 2026: the site's "not found" page carries no cross-origin header, so on the stream page this check fails outright instead of
+  // answering 404 and the guessed address was kept. Only a clear yes keeps the guess now; anything else is settled on the league page.
+  if (ok === true) return set(guess);
   try {
     const t = await (await fetch(`https://scorebuzz.net/${hub}/`, { cache: 'no-store' })).text();
     const sim = (site, names) => { if (names.includes(site)) return 3; const a = site.split('-');
@@ -202,8 +204,8 @@ async function siteFind(id, guess, hub, home, away) {
       else if (m[4].length >= 10 && sim(m[2], away) && sim(m[3], home)) c.push([0, +m[4], m[1]]);      /* the other feed lists some games away team first */
     }
     c.sort((x, y) => y[0] - x[0] || y[1] - x[1]);
-    set(c[0] ? `${hub}/${c[0][2]}/` : '');
-  } catch { set(''); }
+    set(c[0] ? `${hub}/${c[0][2]}/` : ok === null && !t.includes(`href="/${hub}/`) ? guess : '');
+  } catch { set(ok === null ? guess : ''); }
 }
 const CROP = { top: 65, vh: 517, x: 15, vw: 970 }; // scorebuzz.net 'live action' tracker (see nba.html / us.html)
 // owner 21 Nov 2026: before the start, show the match page's own preview slides (form guide, table, head to head, ...) that sit
@@ -367,10 +369,13 @@ function footCards(s, c, T, pre) {
   const t = PHOTOS[c.id]?.teams || {}, pm = t[T.full] || t[Object.keys(t).find((k) => k.toLowerCase().includes(T.nick.toLowerCase()) || T.full.toLowerCase().includes(k.toLowerCase()))] || {};
   const shirt = (j) => `<div class="shirt" style="--tc:${T.color}"><div>${esc(j || '')}</div></div>`;
   // a player's photo: the site's own (by Goalserve id), else ESPN's headshot, else the shirt with his number (25 Nov 2026)
+  // 29 Nov 2026 (owner: "the shirts keep blinking"): the panel is redrawn every 2 s, so a photo that does not exist was asked for again
+  // each time and the shirt flashed while it failed. An address that failed once is remembered (BADIMG) and the shirt is drawn at once.
   const img = (j) => { const q = pm[String(j ?? '')]; if (!q) return shirt(j);
-    const fb = `this.outerHTML='<div class=&quot;shirt&quot; style=&quot;--tc:${T.color}&quot;><div>${esc(j || '')}</div></div>'`;
-    if (q.id) return `<img src="https://scorebuzz.net/img/p/${q.id}.png" onerror="${q.img ? `this.onerror=function(){${fb}};this.src='${esc(q.img)}'` : fb}">`;
-    return q.img ? `<img src="${esc(q.img)}" onerror="${fb}">` : shirt(j); };
+    const fb = `BADIMG[this.src]=1;this.outerHTML='<div class=&quot;shirt&quot; style=&quot;--tc:${T.color}&quot;><div>${esc(j || '')}</div></div>'`;
+    const own = q.id ? `https://scorebuzz.net/img/p/${q.id}.png` : '', es = q.img && !BADIMG[q.img] ? q.img : '';
+    if (own && !BADIMG[own]) return `<img src="${own}" onerror="BADIMG[this.src]=1;${es ? `this.onerror=function(){${fb}};this.src='${esc(es)}'` : fb}">`;
+    return es ? `<img src="${esc(es)}" onerror="${fb}">` : shirt(j); };
   const L = (s.rosters || []).find((r) => String(r.team?.id) === T.id)?.roster || [];
   if (!L.length) { // no line-up yet: last five results
     const F = (s.lastFiveGames || []).find((g) => String(g.team?.id) === T.id)?.events || [];
@@ -697,13 +702,16 @@ const GSK = () => (FOOT() ? ['football', 'soccer'] : league === 'nhl' ? ['hockey
 let gsId = null, gsFor = '', gsFindAt = 0, GSV = null, gsSeen = null, esSeen = null;
 async function gsFind() {
   const k = GSK(); gsFindAt = Date.now(); if (!k || !event) return;
-  try { const f = await J(`https://scorebuzz.net/api/live/${k[0]}.json`), ev = String(event), r = (f.m || []).find((x) => String(x.u || '').replace(/\/$/, '').endsWith('-' + ev));
+  // 29 Nov 2026: like the photos, the row was looked up by ESPN's id only; pages with the site's own id (MLS, Liga MX, many others) never
+  // matched, so those streams ran on ESPN's score alone and a goal reached the board and the commentary about a minute after the tracker.
+  try { const f = await J(`https://scorebuzz.net/api/live/${k[0]}.json`), ev = String(event), sp = String(SITEFIX[ev]?.p || '').replace(/^\/|\/$/g, ''),
+      r = (f.m || []).find((x) => { const u = String(x.u || '').replace(/^\/|\/$/g, ''); return u.endsWith('-' + ev) || (sp && u === sp); });
     gsId = r && r.p ? String(r.p) : null; gsFor = ev; } catch (e) { /* ESPN only */ }
 }
 async function gsScore() {
   const k = GSK(); if (!GSON || !k || REPLAY) return null;
   if (gsFor !== String(event)) { gsId = null; gsSeen = null; esSeen = null; }
-  if (gsFor !== String(event) || Date.now() - gsFindAt > 60000) gsFind();
+  if (gsFor !== String(event) || Date.now() - gsFindAt > (gsId ? 60000 : 6000)) gsFind();
   if (!gsId) return null;
   try { const d = await J(`https://scorebuzz.net/api/live/sc-${k[1]}.json`); return (d.m || {})[gsId] || null; } catch (e) { return null; }
 }

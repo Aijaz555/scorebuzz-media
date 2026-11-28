@@ -785,3 +785,10 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   the new titles. Test a game: `node tools/live/angle.js <league> <event>`; on screen: `center.html?...&sim=1&angle=<base64 JSON of .stream>`.
 - 2026-11-28: `"thumbs": true`: a story thumbnail set through the Action on the live Man Utd v Brentford stream was accepted by YouTube. YouTube quota per stream is now about 170 units (tags 50, thumbnail 50, replay notes 50, poll 20) of 10,000 a day: fine up to ~55 streams a day; past that the replay notes are the first to skip.
 - 2026-11-28: Football game leaders showed shirts instead of photos on every stream: the photo lookup matched the site's match page by ESPN id, but most pages now carry the site's own id. It now uses the page the tracker found (`siteFind`). Checked on Torino v Lazio. Also: `yt_privacy.js` + "YouTube video visibility" Action (by hand) set the cut-short Groningen v Willem II replay to private at the owner's request.
+
+- 29 Nov 2026 (owner: shirts blink in Game Leaders; Charlotte v Chicago goal reached the score and commentary ~1 min after the tracker):
+  center.html (1) remembers picture addresses that failed (window.BADIMG) and draws the shirt at once instead of asking again every 2 s;
+  (2) gsFind now finds the Goalserve row by the match page siteFind found, not only by ESPN id, so games whose page carries the site's
+  own id (MLS, Liga MX, most fill leagues) get the fast score again, and with it the goal line in the commentary; looks again every 6 s
+  until found; (3) siteFind keeps the guessed address only on a clear 200 (the site's 404 has no CORS header, so the check can fail
+  outright), otherwise the league page decides. Checked on Houston v San Jose (MLS) live. reload 56.
