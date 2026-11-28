@@ -1,34 +1,4 @@
 {
- "401874800": {
-  "slot": "10",
-  "league": "seriea",
-  "game": "Monza v Atalanta",
-  "url": "https://scorebuzz.net/football/serie-a/monza-vs-atalanta-401874800/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 41)",
-  "at": "2026-11-08T15:47:04+00:00"
- },
- "401879240": {
-  "slot": "1",
-  "league": "epl",
-  "game": "Man Utd v Aston Villa",
-  "url": "https://scorebuzz.net/football/english-premier-league/man-utd-vs-aston-villa-401879240/",
-  "mode": "built-in (website tracker failed)",
-  "status": "switched",
-  "reason": "no tracker card on the match page",
-  "at": "2026-11-08T16:36:38+00:00"
- },
- "401882810": {
-  "slot": "2",
-  "league": "laliga",
-  "game": "Real Sociedad v Rayo",
-  "url": "https://scorebuzz.net/football/la-liga/real-sociedad-vs-rayo-401882810/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 46)",
-  "at": "2026-11-08T16:36:41+00:00"
- },
  "401873038": {
   "slot": "7",
   "league": "nfl",
@@ -2998,5 +2968,35 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-11-28T16:22:39+00:00"
+ },
+ "401892810": {
+  "slot": "1",
+  "league": "nhl",
+  "game": "Golden Knights v Canadiens",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/golden-knights-vs-canadiens-401892810/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 86)",
+  "at": "2026-11-28T22:24:47+00:00"
+ },
+ "401910046": {
+  "slot": "4",
+  "league": "nba",
+  "game": "Wizards v Magic",
+  "url": "https://scorebuzz.net/basketball/nba/wizards-vs-magic-401910046/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 64)",
+  "at": "2026-11-28T22:24:50+00:00"
+ },
+ "401933723": {
+  "slot": "8",
+  "league": "mls",
+  "game": "Philadelphia v New England",
+  "url": "https://scorebuzz.net/football/mls/philadelphia-vs-new-england-401933723/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-11-28T22:26:31+00:00"
  }
 }
