@@ -19,6 +19,18 @@ const THEMES = {
   nhl:        { name: 'NHL',              primary: '#111111', accent: '#A2AAAD', ink: '#111111', text: '#111111', hot: '#A2AAAD', tint: '#F2F3F4' },
   mlb:        { name: 'MLB',              primary: '#041E42', accent: '#BF0D3E', ink: '#FFFFFF', text: '#041E42', hot: '#BF0D3E', tint: '#EEF1F6' },
   ufc:        { name: 'UFC',              primary: '#111111', accent: '#D20A0A', ink: '#FFFFFF', text: '#D20A0A', hot: '#D20A0A', tint: '#F6F0F0' },
+  // the free-slot football competitions (28 Nov 2026), colours as on their stream pages
+  champ:      { name: 'EFL Championship', primary: '#0B1E4D', accent: '#F5C400', ink: '#0B1E4D', text: '#0B1E4D', hot: '#F5C400', tint: '#EEF1F8' },
+  eredivisie: { name: 'Eredivisie',       primary: '#002B5C', accent: '#FF5A6E', ink: '#FFFFFF', text: '#002B5C', hot: '#E4002B', tint: '#EEF2F8' },
+  ligamx:     { name: 'Liga MX',          primary: '#0B3D2E', accent: '#FF4D5E', ink: '#FFFFFF', text: '#0B3D2E', hot: '#C8102E', tint: '#EEF5F1' },
+  arg:        { name: 'Liga Profesional', primary: '#1B4F9C', accent: '#9CCBF0', ink: '#0B2545', text: '#1B4F9C', hot: '#75AADB', tint: '#EEF3FA' },
+  col:        { name: 'Primera A',        primary: '#00338D', accent: '#FCD116', ink: '#00338D', text: '#00338D', hot: '#CE1126', tint: '#EEF1F8' },
+  chi:        { name: 'Primera División', primary: '#0039A6', accent: '#FF5A4E', ink: '#FFFFFF', text: '#0039A6', hot: '#D52B1E', tint: '#EEF1F9' },
+  aleague:    { name: 'A-League',         primary: '#1A1A1A', accent: '#F26522', ink: '#1A1A1A', text: '#C24E14', hot: '#F26522', tint: '#F6F1EE' },
+  acle:       { name: 'AFC Champions League', primary: '#0A2A6B', accent: '#F5B700', ink: '#0A2A6B', text: '#0A2A6B', hot: '#F5B700', tint: '#EEF1F8' },
+  libertadores: { name: 'Copa Libertadores', primary: '#101010', accent: '#C9A227', ink: '#101010', text: '#8E6F12', hot: '#C9A227', tint: '#F5F3EC' },
+  sudamericana: { name: 'Copa Sudamericana', primary: '#0B2545', accent: '#00A3E0', ink: '#0B2545', text: '#0B2545', hot: '#00A3E0', tint: '#EDF3F8' },
+  bra:        { name: 'Brasileirão',      primary: '#0B3D1E', accent: '#FFDF00', ink: '#0B3D1E', text: '#0B3D1E', hot: '#FFDF00', tint: '#EEF5EF' },
   f1:         { name: 'Formula 1',        primary: '#15151E', accent: '#E10600', ink: '#FFFFFF', text: '#E10600', hot: '#E10600', tint: '#F6F0F0' },
 };
 const ALIAS = { 'premier-league': 'epl', 'eng.1': 'epl', 'uefa.champions': 'ucl', 'uefa.europa': 'uel', 'uefa.europa.conf': 'uecl', 'esp.1': 'laliga', 'ita.1': 'seriea', 'ger.1': 'bundesliga', 'fra.1': 'ligue1', 'usa.1': 'mls', 'college-football': 'ncaaf', cfb: 'ncaaf', racing: 'f1', mma: 'ufc' };

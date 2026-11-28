@@ -772,3 +772,14 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   Saudi, LaLiga 2, Serie B, 2. Bundesliga, Ligue 2, Greece, Austria, Denmark, J.League. `maxLive` is still 10.
 - 2026-11-27: Tracker showed the site's "page not found" on León v Cruz Azul (Liga MX) and Macarthur v Melbourne City (A-League): the match page address was guessed from ESPN names + id, but the site shortens some names and uses its other feed's id for some games. `center.html` now checks the address and, on a 404, finds the game's link on the league page (`siteFind`); no page → built-in tracker instead of an error page.
 - 2026-11-27: Rule (owner): a game with no tracker shows live play-by-play in the tracker's place. `center.html` `feedPanel`: when the game is live and the site has no match page for it (or the league has no site mapping), the tracker box lists the five latest plays (clock, team crest, play type, text, score), newest on top; the written commentary stays underneath. Test with `&notrk=1` (add `&replay=1` on a finished game). Football plays now take their team from the club named in brackets in the line, and "wins a free kick" is labelled FREE KICK.
+- 2026-11-28: **Every stream its own show** (owner approved the demo; YouTube's "generic or repetitive content" rule). `tools/live/angle.js`
+  works out one angle per game from ESPN's standings and summary (two-legged tie > derby > title race > can go top > relegation >
+  top v bottom > winning/losing run > places close together > plain "nth v mth"). The planner calls it at assign time and uses it for:
+  the title ("A vs B – story | League Live Scoreboard", or story first), the description (this game's preview, no keyword lines, plus a
+  `Ref: <league>·<event>` line), `slot.angle` (the stream page shows a second line under the clock and, every 40 s, a panel in place of
+  one side's player list: live table / aggregate / the two teams' numbers) and `slot.th` (headline for the thumbnail). No angle (ESPN
+  slow) = the old title and description. `"simLabel": true` puts "SIMULATION · drawn from live data · not match footage" on the 3D
+  tracker. Thumbnails: `live_thumb_card.js` style `story` (league colours from `league_theme.js`, typeface by sport) is used when the
+  slot has `th`; still needs `"thumbs": true`. Replays: `yt_vod.js` (in the tags Action) gives finished streams a report + chapters
+  (`vod_notes.js`, times from ESPN's wallclock minus YouTube's actualStartTime). `yt_polls.js` and `yt_tags.js` read the teams from
+  the new titles. Test a game: `node tools/live/angle.js <league> <event>`; on screen: `center.html?...&sim=1&angle=<base64 JSON of .stream>`.

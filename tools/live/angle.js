@@ -33,7 +33,9 @@ const DERBIES = [
 ];
 const derby = (a, b) => (DERBIES.find((d) => (d[0] === a && d[1] === b) || (d[0] === b && d[1] === a)) || [])[2] || '';
 
-const teamOf = (c) => { const t = c.team || {}; return { id: String(c.id || t.id), name: t.displayName, short: t.shortDisplayName || t.name || t.displayName, abbr: t.abbreviation, color: t.color || '', alt: t.alternateColor || '', logo: (t.logos || [])[0]?.href || t.logo || '' }; };
+// ESPN shortens some clubs to an initial ("S Bratislava"): nobody searches that, so those keep the full name (same rule as feed.js)
+const nick = (t) => { const s = t.shortDisplayName || t.name || t.displayName; return /^[A-Z]\.? \S/.test(s) ? (t.displayName || t.name || s) : s; };
+const teamOf = (c) => { const t = c.team || {}; return { id: String(c.id || t.id), name: t.displayName, short: nick(t), abbr: t.abbreviation, color: t.color || '', alt: t.alternateColor || '', logo: (t.logos || [])[0]?.href || t.logo || '' }; };
 const stat = (e, k, disp) => { const s = (e.stats || []).find((x) => x.name === k); return s ? (disp ? s.displayValue : s.value) : undefined; };
 
 // last five results (all competitions), newest last: "WWDLW"
@@ -53,7 +55,7 @@ async function soccer(L, key, id, sum, H, A, out) {
   } catch (e) { /* cups have no table */ }
   const h = rows.find((r) => r.id === H.id), a = rows.find((r) => r.id === A.id), n = rows.length, lname = L.name || L.label;
   if (h && a) out.tbl = { h, a };
-  const tie = !!sum.header.competitions[0].leg;      // a two-legged knock-out tie: the league table is over, so no table angles
+  const tie = !!sum.header.competitions[0].leg || sum.header.season?.type === 3;      // a knock-out tie or play-off game: the league table is over, so no table angles
   if (h && a && tie) facts.push(`In the regular season ${H.short} finished ${ord(h.r)} (${pl(h.pts, 'point')}) and ${A.short} ${ord(a.r)} (${a.pts}).`);
   if (h && a && h.p >= 6 && !tie) {
     const hi = h.r < a.r ? h : a, lo = hi === h ? a : h, HI = hi === h ? H : A, LO = hi === h ? A : H, gap = hi.pts - lo.pts, top = rows[0];
@@ -176,7 +178,6 @@ async function angle(key, id) {
   out.angle = { type: best.type, tag: best.tag, headline: best.headline.filter(Boolean), strap: best.strap, lead: best.lead, also: cands.slice(1, 4).map((c) => c.type) };
   // "<A> vs <B>" first (what people search), then the story; "Live Scoreboard" always closes the title so nobody expects match video
   let title = `${best.title} | ${out.leagueName} Live Scoreboard`;
-  if (title.length > 100) title = `${best.title} | Live Scoreboard`;
   if (title.length > 100) title = `${H.short} vs ${A.short} – ${best.tag} | ${out.leagueName} Live Scoreboard`;
   out.title = title;
   out.module = best.module || null;

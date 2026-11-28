@@ -19,6 +19,7 @@
 const fs = require('fs');
 const path = require('path');
 const feed = require('./feed');
+const { angle, description: angleText } = require('./angle');
 const endGrace = require('./end_grace');
 
 const SETTINGS = path.join(__dirname, '..', '..', 'docs', 'live', 'settings.json');
@@ -94,9 +95,13 @@ function describe(g, music) {
   // hashtags: YouTube shows the first three above the title and indexes them like tags (the LiveReacting API
   // can't set YouTube tags or category, so the per-game keywords live here and in the title)
   lines.push(hashtags(g).join(' '));
-  const kevin = (music?.titles || []).filter((t) => !t.startsWith('ScoreBuzz'));
-  if (kevin.length) lines.push('', 'Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/):', kevin.join(' · '));
+  lines.push(...musicCredit(music));
   return lines.join('\n');
+}
+// the licence line the music needs, whatever the rest of the description says
+function musicCredit(music) {
+  const kevin = (music?.titles || []).filter((t) => !t.startsWith('ScoreBuzz'));
+  return kevin.length ? ['', 'Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/):', kevin.join(' · ')] : [];
 }
 
 async function games(extra) {
@@ -245,9 +250,15 @@ async function games(extra) {
     const endAt = kick + hoursFor(g.league) * 3600e3;
     const at = startAt - now > 4 * MIN ? iso(startAt) : 'now';
     const dur = Math.round((endAt - Math.max(now, startAt)) / 1000);
-    setA(p.key, { league: g.league, event: g.id, note: `${g.matchup}, ${iso(kick)}` });
+    // this game's own angle (tools/live/angle.js; owner 28 Nov 2026): the title and description lead with its story, the stream page
+    // shows it on screen (slot.angle), the thumbnail carries its headline (slot.th) and the replay gets chapters + a report (the Ref line)
+    let ang = null;
+    try { ang = await Promise.race([angle(g.league, g.id), new Promise((_, no) => setTimeout(() => no(new Error('slow')), 20000))]); } catch (e) { ang = null; }
+    const ref = `Ref: ${g.league}·${g.id}`;
+    setA(p.key, { league: g.league, event: g.id, note: `${g.matchup}, ${iso(kick)}`, ...(ang && ang.stream && ang.stream.strap ? { angle: ang.stream, th: { tag: ang.angle.tag, headline: ang.angle.headline } } : {}) });
     const music = musicFor(g, p.key);
-    actions.push({ type: 'assign', projectId: p.id, project: p.name, league: g.league, event: g.id, title: g.title, description: describe(g, music), tags: ytTags(g), category: 'Sports', durationSec: Math.min(dur, 8 * 3600 - 120), at,
+    const descr = ang ? [angleText(ang), ...musicCredit(music), '', ref].join('\n') : `${describe(g, music)}\n\n${ref}`;
+    actions.push({ type: 'assign', projectId: p.id, project: p.name, league: g.league, event: g.id, title: ang ? ang.title : g.title, angle: ang ? ang.angle.type : '', description: descr, tags: ytTags(g), category: 'Sports', durationSec: Math.min(dur, 8 * 3600 - 120), at,
       music: music && { layerId: music.layerId, volume: music.volume, files: music.files } });
   }
 

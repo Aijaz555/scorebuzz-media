@@ -1,6 +1,7 @@
 name: YouTube live tags
 # Every 10 minutes: adds tags + Sports category to upcoming/live ScoreBuzz broadcasts that have no tags.
-# Never changes titles, descriptions or thumbnails. See tools/live/yt_tags.js.
+# The tags step never changes titles, descriptions or thumbnails (tools/live/yt_tags.js). Since 28 Nov 2026 a second step
+# (tools/live/yt_vod.js) rewrites the description of FINISHED streams: a match report and chapters go on top.
 # Paused 15-21 Nov 2026 ("OAuth client was disabled"). Back on 22 Nov 2026 with the new Google project
 # "ScoreBuzz Live Streams" (client "ScoreBuzz tags", app in production); the login check passed as the ScoreBuzz channel.
 on:
@@ -44,3 +45,6 @@ jobs:
         run: node tools/live/yt_tags.js
       - if: ${{ github.event_name == 'push' }}
         run: sleep 240 && node tools/live/yt_tags.js      # a second look for streams scheduled a little later in the same run
+      # replays of finished streams get chapters and a written report (tools/live/yt_vod.js); never fails the job
+      - if: ${{ !inputs.try_titles }}
+        run: node tools/live/yt_vod.js || true

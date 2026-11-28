@@ -16,12 +16,17 @@ const SOCCER = /\bMLS\b|premier league|\bEPL\b|champions league|\bUCL\b|europa l
 const MAX_AGE = 90 * 60e3;        /* a broadcast live for longer than this gets no "Who wins?" poll: the game is well under way */
 const cut = (s, n) => (s.length > n ? s.slice(0, n - 1).trim() + '…' : s);
 
-function pollFor(title) {
-  const m = String(title).match(/^(.+?)\s+vs\.?\s+(.+?)\s+Live Score\b/i);
+// Teams from the title. Since 28 Nov 2026 titles lead with the game's story ("Can Elche Climb Out of the Bottom Three? Elche vs
+// Atlético | LaLiga Live Scoreboard", "Arsenal vs Man City – Title Race: ... | Premier League Live Scoreboard"): the "A vs B" part
+// is the piece between the punctuation that holds " vs ". ref = the "Ref: <league>·<event>" line of the description, when there is one.
+function pollFor(title, ref) {
+  const part = String(title).split(/[?|–:]/).map((x) => x.trim()).find((x) => /\svs\.?\s/i.test(x)) || '';
+  const m = part.replace(/\s+Live Score.*$/i, '').match(/^(.+?)\s+vs\.?\s+(.+)$/i);
   if (!m) return null;
   const a = m[1].trim(), b = m[2].trim();
   if (!a || !b) return null;
-  const opts = SOCCER.test(title) && !/\b(NFL|NBA|NHL|MLB|NCAA\w*|WNBA)\b/i.test(title) ? [a, 'Draw', b] : [a, b];
+  const us = /^(nfl|nba|nhl|mlb|ncaaf|wnba)$/i.test(ref || '') || /\b(NFL|NBA|NHL|MLB|NCAA\w*|WNBA)\b/i.test(title);
+  const opts = !us && (ref || SOCCER.test(title)) ? [a, 'Draw', b] : [a, b];
   return { questionText: cut(`Who wins? ${a} vs ${b}`, 100), options: opts.map((o) => ({ optionText: cut(o, 30) })) };
 }
 
@@ -62,7 +67,7 @@ async function pass(flag, one) {
     if (done[b.id] && flag !== '--only') continue;
     const age = now - Date.parse(s.actualStartTime || s.scheduledStartTime || 0);
     if (flag !== '--only' && flag !== '--force' && !(age < MAX_AGE)) { done[b.id] = { t: now, skip: 'old' }; console.log(`too late  ${b.id}  ${s.title}`); continue; }
-    const poll = pollFor(s.title);
+    const poll = pollFor(s.title, (/^Ref: ([a-z0-9]+)·/m.exec(s.description || '') || [])[1]);
     if (!poll) { done[b.id] = { t: now, skip: 'title' }; console.log(`::warning::${b.id}: could not read teams from "${s.title}"`); continue; }
     if (!s.liveChatId) { console.log(`no chat   ${b.id}  ${s.title}`); continue; }
     try {

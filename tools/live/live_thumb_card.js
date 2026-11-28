@@ -179,22 +179,28 @@ async function storyHtml(t) {
     return `<div class="p ${side}" style="background:${bgOf(x)}"><div class="shade"></div>${c ? `<img class="wm" src="${c}"><img class="cr" src="${c}">` : `<div class="ab">${esc(x.abbr)}</div>`}
       <div class="nm" style="font-size:${nm.length > 12 ? 40 : nm.length > 9 ? 46 : 54}px">${esc(nm)}</div></div>`; };
   const [L, R] = [await panel(t.home, 'l'), await panel(t.away, 'r')], hl = (t.headline || []).filter(Boolean), long = Math.max(...hl.map((x) => x.length), 1);
-  const f1 = long > 24 ? 72 : long > 19 ? 86 : long > 14 ? 100 : 116;
+  // owner, 28 Nov 2026: type and colours follow the sport / league. Colours = the league's palette (tools/league_theme.js);
+  // typefaces are free ones chosen per sport (never a league's own lettering): football Inter Display, hockey and American football
+  // Anton (tall poster caps), basketball and baseball Archivo Black.
+  const LT = leagueTheme.theme(t.leagueKey) || { primary: '#05070d', accent: ACCENT[t.sport] || '#C6F432', hot: ACCENT[t.sport] || '#C6F432', ink: '#0a1202' };
+  const bright = [LT.accent, LT.hot, '#C6F432'].find((c) => { const l = lum(hex(c, 'ffffff')); return l > 0.45 && l < 0.97; }) || '#C6F432';
+  const FONT = { nhl: ["Anton,'Inter Display',Inter,sans-serif", 400, 1.12, 0], nfl: ["Anton,'Inter Display',Inter,sans-serif", 400, 1.12, 0], nba: ["'Archivo Black','Inter Display',Inter,sans-serif", 400, 0.9, -1], mlb: ["'Archivo Black','Inter Display',Inter,sans-serif", 400, 0.9, -1] }[t.sport] || ["'Inter Display',Inter,'Segoe UI',sans-serif", 900, 1, -2];
+  const f1 = Math.round((long > 24 ? 72 : long > 19 ? 86 : long > 14 ? 100 : 116) * FONT[2]), tagInk = lum(hex(bright, 'ffffff')) > 0.5 ? (lum(hex(LT.primary, '000000')) < 0.3 ? LT.primary : '#0a1202') : '#fff';
   return `<!doctype html><html><head><meta charset="utf-8"><style>
   *{margin:0;padding:0;box-sizing:border-box}
   body{width:1280px;height:720px;overflow:hidden;background:#05070d;font-family:'Inter Display',Inter,'Segoe UI',sans-serif;position:relative;display:flex;gap:8px}
   .p{position:relative;flex:1;height:100%;overflow:hidden;display:flex;flex-direction:column;align-items:center}
   .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(255,255,255,.12),transparent 60%),linear-gradient(180deg,transparent 40%,rgba(0,0,0,.55))}
   .wm{position:absolute;width:150%;height:150%;left:-25%;top:-30%;object-fit:contain;opacity:.11;filter:grayscale(.2) blur(1px)}
-  .cr{position:relative;margin-top:92px;width:250px;height:250px;object-fit:contain;filter:drop-shadow(0 10px 22px rgba(0,0,0,.5))}
+  .cr{position:relative;margin-top:92px;width:250px;height:250px;object-fit:contain;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 10px 22px rgba(0,0,0,.5))}
   .ab{position:relative;margin-top:120px;font-size:150px;font-weight:900;color:#fff}
-  .nm{position:relative;margin-top:10px;color:#fff;font-weight:900;letter-spacing:.5px;text-transform:uppercase;text-shadow:0 4px 14px rgba(0,0,0,.5);white-space:nowrap}
-  .chip{position:absolute;left:50%;top:20px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:#0b0f1aee;color:#fff;font-weight:900;font-size:26px;letter-spacing:2px;padding:8px 22px;border-radius:999px;border:3px solid #fff;white-space:nowrap;text-transform:uppercase}
-  .chip i{width:14px;height:14px;border-radius:50%;background:#FF2D2D;box-shadow:0 0 12px #FF2D2D}.chip b{color:#C6F432}
-  .band{position:absolute;left:0;right:0;bottom:0;height:268px;background:linear-gradient(180deg,transparent,#05070dee 26%,#05070d);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:26px}
-  .tag{background:#C6F432;color:#0a1202;font-weight:900;font-size:30px;letter-spacing:3px;text-transform:uppercase;padding:5px 22px;border-radius:8px;margin-bottom:10px;transform:rotate(-1.5deg);box-shadow:0 8px 24px #000a}
-  .h1{font-weight:900;font-size:${f1}px;line-height:.98;letter-spacing:-2px;text-transform:uppercase;color:#fff;text-shadow:0 6px 0 #000,0 0 40px #000;white-space:nowrap}
-  .h2{font-weight:900;font-size:${Math.round(f1 * 0.74)}px;line-height:1.02;letter-spacing:-1px;text-transform:uppercase;color:#C6F432;text-shadow:0 5px 0 #000,0 0 30px #000;white-space:nowrap}
+  .nm{position:relative;margin-top:10px;color:#fff;font-family:${FONT[0]};font-weight:${FONT[1]};letter-spacing:.5px;text-transform:uppercase;text-shadow:0 4px 14px rgba(0,0,0,.5);white-space:nowrap}
+  .chip{position:absolute;left:50%;top:20px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:${LT.primary}f2;color:#fff;font-weight:900;font-size:26px;letter-spacing:2px;padding:8px 22px;border-radius:999px;border:3px solid #fff;white-space:nowrap;text-transform:uppercase}
+  .chip i{width:14px;height:14px;border-radius:50%;background:#FF2D2D;box-shadow:0 0 12px #FF2D2D}.chip b{color:${bright}}
+  .band{position:absolute;left:0;right:0;bottom:0;height:268px;background:linear-gradient(180deg,transparent,color-mix(in srgb,${LT.primary} 55%,#05070d) 26%,color-mix(in srgb,${LT.primary} 35%,#05070d));border-bottom:10px solid ${bright};display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:26px}
+  .tag{background:${bright};color:${tagInk};font-weight:900;font-size:30px;letter-spacing:3px;text-transform:uppercase;padding:5px 22px;border-radius:8px;margin-bottom:10px;transform:rotate(-1.5deg);box-shadow:0 8px 24px #000a}
+  .h1{font-family:${FONT[0]};font-weight:${FONT[1]};font-size:${f1}px;line-height:1.02;letter-spacing:${FONT[3]}px;text-transform:uppercase;color:#fff;text-shadow:0 6px 0 #000,0 0 40px #000;white-space:nowrap}
+  .h2{font-family:${FONT[0]};font-weight:${FONT[1]};font-size:${Math.round(f1 * 0.74)}px;line-height:1.08;letter-spacing:${FONT[3] / 2}px;text-transform:uppercase;color:${bright};text-shadow:0 5px 0 #000,0 0 30px #000;white-space:nowrap}
   </style></head><body>
   ${L}${R}
   <div class="chip">${esc(t.league || '')}<i></i>Live scoreboard <b>· ScoreBuzz</b></div>

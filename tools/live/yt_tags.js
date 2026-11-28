@@ -24,6 +24,11 @@ const last = (t) => { const s = t.trim().toLowerCase(); const m = s.match(TWO_WO
 
 // "Miami Heat vs Cleveland Cavaliers NBA Live Scoreboard" / "Nice vs Paris Saint-Germain Ligue 1 Live Scoreboard" -> tag list
 function tagsFor(title, description) {
+  // since 28 Nov 2026 titles lead with the game's story ("Can Elche Climb Out of the Bottom Three? Elche vs Atlético | LaLiga Live
+  // Scoreboard", "Arsenal vs Man City – Title Race: ... | Premier League Live Scoreboard"): read the teams from the piece that holds
+  // " vs " and the league from what follows the last "|"
+  { const seg = String(title).split(/[?|–:]/).map((x) => x.trim()).find((x) => /\svs\.?\s/i.test(x)), bar = String(title).lastIndexOf('|');
+    if (seg && bar > 0 && !/Live Score\s*\|/i.test(title)) title = `${seg} | ${title.slice(bar + 1).trim()}`; }
   const m = title.match(/^(.+?)\s+(?:vs\.?|v|@)\s+(.+?)(?:\s+LIVE\b|\s*[|·]|\s+-\s|$)/i);
   if (!m) return null;
   const L = LEAGUES.find(([re]) => re.test(title));
@@ -36,6 +41,8 @@ function tagsFor(title, description) {
   // names are on the description's second line ("Carolina Hurricanes @ Edmonton Oilers NHL Live Scoreboard")
   let full = [];
   const dm = L && String(description || '').match(new RegExp('^(.+?)[ \\t]+(?:vs|@)[ \\t]+(.+?)[ \\t]+(?:' + L[0].source + ')[^\\n]*Live Scoreboard[ \\t]*$', 'im'));
+  const dm2 = !dm && String(description || '').match(/^(.+?)[ \t]+vs[ \t]+(.+?)[ \t]+·/);      // the new first line: "Ipswich Town vs Aston Villa · Premier League · Kick-off …"
+  if (dm2) { const f1 = dm2[1].trim().toLowerCase(), f2 = dm2[2].trim().toLowerCase(); full = [f1, f2].filter((f) => f !== a && f !== b); if (full.length) full.unshift(`${f1} vs ${f2}`); }
   if (dm) { const f1 = dm[1].trim().toLowerCase(), f2 = dm[2].trim().toLowerCase(); full = [f1, f2].filter((f) => f !== a && f !== b); if (full.length) full.unshift(`${f1} vs ${f2}`); }
   const n1 = soccer ? a : last(t1), n2 = soccer ? b : last(t2);       // clubs are searched by their full name, US teams by nickname
   const tags = [

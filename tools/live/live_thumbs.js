@@ -36,7 +36,8 @@ const LEAGUES = {
     const sl = (settings.slots || {})[slot];
     if (!sl || !sl.event) { console.error(`slot ${slot}: no game`); continue; }
     if (done[vid]) continue;
-    const [lgPath, lgName, sport] = LEAGUES[sl.league] || [];
+    const FL = require('./feed').LEAGUES[sl.league];      // leagues added after this list (free-slot football) come from the planner's own table
+    const [lgPath, lgName, sport] = LEAGUES[sl.league] || (FL ? [FL.path, FL.name || FL.label, FL.soccer ? 'football' : sl.league] : []);
     if (!lgPath) { console.error(`slot ${slot}: unknown league ${sl.league}`); continue; }
     let j;
     try { j = await (await fetch(`https://site.api.espn.com/apis/site/v2/sports/${lgPath}/summary?event=${sl.event}`)).json(); }
@@ -53,7 +54,9 @@ const LEAGUES = {
     const side = (t) => ({ logoOnColor: onColor(t), name: short(t), abbr: t.abbreviation, logo: (t.logos && t.logos[0] && t.logos[0].href) || t.logo, color: t.color, alternateColor: t.alternateColor, city: soccer ? '' : (t.location || ''), nick: soccer ? short(t) : (t.name || short(t)) });
     // soccer lists home first; US sports away first ("Away at Home"), the card shows them left to right
     const [L, R] = soccer ? [home, away] : [away, home];
-    specs.push({ id: vid, sport, style: settings.thumbStyle || 'split', leagueKey: sl.league, league: lgName, venue: j.gameInfo?.venue?.fullName, home: side(L), away: side(R) });
+    // a slot with an angle (tools/live/angle.js) gets the "story" card: this game's own headline in the league's colours
+    const th = sl.th && Array.isArray(sl.th.headline) && sl.th.headline.length ? sl.th : null;
+    specs.push({ id: vid, sport, style: th ? 'story' : settings.thumbStyle || 'split', leagueKey: sl.league, league: lgName, venue: j.gameInfo?.venue?.fullName, home: { ...side(L), short: short(L) }, away: { ...side(R), short: short(R) }, ...(th ? { tag: th.tag, headline: th.headline } : {}) });
     todo.push(vid);
   }
   if (!specs.length) { console.log('nothing to do'); return; }
