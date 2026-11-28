@@ -407,6 +407,7 @@ function render(s, sb) {
     for (const T of [H, A]) { const x = sbEv?.competitions?.[0]?.competitors?.find((k) => String(k.team.id) === T.id); if (x && +x.score > T.score) T.score = +x.score; }
   }
   { const g = gsMerge(H, A, st.type?.state === 'in'); if (g) { H.score = g[0]; A.score = g[1]; } }      // Goalserve, when it is ahead (see GSON)
+  { const g = trkScore(H, A, st.type?.state === 'in'); if (g) { H.score = g[0]; A.score = g[1]; } }      // the tracker's own count wins while the tracker is on screen (see TRKS)
   const per = st.period || 1, n = st.type?.name || '', pre = st.type?.state === 'pre', fin = st.type?.completed, live = st.type?.state === 'in';
   const et = (d) => (FOOT() ? new Date(d).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: TZ()[0] }) + ' ' + TZ()[1] : new Date(d).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + ' ET');
   const B = box(s), hasBox = Object.keys(B).length > 0 && !pre, all = s.plays || [], lastP = all[all.length - 1];
@@ -726,6 +727,21 @@ async function gsScore() {
 }
 const gsNorm = (x) => String(x || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9 ]/g, ' ');
 const gsLike = (n, T) => { const t = ' ' + gsNorm([T.full, T.nick, T.abbr, T.city].join(' ')) + ' '; return gsNorm(n).split(/\s+/).filter((w) => w.length >= 3 && t.includes(' ' + w + ' ')).length; };
+// 29 Nov 2026 (owner: "for all sports use the same feed for tracker and score/commentary, to stay in sync"): the website tracker in
+// the frame tells this page the score it is showing (match-live.js posts it twice a second). While those messages are fresh the board
+// shows exactly that score, so the number, the goal line in the commentary and the tracker change together in every sport. If the
+// tracker's score stays different from the feeds' for 45 s it is taken to have missed something and the feeds win again.
+let TRKS = null, trkDiff = 0;
+addEventListener('message', (e) => { try { if (!/(^|\.)scorebuzz\.net$/.test(new URL(e.origin).hostname)) return; } catch { return; }
+  const d = e.data; if (d && d.sb === 'hdr' && Number.isFinite(d.h) && Number.isFinite(d.a)) { TRKS = { h: d.h, a: d.a, hn: d.hn || '', an: d.an || '', at: Date.now(), ev: String(event) }; window.TRKS = TRKS; } });
+function trkScore(H, A, liveNow) {
+  const T = TRKS; if (!T || !liveNow || REPLAY || T.ev !== String(event) || Date.now() - T.at > 5000) { trkDiff = 0; return null; }
+  const swap = gsLike(T.hn, A) + gsLike(T.an, H) > gsLike(T.hn, H) + gsLike(T.an, A), h = swap ? T.a : T.h, a = swap ? T.h : T.a;
+  if (h === H.score && a === A.score) { trkDiff = 0; return null; }
+  if (h + a > H.score + A.score + 2 && !/basketball/.test(String(SPORT[league] || ''))) return null;      // nonsense from a page still loading
+  if (!trkDiff || trkScore.k !== h + ':' + a) { trkDiff = Date.now(); trkScore.k = h + ':' + a; }      // a tracker that is still counting (basketball) is not stuck
+  return Date.now() - trkDiff > 45000 ? null : [h, a];
+}
 // the score to show: whichever source changed last (both are first seen together, then Goalserve wins ties except in the NBA,
 // where the higher total does); [home, away] in ESPN's orientation, or null to keep ESPN's
 function gsMerge(H, A, liveNow) {

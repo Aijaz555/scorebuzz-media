@@ -800,3 +800,11 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   back to the one feed game between the two clubs starting within 3 h (used for the fast score and the photos). reload 57.
   Note: a stream started by hand seconds after the settings push shows the slot's previous game for up to ~5 min (raw GitHub serves
   the old settings.json for that long, `?t=` does not bust it). Push settings a few minutes before starting, or warn the owner.
+
+- 29 Nov 2026 (owner: "for all sports use the same feed for tracker and score/commentary to stay in sync"): one source on the stream
+  page. The site's match page in the tracker frame now posts the score it is showing (match-live.js, twice a second, only while its
+  tracker is drawing); center.html (TRKS / trkScore) shows exactly that on the board while the messages are fresh (5 s), so the big
+  score, the goal line in the commentary (story.js reads the board) and the tracker change together in football, NHL, NBA and NFL.
+  Safety: if the tracker's score differs from the feeds' for 45 s without moving, the feeds win; no frame / built-in tracker = as
+  before (Goalserve in-play first, ESPN behind it). ESPN's written play text still arrives on its own time. Checked in the harness
+  on the Libertadores final and Golden Knights v Canadiens (both posted the right score and names). reload 58.
