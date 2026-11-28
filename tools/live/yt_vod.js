@@ -17,6 +17,8 @@ const API = 'https://www.googleapis.com/youtube/v3', MAX = 8;
   const ids = (done.items || []).map((b) => b.id); if (!ids.length) return;
   const vs = await call('GET', `videos?part=snippet,liveStreamingDetails&id=${ids.join(',')}`);
   let n = 0;
+  { const it = vs.items || [], has = (re) => it.filter((v) => re.test(v.snippet?.description || '')).length;
+    console.log(`finished streams seen: ${it.length}, with a Ref line: ${has(/^Ref: /m)}, already with chapters: ${has(/^Chapters$/m)}; newest: ${it.map((v) => v.liveStreamingDetails?.actualEndTime || '').sort().slice(-1)[0]}`); }
   for (const v of vs.items || []) {
     if (n >= MAX) break;
     const s = v.snippet || {}, d = v.liveStreamingDetails || {}, m = /^Ref: ([a-z0-9]+)·(\d+)\s*$/m.exec(s.description || '');
