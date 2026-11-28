@@ -258,666 +258,410 @@
    }
   },
   "3": {
-   "league": "seriea",
-   "event": "401874977",
-   "note": "Internazionale vs Genoa, 2026-11-28T19:45:00Z",
+   "league": "mls",
+   "event": "401933722",
+   "note": "FC Cincinnati vs Nashville SC, 2026-11-28T23:30:00Z",
    "angle": {
-    "tag": "Serie A",
-    "strap": "3rd v 10th in the Serie A",
+    "tag": "MLS",
+    "strap": "9th v 1st in the MLS",
     "mod": {
      "type": "table",
-     "title": "Serie A · as it stands",
-     "h": "110",
-     "a": "3263",
+     "title": "MLS · as it stands",
+     "h": "18267",
+     "a": "18986",
      "rows": [
       {
-       "id": "112",
-       "n": "Lazio",
-       "p": 12,
-       "gd": 19,
-       "gf": 28,
-       "pts": 32
+       "id": "18986",
+       "n": "Nashville",
+       "p": 34,
+       "gd": 46,
+       "gf": 71,
+       "pts": 77
       },
       {
-       "id": "104",
-       "n": "AS Roma",
-       "p": 12,
-       "gd": 25,
-       "gf": 36,
-       "pts": 30
+       "id": "20232",
+       "n": "Miami",
+       "p": 34,
+       "gd": 21,
+       "gf": 80,
+       "pts": 60
       },
       {
-       "id": "110",
-       "n": "Inter Milan",
-       "p": 12,
-       "gd": 15,
-       "gf": 32,
-       "pts": 29
-      },
-      {
-       "id": "103",
-       "n": "Milan",
-       "p": 12,
-       "gd": 14,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "2572",
-       "n": "Como",
-       "p": 12,
-       "gd": 10,
-       "gf": 20,
-       "pts": 26
-      },
-      {
-       "id": "4057",
-       "n": "Frosinone",
-       "p": 13,
+       "id": "189",
+       "n": "New England",
+       "p": 34,
        "gd": 8,
-       "gf": 28,
-       "pts": 23
+       "gf": 55,
+       "pts": 58
       },
       {
-       "id": "111",
-       "n": "Juventus",
-       "p": 12,
+       "id": "182",
+       "n": "Chicago",
+       "p": 34,
+       "gd": 10,
+       "gf": 64,
+       "pts": 55
+      },
+      {
+       "id": "21300",
+       "n": "Charlotte",
+       "p": 34,
+       "gd": 15,
+       "gf": 66,
+       "pts": 54
+      },
+      {
+       "id": "10739",
+       "n": "Philadelphia",
+       "p": 34,
+       "gd": 14,
+       "gf": 66,
+       "pts": 50
+      },
+      {
+       "id": "183",
+       "n": "Columbus",
+       "p": 34,
        "gd": 7,
-       "gf": 19,
-       "pts": 21
+       "gf": 59,
+       "pts": 47
       },
       {
-       "id": "107",
-       "n": "Bologna",
-       "p": 13,
-       "gd": 2,
-       "gf": 17,
-       "pts": 19
-      },
-      {
-       "id": "114",
-       "n": "Napoli",
-       "p": 12,
-       "gd": 5,
-       "gf": 19,
-       "pts": 18
-      },
-      {
-       "id": "3263",
-       "n": "Genoa",
-       "p": 12,
-       "gd": -3,
-       "gf": 13,
-       "pts": 16
-      },
-      {
-       "id": "2925",
-       "n": "Cagliari",
-       "p": 12,
-       "gd": -7,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "105",
-       "n": "Atalanta",
-       "p": 12,
-       "gd": -3,
-       "gf": 21,
-       "pts": 15
-      },
-      {
-       "id": "239",
-       "n": "Torino",
-       "p": 12,
-       "gd": -3,
-       "gf": 15,
-       "pts": 14
-      },
-      {
-       "id": "4007",
-       "n": "Monza",
-       "p": 12,
-       "gd": -5,
-       "gf": 20,
-       "pts": 10
-      },
-      {
-       "id": "113",
-       "n": "Lecce",
-       "p": 12,
-       "gd": -13,
-       "gf": 12,
-       "pts": 10
-      },
-      {
-       "id": "109",
-       "n": "Fiorentina",
-       "p": 12,
-       "gd": -11,
-       "gf": 17,
-       "pts": 9
-      },
-      {
-       "id": "3997",
-       "n": "Sassuolo",
-       "p": 12,
+       "id": "12011",
+       "n": "Orlando",
+       "p": 34,
        "gd": -15,
-       "gf": 16,
-       "pts": 8
+       "gf": 63,
+       "pts": 46
       },
       {
-       "id": "115",
-       "n": "Parma",
-       "p": 13,
+       "id": "18267",
+       "n": "Cincinnati",
+       "p": 34,
+       "gd": -8,
+       "gf": 67,
+       "pts": 46
+      },
+      {
+       "id": "190",
+       "n": "Red Bull NY",
+       "p": 34,
+       "gd": -14,
+       "gf": 48,
+       "pts": 42
+      },
+      {
+       "id": "17606",
+       "n": "NYCFC",
+       "p": 34,
+       "gd": 4,
+       "gf": 49,
+       "pts": 42
+      },
+      {
+       "id": "7318",
+       "n": "Toronto",
+       "p": 34,
        "gd": -15,
-       "gf": 10,
-       "pts": 8
+       "gf": 52,
+       "pts": 39
       },
       {
-       "id": "17530",
-       "n": "Venezia",
-       "p": 13,
+       "id": "18418",
+       "n": "Atlanta",
+       "p": 34,
        "gd": -17,
-       "gf": 8,
-       "pts": 7
+       "gf": 43,
+       "pts": 33
       },
       {
-       "id": "118",
-       "n": "Udinese",
-       "p": 12,
-       "gd": -13,
-       "gf": 13,
-       "pts": 6
+       "id": "193",
+       "n": "D.C. United",
+       "p": 34,
+       "gd": -22,
+       "gf": 39,
+       "pts": 33
+      },
+      {
+       "id": "9720",
+       "n": "CF Montréal",
+       "p": 34,
+       "gd": -32,
+       "gf": 37,
+       "pts": 26
       }
      ]
     }
    },
    "th": {
-    "tag": "Serie A",
+    "tag": "MLS",
     "headline": [
-     "3rd v 10th",
-     "13 points apart"
+     "9th v 1st",
+     "31 points apart"
     ]
    }
   },
   "4": {
-   "league": "mls",
-   "event": "401933724",
-   "note": "Houston Dynamo FC vs San Jose Earthquakes, 2026-11-28T19:30:00Z",
+   "league": "nba",
+   "event": "401910046",
+   "note": "Washington Wizards vs Orlando Magic, 2026-11-28T22:00:00Z",
    "angle": {
-    "tag": "European places",
-    "strap": "4th v 5th, 1 point apart",
+    "tag": "Season series",
+    "strap": "Season series: WSH leads series 2-0",
     "mod": {
-     "type": "table",
-     "title": "MLS · as it stands",
-     "h": "6077",
-     "a": "191",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "9727",
-       "n": "Vancouver",
-       "p": 34,
-       "gd": 40,
-       "gf": 74,
-       "pts": 64
+       "k": "Record",
+       "h": "7-12",
+       "a": "7-10"
       },
       {
-       "id": "185",
-       "n": "Dallas",
-       "p": 34,
-       "gd": 11,
-       "gf": 62,
-       "pts": 58
+       "k": "East seed",
+       "h": "10th",
+       "a": "8th"
       },
       {
-       "id": "21812",
-       "n": "St. Louis",
-       "p": 34,
-       "gd": 11,
-       "gf": 59,
-       "pts": 54
+       "k": "Streak",
+       "h": "L1",
+       "a": "L2"
       },
       {
-       "id": "191",
-       "n": "San Jose",
-       "p": 34,
-       "gd": 6,
-       "gf": 57,
-       "pts": 52
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "5-5"
       },
       {
-       "id": "6077",
-       "n": "Houston",
-       "p": 34,
-       "gd": 0,
-       "gf": 43,
-       "pts": 51
-      },
-      {
-       "id": "18966",
-       "n": "LAFC",
-       "p": 34,
-       "gd": 12,
-       "gf": 52,
-       "pts": 47
-      },
-      {
-       "id": "9723",
-       "n": "Portland",
-       "p": 34,
-       "gd": 1,
-       "gf": 62,
-       "pts": 46
-      },
-      {
-       "id": "9726",
-       "n": "Seattle",
-       "p": 34,
-       "gd": -2,
-       "gf": 44,
-       "pts": 46
-      },
-      {
-       "id": "4771",
-       "n": "Salt Lake",
-       "p": 34,
-       "gd": 1,
-       "gf": 53,
-       "pts": 45
-      },
-      {
-       "id": "17362",
-       "n": "Minnesota",
-       "p": 34,
-       "gd": -2,
-       "gf": 56,
-       "pts": 44
-      },
-      {
-       "id": "187",
-       "n": "LA Galaxy",
-       "p": 34,
-       "gd": -7,
-       "gf": 50,
-       "pts": 44
-      },
-      {
-       "id": "184",
-       "n": "Colorado",
-       "p": 34,
-       "gd": -3,
-       "gf": 47,
-       "pts": 43
-      },
-      {
-       "id": "22529",
-       "n": "San Diego",
-       "p": 34,
-       "gd": -6,
-       "gf": 57,
-       "pts": 38
-      },
-      {
-       "id": "20906",
-       "n": "Austin",
-       "p": 34,
-       "gd": -23,
-       "gf": 42,
-       "pts": 34
-      },
-      {
-       "id": "186",
-       "n": "Kansas City",
-       "p": 34,
-       "gd": -41,
-       "gf": 40,
-       "pts": 26
+       "k": "Last 5",
+       "h": "LWWWL",
+       "a": "WLWLL"
       }
-     ]
+     ],
+     "note": "Season series: WSH leads series 2-0"
     }
    },
    "th": {
-    "tag": "European places",
+    "tag": "Season series",
     "headline": [
-     "4th v 5th",
-     "1 point apart"
+     "Meeting three",
+     "WSH leads series 2-0"
     ]
    }
   },
   "5": {
-   "league": "ligue1",
-   "event": "401876387",
-   "note": "Paris Saint-Germain vs Lorient, 2026-11-28T19:45:00Z",
+   "league": "nba",
+   "event": "401910047",
+   "note": "Charlotte Hornets vs Brooklyn Nets, 2026-11-28T23:00:00Z",
    "angle": {
-    "tag": "Ligue 1",
-    "strap": "1st v 10th in the Ligue 1",
+    "tag": "Losing run",
+    "strap": "Hornets have lost six in a row",
     "mod": {
-     "type": "table",
-     "title": "Ligue 1 · as it stands",
-     "h": "160",
-     "a": "273",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "160",
-       "n": "PSG",
-       "p": 11,
-       "gd": 13,
-       "gf": 25,
-       "pts": 26
+       "k": "Record",
+       "h": "4-13",
+       "a": "4-14"
       },
       {
-       "id": "6851",
-       "n": "Paris FC",
-       "p": 12,
-       "gd": 10,
-       "gf": 21,
-       "pts": 23
+       "k": "East seed",
+       "h": "13th",
+       "a": "14th"
       },
       {
-       "id": "6997",
-       "n": "Brest",
-       "p": 12,
-       "gd": 8,
-       "gf": 20,
-       "pts": 21
+       "k": "Streak",
+       "h": "L6",
+       "a": "L1"
       },
       {
-       "id": "166",
-       "n": "Lille",
-       "p": 11,
-       "gd": 6,
-       "gf": 14,
-       "pts": 21
+       "k": "Last 10",
+       "h": "1-9",
+       "a": "2-8"
       },
       {
-       "id": "167",
-       "n": "Lyon",
-       "p": 11,
-       "gd": 7,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "176",
-       "n": "Marseille",
-       "p": 11,
-       "gd": 7,
-       "gf": 24,
-       "pts": 18
-      },
-      {
-       "id": "2502",
-       "n": "Nice",
-       "p": 11,
-       "gd": 2,
-       "gf": 17,
-       "pts": 17
-      },
-      {
-       "id": "174",
-       "n": "Monaco",
-       "p": 11,
-       "gd": 2,
-       "gf": 14,
-       "pts": 17
-      },
-      {
-       "id": "169",
-       "n": "Rennes",
-       "p": 11,
-       "gd": 0,
-       "gf": 22,
-       "pts": 17
-      },
-      {
-       "id": "273",
-       "n": "Lorient",
-       "p": 11,
-       "gd": 1,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "175",
-       "n": "Lens",
-       "p": 11,
-       "gd": 2,
-       "gf": 18,
-       "pts": 14
-      },
-      {
-       "id": "179",
-       "n": "Toulouse",
-       "p": 11,
-       "gd": 1,
-       "gf": 16,
-       "pts": 14
-      },
-      {
-       "id": "2697",
-       "n": "Le Mans",
-       "p": 11,
-       "gd": -6,
-       "gf": 15,
-       "pts": 11
-      },
-      {
-       "id": "170",
-       "n": "Troyes",
-       "p": 11,
-       "gd": -8,
-       "gf": 10,
-       "pts": 11
-      },
-      {
-       "id": "172",
-       "n": "Auxerre",
-       "p": 11,
-       "gd": -11,
-       "gf": 14,
-       "pts": 11
-      },
-      {
-       "id": "180",
-       "n": "Strasbourg",
-       "p": 11,
-       "gd": -5,
-       "gf": 18,
-       "pts": 10
-      },
-      {
-       "id": "7868",
-       "n": "Angers",
-       "p": 11,
-       "gd": -14,
-       "gf": 9,
-       "pts": 8
-      },
-      {
-       "id": "3236",
-       "n": "Le Havre AC",
-       "p": 11,
-       "gd": -15,
-       "gf": 10,
-       "pts": 2
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "LLLWL"
       }
-     ]
+     ],
+     "note": "Season series: Series tied 1-1"
     }
    },
    "th": {
-    "tag": "Ligue 1",
+    "tag": "Losing run",
     "headline": [
-     "1st v 10th",
-     "10 points apart"
+     "Six defeats in a row",
+     "can the Hornets end it?"
     ]
    }
   },
   "6": {
-   "league": "ligue1",
-   "event": "401876390",
-   "note": "Le Mans vs Lille, 2026-11-28T19:45:00Z",
+   "league": "eredivisie",
+   "event": "401875530",
+   "note": "SC Cambuur vs Sparta Rotterdam, 2026-11-28T20:00:00Z",
    "angle": {
-    "tag": "Ligue 1",
-    "strap": "13th v 4th in the Ligue 1",
+    "tag": "Eredivisie",
+    "strap": "8th v 14th in the Eredivisie",
     "mod": {
      "type": "table",
-     "title": "Ligue 1 · as it stands",
-     "h": "2697",
-     "a": "166",
+     "title": "Eredivisie · as it stands",
+     "h": "3736",
+     "a": "151",
      "rows": [
       {
-       "id": "160",
-       "n": "PSG",
-       "p": 11,
-       "gd": 13,
-       "gf": 25,
+       "id": "148",
+       "n": "PSV",
+       "p": 14,
+       "gd": 32,
+       "gf": 48,
+       "pts": 32
+      },
+      {
+       "id": "139",
+       "n": "Ajax",
+       "p": 13,
+       "gd": 20,
+       "gf": 35,
+       "pts": 28
+      },
+      {
+       "id": "152",
+       "n": "FC Twente",
+       "p": 13,
+       "gd": 19,
+       "gf": 32,
+       "pts": 27
+      },
+      {
+       "id": "140",
+       "n": "AZ Alkmaar",
+       "p": 13,
+       "gd": 12,
+       "gf": 29,
        "pts": 26
       },
       {
-       "id": "6851",
-       "n": "Paris FC",
-       "p": 12,
+       "id": "142",
+       "n": "Feyenoord",
+       "p": 13,
+       "gd": 18,
+       "gf": 38,
+       "pts": 25
+      },
+      {
+       "id": "146",
+       "n": "Heerenveen",
+       "p": 13,
        "gd": 10,
+       "gf": 27,
+       "pts": 24
+      },
+      {
+       "id": "143",
+       "n": "Fortuna",
+       "p": 13,
+       "gd": 1,
        "gf": 21,
        "pts": 23
       },
       {
-       "id": "6997",
-       "n": "Brest",
-       "p": 12,
-       "gd": 8,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "166",
-       "n": "Lille",
-       "p": 11,
-       "gd": 6,
-       "gf": 14,
-       "pts": 21
-      },
-      {
-       "id": "167",
-       "n": "Lyon",
-       "p": 11,
-       "gd": 7,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "176",
-       "n": "Marseille",
-       "p": 11,
-       "gd": 7,
-       "gf": 24,
+       "id": "3736",
+       "n": "Cambuur",
+       "p": 13,
+       "gd": -1,
+       "gf": 28,
        "pts": 18
       },
       {
-       "id": "2502",
-       "n": "Nice",
-       "p": 11,
-       "gd": 2,
-       "gf": 17,
+       "id": "3706",
+       "n": "Go Ahead Eagles",
+       "p": 14,
+       "gd": -8,
+       "gf": 24,
        "pts": 17
       },
       {
-       "id": "174",
-       "n": "Monaco",
-       "p": 11,
-       "gd": 2,
-       "gf": 14,
+       "id": "2566",
+       "n": "Excelsior",
+       "p": 14,
+       "gd": -11,
+       "gf": 20,
        "pts": 17
       },
       {
-       "id": "169",
-       "n": "Rennes",
-       "p": 11,
-       "gd": 0,
-       "gf": 22,
-       "pts": 17
-      },
-      {
-       "id": "273",
-       "n": "Lorient",
-       "p": 11,
-       "gd": 1,
-       "gf": 10,
+       "id": "145",
+       "n": "FC Groningen",
+       "p": 14,
+       "gd": -1,
+       "gf": 31,
        "pts": 16
       },
       {
-       "id": "175",
-       "n": "Lens",
-       "p": 11,
-       "gd": 2,
-       "gf": 18,
-       "pts": 14
-      },
-      {
-       "id": "179",
-       "n": "Toulouse",
-       "p": 11,
-       "gd": 1,
+       "id": "2565",
+       "n": "PEC Zwolle",
+       "p": 13,
+       "gd": -9,
        "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "147",
+       "n": "NEC",
+       "p": 13,
+       "gd": -4,
+       "gf": 21,
        "pts": 14
       },
       {
-       "id": "2697",
-       "n": "Le Mans",
-       "p": 11,
-       "gd": -6,
-       "gf": 15,
-       "pts": 11
+       "id": "151",
+       "n": "Sparta",
+       "p": 13,
+       "gd": -12,
+       "gf": 22,
+       "pts": 12
       },
       {
-       "id": "170",
-       "n": "Troyes",
-       "p": 11,
-       "gd": -8,
-       "gf": 10,
-       "pts": 11
+       "id": "153",
+       "n": "FC Utrecht",
+       "p": 13,
+       "gd": -14,
+       "gf": 23,
+       "pts": 12
       },
       {
-       "id": "172",
-       "n": "Auxerre",
-       "p": 11,
-       "gd": -11,
-       "gf": 14,
-       "pts": 11
-      },
-      {
-       "id": "180",
-       "n": "Strasbourg",
-       "p": 11,
-       "gd": -5,
-       "gf": 18,
+       "id": "3735",
+       "n": "Telstar",
+       "p": 14,
+       "gd": -10,
+       "gf": 19,
        "pts": 10
       },
       {
-       "id": "7868",
-       "n": "Angers",
-       "p": 11,
-       "gd": -14,
-       "gf": 9,
-       "pts": 8
+       "id": "2726",
+       "n": "ADO Den Haag",
+       "p": 13,
+       "gd": -12,
+       "gf": 16,
+       "pts": 9
       },
       {
-       "id": "3236",
-       "n": "Le Havre AC",
-       "p": 11,
-       "gd": -15,
-       "gf": 10,
-       "pts": 2
+       "id": "156",
+       "n": "Willem II",
+       "p": 14,
+       "gd": -30,
+       "gf": 13,
+       "pts": 4
       }
      ]
     }
    },
    "th": {
-    "tag": "Ligue 1",
+    "tag": "Eredivisie",
     "headline": [
-     "13th v 4th",
-     "10 points apart"
+     "8th v 14th",
+     "6 points apart"
     ]
    }
   },
