@@ -2969,16 +2969,6 @@
   "reason": "no tracker card on the match page",
   "at": "2026-11-28T16:22:39+00:00"
  },
- "401892810": {
-  "slot": "1",
-  "league": "nhl",
-  "game": "Golden Knights v Canadiens",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/golden-knights-vs-canadiens-401892810/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 86)",
-  "at": "2026-11-28T22:24:47+00:00"
- },
  "401910046": {
   "slot": "4",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-11-28T22:26:31+00:00"
+ },
+ "401892810": {
+  "slot": "1",
+  "league": "nhl",
+  "game": "Golden Knights v Canadiens",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/golden-knights-vs-canadiens-401892810/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 88)",
+  "at": "2026-11-28T23:01:36+00:00"
  }
 }
