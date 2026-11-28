@@ -798,3 +798,5 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   Stream length set to 3 h 15 for extra time and penalties. Put `libertadores` back in `fill` before next season's group games.
   Same evening: the site feed row for the final had no page address, so the fast score was not found; center.html siteRow() now falls
   back to the one feed game between the two clubs starting within 3 h (used for the fast score and the photos). reload 57.
+  Note: a stream started by hand seconds after the settings push shows the slot's previous game for up to ~5 min (raw GitHub serves
+  the old settings.json for that long, `?t=` does not bust it). Push settings a few minutes before starting, or warn the owner.
