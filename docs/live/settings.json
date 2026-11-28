@@ -28,48 +28,48 @@
  "slots": {
   "1": {
    "league": "nhl",
-   "event": "401892810",
-   "note": "Vegas Golden Knights vs Montreal Canadiens, 2026-11-28T21:00:00Z",
+   "event": "401892820",
+   "note": "Colorado Avalanche vs San Jose Sharks, 2026-11-29T02:00:00Z",
    "angle": {
     "tag": "NHL",
-    "strap": "Golden Knights 15-7-5, Canadiens 14-8-4",
+    "strap": "Avalanche 15-7-3, Sharks 12-14-2",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "15-7-5",
-       "a": "14-8-4"
+       "h": "15-7-3",
+       "a": "12-14-2"
       },
       {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "6th"
+       "k": "West seed",
+       "h": "4th",
+       "a": "10th"
       },
       {
        "k": "Streak",
-       "h": "L1",
-       "a": "L3"
+       "h": "W3",
+       "a": "W1"
       },
       {
        "k": "Last 10",
-       "h": "5-2-3",
-       "a": "4-5-1"
+       "h": "6-2-2",
+       "a": "5-4-1"
       },
       {
        "k": "Last 5",
-       "h": "LLWWL",
-       "a": "WWLLL"
+       "h": "WLWWW",
+       "a": "LWLLW"
       }
-     ],
-     "note": "Season series: first meeting"
+     ]
     }
    },
    "th": {
     "tag": "NHL",
     "headline": [
-     "15-7-5 v 14-8-4"
+     "15-7-3 v 12-14-2",
+     "4th v 10th in the West"
     ]
    }
   },
