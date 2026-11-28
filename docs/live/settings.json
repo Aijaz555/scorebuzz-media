@@ -32,10 +32,188 @@
    "note": "Ipswich Town vs Aston Villa, 2026-11-28T17:30:00Z"
   },
   "2": {
-   "league": "ligue1",
-   "event": "401876394",
-   "note": "Angers vs Lens, 2026-11-28T16:15:00Z",
-   "sbtrk": 0
+   "league": "laliga",
+   "event": "401882789",
+   "note": "Real Madrid vs Alavés, 2026-11-28T20:00:00Z",
+   "angle": {
+    "tag": "LaLiga",
+    "strap": "2nd v 9th in the LaLiga",
+    "mod": {
+     "type": "table",
+     "title": "LaLiga · as it stands",
+     "h": "86",
+     "a": "96",
+     "rows": [
+      {
+       "id": "83",
+       "n": "Barcelona",
+       "p": 13,
+       "gd": 36,
+       "gf": 51,
+       "pts": 36
+      },
+      {
+       "id": "86",
+       "n": "Real Madrid",
+       "p": 13,
+       "gd": 22,
+       "gf": 33,
+       "pts": 33
+      },
+      {
+       "id": "1068",
+       "n": "Atlético",
+       "p": 13,
+       "gd": 16,
+       "gf": 26,
+       "pts": 31
+      },
+      {
+       "id": "244",
+       "n": "Betis",
+       "p": 14,
+       "gd": 4,
+       "gf": 21,
+       "pts": 27
+      },
+      {
+       "id": "89",
+       "n": "Real Sociedad",
+       "p": 13,
+       "gd": 0,
+       "gf": 23,
+       "pts": 22
+      },
+      {
+       "id": "87",
+       "n": "Racing",
+       "p": 14,
+       "gd": -10,
+       "gf": 23,
+       "pts": 20
+      },
+      {
+       "id": "93",
+       "n": "Athletic",
+       "p": 13,
+       "gd": 4,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "243",
+       "n": "Sevilla",
+       "p": 13,
+       "gd": -2,
+       "gf": 18,
+       "pts": 19
+      },
+      {
+       "id": "96",
+       "n": "Alavés",
+       "p": 13,
+       "gd": 0,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "102",
+       "n": "Villarreal",
+       "p": 13,
+       "gd": 1,
+       "gf": 19,
+       "pts": 15
+      },
+      {
+       "id": "88",
+       "n": "Espanyol",
+       "p": 13,
+       "gd": 0,
+       "gf": 14,
+       "pts": 15
+      },
+      {
+       "id": "90",
+       "n": "Deportivo",
+       "p": 13,
+       "gd": -1,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "101",
+       "n": "Rayo",
+       "p": 13,
+       "gd": -6,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "97",
+       "n": "Osasuna",
+       "p": 13,
+       "gd": -10,
+       "gf": 13,
+       "pts": 15
+      },
+      {
+       "id": "85",
+       "n": "Celta Vigo",
+       "p": 13,
+       "gd": -1,
+       "gf": 11,
+       "pts": 13
+      },
+      {
+       "id": "1538",
+       "n": "Levante",
+       "p": 14,
+       "gd": -7,
+       "gf": 18,
+       "pts": 12
+      },
+      {
+       "id": "94",
+       "n": "Valencia",
+       "p": 13,
+       "gd": -11,
+       "gf": 9,
+       "pts": 12
+      },
+      {
+       "id": "2922",
+       "n": "Getafe",
+       "p": 13,
+       "gd": -13,
+       "gf": 8,
+       "pts": 12
+      },
+      {
+       "id": "3751",
+       "n": "Elche",
+       "p": 13,
+       "gd": -6,
+       "gf": 15,
+       "pts": 11
+      },
+      {
+       "id": "99",
+       "n": "Málaga",
+       "p": 14,
+       "gd": -16,
+       "gf": 12,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "LaLiga",
+    "headline": [
+     "2nd v 9th",
+     "17 points apart"
+    ]
+   }
   },
   "3": {
    "league": "seriea",
