@@ -442,7 +442,8 @@ function render(s, sb) {
         <div class="al">${esc(AM.first || '')}</div><div class="al">${played ? `Tonight: ${esc(H.nick)} ${H.score}–${A.score} ${esc(A.nick)}` : 'Second leg tonight'}</div>
         <div class="an">${ah === aa ? 'Level on aggregate' : `${esc(ah > aa ? H.nick : A.nick)} lead by ${Math.abs(ah - aa)} on aggregate`}</div></div>`; }
     if (AM.type === 'duel') { const pip = (v) => (/^[WLD]+$/.test(v) && v.length > 2 ? v.split('').map((c) => `<u class="${c}">${c}</u>`).join('') : esc(v)), cls = (v) => (/^W\d/.test(v) ? 'w' : /^L\d/.test(v) ? 'l' : '');
-      return `<div class="am du"><div class="dh"><span>${esc(H.abbr)}</span><span></span><span>${esc(A.abbr)}</span></div>${(AM.rows || []).slice(0, 5).map((r) => `<div class="dr"><b class="${cls(r.h)}">${pip(r.h)}</b><span>${esc(r.k)}</span><b class="${cls(r.a)}">${pip(r.a)}</b></div>`).join('')}
+      const sw = L !== H, lv = (r) => (sw ? r.a : r.h), rv = (r) => (sw ? r.h : r.a);      // same sides as the screen (US sports: visitors on the left)
+      return `<div class="am du"><div class="dh"><span style="border-color:${sw ? 'var(--ac)' : 'var(--hc)'}">${esc(L.abbr)}</span><span></span><span style="border-color:${sw ? 'var(--hc)' : 'var(--ac)'}">${esc(R.abbr)}</span></div>${(AM.rows || []).slice(0, 5).map((r) => `<div class="dr"><b class="${cls(lv(r))}">${pip(lv(r))}</b><span>${esc(r.k)}</span><b class="${cls(rv(r))}">${pip(rv(r))}</b></div>`).join('')}
         ${AM.note ? `<div class="an">${esc(AM.note)}</div>` : ''}</div>`; }
     return '';
   };
