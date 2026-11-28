@@ -38,9 +38,188 @@
    "sbtrk": 0
   },
   "3": {
-   "league": "champ",
-   "event": "401880126",
-   "note": "West Ham United vs Stoke City, 2026-11-28T15:00:00Z"
+   "league": "seriea",
+   "event": "401874977",
+   "note": "Internazionale vs Genoa, 2026-11-28T19:45:00Z",
+   "angle": {
+    "tag": "Serie A",
+    "strap": "3rd v 10th in the Serie A",
+    "mod": {
+     "type": "table",
+     "title": "Serie A · as it stands",
+     "h": "110",
+     "a": "3263",
+     "rows": [
+      {
+       "id": "112",
+       "n": "Lazio",
+       "p": 12,
+       "gd": 19,
+       "gf": 28,
+       "pts": 32
+      },
+      {
+       "id": "104",
+       "n": "AS Roma",
+       "p": 12,
+       "gd": 25,
+       "gf": 36,
+       "pts": 30
+      },
+      {
+       "id": "110",
+       "n": "Inter Milan",
+       "p": 12,
+       "gd": 15,
+       "gf": 32,
+       "pts": 29
+      },
+      {
+       "id": "103",
+       "n": "Milan",
+       "p": 12,
+       "gd": 14,
+       "gf": 28,
+       "pts": 27
+      },
+      {
+       "id": "2572",
+       "n": "Como",
+       "p": 12,
+       "gd": 10,
+       "gf": 20,
+       "pts": 26
+      },
+      {
+       "id": "4057",
+       "n": "Frosinone",
+       "p": 13,
+       "gd": 8,
+       "gf": 28,
+       "pts": 23
+      },
+      {
+       "id": "111",
+       "n": "Juventus",
+       "p": 12,
+       "gd": 7,
+       "gf": 19,
+       "pts": 21
+      },
+      {
+       "id": "107",
+       "n": "Bologna",
+       "p": 13,
+       "gd": 2,
+       "gf": 17,
+       "pts": 19
+      },
+      {
+       "id": "114",
+       "n": "Napoli",
+       "p": 12,
+       "gd": 5,
+       "gf": 19,
+       "pts": 18
+      },
+      {
+       "id": "3263",
+       "n": "Genoa",
+       "p": 12,
+       "gd": -3,
+       "gf": 13,
+       "pts": 16
+      },
+      {
+       "id": "2925",
+       "n": "Cagliari",
+       "p": 12,
+       "gd": -7,
+       "gf": 10,
+       "pts": 16
+      },
+      {
+       "id": "105",
+       "n": "Atalanta",
+       "p": 12,
+       "gd": -3,
+       "gf": 21,
+       "pts": 15
+      },
+      {
+       "id": "239",
+       "n": "Torino",
+       "p": 12,
+       "gd": -3,
+       "gf": 15,
+       "pts": 14
+      },
+      {
+       "id": "4007",
+       "n": "Monza",
+       "p": 12,
+       "gd": -5,
+       "gf": 20,
+       "pts": 10
+      },
+      {
+       "id": "113",
+       "n": "Lecce",
+       "p": 12,
+       "gd": -13,
+       "gf": 12,
+       "pts": 10
+      },
+      {
+       "id": "109",
+       "n": "Fiorentina",
+       "p": 12,
+       "gd": -11,
+       "gf": 17,
+       "pts": 9
+      },
+      {
+       "id": "3997",
+       "n": "Sassuolo",
+       "p": 12,
+       "gd": -15,
+       "gf": 16,
+       "pts": 8
+      },
+      {
+       "id": "115",
+       "n": "Parma",
+       "p": 13,
+       "gd": -15,
+       "gf": 10,
+       "pts": 8
+      },
+      {
+       "id": "17530",
+       "n": "Venezia",
+       "p": 13,
+       "gd": -17,
+       "gf": 8,
+       "pts": 7
+      },
+      {
+       "id": "118",
+       "n": "Udinese",
+       "p": 12,
+       "gd": -13,
+       "gf": 13,
+       "pts": 6
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Serie A",
+    "headline": [
+     "3rd v 10th",
+     "13 points apart"
+    ]
+   }
   },
   "4": {
    "league": "laliga",
@@ -48,9 +227,508 @@
    "note": "Elche vs Atlético Madrid, 2026-11-28T17:30:00Z"
   },
   "5": {
-   "league": "champ",
-   "event": "401880136",
-   "note": "Birmingham City vs Bolton Wanderers, 2026-11-28T15:00:00Z"
+   "league": "ligue1",
+   "event": "401876387",
+   "note": "Paris Saint-Germain vs Lorient, 2026-11-28T19:45:00Z",
+   "angle": {
+    "tag": "Ligue 1",
+    "strap": "1st v 10th in the Ligue 1",
+    "mod": {
+     "type": "table",
+     "title": "Ligue 1 · as it stands",
+     "h": "160",
+     "a": "273",
+     "rows": [
+      {
+       "id": "160",
+       "n": "PSG",
+       "p": 11,
+       "gd": 13,
+       "gf": 25,
+       "pts": 26
+      },
+      {
+       "id": "6851",
+       "n": "Paris FC",
+       "p": 12,
+       "gd": 10,
+       "gf": 21,
+       "pts": 23
+      },
+      {
+       "id": "6997",
+       "n": "Brest",
+       "p": 12,
+       "gd": 8,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "166",
+       "n": "Lille",
+       "p": 11,
+       "gd": 6,
+       "gf": 14,
+       "pts": 21
+      },
+      {
+       "id": "167",
+       "n": "Lyon",
+       "p": 11,
+       "gd": 7,
+       "gf": 16,
+       "pts": 20
+      },
+      {
+       "id": "176",
+       "n": "Marseille",
+       "p": 11,
+       "gd": 7,
+       "gf": 24,
+       "pts": 18
+      },
+      {
+       "id": "2502",
+       "n": "Nice",
+       "p": 11,
+       "gd": 2,
+       "gf": 17,
+       "pts": 17
+      },
+      {
+       "id": "174",
+       "n": "Monaco",
+       "p": 11,
+       "gd": 2,
+       "gf": 14,
+       "pts": 17
+      },
+      {
+       "id": "169",
+       "n": "Rennes",
+       "p": 11,
+       "gd": 0,
+       "gf": 22,
+       "pts": 17
+      },
+      {
+       "id": "273",
+       "n": "Lorient",
+       "p": 11,
+       "gd": 1,
+       "gf": 10,
+       "pts": 16
+      },
+      {
+       "id": "175",
+       "n": "Lens",
+       "p": 11,
+       "gd": 2,
+       "gf": 18,
+       "pts": 14
+      },
+      {
+       "id": "179",
+       "n": "Toulouse",
+       "p": 11,
+       "gd": 1,
+       "gf": 16,
+       "pts": 14
+      },
+      {
+       "id": "2697",
+       "n": "Le Mans",
+       "p": 11,
+       "gd": -6,
+       "gf": 15,
+       "pts": 11
+      },
+      {
+       "id": "170",
+       "n": "Troyes",
+       "p": 11,
+       "gd": -8,
+       "gf": 10,
+       "pts": 11
+      },
+      {
+       "id": "172",
+       "n": "Auxerre",
+       "p": 11,
+       "gd": -11,
+       "gf": 14,
+       "pts": 11
+      },
+      {
+       "id": "180",
+       "n": "Strasbourg",
+       "p": 11,
+       "gd": -5,
+       "gf": 18,
+       "pts": 10
+      },
+      {
+       "id": "7868",
+       "n": "Angers",
+       "p": 11,
+       "gd": -14,
+       "gf": 9,
+       "pts": 8
+      },
+      {
+       "id": "3236",
+       "n": "Le Havre AC",
+       "p": 11,
+       "gd": -15,
+       "gf": 10,
+       "pts": 2
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Ligue 1",
+    "headline": [
+     "1st v 10th",
+     "10 points apart"
+    ]
+   }
+  },
+  "6": {
+   "league": "ligue1",
+   "event": "401876390",
+   "note": "Le Mans vs Lille, 2026-11-28T19:45:00Z",
+   "angle": {
+    "tag": "Ligue 1",
+    "strap": "13th v 4th in the Ligue 1",
+    "mod": {
+     "type": "table",
+     "title": "Ligue 1 · as it stands",
+     "h": "2697",
+     "a": "166",
+     "rows": [
+      {
+       "id": "160",
+       "n": "PSG",
+       "p": 11,
+       "gd": 13,
+       "gf": 25,
+       "pts": 26
+      },
+      {
+       "id": "6851",
+       "n": "Paris FC",
+       "p": 12,
+       "gd": 10,
+       "gf": 21,
+       "pts": 23
+      },
+      {
+       "id": "6997",
+       "n": "Brest",
+       "p": 12,
+       "gd": 8,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "166",
+       "n": "Lille",
+       "p": 11,
+       "gd": 6,
+       "gf": 14,
+       "pts": 21
+      },
+      {
+       "id": "167",
+       "n": "Lyon",
+       "p": 11,
+       "gd": 7,
+       "gf": 16,
+       "pts": 20
+      },
+      {
+       "id": "176",
+       "n": "Marseille",
+       "p": 11,
+       "gd": 7,
+       "gf": 24,
+       "pts": 18
+      },
+      {
+       "id": "2502",
+       "n": "Nice",
+       "p": 11,
+       "gd": 2,
+       "gf": 17,
+       "pts": 17
+      },
+      {
+       "id": "174",
+       "n": "Monaco",
+       "p": 11,
+       "gd": 2,
+       "gf": 14,
+       "pts": 17
+      },
+      {
+       "id": "169",
+       "n": "Rennes",
+       "p": 11,
+       "gd": 0,
+       "gf": 22,
+       "pts": 17
+      },
+      {
+       "id": "273",
+       "n": "Lorient",
+       "p": 11,
+       "gd": 1,
+       "gf": 10,
+       "pts": 16
+      },
+      {
+       "id": "175",
+       "n": "Lens",
+       "p": 11,
+       "gd": 2,
+       "gf": 18,
+       "pts": 14
+      },
+      {
+       "id": "179",
+       "n": "Toulouse",
+       "p": 11,
+       "gd": 1,
+       "gf": 16,
+       "pts": 14
+      },
+      {
+       "id": "2697",
+       "n": "Le Mans",
+       "p": 11,
+       "gd": -6,
+       "gf": 15,
+       "pts": 11
+      },
+      {
+       "id": "170",
+       "n": "Troyes",
+       "p": 11,
+       "gd": -8,
+       "gf": 10,
+       "pts": 11
+      },
+      {
+       "id": "172",
+       "n": "Auxerre",
+       "p": 11,
+       "gd": -11,
+       "gf": 14,
+       "pts": 11
+      },
+      {
+       "id": "180",
+       "n": "Strasbourg",
+       "p": 11,
+       "gd": -5,
+       "gf": 18,
+       "pts": 10
+      },
+      {
+       "id": "7868",
+       "n": "Angers",
+       "p": 11,
+       "gd": -14,
+       "gf": 9,
+       "pts": 8
+      },
+      {
+       "id": "3236",
+       "n": "Le Havre AC",
+       "p": 11,
+       "gd": -15,
+       "gf": 10,
+       "pts": 2
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Ligue 1",
+    "headline": [
+     "13th v 4th",
+     "10 points apart"
+    ]
+   }
+  },
+  "7": {
+   "league": "ligue1",
+   "event": "401876388",
+   "note": "Nice vs Troyes, 2026-11-28T19:45:00Z",
+   "angle": {
+    "tag": "Ligue 1",
+    "strap": "7th v 14th in the Ligue 1",
+    "mod": {
+     "type": "table",
+     "title": "Ligue 1 · as it stands",
+     "h": "2502",
+     "a": "170",
+     "rows": [
+      {
+       "id": "160",
+       "n": "PSG",
+       "p": 11,
+       "gd": 13,
+       "gf": 25,
+       "pts": 26
+      },
+      {
+       "id": "6851",
+       "n": "Paris FC",
+       "p": 12,
+       "gd": 10,
+       "gf": 21,
+       "pts": 23
+      },
+      {
+       "id": "6997",
+       "n": "Brest",
+       "p": 12,
+       "gd": 8,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "166",
+       "n": "Lille",
+       "p": 11,
+       "gd": 6,
+       "gf": 14,
+       "pts": 21
+      },
+      {
+       "id": "167",
+       "n": "Lyon",
+       "p": 11,
+       "gd": 7,
+       "gf": 16,
+       "pts": 20
+      },
+      {
+       "id": "176",
+       "n": "Marseille",
+       "p": 11,
+       "gd": 7,
+       "gf": 24,
+       "pts": 18
+      },
+      {
+       "id": "2502",
+       "n": "Nice",
+       "p": 11,
+       "gd": 2,
+       "gf": 17,
+       "pts": 17
+      },
+      {
+       "id": "174",
+       "n": "Monaco",
+       "p": 11,
+       "gd": 2,
+       "gf": 14,
+       "pts": 17
+      },
+      {
+       "id": "169",
+       "n": "Rennes",
+       "p": 11,
+       "gd": 0,
+       "gf": 22,
+       "pts": 17
+      },
+      {
+       "id": "273",
+       "n": "Lorient",
+       "p": 11,
+       "gd": 1,
+       "gf": 10,
+       "pts": 16
+      },
+      {
+       "id": "175",
+       "n": "Lens",
+       "p": 11,
+       "gd": 2,
+       "gf": 18,
+       "pts": 14
+      },
+      {
+       "id": "179",
+       "n": "Toulouse",
+       "p": 11,
+       "gd": 1,
+       "gf": 16,
+       "pts": 14
+      },
+      {
+       "id": "2697",
+       "n": "Le Mans",
+       "p": 11,
+       "gd": -6,
+       "gf": 15,
+       "pts": 11
+      },
+      {
+       "id": "170",
+       "n": "Troyes",
+       "p": 11,
+       "gd": -8,
+       "gf": 10,
+       "pts": 11
+      },
+      {
+       "id": "172",
+       "n": "Auxerre",
+       "p": 11,
+       "gd": -11,
+       "gf": 14,
+       "pts": 11
+      },
+      {
+       "id": "180",
+       "n": "Strasbourg",
+       "p": 11,
+       "gd": -5,
+       "gf": 18,
+       "pts": 10
+      },
+      {
+       "id": "7868",
+       "n": "Angers",
+       "p": 11,
+       "gd": -14,
+       "gf": 9,
+       "pts": 8
+      },
+      {
+       "id": "3236",
+       "n": "Le Havre AC",
+       "p": 11,
+       "gd": -15,
+       "gf": 10,
+       "pts": 2
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Ligue 1",
+    "headline": [
+     "7th v 14th",
+     "6 points apart"
+    ]
+   }
   },
   "8": {
    "league": "seriea",
@@ -63,22 +741,172 @@
    "note": "Charlotte FC vs Chicago Fire FC, 2026-11-28T17:30:00Z"
   },
   "10": {
-   "league": "epl",
-   "event": "401879227",
-   "note": "Leeds United vs Coventry City, 2026-11-28T15:00:00Z",
-   "sbtrk": 0
-  },
-  "11": {
-   "league": "epl",
-   "event": "401879226",
-   "note": "Manchester United vs Brentford, 2026-11-28T15:00:00Z",
-   "sbtrk": 0
-  },
-  "12": {
-   "league": "laliga",
-   "event": "401882790",
-   "note": "Málaga vs Athletic Club, 2026-11-28T15:15:00Z",
-   "sbtrk": 0
+   "league": "ligue1",
+   "event": "401876391",
+   "note": "Le Havre AC vs Strasbourg, 2026-11-28T19:45:00Z",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "16th v 18th: both in the bottom six",
+    "mod": {
+     "type": "table",
+     "title": "Ligue 1 · as it stands",
+     "h": "3236",
+     "a": "180",
+     "rows": [
+      {
+       "id": "160",
+       "n": "PSG",
+       "p": 11,
+       "gd": 13,
+       "gf": 25,
+       "pts": 26
+      },
+      {
+       "id": "6851",
+       "n": "Paris FC",
+       "p": 12,
+       "gd": 10,
+       "gf": 21,
+       "pts": 23
+      },
+      {
+       "id": "6997",
+       "n": "Brest",
+       "p": 12,
+       "gd": 8,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "166",
+       "n": "Lille",
+       "p": 11,
+       "gd": 6,
+       "gf": 14,
+       "pts": 21
+      },
+      {
+       "id": "167",
+       "n": "Lyon",
+       "p": 11,
+       "gd": 7,
+       "gf": 16,
+       "pts": 20
+      },
+      {
+       "id": "176",
+       "n": "Marseille",
+       "p": 11,
+       "gd": 7,
+       "gf": 24,
+       "pts": 18
+      },
+      {
+       "id": "2502",
+       "n": "Nice",
+       "p": 11,
+       "gd": 2,
+       "gf": 17,
+       "pts": 17
+      },
+      {
+       "id": "174",
+       "n": "Monaco",
+       "p": 11,
+       "gd": 2,
+       "gf": 14,
+       "pts": 17
+      },
+      {
+       "id": "169",
+       "n": "Rennes",
+       "p": 11,
+       "gd": 0,
+       "gf": 22,
+       "pts": 17
+      },
+      {
+       "id": "273",
+       "n": "Lorient",
+       "p": 11,
+       "gd": 1,
+       "gf": 10,
+       "pts": 16
+      },
+      {
+       "id": "175",
+       "n": "Lens",
+       "p": 11,
+       "gd": 2,
+       "gf": 18,
+       "pts": 14
+      },
+      {
+       "id": "179",
+       "n": "Toulouse",
+       "p": 11,
+       "gd": 1,
+       "gf": 16,
+       "pts": 14
+      },
+      {
+       "id": "2697",
+       "n": "Le Mans",
+       "p": 11,
+       "gd": -6,
+       "gf": 15,
+       "pts": 11
+      },
+      {
+       "id": "170",
+       "n": "Troyes",
+       "p": 11,
+       "gd": -8,
+       "gf": 10,
+       "pts": 11
+      },
+      {
+       "id": "172",
+       "n": "Auxerre",
+       "p": 11,
+       "gd": -11,
+       "gf": 14,
+       "pts": 11
+      },
+      {
+       "id": "180",
+       "n": "Strasbourg",
+       "p": 11,
+       "gd": -5,
+       "gf": 18,
+       "pts": 10
+      },
+      {
+       "id": "7868",
+       "n": "Angers",
+       "p": 11,
+       "gd": -14,
+       "gf": 9,
+       "pts": 8
+      },
+      {
+       "id": "3236",
+       "n": "Le Havre AC",
+       "p": 11,
+       "gd": -15,
+       "gf": 10,
+       "pts": 2
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Relegation fight",
+    "headline": [
+     "16th v 18th",
+     "at the bottom"
+    ]
+   }
   }
  },
  "fit": {
