@@ -921,174 +921,6 @@
     ]
    }
   },
-  "7": {
-   "league": "ligue1",
-   "event": "401876388",
-   "note": "Nice vs Troyes, 2026-11-28T19:45:00Z",
-   "angle": {
-    "tag": "Ligue 1",
-    "strap": "7th v 14th in the Ligue 1",
-    "mod": {
-     "type": "table",
-     "title": "Ligue 1 · as it stands",
-     "h": "2502",
-     "a": "170",
-     "rows": [
-      {
-       "id": "160",
-       "n": "PSG",
-       "p": 11,
-       "gd": 13,
-       "gf": 25,
-       "pts": 26
-      },
-      {
-       "id": "6851",
-       "n": "Paris FC",
-       "p": 12,
-       "gd": 10,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "6997",
-       "n": "Brest",
-       "p": 12,
-       "gd": 8,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "166",
-       "n": "Lille",
-       "p": 11,
-       "gd": 6,
-       "gf": 14,
-       "pts": 21
-      },
-      {
-       "id": "167",
-       "n": "Lyon",
-       "p": 11,
-       "gd": 7,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "176",
-       "n": "Marseille",
-       "p": 11,
-       "gd": 7,
-       "gf": 24,
-       "pts": 18
-      },
-      {
-       "id": "2502",
-       "n": "Nice",
-       "p": 11,
-       "gd": 2,
-       "gf": 17,
-       "pts": 17
-      },
-      {
-       "id": "174",
-       "n": "Monaco",
-       "p": 11,
-       "gd": 2,
-       "gf": 14,
-       "pts": 17
-      },
-      {
-       "id": "169",
-       "n": "Rennes",
-       "p": 11,
-       "gd": 0,
-       "gf": 22,
-       "pts": 17
-      },
-      {
-       "id": "273",
-       "n": "Lorient",
-       "p": 11,
-       "gd": 1,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "175",
-       "n": "Lens",
-       "p": 11,
-       "gd": 2,
-       "gf": 18,
-       "pts": 14
-      },
-      {
-       "id": "179",
-       "n": "Toulouse",
-       "p": 11,
-       "gd": 1,
-       "gf": 16,
-       "pts": 14
-      },
-      {
-       "id": "2697",
-       "n": "Le Mans",
-       "p": 11,
-       "gd": -6,
-       "gf": 15,
-       "pts": 11
-      },
-      {
-       "id": "170",
-       "n": "Troyes",
-       "p": 11,
-       "gd": -8,
-       "gf": 10,
-       "pts": 11
-      },
-      {
-       "id": "172",
-       "n": "Auxerre",
-       "p": 11,
-       "gd": -11,
-       "gf": 14,
-       "pts": 11
-      },
-      {
-       "id": "180",
-       "n": "Strasbourg",
-       "p": 11,
-       "gd": -5,
-       "gf": 18,
-       "pts": 10
-      },
-      {
-       "id": "7868",
-       "n": "Angers",
-       "p": 11,
-       "gd": -14,
-       "gf": 9,
-       "pts": 8
-      },
-      {
-       "id": "3236",
-       "n": "Le Havre AC",
-       "p": 11,
-       "gd": -15,
-       "gf": 10,
-       "pts": 2
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Ligue 1",
-    "headline": [
-     "7th v 14th",
-     "6 points apart"
-    ]
-   }
-  },
   "8": {
    "league": "mls",
    "event": "401933723",
@@ -1403,6 +1235,53 @@
     "headline": [
      "16th v 18th",
      "at the bottom"
+    ]
+   }
+  },
+  "11": {
+   "league": "nhl",
+   "event": "401892811",
+   "note": "Florida Panthers vs Tampa Bay Lightning, 2026-11-28T23:00:00Z",
+   "angle": {
+    "tag": "Battle of Florida",
+    "strap": "Panthers on three straight wins, Lightning on three defeats",
+    "mod": {
+     "type": "duel",
+     "title": "Battle of Florida",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-8-3",
+       "a": "15-8-2"
+      },
+      {
+       "k": "East seed",
+       "h": "4th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-3-1",
+       "a": "5-5-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWW",
+       "a": "WWLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Battle of Florida",
+    "headline": [
+     "Three wins in a row",
+     "v three defeats"
     ]
    }
   }
