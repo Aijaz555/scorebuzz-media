@@ -700,12 +700,21 @@ function trackerChip(d) {
 let last = 0, busy = false;
 const GSK = () => (FOOT() ? ['football', 'soccer'] : league === 'nhl' ? ['hockey', 'hockey'] : league === 'nba' ? ['basketball', 'basket'] : null);
 let gsId = null, gsFor = '', gsFindAt = 0, GSV = null, gsSeen = null, esSeen = null;
+// the site's feed row for this game: by the match page's address, else (28 Nov 2026, Copa Libertadores final: the row had no page
+// address at all) the one game in the feed between these two clubs that starts within three hours of now
+let gsT = null;
+function siteRow(f, ev, sp) {
+  const M = f.m || [], r = M.find((x) => { const u = String(x.u || '').replace(/^\/|\/$/g, ''); return u && (u.endsWith('-' + ev) || (sp && u === sp)); });
+  if (r || !gsT) return r || null;
+  const [H, A] = gsT, c = M.filter((x) => x.h && x.a && Math.abs((+x.k || 0) * 1000 - Date.now()) < 3 * 3600e3 && ((gsLike(x.h, H) && gsLike(x.a, A)) || (gsLike(x.h, A) && gsLike(x.a, H))));
+  return c.length === 1 ? c[0] : null;
+}
 async function gsFind() {
   const k = GSK(); gsFindAt = Date.now(); if (!k || !event) return;
   // 29 Nov 2026: like the photos, the row was looked up by ESPN's id only; pages with the site's own id (MLS, Liga MX, many others) never
   // matched, so those streams ran on ESPN's score alone and a goal reached the board and the commentary about a minute after the tracker.
   try { const f = await J(`https://scorebuzz.net/api/live/${k[0]}.json`), ev = String(event), sp = String(SITEFIX[ev]?.p || '').replace(/^\/|\/$/g, ''),
-      r = (f.m || []).find((x) => { const u = String(x.u || '').replace(/^\/|\/$/g, ''); return u.endsWith('-' + ev) || (sp && u === sp); });
+      r = siteRow(f, ev, sp);
     gsId = r && r.p ? String(r.p) : null; gsFor = ev; } catch (e) { /* ESPN only */ }
 }
 async function gsScore() {
@@ -720,6 +729,7 @@ const gsLike = (n, T) => { const t = ' ' + gsNorm([T.full, T.nick, T.abbr, T.cit
 // the score to show: whichever source changed last (both are first seen together, then Goalserve wins ties except in the NBA,
 // where the higher total does); [home, away] in ESPN's orientation, or null to keep ESPN's
 function gsMerge(H, A, liveNow) {
+  gsT = [H, A];
   const now = Date.now(), es = H.score + ':' + A.score;
   if (!esSeen || esSeen.sc !== es) esSeen = { sc: es, at: now };
   if (!GSV || !liveNow) return null;
@@ -775,7 +785,7 @@ const livePhotos = async () => {
     const feed = await J('https://scorebuzz.net/api/live/football.json'), sp = String(SITEFIX[ev]?.p || '').replace(/^\/|\/$/g, ''),
       // 28 Nov 2026: many match pages now carry the site's own id, not ESPN's ("man-utd-vs-brentford-7404376373"), so no row matched and
       // every football stream showed shirts instead of photos. The page the tracker found for this game (siteFind) names the row.
-      row = (feed.m || []).find((r) => { const u = String(r.u || '').replace(/^\/|\/$/g, ''); return r.fx && (u.endsWith('-' + ev) || (sp && u === sp)); });
+      row0 = siteRow(feed, ev, sp), row = row0 && row0.fx ? row0 : null;
     if (!row) return;
     const md = await J('https://scorebuzz.net/api/live/md-' + row.fx + '.json'), teams = {};
     for (const side of ['h', 'a']) { const t = md[side] || {}, ps = {};

@@ -796,3 +796,5 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   (401912519) put on Slot 9 by hand (free after Charlotte v Chicago). `libertadores` taken out of `streams.fill` and moved to the front
   of `streams.leagues` so the hourly manager does not cut the final for another game; NBA Wizards v Magic is skipped by the cap instead.
   Stream length set to 3 h 15 for extra time and penalties. Put `libertadores` back in `fill` before next season's group games.
+  Same evening: the site feed row for the final had no page address, so the fast score was not found; center.html siteRow() now falls
+  back to the one feed game between the two clubs starting within 3 h (used for the fast score and the photos). reload 57.
