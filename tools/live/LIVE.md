@@ -808,3 +808,9 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   Safety: if the tracker's score differs from the feeds' for 45 s without moving, the feeds win; no frame / built-in tracker = as
   before (Goalserve in-play first, ESPN behind it). ESPN's written play text still arrives on its own time. Checked in the harness
   on the Libertadores final and Golden Knights v Canadiens (both posted the right score and names). reload 58.
+
+- 28 Nov 2026 21:45 UTC (owner: "any game should stop after FT to free a slot; don't miss any NHL"): the wait after the final
+  whistle is cut from 10-15 min to 3 min (2 min when the game was already over at first look): settings `streams.endGraceMinutes: 3`,
+  `endGraceUnseenMinutes: 2`. This replaces the owner's 13 Nov "keep it on 10-15 min". NHL priority rules are unchanged (fill, then a
+  finished game, then the lowest NBA stream give way; NHL is never dropped). Tonight: 12 more NHL games (23:00 to 03:00 UTC), at most
+  10 at once (02:00-02:35 UTC), so every NBA stream may have to give way around then.
