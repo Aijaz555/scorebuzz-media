@@ -1,14 +1,4 @@
 {
- "401875018": {
-  "slot": "9",
-  "league": "seriea",
-  "game": "Genoa v Milan",
-  "url": "https://scorebuzz.net/football/serie-a/genoa-vs-milan-401875018/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 41)",
-  "at": "2026-11-08T15:47:01+00:00"
- },
  "401874800": {
   "slot": "10",
   "league": "seriea",
@@ -2998,5 +2988,15 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-11-28T15:58:28+00:00"
+ },
+ "401876394": {
+  "slot": "2",
+  "league": "ligue1",
+  "game": "Angers v Lens",
+  "url": "https://scorebuzz.net/football/ligue-1/angers-vs-lens-401876394/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-11-28T16:22:39+00:00"
  }
 }
