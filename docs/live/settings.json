@@ -74,186 +74,49 @@
    }
   },
   "2": {
-   "league": "laliga",
-   "event": "401882789",
-   "note": "Real Madrid vs Alavés, 2026-11-28T20:00:00Z",
+   "league": "nhl",
+   "event": "401892818",
+   "note": "Philadelphia Flyers vs New York Islanders, 2026-11-29T00:30:00Z",
    "angle": {
-    "tag": "LaLiga",
-    "strap": "2nd v 9th in the LaLiga",
+    "tag": "NHL",
+    "strap": "Flyers 10-12-6, Islanders 12-8-5",
     "mod": {
-     "type": "table",
-     "title": "LaLiga · as it stands",
-     "h": "86",
-     "a": "96",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "83",
-       "n": "Barcelona",
-       "p": 13,
-       "gd": 36,
-       "gf": 51,
-       "pts": 36
+       "k": "Record",
+       "h": "10-12-6",
+       "a": "12-8-5"
       },
       {
-       "id": "86",
-       "n": "Real Madrid",
-       "p": 13,
-       "gd": 22,
-       "gf": 33,
-       "pts": 33
+       "k": "East seed",
+       "h": "11th",
+       "a": "8th"
       },
       {
-       "id": "1068",
-       "n": "Atlético",
-       "p": 13,
-       "gd": 16,
-       "gf": 26,
-       "pts": 31
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
       },
       {
-       "id": "244",
-       "n": "Betis",
-       "p": 14,
-       "gd": 4,
-       "gf": 21,
-       "pts": 27
+       "k": "Last 10",
+       "h": "6-2-2",
+       "a": "5-2-3"
       },
       {
-       "id": "89",
-       "n": "Real Sociedad",
-       "p": 13,
-       "gd": 0,
-       "gf": 23,
-       "pts": 22
-      },
-      {
-       "id": "87",
-       "n": "Racing",
-       "p": 14,
-       "gd": -10,
-       "gf": 23,
-       "pts": 20
-      },
-      {
-       "id": "93",
-       "n": "Athletic",
-       "p": 13,
-       "gd": 4,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "243",
-       "n": "Sevilla",
-       "p": 13,
-       "gd": -2,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "96",
-       "n": "Alavés",
-       "p": 13,
-       "gd": 0,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "102",
-       "n": "Villarreal",
-       "p": 13,
-       "gd": 1,
-       "gf": 19,
-       "pts": 15
-      },
-      {
-       "id": "88",
-       "n": "Espanyol",
-       "p": 13,
-       "gd": 0,
-       "gf": 14,
-       "pts": 15
-      },
-      {
-       "id": "90",
-       "n": "Deportivo",
-       "p": 13,
-       "gd": -1,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "101",
-       "n": "Rayo",
-       "p": 13,
-       "gd": -6,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "97",
-       "n": "Osasuna",
-       "p": 13,
-       "gd": -10,
-       "gf": 13,
-       "pts": 15
-      },
-      {
-       "id": "85",
-       "n": "Celta Vigo",
-       "p": 13,
-       "gd": -1,
-       "gf": 11,
-       "pts": 13
-      },
-      {
-       "id": "1538",
-       "n": "Levante",
-       "p": 14,
-       "gd": -7,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "94",
-       "n": "Valencia",
-       "p": 13,
-       "gd": -11,
-       "gf": 9,
-       "pts": 12
-      },
-      {
-       "id": "2922",
-       "n": "Getafe",
-       "p": 13,
-       "gd": -13,
-       "gf": 8,
-       "pts": 12
-      },
-      {
-       "id": "3751",
-       "n": "Elche",
-       "p": 13,
-       "gd": -6,
-       "gf": 15,
-       "pts": 11
-      },
-      {
-       "id": "99",
-       "n": "Málaga",
-       "p": 14,
-       "gd": -16,
-       "gf": 12,
-       "pts": 5
+       "k": "Last 5",
+       "h": "WWWLW",
+       "a": "LWLWL"
       }
      ]
     }
    },
    "th": {
-    "tag": "LaLiga",
+    "tag": "NHL",
     "headline": [
-     "2nd v 9th",
-     "17 points apart"
+     "10-12-6 v 12-8-5",
+     "11th v 8th in the East"
     ]
    }
   },
@@ -401,267 +264,98 @@
     ]
    }
   },
-  "4": {
-   "league": "nba",
-   "event": "401910046",
-   "note": "Washington Wizards vs Orlando Magic, 2026-11-28T22:00:00Z",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: WSH leads series 2-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-12",
-       "a": "7-10"
-      },
-      {
-       "k": "East seed",
-       "h": "10th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "WLWLL"
-      }
-     ],
-     "note": "Season series: WSH leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "WSH leads series 2-0"
-    ]
-   }
-  },
-  "5": {
-   "league": "nba",
-   "event": "401910047",
-   "note": "Charlotte Hornets vs Brooklyn Nets, 2026-11-28T23:00:00Z",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Hornets have lost six in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "4-13",
-       "a": "4-14"
-      },
-      {
-       "k": "East seed",
-       "h": "13th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "L6",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "1-9",
-       "a": "2-8"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLL",
-       "a": "LLLWL"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Six defeats in a row",
-     "can the Hornets end it?"
-    ]
-   }
-  },
   "6": {
-   "league": "eredivisie",
-   "event": "401875530",
-   "note": "SC Cambuur vs Sparta Rotterdam, 2026-11-28T20:00:00Z",
+   "league": "nhl",
+   "event": "401892816",
+   "note": "Carolina Hurricanes vs Ottawa Senators, 2026-11-29T00:00:00Z",
    "angle": {
-    "tag": "Eredivisie",
-    "strap": "8th v 14th in the Eredivisie",
+    "tag": "Top of the East",
+    "strap": "1st v 2nd in the East",
     "mod": {
-     "type": "table",
-     "title": "Eredivisie · as it stands",
-     "h": "3736",
-     "a": "151",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "148",
-       "n": "PSV",
-       "p": 14,
-       "gd": 32,
-       "gf": 48,
-       "pts": 32
+       "k": "Record",
+       "h": "19-3-3",
+       "a": "17-7-3"
       },
       {
-       "id": "139",
-       "n": "Ajax",
-       "p": 13,
-       "gd": 20,
-       "gf": 35,
-       "pts": 28
+       "k": "East seed",
+       "h": "1st",
+       "a": "2nd"
       },
       {
-       "id": "152",
-       "n": "FC Twente",
-       "p": 13,
-       "gd": 19,
-       "gf": 32,
-       "pts": 27
+       "k": "Streak",
+       "h": "W3",
+       "a": "W1"
       },
       {
-       "id": "140",
-       "n": "AZ Alkmaar",
-       "p": 13,
-       "gd": 12,
-       "gf": 29,
-       "pts": 26
+       "k": "Last 10",
+       "h": "8-1-1",
+       "a": "7-1-2"
       },
       {
-       "id": "142",
-       "n": "Feyenoord",
-       "p": 13,
-       "gd": 18,
-       "gf": 38,
-       "pts": 25
-      },
-      {
-       "id": "146",
-       "n": "Heerenveen",
-       "p": 13,
-       "gd": 10,
-       "gf": 27,
-       "pts": 24
-      },
-      {
-       "id": "143",
-       "n": "Fortuna",
-       "p": 13,
-       "gd": 1,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "3736",
-       "n": "Cambuur",
-       "p": 13,
-       "gd": -1,
-       "gf": 28,
-       "pts": 18
-      },
-      {
-       "id": "3706",
-       "n": "Go Ahead Eagles",
-       "p": 14,
-       "gd": -8,
-       "gf": 24,
-       "pts": 17
-      },
-      {
-       "id": "2566",
-       "n": "Excelsior",
-       "p": 14,
-       "gd": -11,
-       "gf": 20,
-       "pts": 17
-      },
-      {
-       "id": "145",
-       "n": "FC Groningen",
-       "p": 14,
-       "gd": -1,
-       "gf": 31,
-       "pts": 16
-      },
-      {
-       "id": "2565",
-       "n": "PEC Zwolle",
-       "p": 13,
-       "gd": -9,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "147",
-       "n": "NEC",
-       "p": 13,
-       "gd": -4,
-       "gf": 21,
-       "pts": 14
-      },
-      {
-       "id": "151",
-       "n": "Sparta",
-       "p": 13,
-       "gd": -12,
-       "gf": 22,
-       "pts": 12
-      },
-      {
-       "id": "153",
-       "n": "FC Utrecht",
-       "p": 13,
-       "gd": -14,
-       "gf": 23,
-       "pts": 12
-      },
-      {
-       "id": "3735",
-       "n": "Telstar",
-       "p": 14,
-       "gd": -10,
-       "gf": 19,
-       "pts": 10
-      },
-      {
-       "id": "2726",
-       "n": "ADO Den Haag",
-       "p": 13,
-       "gd": -12,
-       "gf": 16,
-       "pts": 9
-      },
-      {
-       "id": "156",
-       "n": "Willem II",
-       "p": 14,
-       "gd": -30,
-       "gf": 13,
-       "pts": 4
+       "k": "Last 5",
+       "h": "WLWWW",
+       "a": "LWWLW"
       }
      ]
     }
    },
    "th": {
-    "tag": "Eredivisie",
+    "tag": "Top of the East",
     "headline": [
-     "8th v 14th",
-     "6 points apart"
+     "1st v 2nd",
+     "in the East"
+    ]
+   }
+  },
+  "7": {
+   "league": "nhl",
+   "event": "401892813",
+   "note": "New Jersey Devils vs Winnipeg Jets, 2026-11-29T00:00:00Z",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: WPG leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "18-8-0",
+       "a": "14-9-4"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3-0",
+       "a": "8-1-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWW",
+       "a": "WLWWW"
+      }
+     ],
+     "note": "Season series: WPG leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "WPG leads series 1-0"
     ]
    }
   },
@@ -811,175 +505,97 @@
    "sbtrk": 0
   },
   "9": {
-   "league": "libertadores",
-   "event": "401912519",
-   "note": "Palmeiras vs Estudiantes de La Plata, 2026-11-28T20:00:00Z"
-  },
-  "10": {
-   "league": "ligue1",
-   "event": "401876391",
-   "note": "Le Havre AC vs Strasbourg, 2026-11-28T19:45:00Z",
+   "league": "nhl",
+   "event": "401892817",
+   "note": "St. Louis Blues vs Washington Capitals, 2026-11-29T00:00:00Z",
    "angle": {
-    "tag": "Relegation fight",
-    "strap": "16th v 18th: both in the bottom six",
+    "tag": "NHL",
+    "strap": "Blues 14-9-3, Capitals 11-12-0",
     "mod": {
-     "type": "table",
-     "title": "Ligue 1 · as it stands",
-     "h": "3236",
-     "a": "180",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "160",
-       "n": "PSG",
-       "p": 11,
-       "gd": 13,
-       "gf": 25,
-       "pts": 26
+       "k": "Record",
+       "h": "14-9-3",
+       "a": "11-12-0"
       },
       {
-       "id": "6851",
-       "n": "Paris FC",
-       "p": 12,
-       "gd": 10,
-       "gf": 21,
-       "pts": 23
+       "k": "Conf. seed",
+       "h": "8th",
+       "a": "14th"
       },
       {
-       "id": "6997",
-       "n": "Brest",
-       "p": 12,
-       "gd": 8,
-       "gf": 20,
-       "pts": 21
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
       },
       {
-       "id": "166",
-       "n": "Lille",
-       "p": 11,
-       "gd": 6,
-       "gf": 14,
-       "pts": 21
+       "k": "Last 10",
+       "h": "7-2-1",
+       "a": "3-7-0"
       },
       {
-       "id": "167",
-       "n": "Lyon",
-       "p": 11,
-       "gd": 7,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "176",
-       "n": "Marseille",
-       "p": 11,
-       "gd": 7,
-       "gf": 24,
-       "pts": 18
-      },
-      {
-       "id": "2502",
-       "n": "Nice",
-       "p": 11,
-       "gd": 2,
-       "gf": 17,
-       "pts": 17
-      },
-      {
-       "id": "174",
-       "n": "Monaco",
-       "p": 11,
-       "gd": 2,
-       "gf": 14,
-       "pts": 17
-      },
-      {
-       "id": "169",
-       "n": "Rennes",
-       "p": 11,
-       "gd": 0,
-       "gf": 22,
-       "pts": 17
-      },
-      {
-       "id": "273",
-       "n": "Lorient",
-       "p": 11,
-       "gd": 1,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "175",
-       "n": "Lens",
-       "p": 11,
-       "gd": 2,
-       "gf": 18,
-       "pts": 14
-      },
-      {
-       "id": "179",
-       "n": "Toulouse",
-       "p": 11,
-       "gd": 1,
-       "gf": 16,
-       "pts": 14
-      },
-      {
-       "id": "2697",
-       "n": "Le Mans",
-       "p": 11,
-       "gd": -6,
-       "gf": 15,
-       "pts": 11
-      },
-      {
-       "id": "170",
-       "n": "Troyes",
-       "p": 11,
-       "gd": -8,
-       "gf": 10,
-       "pts": 11
-      },
-      {
-       "id": "172",
-       "n": "Auxerre",
-       "p": 11,
-       "gd": -11,
-       "gf": 14,
-       "pts": 11
-      },
-      {
-       "id": "180",
-       "n": "Strasbourg",
-       "p": 11,
-       "gd": -5,
-       "gf": 18,
-       "pts": 10
-      },
-      {
-       "id": "7868",
-       "n": "Angers",
-       "p": 11,
-       "gd": -14,
-       "gf": 9,
-       "pts": 8
-      },
-      {
-       "id": "3236",
-       "n": "Le Havre AC",
-       "p": 11,
-       "gd": -15,
-       "gf": 10,
-       "pts": 2
+       "k": "Last 5",
+       "h": "WWWLW",
+       "a": "LLLWL"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "Relegation fight",
+    "tag": "NHL",
     "headline": [
-     "16th v 18th",
-     "at the bottom"
+     "14-9-3 v 11-12-0"
+    ]
+   }
+  },
+  "10": {
+   "league": "nhl",
+   "event": "401892814",
+   "note": "New York Rangers vs Calgary Flames, 2026-11-29T00:00:00Z",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: NYR lead series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-11-1",
+       "a": "11-14-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4-0",
+       "a": "4-5-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLL",
+       "a": "LLLWL"
+      }
+     ],
+     "note": "Season series: NYR lead series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "NYR lead series 1-0"
     ]
    }
   },
@@ -1027,6 +643,53 @@
     "headline": [
      "Three wins in a row",
      "v three defeats"
+    ]
+   }
+  },
+  "12": {
+   "league": "nhl",
+   "event": "401892812",
+   "note": "Detroit Red Wings vs Nashville Predators, 2026-11-29T00:00:00Z",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Red Wings 10-12-3, Predators 13-6-6",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-12-3",
+       "a": "13-6-6"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "12th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7-0",
+       "a": "7-2-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWW",
+       "a": "LLWWL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "10-12-3 v 13-6-6"
     ]
    }
   }
