@@ -1234,9 +1234,9 @@
    }
   },
   "9": {
-   "league": "mls",
-   "event": "401933737",
-   "note": "Charlotte FC vs Chicago Fire FC, 2026-11-28T17:30:00Z"
+   "league": "libertadores",
+   "event": "401912519",
+   "note": "Palmeiras vs Estudiantes de La Plata, 2026-11-28T20:00:00Z"
   },
   "10": {
    "league": "ligue1",
@@ -1684,6 +1684,7 @@
  ],
  "streams": {
   "leagues": [
+   "libertadores",
    "nfl",
    "nhl",
    "bra",
@@ -1701,7 +1702,6 @@
    "champ",
    "bundesliga",
    "acle",
-   "libertadores",
    "sudamericana",
    "ligamx",
    "arg",
@@ -1737,7 +1737,6 @@
    "champ",
    "bundesliga",
    "acle",
-   "libertadores",
    "sudamericana",
    "bra",
    "ligamx",

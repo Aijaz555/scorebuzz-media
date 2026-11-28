@@ -792,3 +792,7 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   own id (MLS, Liga MX, most fill leagues) get the fast score again, and with it the goal line in the commentary; looks again every 6 s
   until found; (3) siteFind keeps the guessed address only on a clear 200 (the site's 404 has no CORS header, so the check can fail
   outright), otherwise the league page decides. Checked on Houston v San Jose (MLS) live. reload 56.
+- 28 Nov 2026 20:08 UTC (owner: "this is a final so start this stream straight away"): Copa Libertadores final Palmeiras v Estudiantes
+  (401912519) put on Slot 9 by hand (free after Charlotte v Chicago). `libertadores` taken out of `streams.fill` and moved to the front
+  of `streams.leagues` so the hourly manager does not cut the final for another game; NBA Wizards v Magic is skipped by the cap instead.
+  Stream length set to 3 h 15 for extra time and penalties. Put `libertadores` back in `fill` before next season's group games.
