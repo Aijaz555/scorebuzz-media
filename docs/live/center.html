@@ -110,6 +110,27 @@ body{width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;position:re
 .feed .ft b{font:800 28px/1 'Barlow Condensed',sans-serif;letter-spacing:.5px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.feed .ft b.g{color:var(--lime)}
 .feed .ft span{font:500 19px/1.22 Inter,sans-serif;color:#e6ecff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .feed .fs{font:800 32px 'Barlow Condensed',sans-serif;color:#fff;white-space:nowrap}
+.clock .p.ang{letter-spacing:1px;text-transform:none}.clock .p.ang b{background:var(--lime);color:#0a1430;border-radius:6px;padding:0 10px;margin-right:12px;text-transform:uppercase;letter-spacing:2px;font-weight:800}
+.gl.ang{background:var(--lime);color:#0a1430;justify-content:center;letter-spacing:1px;font-size:23px;border-color:transparent;overflow:hidden}
+.am{flex:1;display:flex;flex-direction:column;min-height:0;font-family:'Barlow Condensed',sans-serif;background:#0c1a45}
+.am .an{margin-top:auto;padding:8px 14px 12px;font:600 17px Inter,sans-serif;color:#9fb6ee;text-align:center}
+.am.tb .ah,.am.tb .ar{display:grid;grid-template-columns:44px 1fr 40px 54px 60px;align-items:center;padding:0 12px 0 8px}
+.am.tb .ah{height:34px;font:700 17px 'Barlow Condensed',sans-serif;letter-spacing:2px;color:#7fb2ff}.am.tb .ah span:nth-child(n+3),.am.tb .ar span:nth-child(n+3){text-align:right}
+.am.tb .ar{flex:1;max-height:62px;min-height:0;font:700 30px 'Barlow Condensed',sans-serif;border-top:1px solid #ffffff14;border-left:8px solid transparent}
+.am.tb .ar span:first-child{color:#9fb6ee;text-align:center}.am.tb .ar span:nth-child(2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.am.tb .ar span:last-child{font-weight:800;font-size:34px;color:#fff}.am.tb .ar.me{background:#1b3184;border-left-color:var(--tc)}.am.tb .ar.me span:last-child{color:var(--lime)}
+.am.tb .ar i{font:800 17px 'Barlow Condensed',sans-serif;font-style:normal;margin-left:8px}.am.tb .ar i.up{color:var(--lime)}.am.tb .ar i.dn{color:#ff6b6b}
+.am.tb .ag{height:10px;background:repeating-linear-gradient(90deg,#ffffff22 0 6px,transparent 6px 12px);background-size:auto 2px;background-repeat:repeat-x;background-position:center}
+.am.ag2{align-items:center;padding-top:26px}.am.ag2 .ak{font:800 30px 'Barlow Condensed',sans-serif;letter-spacing:6px;color:var(--lime)}
+.am.ag2 .av{display:flex;align-items:flex-start;gap:26px;margin:14px 0 22px}.am.ag2 .av div{width:140px;text-align:center}.am.ag2 .av b{display:block;font:800 150px/0.95 'Barlow Condensed',sans-serif}
+.am.ag2 .av span{font:700 25px 'Barlow Condensed',sans-serif;letter-spacing:1px;text-transform:uppercase;color:#dfe7ff;white-space:nowrap}.am.ag2 .av i{font:800 90px/1.3 'Barlow Condensed',sans-serif;font-style:normal;color:#7fb2ff}
+.am.ag2 .al{font:600 22px Inter,sans-serif;color:#eef3ff;margin-top:8px;text-align:center;padding:0 12px}
+.am.du .dh,.am.du .dr{display:grid;grid-template-columns:1fr 112px 1fr;align-items:center;text-align:center}
+.am.du .dh{height:44px;font:800 26px 'Barlow Condensed',sans-serif;letter-spacing:3px}.am.du .dh span:first-child{color:#fff;border-bottom:5px solid var(--hc)}.am.du .dh span:last-child{border-bottom:5px solid var(--ac)}
+.am.du .dr{flex:1;max-height:100px;border-top:1px solid #ffffff14}.am.du .dr b{font:800 36px 'Barlow Condensed',sans-serif;color:#fff}.am.du .dr b.w{color:var(--lime)}.am.du .dr b.l{color:#ff6b6b}
+.am.du .dr span{font:700 17px 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase;color:#7fb2ff}
+.am.du u{display:inline-block;width:25px;height:30px;margin:0 2px;border-radius:5px;font:800 20px/30px 'Barlow Condensed',sans-serif;text-decoration:none;background:#31406e;color:#fff}.am.du u.W{background:var(--lime);color:#0a1430}.am.du u.L{background:#e5484d}
+#simL{position:absolute;right:16px;top:60px;z-index:3;display:none;white-space:nowrap;font:700 16px Inter,sans-serif;letter-spacing:.5px;color:#fff;background:#000000b0;border:1px solid #ffffff55;border-radius:8px;padding:4px 12px}
 .trk .gs{margin-top:14px;font:700 28px 'Barlow Condensed',sans-serif;color:#eef3ff;letter-spacing:1px;line-height:1.3}
 .err{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 48px Inter,sans-serif;color:var(--mute)}
 </style></head>
@@ -118,6 +139,12 @@ body{width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;position:re
 (() => {
 const q = new URLSearchParams(location.search);
 const SLOT = q.get('slot'), OWN = q.get('trk') === 'own', NOTRK = q.get('notrk') === '1';      // notrk=1: test the no-tracker play-by-play box
+// The game's own angle (tools/live/angle.js; slot.angle in settings.json, or &angle=<base64url JSON> for a test): { tag, strap, mod }.
+// It puts this game's story on screen: a second line under the clock and, every 40 s, a panel in place of one side's player list
+// (live "as it stands" table / aggregate score of a two-legged tie / the two teams' numbers side by side).
+// "simLabel": true (URL sim=1) marks the 3D tracker as a simulation drawn from live data, not match footage.
+let ANGLE = null, SIML = q.get('sim') === '1';
+try { if (q.get('angle')) ANGLE = JSON.parse(decodeURIComponent(escape(atob(q.get('angle').replace(/-/g, '+').replace(/_/g, '/'))))); } catch (e) { ANGLE = null; }
 const VOICE = q.get('voice') === '1', REPLAY = q.get('replay') === '1'; // demo: spoken commentary (browser voice) / replay a finished game play by play
 let league = q.get('league') || 'nba', event = q.get('event'), noSite = q.get('sbtrk') === '0' || q.get('replay') === '1';
 // 3D tracker on stream: settings "trk3d": true (every slot) or ["2", "5"] (those slots) opens the site's match page with ?trk=3d, which
@@ -385,6 +412,40 @@ function render(s, sb) {
   const sub = FOOT() ? (pre ? start : fin ? (st.type?.detail && st.type.detail !== 'FT' ? st.type.detail : 'Full time') + (H.score === A.score ? ' · Draw' : ` · ${H.score > A.score ? H.nick : A.nick} win`) : /HALFTIME/.test(n) ? `Half-time · ${lead}` : `${half(per)} · ${lead}`)
     : pre ? start : fin ? (st.type?.shortDetail || '').replace(/^Final\/?/, '') || `${H.score > A.score ? H.nick : A.nick} win` : /HALFTIME|END/.test(n) ? (NHL() ? 'Intermission' : lead)
     : `${perLong(per)} · ${NHL() ? (lastP?.strength?.text || lead) : lead}`;
+  // ---- this game's angle (see ANGLE above) ----
+  const nth = (v) => { const e = ['th', 'st', 'nd', 'rd'], m = v % 100; return v + (e[(m - 20) % 10] || e[m] || e[0]); };
+  const AM = ANGLE && ANGLE.mod, secs = Math.floor(Date.now() / 1000), played = !pre;
+  // live table: the table before kick-off plus this game as it stands (sorted on points, goal difference, goals scored)
+  let tbl = null;
+  if (AM && AM.type === 'table' && Array.isArray(AM.rows)) {
+    const srt = (r) => r.slice().sort((x, y) => y.pts - x.pts || y.gd - x.gd || y.gf - x.gf || String(x.n).localeCompare(y.n));
+    const base = srt(AM.rows), now = srt(AM.rows.map((r) => { const me = r.id === H.id ? H : r.id === A.id ? A : null, ot = me === H ? A : H;
+      return !me || !played ? { ...r } : { ...r, p: r.p + 1, gd: r.gd + me.score - ot.score, gf: r.gf + me.score, pts: r.pts + (me.score > ot.score ? 3 : me.score === ot.score ? 1 : 0) }; }));
+    tbl = now.map((r, i) => ({ ...r, r: i + 1, was: base.findIndex((b) => b.id === r.id) + 1 }));
+  }
+  const rowOf = (T) => (tbl || []).find((r) => r.id === T.id);
+  const angLine = !ANGLE ? '' : tbl && played && rowOf(H) && rowOf(A) ? `As it stands: ${H.nick} ${nth(rowOf(H).r)}, ${A.nick} ${nth(rowOf(A).r)}`
+    : AM && AM.type === 'agg' && played ? `Aggregate: ${H.nick} ${AM.base[0] + H.score}–${AM.base[1] + A.score} ${A.nick}` : (ANGLE.strap || '');
+  const angOn = !!(ANGLE && angLine && !fin && secs % 20 >= 6 && secs % 20 < 14);      // 8 s in every 20
+  const modSide = ANGLE && AM && !fin && secs % 40 < 14 ? (Math.floor(secs / 40) % 2 ? 'a' : 'h') : '';      // 14 s in every 40, sides in turn
+  const angMod = () => {
+    if (AM.type === 'table' && tbl) {
+      const hi = rowOf(H), ai = rowOf(A), want = new Set([1, hi?.r, ai?.r].filter(Boolean));
+      for (let d = 1; want.size < Math.min(8, tbl.length) && d < tbl.length; d++) for (const c of [hi?.r, ai?.r]) for (const v of [c - d, c + d]) if (c && v >= 1 && v <= tbl.length && want.size < 8) want.add(v);
+      const rows = tbl.filter((r) => want.has(r.r)); let prev = 0;
+      return `<div class="am tb"><div class="ah"><span>#</span><span>${played ? 'LIVE TABLE' : 'TABLE'}</span><span>P</span><span>GD</span><span>PTS</span></div>${rows.map((r) => { const gap = prev && r.r !== prev + 1; prev = r.r; const me = r.id === H.id ? 'var(--hc)' : r.id === A.id ? 'var(--ac)' : '';
+        return `${gap ? '<div class="ag"></div>' : ''}<div class="ar ${me ? 'me' : ''}" style="${me ? `--tc:${me}` : ''}"><span>${r.r}</span><span>${esc(r.n)}${played && r.was !== r.r ? `<i class="${r.r < r.was ? 'up' : 'dn'}">${r.r < r.was ? '▲' : '▼'}${Math.abs(r.was - r.r)}</i>` : ''}</span><span>${r.p}</span><span>${r.gd > 0 ? '+' : ''}${r.gd}</span><span>${r.pts}</span></div>`; }).join('')}
+        <div class="an">${played ? 'This game counted at its current score' : 'Before kick-off'}</div></div>`;
+    }
+    if (AM.type === 'agg') { const ah = AM.base[0] + (played ? H.score : 0), aa = AM.base[1] + (played ? A.score : 0);
+      return `<div class="am ag2"><div class="ak">AGGREGATE</div><div class="av"><div><b>${ah}</b><span>${esc(H.nick)}</span></div><i>–</i><div><b>${aa}</b><span>${esc(A.nick)}</span></div></div>
+        <div class="al">${esc(AM.first || '')}</div><div class="al">${played ? `Tonight: ${esc(H.nick)} ${H.score}–${A.score} ${esc(A.nick)}` : 'Second leg tonight'}</div>
+        <div class="an">${ah === aa ? 'Level on aggregate' : `${esc(ah > aa ? H.nick : A.nick)} lead by ${Math.abs(ah - aa)} on aggregate`}</div></div>`; }
+    if (AM.type === 'duel') { const pip = (v) => (/^[WLD]+$/.test(v) && v.length > 2 ? v.split('').map((c) => `<u class="${c}">${c}</u>`).join('') : esc(v)), cls = (v) => (/^W\d/.test(v) ? 'w' : /^L\d/.test(v) ? 'l' : '');
+      return `<div class="am du"><div class="dh"><span>${esc(H.abbr)}</span><span></span><span>${esc(A.abbr)}</span></div>${(AM.rows || []).slice(0, 5).map((r) => `<div class="dr"><b class="${cls(r.h)}">${pip(r.h)}</b><span>${esc(r.k)}</span><b class="${cls(r.a)}">${pip(r.a)}</b></div>`).join('')}
+        ${AM.note ? `<div class="an">${esc(AM.note)}</div>` : ''}</div>`; }
+    return '';
+  };
   // ---- sport strip ----
   let strip;
   if (FOOT()) { // cards, corners, possession
@@ -448,8 +509,8 @@ function render(s, sb) {
     <div class="th">${k === 'h' && T.logoD ? `<img src="${T.logoD}" onerror="this.remove()">` : ''}<div class="tx" style="${k === 'a' ? 'margin-left:auto;text-align:right' : ''}"><div class="ct">${esc(T.city)}</div><div class="nm ${nmCls(T)}">${esc(T.nick)}</div><div class="rc">${esc(T.rec)}</div></div>${k === 'a' && T.logoD ? `<img src="${T.logoD}" onerror="this.remove()">` : ''}</div>
     <div class="scr" style="${k === 'a' ? 'flex-direction:row-reverse' : ''}"><div class="big ${T.score < O.score ? 'lo' : ''}">${pre ? 0 : T.score}</div><div class="tag" style="${k === 'a' ? 'text-align:left' : ''}">${tag(T, O)}</div></div>
     ${chips(T)}
-    <div class="gl">${FOOT() ? footTitle(s, T, pre) : hasBox ? 'GAME LEADERS' : 'SEASON LEADERS'}<span>${FOOT() ? esc(T.abbr) : NHL() && hasBox ? 'SKATERS / GOALIE' : esc(T.abbr)}</span></div>
-    <div class="cards">${cards(T)}</div></div>`;
+    ${modSide === k ? `<div class="gl ang">${esc(String(AM.title || ANGLE.tag).toUpperCase())}</div><div class="cards">${angMod()}</div></div>` : `<div class="gl">${FOOT() ? footTitle(s, T, pre) : hasBox ? 'GAME LEADERS' : 'SEASON LEADERS'}<span>${FOOT() ? esc(T.abbr) : NHL() && hasBox ? 'SKATERS / GOALIE' : esc(T.abbr)}</span></div>
+    <div class="cards">${cards(T)}</div></div>`}`;
   // ---- plays ----
   const PALL = FOOT() ? footPlays(s, H, A) : NFL() ? nflPlays(s) : plays(s);
   const P = PALL.slice(-3).reverse(), logo = (id) => (id === H.id ? H.logoD : id === A.id ? A.logoD : '');
@@ -500,7 +561,7 @@ function render(s, sb) {
   if (ST?.pbp) pbp = ST.pbp + (ST.keep && P.length ? P.slice(0, ST.keep).map(playCard).join('') : '');
   $('app').innerHTML = `${side(L, R, 'h')}
   <div class="mid">
-    <div class="clock"><div class="c ${clk.length > 8 ? 'sm' : ''}">${esc(clk)}</div><div class="p">${esc(sub)}</div></div>
+    <div class="clock"><div class="c ${clk.length > 8 ? 'sm' : ''}">${esc(clk)}</div><div class="p${angOn ? ' ang' : ''}">${angOn ? `<b>${esc(ANGLE.tag)}</b>${esc(angLine)}` : esc(sub)}</div></div>
     ${strip}
     <div class="trk" id="trk">${ST?.trk ? ST.trk : trkUrl ? '' : trkUrlPre ? ov.replace('class="ov"', 'class="pre"') : feedOn ? feedPanel(PALL.slice(-5).reverse(), H, A, clk) : ownTracker(s, H, A, ov)}</div>
     <div class="pbp ${ST?.pbp ? ST.cls || '' : ''}">${pbp}</div>
@@ -599,7 +660,8 @@ function footReplay(s) {
 let trkF = null, trkSrc = '', trkAt = 0;
 function placeTracker(url, isPre) {
   const box = $('trk'); if (!box || !url) { if (trkF) trkF.parentNode.style.display = 'none'; return; }
-  if (!trkF) { const L = document.createElement('div'); L.id = 'trkL'; trkF = document.createElement('iframe'); L.appendChild(trkF); document.body.appendChild(L); }
+  if (!trkF) { const L = document.createElement('div'); L.id = 'trkL'; trkF = document.createElement('iframe'); L.appendChild(trkF); const sl = document.createElement('div'); sl.id = 'simL'; sl.textContent = 'SIMULATION · drawn from live data · not match footage'; L.appendChild(sl); document.body.appendChild(L); }
+  { const sl = document.getElementById('simL'); if (sl) sl.style.display = SIML && !isPre ? 'block' : 'none'; }
   if (trkSrc !== url) { trkSrc = url; trkF.src = url + '#trkSlot'; trkAt = Date.now(); }
   // owner 18 Nov 2026: after an hour or two the site's content above the tracker changes height, so the anchor scroll drifts
   // (stream showed the score card or the stats table instead of the tracker). Re-anchor every 20 s: a fragment-only change
@@ -681,6 +743,7 @@ async function slotTick() {
     // this layout is on air for the leagues in settings "centerLeagues" ("centerPage": false = off): anything else goes back through app.html
     if (!SPORT[sl.league] || c.centerPage === false || !(c.centerLeagues || []).includes(sl.league)) { location.reload(); return; }
     noSite = sl.sbtrk === 0;
+    ANGLE = sl.angle || null; SIML = c.simLabel === true || (Array.isArray(c.simLabel) && c.simLabel.map(String).includes(String(SLOT)));
     TRK3D = c.trk3d === true || (Array.isArray(c.trk3d) && c.trk3d.map(String).includes(String(SLOT)));
     TRKGPU = c.trkgpu === true || (Array.isArray(c.trkgpu) && c.trkgpu.map(String).includes(String(SLOT)));
     STORY = c.story === true || (Array.isArray(c.story) && c.story.map(String).includes(String(SLOT)));

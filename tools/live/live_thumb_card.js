@@ -167,6 +167,41 @@ async function splitHtml(t) {
   </body></html>`;
 }
 
+// "story" style (28 Nov 2026: every stream gets its own thumbnail, led by that game's story, not one template with other crests):
+// the "split" halves in the two teams' colours with their crests, a tag for the kind of game ("TITLE RACE", "2ND LEG",
+// "BATTLE OF FLORIDA") and the game's own two-line headline from tools/live/angle.js across the lower third.
+// spec adds: tag, headline: [line 1, line 2]. Bottom-right stays clear for YouTube's LIVE badge.
+async function storyHtml(t) {
+  const hex = (c, d) => '#' + String(c || d).replace('#', '');
+  const lum = (h) => { const n = parseInt(h.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; };
+  const bgOf = (x) => { let c = hex(x.color, '1d2a4a'); if (lum(c) > 0.82) c = hex(x.alternateColor, '1d2a4a'); return lum(c) > 0.82 ? '#1d2a4a' : c; };
+  const panel = async (x, side) => { const c = await assets.crest(x.logo), nm = x.short || x.name || x.abbr;
+    return `<div class="p ${side}" style="background:${bgOf(x)}"><div class="shade"></div>${c ? `<img class="wm" src="${c}"><img class="cr" src="${c}">` : `<div class="ab">${esc(x.abbr)}</div>`}
+      <div class="nm" style="font-size:${nm.length > 12 ? 40 : nm.length > 9 ? 46 : 54}px">${esc(nm)}</div></div>`; };
+  const [L, R] = [await panel(t.home, 'l'), await panel(t.away, 'r')], hl = (t.headline || []).filter(Boolean), long = Math.max(...hl.map((x) => x.length), 1);
+  const f1 = long > 24 ? 72 : long > 19 ? 86 : long > 14 ? 100 : 116;
+  return `<!doctype html><html><head><meta charset="utf-8"><style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{width:1280px;height:720px;overflow:hidden;background:#05070d;font-family:'Inter Display',Inter,'Segoe UI',sans-serif;position:relative;display:flex;gap:8px}
+  .p{position:relative;flex:1;height:100%;overflow:hidden;display:flex;flex-direction:column;align-items:center}
+  .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(255,255,255,.12),transparent 60%),linear-gradient(180deg,transparent 40%,rgba(0,0,0,.55))}
+  .wm{position:absolute;width:150%;height:150%;left:-25%;top:-30%;object-fit:contain;opacity:.11;filter:grayscale(.2) blur(1px)}
+  .cr{position:relative;margin-top:92px;width:250px;height:250px;object-fit:contain;filter:drop-shadow(0 10px 22px rgba(0,0,0,.5))}
+  .ab{position:relative;margin-top:120px;font-size:150px;font-weight:900;color:#fff}
+  .nm{position:relative;margin-top:10px;color:#fff;font-weight:900;letter-spacing:.5px;text-transform:uppercase;text-shadow:0 4px 14px rgba(0,0,0,.5);white-space:nowrap}
+  .chip{position:absolute;left:50%;top:20px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:#0b0f1aee;color:#fff;font-weight:900;font-size:26px;letter-spacing:2px;padding:8px 22px;border-radius:999px;border:3px solid #fff;white-space:nowrap;text-transform:uppercase}
+  .chip i{width:14px;height:14px;border-radius:50%;background:#FF2D2D;box-shadow:0 0 12px #FF2D2D}.chip b{color:#C6F432}
+  .band{position:absolute;left:0;right:0;bottom:0;height:268px;background:linear-gradient(180deg,transparent,#05070dee 26%,#05070d);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:26px}
+  .tag{background:#C6F432;color:#0a1202;font-weight:900;font-size:30px;letter-spacing:3px;text-transform:uppercase;padding:5px 22px;border-radius:8px;margin-bottom:10px;transform:rotate(-1.5deg);box-shadow:0 8px 24px #000a}
+  .h1{font-weight:900;font-size:${f1}px;line-height:.98;letter-spacing:-2px;text-transform:uppercase;color:#fff;text-shadow:0 6px 0 #000,0 0 40px #000;white-space:nowrap}
+  .h2{font-weight:900;font-size:${Math.round(f1 * 0.74)}px;line-height:1.02;letter-spacing:-1px;text-transform:uppercase;color:#C6F432;text-shadow:0 5px 0 #000,0 0 30px #000;white-space:nowrap}
+  </style></head><body>
+  ${L}${R}
+  <div class="chip">${esc(t.league || '')}<i></i>Live scoreboard <b>· ScoreBuzz</b></div>
+  <div class="band">${t.tag ? `<div class="tag">${esc(t.tag)}</div>` : ''}<div class="h1">${esc(hl[0] || '')}</div>${hl[1] ? `<div class="h2">${esc(hl[1])}</div>` : ''}</div>
+  </body></html>`;
+}
+
 (async () => {
   const [specFile, out] = process.argv.slice(2);
   const specs = JSON.parse(fs.readFileSync(specFile, 'utf8'));
@@ -174,7 +209,7 @@ async function splitHtml(t) {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
   for (const t of specs) {
-    await p.setContent(await (t.style === 'split' ? splitHtml(t) : t.style === 'arena' ? arenaHtml(t) : html(t)), { waitUntil: 'load' });
+    await p.setContent(await (t.style === 'story' ? storyHtml(t) : t.style === 'split' ? splitHtml(t) : t.style === 'arena' ? arenaHtml(t) : html(t)), { waitUntil: 'load' });
     await p.evaluate(async () => { await Promise.all([...document.images].map((i) => i.decode().catch(() => {}))); });
     await p.waitForTimeout(600);
     const f = path.join(out, `${t.id}.jpg`);

@@ -19,7 +19,7 @@ const API = 'https://www.googleapis.com/youtube/v3';
       const d = x.liveStreamingDetails || {};
       const hrs = d.actualStartTime && d.actualEndTime ? (Date.parse(d.actualEndTime) - Date.parse(d.actualStartTime)) / 36e5 : 0;
       const m = x.snippet.title.match(/\|\s*(.+?)\s+Live Scoreboard/i) || x.snippet.title.match(/\s(NBA|NHL|NFL|MLB|MLS|[A-Z][A-Za-z ]+League|LaLiga|Serie A|Ligue 1|Bundesliga)\s+Live/);
-      rows.push({ lg: (m ? m[1] : '?').replace(/\s+Week \d+/, ''), views: Number(x.statistics?.viewCount || 0), hrs, title: x.snippet.title, day: (d.actualStartTime || '').slice(0, 10), priv: x.status?.privacyStatus });
+      rows.push({ id: x.id, start: d.actualStartTime || '', end: d.actualEndTime || '', lg: (m ? m[1] : '?').replace(/\s+Week \d+/, ''), views: Number(x.statistics?.viewCount || 0), hrs, title: x.snippet.title, day: (d.actualStartTime || '').slice(0, 10), priv: x.status?.privacyStatus });
     }
   }
   const by = {};
@@ -30,6 +30,8 @@ const API = 'https://www.googleapis.com/youtube/v3';
     const s = b.list.sort((a, c) => a - c);
     console.log(`ROW ${k} | ${b.n} | ${b.views} | ${(b.views / b.n).toFixed(1)} | ${s[Math.floor(s.length / 2)]} | ${(b.views / (b.hrs || 1)).toFixed(1)}`);
   }
+  // newest first, with the exact times each stream went on and off air (what chapter times are counted from)
+  for (const r of [...rows].sort((a, c) => String(c.start).localeCompare(String(a.start))).slice(0, 60)) console.log(`REC ${r.id} | ${r.start} | ${r.end} | ${r.views} | ${r.title}`);
   console.log('TOP 25');
   for (const r of [...rows].sort((a, c) => c.views - a.views).slice(0, 25)) console.log(`TOP ${r.views} | ${r.day} | ${r.title}`);
 })();
