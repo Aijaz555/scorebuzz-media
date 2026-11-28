@@ -264,6 +264,53 @@
     ]
    }
   },
+  "4": {
+   "league": "nhl",
+   "event": "401892819",
+   "note": "Dallas Stars vs Utah Mammoth, 2026-11-29T01:00:00Z",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Stars 15-8-2, Mammoth 14-10-3",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-8-2",
+       "a": "14-10-3"
+      },
+      {
+       "k": "West seed",
+       "h": "6th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-3-1",
+       "a": "4-4-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWLL",
+       "a": "WWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "15-8-2 v 14-10-3",
+     "6th v 9th in the West"
+    ]
+   }
+  },
   "6": {
    "league": "nhl",
    "event": "401892816",
@@ -358,151 +405,6 @@
      "WPG leads series 1-0"
     ]
    }
-  },
-  "8": {
-   "league": "mls",
-   "event": "401933723",
-   "note": "Philadelphia Union vs New England Revolution, 2026-11-28T21:30:00Z",
-   "angle": {
-    "tag": "MLS",
-    "strap": "6th v 3rd in the MLS",
-    "mod": {
-     "type": "table",
-     "title": "MLS · as it stands",
-     "h": "10739",
-     "a": "189",
-     "rows": [
-      {
-       "id": "18986",
-       "n": "Nashville",
-       "p": 34,
-       "gd": 46,
-       "gf": 71,
-       "pts": 77
-      },
-      {
-       "id": "20232",
-       "n": "Miami",
-       "p": 34,
-       "gd": 21,
-       "gf": 80,
-       "pts": 60
-      },
-      {
-       "id": "189",
-       "n": "New England",
-       "p": 34,
-       "gd": 8,
-       "gf": 55,
-       "pts": 58
-      },
-      {
-       "id": "182",
-       "n": "Chicago",
-       "p": 34,
-       "gd": 10,
-       "gf": 64,
-       "pts": 55
-      },
-      {
-       "id": "21300",
-       "n": "Charlotte",
-       "p": 34,
-       "gd": 15,
-       "gf": 66,
-       "pts": 54
-      },
-      {
-       "id": "10739",
-       "n": "Philadelphia",
-       "p": 34,
-       "gd": 14,
-       "gf": 66,
-       "pts": 50
-      },
-      {
-       "id": "183",
-       "n": "Columbus",
-       "p": 34,
-       "gd": 7,
-       "gf": 59,
-       "pts": 47
-      },
-      {
-       "id": "12011",
-       "n": "Orlando",
-       "p": 34,
-       "gd": -15,
-       "gf": 63,
-       "pts": 46
-      },
-      {
-       "id": "18267",
-       "n": "Cincinnati",
-       "p": 34,
-       "gd": -8,
-       "gf": 67,
-       "pts": 46
-      },
-      {
-       "id": "190",
-       "n": "Red Bull NY",
-       "p": 34,
-       "gd": -14,
-       "gf": 48,
-       "pts": 42
-      },
-      {
-       "id": "17606",
-       "n": "NYCFC",
-       "p": 34,
-       "gd": 4,
-       "gf": 49,
-       "pts": 42
-      },
-      {
-       "id": "7318",
-       "n": "Toronto",
-       "p": 34,
-       "gd": -15,
-       "gf": 52,
-       "pts": 39
-      },
-      {
-       "id": "18418",
-       "n": "Atlanta",
-       "p": 34,
-       "gd": -17,
-       "gf": 43,
-       "pts": 33
-      },
-      {
-       "id": "193",
-       "n": "D.C. United",
-       "p": 34,
-       "gd": -22,
-       "gf": 39,
-       "pts": 33
-      },
-      {
-       "id": "9720",
-       "n": "CF Montréal",
-       "p": 34,
-       "gd": -32,
-       "gf": 37,
-       "pts": 26
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "MLS",
-    "headline": [
-     "6th v 3rd",
-     "8 points apart"
-    ]
-   },
-   "sbtrk": 0
   },
   "9": {
    "league": "nhl",
