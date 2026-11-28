@@ -27,9 +27,51 @@
  "pin": null,
  "slots": {
   "1": {
-   "league": "epl",
-   "event": "401878752",
-   "note": "Ipswich Town vs Aston Villa, 2026-11-28T17:30:00Z"
+   "league": "nhl",
+   "event": "401892810",
+   "note": "Vegas Golden Knights vs Montreal Canadiens, 2026-11-28T21:00:00Z",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Golden Knights 15-7-5, Canadiens 14-8-4",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-7-5",
+       "a": "14-8-4"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-2-3",
+       "a": "4-5-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWL",
+       "a": "WWLLL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "15-7-5 v 14-8-4"
+    ]
+   }
   },
   "2": {
    "league": "laliga",
@@ -400,9 +442,148 @@
    }
   },
   "4": {
-   "league": "laliga",
-   "event": "401882793",
-   "note": "Elche vs Atlético Madrid, 2026-11-28T17:30:00Z"
+   "league": "mls",
+   "event": "401933724",
+   "note": "Houston Dynamo FC vs San Jose Earthquakes, 2026-11-28T19:30:00Z",
+   "angle": {
+    "tag": "European places",
+    "strap": "4th v 5th, 1 point apart",
+    "mod": {
+     "type": "table",
+     "title": "MLS · as it stands",
+     "h": "6077",
+     "a": "191",
+     "rows": [
+      {
+       "id": "9727",
+       "n": "Vancouver",
+       "p": 34,
+       "gd": 40,
+       "gf": 74,
+       "pts": 64
+      },
+      {
+       "id": "185",
+       "n": "Dallas",
+       "p": 34,
+       "gd": 11,
+       "gf": 62,
+       "pts": 58
+      },
+      {
+       "id": "21812",
+       "n": "St. Louis",
+       "p": 34,
+       "gd": 11,
+       "gf": 59,
+       "pts": 54
+      },
+      {
+       "id": "191",
+       "n": "San Jose",
+       "p": 34,
+       "gd": 6,
+       "gf": 57,
+       "pts": 52
+      },
+      {
+       "id": "6077",
+       "n": "Houston",
+       "p": 34,
+       "gd": 0,
+       "gf": 43,
+       "pts": 51
+      },
+      {
+       "id": "18966",
+       "n": "LAFC",
+       "p": 34,
+       "gd": 12,
+       "gf": 52,
+       "pts": 47
+      },
+      {
+       "id": "9723",
+       "n": "Portland",
+       "p": 34,
+       "gd": 1,
+       "gf": 62,
+       "pts": 46
+      },
+      {
+       "id": "9726",
+       "n": "Seattle",
+       "p": 34,
+       "gd": -2,
+       "gf": 44,
+       "pts": 46
+      },
+      {
+       "id": "4771",
+       "n": "Salt Lake",
+       "p": 34,
+       "gd": 1,
+       "gf": 53,
+       "pts": 45
+      },
+      {
+       "id": "17362",
+       "n": "Minnesota",
+       "p": 34,
+       "gd": -2,
+       "gf": 56,
+       "pts": 44
+      },
+      {
+       "id": "187",
+       "n": "LA Galaxy",
+       "p": 34,
+       "gd": -7,
+       "gf": 50,
+       "pts": 44
+      },
+      {
+       "id": "184",
+       "n": "Colorado",
+       "p": 34,
+       "gd": -3,
+       "gf": 47,
+       "pts": 43
+      },
+      {
+       "id": "22529",
+       "n": "San Diego",
+       "p": 34,
+       "gd": -6,
+       "gf": 57,
+       "pts": 38
+      },
+      {
+       "id": "20906",
+       "n": "Austin",
+       "p": 34,
+       "gd": -23,
+       "gf": 42,
+       "pts": 34
+      },
+      {
+       "id": "186",
+       "n": "Kansas City",
+       "p": 34,
+       "gd": -41,
+       "gf": 40,
+       "pts": 26
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "European places",
+    "headline": [
+     "4th v 5th",
+     "1 point apart"
+    ]
+   }
   },
   "5": {
    "league": "ligue1",
@@ -909,9 +1090,148 @@
    }
   },
   "8": {
-   "league": "seriea",
-   "event": "401874826",
-   "note": "Torino vs Lazio, 2026-11-28T17:00:00Z"
+   "league": "mls",
+   "event": "401933723",
+   "note": "Philadelphia Union vs New England Revolution, 2026-11-28T21:30:00Z",
+   "angle": {
+    "tag": "MLS",
+    "strap": "6th v 3rd in the MLS",
+    "mod": {
+     "type": "table",
+     "title": "MLS · as it stands",
+     "h": "10739",
+     "a": "189",
+     "rows": [
+      {
+       "id": "18986",
+       "n": "Nashville",
+       "p": 34,
+       "gd": 46,
+       "gf": 71,
+       "pts": 77
+      },
+      {
+       "id": "20232",
+       "n": "Miami",
+       "p": 34,
+       "gd": 21,
+       "gf": 80,
+       "pts": 60
+      },
+      {
+       "id": "189",
+       "n": "New England",
+       "p": 34,
+       "gd": 8,
+       "gf": 55,
+       "pts": 58
+      },
+      {
+       "id": "182",
+       "n": "Chicago",
+       "p": 34,
+       "gd": 10,
+       "gf": 64,
+       "pts": 55
+      },
+      {
+       "id": "21300",
+       "n": "Charlotte",
+       "p": 34,
+       "gd": 15,
+       "gf": 66,
+       "pts": 54
+      },
+      {
+       "id": "10739",
+       "n": "Philadelphia",
+       "p": 34,
+       "gd": 14,
+       "gf": 66,
+       "pts": 50
+      },
+      {
+       "id": "183",
+       "n": "Columbus",
+       "p": 34,
+       "gd": 7,
+       "gf": 59,
+       "pts": 47
+      },
+      {
+       "id": "12011",
+       "n": "Orlando",
+       "p": 34,
+       "gd": -15,
+       "gf": 63,
+       "pts": 46
+      },
+      {
+       "id": "18267",
+       "n": "Cincinnati",
+       "p": 34,
+       "gd": -8,
+       "gf": 67,
+       "pts": 46
+      },
+      {
+       "id": "190",
+       "n": "Red Bull NY",
+       "p": 34,
+       "gd": -14,
+       "gf": 48,
+       "pts": 42
+      },
+      {
+       "id": "17606",
+       "n": "NYCFC",
+       "p": 34,
+       "gd": 4,
+       "gf": 49,
+       "pts": 42
+      },
+      {
+       "id": "7318",
+       "n": "Toronto",
+       "p": 34,
+       "gd": -15,
+       "gf": 52,
+       "pts": 39
+      },
+      {
+       "id": "18418",
+       "n": "Atlanta",
+       "p": 34,
+       "gd": -17,
+       "gf": 43,
+       "pts": 33
+      },
+      {
+       "id": "193",
+       "n": "D.C. United",
+       "p": 34,
+       "gd": -22,
+       "gf": 39,
+       "pts": 33
+      },
+      {
+       "id": "9720",
+       "n": "CF Montréal",
+       "p": 34,
+       "gd": -32,
+       "gf": 37,
+       "pts": 26
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "MLS",
+    "headline": [
+     "6th v 3rd",
+     "8 points apart"
+    ]
+   }
   },
   "9": {
    "league": "mls",
