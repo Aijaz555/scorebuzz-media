@@ -1,0 +1,28 @@
+name: YouTube video visibility
+# By hand only: sets one video to private / unlisted / public (tools/live/yt_privacy.js). Never deletes anything.
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: YouTube video id
+        required: true
+      privacy:
+        description: private, unlisted or public
+        required: true
+        default: private
+jobs:
+  set:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/live/yt_privacy.js
+        env:
+          VIDEO_ID: ${{ inputs.video_id }}
+          PRIVACY: ${{ inputs.privacy }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
