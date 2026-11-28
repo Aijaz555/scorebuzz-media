@@ -730,7 +730,7 @@ const gsLike = (n, T) => { const t = ' ' + gsNorm([T.full, T.nick, T.abbr, T.cit
 // 29 Nov 2026 (owner: "for all sports use the same feed for tracker and score/commentary, to stay in sync"): the website tracker in
 // the frame tells this page the score it is showing (match-live.js posts it twice a second). While those messages are fresh the board
 // shows exactly that score, so the number, the goal line in the commentary and the tracker change together in every sport. If the
-// tracker's score stays different from the feeds' for 45 s it is taken to have missed something and the feeds win again.
+// tracker's score stays different from the feeds' for 30 s it is taken to have missed something and the feeds win again.
 let TRKS = null, trkDiff = 0;
 addEventListener('message', (e) => { try { if (!/(^|\.)scorebuzz\.net$/.test(new URL(e.origin).hostname)) return; } catch { return; }
   const d = e.data; if (d && d.sb === 'hdr' && Number.isFinite(d.h) && Number.isFinite(d.a)) { TRKS = { h: d.h, a: d.a, hn: d.hn || '', an: d.an || '', at: Date.now(), ev: String(event) }; window.TRKS = TRKS; } });
@@ -738,9 +738,12 @@ function trkScore(H, A, liveNow) {
   const T = TRKS; if (!T || !liveNow || REPLAY || T.ev !== String(event) || Date.now() - T.at > 5000) { trkDiff = 0; return null; }
   const swap = gsLike(T.hn, A) + gsLike(T.an, H) > gsLike(T.hn, H) + gsLike(T.an, A), h = swap ? T.a : T.h, a = swap ? T.h : T.a;
   if (h === H.score && a === A.score) { trkDiff = 0; return null; }
-  if (h + a > H.score + A.score + 2 && !/basketball/.test(String(SPORT[league] || ''))) return null;      // nonsense from a page still loading
+  // 28 Nov 2026 21:43 UTC (owner: "huge difference" between the tracker and the top score on Golden Knights v Canadiens, minutes after
+  // this went on air): a match page that has just loaded can show an old score for a while. The tracker's count is only for timing one
+  // goal or basket, so it is used only when it is within one goal (six points in basketball) of the feeds; anything further is ignored.
+  { const far = Math.abs(h - H.score) + Math.abs(a - A.score); if (far > (/basketball/.test(String(SPORT[league] || '')) ? 6 : 1)) { trkDiff = 0; return null; } }
   if (!trkDiff || trkScore.k !== h + ':' + a) { trkDiff = Date.now(); trkScore.k = h + ':' + a; }      // a tracker that is still counting (basketball) is not stuck
-  return Date.now() - trkDiff > 45000 ? null : [h, a];
+  return Date.now() - trkDiff > 30000 ? null : [h, a];
 }
 // the score to show: whichever source changed last (both are first seen together, then Goalserve wins ties except in the NBA,
 // where the higher total does); [home, away] in ESPN's orientation, or null to keep ESPN's

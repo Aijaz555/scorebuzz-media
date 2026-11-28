@@ -814,3 +814,6 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   `endGraceUnseenMinutes: 2`. This replaces the owner's 13 Nov "keep it on 10-15 min". NHL priority rules are unchanged (fill, then a
   finished game, then the lowest NBA stream give way; NHL is never dropped). Tonight: 12 more NHL games (23:00 to 03:00 UTC), at most
   10 at once (02:00-02:35 UTC), so every NBA stream may have to give way around then.
+  28 Nov 21:50 UTC: owner saw a big gap between tracker and top score on Golden Knights v Canadiens right after the above went live
+  (not reproduced: both read 1-2 when checked at 21:46). trkScore now ignores the tracker's count unless it is within one goal (six
+  points in basketball) of the feeds, and gives up after 30 s instead of 45. reload 59.
