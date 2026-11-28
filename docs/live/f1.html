@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>ScoreBuzz F1 live timing board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<!--
+  Formula 1 stream page (demo, 29 Nov 2026; not on air until the owner approves): a live timing board for a Grand Prix weekend,
+  1920x1080, from the site's own feed https://scorebuzz.net/api/live/formula-one.json (Goalserve; new data about every 20-25 s).
+    left    timing tower: the session on now (or the last one finished), all drivers, gap / best lap, laps, stops, places gained
+    middle  panels in turn: championship "as it stands" (points for the places held right now), places gained and lost from the
+            grid, constructors, the weekend so far
+    right   race feed: lines written here from what changed between two readings (a pass, a stop, a new leader)
+  The feed sometimes says for ~20 s that a running session is over (28 Nov qualifying): a session only counts as finished after
+  three readings in a row say so. ?test=race plays an invented race from the real grid, marked TEST DATA, to try the race view.
+-->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#070b18;--pn:#0f1a3d;--pn2:#14235282;--ln:#ffffff1a;--ink:#f4f7ff;--mu:#9fb0d9;--lime:#c6f432;--red:#e5262e;--bc:'Barlow Condensed','Arial Narrow',sans-serif}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+#app{display:grid;grid-template-columns:600px 1fr 470px;grid-template-rows:118px 1fr 66px;gap:14px;padding:14px;height:100%}
+.hd{grid-column:1/4;display:flex;align-items:center;gap:22px;background:linear-gradient(90deg,#7a0d12,#1a0a1f 55%,#0b1433);border-radius:14px;padding:0 26px}
+.hd .gp{font:800 62px/1 var(--bc);letter-spacing:1px;text-transform:uppercase}.hd .tr{font:600 22px Inter;color:var(--mu);margin-top:4px}
+.hd .ses{margin-left:auto;text-align:right}.hd .ses b{display:inline-block;font:800 40px/1 var(--bc);letter-spacing:2px;background:var(--red);border-radius:8px;padding:6px 16px}
+.hd .ses b.off{background:#24366e}.hd .ses span{display:block;font:700 24px var(--bc);letter-spacing:2px;color:var(--lime);margin-top:6px}
+.pn{background:var(--pn);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-height:0}
+.pt{height:46px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font:800 26px var(--bc);letter-spacing:2px;text-transform:uppercase;background:#0a1230;border-bottom:3px solid var(--red)}
+.pt span{font:700 18px var(--bc);color:var(--mu);letter-spacing:1px}
+.tw{flex:1;display:flex;flex-direction:column;min-height:0}
+.r{flex:1;min-height:0;display:grid;grid-template-columns:46px 8px 1fr 122px 44px 44px 54px;align-items:center;gap:8px;padding:0 12px 0 6px;border-top:1px solid var(--ln);font:700 25px var(--bc)}
+.r.h{flex:none;height:26px;font:700 14px var(--bc);letter-spacing:2px;color:var(--mu);border:0}.r.h span{text-align:right}.r.h span:nth-child(3){text-align:left}
+.r .p{text-align:center;font-weight:800;font-size:27px}.r .tc{height:70%;border-radius:3px}.r .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.r .n i{font:600 15px Inter;font-style:normal;color:var(--mu);margin-left:8px}
+.r .g{text-align:right;font-variant-numeric:tabular-nums}.r .s{text-align:right;color:var(--mu);font-size:21px}.r .m{text-align:right;font-size:19px;font-weight:800}
+.r .m.up{color:var(--lime)}.r .m.dn{color:#ff6b6b}.r.p1{background:#1b3184}.r.p1 .p{color:var(--lime)}.r.fl{animation:fl 2.4s}@keyframes fl{0%{background:#c6f43255}100%{background:transparent}}
+.r.out{opacity:.45}
+.mid{display:grid;grid-template-rows:1fr 250px;gap:14px;min-height:0}
+.big{padding:10px 18px 14px;flex:1;display:flex;flex-direction:column;min-height:0}
+.cs{flex:1;min-height:0;display:grid;grid-template-columns:44px 8px 1fr 96px 96px 76px;align-items:center;gap:10px;border-top:1px solid var(--ln);font:700 32px var(--bc)}
+.cs.h{flex:none;height:30px;font:700 15px var(--bc);letter-spacing:2px;color:var(--mu);border:0}.cs span:nth-child(n+4){text-align:right;font-variant-numeric:tabular-nums}
+.cs .tc{height:60%;border-radius:3px}.cs .now{color:var(--lime);font-weight:800;font-size:36px}.cs .ad{color:var(--mu);font-size:26px}.cs .mv{font-size:20px;font-weight:800}.cs .mv.up{color:var(--lime)}.cs .mv.dn{color:#ff6b6b}
+.note{flex:none;font:600 17px Inter;color:var(--mu);padding-top:8px}
+.wk{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:12px 14px;flex:1}
+.wk div{background:#0a1230;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.wk b{font:700 16px var(--bc);letter-spacing:2px;color:var(--mu);text-transform:uppercase}.wk span{font:800 30px/1.1 var(--bc);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.wk i{font:600 17px Inter;font-style:normal;color:var(--lime)}
+.wk .nx span{color:var(--lime)}
+.fd{flex:1;display:flex;flex-direction:column;gap:8px;padding:10px 12px;min-height:0;overflow:hidden}
+.fi{background:#0a1230;border-left:7px solid var(--tc,#24366e);border-radius:8px;padding:9px 12px}.fi b{display:block;font:700 16px var(--bc);letter-spacing:2px;color:var(--lime)}.fi span{font:600 20px/1.25 Inter}
+.fi.new{background:#16296a}
+.ft{grid-column:1/4;display:flex;align-items:center;gap:18px;background:#f4f6fb;color:#0a1430;border-radius:12px;padding:0 20px;font:700 22px var(--bc);letter-spacing:1px}
+.ft .lb{background:#0a1430;color:#fff;border-radius:6px;padding:4px 12px;font-size:19px;letter-spacing:1.5px}.ft .sb{margin-left:auto;font:800 26px var(--bc)}.ft .sub{background:var(--red);color:#fff;border-radius:8px;padding:6px 18px;font:800 24px var(--bc);letter-spacing:2px}
+.test{position:fixed;left:50%;top:6px;transform:translateX(-50%);background:#ffd166;color:#111;font:800 20px var(--bc);letter-spacing:3px;padding:2px 16px;border-radius:0 0 8px 8px;z-index:9}
+</style></head><body><div id="app"></div>
+<script>
+const q = new URLSearchParams(location.search), TEST = q.get('test') === 'race', FEED = 'https://scorebuzz.net/api/live/formula-one.json';
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const nth = (v) => { const e = ['th', 'st', 'nd', 'rd'], m = v % 100; return v + (e[(m - 20) % 10] || e[m] || e[0]); };
+const last = (n) => String(n || '').trim().split(/\s+/).slice(-1)[0];
+// team colours (the teams' racing colours; no logos)
+const TC = { Mercedes: '#27F4D2', Ferrari: '#E8002D', 'Red Bull': '#3671C6', McLaren: '#FF8000', 'Racing Bulls': '#6692FF', RacingBulls: '#6692FF', Alpine: '#FF87BC', Haas: '#B6BABD', Audi: '#F50537', Williams: '#64C4FF', 'Aston Martin': '#229971', Cadillac: '#C9A227' };
+const tc = (t) => TC[t] || '#7f8cb3';
+const PTS = [25, 18, 15, 12, 10, 8, 6, 4, 2, 1];
+const secs = (t) => { const m = /^(?:(\d+):)?(\d+)\.(\d+)$/.exec(String(t || '')); return m ? (+m[1] || 0) * 60 + +m[2] + +('0.' + m[3]) : null; };
+
+let D = null, prev = null, feed = [], overRuns = 0, shownKey = '', flash = {};
+const add = (tag, text, team) => { feed.unshift({ tag, text, team, t: Date.now() }); feed = feed.slice(0, 7); };
+
+// which session is on screen: the one running, else the last finished, else the first to come
+function pick(g) {
+  const S = g.sess || [], on = S.find((s) => s.s === 'in');
+  if (on) { overRuns = 0; shownKey = on.k; return on; }
+  // a running session that the feed says is over: believe it only after three readings in a row
+  const cur = S.find((s) => s.k === shownKey);
+  if (cur && cur.s === 'post' && prev && (prev.gp.sess || []).find((s) => s.k === shownKey)?.s === 'in' && ++overRuns < 3) return { ...cur, s: 'in', held: 1 };
+  const done = S.filter((s) => s.s === 'post' && (s.res || []).length && !/^q[123]$/.test(s.k)), lastDone = done[done.length - 1];
+  const s = lastDone || S[0]; shownKey = s ? s.k : ''; return s;
+}
+// lines for the race feed, written from what changed between two readings
+function diff(a, b, s) {
+  if (!a || !b || a.k !== b.k || s.s !== 'in') return;
+  const A = {}, race = s.k === 'race' || s.k === 'sprint'; for (const r of a.res || []) A[r.id] = r;
+  const lap = Math.max(...(b.res || []).map((r) => +r.laps || 0), 0), tag = race ? `LAP ${lap}` : s.name.toUpperCase();
+  for (const r of b.res || []) { const o = A[r.id]; if (!o) continue;
+    if (race && (+r.pit || 0) > (+o.pit || 0)) add(tag, `${last(r.name)} pits (stop ${r.pit}) and rejoins ${nth(r.pos)}.`, r.team);
+    else if (r.pos < o.pos) { flash[r.id] = Date.now();
+      if (r.pos === 1) add(tag, race ? `${last(r.name)} takes the lead.` : `${last(r.name)} goes fastest${r.time ? `: ${r.time}` : ''}.`, r.team);
+      else if (race && o.pos - r.pos <= 2) { const by = (b.res || []).find((x) => x.pos === r.pos + 1); add(tag, `${last(r.name)} is up to ${nth(r.pos)}${by ? `, past ${last(by.name)}` : ''}.`, r.team); }
+      else if (!race && r.pos <= 5) add(tag, `${last(r.name)} moves up to ${nth(r.pos)}${r.time ? ` (${r.time})` : ''}.`, r.team); }
+  }
+}
+
+function render() {
+  if (!D || !D.gp) return;
+  const g = D.gp, s = pick(g) || {}, res = (s.res || []).slice().sort((x, y) => x.pos - y.pos), race = s.k === 'race' || s.k === 'sprint', live = s.s === 'in';
+  const grid = {}; for (const r of ((g.sess || []).find((x) => x.k === 'qf')?.res || [])) grid[r.id] = r.pos;
+  const lap = Math.max(...res.map((r) => +r.laps || 0), 0), total = (g.sess || []).find((x) => x.k === 'race')?.laps || 0;
+  const best = res.length ? secs(res[0].time) : null, raceS = (g.sess || []).find((x) => x.k === 'race'), toRace = raceS ? raceS.ts * 1000 - Date.now() : 0;
+  const cd = toRace > 0 ? `RACE IN ${Math.floor(toRace / 3600e3)}H ${String(Math.floor(toRace / 60e3) % 60).padStart(2, '0')}M` : '';
+  const sesLabel = live ? (race ? `LAP ${lap}${total ? ` / ${total}` : ''}` : 'LIVE') : s.s === 'post' ? 'FINAL' : 'UP NEXT';
+  // ---- tower ----
+  const gapOf = (r, i) => { if (race && live) return i === 0 ? (r.time || 'LEADER') : (r.time || ''); const v = secs(r.time); return i === 0 || best == null || v == null ? (r.time || '–') : `+${(v - best).toFixed(3)}`; };
+  const tower = `<div class="r h"><span>POS</span><span></span><span>DRIVER</span><span>${race ? 'GAP' : 'BEST / GAP'}</span><span>LAPS</span><span>${race ? 'PIT' : ''}</span><span>${race ? '+/−' : ''}</span></div>` + res.map((r, i) => { const mv = race && grid[r.id] ? grid[r.id] - r.pos : 0;
+    return `<div class="r ${i === 0 ? 'p1' : ''} ${flash[r.id] && Date.now() - flash[r.id] < 2400 ? 'fl' : ''}"><span class="p">${r.pos}</span><span class="tc" style="background:${tc(r.team)}"></span><span class="n">${esc(last(r.name))}<i>${esc(r.team)}</i></span>
+      <span class="g">${esc(gapOf(r, i))}</span><span class="s">${r.laps ?? ''}</span><span class="s">${race ? (r.pit ?? '') : ''}</span><span class="m ${mv > 0 ? 'up' : mv < 0 ? 'dn' : ''}">${mv > 0 ? '▲' + mv : mv < 0 ? '▼' + -mv : ''}</span></div>`; }).join('');
+  // ---- middle panel, in turn ----
+  const turn = Math.floor(Date.now() / 15000) % (race ? 3 : 2);
+  const champ = (rows, key, title, n) => { const pos = {}; if (race) for (const r of res) { const k = key === 'team' ? r.team.replace(/\s/g, '') : r.id; pos[k] = (pos[k] || 0) + (PTS[r.pos - 1] || 0); }
+    const now = rows.map((d) => { const k = key === 'team' ? String(d.name).replace(/\s/g, '') : d.id; return { ...d, add: pos[k] || 0, tot: +d.pts + (pos[k] || 0) }; }).sort((x, y) => y.tot - x.tot).map((d, i) => ({ ...d, np: i + 1 }));
+    return [`${title} · ${race && live ? 'as it stands' : race ? 'after the race' : 'before the race'}`, `<div class="cs h"><span>#</span><span></span><span>${key === 'team' ? 'TEAM' : 'DRIVER'}</span><span>${race ? 'TODAY' : ''}</span><span>POINTS</span><span></span></div>` + now.slice(0, n).map((d) =>
+      `<div class="cs"><span>${d.np}</span><span class="tc" style="background:${tc(key === 'team' ? d.name : d.team)}"></span><span>${esc(key === 'team' ? d.name : d.name)}</span><span class="ad">${race && d.add ? '+' + d.add : ''}</span><span class="now">${d.tot}</span><span class="mv ${d.np < d.pos ? 'up' : d.np > d.pos ? 'dn' : ''}">${d.np < d.pos ? '▲' + (d.pos - d.np) : d.np > d.pos ? '▼' + (d.np - d.pos) : ''}</span></div>`).join('') +
+      `<div class="note">${race ? 'Points before today plus the points for the places held right now (25-18-15-12-10-8-6-4-2-1).' : 'Standings going into the race.'}</div>`]; };
+  let mid;
+  if (turn === 0) mid = champ(D.drivers || [], 'driver', 'Drivers’ championship', 9);
+  else if (turn === 1) mid = champ(D.teams || [], 'team', 'Constructors’ championship', 9);
+  else { const mv = res.filter((r) => grid[r.id]).map((r) => ({ ...r, d: grid[r.id] - r.pos })).sort((x, y) => y.d - x.d), up = mv.filter((x) => x.d > 0).slice(0, 5), dn = mv.filter((x) => x.d < 0).slice(-4).reverse();
+    mid = ['Places gained and lost from the grid', `<div class="cs h"><span></span><span></span><span>DRIVER</span><span>GRID</span><span>NOW</span><span></span></div>` + [...up, ...dn].map((r) =>
+      `<div class="cs"><span></span><span class="tc" style="background:${tc(r.team)}"></span><span>${esc(r.name)}</span><span class="ad">${nth(grid[r.id])}</span><span class="now">${nth(r.pos)}</span><span class="mv ${r.d > 0 ? 'up' : 'dn'}">${r.d > 0 ? '▲' + r.d : '▼' + -r.d}</span></div>`).join('') + '<div class="note">Grid = Saturday’s qualifying order.</div>']; }
+  // ---- the weekend so far ----
+  const wk = (g.sess || []).filter((x) => !/^q[123]$/.test(x.k)).slice(-5).map((x) => { const w = (x.res || []).find((r) => r.pos === 1);
+    return x.s === 'post' && w ? `<div><b>${esc(x.name)}</b><span>${esc(last(w.name))}</span><i>${esc(w.time || '')}</i></div>` : x.s === 'in' ? `<div class="nx"><b>${esc(x.name)}</b><span>ON NOW</span><i>${w ? esc(last(w.name)) + ' leads' : ''}</i></div>`
+      : `<div class="nx"><b>${esc(x.name)}</b><span>${new Date(x.ts * 1000).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London' })} UK</span><i>${new Date(x.ts * 1000).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Europe/London' })}</i></div>`; }).join('');
+  // ---- feed (before the session: what to know) ----
+  const pole = (g.sess || []).find((x) => x.k === 'qf')?.res?.find((r) => r.pos === 1), d0 = (D.drivers || [])[0], d1 = (D.drivers || [])[1];
+  const pre = [pole ? ['POLE', `${pole.name} starts first for ${pole.team} (${pole.time}).`, pole.team] : null, d0 && d1 ? ['TITLE', `${last(d0.name)} leads ${last(d1.name)} by ${d0.pts - d1.pts} points.`, d0.team] : null,
+    total ? ['DISTANCE', `${total} laps of ${esc(g.track)}${raceS?.km ? `, ${raceS.km} km` : ''}.`, ''] : null].filter(Boolean).map(([tag, text, team]) => ({ tag, text, team }));
+  const items = (feed.length ? feed : pre).slice(0, 6).map((f, i) => `<div class="fi ${i === 0 && feed.length ? 'new' : ''}" style="--tc:${tc(f.team)}"><b>${esc(f.tag)}</b><span>${esc(f.text)}</span></div>`).join('');
+  document.getElementById('app').innerHTML = `${TEST ? '<div class="test">TEST DATA · NOT A REAL RACE</div>' : ''}
+    <div class="hd"><div><div class="gp">${esc(g.name)}</div><div class="tr">${esc(g.track)} · ${esc(g.city)}</div></div>
+      <div class="ses"><b class="${live ? '' : 'off'}">${esc((s.name || '').toUpperCase())} · ${sesLabel}</b><span>${live ? 'LIVE TIMING' : cd}</span></div></div>
+    <div class="pn"><div class="pt">Timing tower<span>${esc(s.name || '')}</span></div><div class="tw">${tower}</div></div>
+    <div class="mid"><div class="pn"><div class="pt">${mid[0]}</div><div class="big">${mid[1]}</div></div>
+      <div class="pn"><div class="pt">The weekend so far</div><div class="wk">${wk}</div></div></div>
+    <div class="pn"><div class="pt">${feed.length ? 'Race feed' : 'Before the start'}<span>${live ? 'newest first' : ''}</span></div><div class="fd">${items}</div></div>
+    <div class="ft"><span class="lb">LIVE TIMING BOARD</span><span>Positions and times from live race data · this is not race footage</span><span class="sb">ScoreBuzz · scorebuzz.net/f1</span><span class="sub">SUBSCRIBE</span></div>`;
+}
+
+// ?test=race: an invented race from the real grid, to try the race view before a real one (marked TEST DATA on screen)
+let T = null;
+function testStep(d) {
+  const g = d.gp, qf = (g.sess.find((x) => x.k === 'qf')?.res || []).slice().sort((a, b) => a.pos - b.pos);
+  if (!T) T = { lap: 11, order: qf.map((r) => ({ ...r, pit: 0 })), n: 0 };
+  T.n++; if (T.n % 2 === 0) T.lap++;
+  const i = 1 + Math.floor(Math.random() * 12); if (T.n > 1 && Math.random() < 0.75) [T.order[i - 1], T.order[i]] = [T.order[i], T.order[i - 1]];
+  if (T.n > 1 && Math.random() < 0.35) { const j = 3 + Math.floor(Math.random() * 12), r = T.order.splice(j, 1)[0]; r.pit++; T.order.splice(Math.min(j + 5, T.order.length), 0, r); }
+  let gap = 0; const res = T.order.map((r, k) => { if (k) gap += 0.6 + Math.random() * 3.2; return { ...r, pos: k + 1, laps: T.lap, time: k ? `+${gap.toFixed(3)}` : 'LEADER' }; });
+  g.sess = g.sess.map((x) => (x.k === 'race' ? { ...x, s: 'in', res } : x)); d.live = true; return d;
+}
+async function tick() {
+  try { let d = await (await fetch(`${FEED}?t=${Date.now()}`, { cache: 'no-store' })).json(); if (TEST) d = testStep(d);
+    const a = D && (D.gp.sess || []).find((x) => x.k === shownKey), b = (d.gp.sess || []).find((x) => x.k === shownKey);
+    prev = D; D = d; const s = pick(d.gp); diff(a, b, s || {}); } catch (e) { /* keep the last picture */ }
+  render();
+}
+tick(); setInterval(tick, TEST ? 3000 : 8000); setInterval(render, 1000);
+</script></body></html>
