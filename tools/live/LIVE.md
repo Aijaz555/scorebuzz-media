@@ -783,3 +783,4 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   slot has `th`; still needs `"thumbs": true`. Replays: `yt_vod.js` (in the tags Action) gives finished streams a report + chapters
   (`vod_notes.js`, times from ESPN's wallclock minus YouTube's actualStartTime). `yt_polls.js` and `yt_tags.js` read the teams from
   the new titles. Test a game: `node tools/live/angle.js <league> <event>`; on screen: `center.html?...&sim=1&angle=<base64 JSON of .stream>`.
+- 2026-11-28: `"thumbs": true`: a story thumbnail set through the Action on the live Man Utd v Brentford stream was accepted by YouTube. YouTube quota per stream is now about 170 units (tags 50, thumbnail 50, replay notes 50, poll 20) of 10,000 a day: fine up to ~55 streams a day; past that the replay notes are the first to skip.
