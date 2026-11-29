@@ -27,186 +27,49 @@
  "pin": null,
  "slots": {
   "1": {
-   "league": "laliga",
-   "event": "401882794",
-   "note": "Deportivo vs Barcelona, 2026-11-29T15:15:00Z",
+   "league": "nhl",
+   "event": "401892823",
+   "note": "Chicago Blackhawks vs Minnesota Wild, 2026-11-29T19:00:00Z",
    "angle": {
-    "tag": "LaLiga",
-    "strap": "12th v 1st in the LaLiga",
+    "tag": "Winning run",
+    "strap": "Blackhawks have won four in a row",
     "mod": {
-     "type": "table",
-     "title": "LaLiga · as it stands",
-     "h": "90",
-     "a": "83",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "83",
-       "n": "Barcelona",
-       "p": 13,
-       "gd": 36,
-       "gf": 51,
-       "pts": 36
+       "k": "Record",
+       "h": "10-14-2",
+       "a": "18-4-6"
       },
       {
-       "id": "1068",
-       "n": "Atlético",
-       "p": 14,
-       "gd": 17,
-       "gf": 29,
-       "pts": 34
+       "k": "West seed",
+       "h": "15th",
+       "a": "1st"
       },
       {
-       "id": "86",
-       "n": "Real Madrid",
-       "p": 14,
-       "gd": 21,
-       "gf": 34,
-       "pts": 33
+       "k": "Streak",
+       "h": "W4",
+       "a": "L2"
       },
       {
-       "id": "244",
-       "n": "Betis",
-       "p": 14,
-       "gd": 4,
-       "gf": 21,
-       "pts": 27
+       "k": "Last 10",
+       "h": "6-3-1",
+       "a": "6-1-3"
       },
       {
-       "id": "89",
-       "n": "Real Sociedad",
-       "p": 13,
-       "gd": 0,
-       "gf": 23,
-       "pts": 22
-      },
-      {
-       "id": "87",
-       "n": "Racing",
-       "p": 14,
-       "gd": -10,
-       "gf": 23,
-       "pts": 20
-      },
-      {
-       "id": "93",
-       "n": "Athletic",
-       "p": 13,
-       "gd": 4,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "96",
-       "n": "Alavés",
-       "p": 14,
-       "gd": 1,
-       "gf": 20,
-       "pts": 19
-      },
-      {
-       "id": "243",
-       "n": "Sevilla",
-       "p": 13,
-       "gd": -2,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "102",
-       "n": "Villarreal",
-       "p": 13,
-       "gd": 1,
-       "gf": 19,
-       "pts": 15
-      },
-      {
-       "id": "88",
-       "n": "Espanyol",
-       "p": 13,
-       "gd": 0,
-       "gf": 14,
-       "pts": 15
-      },
-      {
-       "id": "90",
-       "n": "Deportivo",
-       "p": 13,
-       "gd": -1,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "101",
-       "n": "Rayo",
-       "p": 13,
-       "gd": -6,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "97",
-       "n": "Osasuna",
-       "p": 13,
-       "gd": -10,
-       "gf": 13,
-       "pts": 15
-      },
-      {
-       "id": "85",
-       "n": "Celta Vigo",
-       "p": 13,
-       "gd": -1,
-       "gf": 11,
-       "pts": 13
-      },
-      {
-       "id": "1538",
-       "n": "Levante",
-       "p": 14,
-       "gd": -7,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "94",
-       "n": "Valencia",
-       "p": 13,
-       "gd": -11,
-       "gf": 9,
-       "pts": 12
-      },
-      {
-       "id": "2922",
-       "n": "Getafe",
-       "p": 13,
-       "gd": -13,
-       "gf": 8,
-       "pts": 12
-      },
-      {
-       "id": "3751",
-       "n": "Elche",
-       "p": 14,
-       "gd": -7,
-       "gf": 17,
-       "pts": 11
-      },
-      {
-       "id": "99",
-       "n": "Málaga",
-       "p": 14,
-       "gd": -16,
-       "gf": 12,
-       "pts": 5
+       "k": "Last 5",
+       "h": "LWWWW",
+       "a": "WLWLL"
       }
      ]
     }
    },
    "th": {
-    "tag": "LaLiga",
+    "tag": "Winning run",
     "headline": [
-     "12th v 1st",
-     "21 points apart"
+     "Four wins in a row",
+     "can the Wild stop it?"
     ]
    }
   },
@@ -641,6 +504,374 @@
     "headline": [
      "Four defeats in a row",
      "can the Dolphins end it?"
+    ]
+   }
+  },
+  "9": {
+   "league": "laliga",
+   "event": "401882795",
+   "note": "Celta Vigo vs Villarreal, 2026-11-29T17:30:00Z",
+   "angle": {
+    "tag": "LaLiga",
+    "strap": "15th v 11th in the LaLiga",
+    "mod": {
+     "type": "table",
+     "title": "LaLiga · as it stands",
+     "h": "85",
+     "a": "102",
+     "rows": [
+      {
+       "id": "83",
+       "n": "Barcelona",
+       "p": 14,
+       "gd": 40,
+       "gf": 56,
+       "pts": 39
+      },
+      {
+       "id": "1068",
+       "n": "Atlético",
+       "p": 14,
+       "gd": 17,
+       "gf": 29,
+       "pts": 34
+      },
+      {
+       "id": "86",
+       "n": "Real Madrid",
+       "p": 14,
+       "gd": 21,
+       "gf": 34,
+       "pts": 33
+      },
+      {
+       "id": "244",
+       "n": "Betis",
+       "p": 14,
+       "gd": 4,
+       "gf": 21,
+       "pts": 27
+      },
+      {
+       "id": "89",
+       "n": "Real Sociedad",
+       "p": 13,
+       "gd": 0,
+       "gf": 23,
+       "pts": 22
+      },
+      {
+       "id": "87",
+       "n": "Racing",
+       "p": 14,
+       "gd": -10,
+       "gf": 23,
+       "pts": 20
+      },
+      {
+       "id": "93",
+       "n": "Athletic",
+       "p": 13,
+       "gd": 4,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "96",
+       "n": "Alavés",
+       "p": 14,
+       "gd": 1,
+       "gf": 20,
+       "pts": 19
+      },
+      {
+       "id": "243",
+       "n": "Sevilla",
+       "p": 13,
+       "gd": -2,
+       "gf": 18,
+       "pts": 19
+      },
+      {
+       "id": "97",
+       "n": "Osasuna",
+       "p": 14,
+       "gd": -10,
+       "gf": 14,
+       "pts": 16
+      },
+      {
+       "id": "102",
+       "n": "Villarreal",
+       "p": 13,
+       "gd": 1,
+       "gf": 19,
+       "pts": 15
+      },
+      {
+       "id": "88",
+       "n": "Espanyol",
+       "p": 13,
+       "gd": 0,
+       "gf": 14,
+       "pts": 15
+      },
+      {
+       "id": "90",
+       "n": "Deportivo",
+       "p": 14,
+       "gd": -5,
+       "gf": 17,
+       "pts": 15
+      },
+      {
+       "id": "101",
+       "n": "Rayo",
+       "p": 13,
+       "gd": -6,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "85",
+       "n": "Celta Vigo",
+       "p": 13,
+       "gd": -1,
+       "gf": 11,
+       "pts": 13
+      },
+      {
+       "id": "94",
+       "n": "Valencia",
+       "p": 14,
+       "gd": -11,
+       "gf": 10,
+       "pts": 13
+      },
+      {
+       "id": "1538",
+       "n": "Levante",
+       "p": 14,
+       "gd": -7,
+       "gf": 18,
+       "pts": 12
+      },
+      {
+       "id": "2922",
+       "n": "Getafe",
+       "p": 13,
+       "gd": -13,
+       "gf": 8,
+       "pts": 12
+      },
+      {
+       "id": "3751",
+       "n": "Elche",
+       "p": 14,
+       "gd": -7,
+       "gf": 17,
+       "pts": 11
+      },
+      {
+       "id": "99",
+       "n": "Málaga",
+       "p": 14,
+       "gd": -16,
+       "gf": 12,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "LaLiga",
+    "headline": [
+     "15th v 11th",
+     "2 points apart"
+    ]
+   }
+  },
+  "10": {
+   "league": "seriea",
+   "event": "401874769",
+   "note": "AS Roma vs Monza, 2026-11-29T17:00:00Z",
+   "angle": {
+    "tag": "Serie A",
+    "strap": "3rd v 14th in the Serie A",
+    "mod": {
+     "type": "table",
+     "title": "Serie A · as it stands",
+     "h": "104",
+     "a": "4007",
+     "rows": [
+      {
+       "id": "112",
+       "n": "Lazio",
+       "p": 13,
+       "gd": 20,
+       "gf": 30,
+       "pts": 35
+      },
+      {
+       "id": "110",
+       "n": "Inter Milan",
+       "p": 13,
+       "gd": 19,
+       "gf": 36,
+       "pts": 32
+      },
+      {
+       "id": "104",
+       "n": "AS Roma",
+       "p": 12,
+       "gd": 25,
+       "gf": 36,
+       "pts": 30
+      },
+      {
+       "id": "103",
+       "n": "Milan",
+       "p": 12,
+       "gd": 14,
+       "gf": 28,
+       "pts": 27
+      },
+      {
+       "id": "2572",
+       "n": "Como",
+       "p": 12,
+       "gd": 10,
+       "gf": 20,
+       "pts": 26
+      },
+      {
+       "id": "4057",
+       "n": "Frosinone",
+       "p": 13,
+       "gd": 8,
+       "gf": 28,
+       "pts": 23
+      },
+      {
+       "id": "111",
+       "n": "Juventus",
+       "p": 12,
+       "gd": 7,
+       "gf": 19,
+       "pts": 21
+      },
+      {
+       "id": "114",
+       "n": "Napoli",
+       "p": 13,
+       "gd": 5,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "107",
+       "n": "Bologna",
+       "p": 13,
+       "gd": 2,
+       "gf": 17,
+       "pts": 19
+      },
+      {
+       "id": "2925",
+       "n": "Cagliari",
+       "p": 12,
+       "gd": -7,
+       "gf": 10,
+       "pts": 16
+      },
+      {
+       "id": "3263",
+       "n": "Genoa",
+       "p": 13,
+       "gd": -7,
+       "gf": 13,
+       "pts": 16
+      },
+      {
+       "id": "105",
+       "n": "Atalanta",
+       "p": 12,
+       "gd": -3,
+       "gf": 21,
+       "pts": 15
+      },
+      {
+       "id": "239",
+       "n": "Torino",
+       "p": 13,
+       "gd": -4,
+       "gf": 16,
+       "pts": 14
+      },
+      {
+       "id": "4007",
+       "n": "Monza",
+       "p": 12,
+       "gd": -5,
+       "gf": 20,
+       "pts": 10
+      },
+      {
+       "id": "113",
+       "n": "Lecce",
+       "p": 12,
+       "gd": -13,
+       "gf": 12,
+       "pts": 10
+      },
+      {
+       "id": "109",
+       "n": "Fiorentina",
+       "p": 13,
+       "gd": -12,
+       "gf": 17,
+       "pts": 9
+      },
+      {
+       "id": "118",
+       "n": "Udinese",
+       "p": 13,
+       "gd": -12,
+       "gf": 14,
+       "pts": 9
+      },
+      {
+       "id": "3997",
+       "n": "Sassuolo",
+       "p": 13,
+       "gd": -15,
+       "gf": 16,
+       "pts": 9
+      },
+      {
+       "id": "115",
+       "n": "Parma",
+       "p": 13,
+       "gd": -15,
+       "gf": 10,
+       "pts": 8
+      },
+      {
+       "id": "17530",
+       "n": "Venezia",
+       "p": 13,
+       "gd": -17,
+       "gf": 8,
+       "pts": 7
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Serie A",
+    "headline": [
+     "3rd v 14th",
+     "20 points apart"
     ]
    }
   }
