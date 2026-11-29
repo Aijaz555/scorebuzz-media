@@ -489,53 +489,6 @@
      "NYR lead series 1-0"
     ]
    }
-  },
-  "12": {
-   "league": "nhl",
-   "event": "401892812",
-   "note": "Detroit Red Wings vs Nashville Predators, 2026-11-29T00:00:00Z",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Red Wings 10-12-3, Predators 13-6-6",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-12-3",
-       "a": "13-6-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "12th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7-0",
-       "a": "7-2-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLWW",
-       "a": "LLWWL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "10-12-3 v 13-6-6"
-    ]
-   }
   }
  },
  "fit": {
