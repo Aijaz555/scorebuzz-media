@@ -253,97 +253,290 @@
    }
   },
   "6": {
-   "league": "nhl",
-   "event": "401892816",
-   "note": "Carolina Hurricanes vs Ottawa Senators, 2026-11-29T00:00:00Z",
+   "league": "mls",
+   "event": "401933726",
+   "note": "LAFC vs St. Louis CITY SC, 2026-11-29T01:30:00Z",
    "angle": {
-    "tag": "Top of the East",
-    "strap": "1st v 2nd in the East",
+    "tag": "MLS",
+    "strap": "6th v 3rd in the MLS",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "MLS · as it stands",
+     "h": "18966",
+     "a": "21812",
      "rows": [
       {
-       "k": "Record",
-       "h": "19-3-3",
-       "a": "17-7-3"
+       "id": "9727",
+       "n": "Vancouver",
+       "p": 34,
+       "gd": 40,
+       "gf": 74,
+       "pts": 64
       },
       {
-       "k": "East seed",
-       "h": "1st",
-       "a": "2nd"
+       "id": "185",
+       "n": "Dallas",
+       "p": 34,
+       "gd": 11,
+       "gf": 62,
+       "pts": 58
       },
       {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W1"
+       "id": "21812",
+       "n": "St. Louis",
+       "p": 34,
+       "gd": 11,
+       "gf": 59,
+       "pts": 54
       },
       {
-       "k": "Last 10",
-       "h": "8-1-1",
-       "a": "7-1-2"
+       "id": "191",
+       "n": "San Jose",
+       "p": 34,
+       "gd": 6,
+       "gf": 57,
+       "pts": 52
       },
       {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "LWWLW"
+       "id": "6077",
+       "n": "Houston",
+       "p": 34,
+       "gd": 0,
+       "gf": 43,
+       "pts": 51
+      },
+      {
+       "id": "18966",
+       "n": "LAFC",
+       "p": 34,
+       "gd": 12,
+       "gf": 52,
+       "pts": 47
+      },
+      {
+       "id": "9723",
+       "n": "Portland",
+       "p": 34,
+       "gd": 1,
+       "gf": 62,
+       "pts": 46
+      },
+      {
+       "id": "9726",
+       "n": "Seattle",
+       "p": 34,
+       "gd": -2,
+       "gf": 44,
+       "pts": 46
+      },
+      {
+       "id": "4771",
+       "n": "Salt Lake",
+       "p": 34,
+       "gd": 1,
+       "gf": 53,
+       "pts": 45
+      },
+      {
+       "id": "17362",
+       "n": "Minnesota",
+       "p": 34,
+       "gd": -2,
+       "gf": 56,
+       "pts": 44
+      },
+      {
+       "id": "187",
+       "n": "LA Galaxy",
+       "p": 34,
+       "gd": -7,
+       "gf": 50,
+       "pts": 44
+      },
+      {
+       "id": "184",
+       "n": "Colorado",
+       "p": 34,
+       "gd": -3,
+       "gf": 47,
+       "pts": 43
+      },
+      {
+       "id": "22529",
+       "n": "San Diego",
+       "p": 34,
+       "gd": -6,
+       "gf": 57,
+       "pts": 38
+      },
+      {
+       "id": "20906",
+       "n": "Austin",
+       "p": 34,
+       "gd": -23,
+       "gf": 42,
+       "pts": 34
+      },
+      {
+       "id": "186",
+       "n": "Kansas City",
+       "p": 34,
+       "gd": -41,
+       "gf": 40,
+       "pts": 26
       }
      ]
     }
    },
    "th": {
-    "tag": "Top of the East",
+    "tag": "MLS",
     "headline": [
-     "1st v 2nd",
-     "in the East"
+     "6th v 3rd",
+     "7 points apart"
     ]
    }
   },
   "7": {
-   "league": "nhl",
-   "event": "401892813",
-   "note": "New Jersey Devils vs Winnipeg Jets, 2026-11-29T00:00:00Z",
+   "league": "mls",
+   "event": "401933721",
+   "note": "Portland Timbers vs FC Dallas, 2026-11-29T03:30:00Z",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: WPG leads series 1-0",
+    "tag": "MLS",
+    "strap": "7th v 2nd in the MLS",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "MLS · as it stands",
+     "h": "9723",
+     "a": "185",
      "rows": [
       {
-       "k": "Record",
-       "h": "18-8-0",
-       "a": "14-9-4"
+       "id": "9727",
+       "n": "Vancouver",
+       "p": 34,
+       "gd": 40,
+       "gf": 74,
+       "pts": 64
       },
       {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "7th"
+       "id": "185",
+       "n": "Dallas",
+       "p": 34,
+       "gd": 11,
+       "gf": 62,
+       "pts": 58
       },
       {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W3"
+       "id": "21812",
+       "n": "St. Louis",
+       "p": 34,
+       "gd": 11,
+       "gf": 59,
+       "pts": 54
       },
       {
-       "k": "Last 10",
-       "h": "7-3-0",
-       "a": "8-1-1"
+       "id": "191",
+       "n": "San Jose",
+       "p": 34,
+       "gd": 6,
+       "gf": 57,
+       "pts": 52
       },
       {
-       "k": "Last 5",
-       "h": "LLWWW",
-       "a": "WLWWW"
+       "id": "6077",
+       "n": "Houston",
+       "p": 34,
+       "gd": 0,
+       "gf": 43,
+       "pts": 51
+      },
+      {
+       "id": "18966",
+       "n": "LAFC",
+       "p": 34,
+       "gd": 12,
+       "gf": 52,
+       "pts": 47
+      },
+      {
+       "id": "9723",
+       "n": "Portland",
+       "p": 34,
+       "gd": 1,
+       "gf": 62,
+       "pts": 46
+      },
+      {
+       "id": "9726",
+       "n": "Seattle",
+       "p": 34,
+       "gd": -2,
+       "gf": 44,
+       "pts": 46
+      },
+      {
+       "id": "4771",
+       "n": "Salt Lake",
+       "p": 34,
+       "gd": 1,
+       "gf": 53,
+       "pts": 45
+      },
+      {
+       "id": "17362",
+       "n": "Minnesota",
+       "p": 34,
+       "gd": -2,
+       "gf": 56,
+       "pts": 44
+      },
+      {
+       "id": "187",
+       "n": "LA Galaxy",
+       "p": 34,
+       "gd": -7,
+       "gf": 50,
+       "pts": 44
+      },
+      {
+       "id": "184",
+       "n": "Colorado",
+       "p": 34,
+       "gd": -3,
+       "gf": 47,
+       "pts": 43
+      },
+      {
+       "id": "22529",
+       "n": "San Diego",
+       "p": 34,
+       "gd": -6,
+       "gf": 57,
+       "pts": 38
+      },
+      {
+       "id": "20906",
+       "n": "Austin",
+       "p": 34,
+       "gd": -23,
+       "gf": 42,
+       "pts": 34
+      },
+      {
+       "id": "186",
+       "n": "Kansas City",
+       "p": 34,
+       "gd": -41,
+       "gf": 40,
+       "pts": 26
       }
-     ],
-     "note": "Season series: WPG leads series 1-0"
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "MLS",
     "headline": [
-     "Meeting two",
-     "WPG leads series 1-0"
+     "7th v 2nd",
+     "12 points apart"
     ]
    }
   },
@@ -396,97 +589,85 @@
    }
   },
   "9": {
-   "league": "nhl",
-   "event": "401892817",
-   "note": "St. Louis Blues vs Washington Capitals, 2026-11-29T00:00:00Z",
+   "league": "nba",
+   "event": "401910050",
+   "note": "Houston Rockets vs Philadelphia 76ers, 2026-11-29T01:30:00Z",
    "angle": {
-    "tag": "NHL",
-    "strap": "Blues 14-9-3, Capitals 11-12-0",
+    "tag": "NBA",
+    "strap": "Rockets 14-5, 76ers 16-4",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "14-9-3",
-       "a": "11-12-0"
+       "h": "14-5",
+       "a": "16-4"
       },
       {
        "k": "Conf. seed",
-       "h": "8th",
-       "a": "14th"
+       "h": "4th",
+       "a": "1st"
       },
       {
        "k": "Streak",
-       "h": "W1",
-       "a": "L1"
+       "h": "W2",
+       "a": "W2"
       },
       {
        "k": "Last 10",
-       "h": "7-2-1",
-       "a": "3-7-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLW",
-       "a": "LLLWL"
+       "h": "7-3",
+       "a": "8-2"
       }
-     ],
-     "note": "Season series: first meeting"
+     ]
     }
    },
    "th": {
-    "tag": "NHL",
+    "tag": "NBA",
     "headline": [
-     "14-9-3 v 11-12-0"
+     "14-5 v 16-4"
     ]
    }
   },
   "10": {
-   "league": "nhl",
-   "event": "401892814",
-   "note": "New York Rangers vs Calgary Flames, 2026-11-29T00:00:00Z",
+   "league": "nba",
+   "event": "401910048",
+   "note": "Chicago Bulls vs Indiana Pacers, 2026-11-29T01:00:00Z",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: NYR lead series 1-0",
+    "tag": "NBA",
+    "strap": "Bulls 6-12, Pacers 6-13",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "13-11-1",
-       "a": "11-14-2"
+       "h": "6-12",
+       "a": "6-13"
       },
       {
-       "k": "Conf. seed",
-       "h": "9th",
-       "a": "13th"
+       "k": "East seed",
+       "h": "11th",
+       "a": "12th"
       },
       {
        "k": "Streak",
-       "h": "L3",
+       "h": "W2",
        "a": "L1"
       },
       {
        "k": "Last 10",
-       "h": "6-4-0",
-       "a": "4-5-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLLL",
-       "a": "LLLWL"
+       "h": "5-5",
+       "a": "3-7"
       }
-     ],
-     "note": "Season series: NYR lead series 1-0"
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "NBA",
     "headline": [
-     "Meeting two",
-     "NYR lead series 1-0"
+     "6-12 v 6-13",
+     "11th v 12th in the East"
     ]
    }
   }
