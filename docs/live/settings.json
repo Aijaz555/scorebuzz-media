@@ -188,47 +188,6 @@
     ]
    }
   },
-  "5": {
-   "league": "nba",
-   "event": "401910049",
-   "note": "Milwaukee Bucks vs Oklahoma City Thunder, 2026-11-29T01:00:00Z",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Bucks 2-18, Thunder 10-9",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "2-18",
-       "a": "10-9"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "15th",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "1-9",
-       "a": "3-7"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "2-18 v 10-9"
-    ]
-   }
-  },
   "6": {
    "league": "mls",
    "event": "401933726",
@@ -604,48 +563,6 @@
     "tag": "NBA",
     "headline": [
      "14-5 v 16-4"
-    ]
-   }
-  },
-  "10": {
-   "league": "nba",
-   "event": "401910048",
-   "note": "Chicago Bulls vs Indiana Pacers, 2026-11-29T01:00:00Z",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Bulls 6-12, Pacers 6-13",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "6-12",
-       "a": "6-13"
-      },
-      {
-       "k": "East seed",
-       "h": "11th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "3-7"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "6-12 v 6-13",
-     "11th v 12th in the East"
     ]
    }
   }
