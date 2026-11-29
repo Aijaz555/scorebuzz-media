@@ -1,14 +1,4 @@
 {
- "401873047": {
-  "slot": "12",
-  "league": "nfl",
-  "game": "49ers v Raiders",
-  "url": "https://scorebuzz.net/american-football/nfl/49ers-vs-raiders-401873047/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 50)",
-  "at": "2026-11-08T23:42:50+00:00"
- },
  "401873046": {
   "slot": "1",
   "league": "nfl",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 42)",
   "at": "2026-11-29T20:52:11+00:00"
+ },
+ "401873093": {
+  "slot": "10",
+  "league": "nfl",
+  "game": "Chargers v Patriots",
+  "url": "https://scorebuzz.net/american-football/nfl/chargers-vs-patriots-401873093/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 42)",
+  "at": "2026-11-29T21:09:05+00:00"
  }
 }
