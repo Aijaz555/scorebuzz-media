@@ -187,5 +187,5 @@ function drawThumb() {
 }
 window.__thumb = drawThumb;
 window.__draw = draw;
-Promise.all(['600 20px BC', '700 20px BC', '800 20px BC', '500 20px IN', '700 20px IN'].map((f) => document.fonts.load(f))).then(() => { window.__ready = 1; if (location.hash) draw(+location.hash.slice(1)); });
+Promise.all(['600 20px BC', '700 20px BC', '800 20px BC', '500 20px IN', '700 20px IN'].map((f) => document.fonts.load(f).catch(() => 0))).then(() => { window.__ready = 1; if (location.hash) draw(+location.hash.slice(1)); });
 </script></body></html>

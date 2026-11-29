@@ -9,7 +9,7 @@ const R = JSON.parse(fs.readFileSync(dir + '/timed.json', 'utf8'));
   p.on('pageerror', (e) => console.log('PAGEERR', e.message));
   await p.route('**/*', (r) => { const u = new URL(r.request().url());
     if (u.pathname === '/') return r.fulfill({ status: 200, contentType: 'text/html', body: fs.readFileSync(path.join(__dirname, 'recap.html'), 'utf8').replace('<script>', `<script>window.RECAP=${JSON.stringify(R).replace(/</g, '\\u003c')};</script><script>`) });
-    const f = path.join(ROOT, 'docs', u.pathname); if (fs.existsSync(f)) return r.fulfill({ status: 200, body: fs.readFileSync(f), contentType: 'font/woff2' });
+    const f = path.join(__dirname, 'fonts', path.basename(u.pathname)); if (fs.existsSync(f)) return r.fulfill({ status: 200, body: fs.readFileSync(f), contentType: 'font/woff2' });      // Barlow Condensed and Inter (both SIL Open Font License), kept beside the tool
     r.abort(); });
   await p.goto('http://sb.test/'); await p.waitForFunction('window.__ready === 1');
   if (a.includes('--thumb')) { await p.evaluate(() => __thumb()); await p.screenshot({ path: dir + '/thumb_full.jpg', type: 'jpeg', quality: 92 }); execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', dir + '/thumb_full.jpg', '-vf', 'scale=1280:720', '-q:v', '3', out]); await b.close(); console.log('wrote', out); return; }
