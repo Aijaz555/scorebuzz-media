@@ -1,24 +1,4 @@
 {
- "401873048": {
-  "slot": "13",
-  "league": "nfl",
-  "game": "Seahawks v Cardinals",
-  "url": "https://scorebuzz.net/american-football/nfl/seahawks-vs-cardinals-401873048/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 46)",
-  "at": "2026-11-09T00:17:04+00:00"
- },
- "401909946": {
-  "slot": "6",
-  "league": "nba",
-  "game": "Pistons v Lakers",
-  "url": "https://scorebuzz.net/basketball/nba/pistons-vs-lakers-401909946/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 62)",
-  "at": "2026-11-09T01:08:10+00:00"
- },
  "401892677": {
   "slot": "11",
   "league": "nhl",
@@ -2889,16 +2869,6 @@
   "reason": "no tracker card on the match page",
   "at": "2026-11-29T13:11:56+00:00"
  },
- "401892823": {
-  "slot": "1",
-  "league": "nhl",
-  "game": "Blackhawks v Wild",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/blackhawks-vs-wild-401892823/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 88)",
-  "at": "2026-11-29T20:50:11+00:00"
- },
  "401882788": {
   "slot": "2",
   "league": "laliga",
@@ -2998,5 +2968,35 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-11-29T21:21:37+00:00"
+ },
+ "401892823": {
+  "slot": "1",
+  "league": "nhl",
+  "game": "Blackhawks v Wild",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/blackhawks-vs-wild-401892823/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 86)",
+  "at": "2026-11-29T21:30:52+00:00"
+ },
+ "401873092": {
+  "slot": "4",
+  "league": "nfl",
+  "game": "Cardinals v Commanders",
+  "url": "https://scorebuzz.net/american-football/nfl/cardinals-vs-commanders-401873092/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 44)",
+  "at": "2026-11-29T21:30:55+00:00"
+ },
+ "401873091": {
+  "slot": "9",
+  "league": "nfl",
+  "game": "49ers v Seahawks",
+  "url": "https://scorebuzz.net/american-football/nfl/49ers-vs-seahawks-401873091/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 40)",
+  "at": "2026-11-29T21:30:58+00:00"
  }
 }
