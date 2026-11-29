@@ -52,16 +52,23 @@ jobs:
           node tools/recap/meta.js $D >/dev/null
           node tools/recap/record.js $D $D/thumb.jpg --thumb
           node tools/recap/record.js $D $D/video.mp4
-          DAY=$(date -u +%F); O=videos/recaps/$DAY; mkdir -p $O
-          cp $D/video.mp4 $O/$EVENT.mp4; cp $D/thumb.jpg $O/$EVENT.jpg; cp $D/meta.json $O/$EVENT.json
-          python3 - "$EVENT" "$DAY" <<'P'
+          DAY=$(date -u +%F); O=videos/recaps/$DAY
+          git config user.name scorebuzz-bot; git config user.email bot@users.noreply.github.com
+          # several recaps can finish together and all of them write done.json: put this one's files on top of the newest main each try
+          ok=0
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p $O; cp $D/video.mp4 $O/$EVENT.mp4; cp $D/thumb.jpg $O/$EVENT.jpg; cp $D/meta.json $O/$EVENT.json
+            python3 - "$EVENT" "$DAY" <<'P'
           import json, sys, os, time
           p = 'videos/recaps/done.json'
           d = json.load(open(p)) if os.path.exists(p) else {}
           d[sys.argv[1]] = {"day": sys.argv[2], "made": int(time.time())}
           json.dump(d, open(p, 'w'), indent=1)
           P
-          git config user.name scorebuzz-bot; git config user.email bot@users.noreply.github.com
-          git add videos/recaps && git commit -qm "Match recap video: $EVENT"
-          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+            git add videos/recaps && git commit -qm "Match recap video: $EVENT"
+            if git push -q origin HEAD:main; then ok=1; break; fi
+            sleep $((RANDOM % 8 + 3))
+          done
+          [ $ok = 1 ] || { echo "could not push the video"; exit 1; }
           ls -la $O | tail -4
