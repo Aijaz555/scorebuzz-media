@@ -1449,8 +1449,9 @@ async function loadSettings() {
     else if ((c.reload ?? null) !== window.__reloadSeen) location.reload();
     if (SLOT) { const sl = (c.slots || {})[SLOT]; PIN = sl && sl.event ? sl : null;
       // all-games scoreboard (docs/live/multi.html, owner 24 Nov 2026): a slot set to {"multi": "<league>"} shows every game of that league
-      if (sl && sl.multi) { if (window.__toMulti) return; window.__toMulti = 1;
-        window.fetch('https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/multi.html?t=' + Date.now(), { cache: 'no-store' })
+      // 29 Nov 2026: a slot set to {"page": "f1"} is handed to docs/live/f1.html the same way (Formula 1 timing board)
+      if (sl && (sl.multi || sl.page === 'f1')) { if (window.__toMulti) return; window.__toMulti = 1;
+        window.fetch('https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/' + (sl.multi ? 'multi' : 'f1') + '.html?t=' + Date.now(), { cache: 'no-store' })
           .then((r) => { if (!r.ok) throw 0; return r.text(); })
           .then((html) => { const top = setTimeout(() => {}, 0); for (let i = 1; i <= top + 50; i++) { clearTimeout(i); clearInterval(i); }
             document.open(); document.write(html); document.close(); })

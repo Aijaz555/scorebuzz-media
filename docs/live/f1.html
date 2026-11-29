@@ -49,6 +49,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:
 .test{position:fixed;left:50%;top:6px;transform:translateX(-50%);background:#ffd166;color:#111;font:800 20px var(--bc);letter-spacing:3px;padding:2px 16px;border-radius:0 0 8px 8px;z-index:9}
 </style></head><body><div id="app"></div>
 <script>
+{      // in a block: app.html writes this page over itself, and its own top-level names (q, ...) are still declared
 const q = new URLSearchParams(location.search), TEST = q.get('test') === 'race', FEED = 'https://scorebuzz.net/api/live/formula-one.json';
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const nth = (v) => { const e = ['th', 'st', 'nd', 'rd'], m = v % 100; return v + (e[(m - 20) % 10] || e[m] || e[0]); };
@@ -149,4 +150,5 @@ async function tick() {
   render();
 }
 tick(); setInterval(tick, TEST ? 3000 : 8000); setInterval(render, 1000);
+}
 </script></body></html>

@@ -824,3 +824,9 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   Kings v Ducks (02:00) had been skipped by the cap. Swap by hand: Slot 8's schedule (Kraken v Oilers) cancelled for now, Kings v
   Ducks put on Slot 3 and started; Slot 8 keeps its settings and is started again as soon as one of the six 00:00 games ends (~02:40).
   29 Nov 02:34 UTC (hourly run): end watch stopped Slot 12 (Red Wings v Predators, ~3 min after the final); Slot 8 Kraken v Oilers started in the freed slot.
+- 29 Nov 2026 14:10 UTC (owner: "prepare for F1 stream tonight"): Qatar GP race (16:00 UTC) goes on air with docs/live/f1.html on
+  Slot 14: settings `slots.14 = {"league":"f1","event":null,"page":"f1"}` (app.html hands a `page: "f1"` slot to f1.html like a
+  multi slot; no event, so planner and end watch leave it alone and it must be stopped by hand or by its planned length).
+  `streams.maxLiveTemp = 9 until 18:30Z` keeps one of YouTube's ten places for it. f1.html's script now sits in a block (app.html's
+  own top-level names clashed when it wrote the page over itself). Race-day feed fields (live gaps, laps, pit stops) are unproven:
+  check the board in the first minutes of the race.

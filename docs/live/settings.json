@@ -1883,6 +1883,11 @@
      "7 points apart"
     ]
    }
+  },
+  "14": {
+   "league": "f1",
+   "event": null,
+   "page": "f1"
   }
  },
  "fit": {
@@ -2225,7 +2230,11 @@
    "aleague"
   ],
   "endGraceMinutes": 3,
-  "endGraceUnseenMinutes": 2
+  "endGraceUnseenMinutes": 2,
+  "maxLiveTemp": {
+   "value": 9,
+   "until": "2026-11-29T18:30:00Z"
+  }
  },
  "gsScores": true,
  "story": true,
