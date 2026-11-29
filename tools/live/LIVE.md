@@ -839,3 +839,5 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   17:38 UTC: race over (Antonelli won from Russell and Piastri; our feed and ESPN agree on the result). Stream stopped by hand
   after 1 h 50 min on air; slots.14 and maxLiveTemp removed. For the next race: start the board from ESPN's order from lap 1,
   and add an end watch for page slots.
+
+- 29 Nov 2026 17:42 UTC run: Slot 9 Celta-Villarreal and Slot 10 Roma-Monza started, Slot 1 NHL Blackhawks-Wild scheduled 18:30; end watch stopped Slot 2 Arsenal-Man City (18:31); streamcheck Slots 2-8 correct; 8 skipped cap 10 (6 fill).
