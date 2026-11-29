@@ -27,236 +27,87 @@
  "pin": null,
  "slots": {
   "1": {
-   "league": "nhl",
-   "event": "401892823",
-   "note": "Chicago Blackhawks vs Minnesota Wild, 2026-11-29T19:00:00Z",
+   "league": "nba",
+   "event": "401910051",
+   "note": "Memphis Grizzlies vs Los Angeles Lakers, 2026-11-29T21:00:00Z",
    "angle": {
-    "tag": "Winning run",
-    "strap": "Blackhawks have won four in a row",
+    "tag": "NBA",
+    "strap": "Grizzlies 15-5, Lakers 15-4",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "10-14-2",
-       "a": "18-4-6"
+       "h": "15-5",
+       "a": "15-4"
       },
       {
        "k": "West seed",
-       "h": "15th",
-       "a": "1st"
+       "h": "4th",
+       "a": "2nd"
       },
       {
        "k": "Streak",
-       "h": "W4",
-       "a": "L2"
+       "h": "W3",
+       "a": "L1"
       },
       {
        "k": "Last 10",
-       "h": "6-3-1",
-       "a": "6-1-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWW",
-       "a": "WLWLL"
+       "h": "8-2",
+       "a": "8-2"
       }
      ]
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "NBA",
     "headline": [
-     "Four wins in a row",
-     "can the Wild stop it?"
+     "15-5 v 15-4",
+     "4th v 2nd in the West"
     ]
    }
   },
   "2": {
-   "league": "laliga",
-   "event": "401882788",
-   "note": "Real Sociedad vs Sevilla, 2026-11-29T20:00:00Z",
+   "league": "nba",
+   "event": "401910052",
+   "note": "San Antonio Spurs vs Boston Celtics, 2026-11-29T21:00:00Z",
    "angle": {
-    "tag": "LaLiga",
-    "strap": "5th v 9th in the LaLiga",
+    "tag": "NBA",
+    "strap": "Spurs 16-4, Celtics 12-7",
     "mod": {
-     "type": "table",
-     "title": "LaLiga · as it stands",
-     "h": "89",
-     "a": "243",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "83",
-       "n": "Barcelona",
-       "p": 14,
-       "gd": 40,
-       "gf": 56,
-       "pts": 39
+       "k": "Record",
+       "h": "16-4",
+       "a": "12-7"
       },
       {
-       "id": "1068",
-       "n": "Atlético",
-       "p": 14,
-       "gd": 17,
-       "gf": 29,
-       "pts": 34
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "4th"
       },
       {
-       "id": "86",
-       "n": "Real Madrid",
-       "p": 14,
-       "gd": 21,
-       "gf": 34,
-       "pts": 33
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
       },
       {
-       "id": "244",
-       "n": "Betis",
-       "p": 14,
-       "gd": 4,
-       "gf": 21,
-       "pts": 27
-      },
-      {
-       "id": "89",
-       "n": "Real Sociedad",
-       "p": 13,
-       "gd": 0,
-       "gf": 23,
-       "pts": 22
-      },
-      {
-       "id": "87",
-       "n": "Racing",
-       "p": 14,
-       "gd": -10,
-       "gf": 23,
-       "pts": 20
-      },
-      {
-       "id": "93",
-       "n": "Athletic",
-       "p": 13,
-       "gd": 4,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "96",
-       "n": "Alavés",
-       "p": 14,
-       "gd": 1,
-       "gf": 20,
-       "pts": 19
-      },
-      {
-       "id": "243",
-       "n": "Sevilla",
-       "p": 13,
-       "gd": -2,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "97",
-       "n": "Osasuna",
-       "p": 14,
-       "gd": -10,
-       "gf": 14,
-       "pts": 16
-      },
-      {
-       "id": "102",
-       "n": "Villarreal",
-       "p": 13,
-       "gd": 1,
-       "gf": 19,
-       "pts": 15
-      },
-      {
-       "id": "88",
-       "n": "Espanyol",
-       "p": 13,
-       "gd": 0,
-       "gf": 14,
-       "pts": 15
-      },
-      {
-       "id": "90",
-       "n": "Deportivo",
-       "p": 14,
-       "gd": -5,
-       "gf": 17,
-       "pts": 15
-      },
-      {
-       "id": "101",
-       "n": "Rayo",
-       "p": 13,
-       "gd": -6,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "85",
-       "n": "Celta Vigo",
-       "p": 13,
-       "gd": -1,
-       "gf": 11,
-       "pts": 13
-      },
-      {
-       "id": "94",
-       "n": "Valencia",
-       "p": 14,
-       "gd": -11,
-       "gf": 10,
-       "pts": 13
-      },
-      {
-       "id": "1538",
-       "n": "Levante",
-       "p": 14,
-       "gd": -7,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "2922",
-       "n": "Getafe",
-       "p": 13,
-       "gd": -13,
-       "gf": 8,
-       "pts": 12
-      },
-      {
-       "id": "3751",
-       "n": "Elche",
-       "p": 14,
-       "gd": -7,
-       "gf": 17,
-       "pts": 11
-      },
-      {
-       "id": "99",
-       "n": "Málaga",
-       "p": 14,
-       "gd": -16,
-       "gf": 12,
-       "pts": 5
+       "k": "Last 10",
+       "h": "8-2",
+       "a": "5-5"
       }
      ]
     }
    },
    "th": {
-    "tag": "LaLiga",
+    "tag": "NBA",
     "headline": [
-     "5th v 9th",
-     "3 points apart"
+     "16-4 v 12-7"
     ]
-   },
-   "sbtrk": 0
+   }
   },
   "3": {
    "league": "nhl",
@@ -348,440 +199,183 @@
    }
   },
   "5": {
-   "league": "seriea",
-   "event": "401874994",
-   "note": "Como vs Juventus, 2026-11-29T19:45:00Z",
+   "league": "nba",
+   "event": "401910054",
+   "note": "Cleveland Cavaliers vs Miami Heat, 2026-11-29T20:30:00Z",
    "angle": {
-    "tag": "Serie A",
-    "strap": "5th v 7th in the Serie A",
-    "mod": {
-     "type": "table",
-     "title": "Serie A · as it stands",
-     "h": "2572",
-     "a": "111",
-     "rows": [
-      {
-       "id": "112",
-       "n": "Lazio",
-       "p": 13,
-       "gd": 20,
-       "gf": 30,
-       "pts": 35
-      },
-      {
-       "id": "104",
-       "n": "AS Roma",
-       "p": 13,
-       "gd": 29,
-       "gf": 40,
-       "pts": 33
-      },
-      {
-       "id": "110",
-       "n": "Inter Milan",
-       "p": 13,
-       "gd": 19,
-       "gf": 36,
-       "pts": 32
-      },
-      {
-       "id": "103",
-       "n": "Milan",
-       "p": 12,
-       "gd": 14,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "2572",
-       "n": "Como",
-       "p": 12,
-       "gd": 10,
-       "gf": 20,
-       "pts": 26
-      },
-      {
-       "id": "4057",
-       "n": "Frosinone",
-       "p": 13,
-       "gd": 8,
-       "gf": 28,
-       "pts": 23
-      },
-      {
-       "id": "111",
-       "n": "Juventus",
-       "p": 12,
-       "gd": 7,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "114",
-       "n": "Napoli",
-       "p": 13,
-       "gd": 5,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "107",
-       "n": "Bologna",
-       "p": 13,
-       "gd": 2,
-       "gf": 17,
-       "pts": 19
-      },
-      {
-       "id": "2925",
-       "n": "Cagliari",
-       "p": 12,
-       "gd": -7,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "3263",
-       "n": "Genoa",
-       "p": 13,
-       "gd": -7,
-       "gf": 13,
-       "pts": 16
-      },
-      {
-       "id": "105",
-       "n": "Atalanta",
-       "p": 12,
-       "gd": -3,
-       "gf": 21,
-       "pts": 15
-      },
-      {
-       "id": "239",
-       "n": "Torino",
-       "p": 13,
-       "gd": -4,
-       "gf": 16,
-       "pts": 14
-      },
-      {
-       "id": "113",
-       "n": "Lecce",
-       "p": 12,
-       "gd": -13,
-       "gf": 12,
-       "pts": 10
-      },
-      {
-       "id": "4007",
-       "n": "Monza",
-       "p": 13,
-       "gd": -9,
-       "gf": 20,
-       "pts": 10
-      },
-      {
-       "id": "109",
-       "n": "Fiorentina",
-       "p": 13,
-       "gd": -12,
-       "gf": 17,
-       "pts": 9
-      },
-      {
-       "id": "118",
-       "n": "Udinese",
-       "p": 13,
-       "gd": -12,
-       "gf": 14,
-       "pts": 9
-      },
-      {
-       "id": "3997",
-       "n": "Sassuolo",
-       "p": 13,
-       "gd": -15,
-       "gf": 16,
-       "pts": 9
-      },
-      {
-       "id": "115",
-       "n": "Parma",
-       "p": 13,
-       "gd": -15,
-       "gf": 10,
-       "pts": 8
-      },
-      {
-       "id": "17530",
-       "n": "Venezia",
-       "p": 13,
-       "gd": -17,
-       "gf": 8,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Serie A",
-    "headline": [
-     "5th v 7th",
-     "5 points apart"
-    ]
-   },
-   "sbtrk": 0
-  },
-  "6": {
-   "league": "ligue1",
-   "event": "401876389",
-   "note": "Lyon vs AS Monaco, 2026-11-29T19:45:00Z",
-   "angle": {
-    "tag": "Ligue 1",
-    "strap": "6th v 10th in the Ligue 1",
-    "mod": {
-     "type": "table",
-     "title": "Ligue 1 · as it stands",
-     "h": "167",
-     "a": "174",
-     "rows": [
-      {
-       "id": "160",
-       "n": "PSG",
-       "p": 12,
-       "gd": 15,
-       "gf": 27,
-       "pts": 29
-      },
-      {
-       "id": "6851",
-       "n": "Paris FC",
-       "p": 12,
-       "gd": 10,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "176",
-       "n": "Marseille",
-       "p": 12,
-       "gd": 9,
-       "gf": 26,
-       "pts": 21
-      },
-      {
-       "id": "6997",
-       "n": "Brest",
-       "p": 12,
-       "gd": 8,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "166",
-       "n": "Lille",
-       "p": 12,
-       "gd": 5,
-       "gf": 15,
-       "pts": 21
-      },
-      {
-       "id": "167",
-       "n": "Lyon",
-       "p": 11,
-       "gd": 7,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "2502",
-       "n": "Nice",
-       "p": 12,
-       "gd": 5,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "175",
-       "n": "Lens",
-       "p": 12,
-       "gd": 5,
-       "gf": 23,
-       "pts": 17
-      },
-      {
-       "id": "179",
-       "n": "Toulouse",
-       "p": 12,
-       "gd": 2,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "174",
-       "n": "Monaco",
-       "p": 11,
-       "gd": 2,
-       "gf": 14,
-       "pts": 17
-      },
-      {
-       "id": "169",
-       "n": "Rennes",
-       "p": 12,
-       "gd": -1,
-       "gf": 24,
-       "pts": 17
-      },
-      {
-       "id": "273",
-       "n": "Lorient",
-       "p": 12,
-       "gd": -1,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "2697",
-       "n": "Le Mans",
-       "p": 12,
-       "gd": -5,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "180",
-       "n": "Strasbourg",
-       "p": 12,
-       "gd": -3,
-       "gf": 21,
-       "pts": 13
-      },
-      {
-       "id": "170",
-       "n": "Troyes",
-       "p": 12,
-       "gd": -11,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "172",
-       "n": "Auxerre",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 11
-      },
-      {
-       "id": "7868",
-       "n": "Angers",
-       "p": 12,
-       "gd": -17,
-       "gf": 11,
-       "pts": 8
-      },
-      {
-       "id": "3236",
-       "n": "Le Havre AC",
-       "p": 12,
-       "gd": -17,
-       "gf": 11,
-       "pts": 2
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Ligue 1",
-    "headline": [
-     "6th v 10th",
-     "3 points apart"
-    ]
-   },
-   "sbtrk": 0
-  },
-  "7": {
-   "league": "nfl",
-   "event": "401873085",
-   "note": "Houston Texans vs Baltimore Ravens, 2026-11-29T18:00:00Z",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Ravens have lost six in a row",
+    "tag": "Season series",
+    "strap": "Season series: MIA leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "4-6",
-       "a": "4-7"
+       "h": "9-10",
+       "a": "11-7"
       },
       {
-       "k": "American Football seed",
-       "h": "9th",
+       "k": "East seed",
+       "h": "7th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "8-2"
+      }
+     ],
+     "note": "Season series: MIA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "MIA leads series 1-0"
+    ]
+   }
+  },
+  "6": {
+   "league": "nba",
+   "event": "401910053",
+   "note": "Utah Jazz vs Phoenix Suns, 2026-11-29T22:00:00Z",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Jazz have lost four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "3-17",
+       "a": "9-9"
+      },
+      {
+       "k": "West seed",
+       "h": "14th",
        "a": "11th"
       },
       {
        "k": "Streak",
-       "h": "W1",
-       "a": "L6"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLW",
-       "a": "LLLLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Six defeats in a row",
-     "can the Ravens end it?"
-    ]
-   }
-  },
-  "8": {
-   "league": "nfl",
-   "event": "401873089",
-   "note": "Miami Dolphins vs New York Jets, 2026-11-29T18:00:00Z",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Dolphins have lost four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "1-9",
-       "a": "3-8"
-      },
-      {
-       "k": "American Football seed",
-       "h": "15th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
        "h": "L4",
-       "a": "W1"
+       "a": "L2"
       },
       {
-       "k": "Last 5",
-       "h": "WLLLL",
-       "a": "LLLLW"
+       "k": "Last 10",
+       "h": "2-8",
+       "a": "6-4"
       }
-     ]
+     ],
+     "note": "Season series: PHX leads series 1-0"
     }
    },
    "th": {
     "tag": "Losing run",
     "headline": [
      "Four defeats in a row",
-     "can the Dolphins end it?"
+     "can the Jazz end it?"
+    ]
+   }
+  },
+  "7": {
+   "league": "nba",
+   "event": "401910056",
+   "note": "New York Knicks vs Atlanta Hawks, 2026-11-29T23:00:00Z",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Hawks have won five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-7",
+       "a": "12-6"
+      },
+      {
+       "k": "East seed",
+       "h": "5th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W5"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "8-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "WWWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Five wins in a row",
+     "can the Knicks stop it?"
+    ]
+   }
+  },
+  "8": {
+   "league": "nba",
+   "event": "401910055",
+   "note": "Detroit Pistons vs Orlando Magic, 2026-11-29T23:00:00Z",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: DET leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-6",
+       "a": "8-10"
+      },
+      {
+       "k": "East seed",
+       "h": "3rd",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWW",
+       "a": "LWLLW"
+      }
+     ],
+     "note": "Season series: DET leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "DET leads series 1-0"
     ]
    }
   },
