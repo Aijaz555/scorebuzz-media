@@ -200,44 +200,44 @@
   },
   "5": {
    "league": "nba",
-   "event": "401910054",
-   "note": "Cleveland Cavaliers vs Miami Heat, 2026-11-29T20:30:00Z",
+   "event": "401910057",
+   "note": "Toronto Raptors vs Denver Nuggets, 2026-11-29T23:00:00Z",
    "angle": {
     "tag": "Season series",
-    "strap": "Season series: MIA leads series 1-0",
+    "strap": "Season series: DEN leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "9-10",
-       "a": "11-7"
+       "h": "7-11",
+       "a": "11-6"
       },
       {
-       "k": "East seed",
-       "h": "7th",
-       "a": "6th"
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "7th"
       },
       {
        "k": "Streak",
-       "h": "L2",
+       "h": "W1",
        "a": "W1"
       },
       {
        "k": "Last 10",
-       "h": "4-6",
-       "a": "8-2"
+       "h": "3-7",
+       "a": "7-3"
       }
      ],
-     "note": "Season series: MIA leads series 1-0"
+     "note": "Season series: DEN leads series 1-0"
     }
    },
    "th": {
     "tag": "Season series",
     "headline": [
      "Meeting two",
-     "MIA leads series 1-0"
+     "DEN leads series 1-0"
     ]
    }
   },
