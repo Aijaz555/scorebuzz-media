@@ -1,0 +1,176 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Match recap video, step 3: the pictures. One 1920x1080 canvas drawn from window.RECAP (timed.json from voice.sh) against the
+     clock, so record.js can step time frame by frame. Everything here is drawn from match data: no footage, crests or photos. -->
+<style>
+@font-face{font-family:BC;font-weight:600;src:url(/_f/barlow-condensed-latin-600-normal.woff2)}
+@font-face{font-family:BC;font-weight:700;src:url(/_f/barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:BC;font-weight:800;src:url(/_f/barlow-condensed-latin-800-normal.woff2)}
+@font-face{font-family:IN;font-weight:500;src:url(/_f/inter-latin-500-normal.woff2)}
+@font-face{font-family:IN;font-weight:700;src:url(/_f/inter-latin-700-normal.woff2)}
+html,body{margin:0;background:#0a1020}canvas{display:block}
+</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const R = window.RECAP, M = R.meta, HN = M.home, AN = M.away, c = document.getElementById('c').getContext('2d'), W = 1920, H = 1080;
+const LIME = '#c8f03c', BG = '#0a1020', PANEL = '#121b33', DIM = '#9aa6c4';
+const F = (px, w = 700, f = 'BC') => `${w} ${px}px ${f},'Arial Narrow',sans-serif`;
+const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), ez = (t) => { t = cl(t); return t * t * (3 - 2 * t); }, eo = (t) => 1 - Math.pow(1 - cl(t), 3), lerp = (a, b, t) => a + (b - a) * t;
+const rgba = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; };
+const T = (s) => (s === 'h' ? HN : AN), last = (n) => { const w = String(n).split(' '); return w.length > 1 ? w.slice(1).join(' ') : w[0]; };
+const dark = (hex) => { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255 > 0.6; };
+function txt(s, x, y, font, col = '#fff', al = 'left', mw) { c.font = font; c.fillStyle = col; c.textAlign = al; c.textBaseline = 'middle'; mw ? c.fillText(s, x, y, mw) : c.fillText(s, x, y); return c.measureText(s).width; }
+function rr(x, y, w, h, r, fill) { c.beginPath(); c.roundRect(x, y, w, h, r); if (fill) { c.fillStyle = fill; c.fill(); } }
+function ball(x, y, r) { c.fillStyle = 'rgba(0,0,0,.35)'; c.beginPath(); c.ellipse(x + r * .3, y + r * .9, r * 1.1, r * .45, 0, 0, 7); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.fillStyle = '#111'; c.beginPath(); c.arc(x, y, r * .38, 0, 7); c.fill(); }
+function chip(s, x, y, col, tc) { c.font = F(30, 700); const w = c.measureText(s).width + 36; rr(x, y - 24, w, 48, 8, col); txt(s, x + 18, y + 1, F(30, 700), tc || '#fff'); return w + 12; }
+// pitch, top-down, in a box; x0..x1 = which part of the length is shown (0-100)
+function pitch(X, Y, PW, PH, x0 = 0, x1 = 100) {
+  const mx = (x) => X + (x - x0) / (x1 - x0) * PW, my = (y) => Y + y / 100 * PH, n = 12;
+  c.save(); c.beginPath(); c.rect(X, Y, PW, PH); c.clip();
+  for (let i = 0; i < n; i++) { c.fillStyle = i % 2 ? '#1a7443' : '#17683b'; c.fillRect(mx(i * 100 / n), Y, mx((i + 1) * 100 / n) - mx(i * 100 / n) + 1, PH); }
+  c.strokeStyle = 'rgba(255,255,255,.8)'; c.lineWidth = 3; c.strokeRect(mx(0), Y + 1.5, mx(100) - mx(0), PH - 3);
+  c.beginPath(); c.moveTo(mx(50), Y); c.lineTo(mx(50), Y + PH); c.stroke(); c.beginPath(); c.arc(mx(50), my(50), PH * .135, 0, 7); c.stroke();
+  for (const s of [0, 1]) { const d = s ? -1 : 1, g = s ? 100 : 0; c.strokeRect(Math.min(mx(g), mx(g + d * 15.7)), my(20.5), Math.abs(mx(15.7) - mx(0)), my(79.5) - my(20.5)); c.strokeRect(Math.min(mx(g), mx(g + d * 5.2)), my(36.5), Math.abs(mx(5.2) - mx(0)), my(63.5) - my(36.5));
+    c.beginPath(); c.arc(mx(g + d * 10.5), my(50), 5, 0, 7); c.fillStyle = '#fff'; c.fill(); }
+  c.restore();
+  for (const s of [0, 1]) { const g = s ? 100 : 0; if (g < x0 || g > x1) continue; c.fillStyle = 'rgba(255,255,255,.9)'; c.fillRect(mx(g) + (s ? 0 : -14), my(44.6), 14, my(55.4) - my(44.6)); }
+  return [mx, my];
+}
+function header(label, sub) { txt(label, 96, 150, F(84, 800)); if (sub) txt(sub, 100, 214, F(34, 600), DIM); c.fillStyle = LIME; c.fillRect(96, 96, 120, 8); }
+/* ---------------- scenes ---------------- */
+const S = {
+  title(u, sc) {
+    const g = c.createLinearGradient(0, 0, W, 0); g.addColorStop(0, rgba(HN.color, .5)); g.addColorStop(.5, 'rgba(10,16,32,.2)'); g.addColorStop(1, rgba(AN.color, .5)); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    c.fillStyle = 'rgba(10,16,32,.55)'; c.fillRect(0, 0, W, H);
+    const a = eo(u / .7); c.globalAlpha = a;
+    rr(96, 150, 300, 56, 8, LIME); txt('MATCH RECAP', 246, 179, F(38, 800), BG, 'center'); txt(M.league.toUpperCase(), 420, 179, F(38, 700), '#fff');
+    [[HN, 380], [AN, 590]].forEach(([t, y], i) => { const k = eo((u - .3 - i * .25) / .7), x = lerp(-200, 96, k); c.globalAlpha = k;
+      c.fillStyle = t.color; c.fillRect(x, y - 78, 18, 156); txt(t.name.toUpperCase(), x + 50, y, F(170, 800), '#fff', 'left', 1250);
+      const sh = eo((u - 1.5) / .6); c.globalAlpha = sh; rr(1500, y - 86, 300, 172, 16, t.score === Math.max(HN.score, AN.score) && HN.score !== AN.score ? LIME : '#1b2748'); txt(String(Math.round(t.score * ez((u - 1.6) / .9))), 1650, y + 6, F(170, 800), t.score === Math.max(HN.score, AN.score) && HN.score !== AN.score ? BG : '#fff', 'center'); });
+    c.globalAlpha = eo((u - 2.2) / .8); const dt = new Date(M.date).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    txt([M.venue, M.city, dt, M.attendance ? 'Attendance ' + M.attendance.toLocaleString('en-GB') : ''].filter(Boolean).join('   ·   '), 100, 760, F(40, 600), '#dfe5f5'); c.globalAlpha = 1;
+  },
+  form(u) {
+    header('COMING INTO THE MATCH', 'Last five matches in all competitions, oldest first');
+    [['h', 420], ['a', 660]].forEach(([s, y], i) => { const t = T(s), f = R.form[s]; c.fillStyle = t.color; c.fillRect(96, y - 70, 14, 140); txt(t.name.toUpperCase(), 140, y, F(96, 800), '#fff', 'left', 760);
+      f.forEach((r, j) => { const k = eo((u - .5 - i * .9 - j * .16) / .4); if (k <= 0) return; const x = 960 + j * 172, col = r === 'W' ? '#1f9d55' : r === 'L' ? '#d8343f' : '#56607e'; c.globalAlpha = k; rr(x, y - 70 + (1 - k) * 30, 148, 140, 16, col); txt(r, x + 74, y + 4 + (1 - k) * 30, F(104, 800), '#fff', 'center'); c.globalAlpha = 1; }); });
+  },
+  lineups(u) {
+    header('LINE-UPS', `${HN.name} ${R.lineups.h.f}   ·   ${AN.name} ${R.lineups.a.f}`);
+    const [mx, my] = pitch(180, 262, 1560, 600);
+    const put = (s) => { const L = R.lineups[s], rows = [1, ...L.f.split('-').map(Number)], t = T(s); let i = 0;
+      rows.forEach((n, r) => { for (let k = 0; k < n; k++, i++) { const p = L.p[i]; if (!p) continue; const xr = 5 + r * (40 / (rows.length - 1 || 1)), x = s === 'h' ? xr : 100 - xr, yy = (k + 1) * 100 / (n + 1), y = s === 'h' ? yy : 100 - yy;
+        const a = eo((u - .4 - r * .35 - (s === 'a' ? .5 : 0)) / .5); if (a <= 0) continue; c.globalAlpha = a; c.beginPath(); c.arc(mx(x), my(y), 30, 0, 7); c.fillStyle = t.color; c.fill(); c.lineWidth = 3; c.strokeStyle = '#fff'; c.stroke();
+        txt(p.j, mx(x), my(y) + 2, F(32, 800), dark(t.color) ? BG : '#fff', 'center'); c.lineWidth = 6; c.strokeStyle = 'rgba(0,0,0,.6)'; c.font = F(28, 700); c.textAlign = 'center'; c.strokeText(p.n, mx(x), my(y) + 50); txt(p.n, mx(x), my(y) + 50, F(28, 700), '#fff', 'center'); c.globalAlpha = 1; } }); };
+    put('h'); put('a');
+  },
+  momentum(u, sc) {
+    header('HOW THE MATCH FLOWED', 'Each bar is three minutes: shots, corners and goals, weighted by how dangerous they were');
+    const X = 140, PW = 1640, mid = 580, mh = 205, n = 30, bw = PW / n, mx = Math.max(6, ...R.mom.map(Math.abs)), k = cl((u - .6) / (sc.dur * .62));
+    c.fillStyle = 'rgba(255,255,255,.2)'; c.fillRect(X, mid - 1, PW, 2);
+    for (let i = 0; i <= 6; i++) { const x = X + i * 5 * bw; c.fillStyle = 'rgba(255,255,255,.08)'; c.fillRect(x, mid - mh - 10, 2, mh * 2 + 20); txt(i * 15 + "'", x, mid + mh + 34, F(28, 600), DIM, 'center'); }
+    for (let i = 0; i < n; i++) { const v = R.mom[i] + (i === n - 1 ? (R.mom[30] || 0) + (R.mom[31] || 0) : 0), g = eo((k * n - i) / 1.5); if (g <= 0 || !v) continue; const h = Math.abs(v) / mx * mh * g; rr(X + i * bw + 5, v > 0 ? mid - h : mid, bw - 10, Math.max(4, h), 6, v > 0 ? HN.color : AN.color); }
+    R.goals.forEach((g) => { const gx = X + Math.min(89.9, g.min) / 3 * bw, a = eo((k * 90 - g.min) / 4); if (a <= 0) return; c.globalAlpha = a; const up = g.s === 'h', y = up ? mid - mh - 46 : mid + mh + 82;
+      c.strokeStyle = '#fff'; c.lineWidth = 2; c.setLineDash([6, 6]); c.beginPath(); c.moveTo(gx, mid); c.lineTo(gx, y + (up ? 22 : -22)); c.stroke(); c.setLineDash([]); ball(gx, y, 18); txt(`${g.min}'  ${last(g.scorer)}  ${g.h}-${g.a}`, gx + 30, y, F(32, 700), '#fff', gx > 1500 ? 'right' : 'left'); if (gx > 1500) { /* label on the left of the ball */ } c.globalAlpha = 1; });
+    c.fillStyle = HN.color; c.fillRect(1300, 196, 26, 26); const lw = txt('▲ ' + HN.name.toUpperCase(), 1338, 210, F(30, 700), '#fff'); c.fillStyle = AN.color; c.fillRect(1338 + lw + 30, 196, 26, 26); txt('▼ ' + AN.name.toUpperCase(), 1338 + lw + 68, 210, F(30, 700), '#fff');
+  },
+  goal(u, sc) {
+    const g = R.goals[sc.goal], t = T(g.s), fl = g.s === 'a', X0 = 760, PW = 1064, PY = 236, PH = 620, [mx, my] = pitch(X0, PY, PW, PH, 58, 100.8);
+    const sx = fl ? 100 - g.x : g.x, sy = fl ? 100 - g.y : g.y, gy = cl(fl ? g.gy : 100 - g.gy, 45, 55);
+    // two passes of the shot: at speed, then slowly
+    const pass = u < 6.2 ? { t0: 2.1, d: .55, slow: false } : { t0: 7.4, d: 2.4, slow: true }, k = cl((u - pass.t0) / pass.d), bx = lerp(sx, 100, ez(k)), by = lerp(sy, gy, ez(k));
+    c.strokeStyle = rgba('#ffffff', .9); c.lineWidth = 5; c.setLineDash([14, 12]); c.beginPath(); c.moveTo(mx(sx), my(sy)); c.lineTo(mx(bx), my(by)); c.stroke(); c.setLineDash([]);
+    const pu = (u * 1.2) % 1; c.strokeStyle = rgba(t.color === '#ffffff' ? '#c8f03c' : t.color, 1 - pu); c.lineWidth = 5; c.beginPath(); c.arc(mx(sx), my(sy), 22 + pu * 40, 0, 7); c.stroke();
+    c.beginPath(); c.arc(mx(sx), my(sy), 22, 0, 7); c.fillStyle = t.color; c.fill(); c.lineWidth = 4; c.strokeStyle = '#fff'; c.stroke();
+    c.lineWidth = 7; c.strokeStyle = 'rgba(0,0,0,.65)'; c.font = F(36, 700); c.textAlign = 'center'; c.strokeText(last(g.scorer), mx(sx), my(sy) - 52); txt(last(g.scorer), mx(sx), my(sy) - 52, F(36, 700), '#fff', 'center');
+    if (k >= 1) { const fz = cl((u - pass.t0 - pass.d) / .9); c.fillStyle = rgba('#ffffff', .75 * (1 - fz)); c.fillRect(mx(100), my(44.6), 14 + fz * 26, my(55.4) - my(44.6)); }
+    ball(mx(bx), my(by), 17);
+    if (pass.slow && u > 6.6) { rr(X0 + 24, PY + 24, 232, 56, 8, LIME); txt('AGAIN, SLOWLY', X0 + 140, PY + 53, F(32, 800), BG, 'center'); }
+    // card
+    const a = eo(u / .6); c.globalAlpha = a; rr(96, 236, 610, 620, 22, PANEL); c.fillStyle = t.color; c.fillRect(96, 236, 610, 14);
+    txt(g.min + "'", 140, 340, F(150, 800), LIME); txt('GOAL', 420, 352, F(64, 800), '#fff');
+    txt(g.scorer, 140, 466, F(70, 800), '#fff', 'left', 530); txt(t.name + (g.own ? ' (own goal)' : ''), 140, 526, F(36, 600), DIM);
+    let cx = 140; const chips = [g.pen ? 'Penalty' : g.foot === 'head' ? 'Header' : g.foot ? g.foot[0].toUpperCase() + g.foot.slice(1) + ' foot' : '', { close: 'Close range', outside: 'Outside the area', centre: 'Centre of the area', leftbox: 'Left of the area', rightbox: 'Right of the area', six: 'Six-yard box', long: 'Long range' }[g.from] || '', { break: 'Fast break', corner: 'From a corner', cross: 'From a cross', through: 'Through ball', setpiece: 'Set piece' }[g.how] || ''].filter(Boolean);
+    let cy = 606; chips.forEach((s, i) => { const k2 = eo((u - .8 - i * .3) / .4); if (k2 <= 0) return; c.globalAlpha = k2; c.font = F(30, 700); if (cx + c.measureText(s).width + 36 > 690) { cx = 140; cy += 62; } cx += chip(s, cx, cy, '#24304f'); c.globalAlpha = a; });
+    if (g.assist) txt('Assist: ' + g.assist, 140, cy + 78, F(36, 600), '#dfe5f5', 'left', 530);
+    const k3 = eo((u - 3.2) / .5); c.globalAlpha = k3; rr(140, 756, 522, 76, 12, '#0a1020'); txt(HN.abbr, 170, 795, F(44, 800), '#fff'); txt(`${g.h} - ${g.a}`, 401, 795, F(54, 800), LIME, 'center'); txt(AN.abbr, 632, 795, F(44, 800), '#fff', 'right'); c.globalAlpha = 1;
+  },
+  half(u, sc) {
+    header('HALF TIME');
+    txt(HN.name.toUpperCase(), 760, 420, F(100, 800), '#fff', 'right', 640); txt(`${sc.h} - ${sc.a}`, 960, 424, F(150, 800), LIME, 'center'); txt(AN.name.toUpperCase(), 1160, 420, F(100, 800), '#fff', 'left', 640);
+    const h = R.halfShots.h[0], a = R.halfShots.a[0], tot = Math.max(1, h + a), k = eo((u - 1) / 1); txt('FIRST-HALF SHOTS', 960, 610, F(40, 700), DIM, 'center');
+    rr(360, 660, 1200, 44, 22, '#1b2748'); rr(360, 660, 1200 * h / tot * k, 44, 22, HN.color); rr(360 + 1200 - 1200 * a / tot * k, 660, 1200 * a / tot * k, 44, 22, AN.color);
+    txt(String(Math.round(h * k)), 320, 684, F(90, 800), '#fff', 'right'); txt(String(Math.round(a * k)), 1600, 684, F(90, 800), '#fff', 'left');
+  },
+  moments(u, sc) {
+    header('THE OTHER BIG MOMENTS');
+    const L = R.moments.slice(0, 4), cw = Math.min(520, (1728 - (L.length - 1) * 36) / L.length), per = (sc.dur - 2) / L.length;
+    L.forEach((m, i) => { const k = eo((u - .6 - i * per * .9) / .6); if (k <= 0) return; const x = 96 + i * (cw + 36), y = 300 + (1 - k) * 60, t = T(m.s); c.globalAlpha = k;
+      rr(x, y, cw, 540, 22, PANEL); c.fillStyle = t.color; c.fillRect(x, y, cw, 14); txt(m.min + "'", x + 40, y + 110, F(110, 800), LIME);
+      const ix = x + cw - 130, iy = y + 110;
+      if (/Red/.test(m.type)) { c.save(); c.translate(ix, iy); c.rotate(.14); rr(-34, -48, 68, 96, 8, '#e0343f'); c.restore(); }
+      else if (/Woodwork/.test(m.type)) { c.strokeStyle = '#fff'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(ix - 40, iy + 46); c.lineTo(ix - 40, iy - 40); c.lineTo(ix + 50, iy - 40); c.stroke(); ball(ix - 66, iy - 6, 16); }
+      else { rr(ix - 60, iy - 36, 120, 72, 10, '#fff'); txt('VAR', ix, iy + 3, F(50, 800), BG, 'center'); }
+      const ttl = /Red/.test(m.type) ? 'SENT OFF' : /Woodwork/.test(m.type) ? 'OFF THE ' + m.post.toUpperCase() : /^VAR/.test(m.type) ? (m.noPen ? 'PENALTY OVERTURNED' : 'VAR REVIEW') : 'PENALTY MISSED';
+      txt(ttl, x + 40, y + 280, F(58, 800), '#fff', 'left', cw - 80); txt(m.who || t.name, x + 40, y + 360, F(46, 700), '#dfe5f5', 'left', cw - 80); txt(m.who ? t.name : '', x + 40, y + 416, F(34, 600), DIM);
+      txt(/Red/.test(m.type) && m.second ? 'Second yellow card' : /Woodwork/.test(m.type) ? 'So close to a goal' : /^VAR/.test(m.type) && m.noPen ? 'Decision changed after review' : '', x + 40, y + 500, F(34, 600), DIM, 'left', cw - 80); c.globalAlpha = 1; });
+  },
+  shots(u, sc) {
+    header('EVERY SHOT', `${HN.name} attack the right-hand goal, ${AN.name} the left`);
+    const [mx, my] = pitch(96, 262, 1300, 600), n = R.shots.length, k = cl((u - .8) / (sc.dur * .55)), cnt = { h: 0, a: 0, hg: 0, ag: 0 };
+    R.shots.slice().sort((a, b) => a.m - b.m).forEach((s, i) => { const a = eo((k * n - i) / 1.2); if (a <= 0) return; cnt[s.s]++; if (s.k === 'goal') cnt[s.s + 'g']++; const x = mx(s.x), y = my(s.y), col = T(s.s).color, r = (s.k === 'goal' ? 24 : 15) * (2 - a); c.globalAlpha = a;
+      if (s.k === 'goal') { c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = col; c.fill(); c.lineWidth = 5; c.strokeStyle = LIME; c.stroke(); ball(x, y, 10); }
+      else if (s.k === 'on' || s.k === 'post') { c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = col; c.fill(); c.lineWidth = 3; c.strokeStyle = '#fff'; c.stroke(); }
+      else { c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = rgba(col, .28); c.fill(); c.lineWidth = 3; c.strokeStyle = col; c.stroke(); } c.globalAlpha = 1; });
+    [['h', 262], ['a', 532]].forEach(([s, y]) => { const t = T(s); rr(1436, y, 388, 250, 20, PANEL); c.fillStyle = t.color; c.fillRect(1436, y, 388, 12); txt(t.name.toUpperCase(), 1466, y + 62, F(44, 800), '#fff', 'left', 330); txt(String(cnt[s]), 1466, y + 160, F(130, 800), LIME); txt('SHOTS', 1620, y + 140, F(34, 700), DIM); txt(cnt[s + 'g'] + (cnt[s + 'g'] === 1 ? ' GOAL' : ' GOALS'), 1620, y + 186, F(34, 700), '#fff'); });
+    c.beginPath(); c.arc(1452, 830, 13, 0, 7); c.fillStyle = '#8fa0c8'; c.fill(); txt('On target', 1476, 832, F(28, 600), DIM); c.beginPath(); c.arc(1626, 830, 13, 0, 7); c.strokeStyle = '#8fa0c8'; c.lineWidth = 3; c.stroke(); txt('Off / blocked', 1650, 832, F(28, 600), DIM);
+  },
+  stats(u) {
+    header('THE NUMBERS');
+    txt(HN.name.toUpperCase(), 560, 270, F(50, 800), '#fff', 'right'); txt(AN.name.toUpperCase(), 1360, 270, F(50, 800), '#fff', 'left'); c.fillStyle = HN.color; c.fillRect(580, 250, 12, 40); c.fillStyle = AN.color; c.fillRect(1328, 250, 12, 40);
+    R.stats.forEach((s, i) => { const y = 352 + i * 76, k = eo((u - .5 - i * .28) / .7); if (k <= 0) return; c.globalAlpha = cl(k * 2); const tot = Math.max(1, s.hv + s.av);
+      txt(s.k.toUpperCase(), 960, y - 4, F(34, 700), DIM, 'center'); txt(String(s.h), 300, y, F(64, 800), s.hv >= s.av ? '#fff' : DIM, 'right'); txt(String(s.a), 1620, y, F(64, 800), s.av >= s.hv ? '#fff' : DIM, 'left');
+      rr(340, y + 26, 590, 14, 7, '#1b2748'); rr(340 + 590 - 590 * s.hv / tot * k, y + 26, 590 * s.hv / tot * k, 14, 7, HN.color); rr(990, y + 26, 590, 14, 7, '#1b2748'); rr(990, y + 26, 590 * s.av / tot * k, 14, 7, AN.color); c.globalAlpha = 1; });
+  },
+  table(u) {
+    header('THE TABLE NOW', M.league);
+    ['#', 'TEAM', 'P', 'GD', 'PTS'].forEach((h, i) => txt(h, [150, 260, 1300, 1480, 1700][i], 290, F(30, 700), DIM, i > 1 ? 'center' : 'left'));
+    let prev = 0; R.table.forEach((e, i) => { const y = 350 + i * 78, k = eo((u - .4 - i * .18) / .5); prev = e.rank; if (k <= 0) return; c.globalAlpha = k; const me = e.me ? T(e.me) : null;
+      rr(96, y - 34, 1728, 68, 12, me ? '#1e2b52' : PANEL); if (me) { c.fillStyle = me.color; c.fillRect(96, y - 34, 14, 68); }
+      txt(String(e.rank), 150, y + 2, F(48, 800), me ? LIME : '#fff'); txt(e.team, 260, y + 2, F(48, me ? 800 : 600), '#fff'); txt(String(e.p), 1300, y + 2, F(44, 600), '#dfe5f5', 'center'); txt(String(e.gd), 1480, y + 2, F(44, 600), '#dfe5f5', 'center'); txt(String(e.pts), 1700, y + 2, F(56, 800), '#fff', 'center'); c.globalAlpha = 1; });
+  },
+  next(u) {
+    header('NEXT UP');
+    [['h', 96], ['a', 984]].forEach(([s, x], i) => { const n = R.next[s], t = T(s), k = eo((u - .4 - i * .5) / .6); if (!n || k <= 0) return; c.globalAlpha = k; rr(x, 300 + (1 - k) * 50, 840, 520, 22, PANEL); c.fillStyle = t.color; c.fillRect(x, 300 + (1 - k) * 50, 840, 14);
+      txt(t.name.toUpperCase(), x + 50, 400, F(64, 800), '#fff', 'left', 740); txt(n.home ? 'AT HOME TO' : 'AWAY AT', x + 50, 500, F(40, 700), DIM); txt(n.opp, x + 50, 590, F(88, 800), LIME, 'left', 740);
+      txt(new Date(n.date).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/London' }), x + 50, 720, F(44, 600), '#dfe5f5'); c.globalAlpha = 1; });
+  },
+  outro(u) {
+    const k = eo(u / .8); c.globalAlpha = k; txt('SCOREBUZZ', 960 - 10, 420, F(220, 800), '#fff', 'right'); txt('.NET', 960 + 10, 420, F(220, 800), LIME, 'left');
+    c.textAlign = 'center'; txt('Live scores · tables · fixtures · a recap after every big match', 960, 600, F(48, 600), '#dfe5f5', 'center');
+    const p = 1 + Math.sin(u * 4) * .03; c.save(); c.translate(960, 740); c.scale(p, p); rr(-190, -48, 380, 96, 14, '#e0343f'); txt('SUBSCRIBE', 0, 4, F(56, 800), '#fff', 'center'); c.restore(); c.globalAlpha = 1;
+  },
+};
+const LABEL = { form: 'BEFORE KICK-OFF', lineups: 'LINE-UPS', momentum: 'MATCH FLOW', goal: 'THE GOALS', half: 'HALF TIME', moments: 'KEY MOMENTS', shots: 'SHOT MAP', stats: 'STATS', table: 'TABLE', next: 'NEXT UP' };
+function wrap(s, mw, font) { c.font = font; const out = []; let l = ''; s.split(' ').forEach((w) => { if (c.measureText(l + ' ' + w).width > mw && l) { out.push(l); l = w; } else l = l ? l + ' ' + w : w; }); if (l) out.push(l); return out; }
+function chrome(t, sc, u) {
+  if (sc.id !== 'title' && sc.id !== 'outro') {      // score bug, top right
+    const x = 1300; rr(x, 84, 524, 64, 10, PANEL); c.fillStyle = HN.color; c.fillRect(x, 84, 10, 64); c.fillStyle = AN.color; c.fillRect(x + 514, 84, 10, 64);
+    txt(HN.abbr, x + 34, 118, F(40, 800)); txt(`${HN.score} - ${AN.score}`, x + 262, 118, F(46, 800), LIME, 'center'); txt(AN.abbr, x + 490, 118, F(40, 800), '#fff', 'right'); txt('FULL TIME', x + 262, 172, F(24, 700), DIM, 'center');
+  }
+  // caption: the line being spoken, a sentence at a time
+  if (u > sc.voiceAt - .2 && u < sc.voiceAt + sc.voiceLen + .8 && sc.id !== 'outro') {
+    const sents = sc.say.match(/[^.!?]+[.!?]+/g) || [sc.say], tot = sc.say.length, p = cl((u - sc.voiceAt) / sc.voiceLen, 0, .999); let acc = 0, cur = sents[sents.length - 1];
+    for (const s of sents) { acc += s.length; if (p * tot < acc) { cur = s; break; } }
+    const lines = wrap(cur.trim(), 1560, F(36, 500, 'IN')), h = lines.length * 48 + 24, y = 1014 - h; rr(960 - 820, y, 1640, h, 12, 'rgba(6,10,20,.9)'); lines.forEach((l, i) => txt(l, 960, y + 37 + i * 48, F(36, 500, 'IN'), '#fff', 'center'));
+  }
+  txt('MATCH RECAP  ·  graphics drawn from match data  ·  not match footage', 96, 1042, F(26, 600), '#7f8bb0'); txt('scorebuzz.net', 1824, 1042, F(30, 800), LIME, 'right');
+}
+function draw(t) {
+  let i = R.scenes.findIndex((s) => t < s.t0 + s.dur); if (i < 0) i = R.scenes.length - 1; const sc = R.scenes[i], u = t - sc.t0;
+  c.globalAlpha = 1; c.fillStyle = BG; c.fillRect(0, 0, W, H);
+  const g = c.createRadialGradient(W * .8, -100, 0, W * .8, -100, 1300); g.addColorStop(0, 'rgba(60,90,200,.20)'); g.addColorStop(1, 'rgba(60,90,200,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.save(); S[sc.id](u, sc); c.restore(); c.globalAlpha = 1; chrome(t, sc, u);
+  const fi = Math.min(u / .35, (sc.dur - u) / .35); if (fi < 1 && !(i === 0 && u < 1)) { c.fillStyle = `rgba(10,16,32,${1 - cl(fi)})`; c.fillRect(0, 0, W, H); }
+}
+window.__draw = draw;
+Promise.all(['600 20px BC', '700 20px BC', '800 20px BC', '500 20px IN', '700 20px IN'].map((f) => document.fonts.load(f))).then(() => { window.__ready = 1; if (location.hash) draw(+location.hash.slice(1)); });
+</script></body></html>
