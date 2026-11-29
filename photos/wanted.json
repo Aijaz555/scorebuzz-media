@@ -24,33 +24,9 @@
   "country": "France"
  },
  {
-  "slug": "scottsmiracle-gro-field",
-  "name": "ScottsMiracle-Gro Field",
-  "city": "Columbus, Ohio",
-  "country": "USA"
- },
- {
-  "slug": "acrisure-stadium",
-  "name": "Acrisure Stadium",
-  "city": "Pittsburgh",
-  "country": "USA"
- },
- {
   "slug": "huntington-bank-field",
   "name": "Huntington Bank Field",
   "city": "Cleveland",
-  "country": "USA"
- },
- {
-  "slug": "kroger-field",
-  "name": "Kroger Field",
-  "city": "Lexington",
-  "country": "USA"
- },
- {
-  "slug": "allegacy-federal-credit-union-stadium",
-  "name": "Allegacy Federal Credit Union Stadium",
-  "city": "Winston-Salem",
   "country": "USA"
  },
  {
@@ -60,16 +36,16 @@
   "country": "USA"
  },
  {
-  "slug": "gainbridge-fieldhouse",
-  "name": "Gainbridge Fieldhouse",
-  "city": "Indianapolis",
-  "country": ""
+  "slug": "allegacy-federal-credit-union-stadium",
+  "name": "Allegacy Federal Credit Union Stadium",
+  "city": "Winston-Salem",
+  "country": "USA"
  },
  {
-  "slug": "mortgage-matchup-center",
-  "name": "Mortgage Matchup Center",
-  "city": "Phoenix",
-  "country": ""
+  "slug": "kroger-field",
+  "name": "Kroger Field",
+  "city": "Lexington",
+  "country": "USA"
  },
  {
   "slug": "frost-bank-center",
@@ -78,22 +54,16 @@
   "country": ""
  },
  {
-  "slug": "benchmark-international-arena",
-  "name": "Benchmark International Arena",
-  "city": "Tampa",
-  "country": "USA"
- },
- {
   "slug": "xfinity-mobile-arena",
   "name": "Xfinity Mobile Arena",
   "city": "Philadelphia",
   "country": "USA"
  },
  {
-  "slug": "grand-casino-arena",
-  "name": "Grand Casino Arena",
-  "city": "Saint Paul",
-  "country": "USA"
+  "slug": "mortgage-matchup-center",
+  "name": "Mortgage Matchup Center",
+  "city": "Phoenix",
+  "country": ""
  },
  {
   "slug": "lenovo-center",
