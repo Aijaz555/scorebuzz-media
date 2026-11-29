@@ -1,0 +1,328 @@
+[
+ {
+  "id": "01-leeds-coventry",
+  "time": "2026-11-29T11:00:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · SATURDAY",
+  "home": "Leeds United",
+  "homeScore": 3,
+  "away": "Coventry City",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "venue": "Elland Road",
+  "headline": "Three top-flight wins in a row for the first time in five years",
+  "sub": "Calvert-Lewin 40', Longstaff 45', 66'. Leeds are sixth on 20 points.",
+  "caption": "⚪ Leeds United 3–0 Coventry City.\n\nDominic Calvert-Lewin headed in the opener and Sean Longstaff scored twice. It's Leeds' third top-flight win in a row, something they hadn't done since 2021.\n\nHow high can Daniel Farke's Leeds finish? 👇\n\n#LUFC #PUSB #PremierLeague"
+ },
+ {
+  "id": "02-pl-bottom",
+  "time": "2026-11-29T11:50:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · BOTTOM FIVE",
+  "headline": "Man United 19th after a 4-0 home defeat",
+  "rows": [
+   [
+    "16 Coventry",
+    "12 played",
+    "12 pts"
+   ],
+   [
+    "17 Fulham",
+    "11 played",
+    "11 pts"
+   ],
+   [
+    "18 Sunderland",
+    "11 played",
+    "9 pts"
+   ],
+   [
+    "19 Man United",
+    "12 played",
+    "8 pts"
+   ],
+   [
+    "20 Crystal Palace",
+    "11 played",
+    "7 pts"
+   ]
+  ],
+  "sub": "Brentford won 4-0 at Old Trafford on Saturday. Palace host Hull today at 14:05 GMT.",
+  "caption": "😬 The Premier League's bottom five after Saturday.\n\nMan United lost 4–0 at home to Brentford and sit 19th on 8 points, one above Crystal Palace, who host Hull today. Mauricio Pochettino has lost both of his games in charge 4–0.\n\nCan United stay up? 👇\n\n#MUFC #PremierLeague #CPFC"
+ },
+ {
+  "id": "03-merseyside-derby",
+  "time": "2026-11-29T13:30:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "headline",
+  "label": "PREMIER LEAGUE · TODAY 12:00 GMT",
+  "headline": "Merseyside derby: Everton v Liverpool",
+  "venue": "Hill Dickinson Stadium",
+  "sub": "Liverpool are 4th on 21 points, seven behind leaders Arsenal. Everton are 9th on 16. Kick-off 12:00 GMT / 7am ET.",
+  "caption": "🔵🔴 It's derby day on Merseyside.\n\nEverton (9th, 16 pts) host Liverpool (4th, 21 pts) at 12:00 GMT / 7am ET. Liverpool are seven points behind leaders Arsenal before kick-off.\n\nYour score prediction? 👇\n\n#EFC #LFC #MerseysideDerby"
+ },
+ {
+  "id": "04-seriea-lazio",
+  "time": "2026-11-29T14:20:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "score",
+  "label": "SERIE A · SATURDAY",
+  "home": "Torino",
+  "homeScore": 1,
+  "away": "Lazio",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+  "venue": "Stadio Olimpico Grande Torino",
+  "headline": "Lazio still unbeaten, three points clear",
+  "sub": "Provstgaard 42', Isaksen 44' · Adams 62'. Lazio 35 pts, Inter 32 (4-0 v Genoa), Roma 30 with a game in hand.",
+  "caption": "🦅 Torino 1–2 Lazio.\n\nTwo goals in two minutes before half-time, both set up by Mattia Zaccagni, and Lazio stay unbeaten: 11 wins and 2 draws, 35 points. Inter beat Genoa 4–0 to stay three behind.\n\nCan Lazio win the Scudetto? 👇\n\n#Lazio #SerieA #Inter"
+ },
+ {
+  "id": "05-qatar-gp-today",
+  "time": "2026-11-29T16:00:00",
+  "sport": "racing",
+  "league": "f1",
+  "kind": "headline",
+  "label": "F1 · QATAR GRAND PRIX · TODAY",
+  "headline": "George Russell on pole in Qatar",
+  "sub": "Mercedes front row: Russell, Antonelli, then Norris, Piastri and Hadjar. Lights out 16:00 GMT / 11am ET.",
+  "caption": "🏁 Qatar Grand Prix today, 16:00 GMT / 11am ET.\n\nGeorge Russell took pole ahead of Mercedes teammate Kimi Antonelli, who had topped all three practice sessions. Lando Norris and Oscar Piastri start third and fourth.\n\nWho wins in Lusail? 👇\n\n#F1 #QatarGP #Russell"
+ },
+ {
+  "id": "06-laliga-table",
+  "time": "2026-11-29T16:50:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "list",
+  "label": "LALIGA TABLE",
+  "headline": "Alavés stun Real Madrid, Atlético go second",
+  "rows": [
+   [
+    "1 Barcelona",
+    "13 played",
+    "36 pts"
+   ],
+   [
+    "2 Atlético Madrid",
+    "14 played",
+    "34 pts"
+   ],
+   [
+    "3 Real Madrid",
+    "14 played",
+    "33 pts"
+   ],
+   [
+    "4 Real Betis",
+    "14 played",
+    "27 pts"
+   ]
+  ],
+  "sub": "Real Madrid lost 2-1 at home to Alavés, Atlético won 3-2 at Elche. Barcelona play at Deportivo today, 15:15 GMT.",
+  "caption": "🇪🇸 LaLiga's top three are split by three points.\n\nAlavés ended Real Madrid's 10-game winning run at the Bernabéu and Jude Bellingham was sent off. Atlético won 3–2 at Elche, their ninth win in 10 league games. Barcelona can go five clear at Deportivo today (15:15 GMT).\n\nWho wins LaLiga? 👇\n\n#LaLiga #RealMadrid #Atleti"
+ },
+ {
+  "id": "07-arsenal-city",
+  "time": "2026-11-29T18:30:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "headline",
+  "label": "PREMIER LEAGUE · TODAY 16:30 GMT",
+  "headline": "Arsenal v Man City: first against third",
+  "venue": "Emirates Stadium",
+  "sub": "Arsenal 28 pts, City 22. A home win puts Arsenal nine points clear of City. Kick-off 16:30 GMT / 11:30am ET.",
+  "caption": "🔴🔵 Arsenal v Man City at the Emirates, 16:30 GMT / 11:30am ET.\n\nArsenal lead the Premier League on 28 points with nine wins from 11. City are third on 22. Win today and Arsenal go nine points clear of City.\n\nArsenal or City? 👇\n\n#AFC #MCFC #PremierLeague"
+ },
+ {
+  "id": "08-bayern-hamburg",
+  "time": "2026-11-29T20:05:00",
+  "sport": "football",
+  "league": "bundesliga",
+  "kind": "score",
+  "label": "BUNDESLIGA · SATURDAY",
+  "home": "Hamburg SV",
+  "homeScore": 0,
+  "away": "Bayern Munich",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+  "venue": "Volksparkstadion",
+  "headline": "Kimmich sent off, Bayern held",
+  "sub": "Bayern are still unbeaten (23 pts) but leaders Dortmund (24) host Leverkusen tonight at 18:30 GMT / 1:30pm ET.",
+  "caption": "🟥 Joshua Kimmich was sent off before half-time and Bayern were held 0–0 in Hamburg.\n\nWithout Kane, Olise, Musiala and Gnabry, Bayern stay unbeaten but sit second. Dortmund can go four points clear with a win over Leverkusen tonight.\n\nDortmund's title this year? 👇\n\n#FCBayern #BVB #Bundesliga"
+ },
+ {
+  "id": "09-nfl-sunday-slate",
+  "time": "2026-11-29T21:45:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "list",
+  "label": "NFL WEEK 12 · SUNDAY",
+  "headline": "9-1 49ers host the Seahawks",
+  "rows": [
+   [
+    "Saints at Bengals",
+    "1pm ET",
+    "CBS"
+   ],
+   [
+    "Falcons at Vikings",
+    "1pm ET",
+    "Fox"
+   ],
+   [
+    "Titans at Jaguars",
+    "1pm ET",
+    "Fox"
+   ],
+   [
+    "Seahawks at 49ers",
+    "4:25pm ET",
+    "Fox"
+   ],
+   [
+    "Raiders at Browns",
+    "8:20pm ET",
+    "NBC"
+   ]
+  ],
+  "sub": "Bengals, Vikings and Jaguars are all 7-3; the Browns are 6-4. Ten games from 1pm ET (18:00 GMT).",
+  "caption": "🏈 NFL Week 12 Sunday.\n\nThe NFC-leading 49ers (9-1) host Seattle at 4:25pm ET, the Bengals, Vikings and Jaguars (all 7-3) are home at 1pm ET, and the Raiders visit Cleveland on Sunday Night Football.\n\nWhich game are you watching? 👇\n\n#NFL #49ers #Seahawks"
+ },
+ {
+  "id": "10-georgia-63-0",
+  "time": "2026-11-29T23:20:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "score",
+  "label": "COLLEGE FOOTBALL · SATURDAY",
+  "home": "Georgia",
+  "homeScore": 63,
+  "away": "Georgia Tech",
+  "awayScore": 0,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+  "venue": "Sanford Stadium",
+  "headline": "The biggest rout in rivalry history",
+  "sub": "Gunner Stockton: four TD passes and a rushing TD. No. 1 Georgia (11-1) face Texas in the SEC Championship Game.",
+  "caption": "🐶 No. 1 Georgia 63, Georgia Tech 0.\n\nGunner Stockton accounted for five touchdowns and it's the most lopsided win in the history of the in-state rivalry. Next up: Texas in the SEC title game in Atlanta.\n\nCan anyone beat Georgia? 👇\n\n#GoDawgs #CollegeFootball #SEC"
+ },
+ {
+  "id": "11-nba-sunday",
+  "time": "2026-11-30T00:10:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "list",
+  "label": "NBA · TODAY",
+  "headline": "Lakers (15-4) at Grizzlies (15-5)",
+  "rows": [
+   [
+    "Heat at Cavaliers",
+    "3:30pm ET",
+    "20:30 GMT"
+   ],
+   [
+    "Lakers at Grizzlies",
+    "4pm ET",
+    "21:00 GMT"
+   ],
+   [
+    "Celtics at Spurs",
+    "4pm ET",
+    "21:00 GMT"
+   ],
+   [
+    "Hawks at Knicks",
+    "6pm ET",
+    "23:00 GMT"
+   ],
+   [
+    "Clippers at Warriors",
+    "8:30pm ET",
+    "01:30 GMT"
+   ]
+  ],
+  "sub": "Ten games today. The Spurs (16-4) host Boston, the Hawks (12-6) visit the Knicks (12-7).",
+  "caption": "🏀 Ten NBA games today.\n\nThe Lakers (15-4) visit the Grizzlies (15-5) at 4pm ET, the Spurs (16-4) host the Celtics at the same time and Atlanta visit the Knicks at 6pm ET.\n\nGame of the day? 👇\n\n#NBA #Lakers #Spurs"
+ },
+ {
+  "id": "12-rockets-76ers",
+  "time": "2026-11-30T01:50:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · SATURDAY",
+  "home": "Houston Rockets",
+  "homeScore": 131,
+  "away": "Philadelphia 76ers",
+  "awayScore": 93,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+  "venue": "Toyota Center (Houston)",
+  "headline": "No LeBron, Embiid or Brown for Philly",
+  "sub": "Sengun 21, Amen Thompson 20, Jabari Smith Jr. 17, Durant 16. Maxey led the 76ers with 17.",
+  "caption": "🚀 Rockets 131, 76ers 93.\n\nPhiladelphia played without LeBron James, Joel Embiid and Jaylen Brown, and Houston ran away with it: Alperen Sengun had 21, Amen Thompson 20.\n\nAre the Rockets a real contender? 👇\n\n#Rockets #Sixers #NBA"
+ },
+ {
+  "id": "13-oregon-washington",
+  "time": "2026-11-30T02:40:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "score",
+  "label": "COLLEGE FOOTBALL · SATURDAY · 2OT",
+  "home": "Oregon",
+  "homeScore": 27,
+  "away": "Washington",
+  "awayScore": 33,
+  "status": "FINAL/2OT",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+  "venue": "Autzen Stadium",
+  "headline": "Washington win it at Autzen in double OT",
+  "sub": "Demond Williams Jr. threw the winning 3-yard TD to Decker DeGraaf. Oregon had tied it 27-27 with 1:09 left.",
+  "caption": "🐺 Washington 33, No. 12 Oregon 27 (2OT).\n\nOregon came back from 27–13 down in the fourth quarter, then Demond Williams Jr. won it in the second overtime with a TD pass to Decker DeGraaf.\n\nUpset of rivalry weekend? 👇\n\n#PurpleReign #GoDucks #CollegeFootball"
+ },
+ {
+  "id": "14-snf-raiders-browns",
+  "time": "2026-11-30T04:20:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "headline",
+  "label": "SUNDAY NIGHT FOOTBALL · 8:20PM ET",
+  "headline": "Raiders at Browns tonight",
+  "sub": "Cleveland are 6-4 and seventh in the AFC. Las Vegas are 4-7. Kick-off 8:20pm ET / 01:20 GMT on NBC.",
+  "caption": "🏈 Sunday Night Football: Raiders at Browns, 8:20pm ET.\n\nThe Browns (6-4) hold the last AFC playoff spot going into Week 12. The Raiders are 4-7.\n\nBrowns or Raiders? 👇\n\n#Browns #RaiderNation #SNF"
+ },
+ {
+  "id": "15-stars-mammoth",
+  "time": "2026-11-30T05:10:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · SATURDAY",
+  "home": "Dallas Stars",
+  "homeScore": 7,
+  "away": "Utah Mammoth",
+  "awayScore": 4,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/uta.png",
+  "venue": "American Airlines Center",
+  "headline": "Heiskanen: a career-high five points",
+  "sub": "Robertson and Rantanen scored twice each. Jamie Benn was honoured for his 1,000th point and scored.",
+  "caption": "⭐ Stars 7, Mammoth 4.\n\nMiro Heiskanen had a goal and a career-high five points, Jason Robertson and Mikko Rantanen scored twice each, and Jamie Benn scored on the night Dallas honoured his 1,000th point.\n\nAre the Stars Cup favourites? 👇\n\n#TexasHockey #UtahMammoth #NHL"
+ }
+]
