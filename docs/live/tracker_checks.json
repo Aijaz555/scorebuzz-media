@@ -1,84 +1,4 @@
 {
- "401892674": {
-  "slot": "6",
-  "league": "nhl",
-  "game": "Bruins v Panthers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/bruins-vs-panthers-401892674/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 79)",
-  "at": "2026-11-08T21:02:33+00:00"
- },
- "401873039": {
-  "slot": "9",
-  "league": "nfl",
-  "game": "Saints v Browns",
-  "url": "https://scorebuzz.net/american-football/nfl/saints-vs-browns-401873039/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 50)",
-  "at": "2026-11-08T21:02:36+00:00"
- },
- "401873043": {
-  "slot": "10",
-  "league": "nfl",
-  "game": "Commanders v Rams",
-  "url": "https://scorebuzz.net/american-football/nfl/commanders-vs-rams-401873043/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 45)",
-  "at": "2026-11-08T21:02:39+00:00"
- },
- "401873041": {
-  "slot": "11",
-  "league": "nfl",
-  "game": "Panthers v Broncos",
-  "url": "https://scorebuzz.net/american-football/nfl/panthers-vs-broncos-401873041/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 46)",
-  "at": "2026-11-08T21:02:42+00:00"
- },
- "401876404": {
-  "slot": "19",
-  "league": "ligue1",
-  "game": "Lens v Marseille",
-  "url": "https://scorebuzz.net/football/ligue-1/lens-vs-marseille-401876404/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 45)",
-  "at": "2026-11-08T21:36:40+00:00"
- },
- "401882816": {
-  "slot": "17",
-  "league": "laliga",
-  "game": "Atl\u00e9tico v Barcelona",
-  "url": "https://scorebuzz.net/football/la-liga/atl-tico-vs-barcelona-401882816/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 44)",
-  "at": "2026-11-08T21:44:50+00:00"
- },
- "401875003": {
-  "slot": "18",
-  "league": "seriea",
-  "game": "Fiorentina v Juventus",
-  "url": "https://scorebuzz.net/football/serie-a/fiorentina-vs-juventus-401875003/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 44)",
-  "at": "2026-11-08T21:44:53+00:00"
- },
- "401909945": {
-  "slot": "7",
-  "league": "nba",
-  "game": "Bulls v 76ers",
-  "url": "https://scorebuzz.net/basketball/nba/bulls-vs-76ers-401909945/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 71)",
-  "at": "2026-11-08T22:27:31+00:00"
- },
  "401873047": {
   "slot": "12",
   "league": "nfl",
@@ -2998,5 +2918,85 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-11-29T13:11:56+00:00"
+ },
+ "401892823": {
+  "slot": "1",
+  "league": "nhl",
+  "game": "Blackhawks v Wild",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/blackhawks-vs-wild-401892823/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 88)",
+  "at": "2026-11-29T20:50:11+00:00"
+ },
+ "401882788": {
+  "slot": "2",
+  "league": "laliga",
+  "game": "Real Sociedad v Sevilla",
+  "url": "https://scorebuzz.net/football/la-liga/real-sociedad-vs-sevilla-401882788/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-11-29T20:51:52+00:00"
+ },
+ "401873087": {
+  "slot": "3",
+  "league": "nfl",
+  "game": "Bengals v Saints",
+  "url": "https://scorebuzz.net/american-football/nfl/bengals-vs-saints-401873087/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 43)",
+  "at": "2026-11-29T20:51:55+00:00"
+ },
+ "401873084": {
+  "slot": "4",
+  "league": "nfl",
+  "game": "Vikings v Falcons",
+  "url": "https://scorebuzz.net/american-football/nfl/vikings-vs-falcons-401873084/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 42)",
+  "at": "2026-11-29T20:51:59+00:00"
+ },
+ "401873088": {
+  "slot": "5",
+  "league": "nfl",
+  "game": "Colts v Giants",
+  "url": "https://scorebuzz.net/american-football/nfl/colts-vs-giants-401873088/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 42)",
+  "at": "2026-11-29T20:52:02+00:00"
+ },
+ "401873090": {
+  "slot": "6",
+  "league": "nfl",
+  "game": "Jaguars v Titans",
+  "url": "https://scorebuzz.net/american-football/nfl/jaguars-vs-titans-401873090/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 44)",
+  "at": "2026-11-29T20:52:05+00:00"
+ },
+ "401873085": {
+  "slot": "7",
+  "league": "nfl",
+  "game": "Texans v Ravens",
+  "url": "https://scorebuzz.net/american-football/nfl/texans-vs-ravens-401873085/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 45)",
+  "at": "2026-11-29T20:52:08+00:00"
+ },
+ "401873089": {
+  "slot": "8",
+  "league": "nfl",
+  "game": "Dolphins v Jets",
+  "url": "https://scorebuzz.net/american-football/nfl/dolphins-vs-jets-401873089/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 42)",
+  "at": "2026-11-29T20:52:11+00:00"
  }
 }
