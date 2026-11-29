@@ -508,186 +508,44 @@
    }
   },
   "9": {
-   "league": "laliga",
-   "event": "401882795",
-   "note": "Celta Vigo vs Villarreal, 2026-11-29T17:30:00Z",
+   "league": "nfl",
+   "event": "401873091",
+   "note": "San Francisco 49ers vs Seattle Seahawks, 2026-11-29T21:25:00Z",
    "angle": {
-    "tag": "LaLiga",
-    "strap": "15th v 11th in the LaLiga",
+    "tag": "NFL",
+    "strap": "49ers 9-1, Seahawks 6-4",
     "mod": {
-     "type": "table",
-     "title": "LaLiga · as it stands",
-     "h": "85",
-     "a": "102",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "83",
-       "n": "Barcelona",
-       "p": 14,
-       "gd": 40,
-       "gf": 56,
-       "pts": 39
+       "k": "Record",
+       "h": "9-1",
+       "a": "6-4"
       },
       {
-       "id": "1068",
-       "n": "Atlético",
-       "p": 14,
-       "gd": 17,
-       "gf": 29,
-       "pts": 34
+       "k": "National Football seed",
+       "h": "1st",
+       "a": "8th"
       },
       {
-       "id": "86",
-       "n": "Real Madrid",
-       "p": 14,
-       "gd": 21,
-       "gf": 34,
-       "pts": 33
+       "k": "Streak",
+       "h": "W3",
+       "a": "W2"
       },
       {
-       "id": "244",
-       "n": "Betis",
-       "p": 14,
-       "gd": 4,
-       "gf": 21,
-       "pts": 27
-      },
-      {
-       "id": "89",
-       "n": "Real Sociedad",
-       "p": 13,
-       "gd": 0,
-       "gf": 23,
-       "pts": 22
-      },
-      {
-       "id": "87",
-       "n": "Racing",
-       "p": 14,
-       "gd": -10,
-       "gf": 23,
-       "pts": 20
-      },
-      {
-       "id": "93",
-       "n": "Athletic",
-       "p": 13,
-       "gd": 4,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "96",
-       "n": "Alavés",
-       "p": 14,
-       "gd": 1,
-       "gf": 20,
-       "pts": 19
-      },
-      {
-       "id": "243",
-       "n": "Sevilla",
-       "p": 13,
-       "gd": -2,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "97",
-       "n": "Osasuna",
-       "p": 14,
-       "gd": -10,
-       "gf": 14,
-       "pts": 16
-      },
-      {
-       "id": "102",
-       "n": "Villarreal",
-       "p": 13,
-       "gd": 1,
-       "gf": 19,
-       "pts": 15
-      },
-      {
-       "id": "88",
-       "n": "Espanyol",
-       "p": 13,
-       "gd": 0,
-       "gf": 14,
-       "pts": 15
-      },
-      {
-       "id": "90",
-       "n": "Deportivo",
-       "p": 14,
-       "gd": -5,
-       "gf": 17,
-       "pts": 15
-      },
-      {
-       "id": "101",
-       "n": "Rayo",
-       "p": 13,
-       "gd": -6,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "85",
-       "n": "Celta Vigo",
-       "p": 13,
-       "gd": -1,
-       "gf": 11,
-       "pts": 13
-      },
-      {
-       "id": "94",
-       "n": "Valencia",
-       "p": 14,
-       "gd": -11,
-       "gf": 10,
-       "pts": 13
-      },
-      {
-       "id": "1538",
-       "n": "Levante",
-       "p": 14,
-       "gd": -7,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "2922",
-       "n": "Getafe",
-       "p": 13,
-       "gd": -13,
-       "gf": 8,
-       "pts": 12
-      },
-      {
-       "id": "3751",
-       "n": "Elche",
-       "p": 14,
-       "gd": -7,
-       "gf": 17,
-       "pts": 11
-      },
-      {
-       "id": "99",
-       "n": "Málaga",
-       "p": 14,
-       "gd": -16,
-       "gf": 12,
-       "pts": 5
+       "k": "Last 5",
+       "h": "WLWWW",
+       "a": "LWLWW"
       }
      ]
     }
    },
    "th": {
-    "tag": "LaLiga",
+    "tag": "NFL",
     "headline": [
-     "15th v 11th",
-     "2 points apart"
+     "9-1 v 6-4",
+     "1st v 8th in the National Football"
     ]
    }
   },
