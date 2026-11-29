@@ -377,6 +377,406 @@
      "at the bottom"
     ]
    }
+  },
+  "3": {
+   "league": "epl",
+   "event": "401879229",
+   "note": "Everton vs Liverpool, 2026-11-29T12:00:00Z",
+   "angle": {
+    "tag": "Merseyside derby",
+    "strap": "Merseyside derby: 9th v 4th in the Premier League",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "368",
+     "a": "364",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 11,
+       "gd": 10,
+       "gf": 17,
+       "pts": 28
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 11,
+       "gd": 17,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 11,
+       "gd": 8,
+       "gf": 22,
+       "pts": 22
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 11,
+       "gd": 8,
+       "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 12,
+       "gd": 13,
+       "gf": 24,
+       "pts": 20
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 12,
+       "gd": 8,
+       "gf": 17,
+       "pts": 20
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 11,
+       "gd": 4,
+       "gf": 18,
+       "pts": 18
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 12,
+       "gd": -1,
+       "gf": 22,
+       "pts": 16
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 11,
+       "gd": -2,
+       "gf": 12,
+       "pts": 16
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 11,
+       "gd": 1,
+       "gf": 12,
+       "pts": 15
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 12,
+       "gd": -3,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 11,
+       "gd": 2,
+       "gf": 13,
+       "pts": 14
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 11,
+       "gd": -3,
+       "gf": 15,
+       "pts": 13
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 12,
+       "gd": -5,
+       "gf": 12,
+       "pts": 12
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 12,
+       "gd": -7,
+       "gf": 17,
+       "pts": 12
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 12,
+       "gd": -11,
+       "gf": 13,
+       "pts": 12
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 11,
+       "gd": -2,
+       "gf": 11,
+       "pts": 11
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 11,
+       "gd": -9,
+       "gf": 8,
+       "pts": 9
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 12,
+       "gd": -13,
+       "gf": 14,
+       "pts": 8
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 11,
+       "gd": -15,
+       "gf": 12,
+       "pts": 7
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Merseyside derby",
+    "headline": [
+     "Merseyside derby",
+     "9th v 4th, 5 points apart"
+    ]
+   }
+  },
+  "4": {
+   "league": "champ",
+   "event": "401880128",
+   "note": "Swansea City vs Cardiff City, 2026-11-29T12:00:00Z",
+   "angle": {
+    "tag": "South Wales derby",
+    "strap": "South Wales derby: 11th v 18th in the EFL Championship",
+    "mod": {
+     "type": "table",
+     "title": "EFL Championship · as it stands",
+     "h": "318",
+     "a": "347",
+     "rows": [
+      {
+       "id": "369",
+       "n": "Boro",
+       "p": 18,
+       "gd": 12,
+       "gf": 34,
+       "pts": 35
+      },
+      {
+       "id": "380",
+       "n": "Wolves",
+       "p": 18,
+       "gd": 12,
+       "gf": 31,
+       "pts": 35
+      },
+      {
+       "id": "383",
+       "n": "West Brom",
+       "p": 18,
+       "gd": 11,
+       "gf": 29,
+       "pts": 35
+      },
+      {
+       "id": "336",
+       "n": "Stoke",
+       "p": 18,
+       "gd": 7,
+       "gf": 27,
+       "pts": 35
+      },
+      {
+       "id": "392",
+       "n": "Birmingham",
+       "p": 18,
+       "gd": 13,
+       "gf": 32,
+       "pts": 32
+      },
+      {
+       "id": "376",
+       "n": "Southampton",
+       "p": 18,
+       "gd": 18,
+       "gf": 34,
+       "pts": 31
+      },
+      {
+       "id": "334",
+       "n": "QPR",
+       "p": 18,
+       "gd": 7,
+       "gf": 27,
+       "pts": 29
+      },
+      {
+       "id": "365",
+       "n": "Blackburn",
+       "p": 18,
+       "gd": 1,
+       "gf": 26,
+       "pts": 28
+      },
+      {
+       "id": "371",
+       "n": "West Ham",
+       "p": 18,
+       "gd": 14,
+       "gf": 39,
+       "pts": 27
+      },
+      {
+       "id": "398",
+       "n": "Sheffield Utd",
+       "p": 18,
+       "gd": 6,
+       "gf": 27,
+       "pts": 27
+      },
+      {
+       "id": "318",
+       "n": "Swansea",
+       "p": 17,
+       "gd": 3,
+       "gf": 25,
+       "pts": 27
+      },
+      {
+       "id": "381",
+       "n": "Norwich City",
+       "p": 18,
+       "gd": 9,
+       "gf": 36,
+       "pts": 26
+      },
+      {
+       "id": "385",
+       "n": "Portsmouth",
+       "p": 18,
+       "gd": 2,
+       "gf": 22,
+       "pts": 26
+      },
+      {
+       "id": "352",
+       "n": "Wrexham",
+       "p": 18,
+       "gd": 0,
+       "gf": 21,
+       "pts": 25
+      },
+      {
+       "id": "358",
+       "n": "Bolton",
+       "p": 18,
+       "gd": -9,
+       "gf": 26,
+       "pts": 21
+      },
+      {
+       "id": "372",
+       "n": "Charlton",
+       "p": 18,
+       "gd": -8,
+       "gf": 18,
+       "pts": 20
+      },
+      {
+       "id": "333",
+       "n": "Bristol City",
+       "p": 18,
+       "gd": -11,
+       "gf": 17,
+       "pts": 19
+      },
+      {
+       "id": "347",
+       "n": "Cardiff",
+       "p": 17,
+       "gd": -5,
+       "gf": 28,
+       "pts": 18
+      },
+      {
+       "id": "391",
+       "n": "Millwall",
+       "p": 18,
+       "gd": -7,
+       "gf": 24,
+       "pts": 18
+      },
+      {
+       "id": "395",
+       "n": "Watford",
+       "p": 18,
+       "gd": -15,
+       "gf": 13,
+       "pts": 16
+      },
+      {
+       "id": "314",
+       "n": "Lincoln City",
+       "p": 18,
+       "gd": -16,
+       "gf": 15,
+       "pts": 16
+      },
+      {
+       "id": "379",
+       "n": "Burnley",
+       "p": 18,
+       "gd": -10,
+       "gf": 25,
+       "pts": 14
+      },
+      {
+       "id": "394",
+       "n": "Preston",
+       "p": 18,
+       "gd": -13,
+       "gf": 19,
+       "pts": 13
+      },
+      {
+       "id": "374",
+       "n": "Derby",
+       "p": 18,
+       "gd": -21,
+       "gf": 14,
+       "pts": 11
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "South Wales derby",
+    "headline": [
+     "South Wales derby",
+     "11th v 18th, 9 points apart"
+    ]
+   }
   }
  },
  "fit": {
