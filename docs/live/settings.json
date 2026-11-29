@@ -211,44 +211,43 @@
    }
   },
   "5": {
-   "league": "nhl",
-   "event": "401892815",
-   "note": "Pittsburgh Penguins vs Toronto Maple Leafs, 2026-11-29T00:00:00Z",
+   "league": "nba",
+   "event": "401910049",
+   "note": "Milwaukee Bucks vs Oklahoma City Thunder, 2026-11-29T01:00:00Z",
    "angle": {
-    "tag": "NHL",
-    "strap": "Penguins 8-15-2, Maple Leafs 10-14-3",
+    "tag": "NBA",
+    "strap": "Bucks 2-18, Thunder 10-9",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "8-15-2",
-       "a": "10-14-3"
+       "h": "2-18",
+       "a": "10-9"
       },
       {
-       "k": "East seed",
-       "h": "16th",
-       "a": "13th"
+       "k": "Conf. seed",
+       "h": "15th",
+       "a": "9th"
       },
       {
        "k": "Streak",
-       "h": "W1",
-       "a": "W2"
+       "h": "L2",
+       "a": "L3"
       },
       {
        "k": "Last 10",
-       "h": "3-7-0",
-       "a": "2-7-1"
+       "h": "1-9",
+       "a": "3-7"
       }
      ]
     }
    },
    "th": {
-    "tag": "NHL",
+    "tag": "NBA",
     "headline": [
-     "8-15-2 v 10-14-3",
-     "16th v 13th in the East"
+     "2-18 v 10-9"
     ]
    }
   },
