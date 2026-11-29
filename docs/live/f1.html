@@ -152,8 +152,30 @@ function testStep(d) {
   let gap = 0; const res = T.order.map((r, k) => { if (k) gap += 0.6 + Math.random() * 3.2; return { ...r, pos: k + 1, laps: T.lap, time: k ? `+${gap.toFixed(3)}` : 'LEADER' }; });
   g.sess = g.sess.map((x) => (x.k === 'race' ? { ...x, s: 'in', res } : x)); d.live = true; return d;
 }
+// 29 Nov 2026, first race on air: eight minutes after lights out our own feed still said "Not Started" and showed the grid, while
+// ESPN's scoreboard already had the running order and the lap. The order and lap are taken from
+// ESPN while the race is on (teams, grid places and ids stay ours, matched by driver name). ESPN gives no gaps or pit stops, so those columns stay empty.
+async function espnRace(d) {
+  const race = (d.gp?.sess || []).find((x) => x.k === 'race'); if (!race) return d;
+  if (race.s === 'post') return d;
+  try {
+    const e = await (await fetch('https://site.api.espn.com/apis/site/v2/sports/racing/f1/scoreboard?t=' + Date.now(), { cache: 'no-store' })).json();
+    const c = (e.events || []).flatMap((x) => x.competitions || []).find((x) => x.type?.abbreviation === 'Race' && Math.abs(Date.parse(x.date) / 1000 - race.ts) < 6 * 3600);
+    const st = c?.status?.type?.state; if (!c || (st !== 'in' && st !== 'post')) return d;
+    const key = (n) => String(n || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim().split(/\s+/).pop(), by = {};
+    (race.res || []).forEach((r) => { by[key(r.name)] = r; });
+    const lap = +c.status.period || 0;
+    // 16:10 UTC, lap 5: our feed went live but put Hulkenberg (16th on the grid) 2nd; its places were in order of the gap figure, not
+    // of the race. So while the race is on the ORDER is always ESPN's; a driver keeps our feed's gap only when both agree on his place.
+    const res = c.competitors.slice().sort((x, y) => x.order - y.order).map((x, i) => { const o = by[key(x.athlete?.displayName)] || { name: x.athlete?.displayName || '', team: '', grid: null };
+      return { ...o, pos: i + 1, laps: o.laps || lap || null, time: i === 0 ? 'LEADER' : (o.pos === i + 1 && o.time ? o.time : ''), pit: o.pit ?? null }; });
+    if (res.length < 10) return d;
+    d.gp.sess = d.gp.sess.map((x) => (x.k === 'race' ? { ...x, s: st, status: st === 'in' ? 'Lap ' + lap : 'Finished', res } : x)); d.live = st === 'in';
+  } catch (e) { /* our own feed only */ }
+  return d;
+}
 async function tick() {
-  try { let d = await (await fetch(`${FEED}?t=${Date.now()}`, { cache: 'no-store' })).json(); if (TEST) d = testStep(d);
+  try { let d = await (await fetch(`${FEED}?t=${Date.now()}`, { cache: 'no-store' })).json(); if (TEST) d = testStep(d); else d = await espnRace(d);
     const a = D && (D.gp.sess || []).find((x) => x.k === shownKey), b = (d.gp.sess || []).find((x) => x.k === shownKey);
     prev = D; D = d; const s = pick(d.gp); diff(a, b, s || {}); } catch (e) { /* keep the last picture */ }
   render();
