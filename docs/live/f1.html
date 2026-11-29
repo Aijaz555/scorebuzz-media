@@ -50,6 +50,15 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:
 </style></head><body><div id="app"></div>
 <script>
 {      // in a block: app.html writes this page over itself, and its own top-level names (q, ...) are still declared
+// 29 Nov 2026 (owner, first race on air: "points table on right is not visible"): the board is laid out at 1920x1080 and the
+// stream's web layer is not that size, so the right-hand column fell off the edge. The whole page is now scaled to the window
+// (stretched to fill it on a stream slot, like the other stream pages).
+function fit() { const x = innerWidth / 1920, y = innerHeight / 1080, k = Math.min(x, y), fill = /[?&](slot|fit=fill)/.test(location.search);
+  const h = document.documentElement.style; h.width = '100vw'; h.height = '100vh';
+  document.body.style.transformOrigin = '0 0'; document.body.style.transform = fill ? `scale(${x},${y})` : `scale(${k})`; }
+addEventListener('resize', fit); fit(); setTimeout(fit, 500);
+// remote reload, as on the other stream pages: a change of "reload" in settings.json reloads this page (it had no way to pick up a fix)
+{ let seen; setInterval(() => { fetch('https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/settings.json?t=' + Date.now(), { cache: 'no-store' }).then((r) => r.json()).then((c2) => { if (seen === undefined) seen = c2.reload ?? null; else if ((c2.reload ?? null) !== seen) location.reload(); }).catch(() => {}); }, 60000); }
 const q = new URLSearchParams(location.search), TEST = q.get('test') === 'race', FEED = 'https://scorebuzz.net/api/live/formula-one.json';
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const nth = (v) => { const e = ['th', 'st', 'nd', 'rd'], m = v % 100; return v + (e[(m - 20) % 10] || e[m] || e[0]); };
