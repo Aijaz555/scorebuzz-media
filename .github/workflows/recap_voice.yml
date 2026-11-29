@@ -1,0 +1,38 @@
+name: Recap voice (demo)
+# Speaks the lines of a match recap (tools/recap/lines/<name>.json, one string per scene) with a neural voice and puts the MP3s
+# on the branch "recap-voice" (voice/<name>/v0.mp3 ...). Runs here because the build machine cannot reach the speech service.
+# Demo only: edge-tts uses Microsoft Edge's read-aloud voices; for regular uploads a licensed speech service is to be used.
+on:
+  workflow_dispatch:
+    inputs:
+      name: { description: "lines file name without .json", default: "demo" }
+      voice: { description: "voice", default: "en-GB-RyanNeural" }
+      rate: { description: "speed, e.g. +0% or +6%", default: "+4%" }
+permissions:
+  contents: write
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q edge-tts
+      - env:
+          NAME: ${{ github.event.inputs.name }}
+          VOICE: ${{ github.event.inputs.voice }}
+          RATE: ${{ github.event.inputs.rate }}
+        run: |
+          python3 - <<'P'
+          import asyncio, json, os, edge_tts
+          name, voice, rate = os.environ['NAME'], os.environ['VOICE'], os.environ['RATE']
+          lines = json.load(open(f'tools/recap/lines/{name}.json'))
+          os.makedirs(f'out/voice/{name}', exist_ok=True)
+          async def go():
+              for i, t in enumerate(lines):
+                  await edge_tts.Communicate(t, voice, rate=rate).save(f'out/voice/{name}/v{i}.mp3')
+          asyncio.run(go())
+          print(len(lines), 'lines spoken with', voice)
+          P
+          cd out && git init -q && git checkout -q -b recap-voice && git add -A
+          git -c user.name=scorebuzz-bot -c user.email=bot@users.noreply.github.com commit -qm "recap voice: $NAME ($VOICE)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" recap-voice
