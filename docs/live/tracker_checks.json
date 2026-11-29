@@ -2909,16 +2909,6 @@
   "reason": "ok (contrast 77)",
   "at": "2026-11-28T23:10:27+00:00"
  },
- "401892820": {
-  "slot": "1",
-  "league": "nhl",
-  "game": "Avalanche v Sharks",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/avalanche-vs-sharks-401892820/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 80)",
-  "at": "2026-11-29T03:11:28+00:00"
- },
  "401892818": {
   "slot": "2",
   "league": "nhl",
@@ -2928,26 +2918,6 @@
   "status": "ok",
   "reason": "ok (contrast 88)",
   "at": "2026-11-29T03:11:31+00:00"
- },
- "401892821": {
-  "slot": "3",
-  "league": "nhl",
-  "game": "Kings v Ducks",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/kings-vs-ducks-401892821/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 86)",
-  "at": "2026-11-29T03:11:34+00:00"
- },
- "401892819": {
-  "slot": "4",
-  "league": "nhl",
-  "game": "Stars v Mammoth",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/stars-vs-mammoth-401892819/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 88)",
-  "at": "2026-11-29T03:11:37+00:00"
  },
  "401910049": {
   "slot": "5",
@@ -2969,16 +2939,6 @@
   "reason": "no tracker card on the match page",
   "at": "2026-11-29T03:13:21+00:00"
  },
- "401892822": {
-  "slot": "8",
-  "league": "nhl",
-  "game": "Kraken v Oilers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/kraken-vs-oilers-401892822/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 83)",
-  "at": "2026-11-29T03:13:24+00:00"
- },
  "401910050": {
   "slot": "9",
   "league": "nba",
@@ -2998,5 +2958,45 @@
   "status": "ok",
   "reason": "ok (contrast 64)",
   "at": "2026-11-29T03:13:30+00:00"
+ },
+ "401892820": {
+  "slot": "1",
+  "league": "nhl",
+  "game": "Avalanche v Sharks",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/avalanche-vs-sharks-401892820/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 88)",
+  "at": "2026-11-29T03:47:49+00:00"
+ },
+ "401892821": {
+  "slot": "3",
+  "league": "nhl",
+  "game": "Kings v Ducks",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/kings-vs-ducks-401892821/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 81)",
+  "at": "2026-11-29T03:47:52+00:00"
+ },
+ "401892819": {
+  "slot": "4",
+  "league": "nhl",
+  "game": "Stars v Mammoth",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/stars-vs-mammoth-401892819/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 82)",
+  "at": "2026-11-29T03:47:55+00:00"
+ },
+ "401892822": {
+  "slot": "8",
+  "league": "nhl",
+  "game": "Kraken v Oilers",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/kraken-vs-oilers-401892822/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 88)",
+  "at": "2026-11-29T03:47:58+00:00"
  }
 }
