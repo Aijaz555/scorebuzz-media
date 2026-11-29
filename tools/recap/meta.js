@@ -8,7 +8,7 @@ const goalsLine = R.goals.length ? 'Goals: ' + R.goals.map((g) => `${g.scorer} $
 const date = new Date(M.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const tag = (s) => '#' + s.normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]/g, '');
 const description = [
-  `${M.home.name} ${M.home.score}-${M.away.score} ${M.away.name} · ${M.league} · ${M.venue}${M.city ? ', ' + M.city : ''} · ${date}`, '',
+  `${M.home.name} vs ${M.away.name} ${M.home.score}-${M.away.score}: match recap from ${M.lg || M.league}, ${date}, at ${M.venue}${M.city ? ', ' + M.city : ''}.`, '',
   R.scenes[0].say.replace(/\b(nil|one|two|three|four|five|six|seven|eight|nine) (nil|one|two|three|four|five|six|seven|eight|nine)\b/g, () => `${Math.max(M.home.score, M.away.score)}-${Math.min(M.home.score, M.away.score)}`), goalsLine, '',
   'The story of the match in data: how each goal was scored and from where, the flow of the game, every shot, the key numbers and what the result means for the table.', '',
   'Chapters', ...ch, '',

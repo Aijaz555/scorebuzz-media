@@ -12,7 +12,7 @@ const lum = (h) => { const n = parseInt(h, 16); return (0.299 * (n >> 16) + 0.58
 const colour = (t, other) => { let c = (t.color || '888888').toLowerCase(), alt = (t.alternateColor || '').toLowerCase();
   if (c === '0000ff') c = '2f6bff'; if (lum(c) < 0.16 && alt && lum(alt) > 0.2) c = alt; if (other && c === other) c = alt || 'c8f03c'; return '#' + c; };
 const hc = colour(H.team), ac = colour(A.team, hc.slice(1));
-const team = (c, col) => ({ name: c.team.displayName, abbr: c.team.abbreviation, color: col, score: +c.score });
+const team = (c, col) => ({ name: c.team.displayName, sn: c.team.shortDisplayName || c.team.displayName, abbr: c.team.abbreviation, color: col, score: +c.score });
 const M = { league: (d.header.league || {}).name || '', home: team(H, hc), away: team(A, ac), venue: d.gameInfo?.venue?.fullName || '', city: d.gameInfo?.venue?.address?.city || '',
   attendance: d.gameInfo?.attendance || 0, date: comp.date, event, espn: league };
 const side = (name) => (name === H.team.displayName ? 'h' : name === A.team.displayName ? 'a' : null);
@@ -38,14 +38,19 @@ const NUM = ['nil', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eigh
 const sayScore = (a, b) => `${NUM[a] ?? a} ${NUM[b] ?? b}`;
 const goals = plays.filter((p) => /^Goal|Penalty - Scored|Own Goal/.test(p.type?.text || '')).map((p) => {
   const s = side(p.team?.displayName), tx = p.text || '', q = xy(p, s) || [s === 'h' ? 88 : 12, 50];
-  const own = /own goal/i.test(tx); if ((s === 'h') !== own) hs++; else as++;
+  // ESPN files an own goal under the side that GAINS it ("Own Goal by X, <his club>"), so the side is right as it stands
+  const own = /own goal/i.test(p.type.text + ' ' + tx); if (s === 'h') hs++; else as++;
+  const esc = (n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), run = new RegExp(esc(H.team.displayName) + ' (\\d+), ' + esc(A.team.displayName) + ' (\\d+)').exec(tx); if (run) { hs = +run[1]; as = +run[2]; }      // the running score as the feed states it
+  const ownBy = own ? (/Own Goal by ([^,]+),/i.exec(tx) || [])[1] : '';
   const foot = /left footed/.test(tx) ? 'left' : /right footed/.test(tx) ? 'right' : /header/.test(tx) ? 'head' : '', pen = /penalty/i.test(p.type.text + tx);
   const from = /very close range/.test(tx) ? 'close' : /outside the box/.test(tx) ? 'outside' : /left side of the box/.test(tx) ? 'leftbox' : /right side of the box/.test(tx) ? 'rightbox' : /six yard box/.test(tx) ? 'six' : /centre of the box/.test(tx) ? 'centre' : /long range|more than \d+ yards/.test(tx) ? 'long' : '';
   const to = (/to the (bottom|top|high|centre)[a-z ]*?(left|right|centre)/.exec(tx) || []).slice(1).join(' ');
   const how = /fast break/.test(tx) ? 'break' : /following a corner/.test(tx) ? 'corner' : /set piece/.test(tx) ? 'setpiece' : /with a cross/.test(tx) ? 'cross' : /through ball/.test(tx) ? 'through' : /headed pass/.test(tx) ? 'headed' : pen ? 'penalty' : '';
-  return { min: Math.floor(min(p)), minSay: minSay(p), s: own ? (s === 'h' ? 'a' : 'h') : s, scorer: who(p, 0), assist: /Assisted by/.test(tx) ? who(p, 1) : '', x: +q[0].toFixed(1), y: +q[1].toFixed(1), gy: p.goalPositionY ?? 50,
+  return { min: Math.floor(min(p)), minSay: minSay(p), s, scorer: ownBy || who(p, 0), assist: /Assisted by/.test(tx) ? who(p, 1) : '', x: +q[0].toFixed(1), y: +q[1].toFixed(1), gy: p.goalPositionY ?? 50,
     foot, from, to, how, pen, own, h: hs, a: as };
 });
+// never publish a wrong score: the goals found must add up to the official result
+if (hs !== +H.score || as !== +A.score) { console.error(`goals found (${hs}-${as}) do not match the official score (${H.score}-${A.score}); no recap`); process.exit(2); }
 const moments = plays.filter((p) => /Red Card|Woodwork|^VAR|Penalty - (Missed|Saved)/.test(p.type?.text || '')).map((p) => ({ min: Math.floor(min(p)), minSay: minSay(p), s: side(p.team?.displayName), type: p.type.text, who: /^VAR/.test(p.type.text) ? '' : who(p, 0), second: /second yellow/i.test(p.text || ''), noPen: /No Penalty/i.test(p.text || ''), post: /post/.test(p.text || '') ? 'post' : /bar/.test(p.text || '') ? 'bar' : 'woodwork' }));
 
 // ---- stats and table ----
@@ -87,8 +92,8 @@ const fSay = (f) => f.split('-').map((n) => NUM[+n] || n).join(' ');
 const runOf = (f) => { let n = 0; for (let i = f.length - 1; i >= 0 && f[i] === f[f.length - 1]; i--) n++; return n; };
 const formLine = (n, f) => { const w = f.filter((x) => x === 'W').length, r = runOf(f), L = f[f.length - 1]; return !f.length ? '' : r >= 3 && L === 'W' ? `${n} came into this on ${NUM[r]} straight wins` : r >= 3 && L === 'L' ? `${n} had lost their last ${NUM[r]}` : `${n} had won ${NUM[w]} of their last ${NUM[f.length]}`; };
 const say = (id, text, extra = {}) => scenes.push({ id, say: text.replace(/\s+/g, ' ').trim(), ...extra });
-if (!win) say('title', `${hN} and ${aN} shared the points at ${M.venue}. It finished ${sayScore(hs, as)} in ${M.league.replace(/^Spanish |^English |^Italian |^German |^French /, '')}.`);
-else if (upset) say('title', `A shock at the ${M.venue}. ${LN}, ${ORD(rL)} in the table, beaten ${sayScore(ws, ls)} ${win === 'a' ? 'at home ' : ''}by ${WN}.`);
+if (!win) say('title', `${hN} and ${aN} shared the points at ${M.venue}. It finished ${sayScore(hs, as)}.`);
+else if (upset) say('title', `A shock at ${/^(Santiago|Estadio|Stade|Stadio)/.test(M.venue) ? 'the ' : ''}${M.venue}. ${LN}, ${ORD(rL)} in the table, beaten ${sayScore(ws, ls)} ${win === 'a' ? 'at home ' : ''}by ${WN}.`);
 else say('title', `${WN} beat ${LN} ${sayScore(ws, ls)} at ${M.venue}.`);
 if (fh.length && fa.length) say('form', `${formLine(hN, fh)}. ${formLine(aN, fa)}.`);
 if (lu.h.p.length === 11 && lu.a.p.length === 11) say('lineups', `${hN} lined up in a ${fSay(lu.h.f)}. ${aN} went with a ${fSay(lu.a.f)}.`);
@@ -98,7 +103,7 @@ else say('momentum', `This is how the match flowed. ${hN} above the line, ${aN} 
 const FROM = { close: 'from close range', outside: 'from outside the area', leftbox: 'from the left of the area', rightbox: 'from the right of the area', six: 'from inside the six yard box', centre: 'from the middle of the area', long: 'from long range' };
 goals.forEach((g, i) => {
   const tn = g.s === 'h' ? hN : aN, lead = g.h === g.a ? `${tn} are level at ${sayScore(g.h, g.a)}` : (g.s === 'h' ? g.h - g.a : g.a - g.h) === 1 && Math.min(g.h, g.a) === 0 && g.h + g.a === 1 ? `${tn} lead` : (g.s === 'h' ? g.h > g.a : g.a > g.h) ? `${tn} lead ${sayScore(Math.max(g.h, g.a), Math.min(g.h, g.a))}` : `${tn} pull one back, and it is ${sayScore(Math.max(g.h, g.a), Math.min(g.h, g.a))}`;
-  const verb = g.own ? 'turns the ball into his own net' : g.pen ? 'scores from the penalty spot' : g.foot === 'head' ? 'heads in' : g.foot ? [`finishes with his ${g.foot} foot`, `scores with his ${g.foot} foot`, `strikes with his ${g.foot} foot`, `puts it away with his ${g.foot} foot`][i % 4] : 'scores';
+  const verb = g.own ? `of ${g.s === 'h' ? aN : hN} turns the ball into his own net` : g.pen ? 'scores from the penalty spot' : g.foot === 'head' ? 'heads in' : g.foot ? [`finishes with his ${g.foot} foot`, `scores with his ${g.foot} foot`, `strikes with his ${g.foot} foot`, `puts it away with his ${g.foot} foot`][i % 4] : 'scores';
   const setup = g.how === 'break' ? ' at the end of a fast break' : g.how === 'corner' ? ' after a corner' : g.how === 'cross' ? ' from a cross' : g.how === 'through' ? ' from a through ball' : '';
   const ass = g.assist ? ` ${last(g.assist)} with the assist.` : '';
   say('goal', `${g.minSay} minutes. ${g.scorer} ${verb}${g.pen || g.own ? '' : ' ' + (FROM[g.from] || '')}${setup}.${ass} ${lead}.`, { goal: i });
@@ -118,13 +123,19 @@ say('outro', `Line-ups, full stats and live scores for every match are at score 
 const lg = M.league.replace(/^(Spanish|English|Italian|German|French|Dutch|Portuguese) /, '').replace(/^LALIGA$/, 'LaLiga'); M.lg = lg;
 const lateWin = win && goals.length && goals[goals.length - 1].min >= 85 && goals[goals.length - 1].s === win && ws - ls === 1;
 const short = (n) => n.replace(/^(FC|AFC|CF|AC|AS|SC|RC|RCD|CD|UD|SD) | (FC|CF|AFC|SC)$/g, '');
-const head = !win ? `${short(hN)} ${hs}-${as} ${short(aN)}` : upset ? `${short(WN)} Stun ${short(LN)} ${ws}-${ls}` : lateWin ? `${short(WN)} Beat ${short(LN)} ${ws}-${ls} Late On` : `${short(WN)} Beat ${short(LN)} ${ws}-${ls}`;
-let title = `${head} | Match Recap: Goals, Stats & Shot Map | ${lg}`; if (title.length > 100) title = `${head} | Match Recap | ${lg}`;
-const wShort = short(win ? WN : hN).split(' ').pop();
-const thumb = { hook: !win ? 'Points shared' : upset ? `${wShort} stun ${short(LN).split(' ').pop()}` : lateWin ? `${wShort} win it late` : `${wShort} take the points`, hi: !win ? 'SHARED' : upset ? 'STUN' : lateWin ? 'LATE' : wShort.toUpperCase(),
+// SEO (owner 30 Nov 2026: "proper seo title, description, keywords"): the search people type is "<home> vs <away>", so the title
+// starts with exactly that and the score, then the hook, then the league. Never "highlights" (no footage).
+const SW = short(win ? (win === 'h' ? M.home.sn : M.away.sn) : M.home.sn), SL = short(win === 'h' ? M.away.sn : M.home.sn);
+const vs = `${short(hN)} vs ${short(aN)} ${hs}-${as}`;
+const hookT = !win ? (hs + as >= 4 ? `${hs + as}-Goal Draw` : hs + as === 0 ? 'Goalless Draw' : 'Points Shared') : upset ? `${SW} Stun ${SL}` : lateWin ? `Late Winner for ${SW}` : ws - ls >= 3 ? `${SW} Run Riot` : `${SW} Take the Points`;
+let title = `${vs} | ${hookT} | ${lg} Match Recap`; if (title.length > 100) title = `${short(M.home.sn)} vs ${short(M.away.sn)} ${hs}-${as} | ${hookT} | ${lg} Match Recap`; if (title.length > 100) title = `${vs} | ${lg} Match Recap`;
+const thumb = { hook: !win ? (hs + as >= 4 ? `${hs + as} goals shared` : 'Points shared') : upset ? `${SW} stun ${SL}` : lateWin ? `${SW} win it late` : ws - ls >= 3 ? `${SW} run riot` : `${SW} take the points`,
+  hi: !win ? 'SHARED' : upset ? 'STUN' : lateWin ? 'LATE' : ws - ls >= 3 ? 'RIOT' : 'POINTS',
   sticker: upset ? 'UPSET' : hs + as >= 5 ? `${hs + as} GOALS` : lateWin ? 'LATE WINNER' : moments.some((m) => /Red/.test(m.type)) ? 'RED CARD' : 'FULL TIME' };
 const scorers = [...new Set(goals.filter((g) => !g.own).map((g) => g.scorer))];
-const tags = [...new Set([`${short(hN)} vs ${short(aN)}`, `${short(aN)} vs ${short(hN)}`, short(hN), short(aN), ...scorers.slice(0, 4), lg, `${lg} match recap`, `${short(hN)} ${short(aN)} goals`, 'match recap', 'scorebuzz'])].slice(0, 12);
+const yr = new Date(comp.date).getUTCFullYear();
+const tags = [...new Set([`${short(hN)} vs ${short(aN)}`, `${short(aN)} vs ${short(hN)}`, short(hN), short(aN), `${short(hN)} vs ${short(aN)} ${hs}-${as}`, `${short(hN)} ${short(aN)} goals`, ...scorers.slice(0, 4),
+  lg, `${lg} ${yr}`, `${lg} match recap`, `${short(hN)} ${short(aN)} recap`, 'match recap', 'scorebuzz'])].filter((t) => t.length <= 60).slice(0, 15);
 fs.mkdirSync(out, { recursive: true });
 fs.writeFileSync(out + '/recap.json', JSON.stringify({ meta: M, mom, shots, goals, moments, stats, table, form: { h: fh, a: fa }, lineups: lu, next: nx, halfShots, title, thumb, tags, scorers, scenes }, null, 1));
 console.log(scenes.map((s) => `[${s.id}] ${s.say}`).join('\n'));
