@@ -1,24 +1,4 @@
 {
- "401873046": {
-  "slot": "1",
-  "league": "nfl",
-  "game": "Chargers v Texans",
-  "url": "https://scorebuzz.net/american-football/nfl/chargers-vs-texans-401873046/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 46)",
-  "at": "2026-11-09T00:08:45+00:00"
- },
- "401873049": {
-  "slot": "3",
-  "league": "nfl",
-  "game": "Patriots v Packers",
-  "url": "https://scorebuzz.net/american-football/nfl/patriots-vs-packers-401873049/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 45)",
-  "at": "2026-11-09T00:16:52+00:00"
- },
  "401873048": {
   "slot": "13",
   "league": "nfl",
@@ -2998,5 +2978,25 @@
   "status": "ok",
   "reason": "ok (contrast 42)",
   "at": "2026-11-29T21:09:05+00:00"
+ },
+ "401874994": {
+  "slot": "5",
+  "league": "seriea",
+  "game": "Como v Juventus",
+  "url": "https://scorebuzz.net/football/serie-a/como-vs-juventus-401874994/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-11-29T21:19:56+00:00"
+ },
+ "401876389": {
+  "slot": "6",
+  "league": "ligue1",
+  "game": "Lyon v Monaco",
+  "url": "https://scorebuzz.net/football/ligue-1/lyon-vs-monaco-401876389/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-11-29T21:21:37+00:00"
  }
 }
