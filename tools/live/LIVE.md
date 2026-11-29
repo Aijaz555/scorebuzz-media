@@ -833,3 +833,6 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   15:43 UTC: owner saw the right-hand column cut off (f1.html was a fixed 1920x1080 page, the web layer's window is smaller).
   f1.html now scales itself to the window and listens for `reload` in settings.json. The page on air had no way to reload, so the
   stream was stopped and started again at 15:47 UTC (new broadcast 0pPHpt6qkBA; the first one, YY5ANspGwYU, ran 16 min cropped).
+  16:12 UTC, race on: our F1 feed said "Not Started" until about lap 4, then went live with the places in the wrong order
+  (sorted by the gap figure: Hulkenberg "2nd" from 16th). f1.html now takes the running ORDER and lap from ESPN's F1 scoreboard
+  while the race is on (teams, grid, pit stops stay ours; a gap is shown only where both sources agree on the place). reload 60.
