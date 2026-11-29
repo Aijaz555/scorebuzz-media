@@ -394,1091 +394,253 @@
     ]
    }
   },
+  "3": {
+   "league": "nfl",
+   "event": "401873087",
+   "note": "Cincinnati Bengals vs New Orleans Saints, 2026-11-29T18:00:00Z",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Bengals 7-3, Saints 3-7",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-3",
+       "a": "3-7"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "4th",
+       "a": "15th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "WLWLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "7-3 v 3-7"
+    ]
+   }
+  },
+  "4": {
+   "league": "nfl",
+   "event": "401873084",
+   "note": "Minnesota Vikings vs Atlanta Falcons, 2026-11-29T18:00:00Z",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Vikings 7-3, Falcons 3-7",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-3",
+       "a": "3-7"
+      },
+      {
+       "k": "National Football seed",
+       "h": "6th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWL",
+       "a": "LWLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "7-3 v 3-7",
+     "6th v 14th in the National Football"
+    ]
+   }
+  },
+  "5": {
+   "league": "nfl",
+   "event": "401873088",
+   "note": "Indianapolis Colts vs New York Giants, 2026-11-29T18:00:00Z",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Colts 3-8, Giants 6-3-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "3-8",
+       "a": "6-3-1"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "13th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWL",
+       "a": "LWWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "3-8 v 6-3-1"
+    ]
+   }
+  },
+  "6": {
+   "league": "nfl",
+   "event": "401873090",
+   "note": "Jacksonville Jaguars vs Tennessee Titans, 2026-11-29T18:00:00Z",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Titans have lost four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-3",
+       "a": "1-9"
+      },
+      {
+       "k": "American Football seed",
+       "h": "3rd",
+       "a": "16th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L4"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWL",
+       "a": "WLLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Four defeats in a row",
+     "can the Titans end it?"
+    ]
+   }
+  },
+  "7": {
+   "league": "nfl",
+   "event": "401873085",
+   "note": "Houston Texans vs Baltimore Ravens, 2026-11-29T18:00:00Z",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Ravens have lost six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "4-6",
+       "a": "4-7"
+      },
+      {
+       "k": "American Football seed",
+       "h": "9th",
+       "a": "11th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L6"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWLW",
+       "a": "LLLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Six defeats in a row",
+     "can the Ravens end it?"
+    ]
+   }
+  },
   "8": {
-   "league": "epl",
-   "event": "401879228",
-   "note": "Fulham vs AFC Bournemouth, 2026-11-29T14:05:00Z",
+   "league": "nfl",
+   "event": "401873089",
+   "note": "Miami Dolphins vs New York Jets, 2026-11-29T18:00:00Z",
    "angle": {
-    "tag": "Premier League",
-    "strap": "17th v 7th in the Premier League",
+    "tag": "Losing run",
+    "strap": "Dolphins have lost four in a row",
     "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "370",
-     "a": "349",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 11,
-       "gd": 10,
-       "gf": 17,
-       "pts": 28
+       "k": "Record",
+       "h": "1-9",
+       "a": "3-8"
       },
       {
-       "id": "331",
-       "n": "Brighton",
-       "p": 11,
-       "gd": 17,
-       "gf": 26,
-       "pts": 22
+       "k": "American Football seed",
+       "h": "15th",
+       "a": "12th"
       },
       {
-       "id": "382",
-       "n": "Man City",
-       "p": 11,
-       "gd": 8,
-       "gf": 22,
-       "pts": 22
+       "k": "Streak",
+       "h": "L4",
+       "a": "W1"
       },
       {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 11,
-       "gd": 8,
-       "gf": 18,
-       "pts": 21
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 12,
-       "gd": 13,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 12,
-       "gd": 8,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 11,
-       "gd": 4,
-       "gf": 18,
-       "pts": 18
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 12,
-       "gd": -1,
-       "gf": 22,
-       "pts": 16
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 11,
-       "gd": -2,
-       "gf": 12,
-       "pts": 16
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 11,
-       "gd": 1,
-       "gf": 12,
-       "pts": 15
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 12,
-       "gd": -3,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 11,
-       "gd": 2,
-       "gf": 13,
-       "pts": 14
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 11,
-       "gd": -3,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 12,
-       "gd": -5,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 12,
-       "gd": -7,
-       "gf": 17,
-       "pts": 12
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 12,
-       "gd": -11,
-       "gf": 13,
-       "pts": 12
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 11,
-       "gd": -2,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 11,
-       "gd": -9,
-       "gf": 8,
-       "pts": 9
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 8
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 11,
-       "gd": -15,
-       "gf": 12,
-       "pts": 7
+       "k": "Last 5",
+       "h": "WLLLL",
+       "a": "LLLLW"
       }
      ]
     }
    },
    "th": {
-    "tag": "Premier League",
+    "tag": "Losing run",
     "headline": [
-     "17th v 7th",
-     "7 points apart"
-    ]
-   }
-  },
-  "9": {
-   "league": "epl",
-   "event": "401879224",
-   "note": "Sunderland vs Tottenham Hotspur, 2026-11-29T14:05:00Z",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "Sunderland can leave the bottom three with a win",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "366",
-     "a": "367",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 11,
-       "gd": 10,
-       "gf": 17,
-       "pts": 28
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 11,
-       "gd": 17,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 11,
-       "gd": 8,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 11,
-       "gd": 8,
-       "gf": 18,
-       "pts": 21
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 12,
-       "gd": 13,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 12,
-       "gd": 8,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 11,
-       "gd": 4,
-       "gf": 18,
-       "pts": 18
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 12,
-       "gd": -1,
-       "gf": 22,
-       "pts": 16
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 11,
-       "gd": -2,
-       "gf": 12,
-       "pts": 16
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 11,
-       "gd": 1,
-       "gf": 12,
-       "pts": 15
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 12,
-       "gd": -3,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 11,
-       "gd": 2,
-       "gf": 13,
-       "pts": 14
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 11,
-       "gd": -3,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 12,
-       "gd": -5,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 12,
-       "gd": -7,
-       "gf": 17,
-       "pts": 12
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 12,
-       "gd": -11,
-       "gf": 13,
-       "pts": 12
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 11,
-       "gd": -2,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 11,
-       "gd": -9,
-       "gf": 8,
-       "pts": 9
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 8
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 11,
-       "gd": -15,
-       "gf": 12,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "Can Sunderland",
-     "climb out?"
-    ]
-   }
-  },
-  "10": {
-   "league": "epl",
-   "event": "401879230",
-   "note": "Crystal Palace vs Hull City, 2026-11-29T14:05:00Z",
-   "angle": {
-    "tag": "Premier League",
-    "strap": "20th v 12th in the Premier League",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "384",
-     "a": "306",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 11,
-       "gd": 10,
-       "gf": 17,
-       "pts": 28
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 11,
-       "gd": 17,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 11,
-       "gd": 8,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 11,
-       "gd": 8,
-       "gf": 18,
-       "pts": 21
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 12,
-       "gd": 13,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 12,
-       "gd": 8,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 11,
-       "gd": 4,
-       "gf": 18,
-       "pts": 18
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 12,
-       "gd": -1,
-       "gf": 22,
-       "pts": 16
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 11,
-       "gd": -2,
-       "gf": 12,
-       "pts": 16
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 11,
-       "gd": 1,
-       "gf": 12,
-       "pts": 15
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 12,
-       "gd": -3,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 11,
-       "gd": 2,
-       "gf": 13,
-       "pts": 14
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 11,
-       "gd": -3,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 12,
-       "gd": -5,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 12,
-       "gd": -7,
-       "gf": 17,
-       "pts": 12
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 12,
-       "gd": -11,
-       "gf": 13,
-       "pts": 12
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 11,
-       "gd": -2,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 11,
-       "gd": -9,
-       "gf": 8,
-       "pts": 9
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 8
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 11,
-       "gd": -15,
-       "gf": 12,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Premier League",
-    "headline": [
-     "20th v 12th",
-     "7 points apart"
-    ]
-   }
-  },
-  "11": {
-   "league": "epl",
-   "event": "401879231",
-   "note": "Brighton & Hove Albion vs Newcastle United, 2026-11-29T14:05:00Z",
-   "angle": {
-    "tag": "Premier League",
-    "strap": "2nd v 13th in the Premier League",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "331",
-     "a": "361",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 11,
-       "gd": 10,
-       "gf": 17,
-       "pts": 28
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 11,
-       "gd": 17,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 11,
-       "gd": 8,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 11,
-       "gd": 8,
-       "gf": 18,
-       "pts": 21
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 12,
-       "gd": 13,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 12,
-       "gd": 8,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 11,
-       "gd": 4,
-       "gf": 18,
-       "pts": 18
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 12,
-       "gd": -1,
-       "gf": 22,
-       "pts": 16
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 11,
-       "gd": -2,
-       "gf": 12,
-       "pts": 16
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 11,
-       "gd": 1,
-       "gf": 12,
-       "pts": 15
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 12,
-       "gd": -3,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 11,
-       "gd": 2,
-       "gf": 13,
-       "pts": 14
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 11,
-       "gd": -3,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 12,
-       "gd": -5,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 12,
-       "gd": -7,
-       "gf": 17,
-       "pts": 12
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 12,
-       "gd": -11,
-       "gf": 13,
-       "pts": 12
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 11,
-       "gd": -2,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 11,
-       "gd": -9,
-       "gf": 8,
-       "pts": 9
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 8
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 11,
-       "gd": -15,
-       "gf": 12,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Premier League",
-    "headline": [
-     "2nd v 13th",
-     "9 points apart"
-    ]
-   }
-  },
-  "12": {
-   "league": "seriea",
-   "event": "401874992",
-   "note": "Sassuolo vs Napoli, 2026-11-29T14:00:00Z",
-   "angle": {
-    "tag": "Serie A",
-    "strap": "17th v 9th in the Serie A",
-    "mod": {
-     "type": "table",
-     "title": "Serie A · as it stands",
-     "h": "3997",
-     "a": "114",
-     "rows": [
-      {
-       "id": "112",
-       "n": "Lazio",
-       "p": 13,
-       "gd": 20,
-       "gf": 30,
-       "pts": 35
-      },
-      {
-       "id": "110",
-       "n": "Inter Milan",
-       "p": 13,
-       "gd": 19,
-       "gf": 36,
-       "pts": 32
-      },
-      {
-       "id": "104",
-       "n": "AS Roma",
-       "p": 12,
-       "gd": 25,
-       "gf": 36,
-       "pts": 30
-      },
-      {
-       "id": "103",
-       "n": "Milan",
-       "p": 12,
-       "gd": 14,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "2572",
-       "n": "Como",
-       "p": 12,
-       "gd": 10,
-       "gf": 20,
-       "pts": 26
-      },
-      {
-       "id": "4057",
-       "n": "Frosinone",
-       "p": 13,
-       "gd": 8,
-       "gf": 28,
-       "pts": 23
-      },
-      {
-       "id": "111",
-       "n": "Juventus",
-       "p": 12,
-       "gd": 7,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "107",
-       "n": "Bologna",
-       "p": 13,
-       "gd": 2,
-       "gf": 17,
-       "pts": 19
-      },
-      {
-       "id": "114",
-       "n": "Napoli",
-       "p": 12,
-       "gd": 5,
-       "gf": 19,
-       "pts": 18
-      },
-      {
-       "id": "2925",
-       "n": "Cagliari",
-       "p": 12,
-       "gd": -7,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "3263",
-       "n": "Genoa",
-       "p": 13,
-       "gd": -7,
-       "gf": 13,
-       "pts": 16
-      },
-      {
-       "id": "105",
-       "n": "Atalanta",
-       "p": 12,
-       "gd": -3,
-       "gf": 21,
-       "pts": 15
-      },
-      {
-       "id": "239",
-       "n": "Torino",
-       "p": 13,
-       "gd": -4,
-       "gf": 16,
-       "pts": 14
-      },
-      {
-       "id": "4007",
-       "n": "Monza",
-       "p": 12,
-       "gd": -5,
-       "gf": 20,
-       "pts": 10
-      },
-      {
-       "id": "113",
-       "n": "Lecce",
-       "p": 12,
-       "gd": -13,
-       "gf": 12,
-       "pts": 10
-      },
-      {
-       "id": "109",
-       "n": "Fiorentina",
-       "p": 12,
-       "gd": -11,
-       "gf": 17,
-       "pts": 9
-      },
-      {
-       "id": "3997",
-       "n": "Sassuolo",
-       "p": 12,
-       "gd": -15,
-       "gf": 16,
-       "pts": 8
-      },
-      {
-       "id": "115",
-       "n": "Parma",
-       "p": 13,
-       "gd": -15,
-       "gf": 10,
-       "pts": 8
-      },
-      {
-       "id": "17530",
-       "n": "Venezia",
-       "p": 13,
-       "gd": -17,
-       "gf": 8,
-       "pts": 7
-      },
-      {
-       "id": "118",
-       "n": "Udinese",
-       "p": 12,
-       "gd": -13,
-       "gf": 13,
-       "pts": 6
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Serie A",
-    "headline": [
-     "17th v 9th",
-     "10 points apart"
-    ]
-   }
-  },
-  "13": {
-   "league": "ligue1",
-   "event": "401876393",
-   "note": "AJ Auxerre vs Marseille, 2026-11-29T14:00:00Z",
-   "angle": {
-    "tag": "Ligue 1",
-    "strap": "15th v 7th in the Ligue 1",
-    "mod": {
-     "type": "table",
-     "title": "Ligue 1 · as it stands",
-     "h": "172",
-     "a": "176",
-     "rows": [
-      {
-       "id": "160",
-       "n": "PSG",
-       "p": 12,
-       "gd": 15,
-       "gf": 27,
-       "pts": 29
-      },
-      {
-       "id": "6851",
-       "n": "Paris FC",
-       "p": 12,
-       "gd": 10,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "6997",
-       "n": "Brest",
-       "p": 12,
-       "gd": 8,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "166",
-       "n": "Lille",
-       "p": 12,
-       "gd": 5,
-       "gf": 15,
-       "pts": 21
-      },
-      {
-       "id": "167",
-       "n": "Lyon",
-       "p": 11,
-       "gd": 7,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "2502",
-       "n": "Nice",
-       "p": 12,
-       "gd": 5,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "176",
-       "n": "Marseille",
-       "p": 11,
-       "gd": 7,
-       "gf": 24,
-       "pts": 18
-      },
-      {
-       "id": "175",
-       "n": "Lens",
-       "p": 12,
-       "gd": 5,
-       "gf": 23,
-       "pts": 17
-      },
-      {
-       "id": "174",
-       "n": "Monaco",
-       "p": 11,
-       "gd": 2,
-       "gf": 14,
-       "pts": 17
-      },
-      {
-       "id": "169",
-       "n": "Rennes",
-       "p": 11,
-       "gd": 0,
-       "gf": 22,
-       "pts": 17
-      },
-      {
-       "id": "273",
-       "n": "Lorient",
-       "p": 12,
-       "gd": -1,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "179",
-       "n": "Toulouse",
-       "p": 11,
-       "gd": 1,
-       "gf": 16,
-       "pts": 14
-      },
-      {
-       "id": "2697",
-       "n": "Le Mans",
-       "p": 12,
-       "gd": -5,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "180",
-       "n": "Strasbourg",
-       "p": 12,
-       "gd": -3,
-       "gf": 21,
-       "pts": 13
-      },
-      {
-       "id": "172",
-       "n": "Auxerre",
-       "p": 11,
-       "gd": -11,
-       "gf": 14,
-       "pts": 11
-      },
-      {
-       "id": "170",
-       "n": "Troyes",
-       "p": 12,
-       "gd": -11,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "7868",
-       "n": "Angers",
-       "p": 12,
-       "gd": -17,
-       "gf": 11,
-       "pts": 8
-      },
-      {
-       "id": "3236",
-       "n": "Le Havre AC",
-       "p": 12,
-       "gd": -17,
-       "gf": 11,
-       "pts": 2
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Ligue 1",
-    "headline": [
-     "15th v 7th",
-     "7 points apart"
+     "Four defeats in a row",
+     "can the Dolphins end it?"
     ]
    }
   },
