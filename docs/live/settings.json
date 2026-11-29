@@ -692,186 +692,44 @@
    }
   },
   "10": {
-   "league": "seriea",
-   "event": "401874769",
-   "note": "AS Roma vs Monza, 2026-11-29T17:00:00Z",
+   "league": "nfl",
+   "event": "401873093",
+   "note": "Los Angeles Chargers vs New England Patriots, 2026-11-29T21:05:00Z",
    "angle": {
-    "tag": "Serie A",
-    "strap": "3rd v 14th in the Serie A",
+    "tag": "NFL",
+    "strap": "Chargers 1-9, Patriots 5-5",
     "mod": {
-     "type": "table",
-     "title": "Serie A · as it stands",
-     "h": "104",
-     "a": "4007",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "112",
-       "n": "Lazio",
-       "p": 13,
-       "gd": 20,
-       "gf": 30,
-       "pts": 35
+       "k": "Record",
+       "h": "1-9",
+       "a": "5-5"
       },
       {
-       "id": "110",
-       "n": "Inter Milan",
-       "p": 13,
-       "gd": 19,
-       "gf": 36,
-       "pts": 32
+       "k": "American Football seed",
+       "h": "14th",
+       "a": "8th"
       },
       {
-       "id": "104",
-       "n": "AS Roma",
-       "p": 12,
-       "gd": 25,
-       "gf": 36,
-       "pts": 30
+       "k": "Streak",
+       "h": "L1",
+       "a": "L2"
       },
       {
-       "id": "103",
-       "n": "Milan",
-       "p": 12,
-       "gd": 14,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "2572",
-       "n": "Como",
-       "p": 12,
-       "gd": 10,
-       "gf": 20,
-       "pts": 26
-      },
-      {
-       "id": "4057",
-       "n": "Frosinone",
-       "p": 13,
-       "gd": 8,
-       "gf": 28,
-       "pts": 23
-      },
-      {
-       "id": "111",
-       "n": "Juventus",
-       "p": 12,
-       "gd": 7,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "114",
-       "n": "Napoli",
-       "p": 13,
-       "gd": 5,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "107",
-       "n": "Bologna",
-       "p": 13,
-       "gd": 2,
-       "gf": 17,
-       "pts": 19
-      },
-      {
-       "id": "2925",
-       "n": "Cagliari",
-       "p": 12,
-       "gd": -7,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "3263",
-       "n": "Genoa",
-       "p": 13,
-       "gd": -7,
-       "gf": 13,
-       "pts": 16
-      },
-      {
-       "id": "105",
-       "n": "Atalanta",
-       "p": 12,
-       "gd": -3,
-       "gf": 21,
-       "pts": 15
-      },
-      {
-       "id": "239",
-       "n": "Torino",
-       "p": 13,
-       "gd": -4,
-       "gf": 16,
-       "pts": 14
-      },
-      {
-       "id": "4007",
-       "n": "Monza",
-       "p": 12,
-       "gd": -5,
-       "gf": 20,
-       "pts": 10
-      },
-      {
-       "id": "113",
-       "n": "Lecce",
-       "p": 12,
-       "gd": -13,
-       "gf": 12,
-       "pts": 10
-      },
-      {
-       "id": "109",
-       "n": "Fiorentina",
-       "p": 13,
-       "gd": -12,
-       "gf": 17,
-       "pts": 9
-      },
-      {
-       "id": "118",
-       "n": "Udinese",
-       "p": 13,
-       "gd": -12,
-       "gf": 14,
-       "pts": 9
-      },
-      {
-       "id": "3997",
-       "n": "Sassuolo",
-       "p": 13,
-       "gd": -15,
-       "gf": 16,
-       "pts": 9
-      },
-      {
-       "id": "115",
-       "n": "Parma",
-       "p": 13,
-       "gd": -15,
-       "gf": 10,
-       "pts": 8
-      },
-      {
-       "id": "17530",
-       "n": "Venezia",
-       "p": 13,
-       "gd": -17,
-       "gf": 8,
-       "pts": 7
+       "k": "Last 5",
+       "h": "LLLWL",
+       "a": "WLWLL"
       }
      ]
     }
    },
    "th": {
-    "tag": "Serie A",
+    "tag": "NFL",
     "headline": [
-     "3rd v 14th",
-     "20 points apart"
+     "1-9 v 5-5",
+     "14th v 8th in the American Football"
     ]
    }
   }
