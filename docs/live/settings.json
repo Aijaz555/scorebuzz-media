@@ -70,34 +70,34 @@
   },
   "2": {
    "league": "nba",
-   "event": "401910052",
-   "note": "San Antonio Spurs vs Boston Celtics, 2026-11-29T21:00:00Z",
+   "event": "401910058",
+   "note": "Portland Trail Blazers vs New Orleans Pelicans, 2026-11-29T23:00:00Z",
    "angle": {
     "tag": "NBA",
-    "strap": "Spurs 16-4, Celtics 12-7",
+    "strap": "Trail Blazers 13-6, Pelicans 6-14",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "16-4",
-       "a": "12-7"
+       "h": "13-6",
+       "a": "6-14"
       },
       {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "4th"
+       "k": "West seed",
+       "h": "6th",
+       "a": "12th"
       },
       {
        "k": "Streak",
-       "h": "W1",
-       "a": "L1"
+       "h": "W3",
+       "a": "W1"
       },
       {
        "k": "Last 10",
-       "h": "8-2",
-       "a": "5-5"
+       "h": "7-3",
+       "a": "2-8"
       }
      ]
     }
@@ -105,7 +105,8 @@
    "th": {
     "tag": "NBA",
     "headline": [
-     "16-4 v 12-7"
+     "13-6 v 6-14",
+     "6th v 12th in the West"
     ]
    }
   },
