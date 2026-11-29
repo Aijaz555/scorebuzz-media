@@ -12,6 +12,7 @@ const R = JSON.parse(fs.readFileSync(dir + '/timed.json', 'utf8'));
     const f = path.join(ROOT, 'docs', u.pathname); if (fs.existsSync(f)) return r.fulfill({ status: 200, body: fs.readFileSync(f), contentType: 'font/woff2' });
     r.abort(); });
   await p.goto('http://sb.test/'); await p.waitForFunction('window.__ready === 1');
+  if (a.includes('--thumb')) { await p.evaluate(() => __thumb()); await p.screenshot({ path: dir + '/thumb_full.jpg', type: 'jpeg', quality: 92 }); execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', dir + '/thumb_full.jpg', '-vf', 'scale=1280:720', '-q:v', '3', out]); await b.close(); console.log('wrote', out); return; }
   if (stills) { for (const t of stills.split(',')) { await p.evaluate((x) => __draw(x), +t); await p.screenshot({ path: `${dir}/still_${t}.jpg`, type: 'jpeg', quality: 80 }); } await b.close(); return; }
   const fd = dir + '/frames'; fs.rmSync(fd, { recursive: true, force: true }); fs.mkdirSync(fd);
   const n = Math.ceil(R.total * FPS);

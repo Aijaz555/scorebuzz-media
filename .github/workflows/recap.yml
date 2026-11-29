@@ -1,0 +1,67 @@
+name: Match recap video
+# Makes one match recap video from ESPN data and commits it: videos/recaps/<date>/<event>.mp4, .jpg (thumbnail), .json (title,
+# description with chapters, tags). Steps are the scripts in tools/recap/ (see its README). Runs here because the voice service
+# and the render both need an open network and a few minutes of CPU. Publishing is done afterwards by the recap task (Metricool).
+on:
+  workflow_dispatch:
+    inputs:
+      league: { description: "ESPN league code, e.g. eng.1", required: true }
+      event: { description: "ESPN event id", required: true }
+      voice: { description: "voice", default: "en-GB-RyanNeural" }
+permissions:
+  contents: write
+concurrency:
+  group: recap-${{ github.event.inputs.event }}
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q edge-tts
+          npm i --no-save --silent playwright@1.48.2
+          npx playwright install --with-deps chromium >/dev/null
+      - name: Script, voice, pictures
+        env:
+          LEAGUE: ${{ github.event.inputs.league }}
+          EVENT: ${{ github.event.inputs.event }}
+          VOICE: ${{ github.event.inputs.voice }}
+        run: |
+          set -e
+          D=$RUNNER_TEMP/recap; mkdir -p $D/v
+          node tools/recap/build_recap.js "$LEAGUE" "$EVENT" $D
+          python3 - "$D" <<'P'
+          import asyncio, json, os, sys, edge_tts
+          D = sys.argv[1]; lines = [s['say'] for s in json.load(open(D + '/recap.json'))['scenes']]
+          async def go():
+              for i, t in enumerate(lines):
+                  for attempt in range(3):
+                      try:
+                          await edge_tts.Communicate(t, os.environ['VOICE'], rate='+4%').save(f'{D}/v/v{i}.mp3'); break
+                      except Exception as e:
+                          if attempt == 2: raise
+                          await asyncio.sleep(3)
+          asyncio.run(go())
+          P
+          VOICEDIR=$D/v PIPER=/none tools/recap/voice.sh $D
+          node tools/recap/meta.js $D >/dev/null
+          node tools/recap/record.js $D $D/thumb.jpg --thumb
+          node tools/recap/record.js $D $D/video.mp4
+          DAY=$(date -u +%F); O=videos/recaps/$DAY; mkdir -p $O
+          cp $D/video.mp4 $O/$EVENT.mp4; cp $D/thumb.jpg $O/$EVENT.jpg; cp $D/meta.json $O/$EVENT.json
+          python3 - "$EVENT" "$DAY" <<'P'
+          import json, sys, os, time
+          p = 'videos/recaps/done.json'
+          d = json.load(open(p)) if os.path.exists(p) else {}
+          d[sys.argv[1]] = {"day": sys.argv[2], "made": int(time.time())}
+          json.dump(d, open(p, 'w'), indent=1)
+          P
+          git config user.name scorebuzz-bot; git config user.email bot@users.noreply.github.com
+          git add videos/recaps && git commit -qm "Match recap video: $EVENT"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          ls -la $O | tail -4

@@ -1,0 +1,19 @@
+// Match recap video, step 5: the words that go with the upload. Reads <dir>/timed.json, writes <dir>/meta.json:
+// title, description (what happened, chapters from the scene times, the "not footage" line), tags.
+const fs = require('fs'); const dir = process.argv[2], R = JSON.parse(fs.readFileSync(dir + '/timed.json', 'utf8')), M = R.meta;
+const mmss = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+const NAME = { title: 'The result', form: 'Form coming in', lineups: 'Line-ups', momentum: 'How the match flowed', half: 'Half time', moments: 'Other big moments', shots: 'Every shot', stats: 'The numbers', table: 'The table now', next: 'Next up', outro: null };
+const ch = []; for (const s of R.scenes) { const g = s.id === 'goal' ? R.goals[s.goal] : null, n = g ? `Goal: ${g.scorer} ${g.min}' (${g.h}-${g.a})` : NAME[s.id]; if (n) ch.push(`${mmss(s.id === 'title' ? 0 : s.t0)} ${n}`); }
+const goalsLine = R.goals.length ? 'Goals: ' + R.goals.map((g) => `${g.scorer} ${g.min}'${g.pen ? ' (pen)' : g.own ? ' (og)' : ''} (${g.s === 'h' ? M.home.name : M.away.name})`).join(', ') + '.' : 'No goals.';
+const date = new Date(M.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const tag = (s) => '#' + s.normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^A-Za-z0-9]/g, '');
+const description = [
+  `${M.home.name} ${M.home.score}-${M.away.score} ${M.away.name} · ${M.league} · ${M.venue}${M.city ? ', ' + M.city : ''} · ${date}`, '',
+  R.scenes[0].say.replace(/\b(nil|one|two|three|four|five|six|seven|eight|nine) (nil|one|two|three|four|five|six|seven|eight|nine)\b/g, () => `${Math.max(M.home.score, M.away.score)}-${Math.min(M.home.score, M.away.score)}`), goalsLine, '',
+  'The story of the match in data: how each goal was scored and from where, the flow of the game, every shot, the key numbers and what the result means for the table.', '',
+  'Chapters', ...ch, '',
+  'This is a match recap built from match data. The pictures are graphics, not match footage.', '',
+  'Live scores, tables and fixtures: https://scorebuzz.net', '',
+  [tag(M.lg || M.league), tag(M.home.name), tag(M.away.name), '#MatchRecap'].join(' ')].join('\n');
+fs.writeFileSync(dir + '/meta.json', JSON.stringify({ title: R.title, description, tags: R.tags, seconds: R.total, event: M.event, league: M.espn, home: M.home.name, away: M.away.name, score: `${M.home.score}-${M.away.score}`, date: M.date }, null, 1));
+console.log(R.title + '\n\n' + description);

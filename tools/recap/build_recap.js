@@ -114,6 +114,17 @@ say('stats', `The numbers. Possession ${Math.round(sh.possessionPct)} percent to
 if (table.length && rk('h').rank) say('table', `In the table, ${hN} are ${ORD(rk('h').rank)} on ${rk('h').pts} points. ${aN} are ${ORD(rk('a').rank)} with ${rk('a').pts}.`);
 { const one = (n, x) => x ? `${n} ${x.home ? 'are at home to' : 'go to'} ${x.opp} on ${x.day}` : ''; const l = [one(hN, nx.h), one(aN, nx.a)].filter(Boolean); if (l.length) say('next', `Next up. ${l.join('. ')}.`); }
 say('outro', `Line-ups, full stats and live scores for every match are at score buzz dot net.`);
+// ---- title, thumbnail words, tags (the description and chapters are written by meta.js once the scene times are known) ----
+const lg = M.league.replace(/^(Spanish|English|Italian|German|French|Dutch|Portuguese) /, '').replace(/^LALIGA$/, 'LaLiga'); M.lg = lg;
+const lateWin = win && goals.length && goals[goals.length - 1].min >= 85 && goals[goals.length - 1].s === win && ws - ls === 1;
+const short = (n) => n.replace(/^(FC|AFC|CF|AC|AS|SC|RC|RCD|CD|UD|SD) | (FC|CF|AFC|SC)$/g, '');
+const head = !win ? `${short(hN)} ${hs}-${as} ${short(aN)}` : upset ? `${short(WN)} Stun ${short(LN)} ${ws}-${ls}` : lateWin ? `${short(WN)} Beat ${short(LN)} ${ws}-${ls} Late On` : `${short(WN)} Beat ${short(LN)} ${ws}-${ls}`;
+let title = `${head} | Match Recap: Goals, Stats & Shot Map | ${lg}`; if (title.length > 100) title = `${head} | Match Recap | ${lg}`;
+const wShort = short(win ? WN : hN).split(' ').pop();
+const thumb = { hook: !win ? 'Points shared' : upset ? `${wShort} stun ${short(LN).split(' ').pop()}` : lateWin ? `${wShort} win it late` : `${wShort} take the points`, hi: !win ? 'SHARED' : upset ? 'STUN' : lateWin ? 'LATE' : wShort.toUpperCase(),
+  sticker: upset ? 'UPSET' : hs + as >= 5 ? `${hs + as} GOALS` : lateWin ? 'LATE WINNER' : moments.some((m) => /Red/.test(m.type)) ? 'RED CARD' : 'FULL TIME' };
+const scorers = [...new Set(goals.filter((g) => !g.own).map((g) => g.scorer))];
+const tags = [...new Set([`${short(hN)} vs ${short(aN)}`, `${short(aN)} vs ${short(hN)}`, short(hN), short(aN), ...scorers.slice(0, 4), lg, `${lg} match recap`, `${short(hN)} ${short(aN)} goals`, 'match recap', 'scorebuzz'])].slice(0, 12);
 fs.mkdirSync(out, { recursive: true });
-fs.writeFileSync(out + '/recap.json', JSON.stringify({ meta: M, mom, shots, goals, moments, stats, table, form: { h: fh, a: fa }, lineups: lu, next: nx, halfShots, scenes }, null, 1));
+fs.writeFileSync(out + '/recap.json', JSON.stringify({ meta: M, mom, shots, goals, moments, stats, table, form: { h: fh, a: fa }, lineups: lu, next: nx, halfShots, title, thumb, tags, scorers, scenes }, null, 1));
 console.log(scenes.map((s) => `[${s.id}] ${s.say}`).join('\n'));

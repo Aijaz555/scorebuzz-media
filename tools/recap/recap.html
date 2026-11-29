@@ -171,6 +171,21 @@ function draw(t) {
   c.save(); S[sc.id](u, sc); c.restore(); c.globalAlpha = 1; chrome(t, sc, u);
   const fi = Math.min(u / .35, (sc.dur - u) / .35); if (fi < 1 && !(i === 0 && u < 1)) { c.fillStyle = `rgba(10,16,32,${1 - cl(fi)})`; c.fillRect(0, 0, W, H); }
 }
+// thumbnail (1280x720 after scaling): league kicker, both sides and the score, a short hook, a corner sticker
+function drawThumb() {
+  const hs = HN.score, as = AN.score, win = hs > as ? 'h' : as > hs ? 'a' : '', TH = R.thumb || {};
+  c.globalAlpha = 1; c.fillStyle = BG; c.fillRect(0, 0, W, H);
+  const g = c.createLinearGradient(0, 0, W, 0); g.addColorStop(0, rgba(HN.color, .75)); g.addColorStop(.46, 'rgba(10,16,32,.9)'); g.addColorStop(.54, 'rgba(10,16,32,.9)'); g.addColorStop(1, rgba(AN.color, .75)); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.fillStyle = 'rgba(10,16,32,.35)'; c.fillRect(0, 0, W, H);
+  const LG = (M.lg || M.league).toUpperCase(); c.font = F(64, 800); const kw = c.measureText(LG).width + 70; rr(90, 70, kw, 96, 12, '#ffd23f'); txt(LG, 125, 121, F(64, 800), BG);
+  [[HN, 470, 'right'], [AN, 1450, 'left']].forEach(([t, x, al]) => { rr(al === 'right' ? x - 380 : x, 330, 380, 190, 20, t.color); txt(t.abbr, al === 'right' ? x - 190 : x + 190, 432, F(170, 800), dark(t.color) ? BG : '#fff', 'center'); });
+  txt(`${hs}-${as}`, 960, 440, F(430, 800), '#fff', 'center');
+  const hook = (TH.hook || '').toUpperCase(), hi = (TH.hi || '').toUpperCase(); c.font = F(150, 800); let x = 960 - c.measureText(hook).width / 2; if (x < 60) { c.font = F(120, 800); x = 960 - c.measureText(hook).width / 2; } const f = c.font;
+  hook.split(' ').forEach((w) => { c.font = f; c.textAlign = 'left'; c.textBaseline = 'middle'; c.lineWidth = 14; c.strokeStyle = 'rgba(0,0,0,.6)'; c.strokeText(w, x, 800); c.fillStyle = w === hi ? LIME : '#fff'; c.fillText(w, x, 800); x += c.measureText(w + ' ').width; });
+  if (TH.sticker) { c.save(); c.translate(1640, 150); c.rotate(.09); c.font = F(74, 800); const sw = c.measureText(TH.sticker).width + 80; rr(-sw / 2, -62, sw, 124, 14, '#e0343f'); txt(TH.sticker, 0, 6, F(74, 800), '#fff', 'center'); c.restore(); }
+  txt('MATCH RECAP', 100, 990, F(60, 800), '#fff'); txt('scorebuzz.net', 1820, 990, F(56, 800), LIME, 'right');
+}
+window.__thumb = drawThumb;
 window.__draw = draw;
 Promise.all(['600 20px BC', '700 20px BC', '800 20px BC', '500 20px IN', '700 20px IN'].map((f) => document.fonts.load(f))).then(() => { window.__ready = 1; if (location.hash) draw(+location.hash.slice(1)); });
 </script></body></html>
