@@ -1,24 +1,4 @@
 {
- "401873040": {
-  "slot": "2",
-  "league": "nfl",
-  "game": "Colts v Cowboys",
-  "url": "https://scorebuzz.net/american-football/nfl/colts-vs-cowboys-401873040/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 45)",
-  "at": "2026-11-08T21:02:24+00:00"
- },
- "401873045": {
-  "slot": "4",
-  "league": "nfl",
-  "game": "Chiefs v Jets",
-  "url": "https://scorebuzz.net/american-football/nfl/chiefs-vs-jets-401873045/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 43)",
-  "at": "2026-11-08T21:02:27+00:00"
- },
  "401873044": {
   "slot": "5",
   "league": "nfl",
@@ -2998,5 +2978,25 @@
   "status": "ok",
   "reason": "ok (contrast 88)",
   "at": "2026-11-29T03:47:58+00:00"
+ },
+ "401875031": {
+  "slot": "1",
+  "league": "seriea",
+  "game": "Udinese v Fiorentina",
+  "url": "https://scorebuzz.net/football/serie-a/udinese-vs-fiorentina-401875031/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-11-29T12:25:44+00:00"
+ },
+ "401879229": {
+  "slot": "3",
+  "league": "epl",
+  "game": "Everton v Liverpool",
+  "url": "https://scorebuzz.net/football/english-premier-league/everton-vs-liverpool-401879229/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-11-29T12:27:24+00:00"
  }
 }
