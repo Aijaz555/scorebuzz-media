@@ -74,49 +74,27 @@
    }
   },
   "2": {
-   "league": "nhl",
-   "event": "401892818",
-   "note": "Philadelphia Flyers vs New York Islanders, 2026-11-29T00:30:00Z",
+   "league": "ligamx",
+   "event": "401931996",
+   "note": "América vs Monterrey, 2026-11-29T03:10:00Z",
    "angle": {
-    "tag": "NHL",
-    "strap": "Flyers 10-12-6, Islanders 12-8-5",
+    "tag": "Quarter-final · 2nd leg",
+    "strap": "Level at 0–0 on aggregate",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-12-6",
-       "a": "12-8-5"
-      },
-      {
-       "k": "East seed",
-       "h": "11th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-2-2",
-       "a": "5-2-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLW",
-       "a": "LWLWL"
-      }
+     "type": "agg",
+     "title": "Quarter-final · 2nd leg",
+     "first": "1st leg: Monterrey 0–0 América",
+     "base": [
+      0,
+      0
      ]
     }
    },
    "th": {
-    "tag": "NHL",
+    "tag": "Quarter-final · 2nd leg",
     "headline": [
-     "10-12-6 v 12-8-5",
-     "11th v 8th in the East"
+     "0–0 after leg one",
+     "winner reaches the semis"
     ]
    }
   },
