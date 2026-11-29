@@ -27,44 +27,44 @@
  "pin": null,
  "slots": {
   "1": {
-   "league": "nba",
-   "event": "401910051",
-   "note": "Memphis Grizzlies vs Los Angeles Lakers, 2026-11-29T21:00:00Z",
+   "league": "nfl",
+   "event": "401873086",
+   "note": "Cleveland Browns vs Las Vegas Raiders, 2026-11-30T01:20:00Z",
    "angle": {
-    "tag": "NBA",
-    "strap": "Grizzlies 15-5, Lakers 15-4",
+    "tag": "NFL",
+    "strap": "Browns 6-4, Raiders 4-7",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "15-5",
-       "a": "15-4"
+       "h": "6-4",
+       "a": "4-7"
       },
       {
-       "k": "West seed",
-       "h": "4th",
-       "a": "2nd"
+       "k": "American Football seed",
+       "h": "7th",
+       "a": "10th"
       },
       {
        "k": "Streak",
-       "h": "W3",
-       "a": "L1"
+       "h": "W1",
+       "a": "L3"
       },
       {
-       "k": "Last 10",
-       "h": "8-2",
-       "a": "8-2"
+       "k": "Last 5",
+       "h": "WWLLW",
+       "a": "LWLLL"
       }
      ]
     }
    },
    "th": {
-    "tag": "NBA",
+    "tag": "NFL",
     "headline": [
-     "15-5 v 15-4",
-     "4th v 2nd in the West"
+     "6-4 v 4-7",
+     "7th v 10th in the American Football"
     ]
    }
   },
