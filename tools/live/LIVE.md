@@ -820,3 +820,4 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
 - 29 Nov 2026 02:15 UTC (own check for "don't miss any NHL"): 9 NHL live + Kraken v Oilers scheduled for 03:00 = YouTube's 10, so
   Kings v Ducks (02:00) had been skipped by the cap. Swap by hand: Slot 8's schedule (Kraken v Oilers) cancelled for now, Kings v
   Ducks put on Slot 3 and started; Slot 8 keeps its settings and is started again as soon as one of the six 00:00 games ends (~02:40).
+  29 Nov 02:34 UTC (hourly run): end watch stopped Slot 12 (Red Wings v Predators, ~3 min after the final); Slot 8 Kraken v Oilers started in the freed slot.
