@@ -2939,16 +2939,6 @@
   "reason": "ok (contrast 42)",
   "at": "2026-11-29T20:52:11+00:00"
  },
- "401873093": {
-  "slot": "10",
-  "league": "nfl",
-  "game": "Chargers v Patriots",
-  "url": "https://scorebuzz.net/american-football/nfl/chargers-vs-patriots-401873093/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 42)",
-  "at": "2026-11-29T21:09:05+00:00"
- },
  "401874994": {
   "slot": "5",
   "league": "seriea",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 40)",
   "at": "2026-11-29T21:30:58+00:00"
+ },
+ "401873093": {
+  "slot": "10",
+  "league": "nfl",
+  "game": "Chargers v Patriots",
+  "url": "https://scorebuzz.net/american-football/nfl/chargers-vs-patriots-401873093/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 42)",
+  "at": "2026-11-29T21:39:50+00:00"
  }
 }
