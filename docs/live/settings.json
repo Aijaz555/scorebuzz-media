@@ -120,150 +120,6 @@
     ]
    }
   },
-  "3": {
-   "league": "mls",
-   "event": "401933722",
-   "note": "FC Cincinnati vs Nashville SC, 2026-11-28T23:30:00Z",
-   "angle": {
-    "tag": "MLS",
-    "strap": "9th v 1st in the MLS",
-    "mod": {
-     "type": "table",
-     "title": "MLS · as it stands",
-     "h": "18267",
-     "a": "18986",
-     "rows": [
-      {
-       "id": "18986",
-       "n": "Nashville",
-       "p": 34,
-       "gd": 46,
-       "gf": 71,
-       "pts": 77
-      },
-      {
-       "id": "20232",
-       "n": "Miami",
-       "p": 34,
-       "gd": 21,
-       "gf": 80,
-       "pts": 60
-      },
-      {
-       "id": "189",
-       "n": "New England",
-       "p": 34,
-       "gd": 8,
-       "gf": 55,
-       "pts": 58
-      },
-      {
-       "id": "182",
-       "n": "Chicago",
-       "p": 34,
-       "gd": 10,
-       "gf": 64,
-       "pts": 55
-      },
-      {
-       "id": "21300",
-       "n": "Charlotte",
-       "p": 34,
-       "gd": 15,
-       "gf": 66,
-       "pts": 54
-      },
-      {
-       "id": "10739",
-       "n": "Philadelphia",
-       "p": 34,
-       "gd": 14,
-       "gf": 66,
-       "pts": 50
-      },
-      {
-       "id": "183",
-       "n": "Columbus",
-       "p": 34,
-       "gd": 7,
-       "gf": 59,
-       "pts": 47
-      },
-      {
-       "id": "12011",
-       "n": "Orlando",
-       "p": 34,
-       "gd": -15,
-       "gf": 63,
-       "pts": 46
-      },
-      {
-       "id": "18267",
-       "n": "Cincinnati",
-       "p": 34,
-       "gd": -8,
-       "gf": 67,
-       "pts": 46
-      },
-      {
-       "id": "190",
-       "n": "Red Bull NY",
-       "p": 34,
-       "gd": -14,
-       "gf": 48,
-       "pts": 42
-      },
-      {
-       "id": "17606",
-       "n": "NYCFC",
-       "p": 34,
-       "gd": 4,
-       "gf": 49,
-       "pts": 42
-      },
-      {
-       "id": "7318",
-       "n": "Toronto",
-       "p": 34,
-       "gd": -15,
-       "gf": 52,
-       "pts": 39
-      },
-      {
-       "id": "18418",
-       "n": "Atlanta",
-       "p": 34,
-       "gd": -17,
-       "gf": 43,
-       "pts": 33
-      },
-      {
-       "id": "193",
-       "n": "D.C. United",
-       "p": 34,
-       "gd": -22,
-       "gf": 39,
-       "pts": 33
-      },
-      {
-       "id": "9720",
-       "n": "CF Montréal",
-       "p": 34,
-       "gd": -32,
-       "gf": 37,
-       "pts": 26
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "MLS",
-    "headline": [
-     "9th v 1st",
-     "31 points apart"
-    ]
-   }
-  },
   "4": {
    "league": "nhl",
    "event": "401892819",
@@ -308,6 +164,48 @@
     "headline": [
      "15-8-2 v 14-10-3",
      "6th v 9th in the West"
+    ]
+   }
+  },
+  "5": {
+   "league": "nhl",
+   "event": "401892815",
+   "note": "Pittsburgh Penguins vs Toronto Maple Leafs, 2026-11-29T00:00:00Z",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Penguins 8-15-2, Maple Leafs 10-14-3",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-15-2",
+       "a": "10-14-3"
+      },
+      {
+       "k": "East seed",
+       "h": "16th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7-0",
+       "a": "2-7-1"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "8-15-2 v 10-14-3",
+     "16th v 13th in the East"
     ]
    }
   },
@@ -406,6 +304,54 @@
     ]
    }
   },
+  "8": {
+   "league": "nhl",
+   "event": "401892822",
+   "note": "Seattle Kraken vs Edmonton Oilers, 2026-11-29T03:00:00Z",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Oilers have lost five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-10-1",
+       "a": "17-7-4"
+      },
+      {
+       "k": "West seed",
+       "h": "11th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L5"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6-0",
+       "a": "5-4-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWLW",
+       "a": "LLLLL"
+      }
+     ],
+     "note": "Season series: Series tied 1-1"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Five defeats in a row",
+     "can the Oilers end it?"
+    ]
+   }
+  },
   "9": {
    "league": "nhl",
    "event": "401892817",
@@ -498,53 +444,6 @@
     "headline": [
      "Meeting two",
      "NYR lead series 1-0"
-    ]
-   }
-  },
-  "11": {
-   "league": "nhl",
-   "event": "401892811",
-   "note": "Florida Panthers vs Tampa Bay Lightning, 2026-11-28T23:00:00Z",
-   "angle": {
-    "tag": "Battle of Florida",
-    "strap": "Panthers on three straight wins, Lightning on three defeats",
-    "mod": {
-     "type": "duel",
-     "title": "Battle of Florida",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-8-3",
-       "a": "15-8-2"
-      },
-      {
-       "k": "East seed",
-       "h": "4th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "5-5-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWW",
-       "a": "WWLLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Battle of Florida",
-    "headline": [
-     "Three wins in a row",
-     "v three defeats"
     ]
    }
   },
