@@ -830,3 +830,6 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   `streams.maxLiveTemp = 9 until 18:30Z` keeps one of YouTube's ten places for it. f1.html's script now sits in a block (app.html's
   own top-level names clashed when it wrote the page over itself). Race-day feed fields (live gaps, laps, pit stops) are unproven:
   check the board in the first minutes of the race.
+  15:43 UTC: owner saw the right-hand column cut off (f1.html was a fixed 1920x1080 page, the web layer's window is smaller).
+  f1.html now scales itself to the window and listens for `reload` in settings.json. The page on air had no way to reload, so the
+  stream was stopped and started again at 15:47 UTC (new broadcast 0pPHpt6qkBA; the first one, YY5ANspGwYU, ran 16 min cropped).
