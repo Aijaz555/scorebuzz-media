@@ -841,3 +841,4 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   and add an end watch for page slots.
 
 - 29 Nov 2026 17:42 UTC run: Slot 9 Celta-Villarreal and Slot 10 Roma-Monza started, Slot 1 NHL Blackhawks-Wild scheduled 18:30; end watch stopped Slot 2 Arsenal-Man City (18:31); streamcheck Slots 2-8 correct; 8 skipped cap 10 (6 fill).
+- 29 Nov 2026 18:43 UTC run: Slot 2 Real Sociedad-Sevilla scheduled 19:30 (live 19:30); end watch stopped Slot 10 Roma-Monza (19:00) and Slot 9 Celta-Villarreal (19:29), ~3 min after FT; freed slots re-planned: Slot 10 Chargers-Patriots 20:35, Slot 9 49ers-Seahawks 20:55 (NFL); streamcheck Slot 1 correct (live frame), Slots 3-10 preview = custom thumbnail, matchups right; thumb Slot 1 set; 16 skipped cap 10 (Como-Juventus, Lyon-Monaco, Cardinals-Commanders, 3 NBA, 10 fill).
