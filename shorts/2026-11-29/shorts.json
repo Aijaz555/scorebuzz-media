@@ -1,0 +1,1137 @@
+[
+ {
+  "id": "s01-football-saturday-board",
+  "sport": "football",
+  "bed": "hype",
+  "yt": "2026-11-29T12:15:00",
+  "fb": "2026-11-29T17:40:00",
+  "title": "Football Results Saturday: Man United 0-4, Real Madrid Beaten, Paderborn 8-1 ⚽ #shorts",
+  "description": "Saturday's football results: Brentford won 4–0 at Manchester United, Alavés beat Real Madrid 2–1 at the Bernabéu, Paderborn thrashed Schalke 8–1 in the Bundesliga, Abdallah Sima scored five as Lens won 5–2 at Angers, Inter beat Genoa 4–0, Leeds beat Coventry 3–0, Lazio won 2–1 at Torino, Hamburg drew 0–0 with Bayern Munich, Ipswich drew 2–2 with Aston Villa and Atlético Madrid won 3–2 at Elche.\n\nFootball scores and tables: https://scorebuzz.net\n\n#PremierLeague #ManUtd #Football",
+  "tags": [
+   "football results today",
+   "man united vs brentford",
+   "brentford vs man united",
+   "real madrid vs alaves",
+   "paderborn vs schalke",
+   "angers vs lens",
+   "inter vs genoa",
+   "leeds vs coventry",
+   "hamburg vs bayern",
+   "premier league results",
+   "scorebuzz"
+  ],
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 20.5,
+    "kicker": "Saturday football",
+    "title": "Saturday's results",
+    "badge": "FULL TIME",
+    "first": 1.0,
+    "step": 1.8,
+    "rows": [
+     {
+      "home": "Man United",
+      "homeAbbr": "MUN",
+      "hs": 0,
+      "away": "Brentford",
+      "awayAbbr": "BRE",
+      "as": 4,
+      "note": "Premier League",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+     },
+     {
+      "home": "Real Madrid",
+      "homeAbbr": "RMA",
+      "hs": 1,
+      "away": "Alavés",
+      "awayAbbr": "ALA",
+      "as": 2,
+      "note": "Bellingham sent off",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+     },
+     {
+      "home": "Paderborn",
+      "homeAbbr": "SCP",
+      "hs": 8,
+      "away": "Schalke",
+      "awayAbbr": "S04",
+      "as": 1,
+      "note": "Bundesliga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
+     },
+     {
+      "home": "Angers",
+      "homeAbbr": "ANG",
+      "hs": 2,
+      "away": "Lens",
+      "awayAbbr": "RCL",
+      "as": 5,
+      "note": "Sima scored 5",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
+     },
+     {
+      "home": "Inter",
+      "homeAbbr": "INT",
+      "hs": 4,
+      "away": "Genoa",
+      "awayAbbr": "GEN",
+      "as": 0,
+      "note": "Thuram 2",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
+     },
+     {
+      "home": "Leeds",
+      "homeAbbr": "LEE",
+      "hs": 3,
+      "away": "Coventry",
+      "awayAbbr": "COV",
+      "as": 0,
+      "note": "Longstaff 2",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+     },
+     {
+      "home": "Torino",
+      "homeAbbr": "TOR",
+      "hs": 1,
+      "away": "Lazio",
+      "awayAbbr": "LAZ",
+      "as": 2,
+      "note": "Lazio unbeaten",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
+     },
+     {
+      "home": "Hamburg",
+      "homeAbbr": "HSV",
+      "hs": 0,
+      "away": "Bayern",
+      "awayAbbr": "FCB",
+      "as": 0,
+      "note": "Kimmich red",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+     },
+     {
+      "home": "Ipswich",
+      "homeAbbr": "IPS",
+      "hs": 2,
+      "away": "Aston Villa",
+      "awayAbbr": "AVL",
+      "as": 2,
+      "note": "Villa 7 without a win",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+     },
+     {
+      "home": "Elche",
+      "homeAbbr": "ELC",
+      "hs": 2,
+      "away": "Atlético",
+      "awayAbbr": "ATM",
+      "as": 3,
+      "note": "LaLiga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Shock of the day?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "thumb": {
+   "kicker": "Saturday football",
+   "big": "8–1",
+   "hook": "what a *Saturday*",
+   "sticker": "RESULTS",
+   "emoji": "⚽"
+  },
+  "fbtext": "⚽ Saturday's football results, all in one place.\n\nMan United lost 4–0 at home, Alavés won at the Bernabéu, Paderborn put eight past Schalke and Abdallah Sima scored five for Lens.\n\nShock of the day? 👇\n\n#PremierLeague #ManUtd #Football #Reels",
+  "time": "2026-11-29T12:15:00"
+ },
+ {
+  "id": "s02-man-united-brentford",
+  "sport": "football",
+  "league": "epl",
+  "bed": "drama",
+  "venue": "Old Trafford",
+  "yt": "2026-11-29T14:30:00",
+  "fb": "2026-11-29T12:40:00",
+  "title": "Man United vs Brentford 0-4: Pochettino's Second 4-0 Defeat 😬 #shorts",
+  "description": "Brentford beat Manchester United 4–0 at Old Trafford on Saturday in Mauricio Pochettino's first home game as United head coach, a week after a 4–0 loss to Liverpool. Callum Wilson scored twice in the first half, then Kristoffer Ajer and Kevin Schade added late goals. United are 19th in the Premier League on 8 points after 12 games.\n\nMan United vs Brentford final score and Premier League table: https://scorebuzz.net\n\n#MUFC #BrentfordFC #PremierLeague",
+  "tags": [
+   "man united vs brentford",
+   "brentford vs man united",
+   "manchester united",
+   "brentford",
+   "mauricio pochettino",
+   "callum wilson",
+   "premier league table",
+   "premier league results",
+   "man united relegation",
+   "scorebuzz"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Premier League",
+    "title": "Two games. Two 4-0 defeats.",
+    "sub": "Pochettino's start at Man United"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "Old Trafford · Saturday",
+    "home": "Man United",
+    "homeAbbr": "MUN",
+    "homeScore": 0,
+    "away": "Brentford",
+    "awayAbbr": "BRE",
+    "awayScore": 4,
+    "status": "FULL TIME",
+    "note": "Wilson 19', 32' · Ajer 82' · Schade 90+1'",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "First half",
+    "title": "Callum Wilson scores twice",
+    "sub": "Both set up by Dango Ouattara"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Last week",
+    "title": "Liverpool 4-0 too",
+    "sub": "Fans jeered and left early on Saturday"
+   },
+   {
+    "type": "table",
+    "dur": 4.2,
+    "label": "Premier League · bottom five",
+    "cols": [
+     "P",
+     "PTS"
+    ],
+    "rows": [
+     [
+      16,
+      "Coventry",
+      12,
+      12
+     ],
+     [
+      17,
+      "Fulham",
+      11,
+      11
+     ],
+     [
+      18,
+      "Sunderland",
+      11,
+      9
+     ],
+     [
+      19,
+      "Man United",
+      12,
+      8
+     ],
+     [
+      20,
+      "Crystal Palace",
+      11,
+      7
+     ]
+    ],
+    "danger": [
+     18,
+     19,
+     20
+    ],
+    "note": "After Saturday's games"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Can Pochettino keep United up?",
+    "sub": "Follow ScoreBuzz for Premier League scores"
+   }
+  ],
+  "thumb": {
+   "kicker": "Premier League",
+   "big": "0–4",
+   "hook": "United *19th*",
+   "sticker": "CRISIS",
+   "teams": [
+    "MUN",
+    "BRE"
+   ],
+   "emoji": "😬"
+  },
+  "fbtext": "😬 Man United 0–4 Brentford.\n\nThat's two games and two 4–0 defeats for Mauricio Pochettino, and United are 19th.\n\nCan they stay up? 👇\n\n#MUFC #BrentfordFC #PremierLeague #Reels",
+  "time": "2026-11-29T14:30:00"
+ },
+ {
+  "id": "s03-real-madrid-alaves",
+  "sport": "football",
+  "league": "laliga",
+  "bed": "drama",
+  "venue": "Santiago Bernabéu",
+  "yt": "2026-11-29T16:45:00",
+  "fb": "2026-11-29T15:10:00",
+  "title": "Real Madrid vs Alavés 1-2: Bellingham Sent Off for Diving 🟥 #shorts",
+  "description": "Alavés beat Real Madrid 2–1 at the Santiago Bernabéu on Saturday, ending Real Madrid's 10-game winning streak. Toni Martínez and Ángel Pérez scored for Alavés, Kylian Mbappé pulled one back, and Jude Bellingham was sent off late on when a penalty was overturned after a VAR review and he was shown a second yellow card for diving. Real Madrid are third in LaLiga.\n\nReal Madrid vs Alavés final score and LaLiga table: https://scorebuzz.net\n\n#RealMadrid #Alaves #LaLiga",
+  "tags": [
+   "real madrid vs alaves",
+   "alaves vs real madrid",
+   "real madrid",
+   "jude bellingham",
+   "bellingham red card",
+   "kylian mbappe",
+   "laliga table",
+   "laliga results",
+   "scorebuzz"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "LaLiga",
+    "title": "Real Madrid's 10-game winning run is over",
+    "sub": "Beaten at home by Alavés"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "Santiago Bernabéu · Saturday",
+    "home": "Real Madrid",
+    "homeAbbr": "RMA",
+    "homeScore": 1,
+    "away": "Alavés",
+    "awayAbbr": "ALA",
+    "awayScore": 2,
+    "status": "FULL TIME",
+    "note": "Martínez 22' · Pérez 61' · Mbappé 69'",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "86th minute",
+    "title": "Penalty to Real Madrid…",
+    "sub": "…then the referee checked the monitor"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Overturned",
+    "title": "Bellingham: second yellow for diving",
+    "sub": "Sent off"
+   },
+   {
+    "type": "table",
+    "dur": 4.0,
+    "label": "LaLiga · top three",
+    "cols": [
+     "P",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Barcelona",
+      13,
+      36
+     ],
+     [
+      2,
+      "Atlético Madrid",
+      14,
+      34
+     ],
+     [
+      3,
+      "Real Madrid",
+      14,
+      33
+     ]
+    ],
+    "highlight": [
+     3
+    ],
+    "note": "Barcelona have a game in hand"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Right call on Bellingham?",
+    "sub": "Follow ScoreBuzz for LaLiga scores"
+   }
+  ],
+  "thumb": {
+   "kicker": "LaLiga",
+   "big": "1–2",
+   "hook": "Bellingham *sent off*",
+   "sticker": "SHOCK",
+   "teams": [
+    "RMA",
+    "ALA"
+   ],
+   "emoji": "🟥"
+  },
+  "fbtext": "🟥 Real Madrid 1–2 Alavés.\n\nA 10-game winning run ended at the Bernabéu, and Jude Bellingham was sent off when his penalty claim was overturned for diving.\n\nRight call? 👇\n\n#RealMadrid #Bellingham #LaLiga #Reels",
+  "time": "2026-11-29T16:45:00"
+ },
+ {
+  "id": "s04-sima-five-goals",
+  "sport": "football",
+  "league": "ligue1",
+  "bed": "anthem",
+  "yt": "2026-11-30T01:45:00",
+  "fb": "2026-11-29T20:55:00",
+  "title": "Abdallah Sima Scores FIVE: Angers vs Lens 2-5 🤯 #shorts",
+  "description": "Abdallah Sima scored all five Lens goals in a 5–2 win at Angers in Ligue 1 on Saturday. Angers led 2–1 through two Amine El Ouazzani goals before Sima scored in the 64th, 70th, 76th and 81st minutes, after his first just before half-time.\n\nAngers vs Lens final score and Ligue 1 table: https://scorebuzz.net\n\n#Sima #RCLens #Ligue1",
+  "tags": [
+   "abdallah sima",
+   "sima five goals",
+   "angers vs lens",
+   "lens vs angers",
+   "rc lens",
+   "ligue 1 results",
+   "ligue 1",
+   "scorebuzz"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Ligue 1",
+    "title": "FIVE goals. One player.",
+    "sub": "Abdallah Sima"
+   },
+   {
+    "type": "score",
+    "dur": 3.8,
+    "label": "Stade Raymond Kopa · Saturday",
+    "home": "Angers",
+    "homeAbbr": "ANG",
+    "homeScore": 2,
+    "away": "Lens",
+    "awayAbbr": "RCL",
+    "awayScore": 5,
+    "status": "FULL TIME",
+    "note": "Every Lens goal: Abdallah Sima",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "48th minute",
+    "title": "Angers led 2-1",
+    "sub": "Amine El Ouazzani scored twice"
+   },
+   {
+    "type": "list",
+    "dur": 4.6,
+    "label": "Sima's goals",
+    "title": "43' to 81'",
+    "rows": [
+     [
+      "1",
+      "43'",
+      "1-1"
+     ],
+     [
+      "2",
+      "64'",
+      "2-2"
+     ],
+     [
+      "3",
+      "70'",
+      "2-3"
+     ],
+     [
+      "4",
+      "76'",
+      "2-4"
+     ],
+     [
+      "5",
+      "81' header",
+      "2-5"
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Abdallah Sima",
+    "value": 5,
+    "unit": "goals",
+    "text": "Four of them in 17 minutes"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Best individual display this season?",
+    "sub": "Follow ScoreBuzz for football scores"
+   }
+  ],
+  "thumb": {
+   "kicker": "Ligue 1",
+   "big": "5",
+   "hook": "goals for *Sima*",
+   "sticker": "WOW",
+   "emoji": "🤯"
+  },
+  "fbtext": "🤯 Abdallah Sima scored FIVE.\n\nLens were 2–1 down at Angers. Sima scored four in 17 minutes and they won 5–2.\n\nBest individual display this season? 👇\n\n#Sima #RCLens #Ligue1 #Reels",
+  "time": "2026-11-30T01:45:00"
+ },
+ {
+  "id": "s05-ohio-state-michigan",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "anthem",
+  "venue": "Ohio Stadium",
+  "yt": "2026-11-29T23:30:00",
+  "fb": "2026-11-30T01:00:00",
+  "title": "Ohio State vs Michigan 45-0: Biggest Win in 122 Games of The Game 🌰 #shorts",
+  "description": "Ohio State beat Michigan 45–0 at Ohio Stadium on Saturday, the Buckeyes' largest winning margin in 122 editions of The Game, beating a 38-point win in 1935. It was Ohio State's first shutout of Michigan since 1962. Jeremiah Smith scored three touchdowns and set the Big Ten single-season touchdown record, and Bo Jackson ran for 170 yards and three scores.\n\nOhio State vs Michigan final score and college football scores: https://scorebuzz.net\n\n#GoBucks #TheGame #CollegeFootball",
+  "tags": [
+   "ohio state vs michigan",
+   "michigan vs ohio state",
+   "the game",
+   "ohio state buckeyes",
+   "jeremiah smith",
+   "ryan day",
+   "bo jackson ohio state",
+   "college football scores",
+   "rivalry week",
+   "scorebuzz"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "The Game",
+    "title": "Ohio State 45, Michigan 0",
+    "sub": "History in Columbus"
+   },
+   {
+    "type": "score",
+    "dur": 3.8,
+    "label": "Ohio Stadium · Saturday",
+    "home": "Ohio State",
+    "homeAbbr": "OSU",
+    "homeScore": 45,
+    "away": "Michigan",
+    "awayAbbr": "MICH",
+    "awayScore": 0,
+    "status": "FINAL",
+    "note": "Ohio State 8-4 · Michigan 6-6",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Biggest margin in 122 meetings",
+    "value": 45,
+    "unit": "points",
+    "text": "Old record: 38, in 1935"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "First since 1962",
+    "title": "Ohio State shut out Michigan",
+    "sub": "Ryan Day's first home win over Michigan"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Jeremiah Smith",
+    "title": "3 TDs and a Big Ten record",
+    "sub": "Most touchdowns in a single season"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Too little, too late for Ryan Day?",
+    "sub": "Follow ScoreBuzz for college football"
+   }
+  ],
+  "thumb": {
+   "kicker": "The Game",
+   "big": "45–0",
+   "hook": "record *rout*",
+   "sticker": "RECORD",
+   "teams": [
+    "OSU",
+    "MICH"
+   ],
+   "emoji": "🌰"
+  },
+  "fbtext": "🌰 Ohio State 45, Michigan 0.\n\nThe biggest winning margin in 122 editions of The Game, and the Buckeyes' first shutout of Michigan since 1962. Jeremiah Smith also set the Big Ten single-season TD record.\n\nDoes this save Ryan Day's season? 👇\n\n#GoBucks #TheGame #CollegeFootball #Reels",
+  "time": "2026-11-29T23:30:00"
+ },
+ {
+  "id": "s06-iron-bowl",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "drama",
+  "venue": "Bryant-Denny Stadium",
+  "fb": "2026-11-30T03:30:00",
+  "title": "Auburn vs Alabama 30-23: First Iron Bowl Win in Tuscaloosa Since 2010 🦅 #shorts",
+  "description": "Auburn beat No. 6 Alabama 30–23 in the Iron Bowl.",
+  "tags": [
+   "iron bowl",
+   "auburn vs alabama",
+   "scorebuzz"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Iron Bowl",
+    "title": "Auburn won in Tuscaloosa",
+    "sub": "For the first time since 2010"
+   },
+   {
+    "type": "score",
+    "dur": 3.8,
+    "label": "Bryant-Denny Stadium · Saturday",
+    "home": "Alabama",
+    "homeAbbr": "ALA",
+    "homeScore": 23,
+    "away": "Auburn",
+    "awayAbbr": "AUB",
+    "awayScore": 30,
+    "status": "FINAL",
+    "note": "Alabama 9-3 · Auburn 8-4",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Byrum Brown",
+    "title": "127 rushing yards, 3 TDs",
+    "sub": "Two on the ground, one through the air"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Turnovers",
+    "title": "3 Alabama turnovers → 17 Auburn points",
+    "sub": "Two of them in the fourth quarter"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Alex Golesh, year one",
+    "title": "Beat Georgia AND Alabama",
+    "sub": "Auburn's six-game Iron Bowl skid is over"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Is Alabama out of the Playoff?",
+    "sub": "Follow ScoreBuzz for college football"
+   }
+  ],
+  "thumb": {
+   "kicker": "Iron Bowl",
+   "big": "30–23",
+   "hook": "Auburn *stun* Bama",
+   "sticker": "UPSET",
+   "teams": [
+    "AUB",
+    "ALA"
+   ],
+   "emoji": "🦅"
+  },
+  "fbtext": "🦅 Auburn 30, No. 6 Alabama 23.\n\nAuburn's first Iron Bowl win in Tuscaloosa since 2010: Byrum Brown ran for 127 yards and three Alabama turnovers became 17 points.\n\nIs Alabama out of the Playoff? 👇\n\n#WarEagle #RollTide #IronBowl #Reels",
+  "time": "2026-11-30T03:30:00"
+ },
+ {
+  "id": "s07-cfb-rivalry-board",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "hype",
+  "yt": "2026-11-30T04:00:00",
+  "fb": "2026-11-30T07:45:00",
+  "title": "College Football Scores: Rivalry Saturday, Every Big Result 🏈 #shorts",
+  "description": "College football scores from rivalry Saturday: Georgia beat Georgia Tech 63–0, Ohio State beat Michigan 45–0, Auburn beat Alabama 30–23 in the Iron Bowl, USC beat UCLA 45–10, Washington beat Oregon 33–27 in double overtime, Kentucky beat Louisville 24–21, Oklahoma beat Missouri 34–31, Clemson beat South Carolina 21–17, Notre Dame won 52–17 at Syracuse and Indiana beat Purdue 41–14.\n\nCollege football scores and rankings: https://scorebuzz.net\n\n#CollegeFootball #IronBowl #TheGame",
+  "tags": [
+   "college football scores",
+   "college football scores today",
+   "rivalry week",
+   "ohio state vs michigan",
+   "auburn vs alabama",
+   "iron bowl",
+   "usc vs ucla",
+   "washington vs oregon",
+   "georgia vs georgia tech",
+   "kentucky vs louisville",
+   "scorebuzz"
+  ],
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 21.0,
+    "kicker": "Rivalry Saturday",
+    "title": "College football scores",
+    "badge": "FINAL",
+    "first": 1.0,
+    "step": 1.85,
+    "rows": [
+     {
+      "home": "Georgia",
+      "homeAbbr": "UGA",
+      "hs": 63,
+      "away": "Georgia Tech",
+      "awayAbbr": "GT",
+      "as": 0,
+      "note": "Record rout",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png"
+     },
+     {
+      "home": "Ohio State",
+      "homeAbbr": "OSU",
+      "hs": 45,
+      "away": "Michigan",
+      "awayAbbr": "MICH",
+      "as": 0,
+      "note": "The Game",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png"
+     },
+     {
+      "home": "Alabama",
+      "homeAbbr": "ALA",
+      "hs": 23,
+      "away": "Auburn",
+      "awayAbbr": "AUB",
+      "as": 30,
+      "note": "Iron Bowl",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png"
+     },
+     {
+      "home": "UCLA",
+      "homeAbbr": "UCLA",
+      "hs": 10,
+      "away": "USC",
+      "awayAbbr": "USC",
+      "as": 45,
+      "note": "Rose Bowl",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png"
+     },
+     {
+      "home": "Oregon",
+      "homeAbbr": "ORE",
+      "hs": 27,
+      "away": "Washington",
+      "awayAbbr": "WASH",
+      "as": 33,
+      "note": "2OT",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png"
+     },
+     {
+      "home": "Kentucky",
+      "homeAbbr": "UK",
+      "hs": 24,
+      "away": "Louisville",
+      "awayAbbr": "LOU",
+      "as": 21,
+      "note": "Upset win",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png"
+     },
+     {
+      "home": "Missouri",
+      "homeAbbr": "MIZ",
+      "hs": 31,
+      "away": "Oklahoma",
+      "awayAbbr": "OU",
+      "as": 34,
+      "note": "SEC",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png"
+     },
+     {
+      "home": "Clemson",
+      "homeAbbr": "CLEM",
+      "hs": 21,
+      "away": "South Carolina",
+      "awayAbbr": "SC",
+      "as": 17,
+      "note": "Clemson 8-4",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png"
+     },
+     {
+      "home": "Syracuse",
+      "homeAbbr": "SYR",
+      "hs": 17,
+      "away": "Notre Dame",
+      "awayAbbr": "ND",
+      "as": 52,
+      "note": "ND 11-1",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png"
+     },
+     {
+      "home": "Indiana",
+      "homeAbbr": "IU",
+      "hs": 41,
+      "away": "Purdue",
+      "awayAbbr": "PUR",
+      "as": 14,
+      "note": "IU 10-2",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Biggest result of the day?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "thumb": {
+   "kicker": "Rivalry Saturday",
+   "big": "63–0",
+   "hook": "every *big* score",
+   "sticker": "FINAL",
+   "emoji": "🏈"
+  },
+  "fbtext": "🏈 Rivalry Saturday, every big score.\n\nGeorgia 63–0, Ohio State 45–0 over Michigan, Auburn won the Iron Bowl and Washington beat Oregon in double overtime.\n\nBiggest result of the day? 👇\n\n#CollegeFootball #IronBowl #TheGame #Reels",
+  "time": "2026-11-30T04:00:00"
+ },
+ {
+  "id": "s08-nfl-week12-sunday",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "venue": "Levi's Stadium",
+  "yt": "2026-11-29T21:15:00",
+  "fb": "2026-11-29T22:30:00",
+  "title": "NFL Week 12 Sunday: 49ers vs Seahawks and Every Game Today 🏈 #shorts",
+  "description": "NFL Week 12 Sunday schedule: the 9-1 San Francisco 49ers host the Seattle Seahawks at 4:25pm ET, the Cincinnati Bengals, Minnesota Vikings and Jacksonville Jaguars (all 7-3) are at home at 1pm ET, and the Las Vegas Raiders visit the Cleveland Browns on Sunday Night Football at 8:20pm ET.\n\nNFL scores today and standings: https://scorebuzz.net\n\n#NFL #49ers #Seahawks",
+  "tags": [
+   "nfl week 12",
+   "nfl games today",
+   "49ers vs seahawks",
+   "seahawks vs 49ers",
+   "raiders vs browns",
+   "browns vs raiders",
+   "bengals vs saints",
+   "vikings vs falcons",
+   "jaguars vs titans",
+   "nfl shorts",
+   "scorebuzz"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL Week 12",
+    "title": "Sunday's NFL schedule",
+    "sub": "Ten games today"
+   },
+   {
+    "type": "list",
+    "dur": 4.6,
+    "label": "1pm ET · 18:00 GMT",
+    "title": "Early window",
+    "rows": [
+     [
+      "Saints",
+      "at",
+      "Bengals (7-3)"
+     ],
+     [
+      "Falcons",
+      "at",
+      "Vikings (7-3)"
+     ],
+     [
+      "Titans",
+      "at",
+      "Jaguars (7-3)"
+     ],
+     [
+      "Giants (6-3-1)",
+      "at",
+      "Colts"
+     ],
+     [
+      "Ravens",
+      "at",
+      "Texans"
+     ],
+     [
+      "Jets",
+      "at",
+      "Dolphins"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "4:25pm ET · Fox",
+    "title": "Seahawks (6-4) at 49ers (9-1)",
+    "sub": "The NFC's top seed hosts its division rival"
+   },
+   {
+    "type": "list",
+    "dur": 3.6,
+    "label": "Late window",
+    "title": "Also at 4:05 / 4:25pm ET",
+    "rows": [
+     [
+      "Patriots",
+      "at",
+      "Chargers"
+     ],
+     [
+      "Commanders",
+      "at",
+      "Cardinals"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Sunday Night Football · 8:20pm ET",
+    "title": "Raiders at Browns",
+    "sub": "Cleveland (6-4) hold the AFC's No. 7 seed"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Who's your lock today?",
+    "sub": "Follow ScoreBuzz for NFL scores"
+   }
+  ],
+  "thumb": {
+   "kicker": "NFL Week 12",
+   "big": "9-1",
+   "hook": "49ers host *Seattle*",
+   "sticker": "TODAY",
+   "teams": [
+    "SEA",
+    "SF"
+   ],
+   "emoji": "🏈"
+  },
+  "fbtext": "🏈 NFL Week 12 Sunday is here.\n\n49ers (9-1) vs Seahawks at 4:25pm ET, three 7-3 teams at home at 1pm, and Raiders at Browns on Sunday night.\n\nWho's your lock today? 👇\n\n#NFL #49ers #Seahawks #Reels",
+  "time": "2026-11-29T21:15:00"
+ },
+ {
+  "id": "s09-bucks-thunder",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "venue": "Fiserv Forum",
+  "fb": "2026-11-30T06:45:00",
+  "title": "Bucks vs Thunder 119-111: Kel'el Ware Career-High 30 🏀 #shorts",
+  "description": "Bucks beat Thunder 119-111.",
+  "tags": [
+   "bucks vs thunder",
+   "scorebuzz"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA · Saturday",
+    "title": "The Bucks had won 2 games all season",
+    "sub": "Then OKC came to Milwaukee"
+   },
+   {
+    "type": "score",
+    "dur": 3.8,
+    "label": "Fiserv Forum · Saturday",
+    "home": "Bucks",
+    "homeAbbr": "MIL",
+    "homeScore": 119,
+    "away": "Thunder",
+    "awayAbbr": "OKC",
+    "awayScore": 111,
+    "status": "FINAL",
+    "note": "Bucks 3-18 · Thunder 10-10",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Kel'el Ware",
+    "value": 30,
+    "unit": "points",
+    "text": "Career high, plus 13 rebounds"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Also for Milwaukee",
+    "title": "Ryan Rollins 28, Brayden Burries 20",
+    "sub": "Bucks won the third quarter 34-18"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Oklahoma City",
+    "title": "Four losses in a row",
+    "sub": "Despite 34 from Shai Gilgeous-Alexander"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "What's wrong with OKC?",
+    "sub": "Follow ScoreBuzz for NBA scores"
+   }
+  ],
+  "thumb": {
+   "kicker": "NBA",
+   "big": "30",
+   "hook": "Ware's *career* night",
+   "sticker": "UPSET",
+   "teams": [
+    "MIL",
+    "OKC"
+   ],
+   "emoji": "🔥"
+  },
+  "fbtext": "🔥 The 2-win Bucks beat the Thunder 119–111.\n\nKel'el Ware had a career-high 30 and 13 rebounds. OKC have now lost four in a row, despite 34 from Shai Gilgeous-Alexander.\n\nWhat's wrong with OKC? 👇\n\n#Bucks #Thunder #NBA #Reels",
+  "time": "2026-11-30T06:45:00"
+ },
+ {
+  "id": "s10-qatar-gp-pole",
+  "sport": "racing",
+  "league": "f1",
+  "bed": "drama",
+  "yt": "2026-11-29T19:00:00",
+  "fb": "2026-11-29T19:20:00",
+  "title": "Qatar GP Today: George Russell on Pole, Antonelli 2nd 🏁 #shorts",
+  "description": "George Russell took pole position for the Qatar Grand Prix after topping all three qualifying sessions, with Mercedes teammate Kimi Antonelli second after Antonelli had been fastest in all three practice sessions. Lando Norris, Oscar Piastri and Isack Hadjar complete the top five. The race starts at 16:00 GMT / 11am ET on Sunday.\n\nQatar GP results and F1 standings: https://scorebuzz.net\n\n#F1 #QatarGP #Russell",
+  "tags": [
+   "qatar grand prix",
+   "qatar gp",
+   "f1 qatar 2026",
+   "george russell",
+   "kimi antonelli",
+   "lando norris",
+   "oscar piastri",
+   "f1 starting grid",
+   "f1 race today",
+   "scorebuzz"
+  ],
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "F1 · Qatar Grand Prix",
+    "title": "Russell on pole in Qatar",
+    "sub": "Mercedes lock out the front row"
+   },
+   {
+    "type": "list",
+    "dur": 4.6,
+    "label": "Starting grid",
+    "title": "Top five",
+    "rows": [
+     [
+      "P1",
+      "George Russell",
+      ""
+     ],
+     [
+      "P2",
+      "Kimi Antonelli",
+      ""
+     ],
+     [
+      "P3",
+      "Lando Norris",
+      ""
+     ],
+     [
+      "P4",
+      "Oscar Piastri",
+      ""
+     ],
+     [
+      "P5",
+      "Isack Hadjar",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Qualifying",
+    "title": "Russell topped Q1, Q2 and Q3",
+    "sub": "Mercedes 1-2 on the grid"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Practice",
+    "title": "Antonelli was fastest in all three sessions",
+    "sub": "Then started second"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "Lights out",
+    "title": "16:00 GMT · 11am ET",
+    "sub": "Today, Lusail"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Russell or Antonelli?",
+    "sub": "Follow ScoreBuzz for F1 results"
+   }
+  ],
+  "thumb": {
+   "kicker": "Qatar GP",
+   "big": "P1",
+   "hook": "Russell on *pole*",
+   "sticker": "TODAY",
+   "emoji": "🏁"
+  },
+  "fbtext": "🏁 George Russell is on pole for the Qatar Grand Prix.\n\nIt's a Mercedes front row, with Kimi Antonelli second after topping all three practice sessions. Lights out 16:00 GMT / 11am ET.\n\nRussell or Antonelli? 👇\n\n#F1 #QatarGP #Russell #Reels",
+  "time": "2026-11-29T19:00:00"
+ }
+]
