@@ -1,6 +1,6 @@
 #!/bin/bash
-# Match recap video, step 2: the voice. Reads <dir>/recap.json, speaks each scene's line with piper (PIPER=<piper dir>,
-# VOICE=<model.onnx>), sets each scene's length from its audio, and writes <dir>/voice.wav and <dir>/timed.json.
+# Match recap video, step 2: the voice. Reads <dir>/recap.json and takes each scene's line from VOICEDIR/v<i>.mp3 when given
+# (a neural voice, see .github/workflows/recap_voice.yml), otherwise speaks it with piper (PIPER=<piper dir>, VOICE=<model.onnx>), sets each scene's length from its audio, and writes <dir>/voice.wav and <dir>/timed.json.
 set -e
 D=$1; PIPER=${PIPER:-/tmp/claude-0/piper/piper}; VOICE=${VOICE:-/tmp/claude-0/piper/ryan/en-us-ryan-medium.onnx}
 python3 - "$D" "$PIPER" "$VOICE" <<'P'
@@ -10,7 +10,9 @@ r=json.load(open(D+'/recap.json')); MIN={'title':8,'form':8,'lineups':10,'moment
 t=0.0; parts=[]
 for i,s in enumerate(r['scenes']):
     w=f'{D}/v{i}.wav'
-    subprocess.run([PIPER+'/piper','--model',VOICE,'--length_scale','1.05','--output_file',w],input=s['say'].encode(),check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    pre=os.environ.get('VOICEDIR') and f"{os.environ['VOICEDIR']}/v{i}.mp3"      # lines already spoken elsewhere (recap_voice.yml: neural voice)
+    if pre and os.path.exists(pre): subprocess.run(['ffmpeg','-y','-loglevel','error','-i',pre,'-af','loudnorm=I=-16:TP=-1.5','-ar','44100','-ac','1',w],check=True)
+    else: subprocess.run([PIPER+'/piper','--model',VOICE,'--length_scale','1.05','--output_file',w],input=s['say'].encode(),check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     a=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',w],capture_output=True,text=True).stdout)
     lead=0.9 if s['id']!='title' else 1.4
     dur=round(max(MIN.get(s['id'],7), a+lead+1.3),2)

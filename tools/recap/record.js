@@ -19,7 +19,7 @@ const R = JSON.parse(fs.readFileSync(dir + '/timed.json', 'utf8'));
   await b.close();
   const music = opt('music', path.join(ROOT, 'tools', 'music', 'drama.wav'));
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', `${fd}/%05d.jpg`, '-i', dir + '/voice.wav', '-stream_loop', '-1', '-i', music,
-    '-filter_complex', `[1:a]volume=1.6[v];[2:a]volume=0.10,afade=t=in:d=1.5,afade=t=out:st=${(R.total - 2.5).toFixed(2)}:d=2.5[m];[v][m]amix=inputs=2:normalize=0:duration=first[a]`,
+    '-filter_complex', `[1:a]volume=1.25,alimiter=limit=0.95[v];[2:a]volume=0.10,afade=t=in:d=1.5,afade=t=out:st=${(R.total - 2.5).toFixed(2)}:d=2.5[m];[v][m]amix=inputs=2:normalize=0:duration=first[a]`,
     '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-t', String(R.total), '-movflags', '+faststart', out]);
   fs.rmSync(fd, { recursive: true, force: true }); console.log('wrote', out);
 })();
