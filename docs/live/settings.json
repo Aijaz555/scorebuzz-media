@@ -111,49 +111,27 @@
    }
   },
   "3": {
-   "league": "nhl",
-   "event": "401892824",
-   "note": "Boston Bruins vs Vancouver Canucks, 2026-11-29T22:00:00Z",
+   "league": "ligamx",
+   "event": "401931983",
+   "note": "Guadalajara vs Pachuca, 2026-11-30T01:07:00Z",
    "angle": {
-    "tag": "NHL",
-    "strap": "Bruins 15-9-1, Canucks 6-21-1",
+    "tag": "Quarter-final · 2nd leg",
+    "strap": "Pachuca lead 2–1 on aggregate",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-9-1",
-       "a": "6-21-1"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "7th",
-       "a": "16th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5-0",
-       "a": "3-7-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLL",
-       "a": "LWLLL"
-      }
-     ],
-     "note": "Season series: first meeting"
+     "type": "agg",
+     "title": "Quarter-final · 2nd leg",
+     "first": "1st leg: Pachuca 2–1 Guadalajara",
+     "base": [
+      1,
+      2
+     ]
     }
    },
    "th": {
-    "tag": "NHL",
+    "tag": "Quarter-final · 2nd leg",
     "headline": [
-     "15-9-1 v 6-21-1"
+     "Pachuca lead 2–1",
+     "can Guadalajara turn it round?"
     ]
    }
   },
@@ -206,45 +184,27 @@
    }
   },
   "5": {
-   "league": "nba",
-   "event": "401910057",
-   "note": "Toronto Raptors vs Denver Nuggets, 2026-11-29T23:00:00Z",
+   "league": "ligamx",
+   "event": "401932000",
+   "note": "Cruz Azul vs León, 2026-11-30T03:00:00Z",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: DEN leads series 1-0",
+    "tag": "Quarter-final · 2nd leg",
+    "strap": "Cruz Azul lead 4–0 on aggregate",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-11",
-       "a": "11-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "9th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "7-3"
-      }
-     ],
-     "note": "Season series: DEN leads series 1-0"
+     "type": "agg",
+     "title": "Quarter-final · 2nd leg",
+     "first": "1st leg: León 0–4 Cruz Azul",
+     "base": [
+      4,
+      0
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "Quarter-final · 2nd leg",
     "headline": [
-     "Meeting two",
-     "DEN leads series 1-0"
+     "Cruz Azul lead 4–0",
+     "can León turn it round?"
     ]
    }
   },
@@ -295,53 +255,6 @@
     ]
    }
   },
-  "7": {
-   "league": "nba",
-   "event": "401910056",
-   "note": "New York Knicks vs Atlanta Hawks, 2026-11-29T23:00:00Z",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Hawks have won five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-7",
-       "a": "12-6"
-      },
-      {
-       "k": "East seed",
-       "h": "5th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W5"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "WWWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Knicks stop it?"
-    ]
-   }
-  },
   "8": {
    "league": "nba",
    "event": "401910055",
@@ -387,48 +300,6 @@
     "headline": [
      "Meeting two",
      "DET leads series 1-0"
-    ]
-   }
-  },
-  "9": {
-   "league": "nfl",
-   "event": "401873091",
-   "note": "San Francisco 49ers vs Seattle Seahawks, 2026-11-29T21:25:00Z",
-   "angle": {
-    "tag": "NFL",
-    "strap": "49ers 9-1, Seahawks 6-4",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-1",
-       "a": "6-4"
-      },
-      {
-       "k": "National Football seed",
-       "h": "1st",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "LWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "9-1 v 6-4",
-     "1st v 8th in the National Football"
     ]
    }
   },
