@@ -855,6 +855,7 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
 - 30 Nov 2026 13:43 UTC run: nothing live or scheduled (all 21 projects OFFLINE), no planner actions, no games inside the lead window. No stream check or thumbnails. End watch idle.
 - 30 Nov 2026 14:43 UTC run: nothing live or scheduled (all 21 projects OFFLINE), no planner actions, no games inside the lead window. No stream check or thumbnails. End watch idle.
 - 30 Nov 2026 15:42 UTC run: Lecce-Atalanta (Slot 1, Serie A) scheduled 17:00; nothing live, no stream check or thumbnails. End watch idle.
+- 30 Nov 2026 16:43 UTC run: Predators-Senators (Slot 2, NHL) and the NHL all-games board (Slot 3) scheduled 17:30; Slot 1 Lecce-Atalanta still scheduled 17:00; nothing live, no stream check or thumbnails. End watch idle.
 
 ## All-games boards every night (owner, 30 Nov 2026: "run a NBA multi game stream & if we have a slot free also run a NHL multi game stream")
 - settings `streams.boards`: `[{"league":"nba","rank":"nba"},{"league":"nhl","rank":"last"}]`. plan_streams.js puts a board on a free
