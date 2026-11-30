@@ -1,0 +1,994 @@
+[
+ {
+  "id": "s01-sunday-football-board",
+  "sport": "football",
+  "bed": "hype",
+  "title": "Football Results Sunday: Arsenal 2-2 Man City, Barcelona Win 5-1 ⚽ #shorts",
+  "description": "Sunday's football results: Arsenal drew 2–2 with Manchester City, Everton and Liverpool drew 1–1 in the Merseyside derby, Hull won 3–2 at Crystal Palace, Barcelona won 5–1 at Deportivo with a Raphinha hat-trick, Sevilla won 4–2 at Real Sociedad, Como beat Juventus 3–0, Roma beat Monza 4–0, Bayer Leverkusen won 2–1 at Borussia Dortmund, Augsburg won 4–0 at Hoffenheim and Monaco won 3–1 at Lyon.\n\nFootball scores and tables: https://scorebuzz.net\n\n#PremierLeague #Arsenal #Football",
+  "tags": [
+   "football results today",
+   "arsenal vs man city",
+   "man city vs arsenal",
+   "everton vs liverpool",
+   "barcelona vs deportivo",
+   "como vs juventus",
+   "dortmund vs leverkusen",
+   "lyon vs monaco",
+   "premier league results",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Sunday football",
+   "big": "2–2",
+   "hook": "Arsenal v *City*",
+   "sticker": "RESULTS",
+   "emoji": "⚽"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 20.5,
+    "kicker": "Sunday football",
+    "title": "Sunday's results",
+    "badge": "FULL TIME",
+    "first": 1.0,
+    "step": 1.8,
+    "rows": [
+     {
+      "home": "Arsenal",
+      "homeAbbr": "ARS",
+      "hs": 2,
+      "away": "Man City",
+      "awayAbbr": "MCI",
+      "as": 2,
+      "note": "Premier League",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+     },
+     {
+      "home": "Everton",
+      "homeAbbr": "EVE",
+      "hs": 1,
+      "away": "Liverpool",
+      "awayAbbr": "LIV",
+      "as": 1,
+      "note": "Merseyside derby",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+     },
+     {
+      "home": "Crystal Palace",
+      "homeAbbr": "CRY",
+      "hs": 2,
+      "away": "Hull City",
+      "awayAbbr": "HUL",
+      "as": 3,
+      "note": "Premier League",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+     },
+     {
+      "home": "Deportivo",
+      "homeAbbr": "DEP",
+      "hs": 1,
+      "away": "Barcelona",
+      "awayAbbr": "BAR",
+      "as": 5,
+      "note": "Raphinha hat-trick",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+     },
+     {
+      "home": "Real Sociedad",
+      "homeAbbr": "RSO",
+      "hs": 2,
+      "away": "Sevilla",
+      "awayAbbr": "SEV",
+      "as": 4,
+      "note": "LaLiga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+     },
+     {
+      "home": "Como",
+      "homeAbbr": "COM",
+      "hs": 3,
+      "away": "Juventus",
+      "awayAbbr": "JUV",
+      "as": 0,
+      "note": "Serie A",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+     },
+     {
+      "home": "Roma",
+      "homeAbbr": "ROM",
+      "hs": 4,
+      "away": "Monza",
+      "awayAbbr": "MON",
+      "as": 0,
+      "note": "Soulé 2",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
+     },
+     {
+      "home": "Dortmund",
+      "homeAbbr": "BVB",
+      "hs": 1,
+      "away": "Leverkusen",
+      "awayAbbr": "LEV",
+      "as": 2,
+      "note": "Bundesliga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
+     },
+     {
+      "home": "Hoffenheim",
+      "homeAbbr": "HOF",
+      "hs": 0,
+      "away": "Augsburg",
+      "awayAbbr": "AUG",
+      "as": 4,
+      "note": "Bundesliga",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
+     },
+     {
+      "home": "Lyon",
+      "homeAbbr": "LYO",
+      "hs": 1,
+      "away": "Monaco",
+      "awayAbbr": "MON",
+      "as": 3,
+      "note": "Ligue 1",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Result of the day?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "⚽ Sunday's football results in 20 seconds.\n\nArsenal 2–2 Man City, Everton 1–1 Liverpool, Raphinha's hat-trick in Barcelona's 5–1 win and Como 3–0 Juventus.\n\nWhich result surprised you most? 👇\n\n#Football #PremierLeague #Reels"
+ },
+ {
+  "id": "s02-arsenal-city-var",
+  "sport": "football",
+  "league": "epl",
+  "bed": "drama",
+  "venue": "Emirates Stadium",
+  "title": "Arsenal vs Man City 2-2: The Late Penalty That Wasn't Given 😤 #shorts",
+  "description": "Arsenal and Manchester City drew 2–2 at the Emirates Stadium on Sunday. Erling Haaland and Enzo Fernández scored for City, Kai Havertz and Jurriën Timber for Arsenal, and City were denied a stoppage-time penalty when the ball hit Viktor Gyökeres' arm. Arsenal stay six points clear at the top of the Premier League.\n\nArsenal vs Man City final score and Premier League table: https://scorebuzz.net\n\n#Arsenal #ManCity #PremierLeague",
+  "tags": [
+   "arsenal vs man city",
+   "man city vs arsenal",
+   "arsenal",
+   "manchester city",
+   "erling haaland",
+   "jurrien timber",
+   "viktor gyokeres",
+   "premier league table",
+   "premier league results",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Premier League",
+   "big": "2–2",
+   "hook": "no *penalty*?",
+   "sticker": "VAR",
+   "teams": [
+    "ARS",
+    "MCI"
+   ],
+   "emoji": "😤"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Premier League",
+    "title": "Arsenal 2-2 Man City",
+    "sub": "...and a penalty that never came"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "Emirates Stadium · Sunday",
+    "home": "Arsenal",
+    "homeAbbr": "ARS",
+    "homeScore": 2,
+    "away": "Man City",
+    "awayAbbr": "MCI",
+    "awayScore": 2,
+    "status": "FULL TIME",
+    "note": "Haaland 34' · Havertz 40' · Enzo 48' · Timber 83'",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "83rd minute",
+    "title": "Donnarumma flaps at a corner",
+    "sub": "It goes in off Jurriën Timber"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Stoppage time",
+    "title": "Ball hits Gyökeres' arm",
+    "sub": "No penalty. Maresca: 'waiting for an apology'"
+   },
+   {
+    "type": "table",
+    "dur": 4.0,
+    "label": "Premier League · top three",
+    "cols": [
+     "P",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Arsenal",
+      12,
+      29
+     ],
+     [
+      2,
+      "Man City",
+      12,
+      23
+     ],
+     [
+      3,
+      "Brighton",
+      12,
+      22
+     ]
+    ],
+    "highlight": [
+     1
+    ],
+    "note": "Arsenal still six clear"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Penalty or not?",
+    "sub": "Follow ScoreBuzz for football scores"
+   }
+  ],
+  "fbtext": "😤 Arsenal 2–2 Man City, and City wanted a penalty.\n\nIn stoppage time the ball hit Viktor Gyökeres' arm. No penalty given. Arsenal stay six points clear.\n\nPenalty or not? 👇\n\n#Arsenal #ManCity #Reels"
+ },
+ {
+  "id": "s03-ev-pl-win-streaks",
+  "sport": "football",
+  "league": "epl",
+  "bed": "anthem",
+  "evergreen": true,
+  "title": "Longest Premier League Winning Streaks: The Record Is 18 🔥 #PremierLeague #shorts",
+  "description": "The longest winning streak in Premier League history is 18 games in a row, set by Manchester City between August and December 2017 and matched by Liverpool between October 2019 and February 2020. Liverpool's run ended with a 3–0 defeat at Watford on 29 February 2020. Arsenal's 49-game unbeaten run in 2003–04 is the longest without defeat. Bournemouth are on an 11-game winning run in all competitions, a club record (as of 30 Nov 2026).\n\nPremier League table and scores: https://scorebuzz.net\n\n#PremierLeague #ManCity #LFC",
+  "tags": [
+   "longest winning streak premier league",
+   "premier league records",
+   "man city 18 wins",
+   "liverpool 18 wins",
+   "arsenal invincibles",
+   "bournemouth",
+   "premier league history",
+   "premier league",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Premier League record",
+   "big": "18",
+   "hook": "wins in a *row*",
+   "sticker": "RECORD",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Premier League record",
+    "title": "18 wins in a row",
+    "sub": "Only two teams have ever done it"
+   },
+   {
+    "type": "list",
+    "dur": 4.8,
+    "label": "Longest winning runs",
+    "title": "Premier League",
+    "rows": [
+     [
+      "1=",
+      "Man City",
+      "18 · 2017"
+     ],
+     [
+      "1=",
+      "Liverpool",
+      "18 · 2019-20"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Man City",
+    "title": "18 straight wins",
+    "sub": "26 August to 27 December 2017"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Liverpool",
+    "title": "Ended 3-0 at Watford",
+    "sub": "29 February 2020, after 18 straight wins"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Arsenal 2003-04",
+    "value": 49,
+    "unit": "unbeaten",
+    "text": "The longest Premier League run without defeat"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Right now",
+    "title": "Bournemouth: 11 straight wins",
+    "sub": "All competitions · a club record"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Will anyone reach 19?",
+    "sub": "Follow ScoreBuzz for football records"
+   }
+  ],
+  "fbtext": "🔥 The Premier League record is 18 wins in a row.\n\nMan City did it in 2017, Liverpool matched it in 2019–20. Bournemouth have just won 11 straight in all competitions, a club record.\n\nWill anyone ever reach 19? 👇\n\n#PremierLeague #AFCB #Reels"
+ },
+ {
+  "id": "s04-ev-f1-most-wins-season",
+  "sport": "racing",
+  "league": "f1",
+  "bed": "anthem",
+  "evergreen": true,
+  "title": "Most F1 Wins in One Season: Verstappen's 19 🏁 #F1 #shorts",
+  "description": "The record for the most Formula 1 Grand Prix wins in a single season is 19, set by Max Verstappen for Red Bull in 2023, when he won 19 of 22 races. Next come Verstappen's 15 wins in 2022, Michael Schumacher's 13 in 2004 and Sebastian Vettel's 13 in 2013, then 11-win seasons for Schumacher, Vettel and Lewis Hamilton. Kimi Antonelli took his 10th career win at the 2026 Qatar Grand Prix.\n\nF1 results and standings: https://scorebuzz.net\n\n#F1 #Verstappen #Formula1",
+  "tags": [
+   "most f1 wins in a season",
+   "f1 records",
+   "max verstappen 19 wins",
+   "michael schumacher",
+   "sebastian vettel",
+   "lewis hamilton",
+   "kimi antonelli",
+   "qatar grand prix",
+   "formula 1",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Formula 1 record",
+   "big": "19",
+   "hook": "wins in *one* season",
+   "sticker": "RECORD",
+   "emoji": "🏁"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Formula 1 record",
+    "title": "19 wins in ONE season",
+    "sub": "Who's the only driver to do it?"
+   },
+   {
+    "type": "list",
+    "dur": 5.2,
+    "label": "Most wins in a season",
+    "title": "F1 all-time",
+    "rows": [
+     [
+      "19",
+      "Max Verstappen",
+      "2023"
+     ],
+     [
+      "15",
+      "Max Verstappen",
+      "2022"
+     ],
+     [
+      "13",
+      "Michael Schumacher",
+      "2004"
+     ],
+     [
+      "13",
+      "Sebastian Vettel",
+      "2013"
+     ],
+     [
+      "11",
+      "Lewis Hamilton",
+      "2014, 2018, 2019, 2020"
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Verstappen 2023",
+    "value": 19,
+    "unit": "of 22 races",
+    "text": "He won 86% of the races"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Also on 11",
+    "title": "Schumacher 2002, Vettel 2011",
+    "sub": "Hamilton did it four times"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Sunday, Qatar",
+    "title": "Kimi Antonelli wins again",
+    "sub": "The world champion's 10th career win"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Will anyone beat 19?",
+    "sub": "Follow ScoreBuzz for F1"
+   }
+  ],
+  "fbtext": "🏁 19 wins in one F1 season.\n\nMax Verstappen won 19 of 22 races in 2023. Nobody else has more than 13: Schumacher in 2004 and Vettel in 2013.\n\nWill anyone ever beat 19? 👇\n\n#F1 #Verstappen #Reels"
+ },
+ {
+  "id": "s05-nfl-week12-board",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "title": "NFL Week 12 Scores: Giants Rally, Texans Win in OT, 49ers 10-1 🏈 #shorts",
+  "description": "NFL Week 12 Sunday scores: the New York Giants beat the Indianapolis Colts 34–30, the Houston Texans beat the Baltimore Ravens 26–23 in overtime, the San Francisco 49ers beat the Seattle Seahawks 20–17 to go 10-1, the New England Patriots beat the Los Angeles Chargers 35–10, the Jacksonville Jaguars beat the Tennessee Titans 37–20, the Minnesota Vikings beat the Atlanta Falcons 28–14, the Cincinnati Bengals beat the New Orleans Saints 19–9, the New York Jets won 23–12 in Miami, the Washington Commanders won 27–17 in Arizona and the Las Vegas Raiders won 16–13 in Cleveland.\n\nNFL scores and standings: https://scorebuzz.net\n\n#NFL #NFLWeek12 #49ers",
+  "tags": [
+   "nfl scores today",
+   "nfl week 12",
+   "nfl week 12 scores",
+   "giants vs colts",
+   "texans vs ravens",
+   "49ers vs seahawks",
+   "patriots vs chargers",
+   "raiders vs browns",
+   "nfl shorts",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NFL Week 12",
+   "big": "10-1",
+   "hook": "every *Sunday* score",
+   "sticker": "FINAL",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 20.5,
+    "kicker": "NFL Week 12",
+    "title": "Sunday's scores",
+    "badge": "FINAL",
+    "first": 1.0,
+    "step": 1.8,
+    "rows": [
+     {
+      "home": "Bengals",
+      "homeAbbr": "CIN",
+      "hs": 19,
+      "away": "Saints",
+      "awayAbbr": "NO",
+      "as": 9,
+      "note": "",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+     },
+     {
+      "home": "Colts",
+      "homeAbbr": "IND",
+      "hs": 30,
+      "away": "Giants",
+      "awayAbbr": "NYG",
+      "as": 34,
+      "note": "Punt return TD",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+     },
+     {
+      "home": "Dolphins",
+      "homeAbbr": "MIA",
+      "hs": 12,
+      "away": "Jets",
+      "awayAbbr": "NYJ",
+      "as": 23,
+      "note": "",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+     },
+     {
+      "home": "Vikings",
+      "homeAbbr": "MIN",
+      "hs": 28,
+      "away": "Falcons",
+      "awayAbbr": "ATL",
+      "as": 14,
+      "note": "",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+     },
+     {
+      "home": "Jaguars",
+      "homeAbbr": "JAX",
+      "hs": 37,
+      "away": "Titans",
+      "awayAbbr": "TEN",
+      "as": 20,
+      "note": "",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+     },
+     {
+      "home": "Texans",
+      "homeAbbr": "HOU",
+      "hs": 26,
+      "away": "Ravens",
+      "awayAbbr": "BAL",
+      "as": 23,
+      "note": "OT · 57-yard FG",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+     },
+     {
+      "home": "Chargers",
+      "homeAbbr": "LAC",
+      "hs": 10,
+      "away": "Patriots",
+      "awayAbbr": "NE",
+      "as": 35,
+      "note": "Stevenson 4 TDs",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+     },
+     {
+      "home": "Cardinals",
+      "homeAbbr": "ARI",
+      "hs": 17,
+      "away": "Commanders",
+      "awayAbbr": "WSH",
+      "as": 27,
+      "note": "",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+     },
+     {
+      "home": "49ers",
+      "homeAbbr": "SF",
+      "hs": 20,
+      "away": "Seahawks",
+      "awayAbbr": "SEA",
+      "as": 17,
+      "note": "49ers 10-1",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+     },
+     {
+      "home": "Browns",
+      "homeAbbr": "CLE",
+      "hs": 13,
+      "away": "Raiders",
+      "awayAbbr": "LV",
+      "as": 16,
+      "note": "Sunday night",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Best win of Week 12?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🏈 Every NFL Week 12 Sunday score.\n\nThe Giants rallied past the Colts, the Texans won in overtime and the 49ers moved to 10-1.\n\nWhich team impressed you most? 👇\n\n#NFL #NFLWeek12 #Reels"
+ },
+ {
+  "id": "s06-stevenson-four-tds",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "venue": "SoFi Stadium",
+  "title": "Rhamondre Stevenson 4 TDs: Patriots vs Chargers 35-10 💪 #NFL #shorts",
+  "description": "Rhamondre Stevenson scored a career-high four touchdowns as the New England Patriots beat the Los Angeles Chargers 35–10 at SoFi Stadium. Stevenson ran for 109 yards and three scores and caught a touchdown pass from Tommy DeVito, who went 17 of 22 for 188 yards in place of the injured Drake Maye. The Patriots are 6-5; the Chargers are 1-10.\n\nPatriots vs Chargers final score and NFL standings: https://scorebuzz.net\n\n#Patriots #Chargers #NFL",
+  "tags": [
+   "patriots vs chargers",
+   "chargers vs patriots",
+   "rhamondre stevenson",
+   "tommy devito",
+   "new england patriots",
+   "los angeles chargers",
+   "nfl week 12",
+   "nfl scores today",
+   "nfl shorts",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NFL Week 12",
+   "big": "4",
+   "hook": "TDs for *Stevenson*",
+   "sticker": "CAREER HIGH",
+   "teams": [
+    "NE",
+    "LAC"
+   ],
+   "emoji": "💪"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL Week 12",
+    "title": "Four touchdowns",
+    "sub": "Rhamondre Stevenson's career day"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "SoFi Stadium · Sunday",
+    "home": "Chargers",
+    "homeAbbr": "LAC",
+    "homeScore": 10,
+    "away": "Patriots",
+    "awayAbbr": "NE",
+    "awayScore": 35,
+    "status": "FINAL",
+    "note": "Patriots end a two-game skid",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Rhamondre Stevenson",
+    "value": 109,
+    "unit": "rushing yards",
+    "text": "Three rushing TDs: 6, 15 and 2 yards"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "And one more",
+    "title": "A 7-yard TD catch",
+    "sub": "First NFL player with 4 TDs in a game this season"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Backup vs backup",
+    "title": "Tommy DeVito: 17 of 22, 2 TDs",
+    "sub": "Drake Maye is out with a broken fibula"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Can the 6-5 Patriots make the playoffs?",
+    "sub": "Follow ScoreBuzz for NFL scores"
+   }
+  ],
+  "fbtext": "💪 Rhamondre Stevenson scored FOUR touchdowns.\n\nThree on the ground and one through the air as the Patriots beat the Chargers 35–10 with backup QB Tommy DeVito.\n\nPlayoffs for New England? 👇\n\n#Patriots #NFL #Reels"
+ },
+ {
+  "id": "s07-wembanyama-40-7",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "title": "Wembanyama 40 Points, 7 Blocks: Spurs vs Celtics 126-105 🔥 #NBA #shorts",
+  "description": "Victor Wembanyama had 40 points, 10 rebounds and seven blocks as the San Antonio Spurs beat the Boston Celtics 126–105. It was his 14th game with 30 points, 10 rebounds and five blocks, tying Tim Duncan for sixth in NBA history, and he moved third in Spurs history with 705 blocks. The Spurs are 17-4.\n\nSpurs vs Celtics final score and NBA standings: https://scorebuzz.net\n\n#Wembanyama #Spurs #NBA",
+  "tags": [
+   "victor wembanyama",
+   "wembanyama",
+   "spurs vs celtics",
+   "celtics vs spurs",
+   "san antonio spurs",
+   "boston celtics",
+   "tim duncan",
+   "nba scores today",
+   "nba",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NBA",
+   "big": "40",
+   "hook": "and *7* blocks",
+   "sticker": "WEMBY",
+   "teams": [
+    "SA",
+    "BOS"
+   ],
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA",
+    "title": "40 points. 7 blocks.",
+    "sub": "Victor Wembanyama vs the Celtics"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "San Antonio · Sunday",
+    "home": "Spurs",
+    "homeAbbr": "SA",
+    "homeScore": 126,
+    "away": "Celtics",
+    "awayAbbr": "BOS",
+    "awayScore": 105,
+    "status": "FINAL",
+    "note": "Wembanyama 40 pts · 10 reb · 7 blk",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "30 pts, 10 reb, 5 blk games",
+    "value": 14,
+    "unit": "games",
+    "text": "Tied with Tim Duncan for 6th in NBA history"
+   },
+   {
+    "type": "list",
+    "dur": 4.2,
+    "label": "Most blocks in Spurs history",
+    "title": "Wemby moves 3rd",
+    "rows": [
+     [
+      "1",
+      "Tim Duncan",
+      "3,020"
+     ],
+     [
+      "2",
+      "David Robinson",
+      "2,954"
+     ],
+     [
+      "3",
+      "Victor Wembanyama",
+      "705"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "Spurs",
+    "title": "17-4",
+    "sub": "At Milwaukee tonight"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Wemby for MVP?",
+    "sub": "Follow ScoreBuzz for NBA scores"
+   }
+  ],
+  "fbtext": "🔥 Victor Wembanyama: 40 points, 10 rebounds, 7 blocks.\n\nThe Spurs beat the Celtics 126–105 and are 17-4. It was his 14th 30-10-5 game, level with Tim Duncan for sixth all-time.\n\nWemby for MVP? 👇\n\n#Wembanyama #Spurs #Reels"
+ },
+ {
+  "id": "s08-giannis-off-bench",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "drama",
+  "venue": "Rocket Arena",
+  "title": "Giannis Off the Bench for First Time in 11 Years, Scores 36 😮 #NBA #shorts",
+  "description": "Giannis Antetokounmpo scored 36 points off the bench as the Miami Heat beat the Cleveland Cavaliers 124–119. He was pulled from the starting lineup shortly before tip-off with soreness in his left Achilles, ending a run of 728 straight starts dating back to 16 December 2015. The Heat have won nine of their last 10.\n\nHeat vs Cavaliers final score and NBA standings: https://scorebuzz.net\n\n#Giannis #Heat #NBA",
+  "tags": [
+   "giannis antetokounmpo",
+   "giannis",
+   "heat vs cavaliers",
+   "cavaliers vs heat",
+   "miami heat",
+   "cleveland cavaliers",
+   "bam adebayo",
+   "nba scores today",
+   "nba",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NBA",
+   "big": "36",
+   "hook": "off the *bench*",
+   "sticker": "RARE",
+   "teams": [
+    "MIA",
+    "CLE"
+   ],
+   "emoji": "😮"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA",
+    "title": "Giannis came off the bench",
+    "sub": "For the first time in 11 years"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "Cleveland · Sunday",
+    "home": "Cavaliers",
+    "homeAbbr": "CLE",
+    "homeScore": 119,
+    "away": "Heat",
+    "awayAbbr": "MIA",
+    "awayScore": 124,
+    "status": "FINAL",
+    "note": "Antetokounmpo 36 pts off the bench",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Straight starts before Sunday",
+    "value": 728,
+    "unit": "starts",
+    "text": "His last bench game: 16 Dec 2015, for Milwaukee"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Why?",
+    "title": "Pulled before tip-off",
+    "sub": "Soreness in his left Achilles"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "Miami Heat",
+    "title": "9 wins in 10 games",
+    "sub": "12-7 after Sunday"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Are the Heat contenders?",
+    "sub": "Follow ScoreBuzz for NBA scores"
+   }
+  ],
+  "fbtext": "😮 Giannis came off the bench for the first time in 11 years and still scored 36.\n\nHe was pulled from the lineup just before tip-off with a sore Achilles, ending a run of 728 straight starts. Miami won 124–119 in Cleveland.\n\nAre the Heat contenders? 👇\n\n#Giannis #HeatNation #Reels"
+ },
+ {
+  "id": "s09-raphinha-hat-trick",
+  "sport": "football",
+  "league": "laliga",
+  "bed": "anthem",
+  "venue": "Riazor",
+  "title": "Deportivo vs Barcelona 1-5: Raphinha Hat-Trick, Barça Five Clear ⚽ #shorts",
+  "description": "Raphinha scored a hat-trick as Barcelona won 5–1 at Deportivo to move five points clear at the top of LaLiga. Lamine Yamal scored after 90 seconds, Pierre-Emerick Aubameyang equalised against his former club and Dani Olmo headed Barça in front before Raphinha's three. It was Barcelona's seventh straight away league win.\n\nDeportivo vs Barcelona final score and LaLiga table: https://scorebuzz.net\n\n#Barcelona #Raphinha #LaLiga",
+  "tags": [
+   "deportivo vs barcelona",
+   "barcelona vs deportivo",
+   "raphinha",
+   "raphinha hat trick",
+   "lamine yamal",
+   "barcelona",
+   "laliga table",
+   "laliga results",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "LaLiga",
+   "big": "1–5",
+   "hook": "Raphinha *hat-trick*",
+   "sticker": "HAT-TRICK",
+   "teams": [
+    "DEP",
+    "BAR"
+   ],
+   "emoji": "⚽"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "LaLiga",
+    "title": "Raphinha hat-trick",
+    "sub": "Barcelona move five points clear"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "Riazor · Sunday",
+    "home": "Deportivo",
+    "homeAbbr": "DEP",
+    "homeScore": 1,
+    "away": "Barcelona",
+    "awayAbbr": "BAR",
+    "awayScore": 5,
+    "status": "FULL TIME",
+    "note": "Yamal 2' · Olmo 20' · Raphinha 50', 83', 90+1'",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "9th minute",
+    "title": "Aubameyang equalises",
+    "sub": "Aged 37, against his old club"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Raphinha this season",
+    "value": 23,
+    "unit": "goals",
+    "text": "In 20 games in all competitions"
+   },
+   {
+    "type": "table",
+    "dur": 4.0,
+    "label": "LaLiga · top three",
+    "cols": [
+     "P",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Barcelona",
+      14,
+      39
+     ],
+     [
+      2,
+      "Atlético Madrid",
+      14,
+      34
+     ],
+     [
+      3,
+      "Real Madrid",
+      14,
+      33
+     ]
+    ],
+    "highlight": [
+     1
+    ],
+    "note": "Seven straight away league wins"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Can anyone stop Barça?",
+    "sub": "Follow ScoreBuzz for football scores"
+   }
+  ],
+  "fbtext": "⚽ Raphinha hat-trick! Deportivo 1–5 Barcelona.\n\nThat's 23 goals in 20 games for Raphinha this season, and Barça are now five points clear at the top of LaLiga.\n\nCan anyone stop Barcelona? 👇\n\n#Barcelona #Raphinha #Reels"
+ }
+]

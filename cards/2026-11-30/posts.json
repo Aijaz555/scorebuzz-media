@@ -1,0 +1,357 @@
+[
+ {
+  "id": "01-arsenal-city",
+  "time": "2026-11-30T11:00:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · SUNDAY",
+  "home": "Arsenal",
+  "homeScore": 2,
+  "away": "Man City",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+  "venue": "Emirates Stadium",
+  "headline": "Timber's late leveller keeps Arsenal six clear",
+  "sub": "Haaland 34', Havertz 40', Enzo Fernández 48', Timber 83'. City were denied a stoppage-time penalty.",
+  "caption": "🔥 Arsenal 2–2 Man City.\n\nErling Haaland and Enzo Fernández put City ahead twice, Kai Havertz and Jurriën Timber hit back. City were then denied a late penalty for a Gyökeres handball. Arsenal stay six points clear.\n\nRight call or not? 👇\n\n#Arsenal #ManCity #PremierLeague"
+ },
+ {
+  "id": "02-everton-liverpool",
+  "time": "2026-11-30T11:55:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · MERSEYSIDE DERBY",
+  "home": "Everton",
+  "homeScore": 1,
+  "away": "Liverpool",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "venue": "Hill Dickinson Stadium",
+  "headline": "Frimpong own goal ends Liverpool's winning run",
+  "sub": "Szoboszlai 5', Frimpong (og) 25'. Liverpool are 4th on 22 points, Everton 10th on 17.",
+  "caption": "🔵🔴 Everton 1–1 Liverpool.\n\nDominik Szoboszlai scored after five minutes, but Jeremie Frimpong's own goal levelled it and ended Liverpool's three-game winning run.\n\nFair result in the derby? 👇\n\n#EFC #LFC #MerseysideDerby"
+ },
+ {
+  "id": "03-pl-top-five",
+  "time": "2026-11-30T13:45:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · TOP FIVE",
+  "headline": "Arsenal still six clear after 12 games",
+  "rows": [
+   [
+    "1 Arsenal",
+    "12 played",
+    "29 pts"
+   ],
+   [
+    "2 Man City",
+    "12 played",
+    "23 pts"
+   ],
+   [
+    "3 Brighton",
+    "12 played",
+    "22 pts"
+   ],
+   [
+    "4 Liverpool",
+    "12 played",
+    "22 pts"
+   ],
+   [
+    "5 Bournemouth",
+    "12 played",
+    "21 pts"
+   ]
+  ],
+  "sub": "Bournemouth have won 11 in a row in all competitions, a club record.",
+  "caption": "📊 The Premier League top five after Sunday.\n\nArsenal lead Man City by six points. Bournemouth beat Fulham 2–1 for an 11th straight win in all competitions, a club record, and sit one point off fourth.\n\nWho finishes in the top four? 👇\n\n#PremierLeague #Arsenal #AFCB"
+ },
+ {
+  "id": "04-como-juventus",
+  "time": "2026-11-30T14:40:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "score",
+  "label": "SERIE A · SUNDAY",
+  "home": "Como",
+  "homeScore": 3,
+  "away": "Juventus",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+  "venue": "Giuseppe Sinigaglia",
+  "headline": "Kolo Muani sent off after five minutes",
+  "sub": "Nico Paz free kick 45+1', Douvikas 63', 80'. Como are 4th, eight points above Juve.",
+  "caption": "🟥 Como 3–0 Juventus.\n\nRandal Kolo Muani was sent off for violent conduct after five minutes. Nico Paz curled in a free kick and Tasos Douvikas scored twice. Como are 4th on 29 points, Juve 7th on 21.\n\nAre Como for real? 👇\n\n#Como #Juventus #SerieA"
+ },
+ {
+  "id": "05-dortmund-leverkusen",
+  "time": "2026-11-30T16:30:00",
+  "sport": "football",
+  "league": "bundesliga",
+  "kind": "score",
+  "label": "BUNDESLIGA · SUNDAY",
+  "home": "Dortmund",
+  "homeScore": 1,
+  "away": "Leverkusen",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+  "venue": "Signal Iduna Park",
+  "headline": "Two late headers sink the leaders",
+  "sub": "Nmecha 8', Schick 69', Equi Fernández 80'. Dortmund 24 pts, Bayern and Freiburg 23.",
+  "caption": "⚫🟡 Dortmund 1–2 Leverkusen.\n\nFelix Nmecha scored early, then Patrik Schick and Equi Fernández headed Leverkusen to the win. Dortmund are still top on 24 points, one ahead of Bayern and Freiburg.\n\nWho wins the Bundesliga? 👇\n\n#BVB #Bayer04 #Bundesliga"
+ },
+ {
+  "id": "06-qatar-gp",
+  "time": "2026-11-30T17:25:00",
+  "sport": "racing",
+  "league": "f1",
+  "kind": "list",
+  "label": "FORMULA 1 · QATAR GRAND PRIX",
+  "headline": "Antonelli wins in Qatar, Russell's bad luck goes on",
+  "rows": [
+   [
+    "P1",
+    "Kimi Antonelli",
+    "Mercedes"
+   ],
+   [
+    "P2",
+    "George Russell",
+    "Mercedes"
+   ],
+   [
+    "P3",
+    "Oscar Piastri",
+    "McLaren"
+   ],
+   [
+    "P4",
+    "Max Verstappen",
+    "Red Bull"
+   ],
+   [
+    "P5",
+    "Lando Norris",
+    "McLaren"
+   ]
+  ],
+  "sub": "A block of polystyrene stuck under Russell's car. It's Antonelli's 10th career win.",
+  "caption": "🏁 Kimi Antonelli wins the Qatar Grand Prix.\n\nIt's the world champion's 10th career win. Pole-sitter George Russell finished 2nd after a block of polystyrene got stuck under his Mercedes.\n\nDoes Russell deserve a win before the season ends? 👇\n\n#F1 #QatarGP #Antonelli"
+ },
+ {
+  "id": "07-seriea-top-five",
+  "time": "2026-11-30T19:15:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "list",
+  "label": "SERIE A · TOP FIVE",
+  "headline": "Lazio lead, Milan play tonight",
+  "rows": [
+   [
+    "1 Lazio",
+    "13 played",
+    "35 pts"
+   ],
+   [
+    "2 Roma",
+    "13 played",
+    "33 pts"
+   ],
+   [
+    "3 Inter",
+    "13 played",
+    "32 pts"
+   ],
+   [
+    "4 Como",
+    "13 played",
+    "29 pts"
+   ],
+   [
+    "5 AC Milan",
+    "12 played",
+    "27 pts"
+   ]
+  ],
+  "sub": "Milan are at Cagliari tonight, 19:45 GMT / 2:45pm ET. Roma beat Monza 4-0 on Sunday.",
+  "caption": "🇮🇹 Serie A's top five before tonight.\n\nUnbeaten Lazio lead on 35 points. Roma (4–0 v Monza) are two behind. AC Milan, with a game in hand, play at Cagliari at 19:45 GMT / 2:45pm ET.\n\nWho wins the Scudetto? 👇\n\n#SerieA #Lazio #ACMilan"
+ },
+ {
+  "id": "08-football-tonight",
+  "time": "2026-11-30T20:10:00",
+  "sport": "football",
+  "kind": "list",
+  "label": "FOOTBALL · MONDAY NIGHT",
+  "headline": "Three games tonight",
+  "rows": [
+   [
+    "Lecce v Atalanta",
+    "Serie A",
+    "17:30 GMT"
+   ],
+   [
+    "Cagliari v AC Milan",
+    "Serie A",
+    "19:45 GMT"
+   ],
+   [
+    "Espanyol v Getafe",
+    "LaLiga",
+    "20:00 GMT"
+   ]
+  ],
+  "sub": "ET kick-offs: 12:30pm, 2:45pm and 3pm.",
+  "caption": "⚽ Monday night football.\n\nLecce v Atalanta at 17:30 GMT, Cagliari v AC Milan at 19:45 GMT and Espanyol v Getafe at 20:00 GMT (12:30pm, 2:45pm and 3pm ET).\n\nYour predictions? 👇\n\n#SerieA #LaLiga #ACMilan"
+ },
+ {
+  "id": "09-giants-colts",
+  "time": "2026-11-30T22:00:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL · WEEK 12",
+  "home": "Colts",
+  "homeScore": 30,
+  "away": "Giants",
+  "awayScore": 34,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+  "venue": "Lucas Oil Stadium",
+  "headline": "A 67-yard punt return sparks a Giants rally",
+  "sub": "Xavier Gipson took it to the house in the 4th quarter. The Giants are 7-3-1.",
+  "caption": "🏈 Giants 34, Colts 30.\n\nXavier Gipson's 67-yard punt return touchdown helped New York rally in the fourth quarter. Malachi Fields had 140 receiving yards. The Giants are 7-3-1.\n\nAre the Giants a playoff team? 👇\n\n#NYGiants #Colts #NFL"
+ },
+ {
+  "id": "10-49ers-seahawks",
+  "time": "2026-11-30T22:55:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL · WEEK 12",
+  "home": "49ers",
+  "homeScore": 20,
+  "away": "Seahawks",
+  "awayScore": 17,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+  "venue": "Levi's Stadium",
+  "headline": "Mac Jones rallies San Francisco from 14 down",
+  "sub": "The 49ers are 10-1. Seattle's Sam Darnold was sacked nine times.",
+  "caption": "🔴 49ers 20, Seahawks 17.\n\nMac Jones threw two touchdowns as San Francisco came back from 14 points down. Sam Darnold was sacked nine times and threw two picks. The 49ers are 10-1.\n\nAre the 49ers the NFC favourites? 👇\n\n#49ers #Seahawks #NFL"
+ },
+ {
+  "id": "11-texans-ravens",
+  "time": "2026-12-01T00:45:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL · WEEK 12 · OVERTIME",
+  "home": "Texans",
+  "homeScore": 26,
+  "away": "Ravens",
+  "awayScore": 23,
+  "status": "FINAL/OT",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+  "venue": "Reliant Stadium",
+  "headline": "Fairbairn's 57-yarder wins it in OT",
+  "sub": "Houston came back from 10 down. C.J. Stroud threw for 346 yards and two TDs.",
+  "caption": "🎯 Texans 26, Ravens 23 (OT).\n\nKa'imi Fairbairn hit a 57-yard field goal in overtime after Houston came back from 10 points down. C.J. Stroud threw for 346 yards.\n\nCan the 5-6 Texans make the playoffs? 👇\n\n#Texans #Ravens #NFL"
+ },
+ {
+  "id": "12-nba-tonight",
+  "time": "2026-12-01T02:35:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "list",
+  "label": "NBA · MONDAY",
+  "headline": "Lakers at Rockets leads tonight's slate",
+  "rows": [
+   [
+    "Nuggets at Pistons",
+    "7:00pm ET",
+    "00:00 GMT"
+   ],
+   [
+    "Lakers at Rockets",
+    "7:30pm ET",
+    "00:30 GMT"
+   ],
+   [
+    "Thunder at Nets",
+    "7:30pm ET",
+    "00:30 GMT"
+   ],
+   [
+    "Spurs at Bucks",
+    "8:00pm ET",
+    "01:00 GMT"
+   ],
+   [
+    "Celtics at Mavericks",
+    "8:00pm ET",
+    "01:00 GMT"
+   ]
+  ],
+  "sub": "Lakers 16-4, Rockets 15-5, Spurs 17-4.",
+  "caption": "🏀 Seven NBA games tonight.\n\nThe Lakers (16-4) visit the Rockets (15-5) at 7:30pm ET. Victor Wembanyama and the 17-4 Spurs are in Milwaukee at 8pm ET, and the Celtics visit Dallas.\n\nWho wins Lakers v Rockets? 👇\n\n#NBA #Lakers #Rockets"
+ },
+ {
+  "id": "13-hurricanes-rangers",
+  "time": "2026-12-01T04:15:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "headline",
+  "label": "NHL · TONIGHT 7PM ET",
+  "headline": "Hurricanes at Rangers tonight",
+  "venue": "Madison Square Garden",
+  "sub": "Carolina are 20-3-3, the Rangers 14-11-1. Puck drop 7pm ET / 00:00 GMT at Madison Square Garden.",
+  "caption": "🏒 The 20-3-3 Hurricanes are at Madison Square Garden tonight.\n\nCarolina have lost just three times in regulation all season. The Rangers are 14-11-1. Puck drop 7pm ET.\n\nCan New York slow them down? 👇\n\n#CanesHockey #NYR #NHL"
+ },
+ {
+  "id": "14-mnf-panthers-bucs",
+  "time": "2026-12-01T05:05:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "headline",
+  "label": "MONDAY NIGHT FOOTBALL · 8:15PM ET",
+  "headline": "Panthers (5-5) at Buccaneers (3-7)",
+  "venue": "Raymond James Stadium",
+  "sub": "NFC South night in Tampa. Kick-off 8:15pm ET / 01:15 GMT on ESPN.",
+  "caption": "🏈 Monday Night Football: Panthers at Buccaneers.\n\nCarolina (5-5) visit Tampa Bay (3-7) at 8:15pm ET on ESPN to close NFL Week 12.\n\nWho wins it? 👇\n\n#KeepPounding #GoBucs #MNF"
+ },
+ {
+  "id": "15-raptors-nuggets",
+  "time": "2026-12-01T06:50:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · SUNDAY",
+  "home": "Raptors",
+  "homeScore": 118,
+  "away": "Nuggets",
+  "awayScore": 105,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+  "venue": "Scotiabank Arena",
+  "headline": "Barnes scores 41, Raptors end a seven-game skid",
+  "sub": "41 points ties his career high. Quickley had 14 assists.",
+  "caption": "🦖 Raptors 118, Nuggets 105.\n\nScottie Barnes matched his career high with 41 points and grabbed 10 rebounds as Toronto snapped a seven-game losing streak.\n\nIs Barnes an All-Star this season? 👇\n\n#WeTheNorth #Raptors #NBA"
+ }
+]
