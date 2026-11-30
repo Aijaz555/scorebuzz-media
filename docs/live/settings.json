@@ -68,31 +68,6 @@
     ]
    }
   },
-  "3": {
-   "league": "ligamx",
-   "event": "401931983",
-   "note": "Guadalajara vs Pachuca, 2026-11-30T01:07:00Z",
-   "angle": {
-    "tag": "Quarter-final · 2nd leg",
-    "strap": "Pachuca lead 2–1 on aggregate",
-    "mod": {
-     "type": "agg",
-     "title": "Quarter-final · 2nd leg",
-     "first": "1st leg: Pachuca 2–1 Guadalajara",
-     "base": [
-      1,
-      2
-     ]
-    }
-   },
-   "th": {
-    "tag": "Quarter-final · 2nd leg",
-    "headline": [
-     "Pachuca lead 2–1",
-     "can Guadalajara turn it round?"
-    ]
-   }
-  },
   "4": {
    "league": "nba",
    "event": "401910059",
