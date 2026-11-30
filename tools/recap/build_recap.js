@@ -13,7 +13,7 @@ const colour = (t, other) => { let c = (t.color || '888888').toLowerCase(), alt 
   if (c === '0000ff') c = '2f6bff'; if (lum(c) < 0.16 && alt && lum(alt) > 0.2) c = alt; if (other && c === other) c = alt || 'c8f03c'; return '#' + c; };
 const hc = colour(H.team), ac = colour(A.team, hc.slice(1));
 const team = (c, col) => ({ name: c.team.displayName, sn: c.team.shortDisplayName || c.team.displayName, abbr: c.team.abbreviation, color: col, score: +c.score });
-const M = { league: (d.header.league || {}).name || '', home: team(H, hc), away: team(A, ac), venue: d.gameInfo?.venue?.fullName || '', city: d.gameInfo?.venue?.address?.city || '',
+const M = { league: (d.header.league || {}).name || '', home: team(H, hc), away: team(A, ac), venue: d.gameInfo?.venue?.fullName || '', city: '',      // ESPN's venue city is sometimes wrong (Dortmund -> "Aue"): left out
   attendance: d.gameInfo?.attendance || 0, date: comp.date, event, espn: league };
 const side = (name) => (name === H.team.displayName ? 'h' : name === A.team.displayName ? 'a' : null);
 const plays = (d.commentary || []).map((x) => x.play).filter(Boolean);
@@ -28,7 +28,8 @@ const last = (n) => { const w = String(n).trim().split(' '); return w.length > 1
 const W = { 'Goal': 5, 'Shot On Target': 3, 'Shot Hit Woodwork': 3, 'Shot Off Target': 2, 'Shot Blocked': 1.5, 'Corner Awarded': 1.2, 'Offside': 0.6, 'Penalty - Scored': 5, 'Penalty - Missed': 4, 'Penalty - Saved': 4 };
 const mom = Array.from({ length: 32 }, () => 0);
 const shots = [];
-for (const p of plays) { const t = p.type?.text, s = side(p.team?.displayName); if (!s) continue;
+const GOALT = /^Goal( - .*)?$/; const kind = (t) => (GOALT.test(t || '') ? 'Goal' : t);      // 30 Nov 2026: ESPN also writes "Goal - Header", "Goal - Volley"
+for (const p of plays) { const t = kind(p.type?.text), s = side(p.team?.displayName); if (!s) continue;
   const b = Math.min(31, Math.floor(Math.min(95.9, min(p)) / 3)); if (W[t]) mom[b] += (s === 'h' ? 1 : -1) * W[t];
   if (/^Shot|^Goal$|Penalty - /.test(t)) { const q = xy(p, s); if (q) shots.push({ x: +q[0].toFixed(1), y: +q[1].toFixed(1), s, k: /Goal|Scored/.test(t) ? 'goal' : /On Target|Saved/.test(t) ? 'on' : /Woodwork/.test(t) ? 'post' : /Blocked/.test(t) ? 'blk' : 'off', m: Math.floor(min(p)) }); } }
 
@@ -79,7 +80,7 @@ const nextOf = (c) => { try { const j = J(`https://site.api.espn.com/apis/site/v
   const cs = e.competitions[0].competitors, me = cs.find((x) => x.team.id === c.team.id), op = cs.find((x) => x.team.id !== c.team.id); return { opp: op.team.displayName, home: me.homeAway === 'home', date: e.date, day: new Date(e.date).toLocaleDateString('en-GB', { weekday: 'long', timeZone: 'Europe/London' }) }; } catch (e) { return null; } };
 const nx = { h: nextOf(H), a: nextOf(A) };
 const halfShots = { h: [0, 0], a: [0, 0] }; let htH = 0, htA = 0;
-for (const p of plays) { const s = side(p.team?.displayName), t = p.type?.text || ''; if (s && (/^Shot|^Goal$/.test(t)) && p.period?.number <= 2) halfShots[s][p.period.number - 1]++; }
+for (const p of plays) { const s = side(p.team?.displayName), t = p.type?.text || ''; if (s && (/^Shot/.test(t) || GOALT.test(t)) && p.period?.number <= 2) halfShots[s][p.period.number - 1]++; }
 
 // ---- the script: one line per scene, written from the facts ----
 const ORD = (n) => n + (n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th');
@@ -135,7 +136,7 @@ const thumb = { hook: !win ? (hs + as >= 4 ? `${hs + as} goals shared` : 'Points
 const scorers = [...new Set(goals.filter((g) => !g.own).map((g) => g.scorer))];
 const yr = new Date(comp.date).getUTCFullYear();
 const tags = [...new Set([`${short(hN)} vs ${short(aN)}`, `${short(aN)} vs ${short(hN)}`, short(hN), short(aN), `${short(hN)} vs ${short(aN)} ${hs}-${as}`, `${short(hN)} ${short(aN)} goals`, ...scorers.slice(0, 4),
-  lg, `${lg} ${yr}`, `${lg} match recap`, `${short(hN)} ${short(aN)} recap`, 'match recap', 'scorebuzz'])].filter((t) => t.length <= 60).slice(0, 15);
+  `${short(hN)} vs ${short(aN)} highlights`, `${short(hN)} ${short(aN)} highlights`, lg, `${lg} highlights`, `${lg} ${yr}`, `${lg} match recap`, `${short(hN)} ${short(aN)} recap`, 'match recap', 'scorebuzz'])].filter((t) => t.length <= 60).slice(0, 18);
 fs.mkdirSync(out, { recursive: true });
 fs.writeFileSync(out + '/recap.json', JSON.stringify({ meta: M, mom, shots, goals, moments, stats, table, form: { h: fh, a: fa }, lineups: lu, next: nx, halfShots, title, thumb, tags, scorers, scenes }, null, 1));
 console.log(scenes.map((s) => `[${s.id}] ${s.say}`).join('\n'));

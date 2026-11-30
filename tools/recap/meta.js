@@ -10,8 +10,9 @@ const tag = (s) => '#' + s.normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^
 const description = [
   `${M.home.name} vs ${M.away.name} ${M.home.score}-${M.away.score}: match recap from ${M.lg || M.league}, ${date}, at ${M.venue}${M.city ? ', ' + M.city : ''}.`, '',
   R.scenes[0].say.replace(/\b(nil|one|two|three|four|five|six|seven|eight|nine) (nil|one|two|three|four|five|six|seven|eight|nine)\b/g, () => `${Math.max(M.home.score, M.away.score)}-${Math.min(M.home.score, M.away.score)}`), goalsLine, '',
-  'The story of the match in data: how each goal was scored and from where, the flow of the game, every shot, the key numbers and what the result means for the table.', '',
+  `The ${M.home.name} vs ${M.away.name} highlights in data: every goal and how it was scored, the key moments, the flow of the game, every shot, the stats and what the result means for the table.`, '',
   'Chapters', ...ch, '',
+  `Search terms: ${M.home.name} vs ${M.away.name} highlights, ${M.home.name} ${M.away.name} goals, ${M.lg || M.league} highlights, ${M.lg || M.league} results today.`, '',
   'This is a match recap built from match data. The pictures are graphics, not match footage.', '',
   'Live scores, tables and fixtures: https://scorebuzz.net', '',
   [tag(M.lg || M.league), tag(M.home.name), tag(M.away.name), '#MatchRecap'].join(' ')].join('\n');
