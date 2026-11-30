@@ -209,6 +209,62 @@
      "5 points apart"
     ]
    }
+  },
+  "2": {
+   "league": "nhl",
+   "event": "401892825",
+   "note": "Nashville Predators vs Ottawa Senators, 2026-11-30T18:00:00Z",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: OTT leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "14-6-6",
+       "a": "17-8-3"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-2-1",
+       "a": "6-2-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLW",
+       "a": "WWLWL"
+      }
+     ],
+     "note": "Season series: OTT leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "OTT leads series 1-0"
+    ]
+   }
+  },
+  "3": {
+   "league": "nhl",
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Monday, November 30"
   }
  },
  "fit": {
