@@ -68,48 +68,6 @@
     ]
    }
   },
-  "2": {
-   "league": "nba",
-   "event": "401910058",
-   "note": "Portland Trail Blazers vs New Orleans Pelicans, 2026-11-29T23:00:00Z",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Trail Blazers 13-6, Pelicans 6-14",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-6",
-       "a": "6-14"
-      },
-      {
-       "k": "West seed",
-       "h": "6th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "2-8"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "13-6 v 6-14",
-     "6th v 12th in the West"
-    ]
-   }
-  },
   "3": {
    "league": "ligamx",
    "event": "401931983",
@@ -254,59 +212,6 @@
      "15th v 5th in the West"
     ]
    }
-  },
-  "8": {
-   "league": "nba",
-   "event": "401910055",
-   "note": "Detroit Pistons vs Orlando Magic, 2026-11-29T23:00:00Z",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: DET leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-6",
-       "a": "8-10"
-      },
-      {
-       "k": "East seed",
-       "h": "3rd",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLWW",
-       "a": "LWLLW"
-      }
-     ],
-     "note": "Season series: DET leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "DET leads series 1-0"
-    ]
-   }
-  },
-  "10": {
-   "league": "arg",
-   "event": "401936657",
-   "note": "Boca Juniors vs Gimnasia La Plata, 2026-11-29T23:30:00Z"
   }
  },
  "fit": {
