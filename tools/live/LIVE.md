@@ -859,6 +859,7 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
 
 - 30 Nov 2026 17:42 UTC run: Cagliari-Milan (Slot 4, Serie A) scheduled 19:15 and Real Oviedo-Celta Fortuna (Slot 5, LaLiga2 fill) scheduled 19:00; streamcheck Slots 1-3 correct (Lecce-Atalanta live, Predators-Senators pre-game, NHL board); thumbnails for Slots 1-2.
 - 30 Nov 2026 18:42 UTC run: Espanyol-Getafe (Slot 6, LaLiga) scheduled 19:30, Benfica-Famalicao and Casa Pia-Braga (Slots 7-8, Liga Portugal fill) scheduled 19:45; streamcheck Slots 1-3 correct; end watch to 19:32: nothing ended; nothing skipped.
+- 30 Nov 2026 19:42 UTC run: no planner actions; Slot 1 Lecce-Atalanta ended on its planned duration at FT (~19:45) and was cleared, re-plan had nothing to start; streamcheck Slots 2-6 correct (Slot 5 Oviedo-Celta Fortuna, first LaLiga2 fill on air: scoreboard, leaders and stats fine, no tracker so the box shows an empty pitch with the score, no play-by-play at 10'); thumbnails Slots 4-6; end watch to 20:31: nothing else ended; nothing skipped.
 
 ## All-games boards every night (owner, 30 Nov 2026: "run a NBA multi game stream & if we have a slot free also run a NHL multi game stream")
 - settings `streams.boards`: `[{"league":"nba","rank":"nba"},{"league":"nhl","rank":"last"}]`. plan_streams.js puts a board on a free
