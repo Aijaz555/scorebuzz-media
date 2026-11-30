@@ -158,44 +158,50 @@
    }
   },
   "4": {
-   "league": "nfl",
-   "event": "401873092",
-   "note": "Arizona Cardinals vs Washington Commanders, 2026-11-29T21:25:00Z",
+   "league": "nba",
+   "event": "401910059",
+   "note": "Golden State Warriors vs LA Clippers, 2026-11-30T01:30:00Z",
    "angle": {
-    "tag": "NFL",
-    "strap": "Cardinals 3-8, Commanders 4-5-1",
+    "tag": "Losing run",
+    "strap": "Clippers have lost six in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "3-8",
-       "a": "4-5-1"
+       "h": "10-9",
+       "a": "4-14"
       },
       {
-       "k": "National Football seed",
-       "h": "15th",
-       "a": "10th"
+       "k": "West seed",
+       "h": "9th",
+       "a": "13th"
       },
       {
        "k": "Streak",
-       "h": "L3",
-       "a": "W2"
+       "h": "L1",
+       "a": "L6"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "3-7"
       },
       {
        "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LWLWW"
+       "h": "LLWWL",
+       "a": "LLLLL"
       }
-     ]
+     ],
+     "note": "Season series: GS leads series 1-0"
     }
    },
    "th": {
-    "tag": "NFL",
+    "tag": "Losing run",
     "headline": [
-     "3-8 v 4-5-1",
-     "15th v 10th in the National Football"
+     "Six defeats in a row",
+     "can the Clippers end it?"
     ]
    }
   },
@@ -244,44 +250,48 @@
   },
   "6": {
    "league": "nba",
-   "event": "401910053",
-   "note": "Utah Jazz vs Phoenix Suns, 2026-11-29T22:00:00Z",
+   "event": "401910060",
+   "note": "Sacramento Kings vs Minnesota Timberwolves, 2026-11-30T02:00:00Z",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Jazz have lost four in a row",
+    "tag": "NBA",
+    "strap": "Kings 2-16, Timberwolves 14-6",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "3-17",
-       "a": "9-9"
+       "h": "2-16",
+       "a": "14-6"
       },
       {
        "k": "West seed",
-       "h": "14th",
-       "a": "11th"
+       "h": "15th",
+       "a": "5th"
       },
       {
        "k": "Streak",
-       "h": "L4",
-       "a": "L2"
+       "h": "L2",
+       "a": "L1"
       },
       {
        "k": "Last 10",
-       "h": "2-8",
-       "a": "6-4"
+       "h": "1-9",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLL",
+       "a": "LWWWL"
       }
-     ],
-     "note": "Season series: PHX leads series 1-0"
+     ]
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "NBA",
     "headline": [
-     "Four defeats in a row",
-     "can the Jazz end it?"
+     "2-16 v 14-6",
+     "15th v 5th in the West"
     ]
    }
   },
@@ -423,46 +433,9 @@
    }
   },
   "10": {
-   "league": "nfl",
-   "event": "401873093",
-   "note": "Los Angeles Chargers vs New England Patriots, 2026-11-29T21:05:00Z",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Chargers 1-9, Patriots 5-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "1-9",
-       "a": "5-5"
-      },
-      {
-       "k": "American Football seed",
-       "h": "14th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWL",
-       "a": "WLWLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "1-9 v 5-5",
-     "14th v 8th in the American Football"
-    ]
-   }
+   "league": "arg",
+   "event": "401936657",
+   "note": "Boca Juniors vs Gimnasia La Plata, 2026-11-29T23:30:00Z"
   }
  },
  "fit": {
