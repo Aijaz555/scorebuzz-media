@@ -842,3 +842,12 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
 
 - 29 Nov 2026 17:42 UTC run: Slot 9 Celta-Villarreal and Slot 10 Roma-Monza started, Slot 1 NHL Blackhawks-Wild scheduled 18:30; end watch stopped Slot 2 Arsenal-Man City (18:31); streamcheck Slots 2-8 correct; 8 skipped cap 10 (6 fill).
 - 29 Nov 2026 18:43 UTC run: Slot 2 Real Sociedad-Sevilla scheduled 19:30 (live 19:30); end watch stopped Slot 10 Roma-Monza (19:00) and Slot 9 Celta-Villarreal (19:29), ~3 min after FT; freed slots re-planned: Slot 10 Chargers-Patriots 20:35, Slot 9 49ers-Seahawks 20:55 (NFL); streamcheck Slot 1 correct (live frame), Slots 3-10 preview = custom thumbnail, matchups right; thumb Slot 1 set; 16 skipped cap 10 (Como-Juventus, Lyon-Monaco, Cardinals-Commanders, 3 NBA, 10 fill).
+- 30 Nov 2026 (owner: "yes add these"): six more fill leagues, lowest priority, in this order: Saudi Pro League (ksa, ksa.1),
+  Bolivia (bol, bol.1), Paraguay (par, par.1), Liga Portugal (por, por.1), LaLiga2 (esp2, esp.2), Belgian Pro League (bel, bel.1;
+  back 12 Dec). Added to feed.js, app.html (table, colours, site paths), center.html (FPATH, SITE), league_theme.js and settings
+  (centerLeagues, soccerLeagues, streams.leagues, streams.fill). Checked: angle titles for ksa/bol/por, the stream page on a finished
+  Bolivia game (scoreboard, leaders, report). Not yet seen: a live game with the tracker (Goalserve in-play coverage of these leagues
+  is unproven). Week check: fill games never take an NBA/NHL place; weekday nights are over YouTube's 10 with NHL+NBA+NFL alone.
+- Same day, late NHL starts (Fri 4 Dec has 12 NHL games; the 03:00 UTC ones need the places of the 00:00 games, which end ~02:50):
+  the manager now runs the planner again right after the end watch stops a stream, so a game skipped at the cap starts as soon as
+  a place frees (before this it waited for the next hourly run: Kings v Ducks started 19 min late on 29 Nov).
