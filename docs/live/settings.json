@@ -25,33 +25,7 @@
  ],
  "top25": 15,
  "pin": null,
- "slots": {
-  "5": {
-   "league": "ligamx",
-   "event": "401932000",
-   "note": "Cruz Azul vs León, 2026-11-30T03:00:00Z",
-   "angle": {
-    "tag": "Quarter-final · 2nd leg",
-    "strap": "Cruz Azul lead 4–0 on aggregate",
-    "mod": {
-     "type": "agg",
-     "title": "Quarter-final · 2nd leg",
-     "first": "1st leg: León 0–4 Cruz Azul",
-     "base": [
-      4,
-      0
-     ]
-    }
-   },
-   "th": {
-    "tag": "Quarter-final · 2nd leg",
-    "headline": [
-     "Cruz Azul lead 4–0",
-     "can León turn it round?"
-    ]
-   }
-  }
- },
+ "slots": {},
  "fit": {
   "win": true,
   "fit": "fill"

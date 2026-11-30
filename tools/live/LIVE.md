@@ -851,3 +851,4 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
 - Same day, late NHL starts (Fri 4 Dec has 12 NHL games; the 03:00 UTC ones need the places of the 00:00 games, which end ~02:50):
   the manager now runs the planner again right after the end watch stops a stream, so a game skipped at the cap starts as soon as
   a place frees (before this it waited for the next hourly run: Kings v Ducks started 19 min late on 29 Nov).
+- 30 Nov 2026 04:42 UTC run: cleared finished Slots 1, 4, 6; streamcheck Slot 5 Cruz Azul-León correct (custom thumbnail); end watch stopped Slot 5 at 04:57 (~3 min after FT); re-plan: nothing to start, no games until later today.
