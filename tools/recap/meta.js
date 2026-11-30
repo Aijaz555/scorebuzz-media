@@ -16,5 +16,17 @@ const description = [
   'This is a match recap built from match data. The pictures are graphics, not match footage.', '',
   'Live scores, tables and fixtures: https://scorebuzz.net', '',
   [tag(M.lg || M.league), tag(M.home.name), tag(M.away.name), '#MatchRecap'].join(' ')].join('\n');
-fs.writeFileSync(dir + '/meta.json', JSON.stringify({ title: R.title, description, tags: R.tags, seconds: R.total, event: M.event, league: M.espn, home: M.home.name, away: M.away.name, score: `${M.home.score}-${M.away.score}`, date: M.date }, null, 1));
+// Facebook (owner, 30 Nov 2026: "upload videos on facebook too with proper seo"): Facebook search reads the video title and the
+// first lines of the post, so the post opens with "<Home> vs <Away> <score>" and the story; no links (owner's rule for Facebook),
+// chapters as plain times, a question to start comments, hashtags last.
+const lgN = M.lg || M.league, tagF = [tag(lgN), tag(M.home.name), tag(M.away.name), tag(M.home.name + 'vs' + M.away.name), '#MatchRecap', '#Football'];
+const fbText = [
+  `${M.home.name} vs ${M.away.name} ${M.home.score}-${M.away.score} | ${lgN} match recap and highlights in data ⚽`, '',
+  description.split('\n')[2], goalsLine, '',
+  'Every goal and how it was scored, the key moments, every shot, the stats and the table after the result. Graphics drawn from match data, not match footage.', '',
+  ...ch.slice(0, 12), '',
+  M.home.score === M.away.score ? 'Was a draw the fair result? Tell us in the comments 👇' : `Did ${M.home.score > M.away.score ? M.home.name : M.away.name} deserve it? Tell us in the comments 👇`, '',
+  tagF.join(' ')].join('\n');
+const fbTitle = R.title.replace(/ \| ([^|]+) Match Recap$/, ' | $1 Match Recap & Highlights in Data').slice(0, 250);
+fs.writeFileSync(dir + '/meta.json', JSON.stringify({ title: R.title, description, tags: R.tags, fbTitle, fbText, seconds: R.total, event: M.event, league: M.espn, home: M.home.name, away: M.away.name, score: `${M.home.score}-${M.away.score}`, date: M.date }, null, 1));
 console.log(R.title + '\n\n' + description);
