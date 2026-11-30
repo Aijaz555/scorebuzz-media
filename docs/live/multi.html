@@ -66,9 +66,9 @@ body{width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;position:re
 <script>
 (() => {   // own scope: on a stream slot this page is document.write()n over app.html, whose globals stay
 const Q = new URLSearchParams(location.search);
-const PATH = { ucl: 'uefa.champions', uel: 'uefa.europa', uecl: 'uefa.europa.conf', epl: 'eng.1', laliga: 'esp.1', seriea: 'ita.1', ligue1: 'fra.1', bundesliga: 'ger.1', mls: 'usa.1', unl: 'uefa.nations', nhl: 'nhl' };
-const SPORT = { nhl: 'hockey' };   // everything else is soccer (NHL board added 26 Nov 2026)
-const NAME = { ucl: 'Champions League', uel: 'Europa League', uecl: 'Conference League', epl: 'Premier League', laliga: 'LaLiga', seriea: 'Serie A', ligue1: 'Ligue 1', bundesliga: 'Bundesliga', mls: 'MLS', unl: 'Nations League', nhl: 'NHL' };
+const PATH = { ucl: 'uefa.champions', uel: 'uefa.europa', uecl: 'uefa.europa.conf', epl: 'eng.1', laliga: 'esp.1', seriea: 'ita.1', ligue1: 'fra.1', bundesliga: 'ger.1', mls: 'usa.1', unl: 'uefa.nations', nhl: 'nhl', nba: 'nba' };
+const SPORT = { nhl: 'hockey', nba: 'basketball' };   // everything else is soccer (NHL board added 26 Nov 2026, NBA 30 Nov 2026)
+const NAME = { ucl: 'Champions League', uel: 'Europa League', uecl: 'Conference League', epl: 'Premier League', laliga: 'LaLiga', seriea: 'Serie A', ligue1: 'Ligue 1', bundesliga: 'Bundesliga', mls: 'MLS', unl: 'Nations League', nhl: 'NHL', nba: 'NBA' };
 let league = PATH[Q.get('league')] ? Q.get('league') : 'ucl';
 // on a stream slot (index.html?slot=N): the league comes from settings.json slots[N].multi
 const SLOT = Q.get('slot');
@@ -115,8 +115,8 @@ async function load() {
 function render(sb) {
   const ev = (sb.events || []).slice().sort((a, b) => a.date.localeCompare(b.date) || a.name.localeCompare(b.name)).slice(0, 18);
   if (!ev.length) { $('grid').innerHTML = `<div class="err">No ${NAME[league]} games today · next matchday coming up</div>`; return; }
-  const day = new Date(ev[0].date), HOCKEY = SPORT[league] === 'hockey';
-  $('t2').textContent = HOCKEY ? `All games · ${day.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'America/New_York' })} · scores by period` : `All games · ${day.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/London' })} · goals & red cards`;
+  const day = new Date(ev[0].date), HOOPS = SPORT[league] === 'basketball', HOCKEY = SPORT[league] === 'hockey' || HOOPS;      // US layout for both
+  $('t2').textContent = HOCKEY ? `All games · ${day.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'America/New_York' })} · scores by ${HOOPS ? 'quarter' : 'period'}` : `All games · ${day.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/London' })} · goals & red cards`;
   $('nPost').nextElementSibling.textContent = HOCKEY ? 'FINAL' : 'FULL TIME';
   const n = ev.length, cols = n <= 4 ? 2 : n <= 9 ? 3 : n <= 12 ? 4 : n <= 15 ? 5 : 6, rows = Math.ceil(n / cols);
   const g = $('grid'); g.style.gridTemplateColumns = `repeat(${cols},1fr)`; g.style.gridTemplateRows = `repeat(${rows},1fr)`;
@@ -128,7 +128,7 @@ function render(sb) {
     st === 'in' ? nIn++ : st === 'post' ? nPost++ : nPre++;
     const H = c.competitors.find((x) => x.homeAway === 'home'), A = c.competitors.find((x) => x.homeAway === 'away');
     const hs = +H.score || 0, as = +A.score || 0, key = `${hs}-${as}`;
-    if (lastScore[e.id] !== undefined && lastScore[e.id] !== key && st === 'in') goalUntil[e.id] = Date.now() + 60e3;
+    if (lastScore[e.id] !== undefined && lastScore[e.id] !== key && st === 'in' && !HOOPS) goalUntil[e.id] = Date.now() + 60e3;      // no flash on every basket
     lastScore[e.id] = key;
     const det = (c.details || []);
     const goals = (t) => det.filter((d) => d.scoringPlay && d.team?.id === t.team.id).map((d) => `${esc(d.athletesInvolved?.[0]?.shortName || d.athletesInvolved?.[0]?.displayName || '')} <b>${esc(d.clock?.displayValue || '')}</b>${d.ownGoal ? ' (OG)' : d.penaltyKick ? ' (P)' : ''}`);
@@ -137,12 +137,14 @@ function render(sb) {
     const kick = new Date(e.date);
     const stTxt = HOCKEY ? (st === 'pre' ? `${tz(kick, 'America/New_York')} ET · ${tz(kick, 'Europe/London')} UK` : (e.status.type?.shortDetail || '').replace(' - ', ' · ').replace(/^End of /i, 'End ').toUpperCase()) : st === 'pre' ? `KO ${tz(kick, 'Europe/London')} UK · ${tz(kick, 'Europe/Paris')} CET` : st === 'post' ? 'FULL TIME' : (e.status.displayClock === 'HT' || /half/i.test(e.status.type?.detail || '') ? 'HALF TIME' : e.status.displayClock);
     const rowH = (t, s, o) => `<div class="row ${st !== 'pre' && s < o ? 'lo' : ''}"><img src="${esc(t.team.logo || '')}" alt=""><div class="nm" style="${short(t.team).length > 13 ? `font-size:calc(var(--nm) * ${Math.max(.7, 13 / short(t.team).length).toFixed(2)})` : ''}">${esc(short(t.team))}${'<span class="rc"></span>'.repeat(reds(t))}</div><div class="sc">${st === 'pre' ? '–' : s}</div></div>`;
-    const per = (t) => (t.linescores || []).map((l, i) => `${i < 3 ? 'P' + (i + 1) : i === 3 ? 'OT' : 'SO'} <b>${esc(l.displayValue ?? l.value ?? 0)}</b>`).join(' · ');
+    const per = (t) => (t.linescores || []).map((l, i) => `${HOOPS ? (i < 4 ? 'Q' + (i + 1) : 'OT' + (i > 4 ? i - 3 : '')) : i < 3 ? 'P' + (i + 1) : i === 3 ? 'OT' : 'SO'} <b>${esc(l.displayValue ?? l.value ?? 0)}</b>`).join(' · ');
+    // NBA: each team's top scorer so far, from the scoreboard's own leaders
+    const top = (t) => { const L = (t.leaders || []).find((x) => /points/i.test(x.name || '')); const a = L && L.leaders && L.leaders[0]; return a ? `${esc(a.athlete?.shortName || '')} <b>${esc(a.displayValue || '')}</b>` : ''; };
     if (HOCKEY && st !== 'pre') tick.push({ t: st === 'in' ? 1 : 0, s: `<b>${esc(H.team.abbreviation)} ${hs}–${as} ${esc(A.team.abbreviation)}</b> ${esc(e.status.type?.shortDetail || '')}` });
-    const gH = HOCKEY ? (per(H) ? [per(H)] : []) : goals(H), gA = HOCKEY ? (per(A) ? [per(A)] : []) : goals(A), lines = (gH.length || gA.length) ? [`<div>${gH.join(', ')}</div><div>${gA.join(', ')}</div>`] : [];
+    const gH = HOOPS ? [top(H) || per(H)].filter(Boolean) : HOCKEY ? (per(H) ? [per(H)] : []) : goals(H), gA = HOOPS ? [top(A) || per(A)].filter(Boolean) : HOCKEY ? (per(A) ? [per(A)] : []) : goals(A), lines = (gH.length || gA.length) ? [`<div>${gH.join(', ')}</div><div>${gA.join(', ')}</div>`] : [];
     const v = HOCKEY ? '' : (c.venue?.address?.city || c.venue?.fullName || '');
     return `<div class="card ${st} ${goalUntil[e.id] > Date.now() ? 'goal' : ''}"><div class="hd"><div class="st">${st === 'in' ? '<i></i>' : ''}${esc(stTxt)}</div><div class="venue">${esc(v)}</div></div>
-      ${rowH(H, hs, as)}${rowH(A, as, hs)}<div class="sco">${lines.join('') || (st === 'pre' ? `<div>${HOCKEY ? 'Puck drop soon' : 'Kick-off soon'}</div><div></div>` : '')}</div><div class="badge">GOAL!</div></div>`;
+      ${rowH(H, hs, as)}${rowH(A, as, hs)}<div class="sco">${lines.join('') || (st === 'pre' ? `<div>${HOOPS ? 'Tip-off soon' : HOCKEY ? 'Puck drop soon' : 'Kick-off soon'}</div><div></div>` : '')}</div><div class="badge">${HOCKEY ? (HOOPS ? '' : 'GOAL!') : 'GOAL!'}</div></div>`;
   }).join('');
   $('nIn').textContent = nIn; $('nPre').textContent = nPre; $('nPost').textContent = nPost;
   tick.sort((a, b) => b.t - a.t);

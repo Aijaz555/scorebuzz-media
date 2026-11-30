@@ -185,7 +185,7 @@ async function games(extra) {
   const top = (g) => (g.league === 'nfl' || g.league === 'nhl') ? 1 : 0;
   // "streams": {"fill": [leagues]} (owner, 27 Nov 2026: cover every football league we have full data for; small games get
   // more views than big ones): these take only the slots nothing else wants, after every other league including the NBA
-  const fill = (g) => (cfg.fill || []).includes(g.league) ? 1 : 0;
+  const fill = (g) => (g.board ? (g.rank === 'last' ? 1 : 0) : (cfg.fill || []).includes(g.league) ? 1 : 0);
   const want = [...all.values()].filter((g) => {
     if (!cfg.leagues.includes(g.league) || busy.has(`${g.league}:${g.id}`) || OFF.test(g.status)) return false;
     if (g.league === 'ncaaf' && g.rank > cfg.ncaafTop) return false;
@@ -201,6 +201,22 @@ async function games(extra) {
   // favourite NBA teams lead only within the NBA, never ahead of NHL (owner, 18 Nov 2026: never miss an NHL game; drop only NBA)
   // within a league, better teams (higher average win %) first, so the cap drops the lowest-ranked games (owner, 18 Nov 2026)
 
+  // ALL-GAMES BOARDS (owner, 30 Nov 2026: "run a NBA multi game stream & if we have a slot free also run a NHL multi game stream").
+  // "streams": {"boards": [{"league": "nba", "rank": "nba"}, {"league": "nhl", "rank": "last"}]}: one stream showing every game of
+  // that league tonight (docs/live/multi.html), from 30 min before the first game to the end of the last. rank "nba" = ahead of
+  // every single NBA game (it shows the NBA games that get no stream of their own) but behind every other main league; rank
+  // "last" = only a place nothing else wants (behind every fill game, and the first to give way). Needs 3+ games that night.
+  const boardOn = new Set(projects.filter((q) => { const a = getA(q.key); return a && a.board && (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0) && !stopped.has(q.id); }).map((q) => getA(q.key).board));
+  for (const b of cfg.boards || []) {
+    if (!feed.LEAGUES[b.league] || boardOn.has(b.league)) continue;
+    const night = [...all.values()].filter((g) => g.league === b.league && !OFF.test(g.status) && g.state !== 'post' && new Date(g.start).getTime() < now + 16 * 3600e3 && new Date(g.start).getTime() > now - 6 * 3600e3);
+    if (night.length < 3) continue;
+    const first = Math.min(...night.map((g) => new Date(g.start).getTime())), last = Math.max(...night.map((g) => new Date(g.start).getTime()));
+    if (first - cfg.leadMinutes * MIN > now + cfg.lookaheadMinutes * MIN) continue;
+    const L = feed.LEAGUES[b.league], name = L.name || L.label;
+    const bg = { board: b.league, rank: b.rank || 'last', league: b.league, id: null, state: night.some((g) => g.state === 'in') ? 'in' : 'pre', start: iso(first), lastStart: last, matchup: `${name} all games (${night.length})`, winPct: 9, abbrs: [], night };
+    if (bg.rank === 'nba') { const i = want.findIndex((g) => g.league === 'nba' || fill(g)); want.splice(i < 0 ? want.length : i, 0, bg); } else want.push(bg);
+  }
   // slots first; Main last (it is the "best game" channel and falls back to auto when unassigned)
   free.sort((a, b) => (a.key === 'main') - (b.key === 'main') || Number(a.key) - Number(b.key));
   const skipped = [];
@@ -209,7 +225,7 @@ async function games(extra) {
     // at the cap, a game from the main leagues takes the place of a free-slot ("fill") stream: one that has not started yet
     // if there is one, else a running one (27 Nov 2026: fill games must never cost an NFL / NHL / NBA / top-league stream)
     if (occupied >= cfg.maxLive && !fill(g)) {
-      const cands = projects.filter((q) => !stopped.has(q.id) && !gone.has(q.id) && (cfg.fill || []).includes(getA(q.key)?.league)
+      const cands = projects.filter((q) => !stopped.has(q.id) && !gone.has(q.id) && (((cfg.fill || []).includes(getA(q.key)?.league) && !getA(q.key)?.board) || getA(q.key)?.boardRank === 'last')
         && (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0));
       const live = (q) => (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING') ? 1 : 0;
       const q = cands.sort((x, y) => live(x) - live(y))[0];
@@ -224,7 +240,7 @@ async function games(extra) {
     // their grace period (any league) go first, then NBA games not started yet, then live ones; lowest average win % first.
     if (occupied >= cfg.maxLive && top(g)) {
       const restarting = new Set(actions.filter((x) => x.type === 'restart').map((x) => x.projectId));
-      const nbaG = (q) => { const a = getA(q.key); return a && a.league === 'nba' ? all.get(`nba:${a.event}`) : null; };
+      const nbaG = (q) => { const a = getA(q.key); return a && a.league === 'nba' ? (a.board ? { winPct: 9, matchup: 'NBA all games' } : all.get(`nba:${a.event}`)) : null; };      // the NBA board goes last
       const live = (q) => (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING') ? 1 : 0;
       // a game of any league that is already over and only running out its 10-15 min grace gives way before any NBA game
       const graceP = (q) => ending.some((e) => e.project === q.name);
@@ -245,6 +261,21 @@ async function games(extra) {
     const p = free.shift();
     if (!p) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'no free project' }); continue; }
     occupied++;
+    if (g.board) {
+      const L = feed.LEAGUES[g.league], name = L.name || L.label, startAt = new Date(g.start).getTime() - cfg.leadMinutes * MIN;
+      const endAt = g.lastStart + hoursFor(g.league) * 3600e3, at = startAt - now > 4 * MIN ? iso(startAt) : 'now';
+      const day = new Date(g.lastStart).toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'long', month: 'long', day: 'numeric' });
+      setA(p.key, { league: g.league, event: null, multi: g.league, board: g.league, boardRank: g.rank, note: `${name} all games, ${day}` });
+      const music = musicFor(g, p.key);
+      const list = g.night.slice().sort((x, y) => x.start.localeCompare(y.start)).map((x) => `${new Date(x.start).toLocaleTimeString('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' })} ET · ${x.matchup}`);
+      const title = `${name} Live Scores Tonight | All ${g.night.length} Games Live Scoreboard | ${day}`.slice(0, 100);
+      const descr = [`Every ${name} game tonight on one live scoreboard: ${day}.`, '', 'Live scores, the clock and scores by period for every game, updated every few seconds, with a scores ticker along the bottom.', '', 'Tonight:', ...list, '',
+        'This is a live scoreboard drawn from game data. It does not show game footage.', '', 'More live scores, standings and schedules: https://scorebuzz.net', '', `#${name.replace(/\W/g, '')} #${name.replace(/\W/g, '')}Scores #ScoreBuzz`, ...musicCredit(music)].join('\n');
+      const tags = [`${name} live scores`, `${name} scores tonight`, `${name} live`, `${name} games tonight`, `${name} scoreboard`, 'live scores', ...g.night.slice(0, 8).map((x) => x.matchup)];
+      actions.push({ type: 'assign', projectId: p.id, project: p.name, league: g.league, event: null, board: g.league, title, angle: 'board', description: descr, tags, category: 'Sports', durationSec: Math.min(Math.round((endAt - Math.max(now, startAt)) / 1000), 9 * 3600), at,
+        music: music && { layerId: music.layerId, volume: music.volume, files: music.files } });
+      continue;
+    }
     const kick = new Date(g.start).getTime();
     const startAt = kick - cfg.leadMinutes * MIN;
     const endAt = kick + hoursFor(g.league) * 3600e3;

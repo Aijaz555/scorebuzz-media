@@ -852,3 +852,15 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   the manager now runs the planner again right after the end watch stops a stream, so a game skipped at the cap starts as soon as
   a place frees (before this it waited for the next hourly run: Kings v Ducks started 19 min late on 29 Nov).
 - 30 Nov 2026 04:42 UTC run: cleared finished Slots 1, 4, 6; streamcheck Slot 5 Cruz Azul-León correct (custom thumbnail); end watch stopped Slot 5 at 04:57 (~3 min after FT); re-plan: nothing to start, no games until later today.
+
+## All-games boards every night (owner, 30 Nov 2026: "run a NBA multi game stream & if we have a slot free also run a NHL multi game stream")
+- settings `streams.boards`: `[{"league":"nba","rank":"nba"},{"league":"nhl","rank":"last"}]`. plan_streams.js puts a board on a free
+  slot as `{"league","event":null,"multi":<league>,"board":<league>,"boardRank"}` from 30 min before the night's first game to the
+  end of the last (lastStart + hours), title "<League> Live Scores Tonight | All N Games Live Scoreboard | <day>", description listing
+  the night's games. Needs 3+ games that night. Started like any assign action (the manager needs nothing new).
+- Ranks: the NBA board comes after every NFL/NHL/football main-league game but ahead of every single NBA game (it shows the NBA
+  games that get no stream of their own) and is the last NBA stream to give way to an NHL game. The NHL board ("last") takes only
+  a place nothing else wants: behind every fill game, and it gives way first. On nights with 10+ NHL/NFL games at once neither
+  board gets a place until the early games end (the re-plan after the end watch then starts it).
+- multi.html now does `league=nba`: quarters, each team's top scorer from ESPN's scoreboard leaders, tip-off times, no flash on
+  every basket. Checked on 29 Nov's 10 finals.
