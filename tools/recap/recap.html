@@ -172,18 +172,51 @@ function draw(t) {
   const fi = Math.min(u / .35, (sc.dur - u) / .35); if (fi < 1 && !(i === 0 && u < 1)) { c.fillStyle = `rgba(10,16,32,${1 - cl(fi)})`; c.fillRect(0, 0, W, H); }
 }
 // thumbnail (1280x720 after scaling): league kicker, both sides and the score, a short hook, a corner sticker
-function drawThumb() {
-  const hs = HN.score, as = AN.score, win = hs > as ? 'h' : as > hs ? 'a' : '', TH = R.thumb || {};
-  c.globalAlpha = 1; c.fillStyle = BG; c.fillRect(0, 0, W, H);
-  const g = c.createLinearGradient(0, 0, W, 0); g.addColorStop(0, rgba(HN.color, .75)); g.addColorStop(.46, 'rgba(10,16,32,.9)'); g.addColorStop(.54, 'rgba(10,16,32,.9)'); g.addColorStop(1, rgba(AN.color, .75)); c.fillStyle = g; c.fillRect(0, 0, W, H);
-  c.fillStyle = 'rgba(10,16,32,.35)'; c.fillRect(0, 0, W, H);
-  const LG = (M.lg || M.league).toUpperCase(); c.font = F(64, 800); const kw = c.measureText(LG).width + 70; rr(90, 70, kw, 96, 12, '#ffd23f'); txt(LG, 125, 121, F(64, 800), BG);
-  [[HN, 470, 'right'], [AN, 1450, 'left']].forEach(([t, x, al]) => { rr(al === 'right' ? x - 380 : x, 330, 380, 190, 20, t.color); txt(t.abbr, al === 'right' ? x - 190 : x + 190, 432, F(170, 800), dark(t.color) ? BG : '#fff', 'center'); });
-  txt(`${hs}-${as}`, 960, 440, F(430, 800), '#fff', 'center');
-  const hook = (TH.hook || '').toUpperCase(), hi = (TH.hi || '').toUpperCase(); c.font = F(150, 800); let x = 960 - c.measureText(hook).width / 2; if (x < 60) { c.font = F(120, 800); x = 960 - c.measureText(hook).width / 2; } const f = c.font;
-  hook.split(' ').forEach((w) => { c.font = f; c.textAlign = 'left'; c.textBaseline = 'middle'; c.lineWidth = 14; c.strokeStyle = 'rgba(0,0,0,.6)'; c.strokeText(w, x, 800); c.fillStyle = w === hi ? LIME : '#fff'; c.fillText(w, x, 800); x += c.measureText(w + ' ').width; });
-  if (TH.sticker) { c.save(); c.translate(1640, 150); c.rotate(.09); c.font = F(74, 800); const sw = c.measureText(TH.sticker).width + 80; rr(-sw / 2, -62, sw, 124, 14, '#e0343f'); txt(TH.sticker, 0, 6, F(74, 800), '#fff', 'center'); c.restore(); }
-  txt('MATCH RECAP', 100, 990, F(60, 800), '#fff'); txt('scorebuzz.net', 1820, 990, F(56, 800), LIME, 'right');
+// Thumbnail styling per competition (owner, 1 Dec 2026: "team images and color + styling according to sports/leagues"):
+// the competition's own colours for the ground, the badge and the highlight word; the two clubs' crests either side of the score.
+const THEME = {
+  'eng.1': { bg: '#2b0a3d', bg2: '#38003c', acc: '#00ff85', badge: '#00ff85', bt: '#2b0a3d' },          // Premier League purple / green
+  'eng.2': { bg: '#0b1f3a', bg2: '#13294b', acc: '#e1b32b', badge: '#e1b32b', bt: '#0b1f3a' },
+  'esp.1': { bg: '#1a0b0b', bg2: '#2a0f12', acc: '#ff4b44', badge: '#ff4b44', bt: '#fff' },            // LaLiga red
+  'ita.1': { bg: '#061a40', bg2: '#0a2a6b', acc: '#2ad2ff', badge: '#2ad2ff', bt: '#061a40' },          // Serie A blue
+  'ger.1': { bg: '#1c0507', bg2: '#2b070b', acc: '#ff2d3d', badge: '#d20515', bt: '#fff' },            // Bundesliga red
+  'fra.1': { bg: '#081633', bg2: '#0d1f45', acc: '#dae025', badge: '#dae025', bt: '#081633' },          // Ligue 1 navy / lime
+  'uefa.champions': { bg: '#020a2c', bg2: '#0a1a5c', acc: '#7fd8ff', badge: '#e8eefc', bt: '#020a2c' }, // Champions League night blue / silver
+  'uefa.europa': { bg: '#1a0e00', bg2: '#2a1600', acc: '#ff8a00', badge: '#ff8a00', bt: '#1a0e00' },
+  'usa.1': { bg: '#03102e', bg2: '#0a1f4e', acc: '#ffffff', badge: '#e31937', bt: '#fff' },
+  'conmebol.libertadores': { bg: '#140f00', bg2: '#2a2000', acc: '#f5c400', badge: '#f5c400', bt: '#140f00' },
+  'ned.1': { bg: '#1a0900', bg2: '#2b1000', acc: '#ff7a00', badge: '#ff7a00', bt: '#1a0900' },
+  'mex.1': { bg: '#03150d', bg2: '#062417', acc: '#2fd87a', badge: '#2fd87a', bt: '#03150d' },
+  'bra.1': { bg: '#03150a', bg2: '#062a14', acc: '#ffdf00', badge: '#ffdf00', bt: '#03150a' },
+};
+const TH0 = THEME[M.espn] || { bg: BG, bg2: '#121b33', acc: LIME, badge: '#ffd23f', bt: BG };
+const IMG = {};
+function img(src) { return IMG[src] || (IMG[src] = new Promise((ok) => { if (!src) return ok(null); const im = new Image(); im.crossOrigin = 'anonymous'; im.onload = () => ok(im); im.onerror = () => ok(null); setTimeout(() => ok(null), 8000); im.src = src.replace(/^https:\/\/a\.espncdn\.com(\/i\/teamlogos\/[^?]+\.png)$/, 'https://a.espncdn.com/combiner/i?img=$1&w=500&h=500'); })); }
+async function drawThumb() {
+  const hs = HN.score, as = AN.score, TH = R.thumb || {}, L = TH0;
+  const [hl, al] = await Promise.all([img(HN.logo), img(AN.logo)]);
+  c.globalAlpha = 1; c.fillStyle = L.bg; c.fillRect(0, 0, W, H);
+  // the competition's colours, then each club's colour sweeping in from its own side on a diagonal
+  const g0 = c.createRadialGradient(960, 420, 60, 960, 540, 1100); g0.addColorStop(0, L.bg2); g0.addColorStop(1, L.bg); c.fillStyle = g0; c.fillRect(0, 0, W, H);
+  const side = (col, left) => { c.save(); c.beginPath(); if (left) { c.moveTo(0, 0); c.lineTo(760, 0); c.lineTo(560, H); c.lineTo(0, H); } else { c.moveTo(W, 0); c.lineTo(1360, 0); c.lineTo(1160, H); c.lineTo(W, H); } c.closePath();
+    const g = c.createLinearGradient(left ? 0 : W, 0, left ? 760 : 1160, 0); g.addColorStop(0, rgba(col, .85)); g.addColorStop(1, rgba(col, 0)); c.fillStyle = g; c.fill(); c.restore(); };
+  side(HN.color, true); side(AN.color, false);
+  c.save(); c.globalAlpha = .07; c.strokeStyle = '#fff'; c.lineWidth = 3; for (let x = -H; x < W; x += 70) { c.beginPath(); c.moveTo(x, H); c.lineTo(x + H, 0); c.stroke(); } c.restore();
+  // crests on a soft white disc (or the club's initials in its colour if a crest does not load)
+  const crest = (t, im, cx) => { c.save(); c.shadowColor = 'rgba(0,0,0,.55)'; c.shadowBlur = 40; c.shadowOffsetY = 12; c.beginPath(); c.arc(cx, 430, 200, 0, Math.PI * 2); c.fillStyle = '#ffffff'; c.fill(); c.restore();
+    c.save(); c.beginPath(); c.arc(cx, 430, 200, 0, Math.PI * 2); c.lineWidth = 12; c.strokeStyle = t.color; c.stroke(); c.restore();
+    if (im) c.drawImage(im, cx - 145, 285, 290, 290); else txt(t.abbr, cx, 440, F(150, 800), t.color, 'center'); };
+  crest(HN, hl, 330); crest(AN, al, 1590);
+  // score
+  c.save(); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 30; txt(`${hs}-${as}`, 960, 440, F(380, 800), '#fff', 'center'); c.restore();
+  // competition badge
+  const LG = (M.lg || M.league).toUpperCase(); c.font = F(62, 800); const kw = c.measureText(LG).width + 70; rr(960 - kw / 2, 56, kw, 92, 14, L.badge); txt(LG, 960, 105, F(62, 800), L.bt, 'center');
+  // hook, the highlight word in the competition's accent colour
+  const hook = (TH.hook || '').toUpperCase(), hi = (TH.hi || '').toUpperCase(); c.font = F(150, 800); let x = 960 - c.measureText(hook).width / 2; if (x < 60) { c.font = F(118, 800); x = 960 - c.measureText(hook).width / 2; } const f = c.font;
+  hook.split(' ').forEach((w) => { c.font = f; c.textAlign = 'left'; c.textBaseline = 'middle'; c.lineWidth = 16; c.strokeStyle = 'rgba(0,0,0,.7)'; c.strokeText(w, x, 815); c.fillStyle = w === hi ? L.acc : '#fff'; c.fillText(w, x, 815); x += c.measureText(w + ' ').width; });
+  if (TH.sticker) { c.save(); c.translate(1660, 140); c.rotate(.09); c.font = F(70, 800); const sw = c.measureText(TH.sticker).width + 80; rr(-sw / 2, -58, sw, 116, 14, '#e0343f'); txt(TH.sticker, 0, 6, F(70, 800), '#fff', 'center'); c.restore(); }
+  c.fillStyle = L.acc; c.fillRect(0, H - 120, W, 6);
+  txt('MATCH RECAP', 100, 995, F(60, 800), '#fff'); txt('SCOREBUZZ.NET', 1820, 995, F(56, 800), L.acc, 'right');
 }
 window.__thumb = drawThumb;
 window.__draw = draw;

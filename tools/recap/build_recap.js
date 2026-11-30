@@ -2,7 +2,7 @@
 //   node tools/recap/build_recap.js <espn league e.g. esp.1> <event id> <out dir>
 // Reads ESPN's match summary and writes <out>/recap.json: everything recap.html draws (score, goals with the place each was
 // scored from, a momentum line built from the match's own events, shot map, stats, table) and the narration, one line per scene.
-// The narration is written here from the facts (never copied from the feed's commentary text). No footage, no crests, no photos.
+// The narration is written here from the facts (never copied from the feed's commentary text). No footage, no photos; club crests only on the thumbnail (owner, 1 Dec 2026).
 const fs = require('fs'); const { execFileSync } = require('child_process');
 const [league, event, out] = process.argv.slice(2);
 const J = (u) => JSON.parse(execFileSync('curl', ['-s', '--compressed', '-m', '25', u], { maxBuffer: 6e7 }).toString());
@@ -12,7 +12,8 @@ const lum = (h) => { const n = parseInt(h, 16); return (0.299 * (n >> 16) + 0.58
 const colour = (t, other) => { let c = (t.color || '888888').toLowerCase(), alt = (t.alternateColor || '').toLowerCase();
   if (c === '0000ff') c = '2f6bff'; if (lum(c) < 0.16 && alt && lum(alt) > 0.2) c = alt; if (other && c === other) c = alt || 'c8f03c'; return '#' + c; };
 const hc = colour(H.team), ac = colour(A.team, hc.slice(1));
-const team = (c, col) => ({ name: c.team.displayName, sn: c.team.shortDisplayName || c.team.displayName, abbr: c.team.abbreviation, color: col, score: +c.score });
+const logoOf = (c) => { const L = c.team.logos || []; const x = L.find((l) => (l.rel || []).includes('default')) || L[0]; return x ? x.href : (c.team.logo || ''); };
+const team = (c, col) => ({ name: c.team.displayName, sn: c.team.shortDisplayName || c.team.displayName, abbr: c.team.abbreviation, color: col, score: +c.score, logo: logoOf(c) });      // the crest, for the thumbnail only (owner, 1 Dec 2026)
 const M = { league: (d.header.league || {}).name || '', home: team(H, hc), away: team(A, ac), venue: d.gameInfo?.venue?.fullName || '', city: '',      // ESPN's venue city is sometimes wrong (Dortmund -> "Aue"): left out
   attendance: d.gameInfo?.attendance || 0, date: comp.date, event, espn: league };
 const side = (name) => (name === H.team.displayName ? 'h' : name === A.team.displayName ? 'a' : null);
