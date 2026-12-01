@@ -923,3 +923,5 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
 - `usRamp` on the main channel: at most 3 US-sport streams there until 4 Dec, 6 until 7 Dec, then no limit (bring US sports onto
   the monetized channel gradually). Skips read `channels full` or `cap 15`.
 - Bumps (YouTube "too many live or scheduled broadcasts"): only drop a stream on the SAME channel (`settings.slots[N].ch`).
+
+- 1 Dec 2026, 20:00 PKT: LiveReacting raised the plan to **12 streams at once (4K)**. `maxLive` 12: up to 10 on the main channel and 2 on ScoreBuzz Extra.

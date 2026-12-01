@@ -394,7 +394,7 @@
   "until": {
    "unl": "2026-11-17T23:59:00Z"
   },
-  "maxLive": 15,
+  "maxLive": 12,
   "skipEvents": {
    "uel": [
     "401915506",
@@ -499,7 +499,7 @@
     "name": "ScoreBuzz Extra",
     "id": "UCEqYnHP5uOa11Zspr7TNmOA",
     "role": "overflow",
-    "max": 10,
+    "max": 2,
     "legacySlots": [
      "11",
      "12",

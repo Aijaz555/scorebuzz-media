@@ -30,7 +30,7 @@ const cfg = {
   leadMinutes: 30,
   lookaheadMinutes: 95,                         // plan streams that start before the next hourly run (+ margin)
   ncaafTop: 10,                                 // college: only games with a top-10 team
-  maxLive: 15,                                  // LiveReacting Large plan: 15 concurrent streams (raised from 9 on 9 Nov 2026)
+  maxLive: 12,                                  // LiveReacting plan: 12 concurrent 4K streams (1 Dec 2026)
   // planned stream length after kick-off, in hours (generous: overtime; the hourly run stops it early when it ends)
   hours: { nfl: 4, ncaaf: 4.5, nba: 3.25, nhl: 3.25, mlb: 3.75, soccer: 2.25 },
   ...(settings.streams || {}),
