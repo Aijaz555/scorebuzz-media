@@ -28,17 +28,17 @@
  "slots": {
   "1": {
    "league": "league1",
-   "event": "401880712",
-   "note": "Leyton Orient vs Peterborough United, 2026-12-01T19:00:00Z",
+   "event": "401880714",
+   "note": "Cambridge United vs Leicester City, 2026-12-01T19:45:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Relegation fight",
-    "strap": "Peterborough can leave the bottom three with a win",
+    "tag": "European places",
+    "strap": "8th v 10th, 2 points apart",
     "mod": {
      "type": "table",
      "title": "EFL League One · as it stands",
-     "h": "309",
-     "a": "342",
+     "h": "351",
+     "a": "375",
      "rows": [
       {
        "id": "400",
@@ -89,6 +89,14 @@
        "pts": 27
       },
       {
+       "id": "309",
+       "n": "Leyton Orient",
+       "p": 16,
+       "gd": 10,
+       "gf": 27,
+       "pts": 26
+      },
+      {
        "id": "375",
        "n": "Leicester",
        "p": 16,
@@ -119,14 +127,6 @@
        "gd": -3,
        "gf": 22,
        "pts": 24
-      },
-      {
-       "id": "309",
-       "n": "Leyton Orient",
-       "p": 15,
-       "gd": 9,
-       "gf": 25,
-       "pts": 23
       },
       {
        "id": "390",
@@ -211,9 +211,9 @@
       {
        "id": "342",
        "n": "Peterborough",
-       "p": 15,
-       "gd": -11,
-       "gf": 14,
+       "p": 16,
+       "gd": -12,
+       "gf": 15,
        "pts": 13
       },
       {
@@ -236,10 +236,10 @@
     }
    },
    "th": {
-    "tag": "Relegation fight",
+    "tag": "European places",
     "headline": [
-     "Can Peterborough",
-     "climb out?"
+     "8th v 10th",
+     "2 points apart"
     ]
    }
   },
