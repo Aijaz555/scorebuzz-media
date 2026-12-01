@@ -25,7 +25,20 @@
  ],
  "top25": 15,
  "pin": null,
- "slots": {},
+ "slots": {
+  "1": {
+   "league": "pokal",
+   "event": "401932919",
+   "note": "Holstein Kiel vs FC Cologne, 2026-12-01T17:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
+  },
+  "2": {
+   "league": "pokal",
+   "event": "401932937",
+   "note": "VfB Stuttgart vs Dynamo Dresden, 2026-12-01T17:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
+  }
+ },
  "fit": {
   "win": true,
   "fit": "fill"
