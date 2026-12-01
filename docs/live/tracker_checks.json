@@ -1,14 +1,4 @@
 {
- "401909952": {
-  "slot": "1",
-  "league": "nba",
-  "game": "Hawks v Lakers",
-  "url": "https://scorebuzz.net/basketball/nba/hawks-vs-lakers-401909952/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 62)",
-  "at": "2026-11-10T02:08:02+00:00"
- },
  "401909953": {
   "slot": "2",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-12-01T03:06:29+00:00"
+ },
+ "401910067": {
+  "slot": "6",
+  "league": "nba",
+  "game": "Kings v Pelicans",
+  "url": "https://scorebuzz.net/basketball/nba/kings-vs-pelicans-401910067/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-01T03:16:13+00:00"
  }
 }
