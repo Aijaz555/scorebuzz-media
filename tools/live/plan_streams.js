@@ -238,7 +238,9 @@ async function games(extra) {
     // still at the cap and this is an NHL / NFL game: the lowest-ranked NBA stream gives way (owner, 18 + 27 Nov 2026:
     // never miss an NHL game; drop fill games first, then only the lowest-ranked NBA games). Finished NBA games still in
     // their grace period (any league) go first, then NBA games not started yet, then live ones; lowest average win % first.
-    if (occupied >= cfg.maxLive && top(g)) {
+    // an all-games board never takes a running game's place (rank "last" = only a place nothing else wants; 1 Dec 2026: the NHL
+    // board had stopped the live Nets-Thunder stream)
+    if (occupied >= cfg.maxLive && top(g) && !g.board) {
       const restarting = new Set(actions.filter((x) => x.type === 'restart').map((x) => x.projectId));
       const nbaG = (q) => { const a = getA(q.key); return a && a.league === 'nba' ? (a.board ? { winPct: 9, matchup: 'NBA all games' } : all.get(`nba:${a.event}`)) : null; };      // the NBA board goes last
       const live = (q) => (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING') ? 1 : 0;
