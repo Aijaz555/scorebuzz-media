@@ -25,23 +25,7 @@
  ],
  "top25": 15,
  "pin": null,
- "slots": {
-  "4": {
-   "league": "acle",
-   "event": "401912582",
-   "note": "Johor Darul Ta'zim vs Daejeon Hana Citizen FC, 2026-12-01T12:15:00Z"
-  },
-  "5": {
-   "league": "acle",
-   "event": "401912581",
-   "note": "Buriram United vs Kyoto Sanga, 2026-12-01T12:15:00Z"
-  },
-  "6": {
-   "league": "acle",
-   "event": "401912593",
-   "note": "Beijing Guoan vs Ratchaburi FC, 2026-12-01T12:15:00Z"
-  }
- },
+ "slots": {},
  "fit": {
   "win": true,
   "fit": "fill"
