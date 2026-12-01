@@ -194,8 +194,14 @@ async function siteFind(id, guess, hub, home, away) {
   if (ok === true) return set(guess);
   try {
     const t = await (await fetch(`https://scorebuzz.net/${hub}/`, { cache: 'no-store' })).text();
-    const sim = (site, names) => { if (names.includes(site)) return 3; const a = site.split('-');
-      return names.some((n) => { const b = n.split('-'); return a.every((x) => b.some((y) => y.startsWith(x) || x.startsWith(y))); }) ? 1 : 0; };
+    // 2 Dec 2026 (Europa v Rayo, Extremadura v Betis and League One went out with play-by-play, no tracker): the site writes the full
+    // club name ("ce-europa", "peterborough-united") where ESPN's short one is "Europa" / "Peterborough", so a match also counts when
+    // every word of ESPN's name is in the site's (club letters like CE, CD, FC, AFC aside).
+    const AFX = new Set(['fc', 'cf', 'ce', 'cd', 'ud', 'sd', 'afc', 'sc', 'ac', 'as', 'ss', 'us', 'rc', 'rcd', 'ca', 'cs', 'fk', 'sk', 'sv', 'club', 'de']);
+    const core = (w) => w.split('-').filter((x) => x && !AFX.has(x));
+    const sim = (site, names) => { if (names.includes(site)) return 3; const a = site.split('-'), ac = core(site);
+      return names.some((n) => { const b = n.split('-'), bc = core(n); return a.every((x) => b.some((y) => y.startsWith(x) || x.startsWith(y)))
+        || (bc.length && bc.some((y) => y.length >= 4) && bc.every((y) => ac.some((x) => x.startsWith(y) || y.startsWith(x)))); }) ? 1 : 0; };
     const c = [];
     for (const m of t.matchAll(new RegExp(`href="/${hub}/(([a-z0-9-]+?)-vs-([a-z0-9-]+)-(\\d{6,}))/"`, 'g'))) {
       if (m[4] === String(id)) return set(`${hub}/${m[1]}/`);
@@ -550,11 +556,12 @@ function render(s, sb) {
   // ---- tracker: website tracker while in play, built-in shot map otherwise ----
   const slug = (x) => String(x || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
   const shortOf = (T) => sbEv?.competitions?.[0]?.competitors?.find((x) => String(x.team.id) === T.id)?.team?.shortDisplayName || T.nick;
+  const fullOf = (T) => sbEv?.competitions?.[0]?.competitors?.find((x) => String(x.team.id) === T.id)?.team?.displayName || '';
   // the match page's real address is looked up (siteFind): the site names some pages with its own short names or ids
   const wantSite = !noSite && !OWN && sbEv && SITE[league];
   if (wantSite && (!SITEFIX[c.id] || (SITEFIX[c.id].p === '' && Date.now() - SITEFIX[c.id].t > 5 * 60e3))) {
     SITEFIX[c.id] = { p: null, t: Date.now() };
-    siteFind(c.id, `${SITE[league]}/${slug(shortOf(H))}-vs-${slug(shortOf(A))}-${c.id}/`, SITE[league], [slug(shortOf(H)), slug(H.name || H.nick)], [slug(shortOf(A)), slug(A.name || A.nick)]);
+    siteFind(c.id, `${SITE[league]}/${slug(shortOf(H))}-vs-${slug(shortOf(A))}-${c.id}/`, SITE[league], [slug(shortOf(H)), slug(H.name || H.nick), slug(fullOf(H))], [slug(shortOf(A)), slug(A.name || A.nick), slug(fullOf(A))]);
   }
   const sitePath = wantSite ? SITEFIX[c.id]?.p : '';
   const siteUrl = sitePath ? `https://scorebuzz.net/${sitePath}${TRK3D ? '?trk=3d' + (TRKGPU ? '&gpu=1' : '') + (TRK4K ? '&q3d=4k' : TRKHD ? '&q3d=hd' : '') : ''}` : '';
