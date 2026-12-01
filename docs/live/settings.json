@@ -342,6 +342,7 @@
    "uel",
    "laliga",
    "seriea",
+   "bundesliga",
    "ligue1",
    "facup",
    "eflcup",
@@ -353,7 +354,6 @@
    "mlb",
    "uecl",
    "champ",
-   "bundesliga",
    "acle",
    "sudamericana",
    "ligamx",
@@ -410,7 +410,6 @@
   "fill": [
    "uecl",
    "champ",
-   "bundesliga",
    "acle",
    "sudamericana",
    "bra",
@@ -493,6 +492,25 @@
     ],
     "max": 10
    }
+  ],
+  "fillTop": [
+   "uecl",
+   "champ",
+   "bra",
+   "libertadores",
+   "sudamericana",
+   "eredivisie",
+   "por",
+   "spl",
+   "tur",
+   "ligamx",
+   "ksa",
+   "arg",
+   "esp2",
+   "serieb",
+   "bundesliga2",
+   "ligue2",
+   "league1"
   ]
  },
  "gsScores": true,

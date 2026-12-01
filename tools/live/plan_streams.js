@@ -206,7 +206,10 @@ async function games(extra) {
     if (firstFill >= 0) {
       const head = want.slice(0, firstFill), tail = want.slice(firstFill), seen = { ...run };
       const fills = tail.filter((g) => fill(g) && !g.board).map((g, i) => ({ g, i, round: (seen[g.league] = (seen[g.league] || 0) + 1) }));
-      fills.sort((a, b) => a.round - b.round || a.i - b.i);
+      // owner, 1 Dec 2026: secondary leagues in two tiers (streams.fillTop first), each league's biggest game first (the sort
+      // above already orders a league's games by the two teams' win %), spread so many leagues get a place
+      const tier = (g) => ((cfg.fillTop || []).includes(g.league) ? 0 : 1);
+      fills.sort((a, b) => tier(a.g) - tier(b.g) || a.round - b.round || a.i - b.i);
       const rest = tail.filter((g) => !(fill(g) && !g.board));
       want.length = 0; want.push(...head, ...fills.map((x) => x.g), ...rest);
     }
