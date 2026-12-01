@@ -217,6 +217,18 @@ async function games(extra) {
     const bg = { board: b.league, rank: b.rank || 'last', league: b.league, id: null, state: night.some((g) => g.state === 'in') ? 'in' : 'pre', start: iso(first), lastStart: last, matchup: `${name} all games (${night.length})`, winPct: 9, abbrs: [], night };
     if (bg.rank === 'nba') { const i = want.findIndex((g) => g.league === 'nba' || fill(g)); want.splice(i < 0 ? want.length : i, 0, bg); } else want.push(bg);
   }
+  // CHANNELS (owner, 1 Dec 2026: football on its own YouTube channel, ScoreBuzz = US sports only).
+  // "streams": {"channels": [{"name", "id" (LiveReacting destination id), "sport": "soccer"|"other", "slots": ["1",..,"main"],
+  // "max": N}]}: a game only takes a free project of its channel, at most `max` streams per channel (YouTube refuses new
+  // broadcasts past ~10 live/scheduled on one channel), and each assign carries destinationIds so the project streams there.
+  const CH = Array.isArray(cfg.channels) && cfg.channels.length ? cfg.channels : null;
+  const chOf = (key) => (CH ? CH.find((c) => (c.slots || []).map(String).includes(String(key))) || null : null);
+  const chFor = (g) => (CH ? CH.find((c) => (c.sport === 'soccer') === !!feed.LEAGUES[g.league]?.soccer) || null : null);
+  const busyP = (q) => q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0;
+  const chAdded = new Map();
+  const chUsed = (c) => projects.filter((q) => chOf(q.key) === c && !stopped.has(q.id) && busyP(q)).length
+    + actions.filter((x) => x.type === 'restart' && chOf(projects.find((q) => q.id === x.projectId)?.key) === c).length
+    - projects.filter((q) => chOf(q.key) === c && gone.has(q.id)).length + (chAdded.get(c) || 0);
   // slots first; Main last (it is the "best game" channel and falls back to auto when unassigned)
   free.sort((a, b) => (a.key === 'main') - (b.key === 'main') || Number(a.key) - Number(b.key));
   const skipped = [];
@@ -260,9 +272,14 @@ async function games(extra) {
       }
     }
     if (occupied >= cfg.maxLive) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: `cap ${cfg.maxLive}` }); continue; }
-    const p = free.shift();
+    const c = chFor(g);
+    if (c && c.max && chUsed(c) >= c.max) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: `channel ${c.name} full (${c.max})` }); continue; }
+    const fi = CH ? free.findIndex((q) => chOf(q.key) === c) : 0;
+    const p = fi >= 0 ? free.splice(fi, 1)[0] : null;
     if (!p) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'no free project' }); continue; }
     occupied++;
+    if (c) chAdded.set(c, (chAdded.get(c) || 0) + 1);
+    const dest = c && c.id ? { destinationIds: [c.id], channel: c.name } : {};
     if (g.board) {
       const L = feed.LEAGUES[g.league], name = L.name || L.label, startAt = new Date(g.start).getTime() - cfg.leadMinutes * MIN;
       const endAt = g.lastStart + hoursFor(g.league) * 3600e3, at = startAt - now > 4 * MIN ? iso(startAt) : 'now';
@@ -274,7 +291,7 @@ async function games(extra) {
       const descr = [`Every ${name} game tonight on one live scoreboard: ${day}.`, '', 'Live scores, the clock and scores by period for every game, updated every few seconds, with a scores ticker along the bottom.', '', 'Tonight:', ...list, '',
         'This is a live scoreboard drawn from game data. It does not show game footage.', '', 'More live scores, standings and schedules: https://scorebuzz.net', '', `#${name.replace(/\W/g, '')} #${name.replace(/\W/g, '')}Scores #ScoreBuzz`, ...musicCredit(music)].join('\n');
       const tags = [`${name} live scores`, `${name} scores tonight`, `${name} live`, `${name} games tonight`, `${name} scoreboard`, 'live scores', ...g.night.slice(0, 8).map((x) => x.matchup)];
-      actions.push({ type: 'assign', projectId: p.id, project: p.name, league: g.league, event: null, board: g.league, title, angle: 'board', description: descr, tags, category: 'Sports', durationSec: Math.min(Math.round((endAt - Math.max(now, startAt)) / 1000), 9 * 3600), at,
+      actions.push({ type: 'assign', ...dest, projectId: p.id, project: p.name, league: g.league, event: null, board: g.league, title, angle: 'board', description: descr, tags, category: 'Sports', durationSec: Math.min(Math.round((endAt - Math.max(now, startAt)) / 1000), 9 * 3600), at,
         music: music && { layerId: music.layerId, volume: music.volume, files: music.files } });
       continue;
     }
@@ -291,7 +308,7 @@ async function games(extra) {
     setA(p.key, { league: g.league, event: g.id, note: `${g.matchup}, ${iso(kick)}`, ...(ang && ang.stream && ang.stream.strap ? { angle: ang.stream, th: { tag: ang.angle.tag, headline: ang.angle.headline } } : {}) });
     const music = musicFor(g, p.key);
     const descr = ang ? [angleText(ang), ...musicCredit(music), '', ref].join('\n') : `${describe(g, music)}\n\n${ref}`;
-    actions.push({ type: 'assign', projectId: p.id, project: p.name, league: g.league, event: g.id, title: ang ? ang.title : g.title, angle: ang ? ang.angle.type : '', description: descr, tags: ytTags(g), category: 'Sports', durationSec: Math.min(dur, 8 * 3600 - 120), at,
+    actions.push({ type: 'assign', ...dest, projectId: p.id, project: p.name, league: g.league, event: g.id, title: ang ? ang.title : g.title, angle: ang ? ang.angle.type : '', description: descr, tags: ytTags(g), category: 'Sports', durationSec: Math.min(dur, 8 * 3600 - 120), at,
       music: music && { layerId: music.layerId, volume: music.volume, files: music.files } });
   }
 

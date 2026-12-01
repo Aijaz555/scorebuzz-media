@@ -381,7 +381,7 @@
   "until": {
    "unl": "2026-11-17T23:59:00Z"
   },
-  "maxLive": 10,
+  "maxLive": 15,
   "skipEvents": {
    "uel": [
     "401915506",
@@ -430,6 +430,45 @@
    {
     "league": "nhl",
     "rank": "last"
+   }
+  ],
+  "channels": [
+   {
+    "name": "NextGen 2050 (football)",
+    "id": "UC1sD0qi1KiGkClI11V7yKig",
+    "sport": "soccer",
+    "slots": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "max": 10
+   },
+   {
+    "name": "ScoreBuzz (US sports)",
+    "id": "UCEqYnHP5uOa11Zspr7TNmOA",
+    "sport": "other",
+    "slots": [
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "main"
+    ],
+    "max": 10
    }
   ]
  },

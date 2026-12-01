@@ -176,7 +176,8 @@ starting 30 min before kick-off and stopped when the game is over.
 - Run hourly by the scheduled task "ScoreBuzz live stream manager". For each action:
   1. `stop` → livereacting_stop_stream. `cancel` → livereacting_cancel_schedules.
   2. Commit + push settings.json (attribution) BEFORE starting/scheduling, so the page shows the right game.
-  3. `assign` → livereacting_update_project(title, description, duration {manual:false, planned: durationSec}),
+  3. `assign` → livereacting_update_project(title, description, duration {manual:false, planned: durationSec},
+     and `destinationIds` when the action has them — the channel this game belongs to, see "Two channels" below),
      then, if the action has `music`, livereacting_set_playlist(projectId, music.layerId, music.files, loop: true,
      volume: music.volume) — a freshly shuffled per-sport playlist — and finally livereacting_schedule_stream([at])
      or, when at = "now", livereacting_start_stream.
@@ -884,3 +885,15 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
 - 1 Dec 2026 06:42 UTC run: no planner actions; NHL/NBA boards (Slots 1, 4) ended overnight on their planned duration and were cleared from settings; nothing live, no stream check or thumbnails; end watch idle; nothing skipped.
 - 1 Dec 2026 08:42 UTC run: assigned and scheduled Slots 1-3 for 09:30 UTC (AFC Champions League Elite: Kashiwa-Cong An Ha Noi, Vissel Kobe-Newcastle Jets, Pohang-Shanghai Port); nothing live, no stream check or thumbnails; end watch idle; nothing skipped.
 - 1 Dec 2026 09:41 UTC run: no planner actions; streamcheck Slots 1-3 correct (ACL Elite pre-match boards, matchups right); thumbnails queued for Slots 1-3; end watch idle; nothing skipped.
+
+## Two channels (owner, 1 Dec 2026)
+- Football streams go to the owner's football channel **NextGen 2050** (LiveReacting destination `UC1sD0qi1KiGkClI11V7yKig`,
+  an older monetized channel being rebranded for football); **ScoreBuzz** (`UCEqYnHP5uOa11Zspr7TNmOA`) carries US sports only
+  (NBA, NFL, NHL, college, MLB). Never send one game to both channels.
+- `"streams": {"channels": [...]}` in settings.json: Slots 1-10 = football channel, Slots 11-20 + ScoreBuzz Main = ScoreBuzz.
+  Each channel takes at most 10 live/scheduled streams (YouTube's per-channel refusal seen 12-15 Nov); `maxLive` is 15 (the
+  LiveReacting Large plan). Skips read `channel <name> full (10)` or `cap 15`; neither needs a notification.
+- Every `assign` carries `destinationIds: [<channel id>]`; pass it to livereacting_update_project (refused while the project is
+  LIVE/SCHEDULED, but assigned projects are offline at that point).
+- YouTube Data API extras (live thumbnails, tags, polls, replay notes) use the ScoreBuzz token (`YT_REFRESH_TOKEN`) and only work
+  on ScoreBuzz videos until the owner adds a second token for the football channel. Skip those steps for football-channel videos.
