@@ -1,0 +1,26 @@
+name: Views per league (live streams)
+# Read-only report: average views per league for finished live streams on both channels (tools/live/yt_league_views.js).
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        default: '14'
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: [main, extra]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/live/yt_league_views.js
+        env:
+          DAYS: ${{ inputs.days }}
+          YT_CLIENT_ID: ${{ matrix.channel == 'main' && '780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com' || secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ matrix.channel == 'main' && secrets.YT_CLIENT_SECRET_FOOTBALL || secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ matrix.channel == 'main' && secrets.YT_REFRESH_TOKEN_FOOTBALL || secrets.YT_REFRESH_TOKEN }}
