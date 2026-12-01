@@ -196,6 +196,21 @@ async function games(extra) {
     if (g.state === 'in') return true;
     return g.state === 'pre' && new Date(g.start).getTime() - cfg.leadMinutes * MIN <= now + cfg.lookaheadMinutes * MIN;
   }).sort((a, b) => fill(a) - fill(b) || (a.league === 'nba') - (b.league === 'nba') || top(b) - top(a) || (b.state === 'in') - (a.state === 'in') || favX(b) - favX(a) || pri(a) - pri(b) || fav(b) - fav(a) || (b.winPct ?? 0.5) - (a.winPct ?? 0.5) || a.start.localeCompare(b.start));
+  // FILL SPREAD (owner, 1 Dec 2026: "cover the maximum football leagues possible"): among fill games, a league's 2nd game only
+  // comes after every other league's 1st, its 3rd after every 2nd, and so on (streams already running count), so the free
+  // places go to as many different leagues as possible. Order inside each round keeps the sort above.
+  {
+    const run = {};
+    for (const q of projects) { const a = getA(q.key); if (a && !a.board && (cfg.fill || []).includes(a.league) && !stopped.has(q.id) && (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0)) run[a.league] = (run[a.league] || 0) + 1; }
+    const firstFill = want.findIndex((g) => fill(g));
+    if (firstFill >= 0) {
+      const head = want.slice(0, firstFill), tail = want.slice(firstFill), seen = { ...run };
+      const fills = tail.filter((g) => fill(g) && !g.board).map((g, i) => ({ g, i, round: (seen[g.league] = (seen[g.league] || 0) + 1) }));
+      fills.sort((a, b) => a.round - b.round || a.i - b.i);
+      const rest = tail.filter((g) => !(fill(g) && !g.board));
+      want.length = 0; want.push(...head, ...fills.map((x) => x.g), ...rest);
+    }
+  }
   // NBA always ranks after every other league, even when its games are already in progress (22 Nov 2026: an in-progress
   // NBA game had pushed the 02:00 NHL Mammoth-Ducks out at the cap)
   // favourite NBA teams lead only within the NBA, never ahead of NHL (owner, 18 Nov 2026: never miss an NHL game; drop only NBA)

@@ -17,6 +17,12 @@ const LEAGUES = [
   [/champions league|\bUCL\b/i, 'champions league', 'ucl', 1], [/europa league/i, 'europa league', 'europa league', 1],
   [/la ?liga/i, 'laliga', 'la liga', 1], [/serie a/i, 'serie a', 'serie a', 1], [/ligue 1/i, 'ligue 1', 'ligue 1', 1],
   [/bundesliga/i, 'bundesliga', 'bundesliga', 1], [/eredivisie/i, 'eredivisie', 'eredivisie', 1], [/championship/i, 'championship', 'efl championship', 1],
+  [/league one/i, 'league one', 'efl league one', 1], [/league two/i, 'league two', 'efl league two', 1], [/efl cup/i, 'efl cup', 'carabao cup', 1],
+  [/scottish premiership/i, 'scottish premiership', 'spfl', 1], [/s[üu]per lig/i, 'super lig', 'turkish super lig', 1], [/serie b/i, 'serie b', 'serie b', 1],
+  [/ligue 2/i, 'ligue 2', 'ligue 2', 1], [/eerste divisie/i, 'eerste divisie', 'keuken kampioen divisie', 1], [/danish superliga/i, 'superliga', 'danish superliga', 1],
+  [/eliteserien/i, 'eliteserien', 'eliteserien', 1], [/allsvenskan/i, 'allsvenskan', 'allsvenskan', 1], [/j1 league/i, 'j1 league', 'j league', 1],
+  [/ligapro/i, 'ligapro', 'liga pro ecuador', 1], [/peruvian liga 1/i, 'liga 1 peru', 'liga 1', 1], [/caf champions/i, 'caf champions league', 'caf', 1],
+  [/copa del rey/i, 'copa del rey', 'copa del rey', 1], [/coppa italia/i, 'coppa italia', 'coppa italia', 1], [/dfb-pokal|pokal/i, 'dfb pokal', 'dfb pokal', 1],
   [/fa cup/i, 'fa cup', 'fa cup', 1], [/world cup/i, 'world cup', 'world cup', 1],
 ];
 const TWO_WORD = /(golden knights|trail blazers|red wings|maple leafs|blue jackets|white sox|red sox|blue jays|blue devils|crimson tide|fighting illini|fighting irish|golden bears|golden gophers|tar heels|yellow jackets|red raiders|horned frogs|nittany lions|sun devils|scarlet knights|demon deacons|black knights|mean green|green wave|golden eagles|blue raiders|red wolves|rainbow warriors|golden hurricane|thundering herd|ragin' cajuns|golden flashes)$/;

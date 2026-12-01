@@ -291,6 +291,29 @@ const LEAGUES = {
   acle: { path: 'soccer/afc.champions', label: 'AFC CHAMPIONS LEAGUE', name: 'AFC Champions League Elite', sport: 'football', periods: 2, soccer: true },
   libertadores: { path: 'soccer/conmebol.libertadores', label: 'LIBERTADORES', name: 'Copa Libertadores', sport: 'football', periods: 2, soccer: true },
   sudamericana: { path: 'soccer/conmebol.sudamericana', label: 'SUDAMERICANA', name: 'Copa Sudamericana', sport: 'football', periods: 2, soccer: true },
+  // more competitions with full ESPN data (owner, 1 Dec 2026: "cover the maximum football leagues possible")
+  league1: { path: 'soccer/eng.3', label: 'LEAGUE ONE', name: 'EFL League One', sport: 'football', periods: 2, soccer: true },
+  league2: { path: 'soccer/eng.4', label: 'LEAGUE TWO', name: 'EFL League Two', sport: 'football', periods: 2, soccer: true },
+  facup: { path: 'soccer/eng.fa', label: 'FA CUP', name: 'FA Cup', sport: 'football', periods: 2, soccer: true },
+  eflcup: { path: 'soccer/eng.league_cup', label: 'EFL CUP', name: 'EFL Cup', sport: 'football', periods: 2, soccer: true },
+  spl: { path: 'soccer/sco.1', label: 'PREMIERSHIP', name: 'Scottish Premiership', sport: 'football', periods: 2, soccer: true },
+  sco2: { path: 'soccer/sco.2', label: 'SCOTTISH CHAMPIONSHIP', name: 'Scottish Championship', sport: 'football', periods: 2, soccer: true },
+  tur: { path: 'soccer/tur.1', label: 'SÜPER LIG', name: 'Turkish Süper Lig', sport: 'football', periods: 2, soccer: true },
+  aut: { path: 'soccer/aut.1', label: 'BUNDESLIGA', name: 'Austrian Bundesliga', sport: 'football', periods: 2, soccer: true },
+  den: { path: 'soccer/den.1', label: 'SUPERLIGA', name: 'Danish Superliga', sport: 'football', periods: 2, soccer: true },
+  nor: { path: 'soccer/nor.1', label: 'ELITESERIEN', name: 'Norwegian Eliteserien', sport: 'football', periods: 2, soccer: true },
+  swe: { path: 'soccer/swe.1', label: 'ALLSVENSKAN', name: 'Swedish Allsvenskan', sport: 'football', periods: 2, soccer: true },
+  serieb: { path: 'soccer/ita.2', label: 'SERIE B', name: 'Serie B', sport: 'football', periods: 2, soccer: true },
+  bundesliga2: { path: 'soccer/ger.2', label: '2. BUNDESLIGA', name: '2. Bundesliga', sport: 'football', periods: 2, soccer: true },
+  ligue2: { path: 'soccer/fra.2', label: 'LIGUE 2', name: 'Ligue 2', sport: 'football', periods: 2, soccer: true },
+  ned2: { path: 'soccer/ned.2', label: 'EERSTE DIVISIE', name: 'Dutch Eerste Divisie', sport: 'football', periods: 2, soccer: true },
+  jpn: { path: 'soccer/jpn.1', label: 'J1 LEAGUE', name: 'J1 League', sport: 'football', periods: 2, soccer: true },
+  ecu: { path: 'soccer/ecu.1', label: 'LIGAPRO', name: 'LigaPro Ecuador', sport: 'football', periods: 2, soccer: true },
+  per: { path: 'soccer/per.1', label: 'LIGA 1', name: 'Peruvian Liga 1', sport: 'football', periods: 2, soccer: true },
+  cafcl: { path: 'soccer/caf.champions', label: 'CAF CHAMPIONS LEAGUE', name: 'CAF Champions League', sport: 'football', periods: 2, soccer: true },
+  copadelrey: { path: 'soccer/esp.copa_del_rey', label: 'COPA DEL REY', name: 'Copa del Rey', sport: 'football', periods: 2, soccer: true },
+  coppa: { path: 'soccer/ita.coppa_italia', label: 'COPPA ITALIA', name: 'Coppa Italia', sport: 'football', periods: 2, soccer: true },
+  pokal: { path: 'soccer/ger.dfb_pokal', label: 'DFB-POKAL', name: 'DFB-Pokal', sport: 'football', periods: 2, soccer: true },
   mls: { path: 'soccer/usa.1', label: 'MLS', sport: 'football', periods: 2, soccer: true },
 };
 
@@ -1296,7 +1319,7 @@ function statusBar(g, ph) {
 const LG_COLORS = { // [primary, accent, stripe end, chip text]
   epl: ['#37003C', '#00FF85', '#E90052', '#00FF85'], ucl: ['#0E1E5B', '#00C8FF', '#B8C2D6', '#00C8FF'], uel: ['#E06A00', '#1B1B1B', '#E06A00', '#FFFFFF'], unl: ['#0A1A3C', '#00B2FF', '#C9D3E6', '#FFFFFF'], bra: ['#00843D', '#FFD100', '#0A3A8C', '#FFD100'],
   laliga: ['#E8312B', '#1B1B1B', '#E8312B', '#FFFFFF'], seriea: ['#0A3D91', '#00B2E3', '#0A3D91', '#FFFFFF'], ligue1: ['#091C3E', '#DAE025', '#091C3E', '#DAE025'],
-  bundesliga: ['#D20515', '#1B1B1B', '#D20515', '#FFFFFF'], champ: ['#0B1E4D', '#F5C400', '#0B1E4D', '#FFFFFF'], eredivisie: ['#002B5C', '#E4002B', '#002B5C', '#FFFFFF'], uecl: ['#0A0A0A', '#00E676', '#0A0A0A', '#00E676'], ligamx: ['#0B3D2E', '#C8102E', '#0B3D2E', '#FFFFFF'], arg: ['#1B4F9C', '#75AADB', '#1B4F9C', '#FFFFFF'], col: ['#00338D', '#FCD116', '#CE1126', '#FCD116'], chi: ['#0039A6', '#D52B1E', '#0039A6', '#FFFFFF'], aleague: ['#1A1A1A', '#F26522', '#1A1A1A', '#F26522'], ksa: ['#0B5D3B', '#C9A227', '#0B5D3B', '#FFFFFF'], bol: ['#007934', '#F9E300', '#007934', '#FFFFFF'], par: ['#0038A8', '#D52B1E', '#0038A8', '#FFFFFF'], por: ['#0A2D6E', '#00C2A8', '#0A2D6E', '#FFFFFF'], esp2: ['#1B1B1B', '#E4002B', '#1B1B1B', '#FFFFFF'], bel: ['#111111', '#E30613', '#111111', '#FFFFFF'], acle: ['#0A2A6B', '#F5B700', '#0A2A6B', '#FFFFFF'], libertadores: ['#101010', '#C9A227', '#101010', '#C9A227'], sudamericana: ['#0B2545', '#00A3E0', '#0B2545', '#FFFFFF'], mls: ['#001F5B', '#C8102E', '#001F5B', '#FFFFFF'],
+  bundesliga: ['#D20515', '#1B1B1B', '#D20515', '#FFFFFF'], champ: ['#0B1E4D', '#F5C400', '#0B1E4D', '#FFFFFF'], eredivisie: ['#002B5C', '#E4002B', '#002B5C', '#FFFFFF'], uecl: ['#0A0A0A', '#00E676', '#0A0A0A', '#00E676'], ligamx: ['#0B3D2E', '#C8102E', '#0B3D2E', '#FFFFFF'], arg: ['#1B4F9C', '#75AADB', '#1B4F9C', '#FFFFFF'], col: ['#00338D', '#FCD116', '#CE1126', '#FCD116'], chi: ['#0039A6', '#D52B1E', '#0039A6', '#FFFFFF'], aleague: ['#1A1A1A', '#F26522', '#1A1A1A', '#F26522'], ksa: ['#0B5D3B', '#C9A227', '#0B5D3B', '#FFFFFF'], bol: ['#007934', '#F9E300', '#007934', '#FFFFFF'], par: ['#0038A8', '#D52B1E', '#0038A8', '#FFFFFF'], por: ['#0A2D6E', '#00C2A8', '#0A2D6E', '#FFFFFF'], esp2: ['#1B1B1B', '#E4002B', '#1B1B1B', '#FFFFFF'], bel: ['#111111', '#E30613', '#111111', '#FFFFFF'], acle: ['#0A2A6B', '#F5B700', '#0A2A6B', '#FFFFFF'], libertadores: ['#101010', '#C9A227', '#101010', '#C9A227'], sudamericana: ['#0B2545', '#00A3E0', '#0B2545', '#FFFFFF'], league1: ['#0B1E4D', '#E4002B', '#0B1E4D', '#FFFFFF'], league2: ['#0B1E4D', '#00A859', '#0B1E4D', '#FFFFFF'], facup: ['#0A1F44', '#D4AF37', '#0A1F44', '#FFFFFF'], eflcup: ['#00843D', '#FFFFFF', '#00843D', '#FFFFFF'], spl: ['#1D2A5C', '#7A2C8A', '#1D2A5C', '#FFFFFF'], sco2: ['#1D2A5C', '#00A3E0', '#1D2A5C', '#FFFFFF'], tur: ['#C8102E', '#FFFFFF', '#C8102E', '#FFFFFF'], aut: ['#B4001E', '#FFFFFF', '#B4001E', '#FFFFFF'], den: ['#0A2240', '#C8102E', '#0A2240', '#FFFFFF'], nor: ['#002868', '#EF2B2D', '#002868', '#FFFFFF'], swe: ['#005293', '#FECB00', '#005293', '#FFFFFF'], serieb: ['#1B1B1B', '#00A859', '#1B1B1B', '#FFFFFF'], bundesliga2: ['#1B1B1B', '#D20515', '#1B1B1B', '#FFFFFF'], ligue2: ['#091C3E', '#00C1D5', '#091C3E', '#FFFFFF'], ned2: ['#002B5C', '#F7A600', '#002B5C', '#FFFFFF'], jpn: ['#1B1B1B', '#E60012', '#1B1B1B', '#FFFFFF'], ecu: ['#003893', '#FFD100', '#003893', '#FFFFFF'], per: ['#D91023', '#FFFFFF', '#D91023', '#FFFFFF'], cafcl: ['#0B3D2E', '#D4AF37', '#0B3D2E', '#FFFFFF'], copadelrey: ['#8B0000', '#F1BF00', '#8B0000', '#FFFFFF'], coppa: ['#0B3D91', '#00A859', '#0B3D91', '#FFFFFF'], pokal: ['#1B1B1B', '#D4AF37', '#1B1B1B', '#FFFFFF'], mls: ['#001F5B', '#C8102E', '#001F5B', '#FFFFFF'],
   nba: ['#1D428A', '#C8102E', '#1D428A', '#FFFFFF'], nfl: ['#013369', '#D50A0A', '#013369', '#FFFFFF'],
   nhl: ['#111111', '#A2AAAD', '#111111', '#FFFFFF'], mlb: ['#041E42', '#BF0D3E', '#041E42', '#FFFFFF'],
 };
