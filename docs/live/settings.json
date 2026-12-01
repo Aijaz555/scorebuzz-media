@@ -337,15 +337,6 @@
     ]
    }
   },
-  "7": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Tuesday, December 1",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
-  },
   "8": {
    "league": "bol",
    "event": "401930034",
@@ -499,11 +490,103 @@
     ]
    }
   },
+  "9": {
+   "league": "nhl",
+   "event": "401892832",
+   "note": "New Jersey Devils vs San Jose Sharks, 2026-12-02T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Devils have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-8-0",
+       "a": "12-15-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "12th"
+      },
+      {
+       "k": "Streak",
+       "h": "W4",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3-0",
+       "a": "5-4-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWW",
+       "a": "WLLWL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Sharks stop it?"
+    ]
+   }
+  },
   "10": {
-   "league": "copadelrey",
-   "event": "401936408",
-   "note": "FC Cartagena vs Elche, 2026-12-01T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "nba",
+   "event": "401910070",
+   "note": "Miami Heat vs Atlanta Hawks, 2026-12-02T00:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Hawks have won six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-7",
+       "a": "13-6"
+      },
+      {
+       "k": "East seed",
+       "h": "4th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W6"
+      },
+      {
+       "k": "Last 10",
+       "h": "9-1",
+       "a": "8-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWW",
+       "a": "WWWWW"
+      }
+     ],
+     "note": "Season series: MIA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Six wins in a row",
+     "can the Heat stop it?"
+    ]
+   }
   },
   "12": {
    "league": "nba",
