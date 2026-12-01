@@ -21,6 +21,7 @@ const hints = {
   const ch = (c.items || [])[0];
   if (!ch) { console.log('Signed in, but this Google account has no YouTube channel. Sign in again and pick the ScoreBuzz channel when Google asks to choose an account.'); process.exit(1); }
   console.log(`SIGNED IN AS CHANNEL: ${ch.snippet.title} (${ch.id})`);
-  if (ch.id !== 'UCEqYnHP5uOa11Zspr7TNmOA') { console.log('WARNING: this is not ScoreBuzz (UCEqYnHP5uOa11Zspr7TNmOA). Sign in again and pick the ScoreBuzz channel.'); process.exit(1); }
+  const want = env('YT_EXPECT_CHANNEL') || 'UCEqYnHP5uOa11Zspr7TNmOA';
+  if (ch.id !== want) { console.log(`WARNING: expected channel ${want}, got ${ch.id}. Sign in again and pick the right channel.`); process.exit(1); }
   console.log('ALL GOOD: thumbnails, tags and the live vote can use this login.');
 })().catch((e) => { console.log(`ERROR: ${e.message}`); process.exit(1); });

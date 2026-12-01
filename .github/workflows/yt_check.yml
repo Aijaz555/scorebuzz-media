@@ -1,7 +1,14 @@
 name: YouTube login check
-# Tests the YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN secrets. Changes nothing on YouTube.
+# Tests a YouTube login saved in repository secrets. Changes nothing on YouTube.
+#   channel scorebuzz: YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN (ScoreBuzz, UCEqYnHP5uOa11Zspr7TNmOA)
+#   channel football:  same client + YT_REFRESH_TOKEN_FOOTBALL (football channel, UC1sD0qi1KiGkClI11V7yKig)
 on:
   workflow_dispatch:
+    inputs:
+      channel:
+        type: choice
+        options: [scorebuzz, football]
+        default: scorebuzz
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -15,4 +22,5 @@ jobs:
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_REFRESH_TOKEN: ${{ inputs.channel == 'football' && secrets.YT_REFRESH_TOKEN_FOOTBALL || secrets.YT_REFRESH_TOKEN }}
+          YT_EXPECT_CHANNEL: ${{ inputs.channel == 'football' && 'UC1sD0qi1KiGkClI11V7yKig' || 'UCEqYnHP5uOa11Zspr7TNmOA' }}
