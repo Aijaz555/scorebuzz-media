@@ -26,6 +26,54 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "nhl",
+   "event": "401892833",
+   "note": "New York Islanders vs Florida Panthers, 2026-12-02T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Islanders 13-8-5, Panthers 15-9-3",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-8-5",
+       "a": "15-9-3"
+      },
+      {
+       "k": "East seed",
+       "h": "8th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-2-2",
+       "a": "6-3-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWLW",
+       "a": "LWWWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "13-8-5 v 15-9-3",
+     "8th v 6th in the East"
+    ]
+   }
+  },
   "2": {
    "league": "coppa",
    "event": "401912257",
@@ -33,16 +81,102 @@
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
   "3": {
-   "league": "copadelrey",
-   "event": "401936397",
-   "note": "Gimnástica Torrelavega vs Alavés, 2026-12-01T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "nhl",
+   "event": "401892831",
+   "note": "Detroit Red Wings vs Calgary Flames, 2026-12-02T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: CGY leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-13-3",
+       "a": "11-15-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "14th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7-0",
+       "a": "3-6-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWL",
+       "a": "LLWLL"
+      }
+     ],
+     "note": "Season series: CGY leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "CGY leads series 1-0"
+    ]
+   }
   },
   "4": {
-   "league": "copadelrey",
-   "event": "401936406",
-   "note": "CD Extremadura vs Real Betis, 2026-12-01T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "nhl",
+   "event": "401892834",
+   "note": "Washington Capitals vs Vancouver Canucks, 2026-12-02T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Canucks have lost four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-12-0",
+       "a": "6-21-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "13th",
+       "a": "16th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L4"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6-0",
+       "a": "3-6-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLW",
+       "a": "WLLLL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Four defeats in a row",
+     "can the Canucks end it?"
+    ]
+   }
   },
   "5": {
    "league": "copadelrey",
@@ -426,356 +560,117 @@
     ]
    }
   },
-  "9": {
-   "league": "bol",
-   "event": "401930044",
-   "note": "Real Potosí vs Universitario de Vinto, 2026-12-01T23:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Bolivian División Profesional",
-    "strap": "4th v 12th in the Bolivian División Profesional",
-    "mod": {
-     "type": "table",
-     "title": "Bolivian División Profesional · as it stands",
-     "h": "6051",
-     "a": "21379",
-     "rows": [
-      {
-       "id": "2681",
-       "n": "Bolívar",
-       "p": 27,
-       "gd": 36,
-       "gf": 63,
-       "pts": 61
-      },
-      {
-       "id": "19425",
-       "n": "Always Ready",
-       "p": 27,
-       "gd": 45,
-       "gf": 66,
-       "pts": 61
-      },
-      {
-       "id": "2687",
-       "n": "Strongest",
-       "p": 27,
-       "gd": 20,
-       "gf": 51,
-       "pts": 51
-      },
-      {
-       "id": "6051",
-       "n": "Real Potosí",
-       "p": 27,
-       "gd": 16,
-       "gf": 36,
-       "pts": 46
-      },
-      {
-       "id": "2682",
-       "n": "Oriente",
-       "p": 27,
-       "gd": 7,
-       "gf": 44,
-       "pts": 42
-      },
-      {
-       "id": "6046",
-       "n": "Aurora",
-       "p": 27,
-       "gd": 6,
-       "gf": 40,
-       "pts": 42
-      },
-      {
-       "id": "10311",
-       "n": "N Potosí",
-       "p": 27,
-       "gd": 13,
-       "gf": 47,
-       "pts": 39
-      },
-      {
-       "id": "9497",
-       "n": "Guabirá",
-       "p": 27,
-       "gd": -9,
-       "gf": 43,
-       "pts": 36
-      },
-      {
-       "id": "20889",
-       "n": "CI Petrolero",
-       "p": 27,
-       "gd": -7,
-       "gf": 38,
-       "pts": 34
-      },
-      {
-       "id": "6047",
-       "n": "Blooming",
-       "p": 27,
-       "gd": 4,
-       "gf": 35,
-       "pts": 34
-      },
-      {
-       "id": "22523",
-       "n": "Real Oruro",
-       "p": 28,
-       "gd": -27,
-       "gf": 43,
-       "pts": 31
-      },
-      {
-       "id": "21379",
-       "n": "Univ. de Vinto",
-       "p": 27,
-       "gd": -12,
-       "gf": 37,
-       "pts": 28
-      },
-      {
-       "id": "22137",
-       "n": "Bulo Bulo",
-       "p": 27,
-       "gd": -27,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "130875",
-       "n": "ABB",
-       "p": 28,
-       "gd": -16,
-       "gf": 44,
-       "pts": 26
-      },
-      {
-       "id": "20890",
-       "n": "Tomayapo",
-       "p": 27,
-       "gd": -28,
-       "gf": 20,
-       "pts": 23
-      },
-      {
-       "id": "22174",
-       "n": "GV San José",
-       "p": 27,
-       "gd": -21,
-       "gf": 32,
-       "pts": 20
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Bolivian División Profesional",
-    "headline": [
-     "4th v 12th",
-     "18 points apart"
-    ]
-   }
-  },
   "10": {
    "league": "copadelrey",
    "event": "401936408",
    "note": "FC Cartagena vs Elche, 2026-12-01T20:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "11": {
-   "league": "col",
-   "event": "401936053",
-   "note": "Atlético Bucaramanga vs Deportivo Cali, 2026-12-01T23:20:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
+  "12": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Tuesday, December 1",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "13": {
-   "league": "epl",
-   "event": "401879221",
-   "note": "Coventry City vs Ipswich Town, 2026-12-01T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "nba",
+   "event": "401910069",
+   "note": "Philadelphia 76ers vs Memphis Grizzlies, 2026-12-02T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Relegation fight",
-    "strap": "15th v 16th: both in the bottom six",
+    "tag": "NBA",
+    "strap": "76ers 16-5, Grizzlies 15-6",
     "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "388",
-     "a": "373",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 12,
-       "gd": 10,
-       "gf": 19,
-       "pts": 29
+       "k": "Record",
+       "h": "16-5",
+       "a": "15-6"
       },
       {
-       "id": "382",
-       "n": "Man City",
-       "p": 12,
-       "gd": 8,
-       "gf": 24,
-       "pts": 23
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "5th"
       },
       {
-       "id": "331",
-       "n": "Brighton",
-       "p": 12,
-       "gd": 16,
-       "gf": 26,
-       "pts": 22
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
       },
       {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 12,
-       "gd": 8,
-       "gf": 19,
-       "pts": 22
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "8-2"
       },
       {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 12,
-       "gd": 5,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 12,
-       "gd": 13,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 12,
-       "gd": 8,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 12,
-       "gd": 3,
-       "gf": 14,
-       "pts": 18
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 12,
-       "gd": 3,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 12,
-       "gd": -2,
-       "gf": 13,
-       "pts": 17
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 12,
-       "gd": -1,
-       "gf": 22,
-       "pts": 16
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 12,
-       "gd": -2,
-       "gf": 16,
-       "pts": 16
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 12,
-       "gd": -3,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 12,
-       "gd": -5,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 12,
-       "gd": -7,
-       "gf": 17,
-       "pts": 12
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 12,
-       "gd": -11,
-       "gf": 13,
-       "pts": 12
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 12,
-       "gd": -3,
-       "gf": 12,
-       "pts": 11
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 12,
-       "gd": -11,
-       "gf": 8,
-       "pts": 9
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 8
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 12,
-       "gd": -16,
-       "gf": 14,
-       "pts": 7
+       "k": "Last 5",
+       "h": "WLWWL",
+       "a": "LWWWL"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "Relegation fight",
+    "tag": "NBA",
     "headline": [
-     "15th v 16th",
-     "at the bottom"
+     "16-5 v 15-6"
     ]
+   }
+  },
+  "14": {
+   "league": "nba",
+   "event": "401910068",
+   "note": "Cleveland Cavaliers vs Indiana Pacers, 2026-12-02T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: CLE leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "9-11",
+       "a": "6-14"
+      },
+      {
+       "k": "East seed",
+       "h": "8th",
+       "a": "12th"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "3-7"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLLL",
+       "a": "LLWLL"
+      }
+     ],
+     "note": "Season series: CLE leads series 1-0"
+    }
    },
-   "sbtrk": 0
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "CLE leads series 1-0"
+    ]
+   }
   }
  },
  "fit": {
