@@ -887,7 +887,7 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
 - 1 Dec 2026 09:41 UTC run: no planner actions; streamcheck Slots 1-3 correct (ACL Elite pre-match boards, matchups right); thumbnails queued for Slots 1-3; end watch idle; nothing skipped.
 
 ## Two channels (owner, 1 Dec 2026)
-- Football streams go to the owner's football channel **NextGen 2050** (LiveReacting destination `UC1sD0qi1KiGkClI11V7yKig`,
+- Football streams go to the owner's football channel **ScoreBuzz Football** (@scorebuzzfootball, formerly NextGen 2050) (LiveReacting destination `UC1sD0qi1KiGkClI11V7yKig`,
   an older monetized channel being rebranded for football); **ScoreBuzz** (`UCEqYnHP5uOa11Zspr7TNmOA`) carries US sports only
   (NBA, NFL, NHL, college, MLB). Never send one game to both channels.
 - `"streams": {"channels": [...]}` in settings.json: Slots 1-10 = football channel, Slots 11-20 + ScoreBuzz Main = ScoreBuzz.
