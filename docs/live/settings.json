@@ -41,55 +41,6 @@
    "board": "nba",
    "boardRank": "nba",
    "note": "NBA all games, Monday, November 30"
-  },
-  "6": {
-   "league": "nba",
-   "event": "401910067",
-   "note": "Sacramento Kings vs New Orleans Pelicans, 2026-12-01T03:00:00Z",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: NO leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "2-17",
-       "a": "6-15"
-      },
-      {
-       "k": "West seed",
-       "h": "15th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "1-9",
-       "a": "2-8"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LLLWL"
-      }
-     ],
-     "note": "Season series: NO leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "NO leads series 1-0"
-    ]
-   },
-   "sbtrk": 0
   }
  },
  "fit": {
