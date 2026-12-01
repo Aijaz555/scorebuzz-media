@@ -45,6 +45,21 @@ jobs:
         run: node tools/live/yt_tags.js
       - if: ${{ github.event_name == 'push' }}
         run: sleep 240 && node tools/live/yt_tags.js      # a second look for streams scheduled a little later in the same run
+      - if: ${{ github.event_name == 'push' }}
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: 780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET_FOOTBALL }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_FOOTBALL }}
+        run: node tools/live/yt_tags.js
       # replays of finished streams get chapters and a written report (tools/live/yt_vod.js); never fails the job
       - if: ${{ !inputs.try_titles }}
         run: node tools/live/yt_vod.js || true
+      # ScoreBuzz Football channel (owner, 1 Dec 2026): the same two steps with that channel's login
+      - if: ${{ !inputs.try_titles }}
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: 780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET_FOOTBALL }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_FOOTBALL }}
+        run: node tools/live/yt_tags.js && (node tools/live/yt_vod.js || true)

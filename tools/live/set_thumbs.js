@@ -26,6 +26,7 @@ const HINTS = [
   let failed = 0;
   for (const v of VIDEO_IDS.split(',').map((s) => s.trim()).filter(Boolean)) {
     if (!/^[\w-]{11}$/.test(v)) { console.log(`skip bad id ${v}`); continue; }
+    if (done[v]) { console.log(`already done ${v}`); continue; }
     const f = path.join(DIR, `${v}.jpg`);
     if (!fs.existsSync(f)) { console.log(`::warning::${v}: no thumbs/live/${v}.jpg`); failed++; continue; }
     const r = await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${v}`, { method: 'POST',

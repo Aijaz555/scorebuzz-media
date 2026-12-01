@@ -20,11 +20,19 @@ jobs:
         with:
           node-version: 20
       - run: node tools/live/set_thumbs.js
+        continue-on-error: true
         env:
           VIDEO_IDS: ${{ inputs.video_ids }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      # videos on the ScoreBuzz Football channel (owner, 1 Dec 2026): set_thumbs skips ids already done above
+      - run: node tools/live/set_thumbs.js
+        env:
+          VIDEO_IDS: ${{ inputs.video_ids }}
+          YT_CLIENT_ID: 780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET_FOOTBALL }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_FOOTBALL }}
       - name: Record which thumbnails are done
         if: always()
         run: |

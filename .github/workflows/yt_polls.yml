@@ -56,3 +56,35 @@ jobs:
         with:
           path: .polls
           key: yt-polls-${{ github.run_id }}-${{ github.run_attempt }}
+  # ScoreBuzz Football channel (owner, 1 Dec 2026): same loop with that channel's login
+  poll_football:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    env:
+      YT_CLIENT_ID: 780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET_FOOTBALL }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_FOOTBALL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/cache/restore@v4
+        with:
+          path: .polls
+          key: ytfb-polls-${{ github.run_id }}
+          restore-keys: ytfb-polls-
+      - env:
+          ONLY: ${{ inputs.only }}
+          CLOSE: ${{ inputs.close }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [ -n "$CLOSE" ]; then node tools/live/yt_polls.js .polls/state.json --close "$CLOSE"
+          elif [ -n "$ONLY" ]; then node tools/live/yt_polls.js .polls/state.json --only "$ONLY"
+          elif [ "$FORCE" = "yes" ]; then node tools/live/yt_polls.js .polls/state.json --force
+          else node tools/live/yt_polls.js .polls/state.json --loop 300; fi
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .polls
+          key: ytfb-polls-${{ github.run_id }}-${{ github.run_attempt }}
