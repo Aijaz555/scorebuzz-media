@@ -900,3 +900,14 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   + `YT_CLIENT_SECRET_FOOTBALL` + `YT_REFRESH_TOKEN_FOOTBALL` (login check passed 1 Dec 2026). live_thumbs.yml tries both logins.
 - 1 Dec 2026 10:41 UTC run: assigned and scheduled Slots 4-6 for 11:45 UTC (ACL Elite: Darul Ta'zim-Daejeon, Buriram-Kyoto Sanga, Beijing-Ratchaburi); streamcheck Slots 1-3 correct (ACL Elite custom thumbnails, matchups right); no new thumbnails; end watch saw no finals (Slots 1-3 still in play); nothing skipped.
 - 1 Dec 2026 11:41 UTC run: no planner actions; Slots 4-6 went live 11:45 as scheduled; streamcheck Slots 1-3 correct (ACL Elite custom thumbnails, matchups right); no new thumbnails; end watch stopped Slot 1 Kashiwa-Cong An Ha Noi 11:53 (~3 min after FT), Slots 2 Vissel Kobe-Newcastle Jets and 3 Pohang-Shanghai Port 11:56 (~3 min after FT); re-plans had nothing to start; nothing skipped.
+
+## Football priority, translated titles, unlisting (owner, 1 Dec 2026)
+- Priority on ScoreBuzz Football: top leagues first (UCL, UEL, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, the big cups),
+  then secondary leagues: `streams.fillTop` (Championship, Conference League, Brasileirão, Libertadores, Eredivisie, Portugal,
+  Scotland, Turkey, Liga MX, Saudi, Argentina, second divisions…) before the rest of `streams.fill`. Within a league the biggest game
+  (higher average win %) goes first; secondary leagues are spread one game per league per round.
+- Translated titles: tools/live/yt_local.js (run by the "YouTube live tags" Action with the football login) adds a YouTube
+  localization in the league's home language (es, pt, it, de, fr, nl, tr, da, no, sv, ja, ar). The English title stays the main one;
+  every translation says scoreboard / no match footage.
+- tools/live/yt_unlist.js + "Unlist finished live streams" Action (every 4 h, both channels): finished live-stream replays become
+  unlisted 24 h after they end, at most 15 per channel per run (newest first). Uploads (recaps, league videos, Shorts) are never touched.
