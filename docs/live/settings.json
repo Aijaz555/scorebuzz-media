@@ -34,48 +34,6 @@
    "boardRank": "last",
    "note": "NHL all games, Monday, November 30"
   },
-  "2": {
-   "league": "nba",
-   "event": "401910066",
-   "note": "Milwaukee Bucks vs San Antonio Spurs, 2026-12-01T01:00:00Z",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Bucks 3-18, Spurs 17-4",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "3-18",
-       "a": "17-4"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "15th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-8",
-       "a": "8-2"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "3-18 v 17-4"
-    ]
-   },
-   "sbtrk": 0
-  },
   "3": {
    "league": "nhl",
    "event": "401892830",
@@ -122,8 +80,7 @@
      "Four defeats in a row",
      "can the Canadiens end it?"
     ]
-   },
-   "sbtrk": 0
+   }
   },
   "4": {
    "league": "nba",
@@ -132,50 +89,6 @@
    "board": "nba",
    "boardRank": "nba",
    "note": "NBA all games, Monday, November 30"
-  },
-  "5": {
-   "league": "nba",
-   "event": "401910065",
-   "note": "Dallas Mavericks vs Boston Celtics, 2026-12-01T01:00:00Z",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Mavericks have won five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-7",
-       "a": "12-8"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "7th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "W5",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "4-6"
-      }
-     ],
-     "note": "Season series: BOS leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Celtics stop it?"
-    ]
-   },
-   "sbtrk": 0
   },
   "6": {
    "league": "nba",
@@ -226,151 +139,6 @@
    },
    "sbtrk": 0
   },
-  "7": {
-   "league": "nhl",
-   "event": "401892828",
-   "note": "Toronto Maple Leafs vs Philadelphia Flyers, 2026-12-01T00:30:00Z",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Maple Leafs 10-14-4, Flyers 10-13-6",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-14-4",
-       "a": "10-13-6"
-      },
-      {
-       "k": "East seed",
-       "h": "13th",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-6-2",
-       "a": "6-3-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWL",
-       "a": "WWLWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "10-14-4 v 10-13-6",
-     "13th v 11th in the East"
-    ]
-   },
-   "sbtrk": 0
-  },
-  "8": {
-   "league": "nhl",
-   "event": "401892829",
-   "note": "Winnipeg Jets vs Chicago Blackhawks, 2026-12-01T00:30:00Z",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Blackhawks have won five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-10-4",
-       "a": "11-14-2"
-      },
-      {
-       "k": "West seed",
-       "h": "7th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W5"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-2-1",
-       "a": "7-2-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Jets stop it?"
-    ]
-   },
-   "sbtrk": 0
-  },
-  "9": {
-   "league": "nba",
-   "event": "401910064",
-   "note": "Houston Rockets vs Los Angeles Lakers, 2026-12-01T00:30:00Z",
-   "angle": {
-    "tag": "Top of the West",
-    "strap": "3rd v 2nd in the West",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-5",
-       "a": "16-4"
-      },
-      {
-       "k": "West seed",
-       "h": "3rd",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "8-2",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "LWWLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Top of the West",
-    "headline": [
-     "2nd v 3rd",
-     "in the West"
-    ]
-   },
-   "sbtrk": 0
-  },
   "11": {
    "league": "nfl",
    "event": "401873094",
@@ -411,8 +179,7 @@
      "3-7 v 5-5",
      "13th v 4th in the National Football"
     ]
-   },
-   "sbtrk": 0
+   }
   }
  },
  "fit": {
