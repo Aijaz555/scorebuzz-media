@@ -897,3 +897,4 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   LIVE/SCHEDULED, but assigned projects are offline at that point).
 - YouTube Data API extras (live thumbnails, tags, polls, replay notes) use the ScoreBuzz token (`YT_REFRESH_TOKEN`) and only work
   on ScoreBuzz videos until the owner adds a second token for the football channel. Skip those steps for football-channel videos.
+- 1 Dec 2026 10:41 UTC run: assigned and scheduled Slots 4-6 for 11:45 UTC (ACL Elite: Darul Ta'zim-Daejeon, Buriram-Kyoto Sanga, Beijing-Ratchaburi); streamcheck Slots 1-3 correct (ACL Elite custom thumbnails, matchups right); no new thumbnails; end watch saw no finals (Slots 1-3 still in play); nothing skipped.
