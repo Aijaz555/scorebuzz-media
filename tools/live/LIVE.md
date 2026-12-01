@@ -895,7 +895,8 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   LiveReacting Large plan). Skips read `channel <name> full (10)` or `cap 15`; neither needs a notification.
 - Every `assign` carries `destinationIds: [<channel id>]`; pass it to livereacting_update_project (refused while the project is
   LIVE/SCHEDULED, but assigned projects are offline at that point).
-- YouTube Data API extras (live thumbnails, tags, polls, replay notes) use the ScoreBuzz token (`YT_REFRESH_TOKEN`) and only work
-  on ScoreBuzz videos until the owner adds a second token for the football channel. Skip those steps for football-channel videos.
+- YouTube Data API extras (live thumbnails, tags, polls, replay notes) run for both channels: ScoreBuzz with `YT_CLIENT_ID/SECRET` +
+  `YT_REFRESH_TOKEN` (Google project "ScoreBuzz Live Streams"), ScoreBuzz Football with client 780245122170-… (project scorebuzz-513318)
+  + `YT_CLIENT_SECRET_FOOTBALL` + `YT_REFRESH_TOKEN_FOOTBALL` (login check passed 1 Dec 2026). live_thumbs.yml tries both logins.
 - 1 Dec 2026 10:41 UTC run: assigned and scheduled Slots 4-6 for 11:45 UTC (ACL Elite: Darul Ta'zim-Daejeon, Buriram-Kyoto Sanga, Beijing-Ratchaburi); streamcheck Slots 1-3 correct (ACL Elite custom thumbnails, matchups right); no new thumbnails; end watch saw no finals (Slots 1-3 still in play); nothing skipped.
 - 1 Dec 2026 11:41 UTC run: no planner actions; Slots 4-6 went live 11:45 as scheduled; streamcheck Slots 1-3 correct (ACL Elite custom thumbnails, matchups right); no new thumbnails; end watch stopped Slot 1 Kashiwa-Cong An Ha Noi 11:53 (~3 min after FT), Slots 2 Vissel Kobe-Newcastle Jets and 3 Pohang-Shanghai Port 11:56 (~3 min after FT); re-plans had nothing to start; nothing skipped.
