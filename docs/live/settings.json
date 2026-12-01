@@ -28,51 +28,11 @@
  "slots": {
   "1": {
    "league": "nhl",
-   "event": "401892826",
-   "note": "New York Rangers vs Carolina Hurricanes, 2026-12-01T00:00:00Z",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Hurricanes have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-11-1",
-       "a": "20-3-3"
-      },
-      {
-       "k": "East seed",
-       "h": "9th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W4"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4-0",
-       "a": "8-1-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLW",
-       "a": "LWWWW"
-      }
-     ],
-     "note": "Season series: CAR leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Rangers stop it?"
-    ]
-   }
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Monday, November 30"
   },
   "2": {
    "league": "nba",
