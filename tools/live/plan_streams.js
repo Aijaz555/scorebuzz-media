@@ -259,7 +259,8 @@ async function games(extra) {
   const usCap = (c) => { for (const [until, n] of c.usRamp || []) if (now < Date.parse(until)) return n; return Infinity; };
   const pickCh = (g) => {
     if (!CH) return null;
-    const order = (fill(g) && !g.board) ? [OVER, MAIN] : [MAIN, OVER];
+    // owner, 1 Dec 2026 21:00 PKT: every game goes to the main channel; ScoreBuzz Extra only when the main channel is full
+    const order = [MAIN, OVER];
     for (const c of order.filter(Boolean)) {
       if (c.max && chUsed(c) >= c.max) continue;
       if (isUS(g.league) && usUsed(c) >= usCap(c)) continue;
