@@ -58,6 +58,10 @@ const THEMES = {
   copadelrey: { name: 'Copa del Rey', primary: '#8B0000', accent: '#F1BF00', ink: '#FFFFFF', text: '#8B0000', hot: '#F1BF00', tint: '#F4F4F4' },
   coppa:      { name: 'Coppa Italia', primary: '#0B3D91', accent: '#00A859', ink: '#FFFFFF', text: '#0B3D91', hot: '#00A859', tint: '#F4F4F4' },
   pokal:      { name: 'DFB-Pokal', primary: '#1B1B1B', accent: '#D4AF37', ink: '#FFFFFF', text: '#1B1B1B', hot: '#D4AF37', tint: '#F4F4F4' },
+  isl:        { name: 'Indian Super League', primary: '#1E1E5C', accent: '#F26522', ink: '#FFFFFF', text: '#1E1E5C', hot: '#F26522', tint: '#F4F4F4' },
+  rpl:        { name: 'Russian Premier League', primary: '#1C3F94', accent: '#D52B1E', ink: '#FFFFFF', text: '#1C3F94', hot: '#D52B1E', tint: '#F4F4F4' },
+  natl:       { name: 'English National League', primary: '#0B1E4D', accent: '#E4002B', ink: '#FFFFFF', text: '#0B1E4D', hot: '#E4002B', tint: '#F4F4F4' },
+  arg2:       { name: 'Primera Nacional', primary: '#6CACE4', accent: '#1B1B1B', ink: '#FFFFFF', text: '#6CACE4', hot: '#1B1B1B', tint: '#F4F4F4' },
   bra:        { name: 'Brasileirão',      primary: '#0B3D1E', accent: '#FFDF00', ink: '#0B3D1E', text: '#0B3D1E', hot: '#FFDF00', tint: '#EEF5EF' },
   f1:         { name: 'Formula 1',        primary: '#15151E', accent: '#E10600', ink: '#FFFFFF', text: '#E10600', hot: '#E10600', tint: '#F6F0F0' },
 };

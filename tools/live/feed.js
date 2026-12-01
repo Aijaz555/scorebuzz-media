@@ -64,6 +64,10 @@ const LEAGUES = {
   copadelrey: { path: 'soccer/esp.copa_del_rey', label: 'COPA DEL REY', name: 'Copa del Rey', sport: 'football', periods: 2, soccer: true },
   coppa: { path: 'soccer/ita.coppa_italia', label: 'COPPA ITALIA', name: 'Coppa Italia', sport: 'football', periods: 2, soccer: true },
   pokal: { path: 'soccer/ger.dfb_pokal', label: 'DFB-POKAL', name: 'DFB-Pokal', sport: 'football', periods: 2, soccer: true },
+  isl: { path: 'soccer/ind.1', label: 'ISL', name: 'Indian Super League', sport: 'football', periods: 2, soccer: true },
+  rpl: { path: 'soccer/rus.1', label: 'PREMIER LEAGUE', name: 'Russian Premier League', sport: 'football', periods: 2, soccer: true },
+  natl: { path: 'soccer/eng.5', label: 'NATIONAL LEAGUE', name: 'English National League', sport: 'football', periods: 2, soccer: true },
+  arg2: { path: 'soccer/arg.2', label: 'PRIMERA NACIONAL', name: 'Primera Nacional', sport: 'football', periods: 2, soccer: true },
 };
 
 const BASE = 'https://site.api.espn.com/apis/site/v2/sports';
