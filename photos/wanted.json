@@ -6,12 +6,6 @@
   "country": "Spain"
  },
  {
-  "slug": "mapei-stadium",
-  "name": "Mapei Stadium",
-  "city": "Reggio Emilia",
-  "country": "Italy"
- },
- {
   "slug": "seatgeek-stadium",
   "name": "SeatGeek Stadium",
   "city": "Bridgeview, Illinois",
@@ -24,10 +18,16 @@
   "country": "USA"
  },
  {
-  "slug": "huntington-bank-field",
-  "name": "Huntington Bank Field",
-  "city": "Cleveland",
+  "slug": "xfinity-mobile-arena",
+  "name": "Xfinity Mobile Arena",
+  "city": "Philadelphia",
   "country": "USA"
+ },
+ {
+  "slug": "mortgage-matchup-center",
+  "name": "Mortgage Matchup Center",
+  "city": "Phoenix",
+  "country": ""
  },
  {
   "slug": "frost-bank-center",
@@ -36,15 +36,9 @@
   "country": ""
  },
  {
-  "slug": "xfinity-mobile-arena",
-  "name": "Xfinity Mobile Arena",
-  "city": "Philadelphia",
-  "country": ""
- },
- {
-  "slug": "mortgage-matchup-center",
-  "name": "Mortgage Matchup Center",
-  "city": "Phoenix",
-  "country": ""
+  "slug": "lenovo-center",
+  "name": "Lenovo Center",
+  "city": "Raleigh",
+  "country": "USA"
  }
 ]
