@@ -27,10 +27,221 @@
  "pin": null,
  "slots": {
   "1": {
-   "league": "pokal",
-   "event": "401932919",
-   "note": "Holstein Kiel vs FC Cologne, 2026-12-01T17:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
+   "league": "league1",
+   "event": "401880712",
+   "note": "Leyton Orient vs Peterborough United, 2026-12-01T19:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "Peterborough can leave the bottom three with a win",
+    "mod": {
+     "type": "table",
+     "title": "EFL League One · as it stands",
+     "h": "309",
+     "a": "342",
+     "rows": [
+      {
+       "id": "400",
+       "n": "Stockport",
+       "p": 17,
+       "gd": 16,
+       "gf": 33,
+       "pts": 32
+      },
+      {
+       "id": "335",
+       "n": "Huddersfield",
+       "p": 16,
+       "gd": 16,
+       "gf": 31,
+       "pts": 32
+      },
+      {
+       "id": "311",
+       "n": "Oxford Utd",
+       "p": 15,
+       "gd": 12,
+       "gf": 28,
+       "pts": 30
+      },
+      {
+       "id": "301",
+       "n": "Luton",
+       "p": 16,
+       "gd": 7,
+       "gf": 31,
+       "pts": 28
+      },
+      {
+       "id": "399",
+       "n": "Sheffield Wed",
+       "p": 17,
+       "gd": 9,
+       "gf": 28,
+       "pts": 27
+      },
+      {
+       "id": "387",
+       "n": "Bradford",
+       "p": 16,
+       "gd": 5,
+       "gf": 17,
+       "pts": 27
+      },
+      {
+       "id": "375",
+       "n": "Leicester",
+       "p": 16,
+       "gd": 5,
+       "gf": 25,
+       "pts": 26
+      },
+      {
+       "id": "338",
+       "n": "Reading",
+       "p": 17,
+       "gd": 10,
+       "gf": 30,
+       "pts": 25
+      },
+      {
+       "id": "351",
+       "n": "Cambridge",
+       "p": 16,
+       "gd": -2,
+       "gf": 23,
+       "pts": 24
+      },
+      {
+       "id": "307",
+       "n": "Plymouth",
+       "p": 17,
+       "gd": -3,
+       "gf": 22,
+       "pts": 24
+      },
+      {
+       "id": "309",
+       "n": "Leyton Orient",
+       "p": 15,
+       "gd": 9,
+       "gf": 25,
+       "pts": 23
+      },
+      {
+       "id": "390",
+       "n": "MK Dons",
+       "p": 16,
+       "gd": 6,
+       "gf": 29,
+       "pts": 23
+      },
+      {
+       "id": "285",
+       "n": "Stevenage",
+       "p": 15,
+       "gd": 5,
+       "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "304",
+       "n": "Mansfield",
+       "p": 15,
+       "gd": 1,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "344",
+       "n": "Wycombe",
+       "p": 16,
+       "gd": -3,
+       "gf": 27,
+       "pts": 20
+      },
+      {
+       "id": "2567",
+       "n": "Burton Albion",
+       "p": 17,
+       "gd": -5,
+       "gf": 24,
+       "pts": 20
+      },
+      {
+       "id": "3802",
+       "n": "Wimbledon",
+       "p": 16,
+       "gd": -12,
+       "gf": 13,
+       "pts": 19
+      },
+      {
+       "id": "350",
+       "n": "Wigan",
+       "p": 17,
+       "gd": -9,
+       "gf": 16,
+       "pts": 18
+      },
+      {
+       "id": "340",
+       "n": "Notts County",
+       "p": 14,
+       "gd": -2,
+       "gf": 13,
+       "pts": 15
+      },
+      {
+       "id": "346",
+       "n": "Blackpool",
+       "p": 16,
+       "gd": -6,
+       "gf": 19,
+       "pts": 14
+      },
+      {
+       "id": "279",
+       "n": "Doncaster",
+       "p": 15,
+       "gd": -9,
+       "gf": 18,
+       "pts": 13
+      },
+      {
+       "id": "342",
+       "n": "Peterborough",
+       "p": 15,
+       "gd": -11,
+       "gf": 14,
+       "pts": 13
+      },
+      {
+       "id": "3129",
+       "n": "Bromley",
+       "p": 16,
+       "gd": -22,
+       "gf": 15,
+       "pts": 13
+      },
+      {
+       "id": "397",
+       "n": "Barnsley",
+       "p": 16,
+       "gd": -17,
+       "gf": 14,
+       "pts": 9
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Relegation fight",
+    "headline": [
+     "Can Peterborough",
+     "climb out?"
+    ]
+   }
   },
   "2": {
    "league": "coppa",
