@@ -180,11 +180,11 @@
   },
   "5": {
    "league": "nba",
-   "event": "401910062",
-   "note": "Detroit Pistons vs Denver Nuggets, 2026-12-01T00:00:00Z",
+   "event": "401910065",
+   "note": "Dallas Mavericks vs Boston Celtics, 2026-12-01T01:00:00Z",
    "angle": {
-    "tag": "NBA",
-    "strap": "Pistons 12-7, Nuggets 11-7",
+    "tag": "Winning run",
+    "strap": "Mavericks have won five in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
@@ -192,36 +192,32 @@
       {
        "k": "Record",
        "h": "12-7",
-       "a": "11-7"
+       "a": "12-8"
       },
       {
        "k": "Conf. seed",
-       "h": "3rd",
-       "a": "8th"
+       "h": "7th",
+       "a": "5th"
       },
       {
        "k": "Streak",
-       "h": "L1",
-       "a": "L1"
+       "h": "W5",
+       "a": "L2"
       },
       {
        "k": "Last 10",
-       "h": "6-4",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWL",
-       "a": "WWLWL"
+       "h": "7-3",
+       "a": "4-6"
       }
      ],
-     "note": "Season series: first meeting"
+     "note": "Season series: BOS leads series 1-0"
     }
    },
    "th": {
-    "tag": "NBA",
+    "tag": "Winning run",
     "headline": [
-     "12-7 v 11-7"
+     "Five wins in a row",
+     "can the Celtics stop it?"
     ]
    }
   },
