@@ -9,7 +9,7 @@ const hints = {
 (async () => {
   const id = env('YT_CLIENT_ID'), secret = env('YT_CLIENT_SECRET'), refresh = env('YT_REFRESH_TOKEN');
   for (const [k, v] of Object.entries({ YT_CLIENT_ID: id, YT_CLIENT_SECRET: secret, YT_REFRESH_TOKEN: refresh })) if (!v) { console.log(`MISSING secret ${k}`); process.exit(1); }
-  console.log(`client id looks ${/\.apps\.googleusercontent\.com$/.test(id) ? 'ok' : 'WRONG (should end in .apps.googleusercontent.com)'}`);
+  console.log(`client id ${id.split('-')[0]}-${(id.split('-')[1]||'').slice(0,6)}… looks ${/\.apps\.googleusercontent\.com$/.test(id) ? 'ok' : 'WRONG (should end in .apps.googleusercontent.com)'}`);
   console.log(`refresh token looks ${refresh.startsWith('1//') ? 'ok (starts with 1//)' : 'WRONG (a refresh token starts with 1//)'}`);
   const r = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({ client_id: id, client_secret: secret, refresh_token: refresh, grant_type: 'refresh_token' }) });
