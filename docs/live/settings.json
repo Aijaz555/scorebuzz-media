@@ -28,56 +28,56 @@
  "slots": {
   "1": {
    "league": "league1",
-   "event": "401880714",
-   "note": "Cambridge United vs Leicester City, 2026-12-01T19:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "event": "401880716",
+   "note": "Bradford City vs Milton Keynes Dons, 2026-12-01T19:45:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "European places",
-    "strap": "8th v 10th, 2 points apart",
+    "tag": "EFL League One",
+    "strap": "6th v 12th in the EFL League One",
     "mod": {
      "type": "table",
      "title": "EFL League One · as it stands",
-     "h": "351",
-     "a": "375",
+     "h": "387",
+     "a": "390",
      "rows": [
       {
        "id": "400",
        "n": "Stockport",
-       "p": 17,
-       "gd": 16,
-       "gf": 33,
-       "pts": 32
+       "p": 18,
+       "gd": 18,
+       "gf": 35,
+       "pts": 35
       },
       {
        "id": "335",
        "n": "Huddersfield",
-       "p": 16,
-       "gd": 16,
-       "gf": 31,
-       "pts": 32
+       "p": 17,
+       "gd": 17,
+       "gf": 32,
+       "pts": 35
       },
       {
        "id": "311",
        "n": "Oxford Utd",
-       "p": 15,
-       "gd": 12,
-       "gf": 28,
-       "pts": 30
+       "p": 16,
+       "gd": 13,
+       "gf": 30,
+       "pts": 33
       },
       {
        "id": "301",
        "n": "Luton",
-       "p": 16,
-       "gd": 7,
-       "gf": 31,
-       "pts": 28
+       "p": 17,
+       "gd": 9,
+       "gf": 33,
+       "pts": 31
       },
       {
        "id": "399",
        "n": "Sheffield Wed",
-       "p": 17,
-       "gd": 9,
-       "gf": 28,
+       "p": 18,
+       "gd": 8,
+       "gf": 29,
        "pts": 27
       },
       {
@@ -86,6 +86,14 @@
        "p": 16,
        "gd": 5,
        "gf": 17,
+       "pts": 27
+      },
+      {
+       "id": "351",
+       "n": "Cambridge",
+       "p": 17,
+       "gd": 1,
+       "gf": 26,
        "pts": 27
       },
       {
@@ -99,8 +107,8 @@
       {
        "id": "375",
        "n": "Leicester",
-       "p": 16,
-       "gd": 5,
+       "p": 17,
+       "gd": 2,
        "gf": 25,
        "pts": 26
       },
@@ -113,20 +121,12 @@
        "pts": 25
       },
       {
-       "id": "351",
-       "n": "Cambridge",
-       "p": 16,
-       "gd": -2,
-       "gf": 23,
-       "pts": 24
-      },
-      {
        "id": "307",
        "n": "Plymouth",
-       "p": 17,
+       "p": 18,
        "gd": -3,
-       "gf": 22,
-       "pts": 24
+       "gf": 24,
+       "pts": 25
       },
       {
        "id": "390",
@@ -139,65 +139,73 @@
       {
        "id": "285",
        "n": "Stevenage",
-       "p": 15,
-       "gd": 5,
+       "p": 16,
+       "gd": 4,
        "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "344",
+       "n": "Wycombe",
+       "p": 17,
+       "gd": -3,
+       "gf": 29,
+       "pts": 21
+      },
+      {
+       "id": "2567",
+       "n": "Burton Albion",
+       "p": 18,
+       "gd": -5,
+       "gf": 25,
        "pts": 21
       },
       {
        "id": "304",
        "n": "Mansfield",
-       "p": 15,
-       "gd": 1,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "344",
-       "n": "Wycombe",
        "p": 16,
-       "gd": -3,
-       "gf": 27,
-       "pts": 20
-      },
-      {
-       "id": "2567",
-       "n": "Burton Albion",
-       "p": 17,
-       "gd": -5,
-       "gf": 24,
+       "gd": -1,
+       "gf": 21,
        "pts": 20
       },
       {
        "id": "3802",
        "n": "Wimbledon",
-       "p": 16,
+       "p": 17,
        "gd": -12,
-       "gf": 13,
-       "pts": 19
+       "gf": 14,
+       "pts": 20
       },
       {
        "id": "350",
        "n": "Wigan",
-       "p": 17,
+       "p": 18,
        "gd": -9,
-       "gf": 16,
-       "pts": 18
+       "gf": 17,
+       "pts": 19
       },
       {
        "id": "340",
        "n": "Notts County",
-       "p": 14,
+       "p": 15,
        "gd": -2,
-       "gf": 13,
-       "pts": 15
+       "gf": 14,
+       "pts": 16
       },
       {
        "id": "346",
        "n": "Blackpool",
-       "p": 16,
-       "gd": -6,
+       "p": 17,
+       "gd": -8,
        "gf": 19,
+       "pts": 14
+      },
+      {
+       "id": "3129",
+       "n": "Bromley",
+       "p": 17,
+       "gd": -22,
+       "gf": 17,
        "pts": 14
       },
       {
@@ -217,29 +225,21 @@
        "pts": 13
       },
       {
-       "id": "3129",
-       "n": "Bromley",
-       "p": 16,
-       "gd": -22,
-       "gf": 15,
-       "pts": 13
-      },
-      {
        "id": "397",
        "n": "Barnsley",
-       "p": 16,
+       "p": 17,
        "gd": -17,
-       "gf": 14,
-       "pts": 9
+       "gf": 16,
+       "pts": 10
       }
      ]
     }
    },
    "th": {
-    "tag": "European places",
+    "tag": "EFL League One",
     "headline": [
-     "8th v 10th",
-     "2 points apart"
+     "6th v 12th",
+     "4 points apart"
     ]
    }
   },
@@ -269,56 +269,56 @@
   },
   "6": {
    "league": "league1",
-   "event": "401880709",
-   "note": "Oxford United vs Sheffield Wednesday, 2026-12-01T19:45:00Z",
+   "event": "401880707",
+   "note": "Reading vs Doncaster Rovers, 2026-12-01T20:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Top spot",
-    "strap": "Oxford Utd go top with a win",
+    "tag": "Relegation fight",
+    "strap": "Doncaster can leave the bottom three with a win",
     "mod": {
      "type": "table",
      "title": "EFL League One · as it stands",
-     "h": "311",
-     "a": "399",
+     "h": "338",
+     "a": "279",
      "rows": [
       {
        "id": "400",
        "n": "Stockport",
-       "p": 17,
-       "gd": 16,
-       "gf": 33,
-       "pts": 32
+       "p": 18,
+       "gd": 18,
+       "gf": 35,
+       "pts": 35
       },
       {
        "id": "335",
        "n": "Huddersfield",
-       "p": 16,
-       "gd": 16,
-       "gf": 31,
-       "pts": 32
+       "p": 17,
+       "gd": 17,
+       "gf": 32,
+       "pts": 35
       },
       {
        "id": "311",
        "n": "Oxford Utd",
-       "p": 15,
-       "gd": 12,
-       "gf": 28,
-       "pts": 30
+       "p": 16,
+       "gd": 13,
+       "gf": 30,
+       "pts": 33
       },
       {
        "id": "301",
        "n": "Luton",
-       "p": 16,
-       "gd": 7,
-       "gf": 31,
-       "pts": 28
+       "p": 17,
+       "gd": 9,
+       "gf": 33,
+       "pts": 31
       },
       {
        "id": "399",
        "n": "Sheffield Wed",
-       "p": 17,
-       "gd": 9,
-       "gf": 28,
+       "p": 18,
+       "gd": 8,
+       "gf": 29,
        "pts": 27
       },
       {
@@ -330,10 +330,26 @@
        "pts": 27
       },
       {
+       "id": "351",
+       "n": "Cambridge",
+       "p": 17,
+       "gd": 1,
+       "gf": 26,
+       "pts": 27
+      },
+      {
+       "id": "309",
+       "n": "Leyton Orient",
+       "p": 16,
+       "gd": 10,
+       "gf": 27,
+       "pts": 26
+      },
+      {
        "id": "375",
        "n": "Leicester",
-       "p": 16,
-       "gd": 5,
+       "p": 17,
+       "gd": 2,
        "gf": 25,
        "pts": 26
       },
@@ -346,28 +362,12 @@
        "pts": 25
       },
       {
-       "id": "351",
-       "n": "Cambridge",
-       "p": 16,
-       "gd": -2,
-       "gf": 23,
-       "pts": 24
-      },
-      {
        "id": "307",
        "n": "Plymouth",
-       "p": 17,
+       "p": 18,
        "gd": -3,
-       "gf": 22,
-       "pts": 24
-      },
-      {
-       "id": "309",
-       "n": "Leyton Orient",
-       "p": 15,
-       "gd": 9,
-       "gf": 25,
-       "pts": 23
+       "gf": 24,
+       "pts": 25
       },
       {
        "id": "390",
@@ -380,65 +380,73 @@
       {
        "id": "285",
        "n": "Stevenage",
-       "p": 15,
-       "gd": 5,
+       "p": 16,
+       "gd": 4,
        "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "344",
+       "n": "Wycombe",
+       "p": 17,
+       "gd": -3,
+       "gf": 29,
+       "pts": 21
+      },
+      {
+       "id": "2567",
+       "n": "Burton Albion",
+       "p": 18,
+       "gd": -5,
+       "gf": 25,
        "pts": 21
       },
       {
        "id": "304",
        "n": "Mansfield",
-       "p": 15,
-       "gd": 1,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "344",
-       "n": "Wycombe",
        "p": 16,
-       "gd": -3,
-       "gf": 27,
-       "pts": 20
-      },
-      {
-       "id": "2567",
-       "n": "Burton Albion",
-       "p": 17,
-       "gd": -5,
-       "gf": 24,
+       "gd": -1,
+       "gf": 21,
        "pts": 20
       },
       {
        "id": "3802",
        "n": "Wimbledon",
-       "p": 16,
+       "p": 17,
        "gd": -12,
-       "gf": 13,
-       "pts": 19
+       "gf": 14,
+       "pts": 20
       },
       {
        "id": "350",
        "n": "Wigan",
-       "p": 17,
+       "p": 18,
        "gd": -9,
-       "gf": 16,
-       "pts": 18
+       "gf": 17,
+       "pts": 19
       },
       {
        "id": "340",
        "n": "Notts County",
-       "p": 14,
+       "p": 15,
        "gd": -2,
-       "gf": 13,
-       "pts": 15
+       "gf": 14,
+       "pts": 16
       },
       {
        "id": "346",
        "n": "Blackpool",
-       "p": 16,
-       "gd": -6,
+       "p": 17,
+       "gd": -8,
        "gf": 19,
+       "pts": 14
+      },
+      {
+       "id": "3129",
+       "n": "Bromley",
+       "p": 17,
+       "gd": -22,
+       "gf": 17,
        "pts": 14
       },
       {
@@ -452,475 +460,403 @@
       {
        "id": "342",
        "n": "Peterborough",
-       "p": 15,
-       "gd": -11,
-       "gf": 14,
-       "pts": 13
-      },
-      {
-       "id": "3129",
-       "n": "Bromley",
        "p": 16,
-       "gd": -22,
+       "gd": -12,
        "gf": 15,
        "pts": 13
       },
       {
        "id": "397",
        "n": "Barnsley",
-       "p": 16,
+       "p": 17,
        "gd": -17,
-       "gf": 14,
-       "pts": 9
+       "gf": 16,
+       "pts": 10
       }
      ]
     }
    },
    "th": {
-    "tag": "Top spot",
+    "tag": "Relegation fight",
     "headline": [
-     "Can Oxford Utd",
-     "go top?"
+     "Can Doncaster",
+     "climb out?"
     ]
    }
   },
   "7": {
-   "league": "league1",
-   "event": "401880711",
-   "note": "Mansfield Town vs Stockport County, 2026-12-01T19:45:00Z",
+   "league": "copadelrey",
+   "event": "401936399",
+   "note": "Numancia vs Athletic Club, 2026-12-01T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "8": {
+   "league": "bol",
+   "event": "401930034",
+   "note": "Real Tomayapo vs Guabirá, 2026-12-01T21:15:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "EFL League One",
-    "strap": "14th v 1st in the EFL League One",
+    "tag": "Bolivian División Profesional",
+    "strap": "15th v 8th in the Bolivian División Profesional",
     "mod": {
      "type": "table",
-     "title": "EFL League One · as it stands",
-     "h": "304",
-     "a": "400",
+     "title": "Bolivian División Profesional · as it stands",
+     "h": "20890",
+     "a": "9497",
      "rows": [
       {
-       "id": "400",
-       "n": "Stockport",
-       "p": 17,
+       "id": "2681",
+       "n": "Bolívar",
+       "p": 27,
+       "gd": 36,
+       "gf": 63,
+       "pts": 61
+      },
+      {
+       "id": "19425",
+       "n": "Always Ready",
+       "p": 27,
+       "gd": 45,
+       "gf": 66,
+       "pts": 61
+      },
+      {
+       "id": "2687",
+       "n": "Strongest",
+       "p": 27,
+       "gd": 20,
+       "gf": 51,
+       "pts": 51
+      },
+      {
+       "id": "6051",
+       "n": "Real Potosí",
+       "p": 27,
        "gd": 16,
-       "gf": 33,
-       "pts": 32
+       "gf": 36,
+       "pts": 46
       },
       {
-       "id": "335",
-       "n": "Huddersfield",
-       "p": 16,
-       "gd": 16,
-       "gf": 31,
-       "pts": 32
-      },
-      {
-       "id": "311",
-       "n": "Oxford Utd",
-       "p": 15,
-       "gd": 12,
-       "gf": 28,
-       "pts": 30
-      },
-      {
-       "id": "301",
-       "n": "Luton",
-       "p": 16,
+       "id": "2682",
+       "n": "Oriente",
+       "p": 27,
        "gd": 7,
-       "gf": 31,
+       "gf": 44,
+       "pts": 42
+      },
+      {
+       "id": "6046",
+       "n": "Aurora",
+       "p": 27,
+       "gd": 6,
+       "gf": 40,
+       "pts": 42
+      },
+      {
+       "id": "10311",
+       "n": "N Potosí",
+       "p": 27,
+       "gd": 13,
+       "gf": 47,
+       "pts": 39
+      },
+      {
+       "id": "9497",
+       "n": "Guabirá",
+       "p": 27,
+       "gd": -9,
+       "gf": 43,
+       "pts": 36
+      },
+      {
+       "id": "20889",
+       "n": "CI Petrolero",
+       "p": 27,
+       "gd": -7,
+       "gf": 38,
+       "pts": 34
+      },
+      {
+       "id": "6047",
+       "n": "Blooming",
+       "p": 27,
+       "gd": 4,
+       "gf": 35,
+       "pts": 34
+      },
+      {
+       "id": "22523",
+       "n": "Real Oruro",
+       "p": 28,
+       "gd": -27,
+       "gf": 43,
+       "pts": 31
+      },
+      {
+       "id": "21379",
+       "n": "Univ. de Vinto",
+       "p": 27,
+       "gd": -12,
+       "gf": 37,
        "pts": 28
       },
       {
-       "id": "399",
-       "n": "Sheffield Wed",
-       "p": 17,
-       "gd": 9,
+       "id": "22137",
+       "n": "Bulo Bulo",
+       "p": 27,
+       "gd": -27,
        "gf": 28,
        "pts": 27
       },
       {
-       "id": "387",
-       "n": "Bradford",
-       "p": 16,
-       "gd": 5,
-       "gf": 17,
-       "pts": 27
-      },
-      {
-       "id": "375",
-       "n": "Leicester",
-       "p": 16,
-       "gd": 5,
-       "gf": 25,
+       "id": "130875",
+       "n": "ABB",
+       "p": 28,
+       "gd": -16,
+       "gf": 44,
        "pts": 26
       },
       {
-       "id": "338",
-       "n": "Reading",
-       "p": 17,
-       "gd": 10,
-       "gf": 30,
-       "pts": 25
-      },
-      {
-       "id": "351",
-       "n": "Cambridge",
-       "p": 16,
-       "gd": -2,
-       "gf": 23,
-       "pts": 24
-      },
-      {
-       "id": "307",
-       "n": "Plymouth",
-       "p": 17,
-       "gd": -3,
-       "gf": 22,
-       "pts": 24
-      },
-      {
-       "id": "309",
-       "n": "Leyton Orient",
-       "p": 15,
-       "gd": 9,
-       "gf": 25,
+       "id": "20890",
+       "n": "Tomayapo",
+       "p": 27,
+       "gd": -28,
+       "gf": 20,
        "pts": 23
       },
       {
-       "id": "390",
-       "n": "MK Dons",
-       "p": 16,
-       "gd": 6,
-       "gf": 29,
-       "pts": 23
-      },
-      {
-       "id": "285",
-       "n": "Stevenage",
-       "p": 15,
-       "gd": 5,
-       "gf": 18,
-       "pts": 21
-      },
-      {
-       "id": "304",
-       "n": "Mansfield",
-       "p": 15,
-       "gd": 1,
-       "gf": 21,
+       "id": "22174",
+       "n": "GV San José",
+       "p": 27,
+       "gd": -21,
+       "gf": 32,
        "pts": 20
-      },
-      {
-       "id": "344",
-       "n": "Wycombe",
-       "p": 16,
-       "gd": -3,
-       "gf": 27,
-       "pts": 20
-      },
-      {
-       "id": "2567",
-       "n": "Burton Albion",
-       "p": 17,
-       "gd": -5,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "3802",
-       "n": "Wimbledon",
-       "p": 16,
-       "gd": -12,
-       "gf": 13,
-       "pts": 19
-      },
-      {
-       "id": "350",
-       "n": "Wigan",
-       "p": 17,
-       "gd": -9,
-       "gf": 16,
-       "pts": 18
-      },
-      {
-       "id": "340",
-       "n": "Notts County",
-       "p": 14,
-       "gd": -2,
-       "gf": 13,
-       "pts": 15
-      },
-      {
-       "id": "346",
-       "n": "Blackpool",
-       "p": 16,
-       "gd": -6,
-       "gf": 19,
-       "pts": 14
-      },
-      {
-       "id": "279",
-       "n": "Doncaster",
-       "p": 15,
-       "gd": -9,
-       "gf": 18,
-       "pts": 13
-      },
-      {
-       "id": "342",
-       "n": "Peterborough",
-       "p": 15,
-       "gd": -11,
-       "gf": 14,
-       "pts": 13
-      },
-      {
-       "id": "3129",
-       "n": "Bromley",
-       "p": 16,
-       "gd": -22,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "397",
-       "n": "Barnsley",
-       "p": 16,
-       "gd": -17,
-       "gf": 14,
-       "pts": 9
       }
      ]
     }
    },
    "th": {
-    "tag": "EFL League One",
+    "tag": "Bolivian División Profesional",
     "headline": [
-     "14th v 1st",
-     "12 points apart"
+     "15th v 8th",
+     "13 points apart"
     ]
    }
   },
-  "8": {
-   "league": "pokal",
-   "event": "401932935",
-   "note": "Bayern Munich vs Hertha Berlin, 2026-12-01T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "9": {
-   "league": "league1",
-   "event": "401880713",
-   "note": "Huddersfield Town vs Stevenage, 2026-12-01T19:45:00Z",
+   "league": "league2",
+   "event": "401881234",
+   "note": "Grimsby Town vs Colchester United, 2026-12-01T19:45:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Top spot",
-    "strap": "Huddersfield go top with a win",
+    "tag": "EFL League Two",
+    "strap": "5th v 21st in the EFL League Two",
     "mod": {
      "type": "table",
-     "title": "EFL League One · as it stands",
-     "h": "335",
-     "a": "285",
+     "title": "EFL League Two · as it stands",
+     "h": "386",
+     "a": "339",
      "rows": [
       {
-       "id": "400",
-       "n": "Stockport",
+       "id": "280",
+       "n": "Barnet",
        "p": 17,
-       "gd": 16,
-       "gf": 33,
-       "pts": 32
+       "gd": 13,
+       "gf": 34,
+       "pts": 33
       },
       {
-       "id": "335",
-       "n": "Huddersfield",
-       "p": 16,
-       "gd": 16,
-       "gf": 31,
-       "pts": 32
-      },
-      {
-       "id": "311",
-       "n": "Oxford Utd",
-       "p": 15,
-       "gd": 12,
-       "gf": 28,
-       "pts": 30
-      },
-      {
-       "id": "301",
-       "n": "Luton",
-       "p": 16,
-       "gd": 7,
-       "gf": 31,
-       "pts": 28
-      },
-      {
-       "id": "399",
-       "n": "Sheffield Wed",
+       "id": "4703",
+       "n": "Salford City",
        "p": 17,
        "gd": 9,
        "gf": 28,
+       "pts": 33
+      },
+      {
+       "id": "343",
+       "n": "Chesterfield",
+       "p": 18,
+       "gd": 11,
+       "gf": 33,
+       "pts": 31
+      },
+      {
+       "id": "401",
+       "n": "Walsall",
+       "p": 16,
+       "gd": 12,
+       "gf": 26,
        "pts": 27
       },
       {
-       "id": "387",
-       "n": "Bradford",
-       "p": 16,
-       "gd": 5,
-       "gf": 17,
-       "pts": 27
-      },
-      {
-       "id": "375",
-       "n": "Leicester",
-       "p": 16,
-       "gd": 5,
-       "gf": 25,
-       "pts": 26
-      },
-      {
-       "id": "338",
-       "n": "Reading",
+       "id": "386",
+       "n": "Grimsby",
        "p": 17,
        "gd": 10,
+       "gf": 31,
+       "pts": 27
+      },
+      {
+       "id": "315",
+       "n": "York City",
+       "p": 18,
+       "gd": 6,
        "gf": 30,
+       "pts": 27
+      },
+      {
+       "id": "389",
+       "n": "Gillingham",
+       "p": 18,
+       "gd": 1,
+       "gf": 26,
+       "pts": 27
+      },
+      {
+       "id": "396",
+       "n": "Crewe",
+       "p": 18,
+       "gd": 1,
+       "gf": 26,
+       "pts": 27
+      },
+      {
+       "id": "345",
+       "n": "Tranmere",
+       "p": 17,
+       "gd": 4,
+       "gf": 24,
        "pts": 25
       },
       {
-       "id": "351",
-       "n": "Cambridge",
-       "p": 16,
-       "gd": -2,
-       "gf": 23,
+       "id": "348",
+       "n": "Port Vale",
+       "p": 17,
+       "gd": 1,
+       "gf": 22,
+       "pts": 25
+      },
+      {
+       "id": "324",
+       "n": "Exeter",
+       "p": 18,
+       "gd": 2,
+       "gf": 13,
        "pts": 24
       },
       {
-       "id": "307",
-       "n": "Plymouth",
-       "p": 17,
-       "gd": -3,
+       "id": "3891",
+       "n": "Fleetwood Town",
+       "p": 18,
+       "gd": 1,
        "gf": 22,
        "pts": 24
       },
       {
-       "id": "309",
-       "n": "Leyton Orient",
-       "p": 15,
-       "gd": 9,
-       "gf": 25,
+       "id": "320",
+       "n": "Cheltenham",
+       "p": 18,
+       "gd": -5,
+       "gf": 27,
+       "pts": 24
+      },
+      {
+       "id": "635",
+       "n": "Newport",
+       "p": 18,
+       "gd": 4,
+       "gf": 28,
        "pts": 23
       },
       {
-       "id": "390",
-       "n": "MK Dons",
-       "p": 16,
-       "gd": 6,
-       "gf": 29,
-       "pts": 23
-      },
-      {
-       "id": "285",
-       "n": "Stevenage",
-       "p": 15,
-       "gd": 5,
-       "gf": 18,
+       "id": "2731",
+       "n": "Accrington",
+       "p": 18,
+       "gd": 2,
+       "gf": 27,
        "pts": 21
       },
       {
-       "id": "304",
-       "n": "Mansfield",
-       "p": 15,
-       "gd": 1,
+       "id": "303",
+       "n": "Rochdale",
+       "p": 18,
+       "gd": -9,
+       "gf": 23,
+       "pts": 21
+      },
+      {
+       "id": "302",
+       "n": "Shrewsbury",
+       "p": 18,
+       "gd": -12,
+       "gf": 22,
+       "pts": 21
+      },
+      {
+       "id": "308",
+       "n": "Bristol Rovers",
+       "p": 18,
+       "gd": -7,
        "gf": 21,
        "pts": 20
       },
       {
-       "id": "344",
-       "n": "Wycombe",
-       "p": 16,
-       "gd": -3,
-       "gf": 27,
-       "pts": 20
-      },
-      {
-       "id": "2567",
-       "n": "Burton Albion",
-       "p": 17,
-       "gd": -5,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "3802",
-       "n": "Wimbledon",
-       "p": 16,
-       "gd": -12,
-       "gf": 13,
+       "id": "353",
+       "n": "Northampton",
+       "p": 18,
+       "gd": -4,
+       "gf": 14,
        "pts": 19
       },
       {
-       "id": "350",
-       "n": "Wigan",
-       "p": 17,
-       "gd": -9,
+       "id": "341",
+       "n": "Swindon",
+       "p": 18,
+       "gd": -10,
        "gf": 16,
+       "pts": 19
+      },
+      {
+       "id": "339",
+       "n": "Colchester",
+       "p": 16,
+       "gd": -5,
+       "gf": 17,
        "pts": 18
       },
       {
-       "id": "340",
-       "n": "Notts County",
-       "p": 14,
-       "gd": -2,
-       "gf": 13,
-       "pts": 15
+       "id": "332",
+       "n": "Oldham",
+       "p": 18,
+       "gd": -10,
+       "gf": 17,
+       "pts": 17
       },
       {
-       "id": "346",
-       "n": "Blackpool",
+       "id": "402",
+       "n": "Rotherham",
+       "p": 17,
+       "gd": -5,
+       "gf": 23,
+       "pts": 16
+      },
+      {
+       "id": "2594",
+       "n": "Crawley",
        "p": 16,
-       "gd": -6,
-       "gf": 19,
-       "pts": 14
-      },
-      {
-       "id": "279",
-       "n": "Doncaster",
-       "p": 15,
-       "gd": -9,
-       "gf": 18,
-       "pts": 13
-      },
-      {
-       "id": "342",
-       "n": "Peterborough",
-       "p": 15,
-       "gd": -11,
-       "gf": 14,
-       "pts": 13
-      },
-      {
-       "id": "3129",
-       "n": "Bromley",
-       "p": 16,
-       "gd": -22,
+       "gd": -10,
        "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "397",
-       "n": "Barnsley",
-       "p": 16,
-       "gd": -17,
-       "gf": 14,
-       "pts": 9
+       "pts": 14
       }
      ]
     }
    },
    "th": {
-    "tag": "Top spot",
+    "tag": "EFL League Two",
     "headline": [
-     "Can Huddersfield",
-     "go top?"
+     "5th v 21st",
+     "9 points apart"
     ]
    }
   },
@@ -931,10 +867,10 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "11": {
-   "league": "pokal",
-   "event": "401932915",
-   "note": "Borussia Mönchengladbach vs SV Darmstadt 98, 2026-12-01T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "col",
+   "event": "401936053",
+   "note": "Atlético Bucaramanga vs Deportivo Cali, 2026-12-01T23:20:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
   "13": {
    "league": "epl",
