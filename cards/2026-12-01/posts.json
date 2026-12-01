@@ -1,0 +1,331 @@
+[
+ {
+  "id": "01-cagliari-milan",
+  "time": "2026-12-01T11:00:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "score",
+  "label": "SERIE A · MONDAY",
+  "home": "Cagliari",
+  "homeScore": 0,
+  "away": "AC Milan",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+  "venue": "Unipol Domus",
+  "headline": "Keeper's miscue hands Milan a fourth straight win",
+  "sub": "Rabiot 8' after a Caprile miscue. Milan are back up to 4th on 30 points.",
+  "caption": "🧤 Cagliari 0–1 AC Milan.\n\nElia Caprile tried to play out from the back, gave it straight to Adrien Rabiot and got lobbed in the 8th minute. That was the winner, Milan's fourth league win in a row.\n\nHow does a keeper recover from that? 👇\n\n#ACMilan #Rabiot #SerieA"
+ },
+ {
+  "id": "02-lecce-atalanta",
+  "time": "2026-12-01T11:50:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "score",
+  "label": "SERIE A · MONDAY",
+  "home": "Lecce",
+  "homeScore": 1,
+  "away": "Atalanta",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+  "venue": "Via Del Mare",
+  "headline": "Three goals in eight minutes, then nothing",
+  "sub": "Elmas 5', Krstovic 6', Berisha 8'. Nicola Zalewski set up both Atalanta goals.",
+  "caption": "⚡ Three goals in the first EIGHT minutes in Lecce.\n\nEljif Elmas and Nikola Krstovic scored a minute apart for Atalanta, Medon Berisha volleyed one back for Lecce… and that was it. Lecce 1–2 Atalanta.\n\nEver seen a faster start? 👇\n\n#Atalanta #Lecce #SerieA"
+ },
+ {
+  "id": "03-pl-wednesday",
+  "time": "2026-12-01T13:40:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · WEDNESDAY",
+  "headline": "Midweek matchweek: five games to watch",
+  "rows": [
+   [
+    "Brentford v Arsenal",
+    "20:15 GMT",
+    "3:15pm ET"
+   ],
+   [
+    "Newcastle v Man Utd",
+    "20:15 GMT",
+    "3:15pm ET"
+   ],
+   [
+    "Man City v Leeds",
+    "19:30 GMT",
+    "2:30pm ET"
+   ],
+   [
+    "Liverpool v Sunderland",
+    "19:30 GMT",
+    "2:30pm ET"
+   ],
+   [
+    "Chelsea v Crystal Palace",
+    "19:30 GMT",
+    "2:30pm ET"
+   ]
+  ],
+  "sub": "Leaders Arsenal (29 pts) go to 6th-placed Brentford, who have lost just twice.",
+  "caption": "📅 Premier League midweek is here.\n\nArsenal visit Brentford, Man United go to Newcastle and Man City host Leeds on Wednesday night. Coventry v Ipswich opens the round tonight.\n\nWhich game are you watching? 👇\n\n#PremierLeague #Arsenal #MUFC"
+ },
+ {
+  "id": "05-coventry-ipswich",
+  "time": "2026-12-01T16:25:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "headline",
+  "label": "PREMIER LEAGUE · TONIGHT",
+  "headline": "Coventry v Ipswich: 12 points each",
+  "venue": "Coventry Building Society Arena",
+  "sub": "Tonight, 20:00 GMT / 3pm ET. Ipswich are 15th, Coventry 16th.",
+  "caption": "⚽ Coventry v Ipswich opens the Premier League midweek round tonight.\n\nBoth sides have 12 points from 12 games. Kick-off is 8pm GMT / 3pm ET at the Coventry Building Society Arena.\n\nYour prediction? 👇\n\n#PUSB #ITFC #PremierLeague"
+ },
+ {
+  "id": "06-laliga-wednesday",
+  "time": "2026-12-01T17:20:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "list",
+  "label": "LALIGA · WEDNESDAY",
+  "headline": "The top three all play on Wednesday",
+  "rows": [
+   [
+    "1 Barcelona",
+    "14 played",
+    "39 pts"
+   ],
+   [
+    "2 Atlético Madrid",
+    "14 played",
+    "34 pts"
+   ],
+   [
+    "3 Real Madrid",
+    "14 played",
+    "33 pts"
+   ]
+  ],
+  "sub": "Real Sociedad v Real Madrid 18:00 GMT, then Barcelona v Atlético 20:30 GMT (3:30pm ET) at Spotify Camp Nou.",
+  "caption": "🔥 Barcelona v Atlético Madrid. First v second, Wednesday night.\n\nBarça have won 13 of 14 and lead by five points. Real Madrid, two points behind Atlético, play at Real Sociedad first.\n\nWho comes out on top? 👇\n\n#Barca #Atleti #LaLiga"
+ },
+ {
+  "id": "07-panthers-bucs",
+  "time": "2026-12-01T19:10:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL · MONDAY NIGHT FOOTBALL",
+  "home": "Buccaneers",
+  "homeScore": 20,
+  "away": "Panthers",
+  "awayScore": 38,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+  "venue": "Raymond James Stadium",
+  "headline": "Hubbard runs for 198 as Carolina take charge of the NFC South",
+  "sub": "Career-high 198 yards and 3 TDs. Panthers are 6-5, three games clear.",
+  "caption": "🏈 Panthers 38, Buccaneers 20.\n\nChuba Hubbard ran for a career-high 198 yards and three touchdowns against the NFL's No. 1 run defense. Carolina are 6-5 and three games clear in the NFC South.\n\nIs the division already over? 👇\n\n#KeepPounding #Panthers #MNF"
+ },
+ {
+  "id": "08-rockets-lakers",
+  "time": "2026-12-01T20:05:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · MONDAY",
+  "home": "Rockets",
+  "homeScore": 110,
+  "away": "Lakers",
+  "awayScore": 105,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+  "venue": "Toyota Center (Houston)",
+  "headline": "Sengun's 27 makes it four straight for Houston",
+  "sub": "Amen Thompson 22, Jabari Smith Jr. 18 & 11. Luka Doncic 26 for LA. Both teams are 16-5.",
+  "caption": "🚀 Rockets 110, Lakers 105.\n\nAlperen Sengun scored 27 and Amen Thompson added 22 for Houston's fourth win in a row. Luka Doncic had 26. Both teams are now 16-5, behind only the Spurs in the West.\n\nWho's better: Rockets or Lakers? 👇\n\n#Rockets #Lakers #NBA"
+ },
+ {
+  "id": "09-bucks-spurs",
+  "time": "2026-12-01T21:55:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · UPSET",
+  "home": "Bucks",
+  "homeScore": 132,
+  "away": "Spurs",
+  "awayScore": 125,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+  "venue": "Fiserv Forum",
+  "headline": "4-18 Bucks beat the West-leading Spurs",
+  "sub": "Ryan Rollins 21, Kel'el Ware 20. San Antonio were without Victor Wembanyama and Dylan Harper.",
+  "caption": "😮 The 4-18 Bucks beat the 17-5 Spurs, 132–125.\n\nRyan Rollins scored 21 and Kel'el Ware 20. San Antonio rested Victor Wembanyama (back) and Dylan Harper (hip) on the second night of a back-to-back.\n\nUpset of the season so far? 👇\n\n#Bucks #Spurs #NBA"
+ },
+ {
+  "id": "10-hurricanes-rangers",
+  "time": "2026-12-01T22:50:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · MONDAY",
+  "home": "Rangers",
+  "homeScore": 0,
+  "away": "Hurricanes",
+  "awayScore": 5,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
+  "venue": "Madison Square Garden",
+  "headline": "Bussi blanks New York as Carolina go to 21-3-3",
+  "sub": "Brandon Bussi: 29 saves. Mark Jankowski: goal and assist. Taylor Hall: 3 assists.",
+  "caption": "🏒 Hurricanes 5, Rangers 0 at Madison Square Garden.\n\nLong Island native Brandon Bussi made 29 saves for the shutout. The defending champions are 21-3-3 and top of the NHL with 45 points.\n\nCan anyone stop Carolina? 👇\n\n#CanesHockey #NYR #NHL"
+ },
+ {
+  "id": "11-thunder-nets",
+  "time": "2026-12-02T00:40:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · MONDAY",
+  "home": "Nets",
+  "homeScore": 101,
+  "away": "Thunder",
+  "awayScore": 109,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+  "venue": "Barclays Center",
+  "headline": "SGA's 15-point third quarter ends the Thunder's skid",
+  "sub": "Shai Gilgeous-Alexander 31, Jared McCain 20. OKC came back from 20 down and won the third 37-18.",
+  "caption": "⚡ Thunder 109, Nets 101.\n\nOKC were 20 points down in the first half. Shai Gilgeous-Alexander scored 15 of his 31 in the third quarter and the Thunder snapped a four-game losing streak.\n\nAre the 11-10 Thunder back? 👇\n\n#ThunderUp #SGA #NBA"
+ },
+ {
+  "id": "12-nba-tonight",
+  "time": "2026-12-02T02:30:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "list",
+  "label": "NBA · TONIGHT",
+  "headline": "East leaders v Grizzlies headlines tonight",
+  "rows": [
+   [
+    "76ers v Grizzlies",
+    "16-5 v 15-6",
+    "7:00pm ET"
+   ],
+   [
+    "Bulls v Knicks",
+    "7-12 v 12-8",
+    "8:00pm ET"
+   ],
+   [
+    "Rockets v Raptors",
+    "16-5 v 8-11",
+    "8:30pm ET"
+   ],
+   [
+    "Blazers v Timberwolves",
+    "14-6 v 15-6",
+    "11:00pm ET"
+   ]
+  ],
+  "sub": "Eight games tonight. The 76ers have the best record in the East.",
+  "caption": "🏀 Eight NBA games tonight.\n\nThe East-leading 76ers (16-5) host the 15-6 Grizzlies at 7pm ET, the Knicks visit Chicago and the Rockets go for five straight against Toronto.\n\nWho wins 76ers v Grizzlies? 👇\n\n#Sixers #Grizzlies #NBA"
+ },
+ {
+  "id": "13-nhl-tonight",
+  "time": "2026-12-02T04:15:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "list",
+  "label": "NHL · TONIGHT",
+  "headline": "Nine games on a busy Tuesday",
+  "rows": [
+   [
+    "Bruins v Avalanche",
+    "7:00pm ET",
+    " "
+   ],
+   [
+    "Oilers v Sabres",
+    "8:00pm ET",
+    " "
+   ],
+   [
+    "Ducks v Wild",
+    "10:00pm ET",
+    " "
+   ],
+   [
+    "Kings v Golden Knights",
+    "10:00pm ET",
+    " "
+   ]
+  ],
+  "sub": "West leaders Minnesota (18-5-6) are in Anaheim. Edmonton (18-7-4) host Buffalo.",
+  "caption": "🏒 Nine NHL games tonight.\n\nColorado visit Boston, the Oilers host Buffalo and the West-leading Wild are in Anaheim.\n\nWhich game are you watching? 👇\n\n#NHL #GoAvsGo #LetsGoOilers"
+ },
+ {
+  "id": "14-blackhawks-six",
+  "time": "2026-12-02T06:05:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · SIX IN A ROW",
+  "home": "Jets",
+  "homeScore": 2,
+  "away": "Blackhawks",
+  "awayScore": 3,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
+  "venue": "Canada Life Centre",
+  "headline": "Chicago's win streak hits six",
+  "sub": "Anton Frondell: goal and assist. Drew Commesso: 24 saves. Kaiser and Mangiapane also scored.",
+  "caption": "🔥 The Blackhawks have won SIX in a row.\n\nAnton Frondell scored and set one up in a 3–2 win in Winnipeg, and Drew Commesso made 24 saves. Chicago are 12-14-2.\n\nCan the young Hawks make a playoff push? 👇\n\n#Blackhawks #Frondell #NHL"
+ },
+ {
+  "id": "15-ufc-riyadh",
+  "time": "2026-12-02T07:00:00",
+  "sport": "mma",
+  "league": "ufc",
+  "kind": "list",
+  "label": "UFC FIGHT NIGHT · SATURDAY",
+  "headline": "Adesanya v Magomedov in Riyadh",
+  "rows": [
+   [
+    "Israel Adesanya",
+    "24-6",
+    "Middleweight"
+   ],
+   [
+    "Shara Magomedov",
+    "17-1",
+    "Middleweight"
+   ],
+   [
+    "Yaroslav Amosov",
+    "30-1",
+    "Welterweight"
+   ],
+   [
+    "Ian Machado Garry",
+    "17-2",
+    "Welterweight"
+   ]
+  ],
+  "sub": "Saturday 5 December at ANB Arena, Riyadh.",
+  "caption": "🥊 Israel Adesanya v Shara Magomedov headlines UFC Fight Night in Riyadh on Saturday.\n\nThe former middleweight champion (24-6) faces the 17-1 Magomedov. Yaroslav Amosov (30-1) v Ian Machado Garry is also on the card.\n\nWho wins? 👇\n\n#UFC #Adesanya #UFCRiyadh"
+ }
+]
