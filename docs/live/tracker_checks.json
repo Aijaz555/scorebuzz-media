@@ -1,14 +1,4 @@
 {
- "401909953": {
-  "slot": "2",
-  "league": "nba",
-  "game": "Hornets v Cavaliers",
-  "url": "https://scorebuzz.net/basketball/nba/hornets-vs-cavaliers-401909953/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 71)",
-  "at": "2026-11-10T02:08:05+00:00"
- },
  "401909954": {
   "slot": "3",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-12-01T03:43:42+00:00"
+ },
+ "401879221": {
+  "slot": "13",
+  "league": "epl",
+  "game": "Coventry v Ipswich",
+  "url": "https://scorebuzz.net/football/english-premier-league/coventry-vs-ipswich-401879221/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-01T20:27:29+00:00"
  }
 }
