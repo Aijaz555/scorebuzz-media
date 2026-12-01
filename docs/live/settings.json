@@ -75,50 +75,43 @@
    }
   },
   "2": {
-   "league": "nhl",
-   "event": "401892827",
-   "note": "Pittsburgh Penguins vs Columbus Blue Jackets, 2026-12-01T00:00:00Z",
+   "league": "nba",
+   "event": "401910066",
+   "note": "Milwaukee Bucks vs San Antonio Spurs, 2026-12-01T01:00:00Z",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: CBJ lead series 1-0",
+    "tag": "NBA",
+    "strap": "Bucks 3-18, Spurs 17-4",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "9-15-2",
-       "a": "9-14-1"
+       "h": "3-18",
+       "a": "17-4"
       },
       {
-       "k": "East seed",
+       "k": "Conf. seed",
        "h": "15th",
-       "a": "16th"
+       "a": "1st"
       },
       {
        "k": "Streak",
-       "h": "W2",
-       "a": "L3"
+       "h": "W1",
+       "a": "W2"
       },
       {
        "k": "Last 10",
-       "h": "4-6-0",
-       "a": "2-7-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWW",
-       "a": "WWLLL"
+       "h": "2-8",
+       "a": "8-2"
       }
-     ],
-     "note": "Season series: CBJ lead series 1-0"
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "NBA",
     "headline": [
-     "Meeting two",
-     "CBJ lead series 1-0"
+     "3-18 v 17-4"
     ]
    }
   },
