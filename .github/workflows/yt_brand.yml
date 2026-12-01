@@ -1,5 +1,5 @@
 name: YouTube channel branding
-# Rebrands the football channel from docs/brand/football.json (needs secret YT_REFRESH_TOKEN_FOOTBALL).
+# Rebrands the football channel from docs/brand/football.json (needs secrets YT_CLIENT_SECRET_FOOTBALL + YT_REFRESH_TOKEN_FOOTBALL; client 780245122170-… in project scorebuzz-513318).
 on:
   workflow_dispatch:
     inputs:
@@ -17,6 +17,6 @@ jobs:
           node-version: 20
       - run: node tools/live/yt_brand.js docs/brand/football.json ${{ inputs.apply && '--apply' || '' }}
         env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CLIENT_ID: 780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET_FOOTBALL }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_FOOTBALL }}
