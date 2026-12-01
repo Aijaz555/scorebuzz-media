@@ -178,318 +178,100 @@
     ]
    }
   },
-  "5": {
+  "7": {
    "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Tuesday, December 1",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "6": {
-   "league": "bol",
-   "event": "401930044",
-   "note": "Real Potosí vs Universitario de Vinto, 2026-12-01T23:30:00Z",
+   "event": "401892835",
+   "note": "Boston Bruins vs Colorado Avalanche, 2026-12-02T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Bolivian División Profesional",
-    "strap": "4th v 12th in the Bolivian División Profesional",
+    "tag": "Winning run",
+    "strap": "Avalanche have won four in a row",
     "mod": {
-     "type": "table",
-     "title": "Bolivian División Profesional · as it stands",
-     "h": "6051",
-     "a": "21379",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "2681",
-       "n": "Bolívar",
-       "p": 27,
-       "gd": 36,
-       "gf": 63,
-       "pts": 61
+       "k": "Record",
+       "h": "16-9-1",
+       "a": "16-7-3"
       },
       {
-       "id": "19425",
-       "n": "Always Ready",
-       "p": 27,
-       "gd": 45,
-       "gf": 66,
-       "pts": 61
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "4th"
       },
       {
-       "id": "2687",
-       "n": "Strongest",
-       "p": 27,
-       "gd": 20,
-       "gf": 51,
-       "pts": 51
+       "k": "Streak",
+       "h": "W1",
+       "a": "W4"
       },
       {
-       "id": "6051",
-       "n": "Real Potosí",
-       "p": 27,
-       "gd": 16,
-       "gf": 36,
-       "pts": 46
+       "k": "Last 10",
+       "h": "5-5-0",
+       "a": "7-1-2"
       },
       {
-       "id": "2682",
-       "n": "Oriente",
-       "p": 27,
-       "gd": 7,
-       "gf": 44,
-       "pts": 42
-      },
-      {
-       "id": "6046",
-       "n": "Aurora",
-       "p": 27,
-       "gd": 6,
-       "gf": 40,
-       "pts": 42
-      },
-      {
-       "id": "10311",
-       "n": "N Potosí",
-       "p": 27,
-       "gd": 13,
-       "gf": 47,
-       "pts": 39
-      },
-      {
-       "id": "9497",
-       "n": "Guabirá",
-       "p": 27,
-       "gd": -9,
-       "gf": 43,
-       "pts": 36
-      },
-      {
-       "id": "20889",
-       "n": "CI Petrolero",
-       "p": 27,
-       "gd": -7,
-       "gf": 38,
-       "pts": 34
-      },
-      {
-       "id": "6047",
-       "n": "Blooming",
-       "p": 27,
-       "gd": 4,
-       "gf": 35,
-       "pts": 34
-      },
-      {
-       "id": "22523",
-       "n": "Real Oruro",
-       "p": 28,
-       "gd": -27,
-       "gf": 43,
-       "pts": 31
-      },
-      {
-       "id": "21379",
-       "n": "Univ. de Vinto",
-       "p": 27,
-       "gd": -12,
-       "gf": 37,
-       "pts": 28
-      },
-      {
-       "id": "22137",
-       "n": "Bulo Bulo",
-       "p": 27,
-       "gd": -27,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "130875",
-       "n": "ABB",
-       "p": 28,
-       "gd": -16,
-       "gf": 44,
-       "pts": 26
-      },
-      {
-       "id": "20890",
-       "n": "Tomayapo",
-       "p": 27,
-       "gd": -28,
-       "gf": 20,
-       "pts": 23
-      },
-      {
-       "id": "22174",
-       "n": "GV San José",
-       "p": 27,
-       "gd": -21,
-       "gf": 32,
-       "pts": 20
+       "k": "Last 5",
+       "h": "WWLLW",
+       "a": "LWWWW"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "Bolivian División Profesional",
+    "tag": "Winning run",
     "headline": [
-     "4th v 12th",
-     "18 points apart"
+     "Four wins in a row",
+     "can the Bruins stop it?"
     ]
    }
   },
   "8": {
-   "league": "bol",
-   "event": "401930034",
-   "note": "Real Tomayapo vs Guabirá, 2026-12-01T21:15:00Z",
+   "league": "nhl",
+   "event": "401892836",
+   "note": "Edmonton Oilers vs Buffalo Sabres, 2026-12-02T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Bolivian División Profesional",
-    "strap": "15th v 8th in the Bolivian División Profesional",
+    "tag": "NHL",
+    "strap": "Oilers 18-7-4, Sabres 11-11-4",
     "mod": {
-     "type": "table",
-     "title": "Bolivian División Profesional · as it stands",
-     "h": "20890",
-     "a": "9497",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "2681",
-       "n": "Bolívar",
-       "p": 27,
-       "gd": 36,
-       "gf": 63,
-       "pts": 61
+       "k": "Record",
+       "h": "18-7-4",
+       "a": "11-11-4"
       },
       {
-       "id": "19425",
-       "n": "Always Ready",
-       "p": 27,
-       "gd": 45,
-       "gf": 66,
-       "pts": 61
+       "k": "Conf. seed",
+       "h": "2nd",
+       "a": "10th"
       },
       {
-       "id": "2687",
-       "n": "Strongest",
-       "p": 27,
-       "gd": 20,
-       "gf": 51,
-       "pts": 51
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
       },
       {
-       "id": "6051",
-       "n": "Real Potosí",
-       "p": 27,
-       "gd": 16,
-       "gf": 36,
-       "pts": 46
+       "k": "Last 10",
+       "h": "5-4-1",
+       "a": "3-6-1"
       },
       {
-       "id": "2682",
-       "n": "Oriente",
-       "p": 27,
-       "gd": 7,
-       "gf": 44,
-       "pts": 42
-      },
-      {
-       "id": "6046",
-       "n": "Aurora",
-       "p": 27,
-       "gd": 6,
-       "gf": 40,
-       "pts": 42
-      },
-      {
-       "id": "10311",
-       "n": "N Potosí",
-       "p": 27,
-       "gd": 13,
-       "gf": 47,
-       "pts": 39
-      },
-      {
-       "id": "9497",
-       "n": "Guabirá",
-       "p": 27,
-       "gd": -9,
-       "gf": 43,
-       "pts": 36
-      },
-      {
-       "id": "20889",
-       "n": "CI Petrolero",
-       "p": 27,
-       "gd": -7,
-       "gf": 38,
-       "pts": 34
-      },
-      {
-       "id": "6047",
-       "n": "Blooming",
-       "p": 27,
-       "gd": 4,
-       "gf": 35,
-       "pts": 34
-      },
-      {
-       "id": "22523",
-       "n": "Real Oruro",
-       "p": 28,
-       "gd": -27,
-       "gf": 43,
-       "pts": 31
-      },
-      {
-       "id": "21379",
-       "n": "Univ. de Vinto",
-       "p": 27,
-       "gd": -12,
-       "gf": 37,
-       "pts": 28
-      },
-      {
-       "id": "22137",
-       "n": "Bulo Bulo",
-       "p": 27,
-       "gd": -27,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "130875",
-       "n": "ABB",
-       "p": 28,
-       "gd": -16,
-       "gf": 44,
-       "pts": 26
-      },
-      {
-       "id": "20890",
-       "n": "Tomayapo",
-       "p": 27,
-       "gd": -28,
-       "gf": 20,
-       "pts": 23
-      },
-      {
-       "id": "22174",
-       "n": "GV San José",
-       "p": 27,
-       "gd": -21,
-       "gf": 32,
-       "pts": 20
+       "k": "Last 5",
+       "h": "LLLLW",
+       "a": "WLWWL"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "Bolivian División Profesional",
+    "tag": "NHL",
     "headline": [
-     "15th v 8th",
-     "13 points apart"
+     "18-7-4 v 11-11-4"
     ]
    }
   },
@@ -588,6 +370,55 @@
     "headline": [
      "Six wins in a row",
      "can the Heat stop it?"
+    ]
+   }
+  },
+  "11": {
+   "league": "nba",
+   "event": "401910071",
+   "note": "Chicago Bulls vs New York Knicks, 2026-12-02T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: NY leads series 2-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-12",
+       "a": "12-8"
+      },
+      {
+       "k": "East seed",
+       "h": "10th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWW",
+       "a": "WWWLL"
+      }
+     ],
+     "note": "Season series: NY leads series 2-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "NY leads series 2-0"
     ]
    }
   },
