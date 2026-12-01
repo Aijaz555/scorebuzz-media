@@ -1,0 +1,1011 @@
+[
+ {
+  "id": "s01-ev-laliga-champions",
+  "sport": "football",
+  "league": "laliga",
+  "bed": "anthem",
+  "evergreen": true,
+  "yt": "2026-12-01T13:00:00",
+  "fb": "2026-12-01T15:30:00",
+  "title": "Every LaLiga Champion Since 2005: Only 3 Clubs 🏆 #LaLiga #shorts",
+  "description": "Every LaLiga champion since 2004–05: in 22 seasons only three clubs have won the Spanish title. Barcelona have 13 of them, Real Madrid 7 and Atlético Madrid 2 (2013–14 and 2020–21). All-time, Real Madrid lead with 36 titles, Barcelona have 29 (including 2025–26) and Atlético 11. Barcelona host Atlético Madrid, first v second, on Wednesday 2 December.\n\nLaLiga table and live scores: https://scorebuzz.net\n\n#LaLiga #Barcelona #RealMadrid #Atleti",
+  "tags": [
+   "laliga champions",
+   "every laliga winner",
+   "laliga winners list",
+   "barcelona laliga titles",
+   "real madrid laliga titles",
+   "atletico madrid laliga",
+   "barcelona vs atletico madrid",
+   "laliga history",
+   "spanish league champions",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "LaLiga since 2005",
+   "big": "3",
+   "hook": "clubs. *22* seasons",
+   "sticker": "HISTORY",
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "LaLiga since 2004-05",
+    "title": "22 seasons. Only 3 champions.",
+    "sub": "Can you name them?"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Barcelona",
+    "value": 13,
+    "unit": "titles",
+    "text": "Most recent: 2024-25 and 2025-26"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Real Madrid",
+    "value": 7,
+    "unit": "titles",
+    "text": "Most recent: 2023-24"
+   },
+   {
+    "type": "list",
+    "dur": 3.6,
+    "label": "The only other winner",
+    "title": "Atlético Madrid",
+    "rows": [
+     [
+      "2013-14",
+      "Atlético",
+      "Champions"
+     ],
+     [
+      "2020-21",
+      "Atlético",
+      "Champions"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 4.2,
+    "label": "All-time LaLiga titles",
+    "title": "The big three",
+    "rows": [
+     [
+      "1",
+      "Real Madrid",
+      "36"
+     ],
+     [
+      "2",
+      "Barcelona",
+      "29"
+     ],
+     [
+      "3",
+      "Atlético Madrid",
+      "11"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Wednesday",
+    "title": "Barça (39 pts) v Atlético (34 pts)",
+    "sub": "First v second at Spotify Camp Nou"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Can Atlético win a third?",
+    "sub": "Follow ScoreBuzz for football history"
+   }
+  ],
+  "fbtext": "🏆 22 LaLiga seasons since 2005. Only THREE different champions.\n\nBarcelona 13, Real Madrid 7, Atlético Madrid 2. And Barça v Atlético is first v second on Wednesday.\n\nWill anyone else ever win it? 👇\n\n#LaLiga #Barca #Reels"
+ },
+ {
+  "id": "s02-pl-midweek-predict",
+  "sport": "football",
+  "league": "epl",
+  "bed": "hype",
+  "yt": "2026-12-01T17:30:00",
+  "fb": "2026-12-01T18:15:00",
+  "title": "Premier League Predictions Matchweek 13: Brentford vs Arsenal ⚽ #shorts",
+  "description": "Premier League predictions for midweek Matchweek 13: Coventry City vs Ipswich Town (Tuesday 20:00 GMT), Manchester City vs Leeds United, Liverpool vs Sunderland, Chelsea vs Crystal Palace, Hull City vs Nottingham Forest (Wednesday 19:30 GMT / 2:30pm ET), Brentford vs Arsenal, Newcastle United vs Manchester United, Bournemouth vs Brighton, Aston Villa vs Everton (20:15 GMT / 3:15pm ET) and Tottenham vs Fulham (Thursday 20:00 GMT). These are predictions, not results: drop your scores in the comments.\n\nPremier League live scores and table: https://scorebuzz.net\n\n#PremierLeague #Arsenal #ManUtd",
+  "tags": [
+   "premier league predictions",
+   "brentford vs arsenal",
+   "arsenal vs brentford",
+   "newcastle vs man utd",
+   "man city vs leeds",
+   "liverpool vs sunderland",
+   "chelsea vs crystal palace",
+   "premier league matchweek 13",
+   "premier league midweek",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Premier League · Matchweek 13",
+   "big": "10",
+   "hook": "games to *predict*",
+   "sticker": "MIDWEEK",
+   "emoji": "🔮"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 21.5,
+    "kicker": "Premier League · Matchweek 13 · Tue-Thu",
+    "title": "Predict the scores",
+    "badge": "Score prediction",
+    "first": 1.0,
+    "step": 1.9,
+    "rows": [
+     {
+      "home": "Coventry",
+      "homeAbbr": "COV",
+      "hs": "?",
+      "away": "Ipswich",
+      "awayAbbr": "IPS",
+      "as": "?",
+      "note": "Tue 20:00",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+     },
+     {
+      "home": "Man City",
+      "homeAbbr": "MCI",
+      "hs": "?",
+      "away": "Leeds",
+      "awayAbbr": "LEE",
+      "as": "?",
+      "note": "Wed 19:30",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
+     },
+     {
+      "home": "Liverpool",
+      "homeAbbr": "LIV",
+      "hs": "?",
+      "away": "Sunderland",
+      "awayAbbr": "SUN",
+      "as": "?",
+      "note": "Wed 19:30",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+     },
+     {
+      "home": "Chelsea",
+      "homeAbbr": "CHE",
+      "hs": "?",
+      "away": "C Palace",
+      "awayAbbr": "CRY",
+      "as": "?",
+      "note": "Wed 19:30",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+     },
+     {
+      "home": "Hull",
+      "homeAbbr": "HUL",
+      "hs": "?",
+      "away": "Nottm Forest",
+      "awayAbbr": "NFO",
+      "as": "?",
+      "note": "Wed 19:30",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+     },
+     {
+      "home": "Brentford",
+      "homeAbbr": "BRE",
+      "hs": "?",
+      "away": "Arsenal",
+      "awayAbbr": "ARS",
+      "as": "?",
+      "note": "Wed 20:15",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+     },
+     {
+      "home": "Newcastle",
+      "homeAbbr": "NEW",
+      "hs": "?",
+      "away": "Man Utd",
+      "awayAbbr": "MUN",
+      "as": "?",
+      "note": "Wed 20:15",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+     },
+     {
+      "home": "Bournemouth",
+      "homeAbbr": "BOU",
+      "hs": "?",
+      "away": "Brighton",
+      "awayAbbr": "BHA",
+      "as": "?",
+      "note": "Wed 20:15",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+     },
+     {
+      "home": "Aston Villa",
+      "homeAbbr": "AVL",
+      "hs": "?",
+      "away": "Everton",
+      "awayAbbr": "EVE",
+      "as": "?",
+      "note": "Wed 20:15",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+     },
+     {
+      "home": "Spurs",
+      "homeAbbr": "TOT",
+      "hs": "?",
+      "away": "Fulham",
+      "awayAbbr": "FUL",
+      "as": "?",
+      "note": "Thu 20:00",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Drop your scores 👇",
+    "sub": "Follow ScoreBuzz for Premier League predictions"
+   }
+  ],
+  "fbtext": "🔮 Predict the Premier League midweek round.\n\nBrentford v Arsenal, Newcastle v Man United, Man City v Leeds and seven more from Tuesday to Thursday.\n\nDrop your scores below 👇\n\n#PremierLeague #Arsenal #Reels"
+ },
+ {
+  "id": "s03-ev-rushing-record",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "drama",
+  "evergreen": true,
+  "yt": "2026-12-02T04:30:00",
+  "fb": "2026-12-02T01:35:00",
+  "title": "Most Rushing Yards in an NFL Game: Adrian Peterson's 296 🏈 #NFL #shorts",
+  "description": "The NFL record for rushing yards in a single game is 296, set by Adrian Peterson for the Minnesota Vikings against the San Diego Chargers on 4 November 2007. Jamal Lewis ran for 295 for the Baltimore Ravens against the Cleveland Browns in 2003, Jerome Harrison 286 for the Browns against the Chiefs in 2009, Corey Dillon 278 for the Bengals in 2000 and Walter Payton 275 for the Bears in 1977. On Monday Night Football, Chuba Hubbard ran for a career-high 198 yards for the Carolina Panthers.\n\nNFL scores and stats: https://scorebuzz.net\n\n#NFL #AdrianPeterson #Vikings",
+  "tags": [
+   "most rushing yards in a game",
+   "nfl rushing record",
+   "adrian peterson 296",
+   "adrian peterson record",
+   "jamal lewis 295",
+   "walter payton 275",
+   "nfl records",
+   "chuba hubbard",
+   "nfl shorts",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NFL single-game record",
+   "big": "296",
+   "hook": "rushing yards in *one* game",
+   "sticker": "RECORD",
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL record",
+    "title": "296 yards. One game.",
+    "sub": "The most rushing yards in NFL history"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Adrian Peterson · Vikings",
+    "value": 296,
+    "unit": "rushing yards",
+    "text": "v San Diego Chargers · 4 November 2007"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Missed it by ONE",
+    "title": "Jamal Lewis: 295",
+    "sub": "Ravens v Browns · 14 September 2003"
+   },
+   {
+    "type": "list",
+    "dur": 4.8,
+    "label": "Most rushing yards in a game",
+    "title": "NFL top five",
+    "rows": [
+     [
+      "1",
+      "Adrian Peterson",
+      "296"
+     ],
+     [
+      "2",
+      "Jamal Lewis",
+      "295"
+     ],
+     [
+      "3",
+      "Jerome Harrison",
+      "286"
+     ],
+     [
+      "4",
+      "Corey Dillon",
+      "278"
+     ],
+     [
+      "5",
+      "Walter Payton",
+      "275"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Monday night",
+    "title": "Chuba Hubbard: 198",
+    "sub": "A career high v Tampa Bay, still 98 short"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Will anyone ever reach 300?",
+    "sub": "Follow ScoreBuzz for NFL records"
+   }
+  ],
+  "fbtext": "🤯 296 rushing yards in ONE game.\n\nAdrian Peterson's 2007 record still stands. Jamal Lewis missed it by a single yard in 2003. Chuba Hubbard's 198 on Monday night was a career high.\n\nWill anyone ever reach 300? 👇\n\n#NFL #AdrianPeterson #Reels"
+ },
+ {
+  "id": "s04-nba-monday-board",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2026-12-02T03:25:00",
+  "title": "NBA Scores Last Night: Bucks Stun Spurs, Rockets Beat Lakers 🏀 #shorts",
+  "description": "NBA scores from Monday 30 November: the Milwaukee Bucks beat the San Antonio Spurs 132–125, the Houston Rockets beat the Los Angeles Lakers 110–105, the Boston Celtics won 125–101 in Dallas, the Oklahoma City Thunder beat the Brooklyn Nets 109–101, the Detroit Pistons beat the Denver Nuggets 112–99 and the Charlotte Hornets beat the Washington Wizards 115–103.\n\nNBA scores and standings: https://scorebuzz.net\n\n#NBA #Bucks #Rockets",
+  "tags": [
+   "nba scores today",
+   "nba scores last night",
+   "bucks vs spurs",
+   "rockets vs lakers",
+   "celtics vs mavericks",
+   "thunder vs nets",
+   "pistons vs nuggets",
+   "nba results",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NBA · Monday",
+   "big": "4-18",
+   "hook": "Bucks beat the *Spurs*",
+   "sticker": "UPSET",
+   "emoji": "😮"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 13.6,
+    "kicker": "NBA · Monday 30 November",
+    "title": "Last night's scores",
+    "badge": "FINAL",
+    "first": 1.0,
+    "step": 1.9,
+    "rows": [
+     {
+      "home": "Hornets",
+      "homeAbbr": "CHA",
+      "hs": 115,
+      "away": "Wizards",
+      "awayAbbr": "WSH",
+      "as": 103,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+     },
+     {
+      "home": "Pistons",
+      "homeAbbr": "DET",
+      "hs": 112,
+      "away": "Nuggets",
+      "awayAbbr": "DEN",
+      "as": 99,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+     },
+     {
+      "home": "Nets",
+      "homeAbbr": "BKN",
+      "hs": 101,
+      "away": "Thunder",
+      "awayAbbr": "OKC",
+      "as": 109,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+     },
+     {
+      "home": "Rockets",
+      "homeAbbr": "HOU",
+      "hs": 110,
+      "away": "Lakers",
+      "awayAbbr": "LAL",
+      "as": 105,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+     },
+     {
+      "home": "Mavericks",
+      "homeAbbr": "DAL",
+      "hs": 101,
+      "away": "Celtics",
+      "awayAbbr": "BOS",
+      "as": 125,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+     },
+     {
+      "home": "Bucks",
+      "homeAbbr": "MIL",
+      "hs": 132,
+      "away": "Spurs",
+      "awayAbbr": "SA",
+      "as": 125,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Biggest result of the night?",
+    "sub": "Follow ScoreBuzz for NBA scores"
+   }
+  ],
+  "fbtext": "🏀 Monday's NBA scores in 15 seconds.\n\nThe 4-18 Bucks beat the Spurs, the Rockets beat the Lakers and SGA's Thunder came back from 20 down in Brooklyn.\n\nBiggest result of the night? 👇\n\n#NBA #Bucks #Reels"
+ },
+ {
+  "id": "s05-hubbard-198",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "venue": "Raymond James Stadium",
+  "fb": "2026-12-01T23:45:00",
+  "title": "Chuba Hubbard 198 Yards: Panthers vs Buccaneers 38-20 🏈 #NFL #shorts",
+  "description": "Chuba Hubbard ran for a career-high 198 yards and three touchdowns as the Carolina Panthers beat the Tampa Bay Buccaneers 38–20 on Monday Night Football. Bryce Young threw for 304 yards and two touchdowns and Jalen Coker had 162 receiving yards. Tampa Bay came in with the NFL's No. 1 run defense. The Panthers are 6-5, three games clear in the NFC South; the Buccaneers are 3-8.\n\nPanthers vs Buccaneers final score and NFL standings: https://scorebuzz.net\n\n#Panthers #Buccaneers #MNF",
+  "tags": [
+   "panthers vs buccaneers",
+   "buccaneers vs panthers",
+   "chuba hubbard",
+   "bryce young",
+   "jalen coker",
+   "monday night football",
+   "nfl week 12",
+   "nfc south",
+   "nfl shorts",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Monday Night Football",
+   "big": "198",
+   "hook": "yards for *Hubbard*",
+   "sticker": "CAREER HIGH",
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Monday Night Football",
+    "title": "198 rushing yards",
+    "sub": "against the NFL's best run defense"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "Raymond James Stadium · Monday",
+    "home": "Buccaneers",
+    "homeAbbr": "TB",
+    "homeScore": 20,
+    "away": "Panthers",
+    "awayAbbr": "CAR",
+    "awayScore": 38,
+    "status": "FINAL",
+    "note": "Carolina avenge a 43-13 home loss",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Chuba Hubbard",
+    "value": 198,
+    "unit": "rushing yards",
+    "text": "Career high · 3 touchdowns, his first 3-TD game"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "The No. 1 run defense",
+    "title": "Tampa Bay allowed 82.1 a game",
+    "sub": "Hubbard had 97 by half-time"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Through the air",
+    "title": "Bryce Young: 304 yards, 2 TDs",
+    "sub": "Jalen Coker: 162 receiving yards"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Panthers 6-5, three games clear. Division over?",
+    "sub": "Follow ScoreBuzz for NFL scores"
+   }
+  ],
+  "fbtext": "🔥 198 rushing yards against the NFL's No. 1 run defense.\n\nChuba Hubbard's career night led the Panthers to a 38–20 win in Tampa. Carolina are three games clear in the NFC South.\n\nIs the division already won? 👇\n\n#Panthers #MNF #Reels"
+ },
+ {
+  "id": "s06-hurricanes-21-3-3",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "anthem",
+  "venue": "Madison Square Garden",
+  "fb": "2026-12-02T05:10:00",
+  "title": "Hurricanes 21-3-3: Carolina Shut Out the Rangers 5-0 🏒 #NHL #shorts",
+  "description": "The Carolina Hurricanes beat the New York Rangers 5–0 at Madison Square Garden to move to 21-3-3, the best record in the NHL with 45 points. Brandon Bussi made 29 saves for the shutout, Mark Jankowski had a goal and an assist and Taylor Hall had three assists. The defending Stanley Cup champions lead the Minnesota Wild (42) and Edmonton Oilers (40) at the top of the league.\n\nHurricanes vs Rangers final score and NHL standings: https://scorebuzz.net\n\n#CanesHockey #NHL #NYR",
+  "tags": [
+   "hurricanes vs rangers",
+   "rangers vs hurricanes",
+   "carolina hurricanes",
+   "brandon bussi",
+   "taylor hall",
+   "nhl standings",
+   "nhl scores today",
+   "stanley cup champions",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NHL · Carolina",
+   "big": "21-3-3",
+   "hook": "the champs *roll* on",
+   "sticker": "SHUTOUT",
+   "emoji": "🏒"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NHL",
+    "title": "Three regulation losses all season",
+    "sub": "The defending champions are flying"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "Madison Square Garden · Monday",
+    "home": "Rangers",
+    "homeAbbr": "NYR",
+    "homeScore": 0,
+    "away": "Hurricanes",
+    "awayAbbr": "CAR",
+    "awayScore": 5,
+    "status": "FINAL",
+    "note": "Brandon Bussi: 29 saves, shutout",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Carolina Hurricanes",
+    "value": 45,
+    "unit": "points",
+    "text": "21-3-3 in 27 games"
+   },
+   {
+    "type": "table",
+    "dur": 4.8,
+    "label": "NHL · most points",
+    "cols": [
+     "GP",
+     "PTS"
+    ],
+    "rows": [
+     [
+      "1",
+      "Hurricanes",
+      27,
+      45
+     ],
+     [
+      "2",
+      "Wild",
+      29,
+      42
+     ],
+     [
+      "3",
+      "Oilers",
+      29,
+      40
+     ],
+     [
+      "4",
+      "Senators",
+      29,
+      39
+     ],
+     [
+      "5",
+      "Devils",
+      27,
+      38
+     ]
+    ],
+    "highlight": [
+     "1"
+    ]
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Can anyone stop Carolina?",
+    "sub": "Follow ScoreBuzz for NHL scores"
+   }
+  ],
+  "fbtext": "🏒 21-3-3. The Hurricanes have lost just three games in regulation all season.\n\nBrandon Bussi's 29-save shutout at MSG put Carolina three points clear at the top of the NHL.\n\nCan anyone stop them? 👇\n\n#CanesHockey #NHL #Reels"
+ },
+ {
+  "id": "s07-seriea-title-race",
+  "sport": "football",
+  "league": "seriea",
+  "bed": "drama",
+  "fb": "2026-12-01T12:45:00",
+  "title": "Serie A Table: 5 Teams Within 6 Points ⚽ #SerieA #shorts",
+  "description": "The Serie A title race after 13 games: Lazio lead on 35 points and are unbeaten, AS Roma (33, also unbeaten) are second, Inter third on 32, AC Milan fourth on 30 after Adrien Rabiot's goal won 1–0 at Cagliari, and Como fifth on 29. Five teams are separated by six points.\n\nSerie A table and live scores: https://scorebuzz.net\n\n#SerieA #Lazio #ACMilan",
+  "tags": [
+   "serie a table",
+   "serie a standings",
+   "serie a title race",
+   "lazio",
+   "as roma",
+   "inter",
+   "ac milan",
+   "como",
+   "cagliari vs ac milan",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Serie A title race",
+   "big": "6",
+   "hook": "points cover the *top five*",
+   "sticker": "TABLE",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Serie A",
+    "title": "5 teams. 6 points.",
+    "sub": "The tightest title race in Europe?"
+   },
+   {
+    "type": "table",
+    "dur": 5.4,
+    "label": "Serie A · after 13 games",
+    "cols": [
+     "W",
+     "D",
+     "L",
+     "PTS"
+    ],
+    "rows": [
+     [
+      "1",
+      "Lazio",
+      11,
+      2,
+      0,
+      35
+     ],
+     [
+      "2",
+      "Roma",
+      10,
+      3,
+      0,
+      33
+     ],
+     [
+      "3",
+      "Inter",
+      10,
+      2,
+      1,
+      32
+     ],
+     [
+      "4",
+      "AC Milan",
+      9,
+      3,
+      1,
+      30
+     ],
+     [
+      "5",
+      "Como",
+      9,
+      2,
+      2,
+      29
+     ]
+    ],
+    "highlight": [
+     "1"
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Still unbeaten",
+    "title": "Lazio and Roma",
+    "sub": "Zero league defeats between them"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Monday",
+    "title": "Cagliari 0-1 AC Milan",
+    "sub": "Rabiot's 8th-minute lob · four league wins in a row"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Who wins the Scudetto?",
+    "sub": "Follow ScoreBuzz for Serie A"
+   }
+  ],
+  "fbtext": "🔥 Five teams, six points. The Serie A title race is wide open.\n\nLazio and Roma are still unbeaten, Inter are a point behind Roma, and Milan have won four in a row.\n\nWho wins the Scudetto? 👇\n\n#SerieA #Lazio #Reels"
+ },
+ {
+  "id": "s08-barca-atleti-preview",
+  "sport": "football",
+  "league": "laliga",
+  "bed": "drama",
+  "fb": "2026-12-01T21:00:00",
+  "title": "Barcelona vs Atlético Madrid: First v Second in LaLiga ⚽ #shorts",
+  "description": "Barcelona vs Atlético Madrid is first against second in LaLiga on Wednesday 2 December at Spotify Camp Nou (20:30 GMT / 3:30pm ET). Barcelona have won 13 of their 14 games and lead on 39 points; Atlético Madrid have 34 and Real Madrid, who visit Real Sociedad at 18:00 GMT, have 33.\n\nBarcelona vs Atlético live score and LaLiga table: https://scorebuzz.net\n\n#Barca #Atleti #LaLiga",
+  "tags": [
+   "barcelona vs atletico madrid",
+   "atletico madrid vs barcelona",
+   "barcelona",
+   "atletico madrid",
+   "laliga table",
+   "laliga title race",
+   "real sociedad vs real madrid",
+   "laliga predictions",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "LaLiga · Wednesday",
+   "big": "1v2",
+   "hook": "Barça v *Atlético*",
+   "sticker": "BIG GAME",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "LaLiga · Wednesday",
+    "title": "First v second",
+    "sub": "Barcelona v Atlético Madrid"
+   },
+   {
+    "type": "table",
+    "dur": 4.8,
+    "label": "LaLiga · top three",
+    "cols": [
+     "W",
+     "D",
+     "L",
+     "PTS"
+    ],
+    "rows": [
+     [
+      "1",
+      "Barcelona",
+      13,
+      0,
+      1,
+      39
+     ],
+     [
+      "2",
+      "Atlético",
+      11,
+      1,
+      2,
+      34
+     ],
+     [
+      "3",
+      "Real Madrid",
+      11,
+      0,
+      3,
+      33
+     ]
+    ],
+    "highlight": [
+     "1"
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Barcelona",
+    "value": 13,
+    "unit": "wins in 14",
+    "text": "Goal difference +40"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Kick-off",
+    "title": "20:30 GMT · 3:30pm ET",
+    "sub": "Spotify Camp Nou"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "Earlier",
+    "title": "Real Sociedad v Real Madrid",
+    "sub": "18:00 GMT · Madrid can go second"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Who wins it?",
+    "sub": "Follow ScoreBuzz for LaLiga"
+   }
+  ],
+  "fbtext": "🔥 First v second in LaLiga on Wednesday.\n\nBarcelona (39 pts, 13 wins from 14) host Atlético Madrid (34). A win puts Barça eight clear of Atleti.\n\nYour prediction? 👇\n\n#Barca #Atleti #Reels"
+ },
+ {
+  "id": "s09-man-utd-relegation",
+  "sport": "football",
+  "league": "epl",
+  "bed": "drama",
+  "fb": "2026-12-01T14:35:00",
+  "title": "Man United in the Premier League Relegation Zone 😳 #MUFC #shorts",
+  "description": "Manchester United are 19th in the Premier League after 12 games, with one win, five draws and six defeats for 8 points. Only Crystal Palace (7) are below them; Sunderland (9) are 18th and Fulham (11) 17th. United play Newcastle United away on Wednesday at 20:15 GMT.\n\nPremier League table and live scores: https://scorebuzz.net\n\n#MUFC #ManUtd #PremierLeague",
+  "tags": [
+   "man utd",
+   "manchester united",
+   "premier league table",
+   "premier league relegation",
+   "newcastle vs man utd",
+   "man utd vs newcastle",
+   "relegation zone",
+   "premier league standings",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Premier League table",
+   "big": "19th",
+   "hook": "Man United in *trouble*",
+   "sticker": "DROP ZONE",
+   "emoji": "😳"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Premier League",
+    "title": "Man United are 19th",
+    "sub": "12 games in"
+   },
+   {
+    "type": "table",
+    "dur": 5.0,
+    "label": "Premier League · bottom five",
+    "cols": [
+     "W",
+     "D",
+     "L",
+     "PTS"
+    ],
+    "rows": [
+     [
+      "16",
+      "Coventry",
+      4,
+      0,
+      8,
+      12
+     ],
+     [
+      "17",
+      "Fulham",
+      2,
+      5,
+      5,
+      11
+     ],
+     [
+      "18",
+      "Sunderland",
+      2,
+      3,
+      7,
+      9
+     ],
+     [
+      "19",
+      "Man United",
+      1,
+      5,
+      6,
+      8
+     ],
+     [
+      "20",
+      "C Palace",
+      2,
+      1,
+      9,
+      7
+     ]
+    ],
+    "danger": [
+     "18",
+     "19",
+     "20"
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Man United",
+    "value": 1,
+    "unit": "win in 12",
+    "text": "Five draws, six defeats"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Next",
+    "title": "Newcastle v Man United",
+    "sub": "Wednesday · 20:15 GMT / 3:15pm ET"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Can United stay up?",
+    "sub": "Follow ScoreBuzz for the Premier League"
+   }
+  ],
+  "fbtext": "😳 Manchester United are in the Premier League relegation zone.\n\nOne win in 12 games, 8 points, 19th. Next: Newcastle away on Wednesday.\n\nCan United get out of trouble? 👇\n\n#MUFC #ManUtd #Reels"
+ }
+]
