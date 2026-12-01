@@ -446,7 +446,13 @@
    "ned2",
    "jpn",
    "ecu",
-   "per"
+   "per",
+   "facup",
+   "eflcup",
+   "copadelrey",
+   "coppa",
+   "pokal",
+   "cafcl"
   ],
   "endGraceMinutes": 3,
   "endGraceUnseenMinutes": 2,
@@ -462,10 +468,11 @@
   ],
   "channels": [
    {
-    "name": "ScoreBuzz Football",
+    "name": "ScoreBuzz (main, monetized)",
     "id": "UC1sD0qi1KiGkClI11V7yKig",
-    "sport": "soccer",
-    "slots": [
+    "role": "main",
+    "max": 10,
+    "legacySlots": [
      "1",
      "2",
      "3",
@@ -477,13 +484,23 @@
      "9",
      "10"
     ],
-    "max": 10
+    "usRamp": [
+     [
+      "2026-12-04T00:00:00Z",
+      3
+     ],
+     [
+      "2026-12-07T00:00:00Z",
+      6
+     ]
+    ]
    },
    {
-    "name": "ScoreBuzz (US sports)",
+    "name": "ScoreBuzz Extra",
     "id": "UCEqYnHP5uOa11Zspr7TNmOA",
-    "sport": "other",
-    "slots": [
+    "role": "overflow",
+    "max": 10,
+    "legacySlots": [
      "11",
      "12",
      "13",
@@ -495,11 +512,15 @@
      "19",
      "20",
      "main"
-    ],
-    "max": 10
+    ]
    }
   ],
   "fillTop": [
+   "eflcup",
+   "pokal",
+   "coppa",
+   "copadelrey",
+   "facup",
    "uecl",
    "champ",
    "bra",

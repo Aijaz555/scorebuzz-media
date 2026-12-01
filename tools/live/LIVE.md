@@ -913,3 +913,13 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   every translation says scoreboard / no match footage.
 - tools/live/yt_unlist.js + "Unlist finished live streams" Action (every 4 h, both channels): finished live-stream replays become
   unlisted 24 h after they end, at most 15 per channel per run (newest first). Uploads (recaps, league videos, Shorts) are never touched.
+
+## One main channel + ScoreBuzz Extra (owner, 1 Dec 2026, evening)
+- The monetized channel (UC1sD0qi1KiGkClI11V7yKig, Metricool 8486098) is renamed **ScoreBuzz** and carries every sport; the old
+  ScoreBuzz channel (UCEqYnHP5uOa11Zspr7TNmOA, Metricool 7677948) is renamed **ScoreBuzz Extra** and takes the games that don't fit.
+- `streams.channels`: role "main" first for main-league games, role "overflow" first for secondary (fill) games, each max 10.
+  Any slot can stream to either channel; the planner picks the channel per game and stores it in `settings.slots[N].ch`
+  (older assignments fall back to `legacySlots`). Every assign carries `destinationIds`.
+- `usRamp` on the main channel: at most 3 US-sport streams there until 4 Dec, 6 until 7 Dec, then no limit (bring US sports onto
+  the monetized channel gradually). Skips read `channels full` or `cap 15`.
+- Bumps (YouTube "too many live or scheduled broadcasts"): only drop a stream on the SAME channel (`settings.slots[N].ch`).
