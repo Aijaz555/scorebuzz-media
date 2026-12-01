@@ -878,3 +878,4 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
   board gets a place until the early games end (the re-plan after the end watch then starts it).
 - multi.html now does `league=nba`: quarters, each team's top scorer from ESPN's scoreboard leaders, tip-off times, no flash on
   every basket. Checked on 29 Nov's 10 finals.
+- 1 Dec 2026 03:42 UTC run: no planner actions; streamcheck Slots 1, 3, 4, 6, 11 correct (NHL/NBA boards live frames, Slot 6 Kings-Pelicans live court, 3 and 11 custom thumbnails, matchups right); thumbnail queued for Slot 6; end watch stopped Slot 11 Buccaneers-Panthers 04:20 (~3 min after FT); re-plan had nothing to start; nothing skipped.

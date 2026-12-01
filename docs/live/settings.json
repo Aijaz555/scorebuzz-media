@@ -139,49 +139,6 @@
     ]
    },
    "sbtrk": 0
-  },
-  "11": {
-   "league": "nfl",
-   "event": "401873094",
-   "note": "Tampa Bay Buccaneers vs Carolina Panthers, 2026-12-01T01:15:00Z",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Buccaneers 3-7, Panthers 5-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "3-7",
-       "a": "5-5"
-      },
-      {
-       "k": "National Football seed",
-       "h": "13th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLL",
-       "a": "LLLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "3-7 v 5-5",
-     "13th v 4th in the National Football"
-    ]
-   },
-   "sbtrk": 0
   }
  },
  "fit": {
