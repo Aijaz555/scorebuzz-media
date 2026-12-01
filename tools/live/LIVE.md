@@ -927,3 +927,4 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
 
 - 1 Dec 2026, 20:00 PKT: LiveReacting raised the plan to **12 streams at once (4K)**. `maxLive` 12: up to 10 on the main channel and 2 on ScoreBuzz Extra.
 - 1 Dec 2026, 21:00 PKT (owner): no US-sport ramp; every game (NHL/NBA/NFL included) goes to the main channel first, ScoreBuzz Extra only when the main channel's 10 are full.
+- 1 Dec 2026 16:42 UTC run: assigned and scheduled Slots 3-5 on ScoreBuzz (main) (Copa del Rey: Antequera-Levante, Reus-Racing 17:30; Huesca-Girona 18:00); streamcheck Slots 1-2 correct (DFB-Pokal pre-match, line-ups and form guide showing); thumbnails queued for Slots 1-2; end watch idle (no games in play); nothing skipped.
