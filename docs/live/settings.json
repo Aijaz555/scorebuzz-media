@@ -27,10 +27,149 @@
  "pin": null,
  "slots": {
   "1": {
-   "league": "coppa",
-   "event": "401912495",
-   "note": "Como vs Cremonese, 2026-12-02T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "mls",
+   "event": "401933719",
+   "note": "New England Revolution vs Philadelphia Union, 2026-12-03T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "MLS",
+    "strap": "3rd v 6th in the MLS",
+    "mod": {
+     "type": "table",
+     "title": "MLS · as it stands",
+     "h": "189",
+     "a": "10739",
+     "rows": [
+      {
+       "id": "18986",
+       "n": "Nashville",
+       "p": 34,
+       "gd": 46,
+       "gf": 71,
+       "pts": 77
+      },
+      {
+       "id": "20232",
+       "n": "Miami",
+       "p": 34,
+       "gd": 21,
+       "gf": 80,
+       "pts": 60
+      },
+      {
+       "id": "189",
+       "n": "New England",
+       "p": 34,
+       "gd": 8,
+       "gf": 55,
+       "pts": 58
+      },
+      {
+       "id": "182",
+       "n": "Chicago",
+       "p": 34,
+       "gd": 10,
+       "gf": 64,
+       "pts": 55
+      },
+      {
+       "id": "21300",
+       "n": "Charlotte",
+       "p": 34,
+       "gd": 15,
+       "gf": 66,
+       "pts": 54
+      },
+      {
+       "id": "10739",
+       "n": "Philadelphia",
+       "p": 34,
+       "gd": 14,
+       "gf": 66,
+       "pts": 50
+      },
+      {
+       "id": "183",
+       "n": "Columbus",
+       "p": 34,
+       "gd": 7,
+       "gf": 59,
+       "pts": 47
+      },
+      {
+       "id": "12011",
+       "n": "Orlando",
+       "p": 34,
+       "gd": -15,
+       "gf": 63,
+       "pts": 46
+      },
+      {
+       "id": "18267",
+       "n": "Cincinnati",
+       "p": 34,
+       "gd": -8,
+       "gf": 67,
+       "pts": 46
+      },
+      {
+       "id": "190",
+       "n": "Red Bull NY",
+       "p": 34,
+       "gd": -14,
+       "gf": 48,
+       "pts": 42
+      },
+      {
+       "id": "17606",
+       "n": "NYCFC",
+       "p": 34,
+       "gd": 4,
+       "gf": 49,
+       "pts": 42
+      },
+      {
+       "id": "7318",
+       "n": "Toronto",
+       "p": 34,
+       "gd": -15,
+       "gf": 52,
+       "pts": 39
+      },
+      {
+       "id": "18418",
+       "n": "Atlanta",
+       "p": 34,
+       "gd": -17,
+       "gf": 43,
+       "pts": 33
+      },
+      {
+       "id": "193",
+       "n": "D.C. United",
+       "p": 34,
+       "gd": -22,
+       "gf": 39,
+       "pts": 33
+      },
+      {
+       "id": "9720",
+       "n": "CF Montréal",
+       "p": 34,
+       "gd": -32,
+       "gf": 37,
+       "pts": 26
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "MLS",
+    "headline": [
+     "3rd v 6th",
+     "8 points apart"
+    ]
+   }
   },
   "2": {
    "league": "copadelrey",
@@ -39,21 +178,18 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "3": {
-   "league": "copadelrey",
-   "event": "401936398",
-   "note": "Sestao vs Villarreal, 2026-12-02T20:00:00Z",
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Wednesday, December 2",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "4": {
    "league": "copadelrey",
    "event": "401936416",
    "note": "Arosa vs Celta Vigo, 2026-12-02T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "5": {
-   "league": "col",
-   "event": "401936043",
-   "note": "Once Caldas vs Independiente Medellín, 2026-12-02T23:20:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "6": {
@@ -177,156 +313,99 @@
     ]
    }
   },
-  "7": {
-   "league": "bol",
-   "event": "401930032",
-   "note": "The Strongest vs Nacional Potosí, 2026-12-02T22:30:00Z",
+  "8": {
+   "league": "nba",
+   "event": "401910077",
+   "note": "Philadelphia 76ers vs Denver Nuggets, 2026-12-03T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Bolivian División Profesional",
-    "strap": "3rd v 7th in the Bolivian División Profesional",
+    "tag": "NBA",
+    "strap": "76ers 17-5, Nuggets 11-8",
     "mod": {
-     "type": "table",
-     "title": "Bolivian División Profesional · as it stands",
-     "h": "2687",
-     "a": "10311",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "19425",
-       "n": "Always Ready",
-       "p": 28,
-       "gd": 51,
-       "gf": 72,
-       "pts": 64
+       "k": "Record",
+       "h": "17-5",
+       "a": "11-8"
       },
       {
-       "id": "2681",
-       "n": "Bolívar",
-       "p": 27,
-       "gd": 36,
-       "gf": 63,
-       "pts": 61
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "8th"
       },
       {
-       "id": "2687",
-       "n": "Strongest",
-       "p": 27,
-       "gd": 20,
-       "gf": 51,
-       "pts": 51
+       "k": "Streak",
+       "h": "W1",
+       "a": "L2"
       },
       {
-       "id": "6051",
-       "n": "Real Potosí",
-       "p": 28,
-       "gd": 15,
-       "gf": 36,
-       "pts": 46
+       "k": "Last 10",
+       "h": "8-2",
+       "a": "6-4"
       },
       {
-       "id": "2682",
-       "n": "Oriente",
-       "p": 27,
-       "gd": 7,
-       "gf": 44,
-       "pts": 42
-      },
-      {
-       "id": "6046",
-       "n": "Aurora",
-       "p": 27,
-       "gd": 6,
-       "gf": 40,
-       "pts": 42
-      },
-      {
-       "id": "10311",
-       "n": "N Potosí",
-       "p": 27,
-       "gd": 13,
-       "gf": 47,
-       "pts": 39
-      },
-      {
-       "id": "9497",
-       "n": "Guabirá",
-       "p": 28,
-       "gd": -9,
-       "gf": 43,
-       "pts": 37
-      },
-      {
-       "id": "20889",
-       "n": "CI Petrolero",
-       "p": 27,
-       "gd": -7,
-       "gf": 38,
-       "pts": 34
-      },
-      {
-       "id": "6047",
-       "n": "Blooming",
-       "p": 28,
-       "gd": -2,
-       "gf": 35,
-       "pts": 34
-      },
-      {
-       "id": "21379",
-       "n": "Univ. de Vinto",
-       "p": 28,
-       "gd": -11,
-       "gf": 38,
-       "pts": 31
-      },
-      {
-       "id": "22523",
-       "n": "Real Oruro",
-       "p": 28,
-       "gd": -27,
-       "gf": 43,
-       "pts": 31
-      },
-      {
-       "id": "22137",
-       "n": "Bulo Bulo",
-       "p": 27,
-       "gd": -27,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "130875",
-       "n": "ABB",
-       "p": 28,
-       "gd": -16,
-       "gf": 44,
-       "pts": 26
-      },
-      {
-       "id": "20890",
-       "n": "Tomayapo",
-       "p": 28,
-       "gd": -28,
-       "gf": 20,
-       "pts": 24
-      },
-      {
-       "id": "22174",
-       "n": "GV San José",
-       "p": 27,
-       "gd": -21,
-       "gf": 32,
-       "pts": 20
+       "k": "Last 5",
+       "h": "LWWLW",
+       "a": "WLWLL"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "Bolivian División Profesional",
+    "tag": "NBA",
     "headline": [
-     "3rd v 7th",
-     "12 points apart"
+     "17-5 v 11-8"
+    ]
+   }
+  },
+  "9": {
+   "league": "nba",
+   "event": "401910076",
+   "note": "Detroit Pistons vs Memphis Grizzlies, 2026-12-03T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Pistons 13-7, Grizzlies 15-7",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-7",
+       "a": "15-7"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLW",
+       "a": "WWWLL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "13-7 v 15-7"
     ]
    }
   },
