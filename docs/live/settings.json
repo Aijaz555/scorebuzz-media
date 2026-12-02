@@ -220,6 +220,103 @@
     ]
    }
   },
+  "5": {
+   "league": "nhl",
+   "event": "401892838",
+   "note": "Anaheim Ducks vs Minnesota Wild, 2026-12-02T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Ducks 12-15-1, Wild 18-5-6",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-15-1",
+       "a": "18-5-6"
+      },
+      {
+       "k": "West seed",
+       "h": "13th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-8-0",
+       "a": "6-2-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLL",
+       "a": "LWLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "12-15-1 v 18-5-6",
+     "13th v 1st in the West"
+    ]
+   }
+  },
+  "6": {
+   "league": "nhl",
+   "event": "401892839",
+   "note": "Los Angeles Kings vs Vegas Golden Knights, 2026-12-02T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: VGK leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-12-2",
+       "a": "16-7-5"
+      },
+      {
+       "k": "West seed",
+       "h": "15th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5-0",
+       "a": "5-2-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWW",
+       "a": "LWWLW"
+      }
+     ],
+     "note": "Season series: VGK leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "VGK leads series 1-0"
+    ]
+   }
+  },
   "7": {
    "league": "nhl",
    "event": "401892835",
@@ -415,55 +512,6 @@
     ]
    }
   },
-  "11": {
-   "league": "nba",
-   "event": "401910071",
-   "note": "Chicago Bulls vs New York Knicks, 2026-12-02T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: NY leads series 2-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-12",
-       "a": "12-8"
-      },
-      {
-       "k": "East seed",
-       "h": "10th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWW",
-       "a": "WWWLL"
-      }
-     ],
-     "note": "Season series: NY leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "NY leads series 2-0"
-    ]
-   }
-  },
   "12": {
    "league": "nba",
    "event": null,
@@ -518,55 +566,6 @@
     "tag": "NBA",
     "headline": [
      "16-5 v 15-6"
-    ]
-   }
-  },
-  "14": {
-   "league": "nba",
-   "event": "401910068",
-   "note": "Cleveland Cavaliers vs Indiana Pacers, 2026-12-02T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: CLE leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-11",
-       "a": "6-14"
-      },
-      {
-       "k": "East seed",
-       "h": "8th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "3-7"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LLWLL"
-      }
-     ],
-     "note": "Season series: CLE leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "CLE leads series 1-0"
     ]
    }
   }
