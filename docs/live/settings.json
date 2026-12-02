@@ -26,55 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "6": {
-   "league": "nhl",
-   "event": "401892839",
-   "note": "Los Angeles Kings vs Vegas Golden Knights, 2026-12-02T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: VGK leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-12-2",
-       "a": "16-7-5"
-      },
-      {
-       "k": "West seed",
-       "h": "15th",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5-0",
-       "a": "5-2-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "LWWLW"
-      }
-     ],
-     "note": "Season series: VGK leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "VGK leads series 1-0"
-    ]
-   }
-  },
   "9": {
    "league": "nba",
    "event": "401910074",
