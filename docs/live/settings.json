@@ -27,50 +27,46 @@
  "pin": null,
  "slots": {
   "1": {
-   "league": "nhl",
-   "event": "401892833",
-   "note": "New York Islanders vs Florida Panthers, 2026-12-02T00:00:00Z",
+   "league": "nba",
+   "event": "401910071",
+   "note": "Chicago Bulls vs New York Knicks, 2026-12-02T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "NHL",
-    "strap": "Islanders 13-8-5, Panthers 15-9-3",
+    "tag": "Season series",
+    "strap": "Season series: NY leads series 2-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "13-8-5",
-       "a": "15-9-3"
+       "h": "7-12",
+       "a": "12-8"
       },
       {
        "k": "East seed",
-       "h": "8th",
+       "h": "10th",
        "a": "6th"
       },
       {
        "k": "Streak",
-       "h": "W1",
-       "a": "L1"
+       "h": "W3",
+       "a": "L2"
       },
       {
        "k": "Last 10",
-       "h": "6-2-2",
-       "a": "6-3-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLW",
-       "a": "LWWWL"
+       "h": "6-4",
+       "a": "6-4"
       }
-     ]
+     ],
+     "note": "Season series: NY leads series 2-0"
     }
    },
    "th": {
-    "tag": "NHL",
+    "tag": "Season series",
     "headline": [
-     "13-8-5 v 15-9-3",
-     "8th v 6th in the East"
+     "Meeting three",
+     "NY leads series 2-0"
     ]
    }
   },
@@ -123,100 +119,94 @@
    }
   },
   "3": {
-   "league": "nhl",
-   "event": "401892831",
-   "note": "Detroit Red Wings vs Calgary Flames, 2026-12-02T00:00:00Z",
+   "league": "nba",
+   "event": "401910073",
+   "note": "Phoenix Suns vs LA Clippers, 2026-12-02T02:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: CGY leads series 1-0",
+    "tag": "Losing run",
+    "strap": "Clippers have lost seven in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "10-13-3",
-       "a": "11-15-2"
+       "h": "9-10",
+       "a": "4-15"
       },
       {
-       "k": "Conf. seed",
-       "h": "14th",
-       "a": "14th"
+       "k": "West seed",
+       "h": "11th",
+       "a": "13th"
       },
       {
        "k": "Streak",
-       "h": "L1",
-       "a": "L2"
+       "h": "L3",
+       "a": "L7"
       },
       {
        "k": "Last 10",
-       "h": "3-7-0",
-       "a": "3-6-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWL",
-       "a": "LLWLL"
+       "h": "6-4",
+       "a": "2-8"
       }
      ],
-     "note": "Season series: CGY leads series 1-0"
+     "note": "Season series: PHX leads series 1-0"
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "Losing run",
     "headline": [
-     "Meeting two",
-     "CGY leads series 1-0"
+     "Seven defeats in a row",
+     "can the Clippers end it?"
     ]
    }
   },
   "4": {
-   "league": "nhl",
-   "event": "401892834",
-   "note": "Washington Capitals vs Vancouver Canucks, 2026-12-02T00:00:00Z",
+   "league": "nba",
+   "event": "401910075",
+   "note": "Golden State Warriors vs Utah Jazz, 2026-12-02T03:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Canucks have lost four in a row",
+    "tag": "NBA",
+    "strap": "Warriors 11-9, Jazz 4-17",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "12-12-0",
-       "a": "6-21-2"
+       "h": "11-9",
+       "a": "4-17"
       },
       {
-       "k": "Conf. seed",
-       "h": "13th",
-       "a": "16th"
+       "k": "West seed",
+       "h": "9th",
+       "a": "14th"
       },
       {
        "k": "Streak",
        "h": "W1",
-       "a": "L4"
+       "a": "W1"
       },
       {
        "k": "Last 10",
-       "h": "4-6-0",
-       "a": "3-6-1"
+       "h": "4-6",
+       "a": "3-7"
       },
       {
        "k": "Last 5",
-       "h": "LLWLW",
-       "a": "WLLLL"
+       "h": "LWWLW",
+       "a": "LLLLW"
       }
-     ],
-     "note": "Season series: first meeting"
+     ]
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "NBA",
     "headline": [
-     "Four defeats in a row",
-     "can the Canucks end it?"
+     "11-9 v 4-17",
+     "9th v 14th in the West"
     ]
    }
   },
