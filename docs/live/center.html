@@ -201,7 +201,7 @@ async function siteFind(id, guess, hub, home, away) {
     const core = (w) => w.split('-').filter((x) => x && !AFX.has(x));
     const sim = (site, names) => { if (names.includes(site)) return 3; const a = site.split('-'), ac = core(site);
       return names.some((n) => { const b = n.split('-'), bc = core(n); return a.every((x) => b.some((y) => y.startsWith(x) || x.startsWith(y)))
-        || (bc.length && bc.some((y) => y.length >= 4) && bc.every((y) => ac.some((x) => x.startsWith(y) || y.startsWith(x)))); }) ? 1 : 0; };
+        || (bc.length && bc.some((y) => y.length >= 4) && bc.every((y) => ac.some((x) => x.startsWith(y) || (x.length >= 3 && y.startsWith(x))))); }) ? 1 : 0; };
     const c = [];
     for (const m of t.matchAll(new RegExp(`href="/${hub}/(([a-z0-9-]+?)-vs-([a-z0-9-]+)-(\\d{6,}))/"`, 'g'))) {
       if (m[4] === String(id)) return set(`${hub}/${m[1]}/`);
@@ -224,7 +224,11 @@ async function siteFind(id, guess, hub, home, away) {
       const map = await (await fetch(`https://scorebuzz.net/_vsg/${h % 300}.json`, { cache: 'no-store' })).json().catch(() => ({}));
       const paths = (map[pair] || []).filter((u) => u.startsWith(`/${hub}/`));
       const byId = paths.find((u) => u.endsWith(`-${id}/`));
-      const pick = byId || paths.sort((a, b) => (+(b.match(/-(\d+)\/$/) || [])[1] || 0) - (+(a.match(/-(\d+)\/$/) || [])[1] || 0))[0];
+      // 3 Dec 2026 (Man City v Leeds opened the January return game, Leeds v Man City, with no tracker yet): a league pair has two
+      // games a season, so the one listed home team first wins, then the newest.
+      const num = (u) => +(u.match(/-(\d+)\/$/) || [])[1] || 0;
+      const homeFirst = (u) => { const m = u.match(/\/([a-z0-9-]+?)-vs-([a-z0-9-]+)-\d+\/$/); return m && sim(m[1], home) && sim(m[2], away) ? 1 : 0; };
+      const pick = byId || paths.sort((a, b) => homeFirst(b) - homeFirst(a) || num(b) - num(a))[0];
       if (pick) return set(pick.replace(/^\//, ''));
     }
     set(ok === null && !t.includes(`href="/${hub}/`) ? guess : '');
