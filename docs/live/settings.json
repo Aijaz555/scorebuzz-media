@@ -454,53 +454,10 @@
    }
   },
   "10": {
-   "league": "nba",
-   "event": "401910070",
-   "note": "Miami Heat vs Atlanta Hawks, 2026-12-02T00:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Hawks have won six in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-7",
-       "a": "13-6"
-      },
-      {
-       "k": "East seed",
-       "h": "4th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W6"
-      },
-      {
-       "k": "Last 10",
-       "h": "9-1",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: MIA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Six wins in a row",
-     "can the Heat stop it?"
-    ]
-   }
+   "league": "col",
+   "event": "401936046",
+   "note": "América de Cali vs Millonarios, 2026-12-02T01:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
   "11": {
    "league": "nba",
