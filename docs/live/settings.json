@@ -321,49 +321,6 @@
    "note": "NHL all games, Tuesday, December 1",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
-  "11": {
-   "league": "nba",
-   "event": "401910072",
-   "note": "Houston Rockets vs Toronto Raptors, 2026-12-02T01:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Rockets have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "16-5",
-       "a": "8-11"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "2nd",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "W4",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "8-2",
-       "a": "3-7"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Raptors stop it?"
-    ]
-   }
-  },
   "12": {
    "league": "nba",
    "event": null,
