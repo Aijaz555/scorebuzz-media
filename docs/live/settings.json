@@ -192,6 +192,159 @@
    "note": "Once Caldas vs Independiente Medellín, 2026-12-02T23:20:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "5": {
+   "league": "bol",
+   "event": "401930032",
+   "note": "The Strongest vs Nacional Potosí, 2026-12-02T22:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Bolivian División Profesional",
+    "strap": "3rd v 7th in the Bolivian División Profesional",
+    "mod": {
+     "type": "table",
+     "title": "Bolivian División Profesional · as it stands",
+     "h": "2687",
+     "a": "10311",
+     "rows": [
+      {
+       "id": "19425",
+       "n": "Always Ready",
+       "p": 28,
+       "gd": 51,
+       "gf": 72,
+       "pts": 64
+      },
+      {
+       "id": "2681",
+       "n": "Bolívar",
+       "p": 27,
+       "gd": 36,
+       "gf": 63,
+       "pts": 61
+      },
+      {
+       "id": "2687",
+       "n": "Strongest",
+       "p": 27,
+       "gd": 20,
+       "gf": 51,
+       "pts": 51
+      },
+      {
+       "id": "6051",
+       "n": "Real Potosí",
+       "p": 28,
+       "gd": 15,
+       "gf": 36,
+       "pts": 46
+      },
+      {
+       "id": "2682",
+       "n": "Oriente",
+       "p": 27,
+       "gd": 7,
+       "gf": 44,
+       "pts": 42
+      },
+      {
+       "id": "6046",
+       "n": "Aurora",
+       "p": 27,
+       "gd": 6,
+       "gf": 40,
+       "pts": 42
+      },
+      {
+       "id": "10311",
+       "n": "N Potosí",
+       "p": 27,
+       "gd": 13,
+       "gf": 47,
+       "pts": 39
+      },
+      {
+       "id": "9497",
+       "n": "Guabirá",
+       "p": 28,
+       "gd": -9,
+       "gf": 43,
+       "pts": 37
+      },
+      {
+       "id": "20889",
+       "n": "CI Petrolero",
+       "p": 27,
+       "gd": -7,
+       "gf": 38,
+       "pts": 34
+      },
+      {
+       "id": "6047",
+       "n": "Blooming",
+       "p": 28,
+       "gd": -2,
+       "gf": 35,
+       "pts": 34
+      },
+      {
+       "id": "21379",
+       "n": "Univ. de Vinto",
+       "p": 28,
+       "gd": -11,
+       "gf": 38,
+       "pts": 31
+      },
+      {
+       "id": "22523",
+       "n": "Real Oruro",
+       "p": 28,
+       "gd": -27,
+       "gf": 43,
+       "pts": 31
+      },
+      {
+       "id": "22137",
+       "n": "Bulo Bulo",
+       "p": 27,
+       "gd": -27,
+       "gf": 28,
+       "pts": 27
+      },
+      {
+       "id": "130875",
+       "n": "ABB",
+       "p": 28,
+       "gd": -16,
+       "gf": 44,
+       "pts": 26
+      },
+      {
+       "id": "20890",
+       "n": "Tomayapo",
+       "p": 28,
+       "gd": -28,
+       "gf": 20,
+       "pts": 24
+      },
+      {
+       "id": "22174",
+       "n": "GV San José",
+       "p": 27,
+       "gd": -21,
+       "gf": 32,
+       "pts": 20
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Bolivian División Profesional",
+    "headline": [
+     "3rd v 7th",
+     "12 points apart"
+    ]
+   }
+  },
   "6": {
    "league": "par",
    "event": "401888551",
@@ -313,6 +466,12 @@
     ]
    }
   },
+  "7": {
+   "league": "arg2",
+   "event": "401937337",
+   "note": "Colón (Santa Fe) vs Tristán Suárez, 2026-12-02T23:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
   "8": {
    "league": "nba",
    "event": "401910077",
@@ -409,745 +568,11 @@
     ]
    }
   },
-  "13": {
-   "league": "epl",
-   "event": "401878750",
-   "note": "Brentford vs Arsenal, 2026-12-02T20:15:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Premier League",
-    "strap": "6th v 1st in the Premier League",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "337",
-     "a": "359",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 12,
-       "gd": 10,
-       "gf": 19,
-       "pts": 29
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 12,
-       "gd": 8,
-       "gf": 24,
-       "pts": 23
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 12,
-       "gd": 16,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 12,
-       "gd": 8,
-       "gf": 19,
-       "pts": 22
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 12,
-       "gd": 5,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 12,
-       "gd": 13,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 12,
-       "gd": 8,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 12,
-       "gd": 3,
-       "gf": 14,
-       "pts": 18
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 12,
-       "gd": 3,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 12,
-       "gd": -2,
-       "gf": 13,
-       "pts": 17
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 12,
-       "gd": -1,
-       "gf": 22,
-       "pts": 16
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 12,
-       "gd": -2,
-       "gf": 16,
-       "pts": 16
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 12,
-       "gd": -3,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 13,
-       "gd": -9,
-       "gf": 15,
-       "pts": 15
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 12,
-       "gd": -5,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 13,
-       "gd": -9,
-       "gf": 17,
-       "pts": 12
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 12,
-       "gd": -3,
-       "gf": 12,
-       "pts": 11
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 12,
-       "gd": -11,
-       "gf": 8,
-       "pts": 9
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 8
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 12,
-       "gd": -16,
-       "gf": 14,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Premier League",
-    "headline": [
-     "6th v 1st",
-     "9 points apart"
-    ]
-   }
-  },
-  "14": {
-   "league": "epl",
-   "event": "401879223",
-   "note": "AFC Bournemouth vs Brighton & Hove Albion, 2026-12-02T20:15:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "European places",
-    "strap": "3rd v 5th, 1 point apart",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "349",
-     "a": "331",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 12,
-       "gd": 10,
-       "gf": 19,
-       "pts": 29
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 12,
-       "gd": 8,
-       "gf": 24,
-       "pts": 23
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 12,
-       "gd": 16,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 12,
-       "gd": 8,
-       "gf": 19,
-       "pts": 22
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 12,
-       "gd": 5,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 12,
-       "gd": 13,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 12,
-       "gd": 8,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 12,
-       "gd": 3,
-       "gf": 14,
-       "pts": 18
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 12,
-       "gd": 3,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 12,
-       "gd": -2,
-       "gf": 13,
-       "pts": 17
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 12,
-       "gd": -1,
-       "gf": 22,
-       "pts": 16
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 12,
-       "gd": -2,
-       "gf": 16,
-       "pts": 16
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 12,
-       "gd": -3,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 13,
-       "gd": -9,
-       "gf": 15,
-       "pts": 15
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 12,
-       "gd": -5,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 13,
-       "gd": -9,
-       "gf": 17,
-       "pts": 12
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 12,
-       "gd": -3,
-       "gf": 12,
-       "pts": 11
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 12,
-       "gd": -11,
-       "gf": 8,
-       "pts": 9
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 8
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 12,
-       "gd": -16,
-       "gf": 14,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "European places",
-    "headline": [
-     "3rd v 5th",
-     "1 point apart"
-    ]
-   }
-  },
-  "15": {
-   "league": "epl",
-   "event": "401878751",
-   "note": "Aston Villa vs Everton, 2026-12-02T20:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Premier League",
-    "strap": "13th v 10th in the Premier League",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "362",
-     "a": "368",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 12,
-       "gd": 10,
-       "gf": 19,
-       "pts": 29
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 12,
-       "gd": 8,
-       "gf": 24,
-       "pts": 23
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 12,
-       "gd": 16,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 12,
-       "gd": 8,
-       "gf": 19,
-       "pts": 22
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 12,
-       "gd": 5,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 12,
-       "gd": 13,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 12,
-       "gd": 8,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 12,
-       "gd": 3,
-       "gf": 14,
-       "pts": 18
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 12,
-       "gd": 3,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 12,
-       "gd": -2,
-       "gf": 13,
-       "pts": 17
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 12,
-       "gd": -1,
-       "gf": 22,
-       "pts": 16
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 12,
-       "gd": -2,
-       "gf": 16,
-       "pts": 16
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 12,
-       "gd": -3,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 13,
-       "gd": -9,
-       "gf": 15,
-       "pts": 15
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 12,
-       "gd": -5,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 13,
-       "gd": -9,
-       "gf": 17,
-       "pts": 12
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 12,
-       "gd": -3,
-       "gf": 12,
-       "pts": 11
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 12,
-       "gd": -11,
-       "gf": 8,
-       "pts": 9
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 8
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 12,
-       "gd": -16,
-       "gf": 14,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Premier League",
-    "headline": [
-     "13th v 10th",
-     "2 points apart"
-    ]
-   }
-  },
-  "16": {
-   "league": "epl",
-   "event": "401879217",
-   "note": "Newcastle United vs Manchester United, 2026-12-02T20:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "Man Utd can leave the bottom three with a win",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "361",
-     "a": "360",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 12,
-       "gd": 10,
-       "gf": 19,
-       "pts": 29
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 12,
-       "gd": 8,
-       "gf": 24,
-       "pts": 23
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 12,
-       "gd": 16,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 12,
-       "gd": 8,
-       "gf": 19,
-       "pts": 22
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 12,
-       "gd": 5,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 12,
-       "gd": 13,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 12,
-       "gd": 8,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 12,
-       "gd": 3,
-       "gf": 14,
-       "pts": 18
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 12,
-       "gd": 3,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 12,
-       "gd": -2,
-       "gf": 13,
-       "pts": 17
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 12,
-       "gd": -1,
-       "gf": 22,
-       "pts": 16
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 12,
-       "gd": -2,
-       "gf": 16,
-       "pts": 16
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 12,
-       "gd": -3,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 13,
-       "gd": -9,
-       "gf": 15,
-       "pts": 15
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 12,
-       "gd": -5,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 13,
-       "gd": -9,
-       "gf": 17,
-       "pts": 12
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 12,
-       "gd": -3,
-       "gf": 12,
-       "pts": 11
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 12,
-       "gd": -11,
-       "gf": 8,
-       "pts": 9
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 8
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 12,
-       "gd": -16,
-       "gf": 14,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "Can Man Utd",
-     "climb out?"
-    ]
-   }
+  "10": {
+   "league": "arg2",
+   "event": "401937355",
+   "note": "Deportivo Madryn vs Atlanta, 2026-12-02T23:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
   "17": {
    "league": "laliga",
