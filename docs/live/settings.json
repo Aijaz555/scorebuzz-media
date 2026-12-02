@@ -25,7 +25,26 @@
  ],
  "top25": 15,
  "pin": null,
- "slots": {},
+ "slots": {
+  "1": {
+   "league": "copadelrey",
+   "event": "401936412",
+   "note": "Ceuta vs Cádiz, 2026-12-02T17:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "2": {
+   "league": "pokal",
+   "event": "401932936",
+   "note": "Bayer Leverkusen vs RB Leipzig, 2026-12-02T17:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "3": {
+   "league": "pokal",
+   "event": "401932917",
+   "note": "Kaiserslautern vs SC Freiburg, 2026-12-02T17:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  }
+ },
  "fit": {
   "win": true,
   "fit": "fill"
