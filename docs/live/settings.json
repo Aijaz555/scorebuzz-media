@@ -263,54 +263,6 @@
     ]
    }
   },
-  "8": {
-   "league": "nhl",
-   "event": "401892836",
-   "note": "Edmonton Oilers vs Buffalo Sabres, 2026-12-02T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Oilers 18-7-4, Sabres 11-11-4",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-7-4",
-       "a": "11-11-4"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "2nd",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-4-1",
-       "a": "3-6-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLW",
-       "a": "WLWWL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "18-7-4 v 11-11-4"
-    ]
-   }
-  },
   "9": {
    "league": "nba",
    "event": "401910074",
