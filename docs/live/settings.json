@@ -26,54 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "2": {
-   "league": "nhl",
-   "event": "401892837",
-   "note": "Seattle Kraken vs Dallas Stars, 2026-12-02T02:40:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Kraken 12-10-2, Stars 16-8-2",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-10-2",
-       "a": "16-8-2"
-      },
-      {
-       "k": "West seed",
-       "h": "10th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-5-1",
-       "a": "7-3-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWL",
-       "a": "WWLLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "12-10-2 v 16-8-2",
-     "10th v 5th in the West"
-    ]
-   }
-  },
   "4": {
    "league": "nba",
    "event": "401910075",
