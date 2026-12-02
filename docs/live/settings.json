@@ -240,6 +240,988 @@
    "event": "401936423",
    "note": "Sant Andreu vs Eibar, 2026-12-02T18:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "7": {
+   "league": "epl",
+   "event": "401879218",
+   "note": "Manchester City vs Leeds United, 2026-12-02T19:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Premier League",
+    "strap": "2nd v 7th in the Premier League",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "382",
+     "a": "357",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 12,
+       "gd": 10,
+       "gf": 19,
+       "pts": 29
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 12,
+       "gd": 8,
+       "gf": 24,
+       "pts": 23
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 12,
+       "gd": 16,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 12,
+       "gd": 8,
+       "gf": 19,
+       "pts": 22
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 12,
+       "gd": 5,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 12,
+       "gd": 13,
+       "gf": 24,
+       "pts": 20
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 12,
+       "gd": 8,
+       "gf": 17,
+       "pts": 20
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 12,
+       "gd": 3,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 12,
+       "gd": 3,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 12,
+       "gd": -2,
+       "gf": 13,
+       "pts": 17
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 12,
+       "gd": -1,
+       "gf": 22,
+       "pts": 16
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 12,
+       "gd": -2,
+       "gf": 16,
+       "pts": 16
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 12,
+       "gd": -3,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 13,
+       "gd": -9,
+       "gf": 15,
+       "pts": 15
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 12,
+       "gd": -5,
+       "gf": 12,
+       "pts": 12
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 13,
+       "gd": -9,
+       "gf": 17,
+       "pts": 12
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 12,
+       "gd": -3,
+       "gf": 12,
+       "pts": 11
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 12,
+       "gd": -11,
+       "gf": 8,
+       "pts": 9
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 12,
+       "gd": -13,
+       "gf": 14,
+       "pts": 8
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 12,
+       "gd": -16,
+       "gf": 14,
+       "pts": 7
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Premier League",
+    "headline": [
+     "2nd v 7th",
+     "3 points apart"
+    ]
+   }
+  },
+  "8": {
+   "league": "epl",
+   "event": "401879219",
+   "note": "Liverpool vs Sunderland, 2026-12-02T19:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "Sunderland can leave the bottom three with a win",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "364",
+     "a": "366",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 12,
+       "gd": 10,
+       "gf": 19,
+       "pts": 29
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 12,
+       "gd": 8,
+       "gf": 24,
+       "pts": 23
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 12,
+       "gd": 16,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 12,
+       "gd": 8,
+       "gf": 19,
+       "pts": 22
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 12,
+       "gd": 5,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 12,
+       "gd": 13,
+       "gf": 24,
+       "pts": 20
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 12,
+       "gd": 8,
+       "gf": 17,
+       "pts": 20
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 12,
+       "gd": 3,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 12,
+       "gd": 3,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 12,
+       "gd": -2,
+       "gf": 13,
+       "pts": 17
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 12,
+       "gd": -1,
+       "gf": 22,
+       "pts": 16
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 12,
+       "gd": -2,
+       "gf": 16,
+       "pts": 16
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 12,
+       "gd": -3,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 13,
+       "gd": -9,
+       "gf": 15,
+       "pts": 15
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 12,
+       "gd": -5,
+       "gf": 12,
+       "pts": 12
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 13,
+       "gd": -9,
+       "gf": 17,
+       "pts": 12
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 12,
+       "gd": -3,
+       "gf": 12,
+       "pts": 11
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 12,
+       "gd": -11,
+       "gf": 8,
+       "pts": 9
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 12,
+       "gd": -13,
+       "gf": 14,
+       "pts": 8
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 12,
+       "gd": -16,
+       "gf": 14,
+       "pts": 7
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Relegation fight",
+    "headline": [
+     "Can Sunderland",
+     "climb out?"
+    ]
+   }
+  },
+  "9": {
+   "league": "epl",
+   "event": "401879222",
+   "note": "Chelsea vs Crystal Palace, 2026-12-02T19:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Premier League",
+    "strap": "11th v 20th in the Premier League",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "363",
+     "a": "384",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 12,
+       "gd": 10,
+       "gf": 19,
+       "pts": 29
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 12,
+       "gd": 8,
+       "gf": 24,
+       "pts": 23
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 12,
+       "gd": 16,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 12,
+       "gd": 8,
+       "gf": 19,
+       "pts": 22
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 12,
+       "gd": 5,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 12,
+       "gd": 13,
+       "gf": 24,
+       "pts": 20
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 12,
+       "gd": 8,
+       "gf": 17,
+       "pts": 20
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 12,
+       "gd": 3,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 12,
+       "gd": 3,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 12,
+       "gd": -2,
+       "gf": 13,
+       "pts": 17
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 12,
+       "gd": -1,
+       "gf": 22,
+       "pts": 16
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 12,
+       "gd": -2,
+       "gf": 16,
+       "pts": 16
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 12,
+       "gd": -3,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 13,
+       "gd": -9,
+       "gf": 15,
+       "pts": 15
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 12,
+       "gd": -5,
+       "gf": 12,
+       "pts": 12
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 13,
+       "gd": -9,
+       "gf": 17,
+       "pts": 12
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 12,
+       "gd": -3,
+       "gf": 12,
+       "pts": 11
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 12,
+       "gd": -11,
+       "gf": 8,
+       "pts": 9
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 12,
+       "gd": -13,
+       "gf": 14,
+       "pts": 8
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 12,
+       "gd": -16,
+       "gf": 14,
+       "pts": 7
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Premier League",
+    "headline": [
+     "11th v 20th",
+     "9 points apart"
+    ]
+   }
+  },
+  "10": {
+   "league": "epl",
+   "event": "401879220",
+   "note": "Hull City vs Nottingham Forest, 2026-12-02T19:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Premier League",
+    "strap": "9th v 15th in the Premier League",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "306",
+     "a": "393",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 12,
+       "gd": 10,
+       "gf": 19,
+       "pts": 29
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 12,
+       "gd": 8,
+       "gf": 24,
+       "pts": 23
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 12,
+       "gd": 16,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 12,
+       "gd": 8,
+       "gf": 19,
+       "pts": 22
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 12,
+       "gd": 5,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 12,
+       "gd": 13,
+       "gf": 24,
+       "pts": 20
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 12,
+       "gd": 8,
+       "gf": 17,
+       "pts": 20
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 12,
+       "gd": 3,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 12,
+       "gd": 3,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 12,
+       "gd": -2,
+       "gf": 13,
+       "pts": 17
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 12,
+       "gd": -1,
+       "gf": 22,
+       "pts": 16
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 12,
+       "gd": -2,
+       "gf": 16,
+       "pts": 16
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 12,
+       "gd": -3,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 13,
+       "gd": -9,
+       "gf": 15,
+       "pts": 15
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 12,
+       "gd": -5,
+       "gf": 12,
+       "pts": 12
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 13,
+       "gd": -9,
+       "gf": 17,
+       "pts": 12
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 12,
+       "gd": -3,
+       "gf": 12,
+       "pts": 11
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 12,
+       "gd": -11,
+       "gf": 8,
+       "pts": 9
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 12,
+       "gd": -13,
+       "gf": 14,
+       "pts": 8
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 12,
+       "gd": -16,
+       "gf": 14,
+       "pts": 7
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Premier League",
+    "headline": [
+     "9th v 15th",
+     "5 points apart"
+    ]
+   }
+  },
+  "11": {
+   "league": "spl",
+   "event": "401878322",
+   "note": "Rangers vs Dundee United, 2026-12-02T19:45:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Scottish Premiership",
+    "strap": "1st v 6th in the Scottish Premiership",
+    "mod": {
+     "type": "table",
+     "title": "Scottish Premiership · as it stands",
+     "h": "257",
+     "a": "264",
+     "rows": [
+      {
+       "id": "257",
+       "n": "Rangers",
+       "p": 15,
+       "gd": 15,
+       "gf": 28,
+       "pts": 36
+      },
+      {
+       "id": "256",
+       "n": "Celtic",
+       "p": 15,
+       "gd": 19,
+       "gf": 33,
+       "pts": 34
+      },
+      {
+       "id": "262",
+       "n": "Hearts",
+       "p": 14,
+       "gd": 14,
+       "gf": 37,
+       "pts": 26
+      },
+      {
+       "id": "254",
+       "n": "Falkirk",
+       "p": 15,
+       "gd": 6,
+       "gf": 23,
+       "pts": 24
+      },
+      {
+       "id": "267",
+       "n": "St Johnstone",
+       "p": 15,
+       "gd": 1,
+       "gf": 25,
+       "pts": 20
+      },
+      {
+       "id": "264",
+       "n": "Dundee Utd",
+       "p": 14,
+       "gd": -1,
+       "gf": 23,
+       "pts": 20
+      },
+      {
+       "id": "263",
+       "n": "Aberdeen",
+       "p": 15,
+       "gd": -3,
+       "gf": 20,
+       "pts": 17
+      },
+      {
+       "id": "261",
+       "n": "Dundee",
+       "p": 15,
+       "gd": -8,
+       "gf": 19,
+       "pts": 17
+      },
+      {
+       "id": "266",
+       "n": "Motherwell",
+       "p": 15,
+       "gd": -4,
+       "gf": 19,
+       "pts": 16
+      },
+      {
+       "id": "258",
+       "n": "Hibernian",
+       "p": 15,
+       "gd": -8,
+       "gf": 17,
+       "pts": 14
+      },
+      {
+       "id": "250",
+       "n": "St Mirren",
+       "p": 15,
+       "gd": -16,
+       "gf": 14,
+       "pts": 14
+      },
+      {
+       "id": "260",
+       "n": "Kilmarnock",
+       "p": 15,
+       "gd": -15,
+       "gf": 19,
+       "pts": 12
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Scottish Premiership",
+    "headline": [
+     "1st v 6th",
+     "16 points apart"
+    ]
+   }
+  },
+  "12": {
+   "league": "spl",
+   "event": "401878326",
+   "note": "Dundee vs Celtic, 2026-12-02T19:45:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Top spot",
+    "strap": "Celtic go top with a win",
+    "mod": {
+     "type": "table",
+     "title": "Scottish Premiership · as it stands",
+     "h": "261",
+     "a": "256",
+     "rows": [
+      {
+       "id": "257",
+       "n": "Rangers",
+       "p": 15,
+       "gd": 15,
+       "gf": 28,
+       "pts": 36
+      },
+      {
+       "id": "256",
+       "n": "Celtic",
+       "p": 15,
+       "gd": 19,
+       "gf": 33,
+       "pts": 34
+      },
+      {
+       "id": "262",
+       "n": "Hearts",
+       "p": 14,
+       "gd": 14,
+       "gf": 37,
+       "pts": 26
+      },
+      {
+       "id": "254",
+       "n": "Falkirk",
+       "p": 15,
+       "gd": 6,
+       "gf": 23,
+       "pts": 24
+      },
+      {
+       "id": "267",
+       "n": "St Johnstone",
+       "p": 15,
+       "gd": 1,
+       "gf": 25,
+       "pts": 20
+      },
+      {
+       "id": "264",
+       "n": "Dundee Utd",
+       "p": 14,
+       "gd": -1,
+       "gf": 23,
+       "pts": 20
+      },
+      {
+       "id": "263",
+       "n": "Aberdeen",
+       "p": 15,
+       "gd": -3,
+       "gf": 20,
+       "pts": 17
+      },
+      {
+       "id": "261",
+       "n": "Dundee",
+       "p": 15,
+       "gd": -8,
+       "gf": 19,
+       "pts": 17
+      },
+      {
+       "id": "266",
+       "n": "Motherwell",
+       "p": 15,
+       "gd": -4,
+       "gf": 19,
+       "pts": 16
+      },
+      {
+       "id": "258",
+       "n": "Hibernian",
+       "p": 15,
+       "gd": -8,
+       "gf": 17,
+       "pts": 14
+      },
+      {
+       "id": "250",
+       "n": "St Mirren",
+       "p": 15,
+       "gd": -16,
+       "gf": 14,
+       "pts": 14
+      },
+      {
+       "id": "260",
+       "n": "Kilmarnock",
+       "p": 15,
+       "gd": -15,
+       "gf": 19,
+       "pts": 12
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top spot",
+    "headline": [
+     "Can Celtic",
+     "go top?"
+    ]
+   }
   }
  },
  "fit": {
