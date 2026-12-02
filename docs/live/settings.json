@@ -172,10 +172,189 @@
    }
   },
   "2": {
-   "league": "copadelrey",
-   "event": "401936421",
-   "note": "Rayo Majadahonda vs Mallorca, 2026-12-02T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "bra",
+   "event": "401841343",
+   "note": "Palmeiras vs Coritiba, 2026-12-03T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Brasileirão Série A",
+    "strap": "2nd v 12th in the Brasileirão Série A",
+    "mod": {
+     "type": "table",
+     "title": "Brasileirão Série A · as it stands",
+     "h": "2029",
+     "a": "3456",
+     "rows": [
+      {
+       "id": "819",
+       "n": "Flamengo",
+       "p": 37,
+       "gd": 43,
+       "gf": 76,
+       "pts": 81
+      },
+      {
+       "id": "2029",
+       "n": "Palmeiras",
+       "p": 37,
+       "gd": 35,
+       "gf": 64,
+       "pts": 74
+      },
+      {
+       "id": "2022",
+       "n": "Cruzeiro",
+       "p": 37,
+       "gd": 10,
+       "gf": 60,
+       "pts": 69
+      },
+      {
+       "id": "3445",
+       "n": "Fluminense",
+       "p": 37,
+       "gd": 14,
+       "gf": 57,
+       "pts": 63
+      },
+      {
+       "id": "3458",
+       "n": "Athletico-PR",
+       "p": 37,
+       "gd": 6,
+       "gf": 56,
+       "pts": 57
+      },
+      {
+       "id": "9967",
+       "n": "Bahia",
+       "p": 37,
+       "gd": 5,
+       "gf": 52,
+       "pts": 57
+      },
+      {
+       "id": "2674",
+       "n": "Santos",
+       "p": 37,
+       "gd": 1,
+       "gf": 54,
+       "pts": 53
+      },
+      {
+       "id": "7632",
+       "n": "Atlético-MG",
+       "p": 37,
+       "gd": 2,
+       "gf": 45,
+       "pts": 52
+      },
+      {
+       "id": "6079",
+       "n": "Bragantino",
+       "p": 37,
+       "gd": 4,
+       "gf": 46,
+       "pts": 50
+      },
+      {
+       "id": "3454",
+       "n": "Vasco",
+       "p": 37,
+       "gd": -3,
+       "gf": 49,
+       "pts": 50
+      },
+      {
+       "id": "2026",
+       "n": "São Paulo",
+       "p": 37,
+       "gd": 1,
+       "gf": 43,
+       "pts": 48
+      },
+      {
+       "id": "3456",
+       "n": "Coritiba",
+       "p": 37,
+       "gd": -11,
+       "gf": 43,
+       "pts": 46
+      },
+      {
+       "id": "3457",
+       "n": "Vitória",
+       "p": 37,
+       "gd": -13,
+       "gf": 44,
+       "pts": 44
+      },
+      {
+       "id": "874",
+       "n": "Corinthians",
+       "p": 37,
+       "gd": 0,
+       "gf": 44,
+       "pts": 44
+      },
+      {
+       "id": "9169",
+       "n": "Mirassol",
+       "p": 37,
+       "gd": -7,
+       "gf": 42,
+       "pts": 44
+      },
+      {
+       "id": "6086",
+       "n": "Botafogo",
+       "p": 37,
+       "gd": -12,
+       "gf": 48,
+       "pts": 43
+      },
+      {
+       "id": "1936",
+       "n": "Internacional",
+       "p": 37,
+       "gd": -7,
+       "gf": 42,
+       "pts": 41
+      },
+      {
+       "id": "6273",
+       "n": "Grêmio",
+       "p": 37,
+       "gd": -9,
+       "gf": 41,
+       "pts": 41
+      },
+      {
+       "id": "4936",
+       "n": "Remo",
+       "p": 37,
+       "gd": -22,
+       "gf": 42,
+       "pts": 32
+      },
+      {
+       "id": "9318",
+       "n": "Chapecoense",
+       "p": 37,
+       "gd": -37,
+       "gf": 37,
+       "pts": 24
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Brasileirão Série A",
+    "headline": [
+     "2nd v 12th",
+     "28 points apart"
+    ]
+   }
   },
   "3": {
    "league": "nba",
