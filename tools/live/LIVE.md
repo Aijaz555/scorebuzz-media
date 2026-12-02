@@ -945,3 +945,4 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
 - 2 Dec 2026 07:42 UTC run: planner cleared Slot 12 NBA board (stream ended by its planned duration). Nothing live, no streamcheck/thumbnails; end watch idle. Nothing skipped.
 - 2 Dec 2026 08:42 UTC run: assigned and scheduled Slot 1 Jeonbuk-Gamba Osaka (ACL Elite) on ScoreBuzz for 09:30. Nothing live, no streamcheck/thumbnails; end watch idle. Nothing skipped.
 - 2 Dec 2026 09:42 UTC run: no planner actions. Streamcheck Slot 1 Jeonbuk-Gamba Osaka correct (pre-match, line-ups and form guide). Thumbnail queued Slot 1. End watch idle (kick-off 10:00). 1 live (ScoreBuzz). Nothing skipped.
+- 2 Dec 2026 10:42 UTC run: assigned and scheduled Slot 2 Port FC-Kashima (ACL Elite) on ScoreBuzz for 11:45. Streamcheck Slot 1 Jeonbuk-Gamba Osaka correct (preview = custom thumbnail, matchup right). No new thumbnails. End watch saw no finals by 11:31. 1 live (ScoreBuzz). Nothing skipped.
