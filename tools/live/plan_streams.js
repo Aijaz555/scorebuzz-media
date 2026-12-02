@@ -337,7 +337,8 @@ async function games(extra) {
     const startAt = kick - cfg.leadMinutes * MIN;
     const endAt = kick + hoursFor(g.league) * 3600e3;
     const at = startAt - now > 4 * MIN ? iso(startAt) : 'now';
-    const dur = Math.round((endAt - Math.max(now, startAt)) / 1000);
+    // a game still in play past its usual length (extra time, pens) gets at least an hour, like a restart; the end watch stops it at the final
+    const dur = Math.max(g.state === 'in' ? 3600 : 60, Math.round((endAt - Math.max(now, startAt)) / 1000));
     // this game's own angle (tools/live/angle.js; owner 28 Nov 2026): the title and description lead with its story, the stream page
     // shows it on screen (slot.angle), the thumbnail carries its headline (slot.th) and the replay gets chapters + a report (the Ref line)
     let ang = null;
