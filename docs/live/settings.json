@@ -46,8 +46,8 @@
   },
   "4": {
    "league": "copadelrey",
-   "event": "401936404",
-   "note": "Zamora CF vs Real Valladolid, 2026-12-02T19:00:00Z",
+   "event": "401936416",
+   "note": "Arosa vs Celta Vigo, 2026-12-02T20:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "5": {
@@ -177,188 +177,124 @@
    "note": "VfL Bochum vs FC Augsburg, 2026-12-02T19:45:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "10": {
-   "league": "epl",
-   "event": "401879220",
-   "note": "Hull City vs Nottingham Forest, 2026-12-02T19:30:00Z",
+  "7": {
+   "league": "spl",
+   "event": "401878326",
+   "note": "Dundee vs Celtic, 2026-12-02T19:45:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Premier League",
-    "strap": "9th v 15th in the Premier League",
+    "tag": "Top spot",
+    "strap": "Celtic go top with a win",
     "mod": {
      "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "306",
-     "a": "393",
+     "title": "Scottish Premiership · as it stands",
+     "h": "261",
+     "a": "256",
      "rows": [
       {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 12,
-       "gd": 10,
-       "gf": 19,
-       "pts": 29
+       "id": "257",
+       "n": "Rangers",
+       "p": 15,
+       "gd": 15,
+       "gf": 28,
+       "pts": 36
       },
       {
-       "id": "382",
-       "n": "Man City",
-       "p": 12,
-       "gd": 8,
+       "id": "256",
+       "n": "Celtic",
+       "p": 15,
+       "gd": 19,
+       "gf": 33,
+       "pts": 34
+      },
+      {
+       "id": "262",
+       "n": "Hearts",
+       "p": 14,
+       "gd": 14,
+       "gf": 37,
+       "pts": 26
+      },
+      {
+       "id": "254",
+       "n": "Falkirk",
+       "p": 16,
+       "gd": 6,
        "gf": 24,
-       "pts": 23
+       "pts": 25
       },
       {
-       "id": "331",
-       "n": "Brighton",
-       "p": 12,
-       "gd": 16,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 12,
-       "gd": 8,
-       "gf": 19,
-       "pts": 22
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 12,
-       "gd": 5,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 12,
-       "gd": 13,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 12,
-       "gd": 8,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 12,
-       "gd": 3,
-       "gf": 14,
-       "pts": 18
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 12,
-       "gd": 3,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 12,
-       "gd": -2,
-       "gf": 13,
-       "pts": 17
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 12,
+       "id": "264",
+       "n": "Dundee Utd",
+       "p": 14,
        "gd": -1,
-       "gf": 22,
-       "pts": 16
+       "gf": 23,
+       "pts": 20
       },
       {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 12,
+       "id": "267",
+       "n": "St Johnstone",
+       "p": 16,
        "gd": -2,
-       "gf": 16,
-       "pts": 16
+       "gf": 26,
+       "pts": 20
       },
       {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 12,
+       "id": "263",
+       "n": "Aberdeen",
+       "p": 15,
        "gd": -3,
-       "gf": 16,
-       "pts": 15
+       "gf": 20,
+       "pts": 17
       },
       {
-       "id": "388",
-       "n": "Coventry",
-       "p": 13,
-       "gd": -9,
-       "gf": 15,
-       "pts": 15
+       "id": "266",
+       "n": "Motherwell",
+       "p": 16,
+       "gd": -4,
+       "gf": 20,
+       "pts": 17
       },
       {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 12,
-       "gd": -5,
-       "gf": 12,
-       "pts": 12
+       "id": "258",
+       "n": "Hibernian",
+       "p": 16,
+       "gd": -7,
+       "gf": 19,
+       "pts": 17
       },
       {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 13,
-       "gd": -9,
-       "gf": 17,
-       "pts": 12
+       "id": "261",
+       "n": "Dundee",
+       "p": 15,
+       "gd": -8,
+       "gf": 19,
+       "pts": 17
       },
       {
-       "id": "370",
-       "n": "Fulham",
-       "p": 12,
-       "gd": -3,
-       "gf": 12,
-       "pts": 11
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 12,
-       "gd": -11,
-       "gf": 8,
-       "pts": 9
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 12,
+       "id": "250",
+       "n": "St Mirren",
+       "p": 16,
        "gd": -13,
-       "gf": 14,
-       "pts": 8
+       "gf": 18,
+       "pts": 17
       },
       {
-       "id": "384",
-       "n": "C Palace",
-       "p": 12,
+       "id": "260",
+       "n": "Kilmarnock",
+       "p": 16,
        "gd": -16,
-       "gf": 14,
-       "pts": 7
+       "gf": 20,
+       "pts": 12
       }
      ]
     }
    },
    "th": {
-    "tag": "Premier League",
+    "tag": "Top spot",
     "headline": [
-     "9th v 15th",
-     "5 points apart"
+     "Can Celtic",
+     "go top?"
     ]
    }
   },
