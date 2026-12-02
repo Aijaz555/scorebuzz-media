@@ -25,7 +25,14 @@
  ],
  "top25": 15,
  "pin": null,
- "slots": {},
+ "slots": {
+  "1": {
+   "league": "acle",
+   "event": "401912592",
+   "note": "Jeonbuk Hyundai Motors vs Gamba Osaka, 2026-12-02T10:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  }
+ },
  "fit": {
   "win": true,
   "fit": "fill"
