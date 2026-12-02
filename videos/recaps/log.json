@@ -124,5 +124,47 @@
    "timePKT": "2026-12-03T06:36:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-3330126164879915542"
   }
+ },
+ "401878750": {
+  "title": "Brentford vs Arsenal 1-1 | Points Shared | Premier League Match Recap",
+  "league": "eng.1",
+  "day": "2026-12-02",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-03T04:58:00",
+  "scheduledUTC": "2026-12-02T23:58:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=4427608755813171310",
+  "afterFinalMin": 112,
+  "fb": {
+   "timePKT": "2026-12-03T07:31:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=4785581088912719993"
+  }
+ },
+ "401878751": {
+  "title": "Aston Villa vs Everton 2-1 | Aston Villa Take the Points | Premier League Match Recap",
+  "league": "eng.1",
+  "day": "2026-12-02",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-03T05:28:00",
+  "scheduledUTC": "2026-12-03T00:28:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=1221191218299686806",
+  "afterFinalMin": 142,
+  "fb": {
+   "timePKT": "2026-12-03T08:26:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=7168883668645070970"
+  }
+ },
+ "401879223": {
+  "title": "Bournemouth vs Brighton & Hove Albion 0-0 | Goalless Draw | Premier League Match Recap",
+  "league": "eng.1",
+  "day": "2026-12-02",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-03T05:58:00",
+  "scheduledUTC": "2026-12-03T00:58:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=5777979122146101259",
+  "afterFinalMin": 172,
+  "fb": {
+   "timePKT": "2026-12-03T09:21:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-44477871744334579"
+  }
  }
 }

@@ -71,7 +71,8 @@
  },
  "401879217": {
   "day": "2026-12-02",
-  "made": 1796250212
+  "made": 1796250212,
+  "skipped": "narration wrong in the 'Every shot' scene (1:31): voice and caption say 'Manchester United had 13, 3 on target, and scored with 2 of them' but Manchester United scored 1 (Newcastle United 2-1 Manchester United; the 2 goals were Newcastle's). Cause: build_recap.js line 119 always appends 'and scored with N of them' to the away team's sentence, also when the home team is the winner with fewer shots. Score, thumbnail and shot map counts (12/2 goals, 13/1 goal) were correct."
  },
  "401878751": {
   "day": "2026-12-02",
