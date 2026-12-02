@@ -34,14 +34,14 @@
   },
   "2": {
    "league": "copadelrey",
-   "event": "401936403",
-   "note": "Mirandés vs Leganés, 2026-12-02T19:00:00Z",
+   "event": "401936421",
+   "note": "Rayo Majadahonda vs Mallorca, 2026-12-02T20:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "3": {
-   "league": "pokal",
-   "event": "401932916",
-   "note": "Eintracht Frankfurt vs Borussia Dortmund, 2026-12-02T19:45:00Z",
+   "league": "copadelrey",
+   "event": "401936398",
+   "note": "Sestao vs Villarreal, 2026-12-02T20:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "4": {
@@ -51,125 +51,10 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "5": {
-   "league": "spl",
-   "event": "401878322",
-   "note": "Rangers vs Dundee United, 2026-12-02T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Scottish Premiership",
-    "strap": "1st v 6th in the Scottish Premiership",
-    "mod": {
-     "type": "table",
-     "title": "Scottish Premiership · as it stands",
-     "h": "257",
-     "a": "264",
-     "rows": [
-      {
-       "id": "257",
-       "n": "Rangers",
-       "p": 15,
-       "gd": 15,
-       "gf": 28,
-       "pts": 36
-      },
-      {
-       "id": "256",
-       "n": "Celtic",
-       "p": 15,
-       "gd": 19,
-       "gf": 33,
-       "pts": 34
-      },
-      {
-       "id": "262",
-       "n": "Hearts",
-       "p": 14,
-       "gd": 14,
-       "gf": 37,
-       "pts": 26
-      },
-      {
-       "id": "254",
-       "n": "Falkirk",
-       "p": 15,
-       "gd": 6,
-       "gf": 23,
-       "pts": 24
-      },
-      {
-       "id": "267",
-       "n": "St Johnstone",
-       "p": 15,
-       "gd": 1,
-       "gf": 25,
-       "pts": 20
-      },
-      {
-       "id": "264",
-       "n": "Dundee Utd",
-       "p": 14,
-       "gd": -1,
-       "gf": 23,
-       "pts": 20
-      },
-      {
-       "id": "263",
-       "n": "Aberdeen",
-       "p": 15,
-       "gd": -3,
-       "gf": 20,
-       "pts": 17
-      },
-      {
-       "id": "261",
-       "n": "Dundee",
-       "p": 15,
-       "gd": -8,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "266",
-       "n": "Motherwell",
-       "p": 15,
-       "gd": -4,
-       "gf": 19,
-       "pts": 16
-      },
-      {
-       "id": "258",
-       "n": "Hibernian",
-       "p": 15,
-       "gd": -8,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "250",
-       "n": "St Mirren",
-       "p": 15,
-       "gd": -16,
-       "gf": 14,
-       "pts": 14
-      },
-      {
-       "id": "260",
-       "n": "Kilmarnock",
-       "p": 15,
-       "gd": -15,
-       "gf": 19,
-       "pts": 12
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Scottish Premiership",
-    "headline": [
-     "1st v 6th",
-     "16 points apart"
-    ]
-   }
+   "league": "col",
+   "event": "401936043",
+   "note": "Once Caldas vs Independiente Medellín, 2026-12-02T23:20:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "6": {
    "league": "pokal",
@@ -178,123 +63,155 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "7": {
-   "league": "spl",
-   "event": "401878326",
-   "note": "Dundee vs Celtic, 2026-12-02T19:45:00Z",
+   "league": "bol",
+   "event": "401930032",
+   "note": "The Strongest vs Nacional Potosí, 2026-12-02T22:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Top spot",
-    "strap": "Celtic go top with a win",
+    "tag": "Bolivian División Profesional",
+    "strap": "3rd v 7th in the Bolivian División Profesional",
     "mod": {
      "type": "table",
-     "title": "Scottish Premiership · as it stands",
-     "h": "261",
-     "a": "256",
+     "title": "Bolivian División Profesional · as it stands",
+     "h": "2687",
+     "a": "10311",
      "rows": [
       {
-       "id": "257",
-       "n": "Rangers",
-       "p": 15,
-       "gd": 15,
-       "gf": 28,
-       "pts": 36
+       "id": "19425",
+       "n": "Always Ready",
+       "p": 28,
+       "gd": 51,
+       "gf": 72,
+       "pts": 64
       },
       {
-       "id": "256",
-       "n": "Celtic",
-       "p": 15,
-       "gd": 19,
-       "gf": 33,
+       "id": "2681",
+       "n": "Bolívar",
+       "p": 27,
+       "gd": 36,
+       "gf": 63,
+       "pts": 61
+      },
+      {
+       "id": "2687",
+       "n": "Strongest",
+       "p": 27,
+       "gd": 20,
+       "gf": 51,
+       "pts": 51
+      },
+      {
+       "id": "6051",
+       "n": "Real Potosí",
+       "p": 28,
+       "gd": 15,
+       "gf": 36,
+       "pts": 46
+      },
+      {
+       "id": "2682",
+       "n": "Oriente",
+       "p": 27,
+       "gd": 7,
+       "gf": 44,
+       "pts": 42
+      },
+      {
+       "id": "6046",
+       "n": "Aurora",
+       "p": 27,
+       "gd": 6,
+       "gf": 40,
+       "pts": 42
+      },
+      {
+       "id": "10311",
+       "n": "N Potosí",
+       "p": 27,
+       "gd": 13,
+       "gf": 47,
+       "pts": 39
+      },
+      {
+       "id": "9497",
+       "n": "Guabirá",
+       "p": 28,
+       "gd": -9,
+       "gf": 43,
+       "pts": 37
+      },
+      {
+       "id": "20889",
+       "n": "CI Petrolero",
+       "p": 27,
+       "gd": -7,
+       "gf": 38,
        "pts": 34
       },
       {
-       "id": "262",
-       "n": "Hearts",
-       "p": 14,
-       "gd": 14,
-       "gf": 37,
+       "id": "6047",
+       "n": "Blooming",
+       "p": 28,
+       "gd": -2,
+       "gf": 35,
+       "pts": 34
+      },
+      {
+       "id": "21379",
+       "n": "Univ. de Vinto",
+       "p": 28,
+       "gd": -11,
+       "gf": 38,
+       "pts": 31
+      },
+      {
+       "id": "22523",
+       "n": "Real Oruro",
+       "p": 28,
+       "gd": -27,
+       "gf": 43,
+       "pts": 31
+      },
+      {
+       "id": "22137",
+       "n": "Bulo Bulo",
+       "p": 27,
+       "gd": -27,
+       "gf": 28,
+       "pts": 27
+      },
+      {
+       "id": "130875",
+       "n": "ABB",
+       "p": 28,
+       "gd": -16,
+       "gf": 44,
        "pts": 26
       },
       {
-       "id": "254",
-       "n": "Falkirk",
-       "p": 16,
-       "gd": 6,
-       "gf": 24,
-       "pts": 25
+       "id": "20890",
+       "n": "Tomayapo",
+       "p": 28,
+       "gd": -28,
+       "gf": 20,
+       "pts": 24
       },
       {
-       "id": "264",
-       "n": "Dundee Utd",
-       "p": 14,
-       "gd": -1,
-       "gf": 23,
+       "id": "22174",
+       "n": "GV San José",
+       "p": 27,
+       "gd": -21,
+       "gf": 32,
        "pts": 20
-      },
-      {
-       "id": "267",
-       "n": "St Johnstone",
-       "p": 16,
-       "gd": -2,
-       "gf": 26,
-       "pts": 20
-      },
-      {
-       "id": "263",
-       "n": "Aberdeen",
-       "p": 15,
-       "gd": -3,
-       "gf": 20,
-       "pts": 17
-      },
-      {
-       "id": "266",
-       "n": "Motherwell",
-       "p": 16,
-       "gd": -4,
-       "gf": 20,
-       "pts": 17
-      },
-      {
-       "id": "258",
-       "n": "Hibernian",
-       "p": 16,
-       "gd": -7,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "261",
-       "n": "Dundee",
-       "p": 15,
-       "gd": -8,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "250",
-       "n": "St Mirren",
-       "p": 16,
-       "gd": -13,
-       "gf": 18,
-       "pts": 17
-      },
-      {
-       "id": "260",
-       "n": "Kilmarnock",
-       "p": 16,
-       "gd": -16,
-       "gf": 20,
-       "pts": 12
       }
      ]
     }
    },
    "th": {
-    "tag": "Top spot",
+    "tag": "Bolivian División Profesional",
     "headline": [
-     "Can Celtic",
-     "go top?"
+     "3rd v 7th",
+     "12 points apart"
     ]
    }
   },
