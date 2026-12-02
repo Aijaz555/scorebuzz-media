@@ -1,0 +1,372 @@
+[
+ {
+  "id": "01-coventry-ipswich",
+  "time": "2026-12-02T11:00:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · TUESDAY",
+  "home": "Coventry City",
+  "homeScore": 2,
+  "away": "Ipswich Town",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+  "venue": "Coventry Building Society Arena",
+  "headline": "Thomas-Asante's first Premier League goals sink Ipswich",
+  "sub": "42' and 88'. A third straight home league win for Frank Lampard's Coventry, now 14th on 15 points.",
+  "caption": "⚽ Coventry 2–0 Ipswich.\n\nBrandon Thomas-Asante scored his first ever Premier League goal on the stroke of half-time, then added a second with two minutes left. Three home league wins in a row for Frank Lampard's side.\n\nCan Coventry stay up? 👇\n\n#PUSB #Coventry #PremierLeague"
+ },
+ {
+  "id": "02-bayern-hertha",
+  "time": "2026-12-02T11:55:00",
+  "sport": "football",
+  "league": "pokal",
+  "kind": "score",
+  "label": "DFB-POKAL · TUESDAY",
+  "home": "Bayern Munich",
+  "homeScore": 6,
+  "away": "Hertha Berlin",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/129.png",
+  "venue": "Allianz Arena",
+  "headline": "Pavlovic hat-trick as Bayern hit Hertha for six",
+  "sub": "Olise 2', Kimmich 12', Pavlovic 22', 82', 90+1', Upamecano 67'. Bayern's first win in four games.",
+  "caption": "🔥 Bayern 6–1 Hertha Berlin.\n\nAleksandar Pavlovic scored a hat-trick in the DFB-Pokal and Bayern ended a three-game winless run in style. Michael Olise scored after two minutes.\n\nAre Bayern back? 👇\n\n#FCBayern #Pavlovic #DFBPokal"
+ },
+ {
+  "id": "03-copa-upsets",
+  "time": "2026-12-02T13:45:00",
+  "sport": "football",
+  "league": "copadelrey",
+  "kind": "list",
+  "label": "COPA DEL REY · TUESDAY",
+  "headline": "Four LaLiga clubs knocked out by lower-league sides",
+  "rows": [
+   [
+    "Antequera 2-0 Levante",
+    "FT",
+    "Gené, Destiny"
+   ],
+   [
+    "CE Europa 4-4 Rayo",
+    "4-3 pens",
+    "Noureddine hat-trick"
+   ],
+   [
+    "Cartagena 4-3 Elche",
+    "AET",
+    "from 0-3 down"
+   ],
+   [
+    "Reus 3-1 Racing",
+    "FT",
+    "Vaz scores twice"
+   ]
+  ],
+  "sub": "Cartagena trailed Elche 3-0 after 40 minutes and won it with a 108th-minute penalty.",
+  "caption": "😱 Cup chaos in Spain.\n\nLevante, Rayo Vallecano, Elche and Racing Santander are all out of the Copa del Rey. Cartagena came from 3-0 down to beat Elche 4-3 after extra time, and CE Europa's Khalid Noureddine scored a hat-trick against Rayo.\n\nBest cup shock of the night? 👇\n\n#CopaDelRey #LaLiga #Rayo"
+ },
+ {
+  "id": "04-pl-top-five",
+  "time": "2026-12-02T14:40:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · TONIGHT",
+  "headline": "The top five all play tonight",
+  "rows": [
+   [
+    "1 Arsenal",
+    "29 pts",
+    "at Brentford"
+   ],
+   [
+    "2 Man City",
+    "23 pts",
+    "v Leeds"
+   ],
+   [
+    "3 Brighton",
+    "22 pts",
+    "at Bournemouth"
+   ],
+   [
+    "4 Liverpool",
+    "22 pts",
+    "v Sunderland"
+   ],
+   [
+    "5 Bournemouth",
+    "21 pts",
+    "v Brighton"
+   ]
+  ],
+  "sub": "Arsenal lead by six. Kick-offs 19:30 and 20:15 GMT (2:30 and 3:15pm ET).",
+  "caption": "📊 Every team in the Premier League top five plays tonight.\n\nArsenal (29 pts) go to Brentford, Man City (23) host Leeds, and Bournemouth v Brighton is 5th against 3rd.\n\nWill Arsenal still be six clear tomorrow? 👇\n\n#PremierLeague #Arsenal #ManCity"
+ },
+ {
+  "id": "05-newcastle-manutd",
+  "time": "2026-12-02T16:30:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "headline",
+  "label": "PREMIER LEAGUE · TONIGHT",
+  "venue": "St James' Park",
+  "headline": "Man United go to Newcastle in the bottom three",
+  "sub": "19th on 8 points. Kick-off 20:15 GMT / 3:15pm ET at St James' Park.",
+  "stat": [
+   "1",
+   "league win in 12 games"
+  ],
+  "caption": "😬 Newcastle v Man United tonight, and United are in the relegation zone.\n\nOne league win in 12, eight points, 19th. Newcastle are 12th on 16.\n\nYour score prediction? 👇\n\n#NUFC #MUFC #PremierLeague"
+ },
+ {
+  "id": "06-inter-genoa",
+  "time": "2026-12-02T17:25:00",
+  "sport": "football",
+  "league": "coppa",
+  "kind": "score",
+  "label": "COPPA ITALIA · TUESDAY",
+  "home": "Inter Milan",
+  "homeScore": 1,
+  "away": "Genoa",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+  "venue": "San Siro",
+  "headline": "Pavard's header is enough for Inter",
+  "sub": "Benjamin Pavard 33', from a Henrikh Mkhitaryan assist.",
+  "caption": "⚫🔵 Inter 1–0 Genoa in the Coppa Italia.\n\nBenjamin Pavard headed in from close range after 33 minutes and that was the only goal at San Siro.\n\nCan Inter win the cup this season? 👇\n\n#Inter #CoppaItalia #Pavard"
+ },
+ {
+  "id": "07-real-sociedad-real",
+  "time": "2026-12-02T19:15:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "headline",
+  "label": "LALIGA · TONIGHT",
+  "venue": "Reale Arena",
+  "headline": "Real Madrid at Real Sociedad, then Barça v Atlético",
+  "sub": "Real (33 pts) kick off at 18:00 GMT / 1pm ET. Leaders Barça (39) host 2nd-placed Atlético (34) at 20:30 GMT.",
+  "caption": "🔥 Huge night in LaLiga.\n\nThird-placed Real Madrid visit Real Sociedad first, then leaders Barcelona host Atlético Madrid, first v second.\n\nHow does the top three look after tonight? 👇\n\n#LaLiga #RealMadrid #Barca"
+ },
+ {
+  "id": "08-pokal-tonight",
+  "time": "2026-12-02T20:10:00",
+  "sport": "football",
+  "league": "pokal",
+  "kind": "list",
+  "label": "DFB-POKAL · TONIGHT",
+  "headline": "Leverkusen v Leipzig and Frankfurt v Dortmund",
+  "rows": [
+   [
+    "Leverkusen v Leipzig",
+    "17:00 GMT",
+    "12pm ET"
+   ],
+   [
+    "Kaiserslautern v Freiburg",
+    "17:00 GMT",
+    "12pm ET"
+   ],
+   [
+    "Frankfurt v Dortmund",
+    "19:45 GMT",
+    "2:45pm ET"
+   ],
+   [
+    "Bochum v Augsburg",
+    "19:45 GMT",
+    "2:45pm ET"
+   ]
+  ],
+  "sub": "Bayern, Stuttgart, Kiel and Darmstadt went through on Tuesday.",
+  "caption": "🏆 Two big DFB-Pokal ties tonight.\n\nLeverkusen host RB Leipzig, then Frankfurt face Dortmund. Bayern, Stuttgart, Holstein Kiel and Darmstadt are already through.\n\nWho goes through: Frankfurt or Dortmund? 👇\n\n#DFBPokal #BVB #Leverkusen"
+ },
+ {
+  "id": "09-sixers-grizzlies",
+  "time": "2026-12-02T22:00:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · TUESDAY",
+  "home": "76ers",
+  "homeScore": 103,
+  "away": "Grizzlies",
+  "awayScore": 97,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+  "venue": "Xfinity Mobile Arena",
+  "headline": "Sixers close on a 15-2 run to beat Memphis",
+  "sub": "Maxey 29 and the go-ahead steal, LeBron 20, Embiid 14 & 11. Philadelphia (17-5) lead the East.",
+  "caption": "🔔 76ers 103, Grizzlies 97.\n\nTyrese Maxey stole the ball for the go-ahead layup, LeBron James hit the dagger and Philly closed on a 15-2 run. Eight wins in 10 for the East leaders.\n\nAre the Sixers the best team in the East? 👇\n\n#Sixers #Maxey #NBA"
+ },
+ {
+  "id": "10-klay-ray-allen",
+  "time": "2026-12-02T22:55:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "headline",
+  "label": "NBA · RECORD WATCH",
+  "headline": "Klay Thompson is ONE three away from Ray Allen",
+  "sub": "Seven 3s in Miami's 105-100 win over Atlanta. One more ties Allen for No. 3 on the NBA's all-time list.",
+  "stat": [
+   "2,972",
+   "career 3-pointers"
+  ],
+  "caption": "🎯 Klay Thompson hit seven 3-pointers in the Heat's 105–100 win over the Hawks.\n\nThat's 2,972 in his career, ONE shy of tying Ray Allen for third all-time. Miami host Washington on Thursday.\n\nGreatest shooter ever after Steph? 👇\n\n#Klay #HeatCulture #NBA"
+ },
+ {
+  "id": "11-bulls-knicks",
+  "time": "2026-12-03T00:45:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · TUESDAY",
+  "home": "Bulls",
+  "homeScore": 123,
+  "away": "Knicks",
+  "awayScore": 117,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+  "venue": "United Center",
+  "headline": "Bulls erase a 17-point deficit for a 4th straight win",
+  "sub": "Matas Buzelis and Jalen Smith 26 each. Chicago are 7-3 since a 1-9 start.",
+  "caption": "🐂 Bulls 123, Knicks 117.\n\nChicago were 17 down in the third quarter. Matas Buzelis and Jalen Smith scored 26 each and the Bulls won a fourth straight. The champion Knicks have lost three in a row.\n\nAre the Bulls for real? 👇\n\n#Bulls #Knicks #NBA"
+ },
+ {
+  "id": "12-avs-bruins",
+  "time": "2026-12-03T02:35:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · TUESDAY",
+  "home": "Bruins",
+  "homeScore": 3,
+  "away": "Avalanche",
+  "awayScore": 6,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+  "venue": "TD Garden",
+  "headline": "Makar scores twice as the Avs win a 5th straight",
+  "sub": "Landeskog 1G 2A. Colorado are winning without Nathan MacKinnon, out at least 12 weeks.",
+  "caption": "🏔️ Avalanche 6, Bruins 3.\n\nCale Makar scored twice and Gabriel Landeskog had a goal and two assists. Five wins in a row for Colorado, even without MacKinnon. It spoiled Boston's night: the Bruins retired Patrice Bergeron's No. 37 before the game.\n\nHow far can the Avs go without MacKinnon? 👇\n\n#GoAvsGo #NHLBruins #NHL"
+ },
+ {
+  "id": "13-nba-tonight",
+  "time": "2026-12-03T03:30:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "list",
+  "label": "NBA · TONIGHT",
+  "headline": "11 NBA games tonight",
+  "rows": [
+   [
+    "Nuggets at 76ers",
+    "7:00pm ET",
+    "00:00 GMT"
+   ],
+   [
+    "Grizzlies at Pistons",
+    "7:00pm ET",
+    "00:00 GMT"
+   ],
+   [
+    "Knicks at Bucks",
+    "8:00pm ET",
+    "01:00 GMT"
+   ],
+   [
+    "Lakers at Pelicans",
+    "8:00pm ET",
+    "01:00 GMT"
+   ],
+   [
+    "Raptors at Spurs",
+    "8:00pm ET",
+    "01:00 GMT"
+   ]
+  ],
+  "sub": "Also: Hornets at Celtics, Magic at Mavericks, Nets at Thunder, Pacers at Hawks, Kings at Suns, Wolves at Clippers.",
+  "caption": "🏀 11 NBA games tonight.\n\nThe East-leading 76ers host Jokic's Nuggets, the champion Knicks visit Milwaukee and the 17-5 Spurs host Toronto.\n\nWhich game are you watching? 👇\n\n#NBA #Sixers #Knicks"
+ },
+ {
+  "id": "14-cfp-top-ten",
+  "time": "2026-12-03T05:20:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "list",
+  "label": "COLLEGE FOOTBALL · CFP RANKINGS",
+  "headline": "CFP top 7 before championship weekend",
+  "rows": [
+   [
+    "1 Georgia",
+    "11-1",
+    "SEC v Texas"
+   ],
+   [
+    "2 Utah",
+    "12-0",
+    "Big 12 v Texas Tech"
+   ],
+   [
+    "3 Texas",
+    "10-2",
+    "SEC at Georgia"
+   ],
+   [
+    "4 Notre Dame",
+    "11-1",
+    "idle"
+   ],
+   [
+    "5 Tennessee",
+    "10-2",
+    "idle"
+   ],
+   [
+    "6 Miami",
+    "11-1",
+    "ACC v Wake Forest"
+   ],
+   [
+    "7 Wake Forest",
+    "11-1",
+    "ACC at Miami"
+   ]
+  ],
+  "sub": "No. 11 Indiana and No. 14 UCLA meet for the Big Ten title on Saturday.",
+  "caption": "🏈 The CFP top 7 heading into championship weekend.\n\nGeorgia stay No. 1, unbeaten Utah are No. 2, and No. 1 Georgia play No. 3 Texas for the SEC title on Saturday.\n\nWho's your national champion pick? 👇\n\n#CFP #CollegeFootball #GoDawgs"
+ },
+ {
+  "id": "15-chiefs-rams",
+  "time": "2026-12-03T07:10:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "headline",
+  "label": "NFL · THURSDAY NIGHT FOOTBALL",
+  "venue": "SoFi Stadium",
+  "headline": "Chiefs at Rams on Thursday Night Football",
+  "sub": "8-3 Kansas City visit 7-4 Los Angeles. 8:15pm ET Thursday (01:15 GMT Friday) at SoFi Stadium.",
+  "caption": "🏈 Chiefs at Rams on Thursday night.\n\nKansas City (8-3) are one of four AFC teams at 8-3, two games behind the 10-1 Bills. The Rams (7-4) are chasing the 10-1 49ers in the NFC West.\n\nWho wins? 👇\n\n#ChiefsKingdom #RamsHouse #TNF"
+ },
+ {
+  "id": "16-f1-abu-dhabi",
+  "time": "2026-12-03T09:00:00",
+  "sport": "racing",
+  "league": "f1",
+  "kind": "headline",
+  "label": "F1 · ABU DHABI GP",
+  "headline": "The F1 season ends in Abu Dhabi on Sunday",
+  "sub": "Race 24 of 24. Kimi Antonelli is already champion: he sealed the title in Mexico City at 20 years and 68 days.",
+  "caption": "🏁 One race left in the 2026 F1 season: Abu Dhabi, this Sunday.\n\nKimi Antonelli is already world champion, the youngest in F1 history. Five titles have been decided at Yas Marina, but not this one.\n\nWho wins the finale? 👇\n\n#F1 #AbuDhabiGP #Antonelli"
+ }
+]
