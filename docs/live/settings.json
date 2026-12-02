@@ -454,9 +454,12 @@
    }
   },
   "10": {
-   "league": "col",
-   "event": "401936046",
-   "note": "América de Cali vs Millonarios, 2026-12-02T01:30:00Z",
+   "league": "nhl",
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Tuesday, December 1",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
   "11": {
