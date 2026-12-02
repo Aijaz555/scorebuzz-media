@@ -26,55 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "9": {
-   "league": "nba",
-   "event": "401910074",
-   "note": "Portland Trail Blazers vs Minnesota Timberwolves, 2026-12-02T04:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Trail Blazers have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-6",
-       "a": "15-6"
-      },
-      {
-       "k": "West seed",
-       "h": "5th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "W4",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWW",
-       "a": "WWWLW"
-      }
-     ],
-     "note": "Season series: MIN leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Timberwolves stop it?"
-    ]
-   }
-  },
   "12": {
    "league": "nba",
    "event": null,
