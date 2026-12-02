@@ -26,50 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "nba",
-   "event": "401910071",
-   "note": "Chicago Bulls vs New York Knicks, 2026-12-02T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: NY leads series 2-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-12",
-       "a": "12-8"
-      },
-      {
-       "k": "East seed",
-       "h": "10th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "6-4"
-      }
-     ],
-     "note": "Season series: NY leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "NY leads series 2-0"
-    ]
-   }
-  },
   "2": {
    "league": "nhl",
    "event": "401892837",
