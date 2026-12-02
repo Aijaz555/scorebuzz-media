@@ -263,55 +263,6 @@
     ]
    }
   },
-  "7": {
-   "league": "nhl",
-   "event": "401892835",
-   "note": "Boston Bruins vs Colorado Avalanche, 2026-12-02T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Avalanche have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "16-9-1",
-       "a": "16-7-3"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "5th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W4"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5-0",
-       "a": "7-1-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLLW",
-       "a": "LWWWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Bruins stop it?"
-    ]
-   }
-  },
   "8": {
    "league": "nhl",
    "event": "401892836",
