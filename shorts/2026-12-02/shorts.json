@@ -810,5 +810,198 @@
    }
   ],
   "fbtext": "🏈 Two NFL teams are 10-1: the Bills and the 49ers.\n\nFour AFC teams sit at 8-3 behind Buffalo, and the Bears (9-2) are chasing San Francisco in the NFC. Chiefs at Rams on Thursday night.\n\nWho finishes No. 1? 👇\n\n#NFL #BillsMafia #Reels"
+ },
+ {
+  "id": "s08-avs-no-mackinnon",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "hype",
+  "fb": "2026-12-03T06:15:00",
+  "title": "Avalanche Win 5 Straight Without MacKinnon 🏒 #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "venue": "TD Garden",
+  "thumb": {
+   "kicker": "NHL · Avalanche",
+   "big": "5",
+   "hook": "straight, no *MacKinnon*",
+   "sticker": "WIN STREAK",
+   "emoji": "🏔️"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NHL · Colorado Avalanche",
+    "title": "No MacKinnon. No problem?",
+    "sub": "Their top scorer is out at least 12 weeks"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "Tuesday · TD Garden",
+    "home": "Bruins",
+    "homeAbbr": "BOS",
+    "homeScore": 3,
+    "away": "Avalanche",
+    "awayAbbr": "COL",
+    "awayScore": 6,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Cale Makar",
+    "value": 2,
+    "unit": "goals",
+    "text": "Including a late empty-netter"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Gabriel Landeskog",
+    "value": 3,
+    "unit": "points",
+    "text": "One goal, two assists"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Colorado's win streak",
+    "value": 5,
+    "unit": "games",
+    "text": "Their best of the season. Now 17-7-3"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "How far can the Avs go?",
+    "sub": "Follow ScoreBuzz for NHL scores"
+   }
+  ],
+  "fbtext": "🏔️ The Avalanche have won FIVE straight, without Nathan MacKinnon.\n\nCale Makar scored twice and Gabriel Landeskog had three points in a 6–3 win in Boston, on the night the Bruins retired Patrice Bergeron's No. 37.\n\nCan Colorado keep it up without MacKinnon? 👇\n\n#GoAvsGo #Makar #Reels"
+ },
+ {
+  "id": "s06-nba-tuesday-board",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2026-12-03T01:40:00",
+  "title": "NBA Scores Last Night: Bulls Stun Knicks, Jazz Win at Golden State 🏀 #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NBA · Tuesday",
+   "big": "8",
+   "hook": "games, *every* score",
+   "sticker": "FINAL",
+   "emoji": "🏀"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 17.4,
+    "kicker": "NBA · Tuesday 1 December",
+    "title": "Last night's scores",
+    "badge": "FINAL",
+    "first": 1.0,
+    "step": 1.9,
+    "rows": [
+     {
+      "home": "Cavaliers",
+      "homeAbbr": "CLE",
+      "hs": 107,
+      "away": "Pacers",
+      "awayAbbr": "IND",
+      "as": 124,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+     },
+     {
+      "home": "76ers",
+      "homeAbbr": "PHI",
+      "hs": 103,
+      "away": "Grizzlies",
+      "awayAbbr": "MEM",
+      "as": 97,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+     },
+     {
+      "home": "Heat",
+      "homeAbbr": "MIA",
+      "hs": 105,
+      "away": "Hawks",
+      "awayAbbr": "ATL",
+      "as": 100,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+     },
+     {
+      "home": "Bulls",
+      "homeAbbr": "CHI",
+      "hs": 123,
+      "away": "Knicks",
+      "awayAbbr": "NY",
+      "as": 117,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+     },
+     {
+      "home": "Rockets",
+      "homeAbbr": "HOU",
+      "hs": 119,
+      "away": "Raptors",
+      "awayAbbr": "TOR",
+      "as": 114,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+     },
+     {
+      "home": "Suns",
+      "homeAbbr": "PHX",
+      "hs": 94,
+      "away": "Clippers",
+      "awayAbbr": "LAC",
+      "as": 104,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+     },
+     {
+      "home": "Warriors",
+      "homeAbbr": "GS",
+      "hs": 110,
+      "away": "Jazz",
+      "awayAbbr": "UTAH",
+      "as": 114,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+     },
+     {
+      "home": "Blazers",
+      "homeAbbr": "POR",
+      "hs": 104,
+      "away": "Wolves",
+      "awayAbbr": "MIN",
+      "as": 113,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Biggest result of the night?",
+    "sub": "Follow ScoreBuzz for NBA scores"
+   }
+  ],
+  "fbtext": "🏀 Tuesday's NBA scores in 20 seconds.\n\nThe Bulls came back from 17 down to beat the Knicks, the 4-17 Jazz won at Golden State and the Rockets made it five straight.\n\nBiggest result of the night? 👇\n\n#NBA #Bulls #Reels"
  }
 ]
