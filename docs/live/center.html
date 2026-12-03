@@ -581,10 +581,21 @@ function render(s, sb) {
   const gsId = ((SITEFIX[c.id]?.p || '').match(/-(\d{7,})\/?$/) || [])[1];
   // 3 Dec 2026, later (Atl. Paso v Sevilla had a tracker on the site but showed play-by-play here): the tracker index misses games,
   // so the test is the site's live feed: the game's row (its id is the end of the match page's address) carries an in-play id "p"
-  if (wantSite && live && gsId && Date.now() - TRKIDX.t > 60e3) { TRKIDX.t = Date.now(); const k = gsId.slice(-7); fetch(`https://scorebuzz.net/api/live/football.json`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (!j || !j.m) return; const row = j.m.find((x) => String(x.fx) === k || String(x.i) === k); TRKIDX.miss = row && !row.p ? (TRKIDX.miss || 0) + 1 : 0; }).catch(() => {}); }
+  if (FOOT() && live && !OWN && !noSite && Date.now() - TRKIDX.t > 60e3) { TRKIDX.t = Date.now(); const k = gsId ? gsId.slice(-7) : '';
+    // 4 Dec 2026 (Juventus v Sassuolo: tracker data, but no match page on the site): the game's feed row is also found by the two
+    // team names, and when it has an in-play id but no usable match page the stream opens the site's tracker-only page (/trk)
+    const nz = (x) => String(x || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\b(fc|afc|cf|sc|ac|cd|ud|sd|ca|rcd|club|de|real)\b/g, '').replace(/[^a-z ]/g, ' ').trim().replace(/\s+/g, ' ');
+    const nmt = (a, b) => { if (!a || !b) return false; if (a === b) return true; let x = a.split(' '), y = b.split(' '); if (x.length > y.length) [x, y] = [y, x]; return (x.length > 1 || x[0].length >= 3) && x.every((w) => y.some((v) => v.startsWith(w) || (v.length >= 3 && w.startsWith(v)))); };
+    const hn = [H.name, H.nick, shortOf(H), fullOf(H)].map(nz).filter(Boolean), an = [A.name, A.nick, shortOf(A), fullOf(A)].map(nz).filter(Boolean), hit = (v, arr) => arr.some((n) => nmt(nz(v), n));
+    fetch(`https://scorebuzz.net/api/live/football.json`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (!j || !j.m) return;
+      const row = (k && j.m.find((x) => String(x.fx) === k || String(x.i) === k)) || j.m.find((x) => x.s === 'in' && ((hit(x.h, hn) && hit(x.a, an)) || (hit(x.h, an) && hit(x.a, hn))));
+      TRKIDX.row = row || null; TRKIDX.ev = c.id; TRKIDX.miss = k && row && !row.p ? (TRKIDX.miss || 0) + 1 : 0; }).catch(() => {}); }
   const notInIdx = !!(live && gsId && TRKIDX.miss >= 2);
   const trkUrlPre = pre && SITEPRE && !REPLAY ? siteUrl : ''; // same address as the live tracker, so kick-off needs no reload
-  const trkUrl = live && !notInIdx ? siteUrl : '';
+  const feedRow = TRKIDX.ev === c.id ? TRKIDX.row : null, hex = (x) => String(x || '').replace(/[^0-9a-f]/gi, '');
+  const trkOnly = live && FOOT() && !OWN && !noSite && TRK3D && feedRow && feedRow.p && (wantSite ? SITEFIX[c.id]?.p === '' : !SITE[league])
+    ? `https://scorebuzz.net/trk?p=${feedRow.p}&fx=${feedRow.fx || ''}&h=${encodeURIComponent(shortOf(H))}&a=${encodeURIComponent(shortOf(A))}&hc=${hex(H.color)}&ac=${hex(A.color)}${TRK4K ? '&q3d=4k' : TRKHD ? '&q3d=hd' : ''}` : '';
+  const trkUrl = live && !notInIdx ? siteUrl || trkOnly : '';
   // owner, 27 Nov 2026: a game with no tracker shows live play-by-play in the tracker's place (never an empty or error box)
   const noTrk = NOTRK || (wantSite ? SITEFIX[c.id]?.p === '' || notInIdx : !OWN && !noSite && !SITE[league]);
   const feedOn = live && !trkUrl && noTrk && PALL.length > 0;
@@ -618,7 +629,7 @@ function render(s, sb) {
   ${side(R, L, 'a')}
   <div class="bot">${evs.map((e) => gameCell(e, e.id === c.id)).join('')}<div class="sub"><div class="bz">Score<b>Buzz</b><span>scorebuzz.net</span></div><div class="btn">SUBSCRIBE</div></div></div>`;
   placeTracker(ST?.trk ? '' : trkUrl || trkUrlPre, !trkUrl && !!trkUrlPre);      // a report covers the tracker box: the site layer hides (its page stays loaded)
-  trackerChip(trkUrl && FOOT() && !ST?.trk ? { H, A, clk } : null);
+  trackerChip(trkUrl && !trkOnly && FOOT() && !ST?.trk ? { H, A, clk } : null);
   if (VOICE && !FOOT()) commentary(all, H, A, per, pre, fin);
 }
 // ---- DEMO: spoken commentary (&voice=1). Turns each new play into a short line and reads it with the browser's own voice. ----
@@ -711,6 +722,15 @@ function placeTracker(url, isPre) {
   const box = $('trk'); if (!box || !url) { if (trkF) trkF.parentNode.style.display = 'none'; return; }
   if (!trkF) { const L = document.createElement('div'); L.id = 'trkL'; trkF = document.createElement('iframe'); L.appendChild(trkF); const sl = document.createElement('div'); sl.id = 'simL'; sl.textContent = 'SIMULATION · drawn from live data · not match footage'; L.appendChild(sl); document.body.appendChild(L); }
   { const sl = document.getElementById('simL'); if (sl) sl.style.display = SIML && !isPre ? 'block' : 'none'; }
+  if (/\/trk\?/.test(url)) {      // the site's tracker-only page fills the box as it is: no crop, no re-anchoring
+    if (trkSrc !== url) { trkSrc = url; trkF.src = url; trkAt = Date.now(); }
+    trkF.parentNode.style.display = 'block'; { const sl = document.getElementById('simL'); if (sl) sl.style.display = SIML ? 'block' : 'none'; }
+    const left = box.offsetLeft + box.offsetParent.offsetLeft + box.clientLeft, top = box.offsetTop + box.offsetParent.offsetTop, w = box.clientWidth, h = box.clientHeight;
+    Object.assign(trkF.parentNode.style, { left: left + 'px', top: top + 'px', width: w + 'px', height: h + 'px', borderRadius: '' });
+    Object.assign(trkF.style, { width: w + 'px', height: h + 'px', left: '0px', top: '0px', transform: 'none' });
+    return;
+  }
+  trkF.style.width = '';
   if (trkSrc !== url) { trkSrc = url; trkF.src = url + '#trkSlot'; trkAt = Date.now(); }
   // owner 18 Nov 2026: after an hour or two the site's content above the tracker changes height, so the anchor scroll drifts
   // (stream showed the score card or the stats table instead of the tracker). Re-anchor every 20 s: a fragment-only change
