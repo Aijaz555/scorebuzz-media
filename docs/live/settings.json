@@ -28,146 +28,146 @@
  "slots": {
   "1": {
    "league": "mls",
-   "event": "401933719",
-   "note": "New England Revolution vs Philadelphia Union, 2026-12-03T00:00:00Z",
+   "event": "401933715",
+   "note": "San Jose Earthquakes vs Houston Dynamo FC, 2026-12-03T03:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "MLS",
-    "strap": "3rd v 6th in the MLS",
+    "tag": "European places",
+    "strap": "4th v 5th, 1 point apart",
     "mod": {
      "type": "table",
      "title": "MLS · as it stands",
-     "h": "189",
-     "a": "10739",
+     "h": "191",
+     "a": "6077",
      "rows": [
       {
-       "id": "18986",
-       "n": "Nashville",
+       "id": "9727",
+       "n": "Vancouver",
        "p": 34,
-       "gd": 46,
-       "gf": 71,
-       "pts": 77
+       "gd": 40,
+       "gf": 74,
+       "pts": 64
       },
       {
-       "id": "20232",
-       "n": "Miami",
+       "id": "185",
+       "n": "Dallas",
        "p": 34,
-       "gd": 21,
-       "gf": 80,
-       "pts": 60
-      },
-      {
-       "id": "189",
-       "n": "New England",
-       "p": 34,
-       "gd": 8,
-       "gf": 55,
+       "gd": 11,
+       "gf": 62,
        "pts": 58
       },
       {
-       "id": "182",
-       "n": "Chicago",
+       "id": "21812",
+       "n": "St. Louis",
        "p": 34,
-       "gd": 10,
-       "gf": 64,
-       "pts": 55
-      },
-      {
-       "id": "21300",
-       "n": "Charlotte",
-       "p": 34,
-       "gd": 15,
-       "gf": 66,
+       "gd": 11,
+       "gf": 59,
        "pts": 54
       },
       {
-       "id": "10739",
-       "n": "Philadelphia",
+       "id": "191",
+       "n": "San Jose",
        "p": 34,
-       "gd": 14,
-       "gf": 66,
-       "pts": 50
+       "gd": 6,
+       "gf": 57,
+       "pts": 52
       },
       {
-       "id": "183",
-       "n": "Columbus",
+       "id": "6077",
+       "n": "Houston",
        "p": 34,
-       "gd": 7,
-       "gf": 59,
+       "gd": 0,
+       "gf": 43,
+       "pts": 51
+      },
+      {
+       "id": "18966",
+       "n": "LAFC",
+       "p": 34,
+       "gd": 12,
+       "gf": 52,
        "pts": 47
       },
       {
-       "id": "12011",
-       "n": "Orlando",
+       "id": "9723",
+       "n": "Portland",
        "p": 34,
-       "gd": -15,
-       "gf": 63,
+       "gd": 1,
+       "gf": 62,
        "pts": 46
       },
       {
-       "id": "18267",
-       "n": "Cincinnati",
+       "id": "9726",
+       "n": "Seattle",
        "p": 34,
-       "gd": -8,
-       "gf": 67,
+       "gd": -2,
+       "gf": 44,
        "pts": 46
       },
       {
-       "id": "190",
-       "n": "Red Bull NY",
+       "id": "4771",
+       "n": "Salt Lake",
        "p": 34,
-       "gd": -14,
-       "gf": 48,
-       "pts": 42
+       "gd": 1,
+       "gf": 53,
+       "pts": 45
       },
       {
-       "id": "17606",
-       "n": "NYCFC",
+       "id": "17362",
+       "n": "Minnesota",
        "p": 34,
-       "gd": 4,
-       "gf": 49,
-       "pts": 42
+       "gd": -2,
+       "gf": 56,
+       "pts": 44
       },
       {
-       "id": "7318",
-       "n": "Toronto",
+       "id": "187",
+       "n": "LA Galaxy",
        "p": 34,
-       "gd": -15,
-       "gf": 52,
-       "pts": 39
+       "gd": -7,
+       "gf": 50,
+       "pts": 44
       },
       {
-       "id": "18418",
-       "n": "Atlanta",
+       "id": "184",
+       "n": "Colorado",
        "p": 34,
-       "gd": -17,
-       "gf": 43,
-       "pts": 33
+       "gd": -3,
+       "gf": 47,
+       "pts": 43
       },
       {
-       "id": "193",
-       "n": "D.C. United",
+       "id": "22529",
+       "n": "San Diego",
        "p": 34,
-       "gd": -22,
-       "gf": 39,
-       "pts": 33
+       "gd": -6,
+       "gf": 57,
+       "pts": 38
       },
       {
-       "id": "9720",
-       "n": "CF Montréal",
+       "id": "20906",
+       "n": "Austin",
        "p": 34,
-       "gd": -32,
-       "gf": 37,
+       "gd": -23,
+       "gf": 42,
+       "pts": 34
+      },
+      {
+       "id": "186",
+       "n": "Kansas City",
+       "p": 34,
+       "gd": -41,
+       "gf": 40,
        "pts": 26
       }
      ]
     }
    },
    "th": {
-    "tag": "MLS",
+    "tag": "European places",
     "headline": [
-     "3rd v 6th",
-     "8 points apart"
+     "4th v 5th",
+     "1 point apart"
     ]
    }
   },
