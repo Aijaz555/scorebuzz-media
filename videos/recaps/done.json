@@ -84,6 +84,7 @@
  },
  "401841340": {
   "day": "2026-12-03",
-  "made": 1796267697
+  "made": 1796267697,
+  "skipped": "two faults. (1) narration wrong in the 'Every shot' scene (1:59-2:12): voice and caption say 'Internacional had 19, 4 on target, and scored with 3 of them' but Internacional scored 2 (Cruzeiro 3-2 Internacional; the 3 goals were Cruzeiro's). Same cause as 401879217: build_recap.js line 119 appends 'and scored with N of them' to the away team's sentence also when the home team is the winner with fewer shots. (2) first goal scene (0:38, Alerrando 24'): the 'Assist: Ronaldo' line is cut off behind the CRU 0-1 INT score box because the three tags wrap onto two rows. Score, thumbnail and shot map counts (18/3 goals, 19/2 goals) were correct. Not published anywhere."
  }
 }
