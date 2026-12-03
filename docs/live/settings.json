@@ -364,16 +364,131 @@
     ]
    }
   },
+  "3": {
+   "league": "par",
+   "event": "401888642",
+   "note": "Rubio Ñú vs Cerro Porteño, 2026-12-03T22:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Paraguayan Primera División",
+    "strap": "11th v 7th in the Paraguayan Primera División",
+    "mod": {
+     "type": "table",
+     "title": "Paraguayan Primera División · as it stands",
+     "h": "10080",
+     "a": "2671",
+     "rows": [
+      {
+       "id": "2675",
+       "n": "Olimpia",
+       "p": 21,
+       "gd": 25,
+       "gf": 41,
+       "pts": 48
+      },
+      {
+       "id": "2670",
+       "n": "Libertad",
+       "p": 21,
+       "gd": 11,
+       "gf": 33,
+       "pts": 39
+      },
+      {
+       "id": "5584",
+       "n": "Nacional",
+       "p": 21,
+       "gd": 16,
+       "gf": 31,
+       "pts": 38
+      },
+      {
+       "id": "7385",
+       "n": "Guaraní",
+       "p": 21,
+       "gd": 6,
+       "gf": 25,
+       "pts": 35
+      },
+      {
+       "id": "7466",
+       "n": "Trinidense",
+       "p": 21,
+       "gd": 11,
+       "gf": 33,
+       "pts": 34
+      },
+      {
+       "id": "6097",
+       "n": "2 de Mayo",
+       "p": 21,
+       "gd": -5,
+       "gf": 20,
+       "pts": 31
+      },
+      {
+       "id": "2671",
+       "n": "Cerro Porteño",
+       "p": 21,
+       "gd": 1,
+       "gf": 25,
+       "pts": 28
+      },
+      {
+       "id": "5583",
+       "n": "Luqueño",
+       "p": 22,
+       "gd": -8,
+       "gf": 29,
+       "pts": 25
+      },
+      {
+       "id": "21313",
+       "n": "Ameliano",
+       "p": 21,
+       "gd": -11,
+       "gf": 21,
+       "pts": 22
+      },
+      {
+       "id": "22517",
+       "n": "Dep. Recoleta",
+       "p": 22,
+       "gd": -13,
+       "gf": 26,
+       "pts": 20
+      },
+      {
+       "id": "10080",
+       "n": "Rubio Ñú",
+       "p": 21,
+       "gd": -18,
+       "gf": 23,
+       "pts": 17
+      },
+      {
+       "id": "17671",
+       "n": "San Lorenzo",
+       "p": 21,
+       "gd": -15,
+       "gf": 19,
+       "pts": 15
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Paraguayan Primera División",
+    "headline": [
+     "11th v 7th",
+     "11 points apart"
+    ]
+   }
+  },
   "4": {
    "league": "copadelrey",
    "event": "401936409",
    "note": "Atlético Paso vs Sevilla, 2026-12-03T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "5": {
-   "league": "copadelrey",
-   "event": "401936420",
-   "note": "Real Ávila vs Getafe, 2026-12-03T18:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "6": {
