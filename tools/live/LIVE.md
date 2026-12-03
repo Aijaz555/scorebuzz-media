@@ -973,3 +973,4 @@ period: 1 = football half-time, 2 = NBA/NFL half-time, 1 or 2 = NHL intermission
 - 3 Dec 2026 11:43 UTC run: no planner actions. Nothing live, no streamcheck/thumbnails; end watch idle. Nothing skipped.
 - 3 Dec 2026 12:43 UTC run: assigned and scheduled on ScoreBuzz (main) Slot 1 Al Shabab-Al Ettifaq (14:10) and Slot 2 Al Taawoun-Abha (14:15) (Saudi Pro League). Nothing live, no streamcheck/thumbnails; end watch idle. Nothing skipped.
 - 3 Dec 2026 13:42 UTC run: no planner actions; Slots 1-2 (Saudi Pro League) still scheduled for 14:10/14:15. Nothing live, no streamcheck/thumbnails; end watch idle. Nothing skipped.
+- 3 Dec 2026 14:42 UTC run: no planner actions. Streamcheck Slots 1 Al Shabab-Al Ettifaq, 2 Al Taawoun-Abha correct (pre-match, line-ups and form guide). Thumbnails skipped (live_thumbs 21:43 run failed). End watch saw no finals by 15:30 (Saudi games in play). 2 live (ScoreBuzz, both secondary). Nothing skipped.
