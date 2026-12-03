@@ -25,17 +25,7 @@
  ],
  "top25": 15,
  "pin": null,
- "slots": {
-  "3": {
-   "league": "nba",
-   "event": null,
-   "multi": "nba",
-   "board": "nba",
-   "boardRank": "nba",
-   "note": "NBA all games, Wednesday, December 2",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  }
- },
+ "slots": {},
  "fit": {
   "win": true,
   "fit": "fill"
