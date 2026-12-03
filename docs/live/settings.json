@@ -26,6 +26,159 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "bol",
+   "event": "401930031",
+   "note": "San Antonio Bulo Bulo vs GV San José, 2026-12-03T19:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "13th v 16th: both in the bottom six",
+    "mod": {
+     "type": "table",
+     "title": "Bolivian División Profesional · as it stands",
+     "h": "22137",
+     "a": "22174",
+     "rows": [
+      {
+       "id": "2681",
+       "n": "Bolívar",
+       "p": 28,
+       "gd": 38,
+       "gf": 66,
+       "pts": 64
+      },
+      {
+       "id": "19425",
+       "n": "Always Ready",
+       "p": 28,
+       "gd": 51,
+       "gf": 72,
+       "pts": 64
+      },
+      {
+       "id": "2687",
+       "n": "Strongest",
+       "p": 28,
+       "gd": 20,
+       "gf": 53,
+       "pts": 52
+      },
+      {
+       "id": "6051",
+       "n": "Real Potosí",
+       "p": 28,
+       "gd": 15,
+       "gf": 36,
+       "pts": 46
+      },
+      {
+       "id": "2682",
+       "n": "Oriente",
+       "p": 28,
+       "gd": 5,
+       "gf": 45,
+       "pts": 42
+      },
+      {
+       "id": "6046",
+       "n": "Aurora",
+       "p": 27,
+       "gd": 6,
+       "gf": 40,
+       "pts": 42
+      },
+      {
+       "id": "10311",
+       "n": "N Potosí",
+       "p": 28,
+       "gd": 13,
+       "gf": 49,
+       "pts": 40
+      },
+      {
+       "id": "9497",
+       "n": "Guabirá",
+       "p": 28,
+       "gd": -9,
+       "gf": 43,
+       "pts": 37
+      },
+      {
+       "id": "20889",
+       "n": "CI Petrolero",
+       "p": 27,
+       "gd": -7,
+       "gf": 38,
+       "pts": 34
+      },
+      {
+       "id": "6047",
+       "n": "Blooming",
+       "p": 28,
+       "gd": -2,
+       "gf": 35,
+       "pts": 34
+      },
+      {
+       "id": "21379",
+       "n": "Univ. de Vinto",
+       "p": 28,
+       "gd": -11,
+       "gf": 38,
+       "pts": 31
+      },
+      {
+       "id": "22523",
+       "n": "Real Oruro",
+       "p": 28,
+       "gd": -27,
+       "gf": 43,
+       "pts": 31
+      },
+      {
+       "id": "22137",
+       "n": "Bulo Bulo",
+       "p": 27,
+       "gd": -27,
+       "gf": 28,
+       "pts": 27
+      },
+      {
+       "id": "130875",
+       "n": "ABB",
+       "p": 28,
+       "gd": -16,
+       "gf": 44,
+       "pts": 26
+      },
+      {
+       "id": "20890",
+       "n": "Tomayapo",
+       "p": 28,
+       "gd": -28,
+       "gf": 20,
+       "pts": 24
+      },
+      {
+       "id": "22174",
+       "n": "GV San José",
+       "p": 27,
+       "gd": -21,
+       "gf": 32,
+       "pts": 20
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Relegation fight",
+    "headline": [
+     "13th v 16th",
+     "at the bottom"
+    ]
+   }
+  },
   "3": {
    "league": "ksa",
    "event": "401900867",
