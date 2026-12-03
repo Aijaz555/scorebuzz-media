@@ -563,7 +563,7 @@ function render(s, sb) {
   let pbp = P.length && !pre ? P.map(playCard).join('')
     : info.map(([k, v]) => `<div class="pl" style="--nc:#24366e"><div class="l0"><span>${esc(k)}</span></div><div class="l2" style="font-size:26px;font-weight:700;margin-top:6px">${esc(v)}</div></div>`).join('');
   // ---- tracker: website tracker while in play, built-in shot map otherwise ----
-  const slug = (x) => String(x || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  const slug = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-')      /* 3 Dec 2026: accents folded (Real Ávila = real-avila) */.replace(/^-+|-+$/g, '');
   const shortOf = (T) => sbEv?.competitions?.[0]?.competitors?.find((x) => String(x.team.id) === T.id)?.team?.shortDisplayName || T.nick;
   const fullOf = (T) => sbEv?.competitions?.[0]?.competitors?.find((x) => String(x.team.id) === T.id)?.team?.displayName || '';
   // the match page's real address is looked up (siteFind): the site names some pages with its own short names or ids
@@ -579,7 +579,9 @@ function render(s, sb) {
   // the index is read every minute, so the tracker comes back as soon as the game gets one
   // (two misses in a row, so one late index refresh doesn't drop a working tracker)
   const gsId = ((SITEFIX[c.id]?.p || '').match(/-(\d{7,})\/?$/) || [])[1];
-  if (wantSite && live && gsId && Date.now() - TRKIDX.t > 60e3) { TRKIDX.t = Date.now(); fetch(`https://scorebuzz.net/api/tracker-index`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.matches) TRKIDX.miss = j.matches[gsId] ? 0 : (TRKIDX.miss || 0) + 1; }).catch(() => {}); }
+  // 3 Dec 2026, later (Atl. Paso v Sevilla had a tracker on the site but showed play-by-play here): the tracker index misses games,
+  // so the test is the site's live feed: the game's row (its id is the end of the match page's address) carries an in-play id "p"
+  if (wantSite && live && gsId && Date.now() - TRKIDX.t > 60e3) { TRKIDX.t = Date.now(); const k = gsId.slice(-7); fetch(`https://scorebuzz.net/api/live/football.json`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (!j || !j.m) return; const row = j.m.find((x) => String(x.fx) === k || String(x.i) === k); TRKIDX.miss = row && !row.p ? (TRKIDX.miss || 0) + 1 : 0; }).catch(() => {}); }
   const notInIdx = !!(live && gsId && TRKIDX.miss >= 2);
   const trkUrlPre = pre && SITEPRE && !REPLAY ? siteUrl : ''; // same address as the live tracker, so kick-off needs no reload
   const trkUrl = live && !notInIdx ? siteUrl : '';
