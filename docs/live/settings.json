@@ -321,51 +321,47 @@
     ]
    }
   },
-  "8": {
+  "6": {
    "league": "nba",
-   "event": "401910077",
-   "note": "Philadelphia 76ers vs Denver Nuggets, 2026-12-03T00:00:00Z",
+   "event": "401910085",
+   "note": "Atlanta Hawks vs Indiana Pacers, 2026-12-03T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "NBA",
-    "strap": "76ers 17-5, Nuggets 11-8",
+    "tag": "Season series",
+    "strap": "Season series: ATL leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "17-5",
-       "a": "11-8"
+       "h": "13-7",
+       "a": "7-14"
       },
       {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "8th"
+       "k": "East seed",
+       "h": "4th",
+       "a": "11th"
       },
       {
        "k": "Streak",
-       "h": "W1",
-       "a": "L2"
+       "h": "L1",
+       "a": "W1"
       },
       {
        "k": "Last 10",
-       "h": "8-2",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLW",
-       "a": "WLWLL"
+       "h": "7-3",
+       "a": "4-6"
       }
      ],
-     "note": "Season series: first meeting"
+     "note": "Season series: ATL leads series 1-0"
     }
    },
    "th": {
-    "tag": "NBA",
+    "tag": "Season series",
     "headline": [
-     "17-5 v 11-8"
+     "Meeting two",
+     "ATL leads series 1-0"
     ]
    }
   },
