@@ -171,6 +171,55 @@
     ]
    }
   },
+  "2": {
+   "league": "nhl",
+   "event": "401892842",
+   "note": "Utah Mammoth vs Winnipeg Jets, 2026-12-03T02:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: WPG leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-11-3",
+       "a": "14-11-4"
+      },
+      {
+       "k": "West seed",
+       "h": "7th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-3-2",
+       "a": "6-3-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLW",
+       "a": "WWWLL"
+      }
+     ],
+     "note": "Season series: WPG leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "WPG leads series 1-0"
+    ]
+   }
+  },
   "3": {
    "league": "nba",
    "event": null,
@@ -321,55 +370,6 @@
     "headline": [
      "Five defeats in a row",
      "can the Canadiens end it?"
-    ]
-   }
-  },
-  "12": {
-   "league": "nba",
-   "event": "401910078",
-   "note": "Boston Celtics vs Charlotte Hornets, 2026-12-03T00:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: BOS leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-8",
-       "a": "5-14"
-      },
-      {
-       "k": "East seed",
-       "h": "5th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "2-8"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLW",
-       "a": "LLLLW"
-      }
-     ],
-     "note": "Season series: BOS leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "BOS leads series 1-0"
     ]
    }
   },
