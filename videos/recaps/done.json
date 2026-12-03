@@ -98,6 +98,7 @@
  },
  "401841339": {
   "day": "2026-12-03",
-  "made": 1796312772
+  "made": 1796312772,
+  "skipped": "narration wrong in the 'Every shot' scene (1:39-1:52): voice and caption say 'Atlético-MG had 14, 4 on target, and scored with 2 of them' but Atlético-MG scored 1 (Bahia 2-1 Atlético-MG; the 2 goals were Bahia's). Same builder fault as 401879217 and 401841340: the 'scored with N of them' clause is attached to the wrong team. Score, thumbnail and the shot map panel (Bahia 12 shots/2 goals, Atlético-MG 14/1) were correct."
  }
 }
