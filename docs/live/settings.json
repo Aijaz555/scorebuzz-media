@@ -419,6 +419,10 @@
    ],
    "ligue1": [
     "401876392"
+   ],
+   "nba": [
+    "401910086",
+    "401910089"
    ]
   },
   "fill": [
@@ -540,7 +544,8 @@
    "bundesliga2",
    "ligue2",
    "league1"
-  ]
+  ],
+  "skipEventsNote_3dec": "Owner, 3 Dec 2026: cover every football game today. Heat v Wizards and Trail Blazers v Jazz get no stream of their own tonight (both stay on the NBA all-games board) so Monterrey v Guadalajara (Liga MX, 08:00 PKT) fits the 16-stream cap. Safe to remove after 4 Dec."
  },
  "gsScores": true,
  "story": true,
