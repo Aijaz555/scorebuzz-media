@@ -184,6 +184,7 @@ const SITE = { champ: 'football/championship', eredivisie: 'football/eredivisie'
 // always <ESPN short names>-<ESPN id>. The site shortens some names ("melbourne-c") and uses its other feed's id for some games
 // ("le-n-vs-cruz-azul-7707398737"). So: try the usual address; if the site says 404, read the league page and take the link for
 // this game (same id, else the same two teams in the same order). p: null = looking, '' = none (built-in tracker shows; retried).
+const TRKIDX = { t: 0, miss: 0 };
 const SITEFIX = {}, BADIMG = (window.BADIMG = {});      // BADIMG is read by the pictures' own onerror, so it sits on window
 async function siteFind(id, guess, hub, home, away) {
   const set = (p) => { SITEFIX[id] = { p, t: Date.now() }; };
@@ -199,9 +200,11 @@ async function siteFind(id, guess, hub, home, away) {
     // every word of ESPN's name is in the site's (club letters like CE, CD, FC, AFC aside).
     const AFX = new Set(['fc', 'cf', 'ce', 'cd', 'ud', 'sd', 'afc', 'sc', 'ac', 'as', 'ss', 'us', 'rc', 'rcd', 'ca', 'cs', 'fk', 'sk', 'sv', 'club', 'de']);
     const core = (w) => w.split('-').filter((x) => x && !AFX.has(x));
+    // 3 Dec 2026 (Al Taawoun v Abha: the site spells it "al-taawon"): long words also match without their vowels
+    const sk = (x) => x.replace(/[aeiouy]/g, ''), wm = (x, y) => y.startsWith(x) || x.startsWith(y) || (x.length >= 5 && y.length >= 5 && sk(x) === sk(y));
     const sim = (site, names) => { if (names.includes(site)) return 3; const a = site.split('-'), ac = core(site);
-      return names.some((n) => { const b = n.split('-'), bc = core(n); return a.every((x) => b.some((y) => y.startsWith(x) || x.startsWith(y)))
-        || (bc.length && bc.some((y) => y.length >= 4) && bc.every((y) => ac.some((x) => x.startsWith(y) || (x.length >= 3 && y.startsWith(x))))); }) ? 1 : 0; };
+      return names.some((n) => { const b = n.split('-'), bc = core(n); return a.every((x) => b.some((y) => wm(x, y)))
+        || (bc.length && bc.some((y) => y.length >= 4) && bc.every((y) => ac.some((x) => x.startsWith(y) || (x.length >= 3 && y.startsWith(x)) || (x.length >= 5 && y.length >= 5 && sk(x) === sk(y))))); }) ? 1 : 0; };
     const c = [];
     for (const m of t.matchAll(new RegExp(`href="/${hub}/(([a-z0-9-]+?)-vs-([a-z0-9-]+)-(\\d{6,}))/"`, 'g'))) {
       if (m[4] === String(id)) return set(`${hub}/${m[1]}/`);
@@ -571,10 +574,17 @@ function render(s, sb) {
   }
   const sitePath = wantSite ? SITEFIX[c.id]?.p : '';
   const siteUrl = sitePath ? `https://scorebuzz.net/${sitePath}${TRK3D ? '?trk=3d' + (TRKGPU ? '&gpu=1' : '') + (TRK4K ? '&q3d=4k' : TRKHD ? '&q3d=hd' : '') : ''}` : '';
+  // 3 Dec 2026 (Al Shabab v Al Ettifaq: the match page had no 3D tracker, so the stream showed the page's preview card): once the
+  // game is live, a match page whose game is not in the site's tracker index counts as "no tracker" and play-by-play fills the box;
+  // the index is read every minute, so the tracker comes back as soon as the game gets one
+  // (two misses in a row, so one late index refresh doesn't drop a working tracker)
+  const gsId = ((SITEFIX[c.id]?.p || '').match(/-(\d{7,})\/?$/) || [])[1];
+  if (wantSite && live && gsId && Date.now() - TRKIDX.t > 60e3) { TRKIDX.t = Date.now(); fetch(`https://scorebuzz.net/api/tracker-index`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (j && j.matches) TRKIDX.miss = j.matches[gsId] ? 0 : (TRKIDX.miss || 0) + 1; }).catch(() => {}); }
+  const notInIdx = !!(live && gsId && TRKIDX.miss >= 2);
   const trkUrlPre = pre && SITEPRE && !REPLAY ? siteUrl : ''; // same address as the live tracker, so kick-off needs no reload
-  const trkUrl = live ? siteUrl : '';
+  const trkUrl = live && !notInIdx ? siteUrl : '';
   // owner, 27 Nov 2026: a game with no tracker shows live play-by-play in the tracker's place (never an empty or error box)
-  const noTrk = NOTRK || (wantSite ? SITEFIX[c.id]?.p === '' : !OWN && !noSite && !SITE[league]);
+  const noTrk = NOTRK || (wantSite ? SITEFIX[c.id]?.p === '' || notInIdx : !OWN && !noSite && !SITE[league]);
   const feedOn = live && !trkUrl && noTrk && PALL.length > 0;
   const scorers = (id) => { const m = new Map(); for (const k of s.keyEvents || []) { const t = k.type?.type || ''; if (!(k.scoringPlay || /goal|penalty---scored/.test(t)) || /miss|saved/.test(t) || String(k.team?.id || '') !== id) continue;
       const who = (k.participants?.[0]?.athlete?.displayName || '').split(' ').slice(-1)[0] || '?'; m.set(who, [...(m.get(who) || []), k.clock?.displayValue + (/penalty/.test(t) ? ' P' : t === 'own-goal' ? ' OG' : '')]); }
