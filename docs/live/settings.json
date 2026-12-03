@@ -229,6 +229,98 @@
    "note": "NBA all games, Wednesday, December 2",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "4": {
+   "league": "nba",
+   "event": "401910078",
+   "note": "Boston Celtics vs Charlotte Hornets, 2026-12-03T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: BOS leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-8",
+       "a": "5-14"
+      },
+      {
+       "k": "East seed",
+       "h": "5th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "2-8"
+      }
+     ],
+     "note": "Season series: BOS leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "BOS leads series 1-0"
+    ]
+   }
+  },
+  "5": {
+   "league": "nba",
+   "event": "401910079",
+   "note": "Dallas Mavericks vs Orlando Magic, 2026-12-03T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Mavericks 12-8, Magic 9-10",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-8",
+       "a": "9-10"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "7th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "WLLWW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "12-8 v 9-10"
+    ]
+   }
+  },
   "8": {
    "league": "nba",
    "event": "401910077",
@@ -615,54 +707,6 @@
     ]
    }
   },
-  "16": {
-   "league": "nba",
-   "event": "401910079",
-   "note": "Dallas Mavericks vs Orlando Magic, 2026-12-03T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Mavericks 12-8, Magic 9-10",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-8",
-       "a": "9-10"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "7th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "WLLWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "12-8 v 9-10"
-    ]
-   }
-  },
   "17": {
    "league": "nba",
    "event": "401910088",
@@ -708,55 +752,6 @@
     "tag": "NBA",
     "headline": [
      "17-5 v 8-12"
-    ]
-   }
-  },
-  "18": {
-   "league": "nba",
-   "event": "401910085",
-   "note": "Atlanta Hawks vs Indiana Pacers, 2026-12-03T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: ATL leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-7",
-       "a": "7-14"
-      },
-      {
-       "k": "East seed",
-       "h": "4th",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "LWLLW"
-      }
-     ],
-     "note": "Season series: ATL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "ATL leads series 1-0"
     ]
    }
   }
