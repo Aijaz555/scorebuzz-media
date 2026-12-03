@@ -402,7 +402,7 @@
   "until": {
    "unl": "2026-11-17T23:59:00Z"
   },
-  "maxLive": 12,
+  "maxLive": 16,
   "skipEvents": {
    "uel": [
     "401915506",
@@ -501,7 +501,7 @@
     "name": "ScoreBuzz Extra",
     "id": "UCEqYnHP5uOa11Zspr7TNmOA",
     "role": "overflow",
-    "max": 2,
+    "max": 6,
     "legacySlots": [
      "11",
      "12",
@@ -545,6 +545,6 @@
  "gsScores": true,
  "story": true,
  "trk3d": true,
- "trk4k": true,
+ "trk4k": false,
  "simLabel": true
 }
