@@ -447,7 +447,9 @@ function render(s, sb) {
     : `${perLong(per)} · ${NHL() ? (lastP?.strength?.text || lead) : lead}`;
   // ---- this game's angle (see ANGLE above) ----
   const nth = (v) => { const e = ['th', 'st', 'nd', 'rd'], m = v % 100; return v + (e[(m - 20) % 10] || e[m] || e[0]); };
-  const AM = ANGLE && ANGLE.mod, secs = Math.floor(Date.now() / 1000), played = !pre;
+  // 3 Dec 2026: a play-off / knock-out game (MLS play-offs) gets no league-table angle, even one planned before angle.js knew that
+  const KO_GAME = /play-?offs?|final|knock-?out|liguilla|repechage/i.test(s?.header?.season?.name || '') || !!(s?.header?.competitions?.[0]?.series || []).length;
+  const AM = ANGLE && ANGLE.mod && !(KO_GAME && ANGLE.mod.type === 'table') ? ANGLE.mod : null, secs = Math.floor(Date.now() / 1000), played = !pre;
   // live table: the table before kick-off plus this game as it stands (sorted on points, goal difference, goals scored)
   let tbl = null;
   if (AM && AM.type === 'table' && Array.isArray(AM.rows)) {
@@ -458,7 +460,7 @@ function render(s, sb) {
   }
   const rowOf = (T) => (tbl || []).find((r) => r.id === T.id);
   const angLine = !ANGLE ? '' : tbl && played && rowOf(H) && rowOf(A) ? `As it stands: ${H.nick} ${nth(rowOf(H).r)}, ${A.nick} ${nth(rowOf(A).r)}`
-    : AM && AM.type === 'agg' && played ? `Aggregate: ${H.nick} ${AM.base[0] + H.score}–${AM.base[1] + A.score} ${A.nick}` : (ANGLE.strap || '');
+    : AM && AM.type === 'agg' && played ? `Aggregate: ${H.nick} ${AM.base[0] + H.score}–${AM.base[1] + A.score} ${A.nick}` : KO_GAME && ANGLE.mod?.type === 'table' ? '' : (ANGLE.strap || '');
   const angOn = !!(ANGLE && angLine && !fin && secs % 20 >= 6 && secs % 20 < 14);      // 8 s in every 20
   const modSide = ANGLE && AM && !fin && secs % 40 < 14 ? (Math.floor(secs / 40) % 2 ? 'a' : 'h') : '';      // 14 s in every 40, sides in turn
   const angMod = () => {
@@ -792,7 +794,14 @@ async function tick() {
   busy = true;
   try {
     if (REPLAY && rpS) { render(replayStep(rpS), null); busy = false; return; }
-    const [s, sb, gv] = await Promise.all([J(`${API()}/summary?event=${event}`), J(`${API()}/scoreboard`).catch(() => null), gsScore()]);
+    let [s, sb, gv] = await Promise.all([J(`${API()}/summary?event=${event}`), J(`${API()}/scoreboard`).catch(() => null), gsScore()]);
+    // 3 Dec 2026 (San Jose v Houston, MLS play-offs): ESPN's plain scoreboard can list only the next round, so the game itself was missing
+    // (no tracker, a "TBD Home" bottom bar); then the scoreboard for the game's own day is used
+    if (sb && !(sb.events || []).some((e) => String(e.id) === String(event))) {
+      const ko = Date.parse(s?.header?.competitions?.[0]?.date || '') || Date.now(), d = (t) => new Date(t - 5 * 3600e3).toISOString().slice(0, 10).replace(/-/g, '');
+      const sb2 = await J(`${API()}/scoreboard?dates=${d(ko)}`).catch(() => null);
+      if (sb2 && (sb2.events || []).some((e) => String(e.id) === String(event))) sb = sb2;
+    }
     GSV = gv;
     if (REPLAY) render(replayStep(s), null); else render(s, sb);
     last = Date.now();

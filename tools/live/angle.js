@@ -54,8 +54,10 @@ async function soccer(L, key, id, sum, H, A, out) {
       .sort((a, b) => a.r - b.r);
   } catch (e) { /* cups have no table */ }
   const h = rows.find((r) => r.id === H.id), a = rows.find((r) => r.id === A.id), n = rows.length, lname = L.name || L.label;
-  if (h && a) out.tbl = { h, a };
-  const tie = !!sum.header.competitions[0].leg || sum.header.season?.type === 3;      // a knock-out tie or play-off game: the league table is over, so no table angles
+  // 3 Dec 2026 (San Jose v Houston, an MLS play-off game 3, went out as "European places · as it stands"): play-offs are told by the
+  // season's name or a series on the game, not only by ESPN's type 3
+  const tie = !!sum.header.competitions[0].leg || sum.header.season?.type === 3 || /play-?offs?|final|knock-?out|liguilla|repechage/i.test(sum.header.season?.name || '') || !!(comp.series || []).length;      // a knock-out tie or play-off game: the league table is over, so no table angles
+  if (h && a && !tie) out.tbl = { h, a };
   if (h && a && tie) facts.push(`In the regular season ${H.short} finished ${ord(h.r)} (${pl(h.pts, 'point')}) and ${A.short} ${ord(a.r)} (${a.pts}).`);
   if (h && a && h.p >= 6 && !tie) {
     const hi = h.r < a.r ? h : a, lo = hi === h ? a : h, HI = hi === h ? H : A, LO = hi === h ? A : H, gap = hi.pts - lo.pts, top = rows[0];
@@ -86,7 +88,7 @@ async function soccer(L, key, id, sum, H, A, out) {
       }
     }
     if (hi.r <= 3 && n >= 16 && lo.r > n - 3) cands.push({ type: 'top-bottom', score: 52, tag: 'Top v bottom', headline: [`${ord(hi.r)} v ${ord(lo.r)}`, `${pl(gap, 'point')} apart`], strap: `${ord(hi.r)} against ${ord(lo.r)}`, title: `${H.short} vs ${A.short} – ${ord(hi.r)} Against ${ord(lo.r)}`, lead: `${ord(hi.r)} play ${ord(lo.r)} in the ${lname}.`, module: mod });
-    if (Math.abs(h.r - a.r) <= 3 && gap <= 3 && hi.r >= 2 && hi.r <= 8) cands.push({ type: 'places', score: 48, tag: 'European places', headline: [`${ord(hi.r)} v ${ord(lo.r)}`, gap ? `${pl(gap, 'point')} apart` : 'level on points'], strap: `${ord(hi.r)} v ${ord(lo.r)}, ${gap ? pl(gap, 'point') + ' apart' : 'level on points'}`, title: `${H.short} vs ${A.short} – ${ord(hi.r)} v ${ord(lo.r)}, ${gap ? cap(word(gap)) + (gap === 1 ? ' Point' : ' Points') + ' Apart' : 'Level on Points'}`, lead: `${ord(hi.r)} against ${ord(lo.r)}, with ${gap ? pl(gap, 'point') : 'nothing'} between them.`, module: mod });
+    if (Math.abs(h.r - a.r) <= 3 && gap <= 3 && hi.r >= 2 && hi.r <= 8) cands.push({ type: 'places', score: 48, tag: /^soccer\/(eng|esp|ita|ger|fra|ned|por|bel|tur|sco|aut|den|nor|swe|sui|gre|rus)\./.test(L.path) ? 'European places' : 'Race for the top places', headline: [`${ord(hi.r)} v ${ord(lo.r)}`, gap ? `${pl(gap, 'point')} apart` : 'level on points'], strap: `${ord(hi.r)} v ${ord(lo.r)}, ${gap ? pl(gap, 'point') + ' apart' : 'level on points'}`, title: `${H.short} vs ${A.short} – ${ord(hi.r)} v ${ord(lo.r)}, ${gap ? cap(word(gap)) + (gap === 1 ? ' Point' : ' Points') + ' Apart' : 'Level on Points'}`, lead: `${ord(hi.r)} against ${ord(lo.r)}, with ${gap ? pl(gap, 'point') : 'nothing'} between them.`, module: mod });
     cands.push({ type: 'table', score: 12, tag: lname, headline: [`${ord(h.r)} v ${ord(a.r)}`, gap ? `${pl(gap, 'point')} apart` : 'level on points'], strap: `${ord(h.r)} v ${ord(a.r)} in the ${lname}`, title: `${H.short} vs ${A.short} – ${ord(h.r)} v ${ord(a.r)}, ${gap ? `${gap} ${gap === 1 ? 'Point' : 'Points'} Apart` : 'Level on Points'}`, lead: `${ord(h.r)} host ${ord(a.r)} in the ${lname}.`, module: mod });
   }
   // ---- two-legged tie ----
