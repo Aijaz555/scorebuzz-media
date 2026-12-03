@@ -365,51 +365,47 @@
     ]
    }
   },
-  "9": {
+  "7": {
    "league": "nba",
-   "event": "401910076",
-   "note": "Detroit Pistons vs Memphis Grizzlies, 2026-12-03T00:00:00Z",
+   "event": "401910082",
+   "note": "Oklahoma City Thunder vs Brooklyn Nets, 2026-12-03T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "NBA",
-    "strap": "Pistons 13-7, Grizzlies 15-7",
+    "tag": "Season series",
+    "strap": "Season series: OKC leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "13-7",
-       "a": "15-7"
+       "h": "11-10",
+       "a": "5-15"
       },
       {
        "k": "Conf. seed",
-       "h": "3rd",
-       "a": "5th"
+       "h": "9th",
+       "a": "14th"
       },
       {
        "k": "Streak",
        "h": "W1",
-       "a": "L2"
+       "a": "L1"
       },
       {
        "k": "Last 10",
-       "h": "6-4",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLW",
-       "a": "WWWLL"
+       "h": "3-7",
+       "a": "3-7"
       }
      ],
-     "note": "Season series: first meeting"
+     "note": "Season series: OKC leads series 1-0"
     }
    },
    "th": {
-    "tag": "NBA",
+    "tag": "Season series",
     "headline": [
-     "13-7 v 15-7"
+     "Meeting two",
+     "OKC leads series 1-0"
     ]
    }
   },
