@@ -27,7 +27,9 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       # videos on the ScoreBuzz Football channel (owner, 1 Dec 2026): set_thumbs skips ids already done above
+      # 3 Dec 2026: one video YouTube refuses must not fail the run (a failed run made the stream manager skip thumbnails for a day)
       - run: node tools/live/set_thumbs.js
+        continue-on-error: true
         env:
           VIDEO_IDS: ${{ inputs.video_ids }}
           YT_CLIENT_ID: 780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com
@@ -41,5 +43,4 @@ jobs:
           git add thumbs/live/done.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Live thumbnails set on YouTube"
-          git pull --rebase
-          git push
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1
