@@ -99,7 +99,7 @@
  "401841339": {
   "day": "2026-12-03",
   "made": 1796312772,
-  "skipped": "narration wrong in the 'Every shot' scene (1:39-1:52): voice and caption say 'Atlético-MG had 14, 4 on target, and scored with 2 of them' but Atlético-MG scored 1 (Bahia 2-1 Atlético-MG; the 2 goals were Bahia's). Same builder fault as 401879217 and 401841340: the 'scored with N of them' clause is attached to the wrong team. Score, thumbnail and the shot map panel (Bahia 12 shots/2 goals, Atlético-MG 14/1) were correct."
+  "skipped": "narration wrong in the 'Every shot' scene (1:39-1:52): voice and caption say 'Atl\u00e9tico-MG had 14, 4 on target, and scored with 2 of them' but Atl\u00e9tico-MG scored 1 (Bahia 2-1 Atl\u00e9tico-MG; the 2 goals were Bahia's). Same builder fault as 401879217 and 401841340: the 'scored with N of them' clause is attached to the wrong team. Score, thumbnail and the shot map panel (Bahia 12 shots/2 goals, Atl\u00e9tico-MG 14/1) were correct."
  },
  "401841344": {
   "day": "2026-12-03",
@@ -110,5 +110,9 @@
   "day": "2026-12-03",
   "made": 1796318349,
   "skipped": "narration wrong in the 'Every shot' scene (2:03-2:17): voice and caption say 'Houston Dynamo FC had 14, 5 on target, and scored with 3 of them' but Houston scored 1 (San Jose Earthquakes 3-1 Houston Dynamo FC; the 3 goals were San Jose's). Same builder fault as 401879217, 401841340 and 401841339: build_recap.js attaches 'and scored with N of them' to the away team's sentence when the home team wins with fewer shots. Score (3-1), thumbnail, goal scenes and shot map panel (San Jose 6 shots/3 goals, Houston 14/1) were correct. Not published anywhere. Owner notified 3 Dec 2026 17:3x UTC."
+ },
+ "401878749": {
+  "day": "2026-12-03",
+  "made": 1796336026
  }
 }
