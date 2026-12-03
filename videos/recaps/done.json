@@ -95,5 +95,9 @@
   "day": "2026-12-03",
   "made": 1796312165,
   "skipped": "captions wrong in every scene that names the home team (The result 0:01-0:08, Half time 0:38, Every shot 1:02-1:14 and others): the caption splitter treats 'St.' as a sentence, so the screen shows 'St.' alone and then 'Louis CITY SC beat LAFC one nil at Energizer Park.' / 'Louis CITY SC had 14, 5 on target.' with the team name cut. Score (1-0), shot map (14 shots/1 goal v 8/0) and thumbnail were correct. Cause: sentence split on 'St. ' in tools/recap (recap.html caption / voice lines); needs an abbreviation guard before St. Louis CITY SC, St. Pauli etc. are made again."
+ },
+ "401841339": {
+  "day": "2026-12-03",
+  "made": 1796312772
  }
 }
