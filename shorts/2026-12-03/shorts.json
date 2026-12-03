@@ -1,0 +1,895 @@
+[
+ {
+  "id": "s01-ev-city-scorers",
+  "sport": "football",
+  "league": "epl",
+  "bed": "anthem",
+  "evergreen": true,
+  "venue": "Etihad Stadium",
+  "yt": "2026-12-04T08:45:00",
+  "ytBrand": "8486098",
+  "fb": "2026-12-03T15:35:00",
+  "title": "Man City All-Time Top Scorers: Haaland Now 2nd ⚽ #ManCity #shorts",
+  "description": "Erling Haaland is now Manchester City's second-highest goalscorer of all time. His goal in the 2-0 win over Leeds on 2 December 2026 was his 178th for City, one more than Eric Brook's 177 (1927-1939). Only Sergio Agüero, with 260 goals from 2011 to 2021, has scored more. Tommy Johnson is fourth with 166. Totals are all competitions, as of 3 December 2026.\n\nPremier League table and live scores: https://scorebuzz.net\n\n#Haaland #ManCity #PremierLeague",
+  "tags": [
+   "man city all time top scorers",
+   "erling haaland",
+   "haaland goals",
+   "haaland man city record",
+   "sergio aguero",
+   "eric brook",
+   "manchester city records",
+   "man city vs leeds",
+   "premier league",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Man City · all-time",
+   "big": "178",
+   "hook": "Haaland is now *2nd*",
+   "sticker": "RECORD",
+   "emoji": "⚽"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Man City · all-time scorers",
+    "title": "Haaland just passed a 1930s legend",
+    "sub": "Only one man is left ahead of him"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "2 Dec 2026 · Man City 2-0 Leeds",
+    "title": "Goal No. 178",
+    "sub": "Haaland's 40th-minute strike"
+   },
+   {
+    "type": "list",
+    "dur": 5.0,
+    "label": "Man City all-time top scorers",
+    "title": "All competitions",
+    "rows": [
+     [
+      "1",
+      "Sergio Agüero",
+      "260"
+     ],
+     [
+      "2",
+      "Erling Haaland",
+      "178"
+     ],
+     [
+      "3",
+      "Eric Brook",
+      "177"
+     ],
+     [
+      "4",
+      "Tommy Johnson",
+      "166"
+     ]
+    ],
+    "note": "As of 3 Dec 2026"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "No. 3 · Eric Brook",
+    "title": "177 goals",
+    "sub": "Played for City from 1927 to 1939"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "The record · Sergio Agüero",
+    "value": 260,
+    "unit": "goals",
+    "text": "2011 to 2021"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Haaland needs",
+    "value": 82,
+    "unit": "more",
+    "text": "to catch Agüero"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Will Haaland catch Agüero?",
+    "sub": "Follow ScoreBuzz for football records"
+   }
+  ],
+  "fbtext": "⚽ Erling Haaland is now Man City's second-highest scorer ever.\n\nHis goal against Leeds was his 178th for the club, one past Eric Brook (177, 1927-39). Only Sergio Agüero (260) has more.\n\nWill Haaland catch Agüero? 👇\n\n#Haaland #ManCity #Reels"
+ },
+ {
+  "id": "s02-epl-board",
+  "sport": "football",
+  "league": "epl",
+  "bed": "hype",
+  "fb": "2026-12-03T12:50:00",
+  "title": "Premier League Results: Wednesday ⚽ #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Premier League · Wednesday",
+   "big": "8",
+   "hook": "games, late *drama*",
+   "sticker": "FULL TIME",
+   "emoji": "⏱️"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 17.0,
+    "kicker": "Premier League · Wednesday",
+    "title": "Wednesday's results",
+    "badge": "FULL TIME",
+    "first": 1.0,
+    "step": 1.8,
+    "rows": [
+     {
+      "home": "Chelsea",
+      "homeAbbr": "CHE",
+      "hs": 2,
+      "away": "C Palace",
+      "awayAbbr": "CRY",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+     },
+     {
+      "home": "Liverpool",
+      "homeAbbr": "LIV",
+      "hs": 2,
+      "away": "Sunderland",
+      "awayAbbr": "SUN",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+     },
+     {
+      "home": "Man City",
+      "homeAbbr": "MCI",
+      "hs": 2,
+      "away": "Leeds",
+      "awayAbbr": "LEE",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
+     },
+     {
+      "home": "Hull",
+      "homeAbbr": "HUL",
+      "hs": 1,
+      "away": "Nottm Forest",
+      "awayAbbr": "NFO",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+     },
+     {
+      "home": "Newcastle",
+      "homeAbbr": "NEW",
+      "hs": 2,
+      "away": "Man Utd",
+      "awayAbbr": "MUN",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+     },
+     {
+      "home": "Brentford",
+      "homeAbbr": "BRE",
+      "hs": 1,
+      "away": "Arsenal",
+      "awayAbbr": "ARS",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+     },
+     {
+      "home": "Aston Villa",
+      "homeAbbr": "AVL",
+      "hs": 2,
+      "away": "Everton",
+      "awayAbbr": "EVE",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+     },
+     {
+      "home": "Bournemouth",
+      "homeAbbr": "BOU",
+      "hs": 0,
+      "away": "Brighton",
+      "awayAbbr": "BHA",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Best result of the night?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "fbtext": "⚽ Every Premier League result from Wednesday in 20 seconds.\n\nChelsea's stoppage-time comeback, Barcola's 95th-minute winner for Liverpool and a late Brentford equaliser against Arsenal.\n\nBest result of the night? 👇\n\n#PremierLeague #Reels #EPL"
+ },
+ {
+  "id": "s03-pokal-thriller",
+  "sport": "football",
+  "league": "pokal",
+  "bed": "drama",
+  "fb": "2026-12-03T18:20:00",
+  "venue": "BayArena",
+  "title": "Leverkusen 4-5 Leipzig: 9-Goal DFB-Pokal Thriller 🤯 #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "DFB-Pokal · extra time",
+   "big": "4-5",
+   "hook": "NINE goals, two *reds*",
+   "sticker": "THRILLER",
+   "teams": [
+    "B04",
+    "RBL"
+   ],
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "DFB-Pokal · Wednesday",
+    "title": "9 goals. Extra time. 2 red cards.",
+    "sub": "Leverkusen v Leipzig was chaos"
+   },
+   {
+    "type": "list",
+    "dur": 5.0,
+    "label": "90 minutes",
+    "title": "3-3 after normal time",
+    "rows": [
+     [
+      "17'",
+      "Schick",
+      "1-0"
+     ],
+     [
+      "36'",
+      "Nusa",
+      "1-1"
+     ],
+     [
+      "38'",
+      "Banzuzi",
+      "1-2"
+     ],
+     [
+      "53'",
+      "Quansah",
+      "2-2"
+     ],
+     [
+      "66'",
+      "Maza",
+      "3-2"
+     ],
+     [
+      "74'",
+      "Reitz",
+      "3-3"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 4.2,
+    "label": "Extra time",
+    "title": "Three more goals",
+    "rows": [
+     [
+      "105'",
+      "Henrichs",
+      "3-4"
+     ],
+     [
+      "113'",
+      "Kofane",
+      "4-4"
+     ],
+     [
+      "119'",
+      "Nkunku",
+      "4-5"
+     ]
+    ]
+   },
+   {
+    "type": "score",
+    "dur": 3.4,
+    "label": "DFB-Pokal · after extra time",
+    "home": "Leverkusen",
+    "homeAbbr": "B04",
+    "homeScore": 4,
+    "away": "RB Leipzig",
+    "awayAbbr": "RBL",
+    "awayScore": 5,
+    "status": "AET",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+    "note": "Nkunku's winner came in the 119th minute"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "120+1'",
+    "title": "Two red cards at the end",
+    "sub": "Medina (Leverkusen) and Gruda (Leipzig)"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Game of the season?",
+    "sub": "Follow ScoreBuzz for every result"
+   }
+  ],
+  "fbtext": "🤯 Bayer Leverkusen 4–5 RB Leipzig. After extra time.\n\nIt was 3-3 after 90 minutes, Christopher Nkunku won it in the 119th minute, and both teams had a player sent off at the very end.\n\nGame of the season so far? 👇\n\n#DFBPokal #Bundesliga #Reels"
+ },
+ {
+  "id": "s04-laliga-race",
+  "sport": "football",
+  "league": "laliga",
+  "bed": "anthem",
+  "fb": "2026-12-03T21:05:00",
+  "venue": "Spotify Camp Nou",
+  "title": "LaLiga Title Race: Barcelona Six Clear ⚽ #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "LaLiga · top of the table",
+   "big": "+6",
+   "hook": "Barça pull *clear*",
+   "sticker": "TITLE RACE",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "LaLiga · Wednesday",
+    "title": "Barça beat Atlético and go six clear",
+    "sub": "14 wins from 15 games"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "LaLiga · 1st v 3rd",
+    "home": "Barcelona",
+    "homeAbbr": "BAR",
+    "homeScore": 2,
+    "away": "Atlético Madrid",
+    "awayAbbr": "ATM",
+    "awayScore": 1,
+    "status": "FULL TIME",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "note": "Raphinha pen 27', Yamal 50' · David 88'"
+   },
+   {
+    "type": "score",
+    "dur": 3.4,
+    "label": "LaLiga · same night",
+    "home": "Real Sociedad",
+    "homeAbbr": "RSO",
+    "homeScore": 0,
+    "away": "Real Madrid",
+    "awayAbbr": "RMA",
+    "awayScore": 4,
+    "status": "FULL TIME",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "note": "Real Madrid back up to second"
+   },
+   {
+    "type": "table",
+    "dur": 5.0,
+    "label": "LaLiga · top four",
+    "cols": [
+     "P",
+     "PTS"
+    ],
+    "rows": [
+     [
+      "1",
+      "Barcelona",
+      15,
+      42
+     ],
+     [
+      "2",
+      "Real Madrid",
+      15,
+      36
+     ],
+     [
+      "3",
+      "Atlético",
+      15,
+      34
+     ],
+     [
+      "4",
+      "Real Betis",
+      14,
+      27
+     ]
+    ],
+    "highlight": [
+     "1"
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Barcelona this season",
+    "value": 14,
+    "unit": "wins",
+    "text": "from 15 LaLiga games"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Can anyone stop Barça?",
+    "sub": "Follow ScoreBuzz for live scores"
+   }
+  ],
+  "fbtext": "🔥 Barcelona are six points clear at the top of LaLiga.\n\nThey beat Atlético 2-1 for their 14th win in 15 league games. Real Madrid won 4-0 at Real Sociedad to go second.\n\nCan anyone stop Barça? 👇\n\n#Barca #LaLiga #Reels"
+ },
+ {
+  "id": "s05-ev-nfl-shootouts",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "evergreen": true,
+  "venue": "SoFi Stadium",
+  "yt": "2026-12-04T03:00:00",
+  "ytBrand": "7677948",
+  "fb": "2026-12-03T23:50:00",
+  "title": "Highest-Scoring NFL Games Ever: 113 Points 🤯 #NFL #shorts",
+  "description": "The highest-scoring game in NFL history is Washington's 72-41 win over the New York Giants on 27 November 1966: 113 points. Next come Bengals 58-48 Browns (2004, 106 points) and Rams 54-51 Chiefs (19 November 2018, 105 points). The Chiefs and Rams meet again on Thursday Night Football on 3 December 2026. Regular-season games.\n\nNFL scores and live updates: https://scorebuzz.net\n\n#NFL #ChiefsKingdom #RamsHouse",
+  "tags": [
+   "highest scoring nfl games",
+   "nfl records",
+   "rams vs chiefs 54-51",
+   "chiefs vs rams",
+   "chiefs vs rams thursday night football",
+   "redskins giants 72-41",
+   "nfl history",
+   "nfl shorts",
+   "thursday night football",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NFL · all-time",
+   "big": "113",
+   "hook": "points in *one* game",
+   "sticker": "RECORD",
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Chiefs at Rams · tonight",
+    "title": "Last time it finished 54-51",
+    "sub": "The highest-scoring NFL games ever"
+   },
+   {
+    "type": "list",
+    "dur": 5.6,
+    "label": "Most combined points · regular season",
+    "title": "The NFL's biggest shootouts",
+    "rows": [
+     [
+      "113",
+      "Washington 72-41 Giants",
+      "1966"
+     ],
+     [
+      "106",
+      "Bengals 58-48 Browns",
+      "2004"
+     ],
+     [
+      "105",
+      "Rams 54-51 Chiefs",
+      "2018"
+     ],
+     [
+      "103",
+      "49ers 63-40 Brooklyn Dodgers",
+      "1948"
+     ],
+     [
+      "101",
+      "Saints 52-49 Giants",
+      "2015"
+     ],
+     [
+      "101",
+      "Raiders 52-49 Oilers",
+      "1963"
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "27 Nov 1966 · the record",
+    "value": 113,
+    "unit": "points",
+    "text": "Washington 72, New York Giants 41"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "19 Nov 2018 · a Monday night",
+    "title": "Rams 54, Chiefs 51",
+    "sub": "105 points: third on the all-time list"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Tonight · 8:15pm ET",
+    "title": "Chiefs (8-3) at Rams (7-4)",
+    "sub": "Thursday Night Football at SoFi Stadium"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Another shootout? Predict the score",
+    "sub": "Follow ScoreBuzz for NFL scores"
+   }
+  ],
+  "fbtext": "🤯 113 points in one NFL game. It happened in 1966: Washington 72, Giants 41.\n\nThird on the list? Rams 54, Chiefs 51 in 2018. They meet again tonight on Thursday Night Football.\n\nPredict tonight's score 👇\n\n#NFL #ChiefsKingdom #Reels"
+ },
+ {
+  "id": "s06-nba-board",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "yt": "2026-12-03T22:00:00",
+  "ytBrand": "7677948",
+  "fb": "2026-12-04T01:40:00",
+  "title": "NBA Scores Last Night: Luka 45, Nets Stun Thunder 🏀 #NBA #shorts",
+  "description": "NBA scores from Wednesday 2 December 2026. Luka Doncic scored 45 with a triple-double as the Los Angeles Lakers beat the New Orleans Pelicans 129-123, the Brooklyn Nets won 119-111 at the Oklahoma City Thunder behind Michael Porter Jr.'s 35, and the short-handed Philadelphia 76ers beat the Denver Nuggets 119-103. Victor Wembanyama had 34 in the Spurs' 120-109 win over the Raptors.\n\nNBA scores today and live updates: https://scorebuzz.net\n\n#NBA #Lakers #Nets",
+  "tags": [
+   "nba scores",
+   "nba scores last night",
+   "nba results today",
+   "lakers vs pelicans",
+   "luka doncic",
+   "nets vs thunder",
+   "76ers vs nuggets",
+   "spurs vs raptors",
+   "bucks vs knicks",
+   "victor wembanyama",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NBA · Wednesday",
+   "big": "10",
+   "hook": "games, every *score*",
+   "sticker": "FINAL",
+   "emoji": "🏀"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 20.5,
+    "kicker": "NBA · Wednesday 2 Dec",
+    "title": "Last night's scores",
+    "badge": "FINAL",
+    "first": 1.0,
+    "step": 1.8,
+    "rows": [
+     {
+      "home": "Pistons",
+      "homeAbbr": "DET",
+      "hs": 97,
+      "away": "Grizzlies",
+      "awayAbbr": "MEM",
+      "as": 89,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+     },
+     {
+      "home": "76ers",
+      "homeAbbr": "PHI",
+      "hs": 119,
+      "away": "Nuggets",
+      "awayAbbr": "DEN",
+      "as": 103,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png"
+     },
+     {
+      "home": "Celtics",
+      "homeAbbr": "BOS",
+      "hs": 105,
+      "away": "Hornets",
+      "awayAbbr": "CHA",
+      "as": 99,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
+     },
+     {
+      "home": "Mavericks",
+      "homeAbbr": "DAL",
+      "hs": 96,
+      "away": "Magic",
+      "awayAbbr": "ORL",
+      "as": 104,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
+     },
+     {
+      "home": "Bucks",
+      "homeAbbr": "MIL",
+      "hs": 114,
+      "away": "Knicks",
+      "awayAbbr": "NY",
+      "as": 103,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
+     },
+     {
+      "home": "Pelicans",
+      "homeAbbr": "NO",
+      "hs": 123,
+      "away": "Lakers",
+      "awayAbbr": "LAL",
+      "as": 129,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
+     },
+     {
+      "home": "Thunder",
+      "homeAbbr": "OKC",
+      "hs": 111,
+      "away": "Nets",
+      "awayAbbr": "BKN",
+      "as": 119,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
+     },
+     {
+      "home": "Hawks",
+      "homeAbbr": "ATL",
+      "hs": 119,
+      "away": "Pacers",
+      "awayAbbr": "IND",
+      "as": 127,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+     },
+     {
+      "home": "Spurs",
+      "homeAbbr": "SA",
+      "hs": 120,
+      "away": "Raptors",
+      "awayAbbr": "TOR",
+      "as": 109,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png"
+     },
+     {
+      "home": "Suns",
+      "homeAbbr": "PHX",
+      "hs": 116,
+      "away": "Kings",
+      "awayAbbr": "SAC",
+      "as": 101,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Who impressed you most?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "fbtext": "🏀 Wednesday's NBA scores in 20 seconds.\n\nLuka dropped 45 in a Lakers win, the Nets won in OKC and the short-handed 76ers beat Denver.\n\nBiggest performance of the night? 👇\n\n#NBA #Reels #Lakers"
+ },
+ {
+  "id": "s07-luka-45",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "anthem",
+  "fb": "2026-12-04T03:30:00",
+  "venue": "Smoothie King Center",
+  "title": "Luka Doncic 45-Point Triple-Double vs Pelicans 🔥 #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Lakers at Pelicans",
+   "big": "45",
+   "hook": "Luka's first *triple-double*",
+   "sticker": "MONSTER",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA · Wednesday",
+    "title": "Luka: 45, 12 and 11",
+    "sub": "His first triple-double of the season"
+   },
+   {
+    "type": "score",
+    "dur": 3.4,
+    "label": "NBA · final",
+    "home": "Pelicans",
+    "homeAbbr": "NO",
+    "homeScore": 123,
+    "away": "Lakers",
+    "awayAbbr": "LAL",
+    "awayScore": 129,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+    "note": "Lakers improve to 17-5"
+   },
+   {
+    "type": "list",
+    "dur": 4.6,
+    "label": "Luka Doncic",
+    "title": "The stat line",
+    "rows": [
+     [
+      "Points",
+      "45",
+      ""
+     ],
+     [
+      "Rebounds",
+      "12",
+      ""
+     ],
+     [
+      "Assists",
+      "11",
+      ""
+     ],
+     [
+      "Steals",
+      "5",
+      ""
+     ],
+     [
+      "3-pointers",
+      "7",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Career triple-doubles",
+    "value": 91,
+    "unit": "",
+    "text": "11 of them with 40+ points"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "40-point games this season",
+    "value": 8,
+    "unit": "",
+    "text": "He leads the NBA in scoring"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Is Luka the MVP right now?",
+    "sub": "Follow ScoreBuzz for NBA scores"
+   }
+  ],
+  "fbtext": "🔥 Luka Doncic: 45 points, 12 rebounds, 11 assists, 5 steals.\n\nHis first triple-double of the season and his 8th 40-point game, as the Lakers won 129-123 in New Orleans.\n\nIs Luka the MVP right now? 👇\n\n#Lakers #LukaDoncic #Reels"
+ },
+ {
+  "id": "s08-dasilva-7of7",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "drama",
+  "fb": "2026-12-04T06:15:00",
+  "title": "Tristan da Silva 7-for-7 From Three: Magic Record 🎯 #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Magic at Mavericks",
+   "big": "7/7",
+   "hook": "Not one *miss*",
+   "sticker": "RECORD",
+   "emoji": "🎯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA · Wednesday",
+    "title": "7 threes. Zero misses.",
+    "sub": "A new Orlando Magic record"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Tristan da Silva from three",
+    "value": 7,
+    "unit": "for 7",
+    "text": "Off the bench in Dallas"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Magic franchise record",
+    "title": "Most threes without a miss",
+    "sub": "Old record: 6 for 6, Gary Harris and Mickaël Pietrus"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "His night",
+    "value": 23,
+    "unit": "points",
+    "text": "8 of 9 from the field"
+   },
+   {
+    "type": "score",
+    "dur": 3.4,
+    "label": "NBA · final",
+    "home": "Mavericks",
+    "homeAbbr": "DAL",
+    "homeScore": 96,
+    "away": "Magic",
+    "awayAbbr": "ORL",
+    "awayScore": 104,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+    "note": "Orlando came back from 17 down"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Best shooting night of the season?",
+    "sub": "Follow ScoreBuzz for NBA scores"
+   }
+  ],
+  "fbtext": "🎯 7 threes. 0 misses.\n\nTristan da Silva went 7 for 7 from deep off the bench, a Magic record, as Orlando came back from 17 down to win 104-96 in Dallas.\n\nBest shooting night of the season? 👇\n\n#Magic #NBA #Reels"
+ }
+]

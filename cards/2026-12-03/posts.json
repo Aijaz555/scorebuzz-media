@@ -1,0 +1,377 @@
+[
+ {
+  "id": "01-newcastle-utd",
+  "time": "2026-12-03T11:00:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · WEDNESDAY",
+  "home": "Newcastle United",
+  "homeScore": 2,
+  "away": "Manchester United",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "venue": "St. James' Park",
+  "headline": "Harvey Barnes double sinks Man United",
+  "sub": "Barnes 30', 85'. Shaw 88'. United: 11 league games without a win, 19th on 8 points.",
+  "caption": "😬 Newcastle 2–1 Man United.\n\nHarvey Barnes scored twice and United are now 11 Premier League games without a win. Mauricio Pochettino is only the second United manager to lose his first three league games, and the first since 1921.\n\nHow do United turn this around? 👇\n\n#MUFC #NUFC #PremierLeague"
+ },
+ {
+  "id": "02-barca-atleti",
+  "time": "2026-12-03T11:55:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "score",
+  "label": "LALIGA · 1st v 3rd",
+  "home": "Barcelona",
+  "homeScore": 2,
+  "away": "Atlético Madrid",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+  "venue": "Spotify Camp Nou",
+  "headline": "Barça win the big one and go six clear",
+  "sub": "Raphinha pen 27', Lamine Yamal 50'. Jonathan David 88'. 14 wins from 15 LaLiga games.",
+  "caption": "🔵🔴 Barcelona 2–1 Atlético Madrid.\n\nRaphinha's penalty and a Lamine Yamal finish put Barça six points clear at the top of LaLiga with 42 points from 15 games.\n\nIs the title race already over? 👇\n\n#Barca #LaLiga #LamineYamal"
+ },
+ {
+  "id": "03-frankfurt-dortmund",
+  "time": "2026-12-03T13:45:00",
+  "sport": "football",
+  "league": "pokal",
+  "kind": "score",
+  "label": "DFB-POKAL · WEDNESDAY",
+  "home": "Eintracht Frankfurt",
+  "homeScore": 5,
+  "away": "Borussia Dortmund",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+  "venue": "Deutsche Bank Park",
+  "headline": "Ebnoutalib hat-trick knocks Dortmund out",
+  "sub": "Burkardt pen 15', Ebnoutalib 67', 81', 90+4', Chaïbi 90+2'. Fábio Silva and Nmecha scored for BVB.",
+  "caption": "🦅 Frankfurt 5–2 Dortmund.\n\nYounes Ebnoutalib scored a hat-trick, the last of his goals in the 94th minute, as Eintracht Frankfurt dumped Borussia Dortmund out of the DFB-Pokal.\n\nBiggest cup result of the week? 👇\n\n#SGE #BVB #DFBPokal"
+ },
+ {
+  "id": "04-late-drama",
+  "time": "2026-12-03T14:40:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · WEDNESDAY",
+  "headline": "Wednesday's late, late goals",
+  "rows": [
+   [
+    "Chelsea 2-1 Palace",
+    "90+4', 90+6'",
+    "Colwill, Estêvão"
+   ],
+   [
+    "Liverpool 2-1 Sunderland",
+    "90+5'",
+    "Barcola"
+   ],
+   [
+    "Brentford 1-1 Arsenal",
+    "88'",
+    "Ouattara"
+   ]
+  ],
+  "sub": "Chelsea were 1-0 down going into stoppage time and won it.",
+  "caption": "⏱️ What a night of late goals in the Premier League.\n\nChelsea scored twice in stoppage time to beat Palace, Bradley Barcola won it for Liverpool in the 95th minute, and Dango Ouattara's 88th-minute goal cost Arsenal two points at Brentford.\n\nWhich late goal was the best? 👇\n\n#PremierLeague #CFC #LFC"
+ },
+ {
+  "id": "05-real-sociedad-madrid",
+  "time": "2026-12-03T16:30:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "score",
+  "label": "LALIGA · WEDNESDAY",
+  "home": "Real Sociedad",
+  "homeScore": 0,
+  "away": "Real Madrid",
+  "awayScore": 4,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+  "headline": "Four in 25 minutes as Real Madrid bounce back",
+  "sub": "Camavinga 51', Rüdiger 65', Güler free-kick 71', Vinícius 76'. Real 2nd, six behind Barça.",
+  "caption": "⚪ Real Sociedad 0–4 Real Madrid.\n\nAfter losing to Alavés at the weekend, Real Madrid scored four second-half goals in San Sebastián, including an Arda Güler free-kick.\n\nCan they catch Barcelona? 👇\n\n#RealMadrid #HalaMadrid #LaLiga"
+ },
+ {
+  "id": "06-thursday-football",
+  "time": "2026-12-03T17:25:00",
+  "sport": "football",
+  "kind": "list",
+  "label": "FOOTBALL · THURSDAY",
+  "headline": "Tonight's big games",
+  "rows": [
+   [
+    "Tottenham v Fulham",
+    "Premier League",
+    "20:00 GMT"
+   ],
+   [
+    "Juventus v Sassuolo",
+    "Coppa Italia",
+    "20:00 GMT"
+   ],
+   [
+    "Real Jaén v Valencia",
+    "Copa del Rey",
+    "20:00 GMT"
+   ],
+   [
+    "Real Ávila v Getafe",
+    "Copa del Rey",
+    "18:00 GMT"
+   ]
+  ],
+  "sub": "20:00 GMT is 3pm ET. Spurs are 11th, Fulham 17th.",
+  "caption": "📅 Thursday football.\n\nTottenham host Fulham in the Premier League, Juventus face Sassuolo in the Coppa Italia, and Valencia and Getafe play away in the Copa del Rey.\n\nWho are you watching tonight? 👇\n\n#COYS #Juventus #CopaDelRey"
+ },
+ {
+  "id": "07-pl-table",
+  "time": "2026-12-03T19:15:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · TABLE",
+  "headline": "Arsenal's lead is down to four",
+  "rows": [
+   [
+    "1 Arsenal",
+    "30 pts",
+    "13 played"
+   ],
+   [
+    "2 Man City",
+    "26 pts",
+    "13 played"
+   ],
+   [
+    "3 Liverpool",
+    "25 pts",
+    "13 played"
+   ],
+   [
+    "18 Sunderland",
+    "9 pts",
+    "13 played"
+   ],
+   [
+    "19 Man Utd",
+    "8 pts",
+    "13 played"
+   ],
+   [
+    "20 Crystal Palace",
+    "7 pts",
+    "13 played"
+   ]
+  ],
+  "sub": "Arsenal have dropped points in three league games in a row.",
+  "caption": "📊 The Premier League table after Wednesday.\n\nArsenal drew at Brentford and their lead over Man City is down to four points. At the bottom, Man United are 19th, one point above Crystal Palace.\n\nWho wins the title from here? 👇\n\n#PremierLeague #Arsenal #ManCity"
+ },
+ {
+  "id": "08-ufc-adesanya",
+  "time": "2026-12-03T20:10:00",
+  "sport": "mma",
+  "league": "ufc",
+  "kind": "list",
+  "label": "UFC FIGHT NIGHT · RIYADH",
+  "headline": "Adesanya v Magomedov this Saturday",
+  "rows": [
+   [
+    "Israel Adesanya",
+    "24-6",
+    "Middleweight"
+   ],
+   [
+    "Shara Magomedov",
+    "17-1",
+    "Main event"
+   ],
+   [
+    "Yaroslav Amosov",
+    "30-1",
+    "Welterweight"
+   ],
+   [
+    "Ian Machado Garry",
+    "17-2",
+    "Co-main"
+   ]
+  ],
+  "sub": "ANB Arena, Riyadh. Also on the card: Luke Riley (14-0) v Gabriel Santos.",
+  "caption": "🥊 Israel Adesanya v Shara Magomedov headlines UFC Fight Night in Riyadh this Saturday.\n\nAdesanya is 24-6, Magomedov 17-1. Yaroslav Amosov (30-1) meets Ian Machado Garry in the co-main.\n\nWho wins the main event? 👇\n\n#UFC #Adesanya #UFCRiyadh"
+ },
+ {
+  "id": "09-nets-thunder",
+  "time": "2026-12-03T22:00:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · WEDNESDAY",
+  "home": "Oklahoma City Thunder",
+  "homeScore": 111,
+  "away": "Brooklyn Nets",
+  "awayScore": 119,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+  "venue": "Paycom Center",
+  "headline": "Michael Porter Jr. drops 35 as Nets win in OKC",
+  "sub": "SGA scored 33, his 10th straight 30-point game. The Thunder (11-11) have lost four of five.",
+  "caption": "🏀 Nets 119, Thunder 111.\n\nMichael Porter Jr. scored 35 and Brooklyn won in Oklahoma City. Shai Gilgeous-Alexander had 33, his 10th straight 30-point game, but the injury-hit Thunder are now 11-11.\n\nHow worried should OKC be? 👇\n\n#ThunderUp #Nets #NBA"
+ },
+ {
+  "id": "10-cfb-title-games",
+  "time": "2026-12-03T22:55:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "list",
+  "label": "COLLEGE FOOTBALL · CHAMPIONSHIP WEEKEND",
+  "headline": "Four title games, four ranked matchups",
+  "rows": [
+   [
+    "#2 Utah v #9 Texas Tech",
+    "Big 12",
+    "Fri 8pm ET"
+   ],
+   [
+    "#6 Miami v #7 Wake Forest",
+    "ACC",
+    "Sat noon ET"
+   ],
+   [
+    "#1 Georgia v #3 Texas",
+    "SEC",
+    "Sat 4pm ET"
+   ],
+   [
+    "#11 Indiana v #14 UCLA",
+    "Big Ten",
+    "Sat 8pm ET"
+   ]
+  ],
+  "sub": "Utah are 12-0. Georgia are 11-1, Texas 10-2.",
+  "caption": "🏈 Conference championship weekend starts Friday.\n\nUnbeaten Utah (12-0) face Texas Tech for the Big 12 title, then Saturday brings Georgia v Texas in the SEC, Miami v Wake Forest in the ACC and Indiana v UCLA in the Big Ten.\n\nWhich title game are you watching? 👇\n\n#CollegeFootball #CFB #SECChampionship"
+ },
+ {
+  "id": "11-sixers-nuggets",
+  "time": "2026-12-04T00:45:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · WEDNESDAY",
+  "home": "Philadelphia 76ers",
+  "homeScore": 119,
+  "away": "Denver Nuggets",
+  "awayScore": 103,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+  "headline": "Short-handed 76ers cruise past the Nuggets",
+  "sub": "No LeBron, Embiid or Jaylen Brown. Maxey 26-11-7, Edgecombe 26. Philly 18-5, top of the East.",
+  "caption": "🔔 76ers 119, Nuggets 103.\n\nNo LeBron James, no Joel Embiid, no Jaylen Brown, no problem. Tyrese Maxey (26 pts, 11 reb, 7 ast) and VJ Edgecombe (26) led the East leaders to 18-5.\n\nAre the 76ers the team to beat in the East? 👇\n\n#Sixers #Maxey #NBA"
+ },
+ {
+  "id": "12-nhl-wednesday",
+  "time": "2026-12-04T02:35:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "list",
+  "label": "NHL · WEDNESDAY",
+  "headline": "Wednesday's NHL results",
+  "rows": [
+   [
+    "Lightning 2-1 Canadiens",
+    "FINAL",
+    "O'Reilly winner"
+   ],
+   [
+    "Penguins 3-2 Blues",
+    "FINAL",
+    "Kindel, 2:54 left"
+   ],
+   [
+    "Tonight",
+    "12 games",
+    "from 7pm ET"
+   ]
+  ],
+  "sub": "Montreal are 0-5-1 in their last six. Malkin had a goal and an assist for Pittsburgh.",
+  "caption": "🏒 Wednesday in the NHL.\n\nSam O'Reilly's third-period goal gave an injury-hit Tampa Bay a 2-1 win in Montreal, and Ben Kindel's late winner lifted Pittsburgh out of the Eastern Conference basement.\n\n12 games tonight, starting at 7pm ET. Which one are you watching? 👇\n\n#NHL #GoBolts #LetsGoPens"
+ },
+ {
+  "id": "13-tnf-chiefs-rams",
+  "time": "2026-12-04T04:25:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "list",
+  "label": "THURSDAY NIGHT FOOTBALL · TONIGHT",
+  "headline": "Chiefs at Rams tonight",
+  "rows": [
+   [
+    "Kansas City Chiefs",
+    "8-3",
+    "3-3 on the road"
+   ],
+   [
+    "Los Angeles Rams",
+    "7-4",
+    "3-3 at home"
+   ],
+   [
+    "Kick-off",
+    "8:15pm ET",
+    "SoFi Stadium"
+   ]
+  ],
+  "venue": "SoFi Stadium",
+  "sub": "Their 2018 meeting finished Rams 54, Chiefs 51: the third-highest-scoring game in NFL history.",
+  "caption": "🏈 Thursday Night Football: Chiefs (8-3) at Rams (7-4), 8:15pm ET.\n\nThe last famous one between these two finished 54-51 in 2018. Another shootout tonight?\n\nWho wins? 👇\n\n#ChiefsKingdom #RamsHouse #TNF"
+ },
+ {
+  "id": "14-spurs-raptors",
+  "time": "2026-12-04T05:20:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · WEDNESDAY",
+  "home": "San Antonio Spurs",
+  "homeScore": 120,
+  "away": "Toronto Raptors",
+  "awayScore": 109,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+  "headline": "Wembanyama 34, Harper 31 as Spurs rally",
+  "sub": "Wemby added 11 rebounds; Harper scored 16 in the fourth. Spurs 18-5, at Dallas in the NBA Cup quarter-finals Friday.",
+  "caption": "👽 Spurs 120, Raptors 109.\n\nVictor Wembanyama had 34 points and 11 rebounds and Dylan Harper scored 31, 16 of them in the fourth quarter. San Antonio are 18-5 heading to Dallas for the NBA Cup quarter-finals.\n\nWemby or Harper: who was better? 👇\n\n#PorVida #Wembanyama #NBA"
+ },
+ {
+  "id": "15-bucks-knicks",
+  "time": "2026-12-04T07:10:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · WEDNESDAY",
+  "home": "Milwaukee Bucks",
+  "homeScore": 114,
+  "away": "New York Knicks",
+  "awayScore": 103,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+  "venue": "Fiserv Forum",
+  "headline": "Bucks win third straight, Knicks lose fourth",
+  "sub": "Kuzma 23, Ware 18 & 13 rebounds. Karl-Anthony Towns sat out with right Achilles soreness.",
+  "caption": "🦌 Bucks 114, Knicks 103.\n\nKyle Kuzma scored 23 and Milwaukee answered with 11 straight points after New York tied it at 95. The Knicks, without Karl-Anthony Towns, have lost four in a row.\n\nWhat's wrong with the Knicks? 👇\n\n#Knicks #Bucks #NBA"
+ }
+]
