@@ -471,6 +471,7 @@ then a finished game of any league still running out its 10-15 min grace, then t
 started yet before a live one, lowest average win % first). The action reads `stop`/`cancel` with reason
 "... gives way to NHL <matchup>": carry it out like any other stop. An NHL game is only skipped when all 10 streams are
 NHL/NFL or main-league football. YouTube refusals still go through `bump.js` (never drops NHL).
+- 3 Dec 2026 17:44 UTC run: assigned and scheduled Slot 1 Bulo Bulo-GV San José (Bolivian División Profesional) on ScoreBuzz (main) for 18:30. Streamcheck Slots 3 Al Hilal-Al Diriyah (12'), 4 Atl Paso-Sevilla, 5 Real Ávila-Getafe (Copa del Rey, pre-match: line-ups, form guide, tracker box fine) correct. Thumbnails skipped (live_thumbs 2 Dec 21:43 run failed). End watch saw no finals by 18:33. 3 live + 1 scheduled (all ScoreBuzz main, all secondary; 0 Extra). Nothing skipped.
 
 ## Stream check (added 9 Nov 2026)
 
