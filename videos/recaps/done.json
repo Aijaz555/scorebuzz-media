@@ -99,7 +99,7 @@
  "401841339": {
   "day": "2026-12-03",
   "made": 1796312772,
-  "skipped": "narration wrong in the 'Every shot' scene (1:39-1:52): voice and caption say 'Atlético-MG had 14, 4 on target, and scored with 2 of them' but Atlético-MG scored 1 (Bahia 2-1 Atlético-MG; the 2 goals were Bahia's). Same builder fault as 401879217 and 401841340: the 'scored with N of them' clause is attached to the wrong team. Score, thumbnail and the shot map panel (Bahia 12 shots/2 goals, Atlético-MG 14/1) were correct."
+  "skipped": "narration wrong in the 'Every shot' scene (1:39-1:52): voice and caption say 'Atl\u00e9tico-MG had 14, 4 on target, and scored with 2 of them' but Atl\u00e9tico-MG scored 1 (Bahia 2-1 Atl\u00e9tico-MG; the 2 goals were Bahia's). Same builder fault as 401879217 and 401841340: the 'scored with N of them' clause is attached to the wrong team. Score, thumbnail and the shot map panel (Bahia 12 shots/2 goals, Atl\u00e9tico-MG 14/1) were correct."
  },
  "401841344": {
   "day": "2026-12-03",
@@ -119,5 +119,9 @@
   "day": "2026-12-04",
   "made": 1796361080,
   "skipped": "wrong for a knockout tie: this was the Apertura semi-final FIRST LEG (ESPN: '2026-27 Liga BBVA MX, Apertura - Semifinals', leg 1 of 2, aggregate 0-0), but the thumbnail hook says 'POINTS SHARED' and the opening scene 'The result' (0:00-0:09) says in voice and caption 'Monterrey and Guadalajara shared the points at Estadio BBVA'; the description and fbText repeat it and promise 'what the result means for the table'. No points are at stake and the video never says it is a semi-final first leg. Score (0-0), teams, line-ups, shot map (17-17, 0 goals) and stats all match ESPN; nothing clipped. Builder fault: build_recap.js/meta.js have no wording for two-legged playoff matches (leg / aggregate)."
+ },
+ "401875522": {
+  "day": "2026-12-04",
+  "made": 1796418735
  }
 }
