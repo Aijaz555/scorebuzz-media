@@ -43,54 +43,6 @@
    "boardRank": "nba",
    "note": "NBA all games, Thursday, December 3",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "17": {
-   "league": "nhl",
-   "event": "401892854",
-   "note": "Los Angeles Kings vs Minnesota Wild, 2026-12-04T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Kings have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-12-2",
-       "a": "19-5-6"
-      },
-      {
-       "k": "West seed",
-       "h": "15th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W4",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4-0",
-       "a": "6-2-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWW",
-       "a": "WLLLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Wild stop it?"
-    ]
-   }
   }
  },
  "fit": {
