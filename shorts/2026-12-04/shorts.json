@@ -1,0 +1,890 @@
+[
+ {
+  "id": "s01-ev-pl-season-goals",
+  "sport": "football",
+  "league": "epl",
+  "bed": "anthem",
+  "evergreen": true,
+  "venue": "Etihad Stadium",
+  "yt": "2026-12-04T15:00:00",
+  "ytBrand": "8486098",
+  "fb": "2026-12-04T13:20:00",
+  "title": "Most Goals in One Premier League Season: Haaland's 36 ⚽ #PremierLeague #shorts",
+  "description": "The record for most goals in a single Premier League season is 36, set by Erling Haaland for Manchester City in 2022-23. Andy Cole (Newcastle, 1993-94) and Alan Shearer (Blackburn, 1994-95) scored 34, but in 42-game seasons. Mohamed Salah's 32 for Liverpool in 2017-18 is next, then Shearer, Cristiano Ronaldo and Luis Suárez with 31. Haaland won the 2025-26 Golden Boot with 27, his third. Records as of 4 December 2026.\n\nPremier League table, top scorers and live scores: https://scorebuzz.net\n\n#Haaland #PremierLeague #GoldenBoot",
+  "tags": [
+   "most goals in a premier league season",
+   "premier league records",
+   "erling haaland",
+   "haaland 36 goals",
+   "alan shearer",
+   "andy cole",
+   "mohamed salah 32 goals",
+   "premier league golden boot",
+   "premier league top scorers",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Premier League · one season",
+   "big": "36",
+   "hook": "the *record* to beat",
+   "sticker": "RECORD",
+   "emoji": "⚽"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Premier League · single-season record",
+    "title": "36 goals in ONE season",
+    "sub": "Here's everyone who came closest"
+   },
+   {
+    "type": "list",
+    "dur": 5.2,
+    "label": "Most goals in one Premier League season",
+    "title": "The top five",
+    "rows": [
+     [
+      "36",
+      "Erling Haaland",
+      "2022-23"
+     ],
+     [
+      "34",
+      "Andy Cole",
+      "1993-94*"
+     ],
+     [
+      "34",
+      "Alan Shearer",
+      "1994-95*"
+     ],
+     [
+      "32",
+      "Mohamed Salah",
+      "2017-18"
+     ],
+     [
+      "31",
+      "Shearer, Ronaldo, Suárez",
+      ""
+     ]
+    ],
+    "note": "*42-game seasons. As of 4 Dec 2026"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "The asterisk",
+    "title": "Cole and Shearer had 42 games",
+    "sub": "The league has played 38-game seasons since 1995-96"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Mohamed Salah · Liverpool",
+    "value": 32,
+    "unit": "goals",
+    "text": "The 38-game record until Haaland, 2017-18"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Haaland · 2025-26 Golden Boot",
+    "value": 27,
+    "unit": "goals",
+    "text": "His third Golden Boot"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Will anyone ever score 37?",
+    "sub": "Follow ScoreBuzz for every record"
+   }
+  ],
+  "fbtext": "⚽ 36 goals in one Premier League season. Only Erling Haaland has done it.\n\nAndy Cole and Alan Shearer got to 34, but in 42-game seasons. Salah's 32 is next.\n\nWill anyone ever beat 36? 👇\n\n#PremierLeague #Haaland #Reels"
+ },
+ {
+  "id": "s02-nhl-board",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "hype",
+  "fb": "2026-12-04T16:05:00",
+  "title": "NHL Scores Last Night: Rangers Score 10 🏒 #NHL #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NHL · Thursday",
+   "big": "10",
+   "hook": "goals for the *Rangers*",
+   "sticker": "FINAL",
+   "emoji": "🏒"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 20.0,
+    "kicker": "NHL · Thursday 3 Dec",
+    "title": "Thursday night scores",
+    "badge": "FINAL",
+    "first": 1.0,
+    "step": 1.9,
+    "rows": [
+     {
+      "home": "Maple Leafs",
+      "homeAbbr": "TOR",
+      "hs": 1,
+      "away": "Panthers",
+      "awayAbbr": "FLA",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png"
+     },
+     {
+      "home": "Senators",
+      "homeAbbr": "OTT",
+      "hs": 1,
+      "away": "Devils",
+      "awayAbbr": "NJ",
+      "as": 5,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png"
+     },
+     {
+      "home": "Red Wings",
+      "homeAbbr": "DET",
+      "hs": 0,
+      "away": "Avalanche",
+      "awayAbbr": "COL",
+      "as": 4,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png"
+     },
+     {
+      "home": "Rangers",
+      "homeAbbr": "NYR",
+      "hs": 10,
+      "away": "Sharks",
+      "awayAbbr": "SJ",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png"
+     },
+     {
+      "home": "Hurricanes",
+      "homeAbbr": "CAR",
+      "hs": 2,
+      "away": "Blue Jackets",
+      "awayAbbr": "CBJ",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/car.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png"
+     },
+     {
+      "home": "Flyers",
+      "homeAbbr": "PHI",
+      "hs": 2,
+      "away": "Islanders",
+      "awayAbbr": "NYI",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png"
+     },
+     {
+      "home": "Predators",
+      "homeAbbr": "NSH",
+      "hs": 6,
+      "away": "Blackhawks",
+      "awayAbbr": "CHI",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nsh.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png"
+     },
+     {
+      "home": "Flames",
+      "homeAbbr": "CGY",
+      "hs": 0,
+      "away": "Sabres",
+      "awayAbbr": "BUF",
+      "as": 4,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png"
+     },
+     {
+      "home": "Oilers",
+      "homeAbbr": "EDM",
+      "hs": 4,
+      "away": "Capitals",
+      "awayAbbr": "WSH",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Which result surprised you?",
+    "sub": "Rangers 10, Predators allow just 11 shots"
+   }
+  ],
+  "fbtext": "🏒 Thursday night's NHL finals in 20 seconds.\n\nThe Rangers scored 10, Nashville allowed just 11 shots in a 6-0 win and Colorado made it six straight.\n\nBest result of the night? 👇\n\n#NHL #Reels #NYR"
+ },
+ {
+  "id": "s03-friday-europe-predict",
+  "sport": "football",
+  "bed": "hype",
+  "fb": "2026-12-04T18:50:00",
+  "title": "Friday Football Predictions: Bayern, Roma, PSG ⚽ #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Friday night football",
+   "big": "6",
+   "hook": "games, *predict* them",
+   "sticker": "TONIGHT",
+   "emoji": "⚽"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 15.5,
+    "kicker": "Friday 4 Dec · Europe",
+    "title": "Predict the scores",
+    "badge": "Score prediction",
+    "first": 1.0,
+    "step": 1.9,
+    "rows": [
+     {
+      "home": "Bayern",
+      "homeAbbr": "BAY",
+      "hs": "?",
+      "away": "Paderborn",
+      "awayAbbr": "SCP",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+      "note": "Bundesliga · 19:30 GMT"
+     },
+     {
+      "home": "Bologna",
+      "homeAbbr": "BOL",
+      "hs": "?",
+      "away": "Roma",
+      "awayAbbr": "ROM",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "note": "Serie A · 19:45"
+     },
+     {
+      "home": "Toulouse",
+      "homeAbbr": "TOU",
+      "hs": "?",
+      "away": "PSG",
+      "awayAbbr": "PSG",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "note": "Ligue 1 · 19:45"
+     },
+     {
+      "home": "Alavés",
+      "homeAbbr": "ALA",
+      "hs": "?",
+      "away": "Espanyol",
+      "awayAbbr": "ESP",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+      "note": "LaLiga · 20:00"
+     },
+     {
+      "home": "Wycombe",
+      "homeAbbr": "WYC",
+      "hs": "?",
+      "away": "MK Dons",
+      "awayAbbr": "MKD",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png",
+      "note": "FA Cup · 19:45"
+     },
+     {
+      "home": "Wimborne",
+      "homeAbbr": "WIM",
+      "hs": "?",
+      "away": "Bradford",
+      "awayAbbr": "BRA",
+      "as": "?",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+      "note": "FA Cup · 19:30"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Drop your scores below",
+    "sub": "Bayern and Roma can both go top tonight"
+   }
+  ],
+  "fbtext": "⚽ Friday night football: predict the scores.\n\nBayern and Roma can both go top tonight, PSG can go nine clear in Ligue 1, and there's FA Cup action too. Kick-offs from 19:30 GMT (2:30pm ET).\n\nYour scores? 👇\n\n#Bundesliga #SerieA #Reels"
+ },
+ {
+  "id": "s04-rangers-ten",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "anthem",
+  "venue": "Madison Square Garden",
+  "fb": "2026-12-04T21:35:00",
+  "title": "Rangers 10-3 Sharks: First 10-Goal Game Since 1998 🏒 #NHL #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NHL · Rangers",
+   "big": "10",
+   "hook": "goals, first since *1998*",
+   "sticker": "RECORD",
+   "teams": [
+    "NYR",
+    "SJ"
+   ],
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NHL · Thursday night",
+    "title": "The Rangers scored TEN",
+    "sub": "Their first 10-goal game since 1998"
+   },
+   {
+    "type": "score",
+    "dur": 3.4,
+    "label": "Madison Square Garden",
+    "home": "NY Rangers",
+    "homeAbbr": "NYR",
+    "homeScore": 10,
+    "away": "San Jose",
+    "awayAbbr": "SJ",
+    "awayScore": 3,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
+    "note": "7 goals on the first 20 shots"
+   },
+   {
+    "type": "list",
+    "dur": 4.6,
+    "label": "Big nights",
+    "title": "Who did the damage",
+    "rows": [
+     [
+      "5 pts",
+      "J.T. Miller",
+      "2 goals, 3 assists"
+     ],
+     [
+      "5 pts",
+      "Alexis Lafrenière",
+      "1 goal, 4 assists"
+     ],
+     [
+      "3 pts",
+      "Will Cuylle",
+      "2 goals, 1 assist"
+     ],
+     [
+      "3 pts",
+      "Mika Zibanejad",
+      "ties Messier"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Last time",
+    "title": "10 November 1998",
+    "sub": "At Tampa Bay. At home? 13 December 1992 v Montreal"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Rangers who got a point",
+    "value": 13,
+    "unit": "of 18",
+    "text": "skaters"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Can they do it again v Colorado?",
+    "sub": "Follow ScoreBuzz for every result"
+   }
+  ],
+  "fbtext": "🤯 Rangers 10, Sharks 3.\n\nJ.T. Miller and Alexis Lafrenière had five points each, and it was New York's first 10-goal game since 1998. Mika Zibanejad tied Mark Messier for fifth on the franchise points list.\n\nBest Rangers performance this season? 👇\n\n#NYR #NHL #Reels"
+ },
+ {
+  "id": "s05-ev-f1-titles",
+  "sport": "racing",
+  "league": "f1",
+  "bed": "anthem",
+  "evergreen": true,
+  "yt": "2026-12-04T19:00:00",
+  "ytBrand": "7677948",
+  "fb": "2026-12-05T05:50:00",
+  "title": "Most F1 World Championships Ever: Hamilton & Schumacher 7 🏆 #F1 #shorts",
+  "description": "The most Formula 1 drivers' world championships is seven, shared by Michael Schumacher (1994, 1995, 2000-2004) and Lewis Hamilton (2008, 2014, 2015, 2017-2020). Juan Manuel Fangio won five in the 1950s, and Alain Prost, Sebastian Vettel and Max Verstappen have four each. 36 drivers have won the 77 titles since 1950, the latest Kimi Antonelli in 2026. The season ends at the Abu Dhabi Grand Prix on 6 December 2026.\n\nF1 standings and live scores: https://scorebuzz.net\n\n#F1 #Hamilton #Schumacher",
+  "tags": [
+   "most f1 world championships",
+   "f1 world champions list",
+   "lewis hamilton 7 titles",
+   "michael schumacher",
+   "max verstappen",
+   "juan manuel fangio",
+   "f1 records",
+   "abu dhabi grand prix",
+   "kimi antonelli",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "F1 · drivers' titles",
+   "big": "7",
+   "hook": "only *two* men have it",
+   "sticker": "RECORD",
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "F1 · since 1950",
+    "title": "77 titles. 36 champions.",
+    "sub": "Who has won the most?"
+   },
+   {
+    "type": "list",
+    "dur": 5.4,
+    "label": "Most F1 drivers' championships",
+    "title": "The top six",
+    "rows": [
+     [
+      "7",
+      "Michael Schumacher",
+      "1994-2004"
+     ],
+     [
+      "7",
+      "Lewis Hamilton",
+      "2008-2020"
+     ],
+     [
+      "5",
+      "Juan Manuel Fangio",
+      "1951-1957"
+     ],
+     [
+      "4",
+      "Alain Prost",
+      "1985-1993"
+     ],
+     [
+      "4",
+      "Sebastian Vettel",
+      "2010-2013"
+     ],
+     [
+      "4",
+      "Max Verstappen",
+      "2021-2024"
+     ]
+    ],
+    "note": "As of Dec 2026"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Fangio",
+    "title": "5 titles in the 1950s",
+    "sub": "1951, then four in a row from 1954 to 1957"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Back to back",
+    "title": "Schumacher won five straight",
+    "sub": "2000, 2001, 2002, 2003 and 2004"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "2026 world champion",
+    "value": 1,
+    "unit": "title",
+    "text": "Kimi Antonelli, Mercedes"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Will anyone reach 8?",
+    "sub": "Follow ScoreBuzz for every race"
+   }
+  ],
+  "fbtext": "🏆 Seven F1 world titles. Only Lewis Hamilton and Michael Schumacher have that many.\n\nFangio won five in the 1950s, and Prost, Vettel and Verstappen have four each.\n\nWill anyone ever win eight? 👇\n\n#F1 #Hamilton #Reels"
+ },
+ {
+  "id": "s06-ev-cfp-champions",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "anthem",
+  "evergreen": true,
+  "venue": "Lucas Oil Stadium",
+  "yt": "2026-12-05T01:30:00",
+  "ytBrand": "7677948",
+  "fb": "2026-12-05T02:10:00",
+  "title": "Every College Football Playoff Champion Since 2014 🏈 #CFB #shorts",
+  "description": "Every College Football Playoff national champion: Ohio State (2014 season), Alabama (2015), Clemson (2016), Alabama (2017), Clemson (2018), LSU (2019), Alabama (2020), Georgia (2021 and 2022), Michigan (2023), Ohio State (2024) and Indiana (2025). Alabama have the most with three. Indiana went 16-0 and beat Miami 27-21 on 19 January 2026 for their first national title. Indiana and Miami both play in conference championship games on 5 December 2026.\n\nCollege football scores: https://scorebuzz.net\n\n#CollegeFootball #CFP #Indiana",
+  "tags": [
+   "college football playoff champions",
+   "cfp national champions",
+   "every national champion",
+   "indiana national championship",
+   "indiana 16-0",
+   "alabama national titles",
+   "georgia back to back",
+   "ohio state",
+   "college football",
+   "conference championship",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "College Football Playoff",
+   "big": "12",
+   "hook": "champions, only *7* schools",
+   "sticker": "HISTORY",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "College Football Playoff era",
+    "title": "12 national champions",
+    "sub": "Only 7 different schools"
+   },
+   {
+    "type": "list",
+    "dur": 5.4,
+    "label": "CFP champions · seasons 2014-2019",
+    "title": "The first six",
+    "rows": [
+     [
+      "2014",
+      "Ohio State",
+      "v Oregon"
+     ],
+     [
+      "2015",
+      "Alabama",
+      "v Clemson"
+     ],
+     [
+      "2016",
+      "Clemson",
+      "v Alabama"
+     ],
+     [
+      "2017",
+      "Alabama",
+      "v Georgia"
+     ],
+     [
+      "2018",
+      "Clemson",
+      "v Alabama"
+     ],
+     [
+      "2019",
+      "LSU",
+      "v Clemson"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 5.4,
+    "label": "CFP champions · seasons 2020-2025",
+    "title": "The last six",
+    "rows": [
+     [
+      "2020",
+      "Alabama",
+      "v Ohio State"
+     ],
+     [
+      "2021",
+      "Georgia",
+      "v Alabama"
+     ],
+     [
+      "2022",
+      "Georgia",
+      "v TCU"
+     ],
+     [
+      "2023",
+      "Michigan",
+      "v Washington"
+     ],
+     [
+      "2024",
+      "Ohio State",
+      "v Notre Dame"
+     ],
+     [
+      "2025",
+      "Indiana",
+      "v Miami"
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Most CFP titles",
+    "value": 3,
+    "unit": "Alabama",
+    "text": "Ohio State, Clemson, Georgia have 2"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Indiana · 2025 season",
+    "title": "16-0, first ever title",
+    "sub": "Beat Miami 27-21 on 19 January 2026"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Who wins it this season?",
+    "sub": "Follow ScoreBuzz for every result"
+   }
+  ],
+  "fbtext": "🏈 12 College Football Playoff champions. Only 7 different schools.\n\nAlabama lead with three, and Indiana went 16-0 last season to win their first ever title, beating Miami 27-21.\n\nWho wins it this season? 👇\n\n#CollegeFootball #CFP #Reels"
+ },
+ {
+  "id": "s07-heat-comeback",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "venue": "Kaseya Center",
+  "fb": "2026-12-04T23:25:00",
+  "title": "Heat 125-121 Wizards: Klay Passes Ray Allen 🏀 #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NBA · Heat",
+   "big": "16",
+   "hook": "points down, still *won*",
+   "sticker": "COMEBACK",
+   "teams": [
+    "MIA",
+    "WSH"
+   ],
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA · Thursday night",
+    "title": "Down 16. Then THIS happened.",
+    "sub": "And Klay made history"
+   },
+   {
+    "type": "score",
+    "dur": 3.4,
+    "label": "Kaseya Center, Miami",
+    "home": "Miami Heat",
+    "homeAbbr": "MIA",
+    "homeScore": 125,
+    "away": "Washington",
+    "awayAbbr": "WSH",
+    "awayScore": 121,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+    "note": "Miami erased a 16-point deficit"
+   },
+   {
+    "type": "list",
+    "dur": 4.6,
+    "label": "Heat leaders",
+    "title": "Who did it",
+    "rows": [
+     [
+      "29 / 13",
+      "Giannis Antetokounmpo",
+      "pts / reb"
+     ],
+     [
+      "23 / 13 / 9",
+      "Bam Adebayo",
+      "pts / reb / ast"
+     ],
+     [
+      "18",
+      "Klay Thompson",
+      "pts"
+     ],
+     [
+      "12",
+      "Ryan Conwell",
+      "all in the 4th"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Klay Thompson",
+    "title": "No. 3 all time in 3-pointers",
+    "sub": "He passed Ray Allen on Thursday night"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Miami's last 17 games",
+    "value": 14,
+    "unit": "wins",
+    "text": "Heat are 14-7"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Are the Heat for real?",
+    "sub": "Follow ScoreBuzz for every result"
+   }
+  ],
+  "fbtext": "🔥 Heat 125, Wizards 121.\n\nMiami came back from 16 down. Giannis had 29 and 13, Bam was one assist off a triple-double, and Klay Thompson passed Ray Allen for third on the all-time 3-pointers list.\n\nAre the Heat contenders? 👇\n\n#HeatCulture #Klay #Reels"
+ },
+ {
+  "id": "s08-chelsea-liverpool",
+  "sport": "football",
+  "league": "epl",
+  "bed": "drama",
+  "venue": "Stamford Bridge",
+  "fb": "2026-12-05T04:00:00",
+  "title": "Chelsea vs Liverpool Preview: Both Won Late Midweek ⚽ #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Premier League · Saturday",
+   "big": "12:30",
+   "hook": "Chelsea v *Liverpool*",
+   "sticker": "PREVIEW",
+   "teams": [
+    "CHE",
+    "LIV"
+   ],
+   "emoji": "⚽"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Premier League · Saturday 12:30 GMT",
+    "title": "Chelsea v Liverpool",
+    "sub": "Both won in stoppage time on Wednesday"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Wednesday night",
+    "title": "Two late, late winners",
+    "sub": "Chelsea scored twice in stoppage time v Palace. Barcola won it in the 95th for Liverpool"
+   },
+   {
+    "type": "table",
+    "dur": 4.6,
+    "label": "Premier League table",
+    "cols": [
+     "PTS"
+    ],
+    "rows": [
+     [
+      "1",
+      "Arsenal",
+      "30"
+     ],
+     [
+      "2",
+      "Man City",
+      "26"
+     ],
+     [
+      "3",
+      "Liverpool",
+      "25"
+     ],
+     [
+      "4",
+      "Brighton",
+      "23"
+     ],
+     [
+      "8",
+      "Tottenham",
+      "19"
+     ],
+     [
+      "9",
+      "Chelsea",
+      "19"
+     ]
+    ],
+    "highlight": [
+     "3",
+     "9"
+    ],
+    "note": "After Thursday's games"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Liverpool's gap to Arsenal",
+    "value": 5,
+    "unit": "points",
+    "text": "Chelsea are 11 back"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "Kick-off",
+    "title": "12:30 GMT · 7:30am ET",
+    "sub": "Stamford Bridge, Saturday 5 December"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Predict the score 👇",
+    "sub": "Follow ScoreBuzz for every result"
+   }
+  ],
+  "fbtext": "⚽ Chelsea v Liverpool, Saturday 12:30 GMT (7:30am ET).\n\nBoth won in stoppage time on Wednesday. Liverpool are 3rd, five points off Arsenal. Chelsea are 9th.\n\nPredict the score 👇\n\n#CFC #LFC #Reels"
+ }
+]
