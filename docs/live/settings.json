@@ -44,55 +44,6 @@
    "note": "NBA all games, Thursday, December 3",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "16": {
-   "league": "nhl",
-   "event": "401892853",
-   "note": "Vegas Golden Knights vs Utah Mammoth, 2026-12-04T03:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: VGK leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "16-7-6",
-       "a": "16-11-3"
-      },
-      {
-       "k": "West seed",
-       "h": "3rd",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-2-4",
-       "a": "6-3-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWL",
-       "a": "WWLWW"
-      }
-     ],
-     "note": "Season series: VGK leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "VGK leads series 1-0"
-    ]
-   }
-  },
   "17": {
    "league": "nhl",
    "event": "401892854",
