@@ -242,13 +242,18 @@
   "league": "eng.2",
   "day": "2026-12-04",
   "channel": "scorebuzz-football",
-  "scheduledPKT": "2026-12-05T03:29:00",
-  "scheduledUTC": "2026-12-04T22:29:00Z",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=8899427697458038976",
-  "afterFinalMin": 37,
+  "scheduledPKT": "2026-12-05T04:30:00",
+  "scheduledUTC": "2026-12-04T23:30:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=-8833365442251110060",
+  "afterFinalMin": 98,
   "fb": {
    "timePKT": "2026-12-05T04:21:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-5959795248938137945"
+  },
+  "ytError": {
+   "firstTryPKT": "2026-12-05T03:29:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=8899427697458038976",
+   "error": "YouTube: invalid video keywords (tags over the 500-character limit); re-posted with the last two tags dropped"
   }
  },
  "401882786": {
