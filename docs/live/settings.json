@@ -124,6 +124,55 @@
     ]
    }
   },
+  "3": {
+   "league": "nhl",
+   "event": "401892852",
+   "note": "Seattle Kraken vs Dallas Stars, 2026-12-04T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: DAL leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-11-2",
+       "a": "17-8-2"
+      },
+      {
+       "k": "West seed",
+       "h": "10th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-6-1",
+       "a": "7-3-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWLL",
+       "a": "WLLWW"
+      }
+     ],
+     "note": "Season series: DAL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "DAL leads series 1-0"
+    ]
+   }
+  },
   "4": {
    "league": "nhl",
    "event": "401892845",
@@ -422,15 +471,6 @@
     ]
    }
   },
-  "8": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Thursday, December 3",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "9": {
    "league": "nhl",
    "event": "401892847",
@@ -722,6 +762,103 @@
     "headline": [
      "Four wins in a row",
      "can the Cavaliers stop it?"
+    ]
+   }
+  },
+  "16": {
+   "league": "nhl",
+   "event": "401892853",
+   "note": "Vegas Golden Knights vs Utah Mammoth, 2026-12-04T03:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: VGK leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "16-7-6",
+       "a": "16-11-3"
+      },
+      {
+       "k": "West seed",
+       "h": "3rd",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-2-4",
+       "a": "6-3-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWL",
+       "a": "WWLWW"
+      }
+     ],
+     "note": "Season series: VGK leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "VGK leads series 1-0"
+    ]
+   }
+  },
+  "17": {
+   "league": "nhl",
+   "event": "401892854",
+   "note": "Los Angeles Kings vs Minnesota Wild, 2026-12-04T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Kings have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-12-2",
+       "a": "19-5-6"
+      },
+      {
+       "k": "West seed",
+       "h": "15th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W4",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4-0",
+       "a": "6-2-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWW",
+       "a": "WLLLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Wild stop it?"
     ]
    }
   }
