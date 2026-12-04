@@ -964,171 +964,107 @@
    }
   },
   "8": {
-   "league": "ligue2",
-   "event": "401876680",
-   "note": "Clermont Foot vs Metz, 2026-12-04T19:00:00Z",
+   "league": "sco2",
+   "event": "401878515",
+   "note": "Livingston vs Raith Rovers, 2026-12-04T19:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Relegation fight",
-    "strap": "Clermont Foot can leave the bottom three with a win",
+    "tag": "European places",
+    "strap": "3rd v 5th, 2 points apart",
     "mod": {
      "type": "table",
-     "title": "Ligue 2 · as it stands",
-     "h": "3171",
-     "a": "177",
+     "title": "Scottish Championship · as it stands",
+     "h": "259",
+     "a": "249",
      "rows": [
       {
-       "id": "178",
-       "n": "St. Étienne",
-       "p": 13,
-       "gd": 15,
-       "gf": 26,
-       "pts": 31
+       "id": "247",
+       "n": "Partick",
+       "p": 16,
+       "gd": 14,
+       "gf": 23,
+       "pts": 34
       },
       {
-       "id": "3267",
-       "n": "Nancy",
-       "p": 13,
+       "id": "265",
+       "n": "Dunfermline",
+       "p": 15,
        "gd": 9,
-       "gf": 18,
+       "gf": 16,
        "pts": 28
       },
       {
-       "id": "274",
-       "n": "Montpellier",
-       "p": 13,
-       "gd": 8,
-       "gf": 18,
-       "pts": 24
+       "id": "259",
+       "n": "Livingston",
+       "p": 16,
+       "gd": 12,
+       "gf": 25,
+       "pts": 27
       },
       {
-       "id": "3243",
-       "n": "Reims",
-       "p": 13,
-       "gd": 8,
-       "gf": 24,
+       "id": "405",
+       "n": "Stenhousem'r",
+       "p": 16,
+       "gd": 1,
+       "gf": 19,
+       "pts": 26
+      },
+      {
+       "id": "249",
+       "n": "Raith",
+       "p": 16,
+       "gd": 7,
+       "gf": 21,
+       "pts": 25
+      },
+      {
+       "id": "253",
+       "n": "Inverness CT",
+       "p": 16,
+       "gd": 0,
+       "gf": 20,
        "pts": 21
       },
       {
-       "id": "177",
-       "n": "Metz",
-       "p": 13,
-       "gd": 2,
-       "gf": 22,
-       "pts": 20
-      },
-      {
-       "id": "10678",
-       "n": "Pau",
-       "p": 13,
-       "gd": 2,
+       "id": "248",
+       "n": "Ayr",
+       "p": 15,
+       "gd": -2,
        "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "11884",
-       "n": "Red Star FC ",
-       "p": 13,
-       "gd": -2,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "18066",
-       "n": "Annecy",
-       "p": 13,
-       "gd": -2,
-       "gf": 18,
        "pts": 19
       },
       {
-       "id": "3170",
-       "n": "Dijon FCO",
-       "p": 13,
-       "gd": 1,
-       "gf": 21,
-       "pts": 18
+       "id": "252",
+       "n": "Arbroath",
+       "p": 16,
+       "gd": -12,
+       "gf": 13,
+       "pts": 17
       },
       {
-       "id": "7732",
-       "n": "Dunkerque",
-       "p": 13,
-       "gd": 1,
-       "gf": 20,
-       "pts": 18
-      },
-      {
-       "id": "7719",
-       "n": "Rodez Aveyron",
-       "p": 13,
-       "gd": -4,
-       "gf": 20,
-       "pts": 16
-      },
-      {
-       "id": "165",
-       "n": "Nantes",
-       "p": 13,
-       "gd": -3,
-       "gf": 15,
-       "pts": 15
-      },
-      {
-       "id": "171",
-       "n": "Guingamp",
-       "p": 13,
-       "gd": -4,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "7869",
-       "n": "Boulogne",
-       "p": 13,
-       "gd": 1,
-       "gf": 11,
+       "id": "411",
+       "n": "Morton",
+       "p": 14,
+       "gd": -9,
+       "gf": 16,
        "pts": 13
       },
       {
-       "id": "3266",
-       "n": "Stade Laval",
-       "p": 13,
-       "gd": -8,
-       "gf": 15,
-       "pts": 12
-      },
-      {
-       "id": "3171",
-       "n": "Clermont Foot",
-       "p": 13,
-       "gd": -6,
-       "gf": 13,
-       "pts": 11
-      },
-      {
-       "id": "272",
-       "n": "Sochaux",
-       "p": 13,
-       "gd": -8,
-       "gf": 10,
-       "pts": 11
-      },
-      {
-       "id": "6994",
-       "n": "Grenoble",
-       "p": 13,
-       "gd": -10,
-       "gf": 13,
-       "pts": 11
+       "id": "422",
+       "n": "Queen's Park",
+       "p": 16,
+       "gd": -20,
+       "gf": 9,
+       "pts": 7
       }
      ]
     }
    },
    "th": {
-    "tag": "Relegation fight",
+    "tag": "European places",
     "headline": [
-     "Can Clermont Foot",
-     "climb out?"
+     "3rd v 5th",
+     "2 points apart"
     ]
    }
   },
