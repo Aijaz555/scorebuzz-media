@@ -1023,3 +1023,8 @@ that id. Bump `"reload"` with it. Remove the entry after the game. Why the site 
 
 Thumbnails, same day: they were set only by the hourly step f, so a stream that went live at :00 had no thumbnail until
 about :45. The manager's watch loop now sets a new stream's thumbnail within minutes of it going live (step h0).
+
+- 5 Dec 2026 (owner: "if we have space available run both NBA + NHL All games scorecard streams on main channel"): the all-games
+  boards (`streams.boards`, NBA and NHL) are placed on the main channel only (`pickCh`: a board never goes to ScoreBuzz Extra).
+  Unchanged: a board needs 3+ games that night, the NBA board ranks ahead of single NBA games, the NHL board takes only a place
+  nothing else wants and never stops a running game.

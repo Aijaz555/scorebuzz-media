@@ -260,7 +260,8 @@ async function games(extra) {
   const pickCh = (g) => {
     if (!CH) return null;
     // owner, 1 Dec 2026 21:00 PKT: every game goes to the main channel; ScoreBuzz Extra only when the main channel is full
-    const order = [MAIN, OVER];
+    // owner, 5 Dec 2026: the NBA and NHL all-games boards run on the main channel only, when it has a place
+    const order = g.board ? [MAIN] : [MAIN, OVER];
     for (const c of order.filter(Boolean)) {
       if (c.max && chUsed(c) >= c.max) continue;
       if (isUS(g.league) && usUsed(c) >= usCap(c)) continue;
