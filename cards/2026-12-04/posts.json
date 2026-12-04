@@ -1,0 +1,383 @@
+[
+ {
+  "id": "01-spurs-fulham",
+  "time": "2026-12-04T11:30:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · THURSDAY",
+  "home": "Tottenham Hotspur",
+  "homeScore": 1,
+  "away": "Fulham",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+  "venue": "Tottenham Hotspur Stadium",
+  "headline": "Bergvall rescues a point for Spurs",
+  "sub": "Muniz 21'. Bergvall 60'. Spurs stay 8th on 19 points, Fulham 16th on 12.",
+  "caption": "⚪ Tottenham 1–1 Fulham.\n\nRodrigo Muniz put Fulham ahead, Lucas Bergvall equalised just after the hour, and Spurs had a goal ruled out.\n\nTwo points dropped for Spurs? 👇\n\n#COYS #FFC #PremierLeague"
+ },
+ {
+  "id": "02-chiefs-rams",
+  "time": "2026-12-04T12:25:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "THURSDAY NIGHT FOOTBALL",
+  "home": "Los Angeles Rams",
+  "homeScore": 10,
+  "away": "Kansas City Chiefs",
+  "awayScore": 17,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+  "venue": "SoFi Stadium",
+  "headline": "Chiefs' defense ends the Rams' 5-game run",
+  "sub": "Walker TD with 10:55 left, Mahomes 315 yds, Chris Jones 2 sacks. KC 9-3, LA 7-5.",
+  "caption": "🏈 Chiefs 17, Rams 10.\n\nKenneth Walker ran in the go-ahead touchdown, Chris Jones sacked Matthew Stafford on fourth down late on, and Kansas City snapped the Rams' five-game winning streak.\n\nAre the Chiefs AFC favourites again? 👇\n\n#ChiefsKingdom #RamsHouse #TNF"
+ },
+ {
+  "id": "03-pro-ref-sunderland",
+  "time": "2026-12-04T14:15:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "headline",
+  "label": "PREMIER LEAGUE · VAR ROW",
+  "headline": "Sunderland: refs admitted Liverpool goal was a mistake",
+  "sub": "Sunderland say Pro Ref accepted it was wrong to allow Liverpool's opening goal in their 2-1 defeat at Anfield on Wednesday.",
+  "caption": "🟨 Sunderland say the referees' body has admitted a mistake.\n\nAccording to the club, Pro Ref accepted Liverpool's contentious opening goal in Wednesday's 2-1 win at Anfield should not have stood.\n\nShould clubs get points back for errors like this? 👇\n\n#SAFC #LFC #VAR"
+ },
+ {
+  "id": "04-bayern-paderborn",
+  "time": "2026-12-04T15:10:00",
+  "sport": "football",
+  "league": "bundesliga",
+  "kind": "list",
+  "label": "BUNDESLIGA · TONIGHT",
+  "headline": "Win tonight and Bayern go top",
+  "rows": [
+   [
+    "1",
+    "Borussia Dortmund",
+    "24"
+   ],
+   [
+    "2",
+    "Bayern Munich",
+    "23"
+   ],
+   [
+    "3",
+    "SC Freiburg",
+    "23"
+   ],
+   [
+    "4",
+    "RB Leipzig",
+    "22"
+   ],
+   [
+    "5",
+    "Bayer Leverkusen",
+    "22"
+   ]
+  ],
+  "sub": "Bayern v Paderborn, Allianz Arena. 19:30 GMT / 2:30pm ET. All on 11 games.",
+  "caption": "🔴 Bayern Munich can go top of the Bundesliga tonight.\n\nThey are one point behind Dortmund before hosting promoted Paderborn at 19:30 GMT (2:30pm ET). Five teams are split by two points.\n\nHow many does Bayern score? 👇\n\n#FCBayern #Bundesliga #MiaSanMia"
+ },
+ {
+  "id": "05-f1-abu-dhabi-p3",
+  "time": "2026-12-04T17:00:00",
+  "sport": "racing",
+  "league": "f1",
+  "kind": "list",
+  "label": "F1 · ABU DHABI · SEASON FINALE",
+  "headline": "Champion decided. 3rd place isn't.",
+  "rows": [
+   [
+    "1",
+    "Kimi Antonelli",
+    "427"
+   ],
+   [
+    "2",
+    "Max Verstappen",
+    "316"
+   ],
+   [
+    "3",
+    "George Russell",
+    "282"
+   ],
+   [
+    "4",
+    "Lewis Hamilton",
+    "275"
+   ],
+   [
+    "5",
+    "Lando Norris",
+    "274"
+   ]
+  ],
+  "sub": "Drivers' standings before the race. Sunday 13:00 GMT / 8am ET at Yas Marina.",
+  "caption": "🏁 The F1 title is gone, but third place is wide open.\n\nGeorge Russell (282), Lewis Hamilton (275) and Lando Norris (274) are separated by eight points before Sunday's Abu Dhabi finale.\n\nWho finishes third? 👇\n\n#F1 #AbuDhabiGP #Hamilton"
+ },
+ {
+  "id": "06-bologna-roma",
+  "time": "2026-12-04T17:55:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "list",
+  "label": "SERIE A · TONIGHT",
+  "headline": "Roma can go top at Bologna",
+  "rows": [
+   [
+    "1",
+    "Lazio",
+    "35"
+   ],
+   [
+    "2",
+    "AS Roma",
+    "33"
+   ],
+   [
+    "3",
+    "Inter",
+    "32"
+   ],
+   [
+    "4",
+    "AC Milan",
+    "30"
+   ],
+   [
+    "5",
+    "Como",
+    "29"
+   ]
+  ],
+  "sub": "Bologna v Roma, Renato Dall'Ara. 19:45 GMT / 2:45pm ET. All on 13 games.",
+  "caption": "🟡🔴 Roma can go top of Serie A tonight.\n\nThey are two points behind Lazio. A win at Bologna (19:45 GMT, 2:45pm ET) puts them first, with the best goal difference in the league.\n\nDo Roma win it? 👇\n\n#ASRoma #SerieA #Bologna"
+ },
+ {
+  "id": "07-toulouse-psg",
+  "time": "2026-12-04T19:45:00",
+  "sport": "football",
+  "league": "ligue1",
+  "kind": "headline",
+  "label": "LIGUE 1 · TONIGHT",
+  "venue": "Stadium Municipal de Toulouse",
+  "headline": "PSG can go nine points clear tonight",
+  "sub": "Toulouse v PSG, 19:45 GMT / 2:45pm ET. PSG 29 points, Paris FC 23 in 2nd. Both have played 12.",
+  "caption": "🔵🔴 PSG are in Toulouse tonight (19:45 GMT, 2:45pm ET).\n\nThey lead Ligue 1 by six points over Paris FC. A win makes it nine before Paris FC play on Saturday.\n\nIs the title race already over? 👇\n\n#PSG #Ligue1 #Toulouse"
+ },
+ {
+  "id": "08-cavs-bulls",
+  "time": "2026-12-04T20:40:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · THURSDAY",
+  "home": "Chicago Bulls",
+  "homeScore": 104,
+  "away": "Cleveland Cavaliers",
+  "awayScore": 116,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+  "venue": "United Center",
+  "headline": "Cavs end their four-game skid",
+  "sub": "Allen 22 pts, 12 reb. Mitchell 22. Harden 19 pts, 9 ast, now past 9,000 career assists.",
+  "caption": "🏀 Cavaliers 116, Bulls 104.\n\nJarrett Allen and Donovan Mitchell scored 22 each, James Harden went past 9,000 career assists and Cleveland ended a four-game losing run.\n\nCan the Cavs turn their season around? 👇\n\n#LetEmKnow #Cavs #NBA"
+ },
+ {
+  "id": "09-ufc-adesanya-kopylov",
+  "time": "2026-12-04T22:30:00",
+  "sport": "mma",
+  "league": "ufc",
+  "kind": "list",
+  "label": "UFC FIGHT NIGHT · RIYADH · SATURDAY",
+  "headline": "New opponent for Adesanya",
+  "rows": [
+   [
+    "Main",
+    "Adesanya v Kopylov",
+    "24-6 · 16-5"
+   ],
+   [
+    "Co-main",
+    "Amosov v Machado Garry",
+    "30-1 · 17-2"
+   ],
+   [
+    "",
+    "Gabriel Santos v Luke Riley",
+    "12-2 · 14-0"
+   ]
+  ],
+  "sub": "Shara Magomedov was pulled from the fight with an illness. Roman Kopylov steps in.",
+  "caption": "🥊 Change of plan for Israel Adesanya.\n\nShara Magomedov is out with an illness, so the former champion (24-6) now faces Roman Kopylov (16-5) in Riyadh on Saturday.\n\nWho wins it? 👇\n\n#UFC #Adesanya #UFCRiyadh"
+ },
+ {
+  "id": "10-big12-title",
+  "time": "2026-12-05T00:20:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "headline",
+  "label": "BIG 12 CHAMPIONSHIP · TONIGHT",
+  "venue": "AT&T Stadium",
+  "headline": "No. 2 Utah (12-0) v No. 9 Texas Tech (11-1)",
+  "sub": "Big 12 title game tonight, 8pm ET on ABC (01:00 GMT Sat) at AT&T Stadium, Arlington. Can Utah stay perfect?",
+  "caption": "🏈 The Big 12 title game is tonight.\n\nNo. 2 Utah (12-0) face No. 9 Texas Tech (11-1) in Arlington at 8pm ET on ABC.\n\nDoes Utah stay perfect? 👇\n\n#Big12Championship #GoUtes #WreckEm"
+ },
+ {
+  "id": "11-nba-cup-qf",
+  "time": "2026-12-05T01:15:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "list",
+  "label": "NBA CUP · QUARTERFINALS · TONIGHT",
+  "headline": "Two spots in Vegas on the line",
+  "rows": [
+   [
+    "7:00 ET",
+    "76ers (18-5) at Hawks (13-8)",
+    "Prime"
+   ],
+   [
+    "9:30 ET",
+    "Spurs (18-5) at Mavericks (12-9)",
+    "Prime"
+   ]
+  ],
+  "sub": "Knockout games. Winners go to the semi-finals in Las Vegas.",
+  "caption": "🏆 NBA Cup quarterfinals tonight.\n\nThe 76ers (18-5) visit Atlanta at 7pm ET, then Wemby's Spurs (18-5) play in Dallas at 9:30pm ET. Both on Prime Video.\n\nWho reaches Vegas? 👇\n\n#NBACup #Sixers #PorVida"
+ },
+ {
+  "id": "12-pl-saturday",
+  "time": "2026-12-05T03:05:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · SATURDAY",
+  "headline": "Chelsea v Liverpool kicks off the weekend",
+  "rows": [
+   [
+    "12:30",
+    "Chelsea v Liverpool",
+    "7:30am ET"
+   ],
+   [
+    "15:00",
+    "Man United v Coventry",
+    "10am ET"
+   ],
+   [
+    "15:00",
+    "Aston Villa v Crystal Palace",
+    "10am ET"
+   ],
+   [
+    "15:00",
+    "Leeds v Ipswich",
+    "10am ET"
+   ],
+   [
+    "15:00",
+    "Bournemouth v Hull",
+    "10am ET"
+   ],
+   [
+    "17:30",
+    "Nott'm Forest v Brighton",
+    "12:30pm ET"
+   ],
+   [
+    "20:00",
+    "Brentford v Man City",
+    "3pm ET"
+   ]
+  ],
+  "sub": "Times GMT.",
+  "caption": "📅 Saturday in the Premier League.\n\nChelsea host Liverpool at 12:30 GMT (7:30am ET), bottom-three Man United face Coventry, and Man City go to Brentford at 20:00 (3pm ET).\n\nWhich game are you watching? 👇\n\n#PremierLeague #CFC #LFC"
+ },
+ {
+  "id": "13-kings-christie",
+  "time": "2026-12-05T04:55:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "headline",
+  "label": "NBA · SACRAMENTO",
+  "headline": "Kings fire Doug Christie after a 2-19 start",
+  "sub": "GM Scott Perry cited underperformance. Sacramento have the worst record in the NBA.",
+  "caption": "🚨 The Kings have fired head coach Doug Christie.\n\nSacramento are 2-19, the worst record in the NBA, and GM Scott Perry said the team had underperformed.\n\nWho should coach the Kings next? 👇\n\n#SacramentoKings #Kings #NBA"
+ },
+ {
+  "id": "14-cfb-saturday",
+  "time": "2026-12-05T06:45:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "list",
+  "label": "CONFERENCE CHAMPIONSHIP SATURDAY",
+  "headline": "Three title games, three top-15 matchups",
+  "rows": [
+   [
+    "12pm ET",
+    "ACC: No. 6 Miami v No. 7 Wake Forest",
+    "ABC"
+   ],
+   [
+    "4pm ET",
+    "SEC: No. 1 Georgia v No. 3 Texas",
+    "ABC"
+   ],
+   [
+    "8pm ET",
+    "Big Ten: No. 11 Indiana v No. 14 UCLA",
+    "Fox"
+   ]
+  ],
+  "sub": "Charlotte, Atlanta and Indianapolis.",
+  "caption": "🏈 Championship Saturday is almost here.\n\nMiami v Wake Forest at noon ET, No. 1 Georgia v No. 3 Texas in the SEC at 4pm, and defending national champions Indiana v UCLA in the Big Ten at 8pm.\n\nWhich title game is the best? 👇\n\n#CollegeFootball #SECChampionship #CFB"
+ },
+ {
+  "id": "15-europe-saturday",
+  "time": "2026-12-05T07:40:00",
+  "sport": "football",
+  "kind": "list",
+  "label": "EUROPE · SATURDAY",
+  "headline": "Saturday's big games across Europe",
+  "rows": [
+   [
+    "14:30",
+    "Bayer Leverkusen v Gladbach",
+    "Bundesliga"
+   ],
+   [
+    "17:00",
+    "Frosinone v Inter",
+    "Serie A"
+   ],
+   [
+    "17:30",
+    "Villarreal v Real Sociedad",
+    "LaLiga"
+   ],
+   [
+    "19:45",
+    "Napoli v Lecce",
+    "Serie A"
+   ],
+   [
+    "20:00",
+    "Barcelona v Celta Vigo",
+    "LaLiga"
+   ]
+  ],
+  "sub": "Times GMT (ET = GMT minus 5).",
+  "caption": "⚽ Saturday across Europe.\n\nLeaders Barcelona host Celta Vigo at 20:00 GMT (3pm ET), Inter go to sixth-placed Frosinone, and Leverkusen face bottom side Gladbach.\n\nWhich game are you watching? 👇\n\n#LaLiga #SerieA #Bundesliga"
+ }
+]
