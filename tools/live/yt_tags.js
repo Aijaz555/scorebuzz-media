@@ -22,7 +22,7 @@ const LEAGUES = [
   [/ligue 2/i, 'ligue 2', 'ligue 2', 1], [/eerste divisie/i, 'eerste divisie', 'keuken kampioen divisie', 1], [/danish superliga/i, 'superliga', 'danish superliga', 1],
   [/eliteserien/i, 'eliteserien', 'eliteserien', 1], [/allsvenskan/i, 'allsvenskan', 'allsvenskan', 1], [/j1 league/i, 'j1 league', 'j league', 1],
   [/ligapro/i, 'ligapro', 'liga pro ecuador', 1], [/peruvian liga 1/i, 'liga 1 peru', 'liga 1', 1], [/caf champions/i, 'caf champions league', 'caf', 1],
-  [/copa del rey/i, 'copa del rey', 'copa del rey', 1], [/coppa italia/i, 'coppa italia', 'coppa italia', 1], [/dfb-pokal|pokal/i, 'dfb pokal', 'dfb pokal', 1],
+  [/copa del rey/i, 'copa del rey', 'copa del rey', 1], [/coppa italia/i, 'coppa italia', 'coppa italia', 1], [/copa do brasil/i, 'copa do brasil', 'copa do brasil', 1], [/dfb-pokal|pokal/i, 'dfb pokal', 'dfb pokal', 1],
   [/fa cup/i, 'fa cup', 'fa cup', 1], [/world cup/i, 'world cup', 'world cup', 1],
 ];
 const TWO_WORD = /(golden knights|trail blazers|red wings|maple leafs|blue jackets|white sox|red sox|blue jays|blue devils|crimson tide|fighting illini|fighting irish|golden bears|golden gophers|tar heels|yellow jackets|red raiders|horned frogs|nittany lions|sun devils|scarlet knights|demon deacons|black knights|mean green|green wave|golden eagles|blue raiders|red wolves|rainbow warriors|golden hurricane|thundering herd|ragin' cajuns|golden flashes)$/;

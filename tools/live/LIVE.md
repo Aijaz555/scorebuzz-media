@@ -1029,3 +1029,8 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   boards (`streams.boards`, NBA and NHL) are placed on the main channel only (`pickCh`: a board never goes to ScoreBuzz Extra).
   Unchanged: a board needs 3+ games that night, the NBA board ranks ahead of single NBA games, the NHL board takes only a place
   nothing else wants and never stops a running game.
+
+- 5 Dec 2026 (owner: "yes add it"): Copa do Brasil, league key `copabr` (ESPN `soccer/bra.copa_do_brazil`), added as a main stream
+  league (after `coppa` in `streams.leagues` and `centerLeagues`) for the final Grêmio v Palmeiras, 6 Dec 19:00 UTC (event
+  401913106). Wired into feed.js, app.html, center.html, league_theme.js, yt_local/yt_tags/yt_polls. No scorebuzz.net league
+  folder is mapped, so the tracker comes through the tracker-only page when the site's feed has the game.

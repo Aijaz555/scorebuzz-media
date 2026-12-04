@@ -63,6 +63,7 @@ const LEAGUES = {
   cafcl: { path: 'soccer/caf.champions', label: 'CAF CHAMPIONS LEAGUE', name: 'CAF Champions League', sport: 'football', periods: 2, soccer: true },
   copadelrey: { path: 'soccer/esp.copa_del_rey', label: 'COPA DEL REY', name: 'Copa del Rey', sport: 'football', periods: 2, soccer: true },
   coppa: { path: 'soccer/ita.coppa_italia', label: 'COPPA ITALIA', name: 'Coppa Italia', sport: 'football', periods: 2, soccer: true },
+  copabr: { path: 'soccer/bra.copa_do_brazil', label: 'COPA DO BRASIL', name: 'Copa do Brasil', sport: 'football', periods: 2, soccer: true },
   pokal: { path: 'soccer/ger.dfb_pokal', label: 'DFB-POKAL', name: 'DFB-Pokal', sport: 'football', periods: 2, soccer: true },
   isl: { path: 'soccer/ind.1', label: 'ISL', name: 'Indian Super League', sport: 'football', periods: 2, soccer: true },
   rpl: { path: 'soccer/rus.1', label: 'PREMIER LEAGUE', name: 'Russian Premier League', sport: 'football', periods: 2, soccer: true },

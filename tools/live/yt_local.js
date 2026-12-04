@@ -11,7 +11,7 @@ const feed = require('./feed');
 
 const LANG = {
   es: ['laliga', 'esp2', 'copadelrey', 'ligamx', 'arg', 'col', 'chi', 'bol', 'par', 'ecu', 'per', 'libertadores', 'sudamericana', 'arg2'],
-  pt: ['bra', 'por'], it: ['seriea', 'serieb', 'coppa'], de: ['bundesliga', 'bundesliga2', 'pokal', 'aut'], fr: ['ligue1', 'ligue2'],
+  pt: ['bra', 'copabr', 'por'], it: ['seriea', 'serieb', 'coppa'], de: ['bundesliga', 'bundesliga2', 'pokal', 'aut'], fr: ['ligue1', 'ligue2'],
   nl: ['eredivisie', 'ned2'], tr: ['tur'], da: ['den'], no: ['nor'], sv: ['swe'], ja: ['jpn'], ar: ['ksa'],
 };
 const T = {
@@ -32,7 +32,7 @@ const T = {
 const LOCAL_NAME = { tur: 'Süper Lig', ksa: 'دوري روشن السعودي', jpn: 'J1リーグ', bra: 'Brasileirão', aut: 'Bundesliga', den: 'Superligaen',
   nor: 'Eliteserien', swe: 'Allsvenskan', ned2: 'Keuken Kampioen Divisie', arg: 'Liga Profesional', col: 'Liga Colombiana', chi: 'Primera División de Chile',
   bol: 'División Profesional', par: 'Primera División Paraguaya', ecu: 'LigaPro', per: 'Liga 1', esp2: 'LaLiga 2', por: 'Liga Portugal', copadelrey: 'Copa del Rey',
-  coppa: 'Coppa Italia', pokal: 'DFB-Pokal', bundesliga2: '2. Bundesliga', libertadores: 'Copa Libertadores', sudamericana: 'Copa Sudamericana', arg2: 'Primera Nacional' };
+  coppa: 'Coppa Italia', copabr: 'Copa do Brasil', pokal: 'DFB-Pokal', bundesliga2: '2. Bundesliga', libertadores: 'Copa Libertadores', sudamericana: 'Copa Sudamericana', arg2: 'Primera Nacional' };
 const langOf = (lg) => Object.keys(LANG).find((k) => LANG[k].includes(lg)) || null;
 const cut = (s, n) => (s.length > n ? s.slice(0, n - 1).trim() + '…' : s);
 
