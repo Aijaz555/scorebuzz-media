@@ -1007,3 +1007,15 @@ Every stream is looked at about 10 minutes before its game starts, and anything 
 - Each check and fix goes in the run's commit message as `precheck: Slot N <matchup> ok` / `precheck: Slot N <matchup> <problem> → <fix>`.
 - 4 Dec 2026, 01:30 PKT: tracker-only page. scorebuzz.net/trk (scorebuzz-site: scorebuzz/trk.html) draws the 3D tracker from the live feed alone (`?p=<in-play id>&fx=&h=&a=&hc=&ac=`, or just the two names). center.html opens it when a live football game has an in-play id in the site's feed but no match page was found (or the league has no page folder); it fills the tracker box without cropping. Games whose match page is found keep using that page. First seen fixed: Juventus v Sassuolo (Coppa Italia, no page on the site) and Coria v Málaga (page address not matched).
 - 4 Dec 2026, 01:40 PKT: `trkhd` on (owner: keep the tracker looking 4K-sharp on the 1080p streams). The 3D tracker is drawn at twice the size and scaled down (`?q3d=hd`), on match pages and on /trk; it steps back down by itself if a machine cannot keep up. `trk4k` stays off (that mode was for 4K output).
+
+## Tracker by hand: settings "trkp" (added 4 Dec 2026)
+
+Al Nassr v Al Qadsiah (Saudi Pro League, 4 Dec): the in-play feed had the game (id 141963905, found by probing
+`scorebuzz.net/api/tracker/<id>` near the ids of the other games that kicked off at the same time and recognising a player
+name) but the site's live feed row had no `p`, so the stream showed no tracker. `docs/live/settings.json` top level
+`"trkp": {"<ESPN event id>": "<in-play id>"}` makes that stream open the tracker-only page (`scorebuzz.net/trk?p=...`) with
+that id. Bump `"reload"` with it. Remove the entry after the game. Why the site did not pair the game is still open
+(scorebuzz-site `vps/livefeed.py` `apply_snapshot`).
+
+Thumbnails, same day: they were set only by the hourly step f, so a stream that went live at :00 had no thumbnail until
+about :45. The manager's watch loop now sets a new stream's thumbnail within minutes of it going live (step h0).
