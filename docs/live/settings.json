@@ -202,171 +202,219 @@
    }
   },
   "3": {
-   "league": "bundesliga2",
-   "event": "401885031",
-   "note": "Arminia Bielefeld vs Dynamo Dresden, 2026-12-04T17:30:00Z",
+   "league": "champ",
+   "event": "401880116",
+   "note": "Sheffield United vs West Ham United, 2026-12-04T20:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "2. Bundesliga",
-    "strap": "7th v 12th in the 2. Bundesliga",
+    "tag": "EFL Championship",
+    "strap": "11th v 10th in the EFL Championship",
     "mod": {
      "type": "table",
-     "title": "2. Bundesliga · as it stands",
-     "h": "2506",
-     "a": "7017",
+     "title": "EFL Championship · as it stands",
+     "h": "398",
+     "a": "371",
      "rows": [
       {
-       "id": "129",
-       "n": "Hertha",
-       "p": 13,
-       "gd": 24,
-       "gf": 33,
-       "pts": 37
+       "id": "369",
+       "n": "Boro",
+       "p": 18,
+       "gd": 12,
+       "gf": 34,
+       "pts": 35
       },
       {
-       "id": "10382",
-       "n": "Magdeburg",
-       "p": 13,
-       "gd": 13,
+       "id": "380",
+       "n": "Wolves",
+       "p": 18,
+       "gd": 12,
+       "gf": 31,
+       "pts": 35
+      },
+      {
+       "id": "383",
+       "n": "West Brom",
+       "p": 18,
+       "gd": 11,
        "gf": 29,
+       "pts": 35
+      },
+      {
+       "id": "336",
+       "n": "Stoke",
+       "p": 18,
+       "gd": 7,
+       "gf": 27,
+       "pts": 35
+      },
+      {
+       "id": "392",
+       "n": "Birmingham",
+       "p": 18,
+       "gd": 13,
+       "gf": 32,
+       "pts": 32
+      },
+      {
+       "id": "376",
+       "n": "Southampton",
+       "p": 18,
+       "gd": 18,
+       "gf": 34,
+       "pts": 31
+      },
+      {
+       "id": "318",
+       "n": "Swansea",
+       "p": 18,
+       "gd": 6,
+       "gf": 28,
+       "pts": 30
+      },
+      {
+       "id": "334",
+       "n": "QPR",
+       "p": 18,
+       "gd": 7,
+       "gf": 27,
+       "pts": 29
+      },
+      {
+       "id": "365",
+       "n": "Blackburn",
+       "p": 18,
+       "gd": 1,
+       "gf": 26,
+       "pts": 28
+      },
+      {
+       "id": "371",
+       "n": "West Ham",
+       "p": 18,
+       "gd": 14,
+       "gf": 39,
+       "pts": 27
+      },
+      {
+       "id": "398",
+       "n": "Sheffield Utd",
+       "p": 18,
+       "gd": 6,
+       "gf": 27,
+       "pts": 27
+      },
+      {
+       "id": "381",
+       "n": "Norwich City",
+       "p": 18,
+       "gd": 9,
+       "gf": 36,
        "pts": 26
       },
       {
-       "id": "269",
-       "n": "1. FC Nürnberg",
-       "p": 13,
-       "gd": 10,
-       "gf": 28,
-       "pts": 24
+       "id": "385",
+       "n": "Portsmouth",
+       "p": 18,
+       "gd": 2,
+       "gf": 22,
+       "pts": 26
       },
       {
-       "id": "138",
-       "n": "Wolfsburg",
-       "p": 13,
-       "gd": 13,
-       "gf": 30,
-       "pts": 23
-      },
-      {
-       "id": "130",
-       "n": "Kaiserslautern",
-       "p": 13,
+       "id": "352",
+       "n": "Wrexham",
+       "p": 18,
        "gd": 0,
-       "gf": 12,
-       "pts": 22
+       "gf": 21,
+       "pts": 25
       },
       {
-       "id": "6418",
-       "n": "Heidenheim",
-       "p": 13,
-       "gd": -1,
-       "gf": 23,
+       "id": "358",
+       "n": "Bolton",
+       "p": 18,
+       "gd": -9,
+       "gf": 26,
+       "pts": 21
+      },
+      {
+       "id": "372",
+       "n": "Charlton",
+       "p": 18,
+       "gd": -8,
+       "gf": 18,
+       "pts": 20
+      },
+      {
+       "id": "333",
+       "n": "Bristol City",
+       "p": 18,
+       "gd": -11,
+       "gf": 17,
        "pts": 19
       },
       {
-       "id": "2506",
-       "n": "Bielefeld",
-       "p": 13,
-       "gd": 1,
-       "gf": 19,
-       "pts": 18
-      },
-      {
-       "id": "2428",
-       "n": "Hannover",
-       "p": 13,
-       "gd": -4,
-       "gf": 15,
-       "pts": 18
-      },
-      {
-       "id": "121",
-       "n": "Bochum",
-       "p": 13,
-       "gd": -2,
-       "gf": 13,
-       "pts": 17
-      },
-      {
-       "id": "3067",
-       "n": "E Braunschweig",
-       "p": 13,
-       "gd": -1,
-       "gf": 19,
-       "pts": 15
-      },
-      {
-       "id": "270",
-       "n": "St. Pauli",
-       "p": 13,
-       "gd": -2,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "7017",
-       "n": "D Dresden",
-       "p": 13,
-       "gd": -4,
-       "gf": 19,
-       "pts": 15
-      },
-      {
-       "id": "3070",
-       "n": "Greuther Furth",
-       "p": 13,
+       "id": "391",
+       "n": "Millwall",
+       "p": 18,
        "gd": -7,
-       "gf": 14,
+       "gf": 24,
+       "pts": 18
+      },
+      {
+       "id": "347",
+       "n": "Cardiff",
+       "p": 18,
+       "gd": -8,
+       "gf": 28,
+       "pts": 18
+      },
+      {
+       "id": "395",
+       "n": "Watford",
+       "p": 18,
+       "gd": -15,
+       "gf": 13,
+       "pts": 16
+      },
+      {
+       "id": "314",
+       "n": "Lincoln City",
+       "p": 18,
+       "gd": -16,
+       "gf": 15,
+       "pts": 16
+      },
+      {
+       "id": "379",
+       "n": "Burnley",
+       "p": 18,
+       "gd": -10,
+       "gf": 25,
+       "pts": 14
+      },
+      {
+       "id": "394",
+       "n": "Preston",
+       "p": 18,
+       "gd": -13,
+       "gf": 19,
        "pts": 13
       },
       {
-       "id": "7013",
-       "n": "Osnabruck",
-       "p": 13,
-       "gd": -5,
+       "id": "374",
+       "n": "Derby",
+       "p": 18,
+       "gd": -21,
        "gf": 14,
-       "pts": 12
-      },
-      {
-       "id": "3812",
-       "n": "Darmstadt",
-       "p": 13,
-       "gd": -12,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "4471",
-       "n": "Karlsruher",
-       "p": 13,
-       "gd": -13,
-       "gf": 15,
-       "pts": 12
-      },
-      {
-       "id": "7884",
-       "n": "Holstein Kiel",
-       "p": 13,
-       "gd": -3,
-       "gf": 14,
-       "pts": 11
-      },
-      {
-       "id": "123",
-       "n": "Cottbus",
-       "p": 13,
-       "gd": -7,
-       "gf": 19,
        "pts": 11
       }
      ]
     }
    },
    "th": {
-    "tag": "2. Bundesliga",
+    "tag": "EFL Championship",
     "headline": [
-     "7th v 12th",
-     "3 points apart"
+     "11th v 10th",
+     "level on points"
     ]
    }
   },
