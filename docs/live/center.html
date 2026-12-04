@@ -164,7 +164,7 @@ const storyLoad = () => { if (window.SBStory || storyLoad.on) return; storyLoad.
   fetch('https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/story.js?t=' + Date.now(), { cache: 'no-store' }).then((r) => { if (!r.ok) throw 0; return r.text(); })
     .then((t) => { const sc = document.createElement('script'); sc.textContent = t; document.head.appendChild(sc); if (!window.SBStory) throw 0; }).catch(local); };
 const AT = +q.get('at') || 0; // demo, with replay=1: stop at the end of this period (1 = half-time in football, 2 = half-time in NBA/NFL, 1 or 2 = NHL intermission)
-let TRK3D = q.get('trk3d') === '1', TRKGPU = q.get('trkgpu') === '1', TRKHD = q.get('trkhd') === '1', TRK4K = q.get('trk4k') === '1', SITEPRE = q.get('sitepre') !== '0';
+let TRKP = {}, TRK3D = q.get('trk3d') === '1', TRKGPU = q.get('trkgpu') === '1', TRKHD = q.get('trkhd') === '1', TRK4K = q.get('trk4k') === '1', SITEPRE = q.get('sitepre') !== '0';
 function fit() { const R = window.__fitRemote || {}; const W = +R.w || (R.win ? 0 : +q.get('w')) || innerWidth, H = +R.h || (R.win ? 0 : +q.get('h')) || innerHeight, sx = W / 1920, sy = H / 1080;
   const mode = R.fit || q.get('fit') || 'contain', b = document.body;
   if (mode === 'fill') b.style.transform = `scale(${sx},${sy})`; else { const k = Math.min(sx, sy); b.style.transform = `scale(${k})`; b.style.marginLeft = ((W - 1920 * k) / 2) + 'px'; b.style.marginTop = ((H - 1080 * k) / 2) + 'px'; } }
@@ -590,14 +590,17 @@ function render(s, sb) {
     fetch(`https://scorebuzz.net/api/live/football.json`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (!j || !j.m) return;
       const row = (k && j.m.find((x) => String(x.fx) === k || String(x.i) === k)) || j.m.find((x) => x.s === 'in' && ((hit(x.h, hn) && hit(x.a, an)) || (hit(x.h, an) && hit(x.a, hn))));
       TRKIDX.row = row || null; TRKIDX.ev = c.id; TRKIDX.miss = k && row && !row.p ? (TRKIDX.miss || 0) + 1 : 0; }).catch(() => {}); }
-  const notInIdx = !!(live && gsId && TRKIDX.miss >= 2);
+  // 4 Dec 2026 (Al Nassr v Al Qadsiah: the site's feed had the game but had not paired it with its in-play id): settings.json
+  // "trkp": {"<event id>": "<in-play id>"} names the tracker data by hand, and the stream opens the tracker-only page with it
+  const FP = String(TRKP[c.id] || '').replace(/\D/g, '');
+  const notInIdx = !FP && !!(live && gsId && TRKIDX.miss >= 2);
   const trkUrlPre = pre && SITEPRE && !REPLAY ? siteUrl : ''; // same address as the live tracker, so kick-off needs no reload
   const feedRow = TRKIDX.ev === c.id ? TRKIDX.row : null, hex = (x) => String(x || '').replace(/[^0-9a-f]/gi, '');
-  const trkOnly = live && FOOT() && !OWN && !noSite && TRK3D && feedRow && feedRow.p && (wantSite ? SITEFIX[c.id]?.p === '' : !SITE[league])
-    ? `https://scorebuzz.net/trk?p=${feedRow.p}&fx=${feedRow.fx || ''}&h=${encodeURIComponent(shortOf(H))}&a=${encodeURIComponent(shortOf(A))}&hc=${hex(H.color)}&ac=${hex(A.color)}${TRK4K ? '&q3d=4k' : TRKHD ? '&q3d=hd' : ''}` : '';
-  const trkUrl = live && !notInIdx ? siteUrl || trkOnly : '';
+  const trkOnly = live && FOOT() && !OWN && !noSite && TRK3D && (FP || (feedRow && feedRow.p && (wantSite ? SITEFIX[c.id]?.p === '' : !SITE[league])))
+    ? `https://scorebuzz.net/trk?p=${FP || feedRow.p}&fx=${feedRow?.fx || ''}&h=${encodeURIComponent(shortOf(H))}&a=${encodeURIComponent(shortOf(A))}&hc=${hex(H.color)}&ac=${hex(A.color)}${TRK4K ? '&q3d=4k' : TRKHD ? '&q3d=hd' : ''}` : '';
+  const trkUrl = live && !notInIdx ? (FP && trkOnly) || siteUrl || trkOnly : '';
   // owner, 27 Nov 2026: a game with no tracker shows live play-by-play in the tracker's place (never an empty or error box)
-  const noTrk = NOTRK || (wantSite ? SITEFIX[c.id]?.p === '' || notInIdx : !OWN && !noSite && !SITE[league]);
+  const noTrk = NOTRK || (FP ? false : wantSite ? SITEFIX[c.id]?.p === '' || notInIdx : !OWN && !noSite && !SITE[league]);
   const feedOn = live && !trkUrl && noTrk && PALL.length > 0;
   const scorers = (id) => { const m = new Map(); for (const k of s.keyEvents || []) { const t = k.type?.type || ''; if (!(k.scoringPlay || /goal|penalty---scored/.test(t)) || /miss|saved/.test(t) || String(k.team?.id || '') !== id) continue;
       const who = (k.participants?.[0]?.athlete?.displayName || '').split(' ').slice(-1)[0] || '?'; m.set(who, [...(m.get(who) || []), k.clock?.displayValue + (/penalty/.test(t) ? ' P' : t === 'own-goal' ? ' OG' : '')]); }
@@ -855,6 +858,7 @@ async function slotTick() {
     TRKGPU = c.trkgpu === true || (Array.isArray(c.trkgpu) && c.trkgpu.map(String).includes(String(SLOT)));
     STORY = c.story === true || (Array.isArray(c.story) && c.story.map(String).includes(String(SLOT)));
     GSON = c.gsScores === true || (Array.isArray(c.gsScores) && c.gsScores.map(String).includes(String(SLOT)));
+    TRKP = c.trkp && typeof c.trkp === 'object' ? c.trkp : {};
     TRKHD = c.trkhd === true || (Array.isArray(c.trkhd) && c.trkhd.map(String).includes(String(SLOT)));      // 3D drawn at twice the size (graphics-card servers)
     TRK4K = c.trk4k === true || (Array.isArray(c.trk4k) && c.trk4k.map(String).includes(String(SLOT)));      // 3D drawn at four times the size (4K streams)
     SITEPRE = c.sitePreview === undefined || c.sitePreview === true || (Array.isArray(c.sitePreview) && c.sitePreview.map(String).includes(String(SLOT)));
