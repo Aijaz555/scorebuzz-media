@@ -99,49 +99,6 @@
    "note": "NBA all games, Thursday, December 3",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "11": {
-   "league": "nfl",
-   "event": "401873096",
-   "note": "Los Angeles Rams vs Kansas City Chiefs, 2026-12-04T01:15:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Rams have won five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-4",
-       "a": "8-3"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "7th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "W5",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LWWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Chiefs stop it?"
-    ]
-   }
-  },
   "16": {
    "league": "nhl",
    "event": "401892853",
