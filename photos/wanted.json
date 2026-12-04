@@ -1,11 +1,5 @@
 [
  {
-  "slug": "reale-arena",
-  "name": "Reale Arena",
-  "city": "San Sebastian",
-  "country": "Spain"
- },
- {
   "slug": "el-sardineros",
   "name": "El Sardineros",
   "city": "Santander",
@@ -18,33 +12,33 @@
   "country": "Spain"
  },
  {
-  "slug": "energizer-park",
-  "name": "Energizer Park",
-  "city": "St. Louis, Missouri",
+  "slug": "san-mames",
+  "name": "San Mamés",
+  "city": "Bilbao",
+  "country": "Spain"
+ },
+ {
+  "slug": "huntington-bank-field",
+  "name": "Huntington Bank Field",
+  "city": "Cleveland",
+  "country": "USA"
+ },
+ {
+  "slug": "acrisure-stadium",
+  "name": "Acrisure Stadium",
+  "city": "Pittsburgh",
+  "country": "USA"
+ },
+ {
+  "slug": "lenovo-center",
+  "name": "Lenovo Center",
+  "city": "Raleigh",
   "country": "USA"
  },
  {
   "slug": "xfinity-mobile-arena",
   "name": "Xfinity Mobile Arena",
   "city": "Philadelphia",
-  "country": "USA"
- },
- {
-  "slug": "frost-bank-center",
-  "name": "Frost Bank Center",
-  "city": "San Antonio",
-  "country": ""
- },
- {
-  "slug": "mortgage-matchup-center",
-  "name": "Mortgage Matchup Center",
-  "city": "Phoenix",
-  "country": ""
- },
- {
-  "slug": "lenovo-center",
-  "name": "Lenovo Center",
-  "city": "Raleigh",
   "country": "USA"
  },
  {
