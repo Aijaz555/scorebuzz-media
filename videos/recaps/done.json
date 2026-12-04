@@ -99,7 +99,7 @@
  "401841339": {
   "day": "2026-12-03",
   "made": 1796312772,
-  "skipped": "narration wrong in the 'Every shot' scene (1:39-1:52): voice and caption say 'Atl\u00e9tico-MG had 14, 4 on target, and scored with 2 of them' but Atl\u00e9tico-MG scored 1 (Bahia 2-1 Atl\u00e9tico-MG; the 2 goals were Bahia's). Same builder fault as 401879217 and 401841340: the 'scored with N of them' clause is attached to the wrong team. Score, thumbnail and the shot map panel (Bahia 12 shots/2 goals, Atl\u00e9tico-MG 14/1) were correct."
+  "skipped": "narration wrong in the 'Every shot' scene (1:39-1:52): voice and caption say 'Atlético-MG had 14, 4 on target, and scored with 2 of them' but Atlético-MG scored 1 (Bahia 2-1 Atlético-MG; the 2 goals were Bahia's). Same builder fault as 401879217 and 401841340: the 'scored with N of them' clause is attached to the wrong team. Score, thumbnail and the shot map panel (Bahia 12 shots/2 goals, Atlético-MG 14/1) were correct."
  },
  "401841344": {
   "day": "2026-12-03",
@@ -126,6 +126,7 @@
  },
  "401884718": {
   "day": "2026-12-04",
-  "made": 1796420085
+  "made": 1796420085,
+  "skipped": "clipped text in the goal scene (0:39-0:52, Michael Olise 11'): the 'Assist: Lennart Karl' line is cut off behind the MUN 1-0 SCP score box because the three tags (Left foot / Centre of the area / Through ball) wrap onto two rows. Same layout fault as 401841344. Everything else checked correct (score 1-0 official FT, shot map 23/18 matches ESPN). Not published anywhere."
  }
 }
