@@ -1021,171 +1021,123 @@
    }
   },
   "9": {
-   "league": "eredivisie",
-   "event": "401875522",
-   "note": "Telstar vs FC Groningen, 2026-12-04T19:00:00Z",
+   "league": "par",
+   "event": "401888550",
+   "note": "Guaraní vs Sportivo Trinidense, 2026-12-04T23:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Relegation fight",
-    "strap": "Telstar can leave the bottom three with a win",
+    "tag": "Race for the top places",
+    "strap": "4th v 5th, 1 point apart",
     "mod": {
      "type": "table",
-     "title": "Eredivisie · as it stands",
-     "h": "3735",
-     "a": "145",
+     "title": "Paraguayan Primera División · as it stands",
+     "h": "7385",
+     "a": "7466",
      "rows": [
       {
-       "id": "148",
-       "n": "PSV",
-       "p": 14,
-       "gd": 32,
-       "gf": 48,
-       "pts": 32
+       "id": "2675",
+       "n": "Olimpia",
+       "p": 21,
+       "gd": 25,
+       "gf": 41,
+       "pts": 48
       },
       {
-       "id": "152",
-       "n": "FC Twente",
-       "p": 14,
-       "gd": 20,
-       "gf": 33,
-       "pts": 30
-      },
-      {
-       "id": "139",
-       "n": "Ajax",
-       "p": 14,
-       "gd": 20,
-       "gf": 36,
-       "pts": 29
-      },
-      {
-       "id": "140",
-       "n": "AZ Alkmaar",
-       "p": 14,
-       "gd": 12,
-       "gf": 30,
-       "pts": 27
-      },
-      {
-       "id": "146",
-       "n": "Heerenveen",
-       "p": 14,
+       "id": "2670",
+       "n": "Libertad",
+       "p": 21,
        "gd": 11,
-       "gf": 29,
-       "pts": 27
+       "gf": 33,
+       "pts": 39
       },
       {
-       "id": "142",
-       "n": "Feyenoord",
-       "p": 14,
-       "gd": 18,
-       "gf": 39,
-       "pts": 26
-      },
-      {
-       "id": "143",
-       "n": "Fortuna",
-       "p": 14,
-       "gd": 0,
-       "gf": 22,
-       "pts": 23
-      },
-      {
-       "id": "3736",
-       "n": "Cambuur",
-       "p": 14,
-       "gd": -1,
-       "gf": 30,
-       "pts": 19
-      },
-      {
-       "id": "3706",
-       "n": "Go Ahead Eagles",
-       "p": 14,
-       "gd": -8,
-       "gf": 24,
-       "pts": 17
-      },
-      {
-       "id": "2566",
-       "n": "Excelsior",
-       "p": 14,
-       "gd": -11,
-       "gf": 20,
-       "pts": 17
-      },
-      {
-       "id": "145",
-       "n": "FC Groningen",
-       "p": 14,
-       "gd": -1,
+       "id": "5584",
+       "n": "Nacional",
+       "p": 21,
+       "gd": 16,
        "gf": 31,
-       "pts": 16
+       "pts": 38
       },
       {
-       "id": "2565",
-       "n": "PEC Zwolle",
-       "p": 14,
-       "gd": -9,
-       "gf": 17,
-       "pts": 16
+       "id": "7385",
+       "n": "Guaraní",
+       "p": 21,
+       "gd": 6,
+       "gf": 25,
+       "pts": 35
       },
       {
-       "id": "153",
-       "n": "FC Utrecht",
-       "p": 14,
-       "gd": -13,
-       "gf": 27,
-       "pts": 15
+       "id": "7466",
+       "n": "Trinidense",
+       "p": 21,
+       "gd": 11,
+       "gf": 33,
+       "pts": 34
       },
       {
-       "id": "147",
-       "n": "NEC",
-       "p": 14,
+       "id": "6097",
+       "n": "2 de Mayo",
+       "p": 21,
        "gd": -5,
+       "gf": 20,
+       "pts": 31
+      },
+      {
+       "id": "2671",
+       "n": "Cerro Porteño",
+       "p": 22,
+       "gd": 2,
+       "gf": 28,
+       "pts": 31
+      },
+      {
+       "id": "5583",
+       "n": "Luqueño",
+       "p": 22,
+       "gd": -8,
+       "gf": 29,
+       "pts": 25
+      },
+      {
+       "id": "21313",
+       "n": "Ameliano",
+       "p": 21,
+       "gd": -11,
        "gf": 21,
-       "pts": 14
+       "pts": 22
       },
       {
-       "id": "151",
-       "n": "Sparta",
-       "p": 14,
-       "gd": -12,
-       "gf": 24,
-       "pts": 13
-      },
-      {
-       "id": "3735",
-       "n": "Telstar",
-       "p": 14,
-       "gd": -10,
-       "gf": 19,
-       "pts": 10
-      },
-      {
-       "id": "2726",
-       "n": "ADO Den Haag",
-       "p": 14,
+       "id": "22517",
+       "n": "Dep. Recoleta",
+       "p": 22,
        "gd": -13,
-       "gf": 19,
-       "pts": 9
+       "gf": 26,
+       "pts": 20
       },
       {
-       "id": "156",
-       "n": "Willem II",
-       "p": 14,
-       "gd": -30,
-       "gf": 13,
-       "pts": 4
+       "id": "10080",
+       "n": "Rubio Ñú",
+       "p": 22,
+       "gd": -19,
+       "gf": 25,
+       "pts": 17
+      },
+      {
+       "id": "17671",
+       "n": "San Lorenzo",
+       "p": 21,
+       "gd": -15,
+       "gf": 19,
+       "pts": 15
       }
      ]
     }
    },
    "th": {
-    "tag": "Relegation fight",
+    "tag": "Race for the top places",
     "headline": [
-     "Can Telstar",
-     "climb out?"
+     "4th v 5th",
+     "1 point apart"
     ]
    }
   },
@@ -1371,175 +1323,6 @@
     "headline": [
      "16th v 4th",
      "11 points apart"
-    ]
-   }
-  },
-  "11": {
-   "league": "ligue2",
-   "event": "401876682",
-   "note": "Annecy vs Stade Laval, 2026-12-04T19:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Ligue 2",
-    "strap": "8th v 15th in the Ligue 2",
-    "mod": {
-     "type": "table",
-     "title": "Ligue 2 · as it stands",
-     "h": "18066",
-     "a": "3266",
-     "rows": [
-      {
-       "id": "178",
-       "n": "St. Étienne",
-       "p": 13,
-       "gd": 15,
-       "gf": 26,
-       "pts": 31
-      },
-      {
-       "id": "3267",
-       "n": "Nancy",
-       "p": 13,
-       "gd": 9,
-       "gf": 18,
-       "pts": 28
-      },
-      {
-       "id": "274",
-       "n": "Montpellier",
-       "p": 13,
-       "gd": 8,
-       "gf": 18,
-       "pts": 24
-      },
-      {
-       "id": "3243",
-       "n": "Reims",
-       "p": 13,
-       "gd": 8,
-       "gf": 24,
-       "pts": 21
-      },
-      {
-       "id": "177",
-       "n": "Metz",
-       "p": 13,
-       "gd": 2,
-       "gf": 22,
-       "pts": 20
-      },
-      {
-       "id": "10678",
-       "n": "Pau",
-       "p": 13,
-       "gd": 2,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "11884",
-       "n": "Red Star FC ",
-       "p": 13,
-       "gd": -2,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "18066",
-       "n": "Annecy",
-       "p": 13,
-       "gd": -2,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "3170",
-       "n": "Dijon FCO",
-       "p": 13,
-       "gd": 1,
-       "gf": 21,
-       "pts": 18
-      },
-      {
-       "id": "7732",
-       "n": "Dunkerque",
-       "p": 13,
-       "gd": 1,
-       "gf": 20,
-       "pts": 18
-      },
-      {
-       "id": "7719",
-       "n": "Rodez Aveyron",
-       "p": 13,
-       "gd": -4,
-       "gf": 20,
-       "pts": 16
-      },
-      {
-       "id": "165",
-       "n": "Nantes",
-       "p": 13,
-       "gd": -3,
-       "gf": 15,
-       "pts": 15
-      },
-      {
-       "id": "171",
-       "n": "Guingamp",
-       "p": 13,
-       "gd": -4,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "7869",
-       "n": "Boulogne",
-       "p": 13,
-       "gd": 1,
-       "gf": 11,
-       "pts": 13
-      },
-      {
-       "id": "3266",
-       "n": "Stade Laval",
-       "p": 13,
-       "gd": -8,
-       "gf": 15,
-       "pts": 12
-      },
-      {
-       "id": "3171",
-       "n": "Clermont Foot",
-       "p": 13,
-       "gd": -6,
-       "gf": 13,
-       "pts": 11
-      },
-      {
-       "id": "272",
-       "n": "Sochaux",
-       "p": 13,
-       "gd": -8,
-       "gf": 10,
-       "pts": 11
-      },
-      {
-       "id": "6994",
-       "n": "Grenoble",
-       "p": 13,
-       "gd": -10,
-       "gf": 13,
-       "pts": 11
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Ligue 2",
-    "headline": [
-     "8th v 15th",
-     "7 points apart"
     ]
    }
   },
@@ -1757,175 +1540,6 @@
     "headline": [
      "19th v 16th",
      "2 points apart"
-    ]
-   }
-  },
-  "13": {
-   "league": "ligue2",
-   "event": "401876677",
-   "note": "Grenoble vs Guingamp, 2026-12-04T19:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "13th v 18th: both in the bottom six",
-    "mod": {
-     "type": "table",
-     "title": "Ligue 2 · as it stands",
-     "h": "6994",
-     "a": "171",
-     "rows": [
-      {
-       "id": "178",
-       "n": "St. Étienne",
-       "p": 13,
-       "gd": 15,
-       "gf": 26,
-       "pts": 31
-      },
-      {
-       "id": "3267",
-       "n": "Nancy",
-       "p": 13,
-       "gd": 9,
-       "gf": 18,
-       "pts": 28
-      },
-      {
-       "id": "274",
-       "n": "Montpellier",
-       "p": 13,
-       "gd": 8,
-       "gf": 18,
-       "pts": 24
-      },
-      {
-       "id": "3243",
-       "n": "Reims",
-       "p": 13,
-       "gd": 8,
-       "gf": 24,
-       "pts": 21
-      },
-      {
-       "id": "177",
-       "n": "Metz",
-       "p": 13,
-       "gd": 2,
-       "gf": 22,
-       "pts": 20
-      },
-      {
-       "id": "10678",
-       "n": "Pau",
-       "p": 13,
-       "gd": 2,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "11884",
-       "n": "Red Star FC ",
-       "p": 13,
-       "gd": -2,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "18066",
-       "n": "Annecy",
-       "p": 13,
-       "gd": -2,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "3170",
-       "n": "Dijon FCO",
-       "p": 13,
-       "gd": 1,
-       "gf": 21,
-       "pts": 18
-      },
-      {
-       "id": "7732",
-       "n": "Dunkerque",
-       "p": 13,
-       "gd": 1,
-       "gf": 20,
-       "pts": 18
-      },
-      {
-       "id": "7719",
-       "n": "Rodez Aveyron",
-       "p": 13,
-       "gd": -4,
-       "gf": 20,
-       "pts": 16
-      },
-      {
-       "id": "165",
-       "n": "Nantes",
-       "p": 13,
-       "gd": -3,
-       "gf": 15,
-       "pts": 15
-      },
-      {
-       "id": "171",
-       "n": "Guingamp",
-       "p": 13,
-       "gd": -4,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "7869",
-       "n": "Boulogne",
-       "p": 13,
-       "gd": 1,
-       "gf": 11,
-       "pts": 13
-      },
-      {
-       "id": "3266",
-       "n": "Stade Laval",
-       "p": 13,
-       "gd": -8,
-       "gf": 15,
-       "pts": 12
-      },
-      {
-       "id": "3171",
-       "n": "Clermont Foot",
-       "p": 13,
-       "gd": -6,
-       "gf": 13,
-       "pts": 11
-      },
-      {
-       "id": "272",
-       "n": "Sochaux",
-       "p": 13,
-       "gd": -8,
-       "gf": 10,
-       "pts": 11
-      },
-      {
-       "id": "6994",
-       "n": "Grenoble",
-       "p": 13,
-       "gd": -10,
-       "gf": 13,
-       "pts": 11
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "13th v 18th",
-     "at the bottom"
     ]
    }
   },
