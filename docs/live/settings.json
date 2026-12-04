@@ -90,55 +90,6 @@
    "note": "Monterrey vs Guadalajara, 2026-12-04T03:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "9": {
-   "league": "nhl",
-   "event": "401892847",
-   "note": "Philadelphia Flyers vs New York Islanders, 2026-12-04T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: NYI lead series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-14-6",
-       "a": "13-9-5"
-      },
-      {
-       "k": "East seed",
-       "h": "13th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-4-1",
-       "a": "6-3-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLL",
-       "a": "LWLWL"
-      }
-     ],
-     "note": "Season series: NYI lead series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "NYI lead series 1-0"
-    ]
-   }
-  },
   "10": {
    "league": "nba",
    "event": null,
