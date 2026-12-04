@@ -35,55 +35,6 @@
    "note": "NHL all games, Thursday, December 3",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "3": {
-   "league": "nhl",
-   "event": "401892852",
-   "note": "Seattle Kraken vs Dallas Stars, 2026-12-04T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: DAL leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-11-2",
-       "a": "17-8-2"
-      },
-      {
-       "k": "West seed",
-       "h": "10th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-6-1",
-       "a": "7-3-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLL",
-       "a": "WLLWW"
-      }
-     ],
-     "note": "Season series: DAL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "DAL leads series 1-0"
-    ]
-   }
-  },
   "10": {
    "league": "nba",
    "event": null,
