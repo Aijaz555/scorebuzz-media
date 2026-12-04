@@ -28,52 +28,12 @@
  "slots": {
   "1": {
    "league": "nhl",
-   "event": "401892844",
-   "note": "Ottawa Senators vs New Jersey Devils, 2026-12-04T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Top of the East",
-    "strap": "3rd v 2nd in the East",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-8-3",
-       "a": "20-8-0"
-      },
-      {
-       "k": "East seed",
-       "h": "3rd",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W5"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-2-1",
-       "a": "7-3-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLW",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: OTT leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Top of the East",
-    "headline": [
-     "2nd v 3rd",
-     "in the East"
-    ]
-   }
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Thursday, December 3",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "2": {
    "league": "nhl",
@@ -170,55 +130,6 @@
     "headline": [
      "Meeting two",
      "DAL leads series 1-0"
-    ]
-   }
-  },
-  "4": {
-   "league": "nhl",
-   "event": "401892845",
-   "note": "Detroit Red Wings vs Colorado Avalanche, 2026-12-04T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Avalanche have won five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-14-3",
-       "a": "17-7-3"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "14th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W5"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7-0",
-       "a": "8-1-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLL",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: COL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Red Wings stop it?"
     ]
    }
   },
