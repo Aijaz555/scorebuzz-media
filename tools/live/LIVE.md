@@ -1035,3 +1035,4 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   league (after `coppa` in `streams.leagues` and `centerLeagues`) for the final Grêmio v Palmeiras, 6 Dec 19:00 UTC (event
   401913106). Wired into feed.js, app.html, center.html, league_theme.js, yt_local/yt_tags/yt_polls. No scorebuzz.net league
   folder is mapped, so the tracker comes through the tracker-only page when the site's feed has the game.
+- 5 Dec 2026 04:42 UTC run: Slots 2, 5 J1 (Cerezo Osaka-Mito, V-Varen-Shimizu) scheduled 05:30, live 05:30; prechecks Slots 1, 3 ok; end watch stopped Slot 6 Canucks-Sabres 04:45 and Slot 7 Mavericks-Spurs 05:25 (~3 min after FT). thumbfail: Slots 2, 5 thumbnails refused at 05:33 ("not properly authorized") and 05:35 (YouTube Data API daily quota exceeded; resets 08:00 UTC).
