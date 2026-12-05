@@ -305,124 +305,52 @@
     ]
    }
   },
-  "9": {
-   "league": "par",
-   "event": "401888550",
-   "note": "Guaraní vs Sportivo Trinidense, 2026-12-04T23:00:00Z",
+  "8": {
+   "league": "nhl",
+   "event": "401892858",
+   "note": "Anaheim Ducks vs Seattle Kraken, 2026-12-05T03:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Race for the top places",
-    "strap": "4th v 5th, 1 point apart",
+    "tag": "Season series",
+    "strap": "Season series: SEA leads series 1-0",
     "mod": {
-     "type": "table",
-     "title": "Paraguayan Primera División · as it stands",
-     "h": "7385",
-     "a": "7466",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "2675",
-       "n": "Olimpia",
-       "p": 21,
-       "gd": 25,
-       "gf": 41,
-       "pts": 48
+       "k": "Record",
+       "h": "12-15-2",
+       "a": "13-11-2"
       },
       {
-       "id": "2670",
-       "n": "Libertad",
-       "p": 21,
-       "gd": 11,
-       "gf": 33,
-       "pts": 39
+       "k": "West seed",
+       "h": "11th",
+       "a": "10th"
       },
       {
-       "id": "5584",
-       "n": "Nacional",
-       "p": 21,
-       "gd": 16,
-       "gf": 31,
-       "pts": 38
+       "k": "Streak",
+       "h": "L3",
+       "a": "W1"
       },
       {
-       "id": "7385",
-       "n": "Guaraní",
-       "p": 21,
-       "gd": 6,
-       "gf": 25,
-       "pts": 35
+       "k": "Last 10",
+       "h": "2-7-1",
+       "a": "4-5-1"
       },
       {
-       "id": "7466",
-       "n": "Trinidense",
-       "p": 21,
-       "gd": 11,
-       "gf": 33,
-       "pts": 34
-      },
-      {
-       "id": "6097",
-       "n": "2 de Mayo",
-       "p": 21,
-       "gd": -5,
-       "gf": 20,
-       "pts": 31
-      },
-      {
-       "id": "2671",
-       "n": "Cerro Porteño",
-       "p": 22,
-       "gd": 2,
-       "gf": 28,
-       "pts": 31
-      },
-      {
-       "id": "5583",
-       "n": "Luqueño",
-       "p": 22,
-       "gd": -8,
-       "gf": 29,
-       "pts": 25
-      },
-      {
-       "id": "21313",
-       "n": "Ameliano",
-       "p": 21,
-       "gd": -11,
-       "gf": 21,
-       "pts": 22
-      },
-      {
-       "id": "22517",
-       "n": "Dep. Recoleta",
-       "p": 22,
-       "gd": -13,
-       "gf": 26,
-       "pts": 20
-      },
-      {
-       "id": "10080",
-       "n": "Rubio Ñú",
-       "p": 22,
-       "gd": -19,
-       "gf": 25,
-       "pts": 17
-      },
-      {
-       "id": "17671",
-       "n": "San Lorenzo",
-       "p": 21,
-       "gd": -15,
-       "gf": 19,
-       "pts": 15
+       "k": "Last 5",
+       "h": "LWLLL",
+       "a": "LWLLW"
       }
-     ]
+     ],
+     "note": "Season series: SEA leads series 1-0"
     }
    },
    "th": {
-    "tag": "Race for the top places",
+    "tag": "Season series",
     "headline": [
-     "4th v 5th",
-     "1 point apart"
+     "Meeting two",
+     "SEA leads series 1-0"
     ]
    }
   }
