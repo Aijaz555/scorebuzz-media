@@ -1,34 +1,4 @@
 {
- "401909954": {
-  "slot": "3",
-  "league": "nba",
-  "game": "Pistons v Wizards",
-  "url": "https://scorebuzz.net/basketball/nba/pistons-vs-wizards-401909954/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 71)",
-  "at": "2026-11-10T02:08:08+00:00"
- },
- "401909955": {
-  "slot": "4",
-  "league": "nba",
-  "game": "Raptors v Grizzlies",
-  "url": "https://scorebuzz.net/basketball/nba/raptors-vs-grizzlies-401909955/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 71)",
-  "at": "2026-11-10T02:43:24+00:00"
- },
- "401909956": {
-  "slot": "5",
-  "league": "nba",
-  "game": "Mavericks v Pacers",
-  "url": "https://scorebuzz.net/basketball/nba/mavericks-vs-pacers-401909956/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 71)",
-  "at": "2026-11-10T03:15:59+00:00"
- },
  "401892680": {
   "slot": "8",
   "league": "nhl",
@@ -2998,5 +2968,35 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-12-01T20:27:29+00:00"
+ },
+ "401892855": {
+  "slot": "1",
+  "league": "nhl",
+  "game": "Islanders v Sharks",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/islanders-vs-sharks-401892855/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-05T01:33:31+00:00"
+ },
+ "401892856": {
+  "slot": "2",
+  "league": "nhl",
+  "game": "Blues v Blackhawks",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/blues-vs-blackhawks-401892856/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-05T01:35:11+00:00"
+ },
+ "401909450": {
+  "slot": "3",
+  "league": "nba",
+  "game": "Hawks v 76ers",
+  "url": "https://scorebuzz.net/basketball/nba/hawks-vs-76ers-401909450/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-05T01:36:52+00:00"
  }
 }
