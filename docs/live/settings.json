@@ -76,171 +76,50 @@
    }
   },
   "2": {
-   "league": "bundesliga",
-   "event": "401884717",
-   "note": "RB Leipzig vs Mainz, 2026-12-05T14:30:00Z",
+   "league": "nhl",
+   "event": "401892860",
+   "note": "Montreal Canadiens vs Florida Panthers, 2026-12-05T18:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Bundesliga",
-    "strap": "4th v 12th in the Bundesliga",
+    "tag": "Losing run",
+    "strap": "Canadiens have lost six in a row",
     "mod": {
-     "type": "table",
-     "title": "Bundesliga · as it stands",
-     "h": "11420",
-     "a": "2950",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "132",
-       "n": "Bayern",
-       "p": 12,
-       "gd": 21,
-       "gf": 31,
-       "pts": 26
+       "k": "Record",
+       "h": "14-10-5",
+       "a": "17-9-3"
       },
       {
-       "id": "124",
-       "n": "Dortmund",
-       "p": 11,
-       "gd": 9,
-       "gf": 18,
-       "pts": 24
+       "k": "East seed",
+       "h": "8th",
+       "a": "4th"
       },
       {
-       "id": "126",
-       "n": "Freiburg",
-       "p": 11,
-       "gd": 11,
-       "gf": 23,
-       "pts": 23
+       "k": "Streak",
+       "h": "L6",
+       "a": "W2"
       },
       {
-       "id": "11420",
-       "n": "RB Leipzig",
-       "p": 11,
-       "gd": 18,
-       "gf": 34,
-       "pts": 22
+       "k": "Last 10",
+       "h": "2-7-1",
+       "a": "7-2-1"
       },
       {
-       "id": "131",
-       "n": "Leverkusen",
-       "p": 11,
-       "gd": 8,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "137",
-       "n": "Bremen",
-       "p": 11,
-       "gd": 6,
-       "gf": 24,
-       "pts": 19
-      },
-      {
-       "id": "125",
-       "n": "Frankfurt",
-       "p": 11,
-       "gd": -4,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "3841",
-       "n": "Augsburg",
-       "p": 11,
-       "gd": 6,
-       "gf": 27,
-       "pts": 15
-      },
-      {
-       "id": "134",
-       "n": "Stuttgart",
-       "p": 11,
-       "gd": 0,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "122",
-       "n": "Cologne",
-       "p": 11,
-       "gd": 1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "3307",
-       "n": "Paderborn",
-       "p": 12,
-       "gd": -1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "2950",
-       "n": "Mainz",
-       "p": 11,
-       "gd": -2,
-       "gf": 21,
-       "pts": 13
-      },
-      {
-       "id": "10388",
-       "n": "Elversberg",
-       "p": 11,
-       "gd": -7,
-       "gf": 17,
-       "pts": 13
-      },
-      {
-       "id": "127",
-       "n": "Hamburg",
-       "p": 11,
-       "gd": -14,
-       "gf": 10,
-       "pts": 13
-      },
-      {
-       "id": "7911",
-       "n": "Hoffenheim",
-       "p": 11,
-       "gd": -6,
-       "gf": 16,
-       "pts": 12
-      },
-      {
-       "id": "133",
-       "n": "Schalke",
-       "p": 11,
-       "gd": -13,
-       "gf": 6,
-       "pts": 7
-      },
-      {
-       "id": "598",
-       "n": "Union Berlin",
-       "p": 11,
-       "gd": -19,
-       "gf": 9,
-       "pts": 7
-      },
-      {
-       "id": "268",
-       "n": "Gladbach",
-       "p": 11,
-       "gd": -14,
-       "gf": 15,
-       "pts": 5
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "WWLWW"
       }
      ]
     }
    },
    "th": {
-    "tag": "Bundesliga",
+    "tag": "Losing run",
     "headline": [
-     "4th v 12th",
-     "9 points apart"
+     "Six defeats in a row",
+     "can the Canadiens end it?"
     ]
    }
   },
@@ -614,6 +493,229 @@
     ]
    }
   },
+  "5": {
+   "league": "facup",
+   "event": "401933817",
+   "note": "Chesterfield vs Cheltenham Town, 2026-12-05T15:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
+  },
+  "6": {
+   "league": "champ",
+   "event": "401880113",
+   "note": "Wolverhampton Wanderers vs Southampton, 2026-12-05T15:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Top spot",
+    "strap": "Wolves go top with a win",
+    "mod": {
+     "type": "table",
+     "title": "EFL Championship · as it stands",
+     "h": "380",
+     "a": "376",
+     "rows": [
+      {
+       "id": "369",
+       "n": "Boro",
+       "p": 19,
+       "gd": 12,
+       "gf": 35,
+       "pts": 36
+      },
+      {
+       "id": "380",
+       "n": "Wolves",
+       "p": 18,
+       "gd": 12,
+       "gf": 31,
+       "pts": 35
+      },
+      {
+       "id": "383",
+       "n": "West Brom",
+       "p": 18,
+       "gd": 11,
+       "gf": 29,
+       "pts": 35
+      },
+      {
+       "id": "336",
+       "n": "Stoke",
+       "p": 18,
+       "gd": 7,
+       "gf": 27,
+       "pts": 35
+      },
+      {
+       "id": "318",
+       "n": "Swansea",
+       "p": 19,
+       "gd": 8,
+       "gf": 32,
+       "pts": 33
+      },
+      {
+       "id": "392",
+       "n": "Birmingham",
+       "p": 18,
+       "gd": 13,
+       "gf": 32,
+       "pts": 32
+      },
+      {
+       "id": "376",
+       "n": "Southampton",
+       "p": 18,
+       "gd": 18,
+       "gf": 34,
+       "pts": 31
+      },
+      {
+       "id": "334",
+       "n": "QPR",
+       "p": 18,
+       "gd": 7,
+       "gf": 27,
+       "pts": 29
+      },
+      {
+       "id": "371",
+       "n": "West Ham",
+       "p": 19,
+       "gd": 14,
+       "gf": 40,
+       "pts": 28
+      },
+      {
+       "id": "398",
+       "n": "Sheffield Utd",
+       "p": 19,
+       "gd": 6,
+       "gf": 28,
+       "pts": 28
+      },
+      {
+       "id": "365",
+       "n": "Blackburn",
+       "p": 19,
+       "gd": -1,
+       "gf": 27,
+       "pts": 28
+      },
+      {
+       "id": "381",
+       "n": "Norwich City",
+       "p": 18,
+       "gd": 9,
+       "gf": 36,
+       "pts": 26
+      },
+      {
+       "id": "385",
+       "n": "Portsmouth",
+       "p": 18,
+       "gd": 2,
+       "gf": 22,
+       "pts": 26
+      },
+      {
+       "id": "352",
+       "n": "Wrexham",
+       "p": 18,
+       "gd": 0,
+       "gf": 21,
+       "pts": 25
+      },
+      {
+       "id": "358",
+       "n": "Bolton",
+       "p": 19,
+       "gd": -7,
+       "gf": 29,
+       "pts": 24
+      },
+      {
+       "id": "391",
+       "n": "Millwall",
+       "p": 19,
+       "gd": -6,
+       "gf": 26,
+       "pts": 21
+      },
+      {
+       "id": "372",
+       "n": "Charlton",
+       "p": 18,
+       "gd": -8,
+       "gf": 18,
+       "pts": 20
+      },
+      {
+       "id": "333",
+       "n": "Bristol City",
+       "p": 19,
+       "gd": -13,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "347",
+       "n": "Cardiff",
+       "p": 18,
+       "gd": -8,
+       "gf": 28,
+       "pts": 18
+      },
+      {
+       "id": "314",
+       "n": "Lincoln City",
+       "p": 18,
+       "gd": -16,
+       "gf": 15,
+       "pts": 16
+      },
+      {
+       "id": "395",
+       "n": "Watford",
+       "p": 19,
+       "gd": -16,
+       "gf": 14,
+       "pts": 16
+      },
+      {
+       "id": "379",
+       "n": "Burnley",
+       "p": 18,
+       "gd": -10,
+       "gf": 25,
+       "pts": 14
+      },
+      {
+       "id": "394",
+       "n": "Preston",
+       "p": 18,
+       "gd": -13,
+       "gf": 19,
+       "pts": 13
+      },
+      {
+       "id": "374",
+       "n": "Derby",
+       "p": 19,
+       "gd": -21,
+       "gf": 15,
+       "pts": 12
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top spot",
+    "headline": [
+     "Can Wolves",
+     "go top?"
+    ]
+   }
+  },
   "7": {
    "league": "ligue1",
    "event": "401876384",
@@ -780,6 +882,175 @@
     "headline": [
      "Can Auxerre",
      "climb out?"
+    ]
+   }
+  },
+  "8": {
+   "league": "eredivisie",
+   "event": "401875521",
+   "note": "Willem II vs Feyenoord Rotterdam, 2026-12-05T15:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Eredivisie",
+    "strap": "18th v 6th in the Eredivisie",
+    "mod": {
+     "type": "table",
+     "title": "Eredivisie · as it stands",
+     "h": "156",
+     "a": "142",
+     "rows": [
+      {
+       "id": "148",
+       "n": "PSV",
+       "p": 14,
+       "gd": 32,
+       "gf": 48,
+       "pts": 32
+      },
+      {
+       "id": "152",
+       "n": "FC Twente",
+       "p": 14,
+       "gd": 20,
+       "gf": 33,
+       "pts": 30
+      },
+      {
+       "id": "139",
+       "n": "Ajax",
+       "p": 14,
+       "gd": 20,
+       "gf": 36,
+       "pts": 29
+      },
+      {
+       "id": "140",
+       "n": "AZ Alkmaar",
+       "p": 14,
+       "gd": 12,
+       "gf": 30,
+       "pts": 27
+      },
+      {
+       "id": "146",
+       "n": "Heerenveen",
+       "p": 14,
+       "gd": 11,
+       "gf": 29,
+       "pts": 27
+      },
+      {
+       "id": "142",
+       "n": "Feyenoord",
+       "p": 14,
+       "gd": 18,
+       "gf": 39,
+       "pts": 26
+      },
+      {
+       "id": "143",
+       "n": "Fortuna",
+       "p": 14,
+       "gd": 0,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "3736",
+       "n": "Cambuur",
+       "p": 14,
+       "gd": -1,
+       "gf": 30,
+       "pts": 19
+      },
+      {
+       "id": "3706",
+       "n": "Go Ahead Eagles",
+       "p": 14,
+       "gd": -8,
+       "gf": 24,
+       "pts": 17
+      },
+      {
+       "id": "2566",
+       "n": "Excelsior",
+       "p": 14,
+       "gd": -11,
+       "gf": 20,
+       "pts": 17
+      },
+      {
+       "id": "145",
+       "n": "FC Groningen",
+       "p": 15,
+       "gd": -1,
+       "gf": 32,
+       "pts": 17
+      },
+      {
+       "id": "2565",
+       "n": "PEC Zwolle",
+       "p": 14,
+       "gd": -9,
+       "gf": 17,
+       "pts": 16
+      },
+      {
+       "id": "153",
+       "n": "FC Utrecht",
+       "p": 14,
+       "gd": -13,
+       "gf": 27,
+       "pts": 15
+      },
+      {
+       "id": "147",
+       "n": "NEC",
+       "p": 14,
+       "gd": -5,
+       "gf": 21,
+       "pts": 14
+      },
+      {
+       "id": "151",
+       "n": "Sparta",
+       "p": 14,
+       "gd": -12,
+       "gf": 24,
+       "pts": 13
+      },
+      {
+       "id": "3735",
+       "n": "Telstar",
+       "p": 15,
+       "gd": -10,
+       "gf": 20,
+       "pts": 11
+      },
+      {
+       "id": "2726",
+       "n": "ADO Den Haag",
+       "p": 14,
+       "gd": -13,
+       "gf": 19,
+       "pts": 9
+      },
+      {
+       "id": "156",
+       "n": "Willem II",
+       "p": 14,
+       "gd": -30,
+       "gf": 13,
+       "pts": 4
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Eredivisie",
+    "headline": [
+     "18th v 6th",
+     "22 points apart"
     ]
    }
   },
@@ -1319,6 +1590,175 @@
     "headline": [
      "6th v 7th",
      "3 points apart"
+    ]
+   }
+  },
+  "12": {
+   "league": "ksa",
+   "event": "401900865",
+   "note": "Al Riyadh vs Al Hazem, 2026-12-05T14:40:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "13th v 15th: both in the bottom six",
+    "mod": {
+     "type": "table",
+     "title": "Saudi Pro League · as it stands",
+     "h": "21965",
+     "a": "21964",
+     "rows": [
+      {
+       "id": "929",
+       "n": "Al Hilal",
+       "p": 13,
+       "gd": 28,
+       "gf": 38,
+       "pts": 36
+      },
+      {
+       "id": "817",
+       "n": "Al Nassr",
+       "p": 14,
+       "gd": 17,
+       "gf": 31,
+       "pts": 34
+      },
+      {
+       "id": "22022",
+       "n": "Al Qadsiah",
+       "p": 14,
+       "gd": 21,
+       "gf": 34,
+       "pts": 31
+      },
+      {
+       "id": "8346",
+       "n": "Al Ahli",
+       "p": 14,
+       "gd": 14,
+       "gf": 36,
+       "pts": 30
+      },
+      {
+       "id": "2276",
+       "n": "Al Ittihad",
+       "p": 13,
+       "gd": 11,
+       "gf": 24,
+       "pts": 28
+      },
+      {
+       "id": "130899",
+       "n": "Neom SC",
+       "p": 14,
+       "gd": 5,
+       "gf": 19,
+       "pts": 22
+      },
+      {
+       "id": "793",
+       "n": "Al Shabab",
+       "p": 13,
+       "gd": 7,
+       "gf": 22,
+       "pts": 20
+      },
+      {
+       "id": "8363",
+       "n": "Al Ettifaq",
+       "p": 14,
+       "gd": -2,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "22028",
+       "n": "Al Kholood",
+       "p": 13,
+       "gd": -6,
+       "gf": 22,
+       "pts": 18
+      },
+      {
+       "id": "21829",
+       "n": "Al Khaleej",
+       "p": 14,
+       "gd": -6,
+       "gf": 17,
+       "pts": 16
+      },
+      {
+       "id": "131746",
+       "n": "Al Diriyah",
+       "p": 14,
+       "gd": -6,
+       "gf": 12,
+       "pts": 16
+      },
+      {
+       "id": "21827",
+       "n": "Al Fayha",
+       "p": 14,
+       "gd": -4,
+       "gf": 19,
+       "pts": 14
+      },
+      {
+       "id": "21965",
+       "n": "Al Riyadh",
+       "p": 12,
+       "gd": -15,
+       "gf": 11,
+       "pts": 12
+      },
+      {
+       "id": "21446",
+       "n": "Al Faisaly",
+       "p": 14,
+       "gd": -12,
+       "gf": 16,
+       "pts": 11
+      },
+      {
+       "id": "21964",
+       "n": "Al Hazem",
+       "p": 13,
+       "gd": -7,
+       "gf": 14,
+       "pts": 10
+      },
+      {
+       "id": "13033",
+       "n": "Al Fateh",
+       "p": 14,
+       "gd": -16,
+       "gf": 12,
+       "pts": 9
+      },
+      {
+       "id": "18459",
+       "n": "Al Taawoun",
+       "p": 14,
+       "gd": -15,
+       "gf": 9,
+       "pts": 8
+      },
+      {
+       "id": "21833",
+       "n": "Abha",
+       "p": 13,
+       "gd": -14,
+       "gf": 8,
+       "pts": 3
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Relegation fight",
+    "headline": [
+     "13th v 15th",
+     "at the bottom"
     ]
    }
   },
@@ -2059,682 +2499,6 @@
     "headline": [
      "Can Levante",
      "climb out?"
-    ]
-   }
-  },
-  "17": {
-   "league": "bundesliga",
-   "event": "401884715",
-   "note": "SC Freiburg vs TSG Hoffenheim, 2026-12-05T14:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Bundesliga",
-    "strap": "3rd v 15th in the Bundesliga",
-    "mod": {
-     "type": "table",
-     "title": "Bundesliga · as it stands",
-     "h": "126",
-     "a": "7911",
-     "rows": [
-      {
-       "id": "132",
-       "n": "Bayern",
-       "p": 12,
-       "gd": 21,
-       "gf": 31,
-       "pts": 26
-      },
-      {
-       "id": "124",
-       "n": "Dortmund",
-       "p": 11,
-       "gd": 9,
-       "gf": 18,
-       "pts": 24
-      },
-      {
-       "id": "126",
-       "n": "Freiburg",
-       "p": 11,
-       "gd": 11,
-       "gf": 23,
-       "pts": 23
-      },
-      {
-       "id": "11420",
-       "n": "RB Leipzig",
-       "p": 11,
-       "gd": 18,
-       "gf": 34,
-       "pts": 22
-      },
-      {
-       "id": "131",
-       "n": "Leverkusen",
-       "p": 11,
-       "gd": 8,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "137",
-       "n": "Bremen",
-       "p": 11,
-       "gd": 6,
-       "gf": 24,
-       "pts": 19
-      },
-      {
-       "id": "125",
-       "n": "Frankfurt",
-       "p": 11,
-       "gd": -4,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "3841",
-       "n": "Augsburg",
-       "p": 11,
-       "gd": 6,
-       "gf": 27,
-       "pts": 15
-      },
-      {
-       "id": "134",
-       "n": "Stuttgart",
-       "p": 11,
-       "gd": 0,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "122",
-       "n": "Cologne",
-       "p": 11,
-       "gd": 1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "3307",
-       "n": "Paderborn",
-       "p": 12,
-       "gd": -1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "2950",
-       "n": "Mainz",
-       "p": 11,
-       "gd": -2,
-       "gf": 21,
-       "pts": 13
-      },
-      {
-       "id": "10388",
-       "n": "Elversberg",
-       "p": 11,
-       "gd": -7,
-       "gf": 17,
-       "pts": 13
-      },
-      {
-       "id": "127",
-       "n": "Hamburg",
-       "p": 11,
-       "gd": -14,
-       "gf": 10,
-       "pts": 13
-      },
-      {
-       "id": "7911",
-       "n": "Hoffenheim",
-       "p": 11,
-       "gd": -6,
-       "gf": 16,
-       "pts": 12
-      },
-      {
-       "id": "133",
-       "n": "Schalke",
-       "p": 11,
-       "gd": -13,
-       "gf": 6,
-       "pts": 7
-      },
-      {
-       "id": "598",
-       "n": "Union Berlin",
-       "p": 11,
-       "gd": -19,
-       "gf": 9,
-       "pts": 7
-      },
-      {
-       "id": "268",
-       "n": "Gladbach",
-       "p": 11,
-       "gd": -14,
-       "gf": 15,
-       "pts": 5
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Bundesliga",
-    "headline": [
-     "3rd v 15th",
-     "11 points apart"
-    ]
-   }
-  },
-  "18": {
-   "league": "bundesliga",
-   "event": "401884716",
-   "note": "Bayer Leverkusen vs Borussia Mönchengladbach, 2026-12-05T14:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Bundesliga",
-    "strap": "5th v 18th in the Bundesliga",
-    "mod": {
-     "type": "table",
-     "title": "Bundesliga · as it stands",
-     "h": "131",
-     "a": "268",
-     "rows": [
-      {
-       "id": "132",
-       "n": "Bayern",
-       "p": 12,
-       "gd": 21,
-       "gf": 31,
-       "pts": 26
-      },
-      {
-       "id": "124",
-       "n": "Dortmund",
-       "p": 11,
-       "gd": 9,
-       "gf": 18,
-       "pts": 24
-      },
-      {
-       "id": "126",
-       "n": "Freiburg",
-       "p": 11,
-       "gd": 11,
-       "gf": 23,
-       "pts": 23
-      },
-      {
-       "id": "11420",
-       "n": "RB Leipzig",
-       "p": 11,
-       "gd": 18,
-       "gf": 34,
-       "pts": 22
-      },
-      {
-       "id": "131",
-       "n": "Leverkusen",
-       "p": 11,
-       "gd": 8,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "137",
-       "n": "Bremen",
-       "p": 11,
-       "gd": 6,
-       "gf": 24,
-       "pts": 19
-      },
-      {
-       "id": "125",
-       "n": "Frankfurt",
-       "p": 11,
-       "gd": -4,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "3841",
-       "n": "Augsburg",
-       "p": 11,
-       "gd": 6,
-       "gf": 27,
-       "pts": 15
-      },
-      {
-       "id": "134",
-       "n": "Stuttgart",
-       "p": 11,
-       "gd": 0,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "122",
-       "n": "Cologne",
-       "p": 11,
-       "gd": 1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "3307",
-       "n": "Paderborn",
-       "p": 12,
-       "gd": -1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "2950",
-       "n": "Mainz",
-       "p": 11,
-       "gd": -2,
-       "gf": 21,
-       "pts": 13
-      },
-      {
-       "id": "10388",
-       "n": "Elversberg",
-       "p": 11,
-       "gd": -7,
-       "gf": 17,
-       "pts": 13
-      },
-      {
-       "id": "127",
-       "n": "Hamburg",
-       "p": 11,
-       "gd": -14,
-       "gf": 10,
-       "pts": 13
-      },
-      {
-       "id": "7911",
-       "n": "Hoffenheim",
-       "p": 11,
-       "gd": -6,
-       "gf": 16,
-       "pts": 12
-      },
-      {
-       "id": "133",
-       "n": "Schalke",
-       "p": 11,
-       "gd": -13,
-       "gf": 6,
-       "pts": 7
-      },
-      {
-       "id": "598",
-       "n": "Union Berlin",
-       "p": 11,
-       "gd": -19,
-       "gf": 9,
-       "pts": 7
-      },
-      {
-       "id": "268",
-       "n": "Gladbach",
-       "p": 11,
-       "gd": -14,
-       "gf": 15,
-       "pts": 5
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Bundesliga",
-    "headline": [
-     "5th v 18th",
-     "17 points apart"
-    ]
-   }
-  },
-  "19": {
-   "league": "bundesliga",
-   "event": "401884713",
-   "note": "FC Augsburg vs FC Cologne, 2026-12-05T14:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "European places",
-    "strap": "8th v 10th, 2 points apart",
-    "mod": {
-     "type": "table",
-     "title": "Bundesliga · as it stands",
-     "h": "3841",
-     "a": "122",
-     "rows": [
-      {
-       "id": "132",
-       "n": "Bayern",
-       "p": 12,
-       "gd": 21,
-       "gf": 31,
-       "pts": 26
-      },
-      {
-       "id": "124",
-       "n": "Dortmund",
-       "p": 11,
-       "gd": 9,
-       "gf": 18,
-       "pts": 24
-      },
-      {
-       "id": "126",
-       "n": "Freiburg",
-       "p": 11,
-       "gd": 11,
-       "gf": 23,
-       "pts": 23
-      },
-      {
-       "id": "11420",
-       "n": "RB Leipzig",
-       "p": 11,
-       "gd": 18,
-       "gf": 34,
-       "pts": 22
-      },
-      {
-       "id": "131",
-       "n": "Leverkusen",
-       "p": 11,
-       "gd": 8,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "137",
-       "n": "Bremen",
-       "p": 11,
-       "gd": 6,
-       "gf": 24,
-       "pts": 19
-      },
-      {
-       "id": "125",
-       "n": "Frankfurt",
-       "p": 11,
-       "gd": -4,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "3841",
-       "n": "Augsburg",
-       "p": 11,
-       "gd": 6,
-       "gf": 27,
-       "pts": 15
-      },
-      {
-       "id": "134",
-       "n": "Stuttgart",
-       "p": 11,
-       "gd": 0,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "122",
-       "n": "Cologne",
-       "p": 11,
-       "gd": 1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "3307",
-       "n": "Paderborn",
-       "p": 12,
-       "gd": -1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "2950",
-       "n": "Mainz",
-       "p": 11,
-       "gd": -2,
-       "gf": 21,
-       "pts": 13
-      },
-      {
-       "id": "10388",
-       "n": "Elversberg",
-       "p": 11,
-       "gd": -7,
-       "gf": 17,
-       "pts": 13
-      },
-      {
-       "id": "127",
-       "n": "Hamburg",
-       "p": 11,
-       "gd": -14,
-       "gf": 10,
-       "pts": 13
-      },
-      {
-       "id": "7911",
-       "n": "Hoffenheim",
-       "p": 11,
-       "gd": -6,
-       "gf": 16,
-       "pts": 12
-      },
-      {
-       "id": "133",
-       "n": "Schalke",
-       "p": 11,
-       "gd": -13,
-       "gf": 6,
-       "pts": 7
-      },
-      {
-       "id": "598",
-       "n": "Union Berlin",
-       "p": 11,
-       "gd": -19,
-       "gf": 9,
-       "pts": 7
-      },
-      {
-       "id": "268",
-       "n": "Gladbach",
-       "p": 11,
-       "gd": -14,
-       "gf": 15,
-       "pts": 5
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "European places",
-    "headline": [
-     "8th v 10th",
-     "2 points apart"
-    ]
-   }
-  },
-  "20": {
-   "league": "bundesliga",
-   "event": "401884712",
-   "note": "1. FC Union Berlin vs Hamburg SV, 2026-12-05T14:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "14th v 17th: both in the bottom six",
-    "mod": {
-     "type": "table",
-     "title": "Bundesliga · as it stands",
-     "h": "598",
-     "a": "127",
-     "rows": [
-      {
-       "id": "132",
-       "n": "Bayern",
-       "p": 12,
-       "gd": 21,
-       "gf": 31,
-       "pts": 26
-      },
-      {
-       "id": "124",
-       "n": "Dortmund",
-       "p": 11,
-       "gd": 9,
-       "gf": 18,
-       "pts": 24
-      },
-      {
-       "id": "126",
-       "n": "Freiburg",
-       "p": 11,
-       "gd": 11,
-       "gf": 23,
-       "pts": 23
-      },
-      {
-       "id": "11420",
-       "n": "RB Leipzig",
-       "p": 11,
-       "gd": 18,
-       "gf": 34,
-       "pts": 22
-      },
-      {
-       "id": "131",
-       "n": "Leverkusen",
-       "p": 11,
-       "gd": 8,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "137",
-       "n": "Bremen",
-       "p": 11,
-       "gd": 6,
-       "gf": 24,
-       "pts": 19
-      },
-      {
-       "id": "125",
-       "n": "Frankfurt",
-       "p": 11,
-       "gd": -4,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "3841",
-       "n": "Augsburg",
-       "p": 11,
-       "gd": 6,
-       "gf": 27,
-       "pts": 15
-      },
-      {
-       "id": "134",
-       "n": "Stuttgart",
-       "p": 11,
-       "gd": 0,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "122",
-       "n": "Cologne",
-       "p": 11,
-       "gd": 1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "3307",
-       "n": "Paderborn",
-       "p": 12,
-       "gd": -1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "2950",
-       "n": "Mainz",
-       "p": 11,
-       "gd": -2,
-       "gf": 21,
-       "pts": 13
-      },
-      {
-       "id": "10388",
-       "n": "Elversberg",
-       "p": 11,
-       "gd": -7,
-       "gf": 17,
-       "pts": 13
-      },
-      {
-       "id": "127",
-       "n": "Hamburg",
-       "p": 11,
-       "gd": -14,
-       "gf": 10,
-       "pts": 13
-      },
-      {
-       "id": "7911",
-       "n": "Hoffenheim",
-       "p": 11,
-       "gd": -6,
-       "gf": 16,
-       "pts": 12
-      },
-      {
-       "id": "133",
-       "n": "Schalke",
-       "p": 11,
-       "gd": -13,
-       "gf": 6,
-       "pts": 7
-      },
-      {
-       "id": "598",
-       "n": "Union Berlin",
-       "p": 11,
-       "gd": -19,
-       "gf": 9,
-       "pts": 7
-      },
-      {
-       "id": "268",
-       "n": "Gladbach",
-       "p": 11,
-       "gd": -14,
-       "gf": 15,
-       "pts": 5
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "14th v 17th",
-     "at the bottom"
     ]
    }
   }
