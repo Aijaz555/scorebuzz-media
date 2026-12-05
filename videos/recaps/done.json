@@ -176,6 +176,7 @@
  },
  "401874975": {
   "day": "2026-12-05",
-  "made": 1796487170
+  "made": 1796487170,
+  "skipped": "narration wrong in the 'Every shot' scene (1:14-1:26): voice and caption say 'Como had 14, 3 on target, and scored with 2 of them' but Como scored 0 (Monza 2-0 Como; both goals were Monza's). Same builder fault as 401874984: build_recap.js line 119 appends the winner's 'scored with N of them' clause to the away team's sentence when the home side wins with fewer shots. Everything else checked fine (score, thumbnail, goal scenes, shot counts 11/14 match ESPN)."
  }
 }
