@@ -211,6 +211,191 @@
     ]
    }
   },
+  "2": {
+   "league": "jpn",
+   "event": "401877520",
+   "note": "Cerezo Osaka vs Mito Hollyhock, 2026-12-05T06:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "J1 League",
+    "strap": "15th v 13th in the J1 League",
+    "mod": {
+     "type": "table",
+     "title": "J1 League · as it stands",
+     "h": "7109",
+     "a": "131701",
+     "rows": [
+      {
+       "id": "3384",
+       "n": "Tokyo",
+       "p": 18,
+       "gd": 29,
+       "gf": 40,
+       "pts": 41
+      },
+      {
+       "id": "7476",
+       "n": "Kashiwa",
+       "p": 16,
+       "gd": 12,
+       "gf": 34,
+       "pts": 34
+      },
+      {
+       "id": "22167",
+       "n": "Machida Zelvia",
+       "p": 16,
+       "gd": 23,
+       "gf": 34,
+       "pts": 33
+      },
+      {
+       "id": "7114",
+       "n": "Sanfreece",
+       "p": 17,
+       "gd": 20,
+       "gf": 37,
+       "pts": 32
+      },
+      {
+       "id": "7477",
+       "n": "Vissel Kobe",
+       "p": 16,
+       "gd": 10,
+       "gf": 27,
+       "pts": 30
+      },
+      {
+       "id": "7112",
+       "n": "Kawasaki",
+       "p": 18,
+       "gd": 4,
+       "gf": 32,
+       "pts": 28
+      },
+      {
+       "id": "7116",
+       "n": "Yokohama FM",
+       "p": 17,
+       "gd": 7,
+       "gf": 26,
+       "pts": 27
+      },
+      {
+       "id": "7115",
+       "n": "Kashima",
+       "p": 16,
+       "gd": 5,
+       "gf": 31,
+       "pts": 25
+      },
+      {
+       "id": "22522",
+       "n": "Okayama",
+       "p": 17,
+       "gd": -3,
+       "gf": 20,
+       "pts": 24
+      },
+      {
+       "id": "3385",
+       "n": "Urawa Reds",
+       "p": 17,
+       "gd": -8,
+       "gf": 26,
+       "pts": 23
+      },
+      {
+       "id": "21361",
+       "n": "Kyoto Sanga",
+       "p": 16,
+       "gd": 0,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "7108",
+       "n": "Nagoya",
+       "p": 17,
+       "gd": -6,
+       "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "131701",
+       "n": "Mito Hollyhock",
+       "p": 17,
+       "gd": -11,
+       "gf": 16,
+       "pts": 18
+      },
+      {
+       "id": "7104",
+       "n": "Shimizu",
+       "p": 17,
+       "gd": -14,
+       "gf": 12,
+       "pts": 18
+      },
+      {
+       "id": "7109",
+       "n": "Cerezo Osaka",
+       "p": 17,
+       "gd": -15,
+       "gf": 19,
+       "pts": 18
+      },
+      {
+       "id": "7111",
+       "n": "JEF Utd Chiba",
+       "p": 17,
+       "gd": -10,
+       "gf": 19,
+       "pts": 16
+      },
+      {
+       "id": "7102",
+       "n": "Gamba Osaka",
+       "p": 16,
+       "gd": -8,
+       "gf": 18,
+       "pts": 15
+      },
+      {
+       "id": "3393",
+       "n": "Tokyo Verdy",
+       "p": 17,
+       "gd": -14,
+       "gf": 13,
+       "pts": 15
+      },
+      {
+       "id": "19001",
+       "n": "V-Varen",
+       "p": 17,
+       "gd": -7,
+       "gf": 18,
+       "pts": 14
+      },
+      {
+       "id": "7107",
+       "n": "A Fukuoka",
+       "p": 17,
+       "gd": -14,
+       "gf": 15,
+       "pts": 8
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "J1 League",
+    "headline": [
+     "15th v 13th",
+     "level on points"
+    ]
+   }
+  },
   "3": {
    "league": "jpn",
    "event": "401877513",
@@ -404,6 +589,191 @@
    "boardRank": "last",
    "note": "NHL all games, Friday, December 4",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "5": {
+   "league": "jpn",
+   "event": "401877509",
+   "note": "V-Varen Nagasaki vs Shimizu S-Pulse, 2026-12-05T06:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "V-Varen can leave the bottom three with a win",
+    "mod": {
+     "type": "table",
+     "title": "J1 League · as it stands",
+     "h": "19001",
+     "a": "7104",
+     "rows": [
+      {
+       "id": "3384",
+       "n": "Tokyo",
+       "p": 18,
+       "gd": 29,
+       "gf": 40,
+       "pts": 41
+      },
+      {
+       "id": "7476",
+       "n": "Kashiwa",
+       "p": 16,
+       "gd": 12,
+       "gf": 34,
+       "pts": 34
+      },
+      {
+       "id": "22167",
+       "n": "Machida Zelvia",
+       "p": 16,
+       "gd": 23,
+       "gf": 34,
+       "pts": 33
+      },
+      {
+       "id": "7114",
+       "n": "Sanfreece",
+       "p": 17,
+       "gd": 20,
+       "gf": 37,
+       "pts": 32
+      },
+      {
+       "id": "7477",
+       "n": "Vissel Kobe",
+       "p": 16,
+       "gd": 10,
+       "gf": 27,
+       "pts": 30
+      },
+      {
+       "id": "7112",
+       "n": "Kawasaki",
+       "p": 18,
+       "gd": 4,
+       "gf": 32,
+       "pts": 28
+      },
+      {
+       "id": "7116",
+       "n": "Yokohama FM",
+       "p": 17,
+       "gd": 7,
+       "gf": 26,
+       "pts": 27
+      },
+      {
+       "id": "7115",
+       "n": "Kashima",
+       "p": 16,
+       "gd": 5,
+       "gf": 31,
+       "pts": 25
+      },
+      {
+       "id": "22522",
+       "n": "Okayama",
+       "p": 17,
+       "gd": -3,
+       "gf": 20,
+       "pts": 24
+      },
+      {
+       "id": "3385",
+       "n": "Urawa Reds",
+       "p": 17,
+       "gd": -8,
+       "gf": 26,
+       "pts": 23
+      },
+      {
+       "id": "21361",
+       "n": "Kyoto Sanga",
+       "p": 16,
+       "gd": 0,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "7108",
+       "n": "Nagoya",
+       "p": 17,
+       "gd": -6,
+       "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "131701",
+       "n": "Mito Hollyhock",
+       "p": 17,
+       "gd": -11,
+       "gf": 16,
+       "pts": 18
+      },
+      {
+       "id": "7104",
+       "n": "Shimizu",
+       "p": 17,
+       "gd": -14,
+       "gf": 12,
+       "pts": 18
+      },
+      {
+       "id": "7109",
+       "n": "Cerezo Osaka",
+       "p": 17,
+       "gd": -15,
+       "gf": 19,
+       "pts": 18
+      },
+      {
+       "id": "7111",
+       "n": "JEF Utd Chiba",
+       "p": 17,
+       "gd": -10,
+       "gf": 19,
+       "pts": 16
+      },
+      {
+       "id": "7102",
+       "n": "Gamba Osaka",
+       "p": 16,
+       "gd": -8,
+       "gf": 18,
+       "pts": 15
+      },
+      {
+       "id": "3393",
+       "n": "Tokyo Verdy",
+       "p": 17,
+       "gd": -14,
+       "gf": 13,
+       "pts": 15
+      },
+      {
+       "id": "19001",
+       "n": "V-Varen",
+       "p": 17,
+       "gd": -7,
+       "gf": 18,
+       "pts": 14
+      },
+      {
+       "id": "7107",
+       "n": "A Fukuoka",
+       "p": 17,
+       "gd": -14,
+       "gf": 15,
+       "pts": 8
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Relegation fight",
+    "headline": [
+     "Can V-Varen",
+     "climb out?"
+    ]
+   }
   },
   "6": {
    "league": "nhl",
