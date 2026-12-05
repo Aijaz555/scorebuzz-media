@@ -1594,171 +1594,171 @@
    }
   },
   "12": {
-   "league": "ksa",
-   "event": "401900865",
-   "note": "Al Riyadh vs Al Hazem, 2026-12-05T14:40:00Z",
+   "league": "por",
+   "event": "401885379",
+   "note": "C.D. Nacional vs Benfica, 2026-12-05T15:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Relegation fight",
-    "strap": "13th v 15th: both in the bottom six",
+    "tag": "Liga Portugal",
+    "strap": "12th v 2nd in the Liga Portugal",
     "mod": {
      "type": "table",
-     "title": "Saudi Pro League · as it stands",
-     "h": "21965",
-     "a": "21964",
+     "title": "Liga Portugal · as it stands",
+     "h": "3472",
+     "a": "1929",
      "rows": [
       {
-       "id": "929",
-       "n": "Al Hilal",
-       "p": 13,
-       "gd": 28,
-       "gf": 38,
+       "id": "437",
+       "n": "FC Porto",
+       "p": 12,
+       "gd": 24,
+       "gf": 29,
        "pts": 36
       },
       {
-       "id": "817",
-       "n": "Al Nassr",
-       "p": 14,
-       "gd": 17,
-       "gf": 31,
-       "pts": 34
-      },
-      {
-       "id": "22022",
-       "n": "Al Qadsiah",
-       "p": 14,
-       "gd": 21,
+       "id": "1929",
+       "n": "Benfica",
+       "p": 12,
+       "gd": 24,
        "gf": 34,
        "pts": 31
       },
       {
-       "id": "8346",
-       "n": "Al Ahli",
-       "p": 14,
-       "gd": 14,
-       "gf": 36,
-       "pts": 30
-      },
-      {
-       "id": "2276",
-       "n": "Al Ittihad",
+       "id": "2250",
+       "n": "Sporting",
        "p": 13,
-       "gd": 11,
-       "gf": 24,
-       "pts": 28
+       "gd": 12,
+       "gf": 27,
+       "pts": 27
       },
       {
-       "id": "130899",
-       "n": "Neom SC",
-       "p": 14,
+       "id": "12215",
+       "n": "Santa Clara",
+       "p": 12,
+       "gd": 10,
+       "gf": 18,
+       "pts": 24
+      },
+      {
+       "id": "3699",
+       "n": "Gil Vicente",
+       "p": 12,
        "gd": 5,
-       "gf": 19,
-       "pts": 22
+       "gf": 14,
+       "pts": 21
       },
       {
-       "id": "793",
-       "n": "Al Shabab",
-       "p": 13,
-       "gd": 7,
-       "gf": 22,
+       "id": "15784",
+       "n": "Arouca",
+       "p": 12,
+       "gd": 5,
+       "gf": 13,
+       "pts": 21
+      },
+      {
+       "id": "21607",
+       "n": "Académico",
+       "p": 12,
+       "gd": 1,
+       "gf": 16,
        "pts": 20
       },
       {
-       "id": "8363",
-       "n": "Al Ettifaq",
-       "p": 14,
-       "gd": -2,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "22028",
-       "n": "Al Kholood",
-       "p": 13,
-       "gd": -6,
-       "gf": 22,
+       "id": "2994",
+       "n": "Braga",
+       "p": 12,
+       "gd": 2,
+       "gf": 14,
        "pts": 18
       },
       {
-       "id": "21829",
-       "n": "Al Khaleej",
-       "p": 14,
-       "gd": -6,
-       "gf": 17,
-       "pts": 16
+       "id": "21613",
+       "n": "Alverca",
+       "p": 12,
+       "gd": 0,
+       "gf": 16,
+       "pts": 15
       },
       {
-       "id": "131746",
-       "n": "Al Diriyah",
-       "p": 14,
-       "gd": -6,
-       "gf": 12,
-       "pts": 16
-      },
-      {
-       "id": "21827",
-       "n": "Al Fayha",
-       "p": 14,
-       "gd": -4,
-       "gf": 19,
+       "id": "3696",
+       "n": "Moreirense",
+       "p": 12,
+       "gd": -7,
+       "gf": 13,
        "pts": 14
       },
       {
-       "id": "21965",
-       "n": "Al Riyadh",
+       "id": "12698",
+       "n": "FC Famalicao",
        "p": 12,
-       "gd": -15,
-       "gf": 11,
-       "pts": 12
+       "gd": -3,
+       "gf": 15,
+       "pts": 13
       },
       {
-       "id": "21446",
-       "n": "Al Faisaly",
-       "p": 14,
-       "gd": -12,
-       "gf": 16,
+       "id": "3472",
+       "n": "Nacional",
+       "p": 12,
+       "gd": -7,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "21610",
+       "n": "Estrela",
+       "p": 12,
+       "gd": -5,
+       "gf": 18,
        "pts": 11
       },
       {
-       "id": "21964",
-       "n": "Al Hazem",
-       "p": 13,
-       "gd": -7,
-       "gf": 14,
+       "id": "5309",
+       "n": "Vitória ",
+       "p": 12,
+       "gd": -1,
+       "gf": 12,
        "pts": 10
       },
       {
-       "id": "13033",
-       "n": "Al Fateh",
-       "p": 14,
-       "gd": -16,
-       "gf": 12,
+       "id": "21581",
+       "n": "Casa Pia",
+       "p": 12,
+       "gd": -14,
+       "gf": 7,
        "pts": 9
       },
       {
-       "id": "18459",
-       "n": "Al Taawoun",
-       "p": 14,
+       "id": "552",
+       "n": "Maritimo",
+       "p": 12,
+       "gd": -14,
+       "gf": 12,
+       "pts": 8
+      },
+      {
+       "id": "3822",
+       "n": "Rio Ave",
+       "p": 12,
        "gd": -15,
        "gf": 9,
        "pts": 8
       },
       {
-       "id": "21833",
-       "n": "Abha",
-       "p": 13,
-       "gd": -14,
-       "gf": 8,
-       "pts": 3
+       "id": "12216",
+       "n": "Estoril",
+       "p": 11,
+       "gd": -17,
+       "gf": 6,
+       "pts": 2
       }
      ]
     }
    },
    "th": {
-    "tag": "Relegation fight",
+    "tag": "Liga Portugal",
     "headline": [
-     "13th v 15th",
-     "at the bottom"
+     "12th v 2nd",
+     "18 points apart"
     ]
    }
   },
