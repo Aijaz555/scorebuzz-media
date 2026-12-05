@@ -26,56 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "nhl",
-   "event": "401892855",
-   "note": "New York Islanders vs San Jose Sharks, 2026-12-05T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: SJ leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-9-5",
-       "a": "12-17-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "7th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "4-6-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLW",
-       "a": "LWLLL"
-      }
-     ],
-     "note": "Season series: SJ leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "SJ leads series 1-0"
-    ]
-   },
-   "sbtrk": 0
-  },
   "2": {
    "league": "nhl",
    "event": "401892856",
@@ -122,55 +72,6 @@
     "headline": [
      "Meeting two",
      "CHI leads series 1-0"
-    ]
-   },
-   "sbtrk": 0
-  },
-  "3": {
-   "league": "nba",
-   "event": "401909450",
-   "note": "Atlanta Hawks vs Philadelphia 76ers, 2026-12-05T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Hawks 13-8, 76ers 18-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-8",
-       "a": "18-5"
-      },
-      {
-       "k": "East seed",
-       "h": "5th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLL",
-       "a": "WWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "13-8 v 18-5",
-     "5th v 1st in the East"
     ]
    },
    "sbtrk": 0
