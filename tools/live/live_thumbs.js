@@ -56,7 +56,10 @@ const LEAGUES = {
     const [L, R] = soccer ? [home, away] : [away, home];
     // a slot with an angle (tools/live/angle.js) gets the "story" card: this game's own headline in the league's colours
     const th = sl.th && Array.isArray(sl.th.headline) && sl.th.headline.length ? sl.th : null;
-    specs.push({ id: vid, sport, style: th ? 'story' : settings.thumbStyle || 'split', leagueKey: sl.league, league: lgName, venue: j.gameInfo?.venue?.fullName, home: { ...side(L), short: short(L) }, away: { ...side(R), short: short(R) }, ...(th ? { tag: th.tag, headline: th.headline } : {}) });
+    // owner, 6 Dec 2026: the main channel's streams get the league-themed "matchday" card (crests, VS, names; no story line);
+    // settings.json "thumbStyleMain" names another style or "" to switch it off. ScoreBuzz Extra keeps the story / split cards.
+    const mainCh = ((settings.streams || {}).channels || [])[0]?.id, md = sl.ch && sl.ch === mainCh ? (settings.thumbStyleMain ?? 'matchday') : '';
+    specs.push({ id: vid, sport, style: md || (th ? 'story' : settings.thumbStyle || 'split'), leagueKey: sl.league, league: lgName, venue: j.gameInfo?.venue?.fullName, home: { ...side(L), short: short(L) }, away: { ...side(R), short: short(R) }, ...(th ? { tag: th.tag, headline: th.headline } : {}) });
     todo.push(vid);
   }
   if (!specs.length) { console.log('nothing to do'); return; }

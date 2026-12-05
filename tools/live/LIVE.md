@@ -1057,3 +1057,15 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   thumbnail headline are unchanged. Why: 1-5 Dec, football streams with plain titles averaged 649 views on main / 847 on Extra,
   story titles (80-98 characters) 225 / 379. Compare again after a few days with yt_stats.yml.
 - 5 Dec 2026 17:42 UTC run: planner cancelled Slot 8 AZ-PSV and stopped secondary Slots 12 Santa Clara-Porto, 13 Istanbul BB-Fenerbahce, 14 Padova-Vicenza, 16 St Mirren-Hearts to give way, and scheduled for 19:15 on ScoreBuzz Extra Slots 17 Napoli-Lecce (Serie A), 18 Paris FC-Le Mans, 19 Strasbourg-Lorient, 20 Monaco-Angers and ScoreBuzz Main Lens-Le Havre (Ligue 1). Streamcheck Slots 1-4, 7, 9-11, 15 correct (custom thumbnails); all thumbnails already set. Precheck Slots 1 Bruins-Red Wings, 2 Canadiens-Panthers ok (LIVE, no destination error). End watch stopped Slot 6 Rochdale-Newport 17:45 and Slot 7 Lille-Auxerre 18:16 (~3 min after FT); re-plans started Slot 6 Dover-Leicester (FA Cup) now (thumbnail ~1 min after going live), then stopped it and Slot 11 Andorra-Oviedo (secondary, giving way) and scheduled for 19:30 on ScoreBuzz Slots 7 Penguins-Devils (NHL), 8 Brentford-Man City, 12 Barcelona-Celta. Thumbnail Slot 5 Predators-Blue Jackets ~1 min after going live (18:30). ScoreBuzz 7 live + 3 scheduled, Extra 1 live + 5 scheduled; no secondary games on air. Skipped (cap 16): 18 secondary + NHL all-games board.
+
+- 6 Dec 2026 (owner: "remove story line and apply"): main-channel streams get the "matchday" thumbnail (live_thumb_card.js
+  `matchdayHtml`): the league's colour scheme over the whole card, the sport's surface lines, both crests, VS, names on plates,
+  league name + "Live scoreboard". No story line. live_thumbs.js picks it when the slot's `ch` is the main channel
+  (`settings.thumbStyleMain`, default "matchday"; "" switches it off). ScoreBuzz Extra keeps the story / split cards.
+- 5 Dec 2026: the planner no longer starts a stream for a game already deep into its second half / last period (football: more
+  than 70 minutes after kick-off; NBA/NHL 100; others 140). Dover v Leicester (17:15 UTC) was started at 19:02 and showed a
+  finished game. Boards are exempt.
+- `yt_broadcasts.yml` (read-only) lists what YouTube counts as upcoming/live per channel. 5 Dec: main had an orphan,
+  cIx16VtaoVE "Chesterfield vs Cheltenham | FA Cup Live Scoreboard" (status "created", no stream bound, made 15:00:30 UTC when
+  LiveReacting started the slot; the real broadcast was a second one). It shows on the channel as live with 0 views and takes
+  one of the 10 places until deleted.

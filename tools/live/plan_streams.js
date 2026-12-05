@@ -193,7 +193,9 @@ async function games(extra) {
     if (cfg.onlyEvents && cfg.onlyEvents[g.league] && !cfg.onlyEvents[g.league].map(String).includes(String(g.id))) return false;
     // "streams": {"skipEvents": {"<league>": [ESPN event ids]}} never streams those games (owner, 26 Nov 2026: a delayed game showing wrong data)
     if (cfg.skipEvents && cfg.skipEvents[g.league] && cfg.skipEvents[g.league].map(String).includes(String(g.id))) return false;
-    if (g.state === 'in') return true;
+    // 5 Dec 2026 (Dover v Leicester got a new stream at 19:02 UTC for a 17:15 kick-off and went on air for the last minutes):
+    // a game that is not on air yet is not started once it is well into its second half / final period
+    if (g.state === 'in') return !!g.board || now - new Date(g.start).getTime() < (feed.LEAGUES[g.league] && feed.LEAGUES[g.league].soccer ? 70 : g.league === 'nba' || g.league === 'nhl' ? 100 : 140) * MIN;
     return g.state === 'pre' && new Date(g.start).getTime() - cfg.leadMinutes * MIN <= now + cfg.lookaheadMinutes * MIN;
   }).sort((a, b) => fill(a) - fill(b) || (a.league === 'nba') - (b.league === 'nba') || top(b) - top(a) || (b.state === 'in') - (a.state === 'in') || favX(b) - favX(a) || pri(a) - pri(b) || fav(b) - fav(a) || (b.winPct ?? 0.5) - (a.winPct ?? 0.5) || a.start.localeCompare(b.start));
   // FILL SPREAD (owner, 1 Dec 2026: "cover the maximum football leagues possible"): among fill games, a league's 2nd game only
