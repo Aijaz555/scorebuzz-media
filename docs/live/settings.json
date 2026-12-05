@@ -775,55 +775,6 @@
     ]
    }
   },
-  "8": {
-   "league": "nhl",
-   "event": "401892858",
-   "note": "Anaheim Ducks vs Seattle Kraken, 2026-12-05T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: SEA leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-15-2",
-       "a": "13-11-2"
-      },
-      {
-       "k": "West seed",
-       "h": "11th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-7-1",
-       "a": "4-5-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LWLLW"
-      }
-     ],
-     "note": "Season series: SEA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "SEA leads series 1-0"
-    ]
-   }
-  },
   "9": {
    "league": "jpn",
    "event": "401877514",
