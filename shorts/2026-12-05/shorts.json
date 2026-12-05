@@ -1,0 +1,941 @@
+[
+ {
+  "id": "s01-europe-friday-board",
+  "sport": "football",
+  "bed": "hype",
+  "fb": "2026-12-05T12:50:00",
+  "title": "Friday Football Results: Bayern Top, Roma Slip, PSG Win 10th Straight ⚽ #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Friday night football",
+   "big": "6",
+   "hook": "results, *one* surprise",
+   "sticker": "FULL TIME",
+   "emoji": "⚽"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 14.0,
+    "kicker": "Friday 4 Dec · Europe",
+    "title": "Friday night results",
+    "badge": "FULL TIME",
+    "first": 1.0,
+    "step": 1.9,
+    "rows": [
+     {
+      "home": "Bayern",
+      "homeAbbr": "BAY",
+      "hs": 1,
+      "away": "Paderborn",
+      "awayAbbr": "SCP",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+      "note": "Bundesliga"
+     },
+     {
+      "home": "Bologna",
+      "homeAbbr": "BOL",
+      "hs": 1,
+      "away": "Roma",
+      "awayAbbr": "ROM",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "note": "Serie A"
+     },
+     {
+      "home": "Toulouse",
+      "homeAbbr": "TFC",
+      "hs": 0,
+      "away": "PSG",
+      "awayAbbr": "PSG",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "note": "Ligue 1"
+     },
+     {
+      "home": "Alavés",
+      "homeAbbr": "ALA",
+      "hs": 2,
+      "away": "Espanyol",
+      "awayAbbr": "ESP",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+      "note": "LaLiga"
+     },
+     {
+      "home": "Sheffield Utd",
+      "homeAbbr": "SHU",
+      "hs": 1,
+      "away": "West Ham",
+      "awayAbbr": "WHU",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "note": "Championship"
+     },
+     {
+      "home": "Telstar",
+      "homeAbbr": "TEL",
+      "hs": 1,
+      "away": "Groningen",
+      "awayAbbr": "GRO",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+      "note": "Eredivisie"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Which result surprised you?",
+    "sub": "Bayern back on top, Roma beaten in Bologna"
+   }
+  ],
+  "fbtext": "⚽ Friday night's results in 20 seconds.\n\nBayern went back top of the Bundesliga, Roma lost in Bologna and missed the chance to go top of Serie A, and PSG won a 10th straight Ligue 1 game.\n\nBiggest result of the night? 👇\n\n#Bundesliga #SerieA #Reels"
+ },
+ {
+  "id": "s02-epl-saturday-predict",
+  "sport": "football",
+  "league": "epl",
+  "bed": "hype",
+  "fb": "2026-12-05T14:40:00",
+  "title": "Premier League Predictions Today: Chelsea vs Liverpool & More ⚽ #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Premier League · Saturday",
+   "big": "7",
+   "hook": "games, *predict* them",
+   "sticker": "TODAY",
+   "emoji": "⚽"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 15.9,
+    "kicker": "Premier League · Saturday 5 Dec",
+    "title": "Predict the scores",
+    "badge": "Score prediction",
+    "first": 1.0,
+    "step": 1.9,
+    "rows": [
+     {
+      "home": "Chelsea",
+      "homeAbbr": "CHE",
+      "hs": "?",
+      "away": "Liverpool",
+      "awayAbbr": "LIV",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "note": "12:30 GMT"
+     },
+     {
+      "home": "Bournemouth",
+      "homeAbbr": "BOU",
+      "hs": "?",
+      "away": "Hull",
+      "awayAbbr": "HUL",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "note": "15:00"
+     },
+     {
+      "home": "Aston Villa",
+      "homeAbbr": "AVL",
+      "hs": "?",
+      "away": "Palace",
+      "awayAbbr": "CRY",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "note": "15:00"
+     },
+     {
+      "home": "Leeds",
+      "homeAbbr": "LEE",
+      "hs": "?",
+      "away": "Ipswich",
+      "awayAbbr": "IPS",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "note": "15:00"
+     },
+     {
+      "home": "Man United",
+      "homeAbbr": "MAN",
+      "hs": "?",
+      "away": "Coventry",
+      "awayAbbr": "COV",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "note": "15:00"
+     },
+     {
+      "home": "Forest",
+      "homeAbbr": "NFO",
+      "hs": "?",
+      "away": "Brighton",
+      "awayAbbr": "BHA",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "note": "17:30"
+     },
+     {
+      "home": "Brentford",
+      "homeAbbr": "BRE",
+      "hs": "?",
+      "away": "Man City",
+      "awayAbbr": "MNC",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "note": "20:00"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Drop your scores below",
+    "sub": "Chelsea v Liverpool kicks off at 12:30 GMT"
+   }
+  ],
+  "fbtext": "⚽ Seven Premier League games today. Predict the scores.\n\nChelsea v Liverpool at 12:30 GMT (7:30am ET), Man United v Coventry at 15:00, and Man City at Brentford at 20:00 (3pm ET).\n\nYour scores? 👇\n\n#PremierLeague #CFC #Reels"
+ },
+ {
+  "id": "s03-europe-leaders",
+  "sport": "football",
+  "bed": "anthem",
+  "fb": "2026-12-05T16:30:00",
+  "title": "Europe's League Leaders: Barcelona 14 Wins From 15 ⚽ #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Europe's top 5 leagues",
+   "big": "+9",
+   "hook": "the *biggest* lead",
+   "sticker": "TABLE",
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Europe's top five leagues",
+    "title": "Who is running away with it?",
+    "sub": "Every leader, every gap"
+   },
+   {
+    "type": "table",
+    "dur": 5.2,
+    "label": "Leaders · before Saturday",
+    "cols": [
+     "PTS",
+     "LEAD"
+    ],
+    "rows": [
+     [
+      "1",
+      "Barcelona · LaLiga",
+      "42",
+      "+6"
+     ],
+     [
+      "2",
+      "Lazio · Serie A",
+      "35",
+      "+2"
+     ],
+     [
+      "3",
+      "PSG · Ligue 1",
+      "32",
+      "+9"
+     ],
+     [
+      "4",
+      "Arsenal · Premier League",
+      "30",
+      "+4"
+     ],
+     [
+      "5",
+      "Bayern · Bundesliga",
+      "26",
+      "+2"
+     ]
+    ],
+    "highlight": [
+     "3"
+    ],
+    "note": "Points and gap to 2nd, before Saturday 5 Dec"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "PSG in Ligue 1",
+    "value": 10,
+    "unit": "wins in a row",
+    "text": "Nine points clear of Paris FC"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Barcelona in LaLiga",
+    "value": 14,
+    "unit": "wins from 15",
+    "text": "Six ahead of Real Madrid"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Closest race",
+    "title": "Bayern & Lazio: just 2 clear",
+    "sub": "Dortmund have a game in hand on Bayern"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Which leader slips first? 👇",
+    "sub": "Follow ScoreBuzz for every table"
+   }
+  ],
+  "fbtext": "🏆 Europe's league leaders right now.\n\nPSG have won 10 in a row and lead Ligue 1 by nine. Barcelona have won 14 of 15. Bayern and Lazio are only two clear.\n\nWhich leader slips first? 👇\n\n#FCBarcelona #PSG #Reels"
+ },
+ {
+  "id": "s04-hawks-wiggins",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "drama",
+  "venue": "State Farm Arena",
+  "fb": "2026-12-05T19:10:00",
+  "title": "Hawks vs 76ers: Wiggins Scores ALL 18 in the 4th 🔥 #NBACup #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NBA Cup · quarterfinal",
+   "big": "18",
+   "hook": "all in the *4th*",
+   "sticker": "COMEBACK",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA Cup · Friday night",
+    "title": "0 points for 3 quarters. Then 18.",
+    "sub": "Aaron Wiggins sent Atlanta to the semis"
+   },
+   {
+    "type": "score",
+    "dur": 3.4,
+    "label": "State Farm Arena, Atlanta",
+    "home": "Atlanta Hawks",
+    "homeAbbr": "ATL",
+    "homeScore": 107,
+    "away": "Philadelphia 76ers",
+    "awayAbbr": "PHI",
+    "awayScore": 98,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+    "note": "Philly led by 13 in the third quarter"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Atlanta run that flipped it",
+    "value": 30,
+    "unit": "– 8",
+    "text": "Including an 18-4 start to the fourth"
+   },
+   {
+    "type": "list",
+    "dur": 4.4,
+    "label": "Box score",
+    "title": "Who stood out",
+    "rows": [
+     [
+      "28",
+      "LeBron James",
+      "season high, 5/7 from 3"
+     ],
+     [
+      "24",
+      "Joel Embiid",
+      "8 assists in the 1st half"
+     ],
+     [
+      "23",
+      "Jalen Johnson",
+      "Hawks top scorer"
+     ],
+     [
+      "18",
+      "Aaron Wiggins",
+      "7/11 in the 4th"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "Up next",
+    "title": "Hawks v Celtics or Pistons",
+    "sub": "NBA Cup semifinals next week"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Can Atlanta win the Cup? 👇",
+    "sub": "Follow ScoreBuzz for every result"
+   }
+  ],
+  "fbtext": "🔥 Aaron Wiggins scored all 18 of his points in the fourth quarter.\n\nThe Hawks were down 13 in the third, went on a 30-8 run and beat LeBron (28 points) and the 76ers 107-98 to reach the NBA Cup semis.\n\nCan Atlanta win the whole thing? 👇\n\n#TrueToAtlanta #NBACup #Reels"
+ },
+ {
+  "id": "s05-us-friday-board",
+  "sport": "nfl",
+  "bed": "hype",
+  "fb": "2026-12-05T21:00:00",
+  "yt": "2026-12-05T19:30:00",
+  "ytBrand": "7677948",
+  "title": "Friday Night Scores: Utah Win Big 12 at the Buzzer, Hawks Beat LeBron 🏈🏀 #shorts",
+  "description": "Friday night's final scores from college football, the NBA Cup and the NHL. Utah beat Texas Tech 34-33 in the Big 12 Championship Game with a touchdown with two seconds left to finish 13-0, Boise State beat San Diego State 28-17 for the Pac-12 title, Georgia Southern won the Sun Belt and Jacksonville State the C-USA title. In the NBA Cup quarterfinals the Atlanta Hawks beat LeBron James and the Philadelphia 76ers 107-98, and in the NHL the Sabres, Sharks and Blues all won.\n\nScores and results from last night: https://scorebuzz.net\n\n#Utah #NBACup #CollegeFootball",
+  "tags": [
+   "utah vs texas tech",
+   "texas tech vs utah",
+   "big 12 championship 2026",
+   "utah utes",
+   "boise state vs san diego state",
+   "hawks vs 76ers",
+   "nba cup quarterfinals",
+   "college football scores",
+   "nhl scores last night",
+   "scores last night",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Friday night finals",
+   "big": "34-33",
+   "hook": "Utah win it with *2* seconds left",
+   "sticker": "FINAL",
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 17.8,
+    "kicker": "Friday 4 Dec · US sports",
+    "title": "Friday night finals",
+    "badge": "FINAL",
+    "first": 1.0,
+    "step": 1.9,
+    "rows": [
+     {
+      "home": "Utah",
+      "homeAbbr": "UTAH",
+      "hs": 34,
+      "away": "Texas Tech",
+      "awayAbbr": "TTU",
+      "as": 33,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+      "note": "Big 12 title"
+     },
+     {
+      "home": "Boise State",
+      "homeAbbr": "BOIS",
+      "hs": 28,
+      "away": "San Diego St",
+      "awayAbbr": "SDSU",
+      "as": 17,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+      "note": "Pac-12 title"
+     },
+     {
+      "home": "Ga. Southern",
+      "homeAbbr": "GASO",
+      "hs": 41,
+      "away": "La. Tech",
+      "awayAbbr": "LT",
+      "as": 17,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+      "note": "Sun Belt title"
+     },
+     {
+      "home": "Liberty",
+      "homeAbbr": "LIB",
+      "hs": 17,
+      "away": "Jax State",
+      "awayAbbr": "JXST",
+      "as": 20,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+      "note": "C-USA title"
+     },
+     {
+      "home": "Hawks",
+      "homeAbbr": "ATL",
+      "hs": 107,
+      "away": "76ers",
+      "awayAbbr": "PHI",
+      "as": 98,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+      "note": "NBA Cup QF"
+     },
+     {
+      "home": "Blues",
+      "homeAbbr": "STL",
+      "hs": 3,
+      "away": "Blackhawks",
+      "awayAbbr": "CHI",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/chi.png",
+      "note": "NHL"
+     },
+     {
+      "home": "Islanders",
+      "homeAbbr": "NYI",
+      "hs": 2,
+      "away": "Sharks",
+      "awayAbbr": "SJ",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
+      "note": "NHL"
+     },
+     {
+      "home": "Canucks",
+      "homeAbbr": "VAN",
+      "hs": 4,
+      "away": "Sabres",
+      "awayAbbr": "BUF",
+      "as": 6,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
+      "note": "NHL"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Which result surprised you?",
+    "sub": "Utah scored the last 20 points to stay perfect"
+   }
+  ],
+  "fbtext": "🤯 Friday night's finals in 25 seconds.\n\nUtah won the Big 12 with a touchdown with two seconds left, Boise State took the Pac-12 and the Hawks knocked LeBron's 76ers out of the NBA Cup.\n\nBest result of the night? 👇\n\n#CollegeFootball #NBACup #Reels"
+ },
+ {
+  "id": "s06-ufc-riyadh",
+  "sport": "mma",
+  "league": "ufc",
+  "bed": "drama",
+  "fb": "2026-12-05T21:50:00",
+  "title": "UFC Riyadh Tonight: Adesanya vs Kopylov, Amosov vs Garry 🥊 #UFC #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "UFC Fight Night · Riyadh",
+   "big": "24-6",
+   "hook": "Adesanya's *new* opponent",
+   "sticker": "TONIGHT",
+   "emoji": "🥊"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "UFC Fight Night · Riyadh",
+    "title": "Late change for Adesanya",
+    "sub": "Shara Magomedov is out with an illness"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Main event · middleweight",
+    "title": "Adesanya v Roman Kopylov",
+    "sub": "The former champion (24-6) meets Kopylov (16-5) instead"
+   },
+   {
+    "type": "list",
+    "dur": 5.0,
+    "label": "Main card",
+    "title": "Tonight in Riyadh",
+    "rows": [
+     [
+      "24-6",
+      "Adesanya v Kopylov",
+      "16-5"
+     ],
+     [
+      "30-1",
+      "Amosov v Machado Garry",
+      "17-2"
+     ],
+     [
+      "12-2",
+      "G. Santos v Riley",
+      "14-0"
+     ],
+     [
+      "15-3",
+      "Chokheli v Dulatov",
+      "12-1"
+     ],
+     [
+      "18-1",
+      "M. Santos v Abdullaev",
+      "14-0"
+     ],
+     [
+      "20-12-1",
+      "Cutelaba v Tuchalov",
+      "7-0"
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Yaroslav Amosov",
+    "value": 30,
+    "unit": "wins, 1 loss",
+    "text": "He faces Ian Machado Garry in the co-main"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "Main card",
+    "title": "18:00 GMT · 1pm ET",
+    "sub": "Saturday 5 December, ANB Arena, Riyadh"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Who wins the main event? 👇",
+    "sub": "Follow ScoreBuzz for every result"
+   }
+  ],
+  "fbtext": "🥊 UFC Riyadh tonight: Israel Adesanya now faces Roman Kopylov after Shara Magomedov was pulled with an illness.\n\nYaroslav Amosov (30-1) v Ian Machado Garry is the co-main. Main card at 18:00 GMT (1pm ET).\n\nAdesanya or Kopylov? 👇\n\n#UFC #Adesanya #Reels"
+ },
+ {
+  "id": "s07-sec-championship",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "anthem",
+  "venue": "Mercedes-Benz Stadium",
+  "fb": "2026-12-06T00:20:00",
+  "yt": "2026-12-06T00:20:00",
+  "ytBrand": "7677948",
+  "title": "Georgia vs Texas SEC Championship 2026: 4pm ET on ABC 🏈 #CFB #shorts",
+  "description": "Georgia vs Texas in the SEC Championship Game kicks off at 4pm ET on Saturday 5 December 2026 at Mercedes-Benz Stadium in Atlanta, live on ABC. Georgia are 11-1 and Texas 10-2. It's the middle game of a huge Championship Saturday: Miami vs Wake Forest in the ACC title game at noon ET and Indiana vs UCLA for the Big Ten at 8pm ET, a day after Utah beat Texas Tech 34-33 to stay perfect.\n\nCollege football scores and schedules: https://scorebuzz.net\n\n#SECChampionship #Georgia #Texas",
+  "tags": [
+   "georgia vs texas",
+   "texas vs georgia",
+   "sec championship 2026",
+   "sec championship game",
+   "georgia bulldogs",
+   "texas longhorns",
+   "championship saturday",
+   "college football today",
+   "big ten championship",
+   "acc championship",
+   "college football playoff",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "SEC Championship · Atlanta",
+   "big": "4PM",
+   "hook": "Georgia v *Texas*",
+   "sticker": "TODAY",
+   "teams": [
+    "UGA",
+    "TEX"
+   ],
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Championship Saturday",
+    "title": "Georgia v Texas for the SEC",
+    "sub": "4pm ET on ABC, Atlanta"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "SEC Championship Game · 4pm ET · ABC",
+    "title": "Georgia (11-1) v Texas (10-2)",
+    "sub": "Kick-off 4pm ET, Mercedes-Benz Stadium, Atlanta"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "The venue",
+    "title": "Mercedes-Benz Stadium",
+    "sub": "Atlanta, Saturday 5 December"
+   },
+   {
+    "type": "list",
+    "dur": 4.6,
+    "label": "Championship Saturday",
+    "title": "All three big title games",
+    "rows": [
+     [
+      "12pm ET",
+      "Miami v Wake Forest",
+      "ACC"
+     ],
+     [
+      "4pm ET",
+      "Georgia v Texas",
+      "SEC"
+     ],
+     [
+      "8pm ET",
+      "Indiana v UCLA",
+      "Big Ten"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Friday night",
+    "title": "Utah 34, Texas Tech 33",
+    "sub": "Utah won the Big 12 with 2 seconds left to go 13-0"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Who wins the SEC? 👇",
+    "sub": "Follow ScoreBuzz for every result"
+   }
+  ],
+  "fbtext": "🏈 Georgia v Texas for the SEC title today, 4pm ET on ABC.\n\nGeorgia are 11-1, Texas 10-2. It's the middle of a huge Championship Saturday, with the ACC at noon and the Big Ten at 8pm ET.\n\nWho wins the SEC? 👇\n\n#SECChampionship #GoDawgs #HookEm"
+ },
+ {
+  "id": "s08-f1-third-place",
+  "sport": "racing",
+  "league": "f1",
+  "bed": "drama",
+  "fb": "2026-12-06T02:00:00",
+  "title": "F1 Abu Dhabi: Russell vs Hamilton vs Norris for P3 🏁 #F1 #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "F1 · Abu Dhabi finale",
+   "big": "8",
+   "hook": "points cover *three* Brits",
+   "sticker": "SUNDAY",
+   "emoji": "🏁"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "F1 · Abu Dhabi Grand Prix",
+    "title": "The title is decided. Third is not.",
+    "sub": "Three Brits, eight points apart"
+   },
+   {
+    "type": "table",
+    "dur": 4.6,
+    "label": "Drivers' championship · before Sunday",
+    "cols": [
+     "PTS"
+    ],
+    "rows": [
+     [
+      "3",
+      "George Russell",
+      "282"
+     ],
+     [
+      "4",
+      "Lewis Hamilton",
+      "275"
+     ],
+     [
+      "5",
+      "Lando Norris",
+      "274"
+     ]
+    ],
+    "highlight": [
+     "3"
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "How it works",
+    "title": "Russell: 1st or 2nd is enough",
+    "sub": "If he finishes 3rd or lower, a race win puts Hamilton or Norris third"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Already decided",
+    "title": "Kimi Antonelli is champion",
+    "sub": "Youngest world champion in F1 history, at 20"
+   },
+   {
+    "type": "stat",
+    "dur": 3.0,
+    "label": "Red Bull v McLaren for 3rd",
+    "value": 456,
+    "unit": "points each",
+    "text": "Level in the constructors' table"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Who finishes third? 👇",
+    "sub": "Race: Sunday 13:00 GMT · 8am ET"
+   }
+  ],
+  "fbtext": "🏁 The F1 title is gone, but third place goes to the last race.\n\nGeorge Russell (282), Lewis Hamilton (275) and Lando Norris (274) are eight points apart before Sunday's Abu Dhabi finale, and Red Bull and McLaren are level on 456 in the constructors'.\n\nWho finishes third? 👇\n\n#F1 #AbuDhabiGP #Reels"
+ },
+ {
+  "id": "s09-nfl-week13",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "fb": "2026-12-06T06:00:00",
+  "title": "NFL Week 13 Predictions: Bills at Patriots, 49ers at Giants 🏈 #NFL #shorts",
+  "description": "",
+  "tags": [
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NFL Week 13 · Sunday",
+   "big": "10-1",
+   "hook": "both on the *road*",
+   "sticker": "SUNDAY",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL Week 13 · Sunday",
+    "title": "Two 10-1 teams. Two road trips.",
+    "sub": "The games to watch"
+   },
+   {
+    "type": "board",
+    "dur": 12.1,
+    "kicker": "NFL Week 13 · Sunday 6 Dec",
+    "title": "Predict the scores",
+    "badge": "Score prediction",
+    "first": 1.0,
+    "step": 1.9,
+    "rows": [
+     {
+      "home": "Giants",
+      "homeAbbr": "NYG",
+      "hs": "?",
+      "away": "49ers",
+      "awayAbbr": "SF",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "note": "1pm ET"
+     },
+     {
+      "home": "Bears",
+      "homeAbbr": "CHI",
+      "hs": "?",
+      "away": "Jaguars",
+      "awayAbbr": "JAX",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+      "note": "1pm ET"
+     },
+     {
+      "home": "Falcons",
+      "homeAbbr": "ATL",
+      "hs": "?",
+      "away": "Lions",
+      "awayAbbr": "DET",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+      "note": "1pm ET"
+     },
+     {
+      "home": "Patriots",
+      "homeAbbr": "NE",
+      "hs": "?",
+      "away": "Bills",
+      "awayAbbr": "BUF",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+      "note": "4:25pm ET"
+     },
+     {
+      "home": "Steelers",
+      "homeAbbr": "PIT",
+      "hs": "?",
+      "away": "Texans",
+      "awayAbbr": "HOU",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+      "note": "SNF 8:20pm ET"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Injury news",
+    "title": "Purdy is good to go",
+    "sub": "Giants rule out Cam Skattebo; Malik Nabers questionable"
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Drop your scores below",
+    "sub": "Bills 10-1, 49ers 10-1, Bears 9-2"
+   }
+  ],
+  "fbtext": "🏈 NFL Week 13 Sunday: predict the scores.\n\nThe 10-1 49ers are at the Giants and the 10-1 Bills visit New England, while the 9-2 Bears host Jacksonville.\n\nYour lock of the week? 👇\n\n#NFL #49ers #Reels"
+ }
+]
