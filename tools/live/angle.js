@@ -178,9 +178,13 @@ async function angle(key, id) {
   cands.sort((x, y) => y.score - x.score);
   const best = cands[0] || { type: 'default', tag: L.name || L.label, headline: [`${H.short} v ${A.short}`, ''], strap: '', title: `${H.short} vs ${A.short}`, lead: '', module: null };
   out.angle = { type: best.type, tag: best.tag, headline: best.headline.filter(Boolean), strap: best.strap, lead: best.lead, also: cands.slice(1, 4).map((c) => c.type) };
-  // "<A> vs <B>" first (what people search), then the story; "Live Scoreboard" always closes the title so nobody expects match video
-  let title = `${best.title} | ${out.leagueName} Live Scoreboard`;
-  if (title.length > 100) title = `${H.short} vs ${A.short} – ${best.tag} | ${out.leagueName} Live Scoreboard`;
+  // owner, 5 Dec 2026: short titles with the search phrase first ("Man Utd vs Coventry Live Score | Premier League Live Scoreboard").
+  // The story titles ran to 80-98 characters, YouTube cut off the league, and they drew about a third of the views of plain
+  // ones on both channels; the story now opens the description instead. "Live Scoreboard" always closes the title so nobody
+  // expects match video.
+  const title = `${H.short} vs ${A.short} Live Score | ${out.leagueName} Live Scoreboard`;
+  out.story = best.title && best.title !== `${H.short} vs ${A.short}` ? best.title.replace(new RegExp('^' + `${H.short} vs ${A.short}`.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*[–-]\\s*'), '') : '';
+  if (out.story.endsWith(` ${H.short} vs ${A.short}`)) out.story = out.story.slice(0, -` ${H.short} vs ${A.short}`.length).trim();      // "Can X Go Top? A vs B"
   out.title = title;
   out.module = best.module || null;
   out.stream = { tag: best.tag, strap: best.strap, mod: best.module || null };      // what docs/live/center.html reads (slot.angle)
@@ -193,6 +197,7 @@ function description(o) {
   const L = feed.LEAGUES[o.league], when = L.soccer ? `Kick-off ${ukTime(o.start, 'Europe/London', 'UK')} / ${ukTime(o.start, 'America/New_York', 'ET')}` : `Starts ${ukTime(o.start, 'America/New_York', 'ET')}`;
   const tags = [`#${o.leagueName.replace(/[^A-Za-z0-9]/g, '')}`, `#${(o.home.abbr + o.away.abbr).replace(/[^A-Za-z0-9]/g, '')}`, '#ScoreBuzz'];
   return [
+    ...(o.story ? [`${o.story}.`.replace(/([?!.])\.$/, '$1'), ''] : []),
     `${o.home.name} vs ${o.away.name} · ${o.leagueName} · ${when}${o.venue ? ' · ' + o.venue : ''}`,
     '',
     [o.angle.lead, ...o.facts].filter(Boolean).join(' '),

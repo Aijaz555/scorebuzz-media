@@ -1050,3 +1050,9 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   center.html now opens the tracker-only page (`scorebuzz.net/trk`) for every football stream whenever the site's live feed has
   the game's in-play id (`p`); the match page is only the fallback. Reload 71. `yt_stats.yml` now reports both channels;
   `yt_traffic.yml` is ready but the YouTube Analytics API is not enabled on either Google Cloud project.
+
+- 5 Dec 2026 (owner: "yes do it"; traffic is all search + suggested): stream titles are short again, search phrase first:
+  "<A> vs <B> Live Score | <League> Live Scoreboard" (50-68 characters). The game's story ("3rd v 5th, One Point Apart",
+  "Can Levante Climb Out of the Bottom Three?") is now the first line of the description; the on-screen angle and the
+  thumbnail headline are unchanged. Why: 1-5 Dec, football streams with plain titles averaged 649 views on main / 847 on Extra,
+  story titles (80-98 characters) 225 / 379. Compare again after a few days with yt_stats.yml.
