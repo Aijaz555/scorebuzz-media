@@ -263,7 +263,11 @@ async function games(extra) {
     if (!CH) return null;
     // owner, 1 Dec 2026 21:00 PKT: every game goes to the main channel; ScoreBuzz Extra only when the main channel is full
     // owner, 5 Dec 2026: the NBA and NHL all-games boards run on the main channel only, when it has a place
-    const order = g.board ? [MAIN] : [MAIN, OVER];
+    // owner, 6 Dec 2026: the top leagues (settings streams.mainFirst: the big five, MLS, European club competitions, NBA, NHL,
+    // NFL, MLB, college football) go to the main channel first and to Extra only when main is full; every other league goes
+    // to ScoreBuzz Extra first and to main only when Extra is full
+    const topLg = !Array.isArray(cfg.mainFirst) || cfg.mainFirst.includes(g.league);
+    const order = g.board ? [MAIN] : topLg ? [MAIN, OVER] : [OVER, MAIN];
     for (const c of order.filter(Boolean)) {
       if (c.max && chUsed(c) >= c.max) continue;
       if (isUS(g.league) && usUsed(c) >= usCap(c)) continue;

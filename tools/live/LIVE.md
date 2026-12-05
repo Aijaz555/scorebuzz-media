@@ -1076,3 +1076,9 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   in the tracker box (Lens v Le Havre, video tyUgG_D1jNk). app.html now hands a pinned game in a centre-layout league to
   center.html, and center.html reads `pin` when there is no slot. Reload 72.
 - 5 Dec 2026 19:42 UTC run: planner had no actions (16/16 on air; 14-17 secondary games and the NHL board skipped by the cap). Streamcheck Slots 1, 2, 4, 5, 7-10, 12, 17-20 correct (custom thumbnails), ScoreBuzz Main Lens-Le Havre correct. Precheck Slots 7 Penguins-Devils, 8 Brentford-Man City, 10 Barrow-Kidderminster, 12 Barcelona-Celta, 3 Braga-Arouca, 6 Flames-Capitals ok (LIVE, no destination error; preview shows the custom thumbnail). Slots 3, 6 went live on schedule 20:00, thumbnails ~1 min after. End watch stopped Slot 9 Juve Stabia-Benevento 20:33 (~3 min after FT); re-plan started Slot 9 Tenerife-Eldense (LaLiga2) on ScoreBuzz, thumbnail ~1.5 min after going live.
+
+- 6 Dec 2026 (owner: "all top leagues ... should go first in main and remaining leagues on extra"): channel choice now depends on
+  the league. `streams.mainFirst` (epl, laliga, seriea, bundesliga, ligue1, mls, ucl, uel, uecl, unl, nba, nhl, nfl, mlb, ncaaf)
+  → main channel first, ScoreBuzz Extra only when main is full. Every other league → ScoreBuzz Extra first, main only when Extra
+  is full. This replaces "every game goes to main first" (1 Dec). Limits unchanged: 16 in total, 10 on main, 6 on Extra; boards
+  on main only. Games already on air stay where they are.
