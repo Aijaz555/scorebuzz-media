@@ -164,5 +164,9 @@
   "day": "2026-12-05",
   "made": 1796481419,
   "skipped": "clipped text in the goal scene (0:38-0:51, Eom Ji-Sung 4'): the 'Assist: Stephen Eust\u00e1quio' line is cut off behind the BRC 0-1 SWA score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere."
+ },
+ "401880119": {
+  "day": "2026-12-05",
+  "made": 1796482058
  }
 }
