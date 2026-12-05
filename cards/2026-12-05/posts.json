@@ -1,0 +1,321 @@
+[
+ {
+  "id": "01-bayern-paderborn",
+  "time": "2026-12-05T11:00:00",
+  "sport": "football",
+  "league": "bundesliga",
+  "kind": "score",
+  "label": "BUNDESLIGA · FRIDAY",
+  "home": "Bayern Munich",
+  "homeScore": 1,
+  "away": "SC Paderborn",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+  "venue": "Allianz Arena",
+  "headline": "Olise's early goal sends Bayern top",
+  "sub": "Olise 11'. Bayern 26 pts, two clear of Dortmund, who have a game in hand. Still unbeaten: 7 wins, 5 draws.",
+  "caption": "🔴 Bayern Munich 1–0 Paderborn.\n\nMichael Olise scored after 11 minutes and Bayern are back on top of the Bundesliga, two points clear of Dortmund (who have a game in hand). Still unbeaten after 12 games.\n\nCan anyone stop Bayern this season? 👇\n\n#FCBayern #Bundesliga #Olise"
+ },
+ {
+  "id": "02-bologna-roma",
+  "time": "2026-12-05T11:55:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "score",
+  "label": "SERIE A · FRIDAY",
+  "home": "Bologna",
+  "homeScore": 1,
+  "away": "AS Roma",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+  "venue": "Renato Dall'Ara",
+  "headline": "Roma miss the chance to go top",
+  "sub": "Pobega 44'. Skorupski saved Malen's penalty on 53'. Roma stay 2nd on 33, two behind Lazio.",
+  "caption": "🔵🔴 Bologna 1–0 Roma.\n\nTommaso Pobega's strike just before half-time won it, and Lukasz Skorupski saved Donyell Malen's penalty. A win would have put Roma top; they stay two points behind Lazio.\n\nBig chance missed by Roma? 👇\n\n#ASRoma #Bologna #SerieA"
+ },
+ {
+  "id": "03-psg-ten-straight",
+  "time": "2026-12-05T13:45:00",
+  "sport": "football",
+  "league": "ligue1",
+  "kind": "score",
+  "label": "LIGUE 1 · FRIDAY",
+  "home": "Toulouse",
+  "homeScore": 0,
+  "away": "Paris Saint-Germain",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+  "venue": "Stadium Municipal de Toulouse",
+  "headline": "10 straight league wins for PSG",
+  "sub": "McKenzie og 15', Ferran Torres 30'. Mayulu sent off on 64'. PSG nine points clear at the top.",
+  "caption": "🔵🔴 Toulouse 0–2 PSG.\n\nThat's 10 Ligue 1 wins in a row for Luis Enrique's side, even after Senny Mayulu was sent off. PSG are nine points clear before Paris FC play tonight.\n\nIs the title race already over? 👇\n\n#PSG #Ligue1 #FerranTorres"
+ },
+ {
+  "id": "04-man-united-coventry",
+  "time": "2026-12-05T15:35:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "headline",
+  "label": "PREMIER LEAGUE · TODAY 15:00 GMT",
+  "headline": "Pochettino: 'No magic touch' for Man United",
+  "sub": "United are 19th on 8 points after 13 games. They host Coventry (14th, 15 pts) at Old Trafford at 15:00 GMT, 10am ET.",
+  "venue": "Old Trafford",
+  "stat": [
+   "19th",
+   "1 win in 13 league games"
+  ],
+  "caption": "🔴 Man United v Coventry today at 15:00 GMT (10am ET).\n\nMauricio Pochettino says he has no \"magic touch\" and the turnaround will take time. United are 19th with one league win all season.\n\nDo United win today? 👇\n\n#MUFC #PUSB #PremierLeague"
+ },
+ {
+  "id": "05-f1-abu-dhabi-practice",
+  "time": "2026-12-05T17:20:00",
+  "sport": "racing",
+  "league": "f1",
+  "kind": "list",
+  "label": "F1 · ABU DHABI GP · PRACTICE 2",
+  "headline": "Norris tops Friday practice at Yas Marina",
+  "rows": [
+   [
+    "1",
+    "Lando Norris",
+    "McLaren"
+   ],
+   [
+    "2",
+    "Max Verstappen",
+    "Red Bull"
+   ],
+   [
+    "3",
+    "George Russell",
+    "Mercedes"
+   ],
+   [
+    "4",
+    "Charles Leclerc",
+    "Ferrari"
+   ],
+   [
+    "5",
+    "Kimi Antonelli",
+    "Mercedes"
+   ]
+  ],
+  "sub": "Verstappen was quickest in FP1. Qualifying today at 14:00 GMT (9am ET), race Sunday 13:00 GMT.",
+  "caption": "🏁 Lando Norris was fastest in second practice in Abu Dhabi, ahead of Max Verstappen and George Russell.\n\nQualifying is at 14:00 GMT (9am ET). Russell, Hamilton and Norris are fighting for third in the championship.\n\nWho takes pole? 👇\n\n#F1 #AbuDhabiGP #Norris"
+ },
+ {
+  "id": "06-inter-frosinone",
+  "time": "2026-12-05T18:15:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "score",
+  "label": "SERIE A · TODAY 17:00 GMT",
+  "home": "Frosinone",
+  "homeScore": "",
+  "away": "Inter",
+  "awayScore": "",
+  "status": "12pm ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+  "venue": "Stadio Benito Stirpe",
+  "headline": "Inter can draw level with Lazio",
+  "sub": "Inter are 3rd on 32, three behind leaders Lazio. Frosinone are 6th on 23 after a strong start.",
+  "caption": "⚫🔵 Frosinone v Inter today at 17:00 GMT (12pm ET).\n\nRoma lost last night, so a win takes Inter level on points with leaders Lazio. Frosinone are 6th, one of the surprises of the season.\n\nYour prediction? 👇\n\n#Inter #SerieA #Frosinone"
+ },
+ {
+  "id": "07-utah-texas-tech",
+  "time": "2026-12-05T20:05:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "score",
+  "label": "BIG 12 CHAMPIONSHIP · FRIDAY",
+  "home": "Utah",
+  "homeScore": 34,
+  "away": "Texas Tech",
+  "awayScore": 33,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+  "headline": "Utah score the last 20 to stay perfect",
+  "sub": "Trailed 33-14 late in the 3rd. Winning TD with 2 seconds left. Utah are 13-0.",
+  "caption": "🤯 Utah 34, Texas Tech 33.\n\nUtah trailed 33-14 late in the third quarter, then scored the last 20 points. Devon Dampier threw the winning touchdown with two seconds left, and the Utes are Big 12 champions at 13-0.\n\nComeback of the season? 👇\n\n#GoUtes #Big12Championship #CFB"
+ },
+ {
+  "id": "08-city-brentford",
+  "time": "2026-12-05T22:40:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · TONIGHT 20:00 GMT",
+  "home": "Brentford",
+  "homeScore": "",
+  "away": "Manchester City",
+  "awayScore": "",
+  "status": "3pm ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+  "venue": "Gtech Community Stadium",
+  "headline": "City can cut Arsenal's lead to one",
+  "sub": "Man City are 2nd on 26, four behind Arsenal, who go to Spurs on Sunday. Brentford are 6th and have lost only twice.",
+  "caption": "🩵 Man City are at Brentford tonight at 20:00 GMT (3pm ET).\n\nA win cuts Arsenal's lead to one point before Sunday's north London derby. Brentford have lost just twice all season.\n\nPredict the score 👇\n\n#ManCity #BrentfordFC #PremierLeague"
+ },
+ {
+  "id": "09-barca-celta",
+  "time": "2026-12-05T23:30:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "score",
+  "label": "LALIGA · TONIGHT 20:00 GMT",
+  "home": "Barcelona",
+  "homeScore": "",
+  "away": "Celta Vigo",
+  "awayScore": "",
+  "status": "3pm ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+  "venue": "Spotify Camp Nou",
+  "headline": "14 wins from 15: can Barça go nine clear?",
+  "sub": "Barcelona have 42 points, six ahead of Real Madrid. Celta have drawn 7 of their 14 games.",
+  "caption": "🔵🔴 Barcelona v Celta Vigo tonight at 20:00 GMT (3pm ET).\n\nBarça have won 14 of their 15 LaLiga games. Another win puts them nine points clear of Real Madrid.\n\nHow many does Barça score? 👇\n\n#FCBarcelona #LaLiga #Barca"
+ },
+ {
+  "id": "10-friday-champions",
+  "time": "2026-12-06T01:10:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "list",
+  "label": "COLLEGE FOOTBALL · FRIDAY'S TITLE GAMES",
+  "headline": "Friday's conference champions",
+  "rows": [
+   [
+    "Big 12",
+    "Utah 34-33 Texas Tech",
+    "13-0"
+   ],
+   [
+    "Pac-12",
+    "Boise State 28-17 SDSU",
+    "11-2"
+   ],
+   [
+    "Sun Belt",
+    "Ga. Southern 41-17 La. Tech",
+    "9-4"
+   ],
+   [
+    "C-USA",
+    "Jax State 20-17 Liberty",
+    "10-3"
+   ]
+  ],
+  "sub": "Boise State won a fourth straight league title. Jax State won it with a walk-off field goal.",
+  "caption": "🏆 Friday's conference champions: Utah (Big 12), Boise State (Pac-12), Georgia Southern (Sun Belt) and Jacksonville State (C-USA).\n\nNow it's the ACC, SEC and Big Ten. Who adds a trophy tonight?\n\nWhich title game was best? 👇\n\n#CollegeFootball #CFB #ChampionshipWeek"
+ },
+ {
+  "id": "11-nhl-saturday",
+  "time": "2026-12-06T02:50:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "list",
+  "label": "NHL · SATURDAY NIGHT",
+  "headline": "Saturday night's big NHL games",
+  "rows": [
+   [
+    "7pm ET",
+    "Avalanche (18-7-3) at Rangers",
+    "MSG"
+   ],
+   [
+    "7pm ET",
+    "Maple Leafs at Hurricanes (21-4-3)",
+    "CAR"
+   ],
+   [
+    "7pm ET",
+    "Lightning at Senators",
+    "OTT"
+   ],
+   [
+    "8pm ET",
+    "Flyers at Wild (20-5-6)",
+    "MIN"
+   ],
+   [
+    "10pm ET",
+    "Stars at Canucks",
+    "VAN"
+   ]
+  ],
+  "sub": "Carolina have lost only four games in regulation all season.",
+  "caption": "🏒 A big Saturday night in the NHL.\n\nColorado visit the Rangers, the 21-4-3 Hurricanes host Toronto and the Wild welcome the Flyers. Puck drop from 7pm ET.\n\nWhich game are you watching? 👇\n\n#NHL #GoAvsGo #Canes"
+ },
+ {
+  "id": "12-nba-cup-saturday",
+  "time": "2026-12-06T03:40:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "list",
+  "label": "NBA CUP · QUARTERFINALS TONIGHT",
+  "headline": "Two more spots in Vegas on the line",
+  "rows": [
+   [
+    "7:30pm ET",
+    "Celtics (14-8) at Pistons (14-7)",
+    "Prime"
+   ],
+   [
+    "10pm ET",
+    "Grizzlies (15-8) at Blazers (15-7)",
+    "Prime"
+   ]
+  ],
+  "sub": "Detroit will be without Cade Cunningham (knee). The Celtics-Pistons winner plays Atlanta in the semifinals.",
+  "venue": "Little Caesars Arena",
+  "caption": "🏆 NBA Cup quarterfinals, night two.\n\nThe Celtics visit Detroit at 7:30pm ET, without Cade Cunningham for the Pistons, then Memphis play in Portland at 10pm ET. The Celtics-Pistons winner gets Atlanta in the semis.\n\nWho goes through? 👇\n\n#NBACup #Celtics #Pistons"
+ },
+ {
+  "id": "13-big-ten-title",
+  "time": "2026-12-06T05:10:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "score",
+  "label": "BIG TEN CHAMPIONSHIP · 8PM ET · FOX",
+  "home": "Indiana",
+  "homeScore": "",
+  "away": "UCLA",
+  "awayScore": "",
+  "status": "8pm ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+  "venue": "Lucas Oil Stadium",
+  "headline": "The national champions chase another title",
+  "sub": "Indiana (10-2) v UCLA (10-2) at Lucas Oil Stadium, Indianapolis. Kick-off 8pm ET on Fox.",
+  "caption": "🏈 The Big Ten title game is tonight.\n\nDefending national champions Indiana (10-2) face UCLA (10-2) in Indianapolis at 8pm ET on Fox.\n\nWho wins the Big Ten? 👇\n\n#BigTenChampionship #IUFB #GoBruins"
+ },
+ {
+  "id": "14-niners-giants",
+  "time": "2026-12-06T07:00:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL WEEK 13 · SUNDAY 1PM ET",
+  "home": "New York Giants",
+  "homeScore": "",
+  "away": "San Francisco 49ers",
+  "awayScore": "",
+  "status": "1pm ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+  "venue": "MetLife Stadium",
+  "headline": "Purdy is back for the 10-1 49ers",
+  "sub": "Kyle Shanahan says Brock Purdy (ankle) is good to go. The Giants (7-3-1) have ruled out Cam Skattebo; Nabers and Carter are questionable.",
+  "caption": "🏈 49ers at Giants, Sunday 1pm ET.\n\nKyle Shanahan says Brock Purdy is \"good to go\" after missing last week. The Giants are without Cam Skattebo, and Malik Nabers is questionable.\n\nCan the Giants hand San Francisco a second loss? 👇\n\n#FTTB #49ers #NYG"
+ }
+]
