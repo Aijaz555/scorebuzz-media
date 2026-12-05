@@ -851,7 +851,7 @@ async function slotTick() {
     const c = await J('https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/settings.json?t=' + Date.now());
     window.__fitRemote = c.fit || {}; fit();
     if (window.__reloadSeen === undefined) window.__reloadSeen = c.reload ?? null; else if ((c.reload ?? null) !== window.__reloadSeen) location.reload();
-    const sl = (c.slots || {})[SLOT];
+    const sl = SLOT ? (c.slots || {})[SLOT] : c.pin;      // no slot number = the "ScoreBuzz Main" project, whose game is settings "pin"
     if (!sl || !sl.event) { $('app').innerHTML = '<div class="err">ScoreBuzz live scoreboard · next game coming up</div>'; event = null; return; }
     // this layout is on air for the leagues in settings "centerLeagues" ("centerPage": false = off): anything else goes back through app.html
     if (!SPORT[sl.league] || c.centerPage === false || !(c.centerLeagues || []).includes(sl.league)) { location.reload(); return; }
@@ -892,7 +892,7 @@ const livePhotos = async () => {
 };
 const loadPhotos = async () => { try { const j = await J('https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/player_photos.json?t=' + Date.now()); const mine = {}; for (const k in LIVEPH) mine[k] = LIVEPH[k]; PHOTOS = Object.assign({}, j, mine); } catch (e) { /* keep */ } };
 loadPhotos(); setInterval(loadPhotos, 300000); setTimeout(livePhotos, 4000); setTimeout(livePhotos, 15000); setInterval(livePhotos, 60000);
-if (SLOT) { slotTick(); setInterval(slotTick, 60000); setInterval(tick, POLL); }
+if (SLOT || (!q.get('event') && !q.get('league'))) { slotTick(); setInterval(slotTick, 60000); setInterval(tick, POLL); }      // no slot and no game named: the pinned game (ScoreBuzz Main)
 else if (!event) $('app').innerHTML = '<div class="err">Add ?league=nba|nhl|epl|laliga|…&event=&lt;ESPN game id&gt; or ?slot=N</div>'; else { tick(); setInterval(tick, REPLAY ? 4500 : POLL); }
 })();
 </script>

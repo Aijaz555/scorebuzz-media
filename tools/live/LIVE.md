@@ -1070,3 +1070,8 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   LiveReacting started the slot; the real broadcast was a second one). It shows on the channel as live with 0 views and takes
   one of the 10 places until deleted.
 - 5 Dec 2026 18:42 UTC run: planner stopped Slot 15 Man Utd-Coventry (finished, grace) for NHL and scheduled Slot 6 Flames-Capitals (NHL) on ScoreBuzz for 20:00. Streamcheck Slots 1-5, 9, 10 correct (custom thumbnails). Precheck Slots 5 Predators-Blue Jackets, 17 Napoli-Lecce, 18 Paris FC-Le Mans, 19 Strasbourg-Lorient, 20 Monaco-Angers ok. End watch stopped Slot 4 Frosinone-Inter 19:00, Slots 9 Nottm Forest-Brighton, 10 Villarreal-Real Sociedad 19:26, Slot 3 Frankfurt-Bremen 19:28 (~3 min after FT); Slot 4 Dover-Leicester (re-plan, started 19:02) went offline by itself at FT 19:13. Re-plans started Slot 4 AZ-PSV, Slot 9 Juve Stabia-Benevento, Slot 10 Barrow-Kidderminster and scheduled Slot 3 Braga-Arouca for 20:00, all ScoreBuzz. Slot 7 Penguins-Devils (NHL) 19:30 schedule failed (UNKNOWN_ERROR) → started by hand 19:32, live. Thumbnails ~1-3 min after going live (Slots 4, 17-20, 9, 10, 8, 12, 7); ScoreBuzz Main (Lens-Le Havre, Extra) has no slot so live_thumbs.js skips it.
+
+- 6 Dec 2026: the "ScoreBuzz Main" project (no slot number; its game is settings `pin`, the planner's key "main") stayed on the
+  old app.html layout, whose website frame asked scorebuzz.net for an address that no longer exists: "Page not found" on air
+  in the tracker box (Lens v Le Havre, video tyUgG_D1jNk). app.html now hands a pinned game in a centre-layout league to
+  center.html, and center.html reads `pin` when there is no slot. Reload 72.

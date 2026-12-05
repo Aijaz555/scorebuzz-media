@@ -1481,6 +1481,16 @@ async function loadSettings() {
     // remote reload: bump "reload" in settings.json and every open stream page reloads itself (picks up new code)
     if (window.__reloadSeen === undefined) window.__reloadSeen = c.reload ?? null;
     else if ((c.reload ?? null) !== window.__reloadSeen) location.reload();
+    // 6 Dec 2026: the "ScoreBuzz Main" project has no slot number; its game is settings "pin". It used to stay on this older
+    // layout, whose website frame asks for a match address the site no longer has ("Page not found" on air, Lens v Le Havre).
+    // A pinned game in a centre-layout league now goes to center.html like every slot.
+    if (!SLOT && PIN && Array.isArray(c.centerLeagues) && c.centerLeagues.includes(PIN.league) && c.centerPage !== false) { if (window.__toCen) return; window.__toCen = 1;
+      window.fetch('https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/center.html?t=' + Date.now(), { cache: 'no-store' })
+        .then((r) => { if (!r.ok) throw 0; return r.text(); })
+        .then((html) => { const top = setTimeout(() => {}, 0); for (let i = 1; i <= top + 50; i++) { clearTimeout(i); clearInterval(i); }
+          document.open(); document.write(html); document.close(); })
+        .catch(() => { window.__toCen = 0; });
+      return; }
     if (SLOT) { const sl = (c.slots || {})[SLOT]; PIN = sl && sl.event ? sl : null;
       // all-games scoreboard (docs/live/multi.html, owner 24 Nov 2026): a slot set to {"multi": "<league>"} shows every game of that league
       // 29 Nov 2026: a slot set to {"page": "f1"} is handed to docs/live/f1.html the same way (Formula 1 timing board)
