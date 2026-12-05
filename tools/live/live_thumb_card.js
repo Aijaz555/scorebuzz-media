@@ -208,6 +208,75 @@ async function storyHtml(t) {
   </body></html>`;
 }
 
+// "matchday" style (owner, 6 Dec 2026, main channel: "put team logos to give it realistic look for each league according to
+// official theme"): a broadcast match graphic. The whole card is the league's own colour scheme (tools/league_theme.js: colours
+// only, the league name as plain text, never its logo or lettering), with that sport's playing-surface lines faint behind,
+// the two crests large on the surface, VS between them, the names on plates and the game's story on the strap below.
+// Bottom-right stays clear for YouTube's LIVE badge.
+async function matchdayHtml(t) {
+  const hex = (c, d) => '#' + String(c || d).replace('#', '');
+  const lum = (h) => { const n = parseInt(h.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; };
+  const LT = leagueTheme.theme(t.leagueKey) || { primary: '#0b1326', accent: ACCENT[t.sport] || '#C6F432', hot: ACCENT[t.sport] || '#C6F432' };
+  const P = hex(LT.primary, '0b1326'), cols = [LT.accent, LT.hot].map((c) => hex(c, 'C6F432'));
+  // the bright colour of the scheme carries the strap and VS; the second colour the ribbons. A scheme whose main colour is
+  // itself bright (Bundesliga red) keeps it as the ground and uses white
+  const A1 = cols.find((c) => { const l = lum(c); return l > 0.4 && c.toLowerCase() !== P.toLowerCase(); }) || '#FFFFFF';
+  const A2 = cols.find((c) => c.toLowerCase() !== A1.toLowerCase() && c.toLowerCase() !== P.toLowerCase()) || A1;
+  const ink = lum(A1) > 0.55 ? (lum(P) < 0.35 ? P : '#0a0f1c') : '#fff';
+  const deep = `color-mix(in srgb,${P} 62%,#000)`, lift = `color-mix(in srgb,${P} 82%,#fff)`;
+  const FONT = { nhl: ["Anton,'Inter Display',Inter,sans-serif", 400, 1.1], nfl: ["Anton,'Inter Display',Inter,sans-serif", 400, 1.1], nba: ["'Archivo Black','Inter Display',Inter,sans-serif", 400, 0.86], mlb: ["'Archivo Black','Inter Display',Inter,sans-serif", 400, 0.86] }[t.sport] || ["'Inter Display',Inter,'Segoe UI',sans-serif", 900, 1];
+  // the playing surface, drawn as faint lines: pitch, court, rink, gridiron or diamond
+  const ln = 'stroke="#fff" stroke-width="3" fill="none"';
+  const SURF = {
+    football: `<rect x="60" y="40" width="1160" height="640" ${ln}/><line x1="640" y1="40" x2="640" y2="680" ${ln}/><circle cx="640" cy="360" r="118" ${ln}/><rect x="60" y="180" width="170" height="360" ${ln}/><rect x="1050" y="180" width="170" height="360" ${ln}/><rect x="60" y="270" width="64" height="180" ${ln}/><rect x="1156" y="270" width="64" height="180" ${ln}/>`,
+    nba: `<rect x="60" y="40" width="1160" height="640" ${ln}/><line x1="640" y1="40" x2="640" y2="680" ${ln}/><circle cx="640" cy="360" r="84" ${ln}/><path d="M60 110 H220 A300 300 0 0 1 220 610 H60" ${ln}/><path d="M1220 110 H1060 A300 300 0 0 0 1060 610 H1220" ${ln}/><rect x="60" y="270" width="230" height="180" ${ln}/><rect x="990" y="270" width="230" height="180" ${ln}/>`,
+    nhl: `<rect x="60" y="40" width="1160" height="640" rx="170" ${ln}/><line x1="640" y1="40" x2="640" y2="680" stroke="#fff" stroke-width="7"/><line x1="470" y1="40" x2="470" y2="680" stroke="#fff" stroke-width="5"/><line x1="810" y1="40" x2="810" y2="680" stroke="#fff" stroke-width="5"/><circle cx="640" cy="360" r="92" ${ln}/><circle cx="280" cy="210" r="70" ${ln}/><circle cx="280" cy="510" r="70" ${ln}/><circle cx="1000" cy="210" r="70" ${ln}/><circle cx="1000" cy="510" r="70" ${ln}/>`,
+    nfl: `<rect x="60" y="40" width="1160" height="640" ${ln}/>${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => `<line x1="${60 + i * 96.6}" y1="40" x2="${60 + i * 96.6}" y2="680" ${ln}/>`).join('')}`,
+    mlb: `<path d="M640 650 L330 340 L640 30 L950 340 Z" ${ln}/><path d="M150 380 A520 520 0 0 1 1130 380" ${ln}/><circle cx="640" cy="350" r="34" ${ln}/>`,
+  }[t.sport] || '';
+  const side = async (x, cls) => { const c = await assets.crest(x.logo), nm = x.short || x.name || x.abbr;
+    return `<div class="tm ${cls}"><div class="halo"></div>${c ? `<img class="cr" src="${c}">` : `<div class="ab">${esc(x.abbr)}</div>`}
+      <div class="plate"><span style="font-size:${Math.round((nm.length > 14 ? 34 : nm.length > 11 ? 40 : nm.length > 8 ? 46 : 54) * FONT[2])}px">${esc(nm)}</div></div>`; };
+  const hl = (t.headline || []).filter(Boolean), tag = t.tag && t.tag.toLowerCase() !== String(t.league || '').toLowerCase() ? t.tag : '';
+  if (!hl.length) hl.push(`${t.home.short || t.home.name} v ${t.away.short || t.away.name}`);
+  // the strap holds the story on one or two lines; its width is what the tag and YouTube's badge (bottom right) leave
+  const room = 1280 - 44 - 200 - (tag ? tag.length * 19 + 56 : 0), long = Math.max(...hl.map((x) => x.length));
+  const sf = Math.round(Math.min(hl.length > 1 ? 46 : 58, room / (long * 0.66)) * FONT[2]);
+  return `<!doctype html><html><head><meta charset="utf-8"><style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{width:1280px;height:720px;overflow:hidden;position:relative;font-family:'Inter Display',Inter,'Segoe UI',sans-serif;background:radial-gradient(ellipse 900px 520px at 50% 44%,${lift},${P} 55%,${deep})}
+  .surf{position:absolute;inset:0;opacity:.09;transform:perspective(1500px) rotateX(38deg) scale(1.18) translateY(40px);transform-origin:50% 60%}
+  .rb{position:absolute;height:150%;top:-25%;transform:skewX(-18deg)}
+  .r1{left:-90px;width:150px;background:${A2}}.r2{left:78px;width:34px;background:${A1}}.r3{left:128px;width:10px;background:#fff;opacity:.85}
+  .r4{right:-90px;width:150px;background:${A2}}.r5{right:78px;width:34px;background:${A1}}.r6{right:128px;width:10px;background:#fff;opacity:.85}
+  .glow{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.34),transparent 22%,transparent 62%,rgba(0,0,0,.5))}
+  .top{position:absolute;left:0;right:0;top:26px;display:flex;justify-content:center;align-items:center;gap:16px}
+  .lg{font-family:${FONT[0]};font-weight:${FONT[1]};font-size:${Math.round(40 * FONT[2])}px;letter-spacing:3px;text-transform:uppercase;color:#fff;text-shadow:0 3px 10px rgba(0,0,0,.45);white-space:nowrap}
+  .live{display:flex;align-items:center;gap:10px;background:#E8112D;color:#fff;font-weight:900;font-size:24px;letter-spacing:2px;padding:7px 16px;border-radius:8px;text-transform:uppercase;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+  .live i{width:13px;height:13px;border-radius:50%;background:#fff}
+  .row{position:absolute;left:150px;right:150px;top:104px;height:430px;display:flex;align-items:flex-start;justify-content:space-between}
+  .tm{position:relative;width:400px;display:flex;flex-direction:column;align-items:center}
+  .halo{position:absolute;top:10px;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.26),rgba(255,255,255,.08) 55%,transparent 70%)}
+  .cr{position:relative;width:300px;height:300px;margin-top:22px;object-fit:contain;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 18px 26px rgba(0,0,0,.55))}
+  .ab{position:relative;margin-top:70px;height:252px;font-size:150px;font-weight:900;color:#fff}
+  .plate{position:relative;margin-top:22px;min-width:300px;max-width:400px;background:#fff;color:#0a0f1c;border-radius:10px;padding:8px 22px 9px;text-align:center;border-bottom:7px solid ${A1};box-shadow:0 12px 26px rgba(0,0,0,.4);white-space:nowrap;overflow:hidden}
+  .plate span{font-family:${FONT[0]};font-weight:${FONT[1]};text-transform:uppercase;letter-spacing:.5px;line-height:1.1}
+  .vs{position:absolute;left:50%;top:214px;transform:translateX(-50%);width:132px;height:132px;border-radius:50%;background:${A1};color:${ink};display:flex;align-items:center;justify-content:center;font-family:${FONT[0]};font-weight:${FONT[1]};font-size:${Math.round(64 * FONT[2])}px;letter-spacing:1px;border:6px solid #fff;box-shadow:0 14px 30px rgba(0,0,0,.45)}
+  .strap{position:absolute;left:0;right:0;bottom:0;height:128px;background:${deep};border-top:8px solid ${A1};display:flex;align-items:center;padding:0 200px 0 44px;gap:22px}
+  .tag{flex:none;background:${A1};color:${ink};font-weight:900;font-size:27px;letter-spacing:2px;text-transform:uppercase;padding:7px 16px;border-radius:7px;white-space:nowrap}
+  .st{font-family:${FONT[0]};font-weight:${FONT[1]};font-size:${sf}px;text-transform:uppercase;color:#fff;white-space:nowrap;line-height:1.12}.st b{display:block;font-weight:inherit;color:${lum(A1) > 0.4 ? A1 : '#fff'}}
+  .sb{position:absolute;left:44px;bottom:140px;color:#fff;opacity:.9;font-weight:800;font-size:24px;letter-spacing:1px}
+  </style></head><body>
+  <svg class="surf" viewBox="0 0 1280 720">${SURF}</svg>
+  <div class="rb r1"></div><div class="rb r2"></div><div class="rb r3"></div><div class="rb r4"></div><div class="rb r5"></div><div class="rb r6"></div>
+  <div class="glow"></div>
+  <div class="top"><div class="lg">${esc(t.league || '')}</div><div class="live"><i></i>Live scoreboard</div></div>
+  <div class="row">${await side(t.home, 'l')}${await side(t.away, 'r')}</div>
+  <div class="vs">VS</div>
+  <div class="strap">${tag ? `<div class="tag">${esc(tag)}</div>` : ''}<div class="st">${esc(hl[0])}${hl[1] ? `<b>${esc(hl[1])}</b>` : ''}</div></div>
+  </body></html>`;
+}
+
 (async () => {
   const [specFile, out] = process.argv.slice(2);
   const specs = JSON.parse(fs.readFileSync(specFile, 'utf8'));
@@ -215,7 +284,7 @@ async function storyHtml(t) {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
   for (const t of specs) {
-    await p.setContent(await (t.style === 'story' ? storyHtml(t) : t.style === 'split' ? splitHtml(t) : t.style === 'arena' ? arenaHtml(t) : html(t)), { waitUntil: 'load' });
+    await p.setContent(await (t.style === 'matchday' ? matchdayHtml(t) : t.style === 'story' ? storyHtml(t) : t.style === 'split' ? splitHtml(t) : t.style === 'arena' ? arenaHtml(t) : html(t)), { waitUntil: 'load' });
     await p.evaluate(async () => { await Promise.all([...document.images].map((i) => i.decode().catch(() => {}))); });
     await p.waitForTimeout(600);
     const f = path.join(out, `${t.id}.jpg`);
