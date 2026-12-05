@@ -1,14 +1,4 @@
 {
- "401892680": {
-  "slot": "8",
-  "league": "nhl",
-  "game": "Oilers v Rangers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/oilers-vs-rangers-401892680/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 80)",
-  "at": "2026-11-10T03:16:05+00:00"
- },
  "401909957": {
   "slot": "7",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-12-05T01:36:52+00:00"
+ },
+ "401892857": {
+  "slot": "6",
+  "league": "nhl",
+  "game": "Canucks v Sabres",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/canucks-vs-sabres-401892857/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-05T02:10:43+00:00"
  }
 }
