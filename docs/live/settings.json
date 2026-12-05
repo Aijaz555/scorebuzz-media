@@ -244,50 +244,171 @@
    }
   },
   "2": {
-   "league": "nhl",
-   "event": "401892860",
-   "note": "Montreal Canadiens vs Florida Panthers, 2026-12-05T18:00:00Z",
+   "league": "ligue2",
+   "event": "401876674",
+   "note": "Saint-Étienne vs AS Nancy Lorraine, 2026-12-05T19:45:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Canadiens have lost six in a row",
+    "tag": "Title race",
+    "strap": "St. Étienne lead Nancy by 3 before kick-off",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "Ligue 2 · as it stands",
+     "h": "178",
+     "a": "3267",
      "rows": [
       {
-       "k": "Record",
-       "h": "14-10-5",
-       "a": "17-9-3"
+       "id": "178",
+       "n": "St. Étienne",
+       "p": 13,
+       "gd": 15,
+       "gf": 26,
+       "pts": 31
       },
       {
-       "k": "East seed",
-       "h": "8th",
-       "a": "4th"
+       "id": "3267",
+       "n": "Nancy",
+       "p": 13,
+       "gd": 9,
+       "gf": 18,
+       "pts": 28
       },
       {
-       "k": "Streak",
-       "h": "L6",
-       "a": "W2"
+       "id": "274",
+       "n": "Montpellier",
+       "p": 14,
+       "gd": 8,
+       "gf": 19,
+       "pts": 25
       },
       {
-       "k": "Last 10",
-       "h": "2-7-1",
-       "a": "7-2-1"
+       "id": "177",
+       "n": "Metz",
+       "p": 14,
+       "gd": 5,
+       "gf": 25,
+       "pts": 23
       },
       {
-       "k": "Last 5",
-       "h": "LLLLL",
-       "a": "WWLWW"
+       "id": "3243",
+       "n": "Reims",
+       "p": 13,
+       "gd": 8,
+       "gf": 24,
+       "pts": 21
+      },
+      {
+       "id": "7732",
+       "n": "Dunkerque",
+       "p": 14,
+       "gd": 2,
+       "gf": 23,
+       "pts": 21
+      },
+      {
+       "id": "10678",
+       "n": "Pau",
+       "p": 14,
+       "gd": 1,
+       "gf": 20,
+       "pts": 20
+      },
+      {
+       "id": "18066",
+       "n": "Annecy",
+       "p": 14,
+       "gd": -2,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "11884",
+       "n": "Red Star FC ",
+       "p": 14,
+       "gd": -3,
+       "gf": 18,
+       "pts": 20
+      },
+      {
+       "id": "3170",
+       "n": "Dijon FCO",
+       "p": 14,
+       "gd": 1,
+       "gf": 21,
+       "pts": 19
+      },
+      {
+       "id": "171",
+       "n": "Guingamp",
+       "p": 14,
+       "gd": -3,
+       "gf": 19,
+       "pts": 17
+      },
+      {
+       "id": "7869",
+       "n": "Boulogne",
+       "p": 14,
+       "gd": 2,
+       "gf": 15,
+       "pts": 16
+      },
+      {
+       "id": "165",
+       "n": "Nantes",
+       "p": 14,
+       "gd": -3,
+       "gf": 16,
+       "pts": 16
+      },
+      {
+       "id": "7719",
+       "n": "Rodez Aveyron",
+       "p": 13,
+       "gd": -4,
+       "gf": 20,
+       "pts": 16
+      },
+      {
+       "id": "3266",
+       "n": "Stade Laval",
+       "p": 14,
+       "gd": -8,
+       "gf": 18,
+       "pts": 13
+      },
+      {
+       "id": "272",
+       "n": "Sochaux",
+       "p": 14,
+       "gd": -8,
+       "gf": 10,
+       "pts": 12
+      },
+      {
+       "id": "3171",
+       "n": "Clermont Foot",
+       "p": 14,
+       "gd": -9,
+       "gf": 13,
+       "pts": 11
+      },
+      {
+       "id": "6994",
+       "n": "Grenoble",
+       "p": 14,
+       "gd": -11,
+       "gf": 14,
+       "pts": 11
       }
      ]
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "Title race",
     "headline": [
-     "Six defeats in a row",
-     "can the Canadiens end it?"
+     "6 clear",
+     "or back to 0?"
     ]
    }
   },
