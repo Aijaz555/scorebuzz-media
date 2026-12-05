@@ -855,50 +855,123 @@
    }
   },
   "5": {
-   "league": "nhl",
-   "event": "401892861",
-   "note": "Nashville Predators vs Columbus Blue Jackets, 2026-12-05T19:00:00Z",
+   "league": "par",
+   "event": "401888554",
+   "note": "2 de Mayo vs Nacional Asunción, 2026-12-05T21:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "NHL",
-    "strap": "Predators 15-7-6, Blue Jackets 11-14-1",
+    "tag": "Paraguayan Primera División",
+    "strap": "6th v 3rd in the Paraguayan Primera División",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "Paraguayan Primera División · as it stands",
+     "h": "6097",
+     "a": "5584",
      "rows": [
       {
-       "k": "Record",
-       "h": "15-7-6",
-       "a": "11-14-1"
+       "id": "2675",
+       "n": "Olimpia",
+       "p": 22,
+       "gd": 27,
+       "gf": 44,
+       "pts": 51
       },
       {
-       "k": "Conf. seed",
-       "h": "5th",
-       "a": "14th"
+       "id": "2670",
+       "n": "Libertad",
+       "p": 21,
+       "gd": 11,
+       "gf": 33,
+       "pts": 39
       },
       {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W2"
+       "id": "5584",
+       "n": "Nacional",
+       "p": 21,
+       "gd": 16,
+       "gf": 31,
+       "pts": 38
       },
       {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "4-5-1"
+       "id": "7385",
+       "n": "Guaraní",
+       "p": 22,
+       "gd": 6,
+       "gf": 26,
+       "pts": 36
       },
       {
-       "k": "Last 5",
-       "h": "WLWLW",
-       "a": "LLLWW"
+       "id": "7466",
+       "n": "Trinidense",
+       "p": 22,
+       "gd": 11,
+       "gf": 34,
+       "pts": 35
+      },
+      {
+       "id": "6097",
+       "n": "2 de Mayo",
+       "p": 21,
+       "gd": -5,
+       "gf": 20,
+       "pts": 31
+      },
+      {
+       "id": "2671",
+       "n": "Cerro Porteño",
+       "p": 22,
+       "gd": 2,
+       "gf": 28,
+       "pts": 31
+      },
+      {
+       "id": "5583",
+       "n": "Luqueño",
+       "p": 22,
+       "gd": -8,
+       "gf": 29,
+       "pts": 25
+      },
+      {
+       "id": "21313",
+       "n": "Ameliano",
+       "p": 21,
+       "gd": -11,
+       "gf": 21,
+       "pts": 22
+      },
+      {
+       "id": "22517",
+       "n": "Dep. Recoleta",
+       "p": 22,
+       "gd": -13,
+       "gf": 26,
+       "pts": 20
+      },
+      {
+       "id": "10080",
+       "n": "Rubio Ñú",
+       "p": 22,
+       "gd": -19,
+       "gf": 25,
+       "pts": 17
+      },
+      {
+       "id": "17671",
+       "n": "San Lorenzo",
+       "p": 22,
+       "gd": -17,
+       "gf": 20,
+       "pts": 15
       }
-     ],
-     "note": "Season series: first meeting"
+     ]
     }
    },
    "th": {
-    "tag": "NHL",
+    "tag": "Paraguayan Primera División",
     "headline": [
-     "15-7-6 v 11-14-1"
+     "6th v 3rd",
+     "7 points apart"
     ]
    }
   },
