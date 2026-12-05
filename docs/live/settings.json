@@ -24,175 +24,7 @@
   "SUN"
  ],
  "top25": 15,
- "pin": {
-  "league": "ligue1",
-  "event": "401876385",
-  "note": "Lens vs Le Havre AC, 2026-12-05T19:45:00Z",
-  "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-  "angle": {
-   "tag": "Ligue 1",
-   "strap": "9th v 18th in the Ligue 1",
-   "mod": {
-    "type": "table",
-    "title": "Ligue 1 · as it stands",
-    "h": "175",
-    "a": "3236",
-    "rows": [
-     {
-      "id": "160",
-      "n": "PSG",
-      "p": 13,
-      "gd": 17,
-      "gf": 29,
-      "pts": 32
-     },
-     {
-      "id": "6851",
-      "n": "Paris FC",
-      "p": 12,
-      "gd": 10,
-      "gf": 21,
-      "pts": 23
-     },
-     {
-      "id": "176",
-      "n": "Marseille",
-      "p": 12,
-      "gd": 9,
-      "gf": 26,
-      "pts": 21
-     },
-     {
-      "id": "6997",
-      "n": "Brest",
-      "p": 12,
-      "gd": 8,
-      "gf": 20,
-      "pts": 21
-     },
-     {
-      "id": "166",
-      "n": "Lille",
-      "p": 12,
-      "gd": 5,
-      "gf": 15,
-      "pts": 21
-     },
-     {
-      "id": "2502",
-      "n": "Nice",
-      "p": 12,
-      "gd": 5,
-      "gf": 21,
-      "pts": 20
-     },
-     {
-      "id": "167",
-      "n": "Lyon",
-      "p": 12,
-      "gd": 5,
-      "gf": 17,
-      "pts": 20
-     },
-     {
-      "id": "174",
-      "n": "Monaco",
-      "p": 12,
-      "gd": 4,
-      "gf": 17,
-      "pts": 20
-     },
-     {
-      "id": "175",
-      "n": "Lens",
-      "p": 12,
-      "gd": 5,
-      "gf": 23,
-      "pts": 17
-     },
-     {
-      "id": "179",
-      "n": "Toulouse",
-      "p": 13,
-      "gd": 0,
-      "gf": 19,
-      "pts": 17
-     },
-     {
-      "id": "169",
-      "n": "Rennes",
-      "p": 12,
-      "gd": -1,
-      "gf": 24,
-      "pts": 17
-     },
-     {
-      "id": "273",
-      "n": "Lorient",
-      "p": 12,
-      "gd": -1,
-      "gf": 10,
-      "pts": 16
-     },
-     {
-      "id": "2697",
-      "n": "Le Mans",
-      "p": 12,
-      "gd": -5,
-      "gf": 17,
-      "pts": 14
-     },
-     {
-      "id": "180",
-      "n": "Strasbourg",
-      "p": 12,
-      "gd": -3,
-      "gf": 21,
-      "pts": 13
-     },
-     {
-      "id": "170",
-      "n": "Troyes",
-      "p": 12,
-      "gd": -11,
-      "gf": 11,
-      "pts": 11
-     },
-     {
-      "id": "172",
-      "n": "Auxerre",
-      "p": 12,
-      "gd": -13,
-      "gf": 14,
-      "pts": 11
-     },
-     {
-      "id": "7868",
-      "n": "Angers",
-      "p": 12,
-      "gd": -17,
-      "gf": 11,
-      "pts": 8
-     },
-     {
-      "id": "3236",
-      "n": "Le Havre AC",
-      "p": 12,
-      "gd": -17,
-      "gf": 11,
-      "pts": 2
-     }
-    ]
-   }
-  },
-  "th": {
-   "tag": "Ligue 1",
-   "headline": [
-    "9th v 18th",
-    "15 points apart"
-   ]
-  }
- },
+ "pin": null,
  "slots": {
   "1": {
    "league": "eredivisie",
@@ -364,173 +196,10 @@
    }
   },
   "2": {
-   "league": "ligue2",
-   "event": "401876674",
-   "note": "Saint-Étienne vs AS Nancy Lorraine, 2026-12-05T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Title race",
-    "strap": "St. Étienne lead Nancy by 3 before kick-off",
-    "mod": {
-     "type": "table",
-     "title": "Ligue 2 · as it stands",
-     "h": "178",
-     "a": "3267",
-     "rows": [
-      {
-       "id": "178",
-       "n": "St. Étienne",
-       "p": 13,
-       "gd": 15,
-       "gf": 26,
-       "pts": 31
-      },
-      {
-       "id": "3267",
-       "n": "Nancy",
-       "p": 13,
-       "gd": 9,
-       "gf": 18,
-       "pts": 28
-      },
-      {
-       "id": "274",
-       "n": "Montpellier",
-       "p": 14,
-       "gd": 8,
-       "gf": 19,
-       "pts": 25
-      },
-      {
-       "id": "177",
-       "n": "Metz",
-       "p": 14,
-       "gd": 5,
-       "gf": 25,
-       "pts": 23
-      },
-      {
-       "id": "3243",
-       "n": "Reims",
-       "p": 13,
-       "gd": 8,
-       "gf": 24,
-       "pts": 21
-      },
-      {
-       "id": "7732",
-       "n": "Dunkerque",
-       "p": 14,
-       "gd": 2,
-       "gf": 23,
-       "pts": 21
-      },
-      {
-       "id": "10678",
-       "n": "Pau",
-       "p": 14,
-       "gd": 1,
-       "gf": 20,
-       "pts": 20
-      },
-      {
-       "id": "18066",
-       "n": "Annecy",
-       "p": 14,
-       "gd": -2,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "11884",
-       "n": "Red Star FC ",
-       "p": 14,
-       "gd": -3,
-       "gf": 18,
-       "pts": 20
-      },
-      {
-       "id": "3170",
-       "n": "Dijon FCO",
-       "p": 14,
-       "gd": 1,
-       "gf": 21,
-       "pts": 19
-      },
-      {
-       "id": "171",
-       "n": "Guingamp",
-       "p": 14,
-       "gd": -3,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "7869",
-       "n": "Boulogne",
-       "p": 14,
-       "gd": 2,
-       "gf": 15,
-       "pts": 16
-      },
-      {
-       "id": "165",
-       "n": "Nantes",
-       "p": 14,
-       "gd": -3,
-       "gf": 16,
-       "pts": 16
-      },
-      {
-       "id": "7719",
-       "n": "Rodez Aveyron",
-       "p": 13,
-       "gd": -4,
-       "gf": 20,
-       "pts": 16
-      },
-      {
-       "id": "3266",
-       "n": "Stade Laval",
-       "p": 14,
-       "gd": -8,
-       "gf": 18,
-       "pts": 13
-      },
-      {
-       "id": "272",
-       "n": "Sochaux",
-       "p": 14,
-       "gd": -8,
-       "gf": 10,
-       "pts": 12
-      },
-      {
-       "id": "3171",
-       "n": "Clermont Foot",
-       "p": 14,
-       "gd": -9,
-       "gf": 13,
-       "pts": 11
-      },
-      {
-       "id": "6994",
-       "n": "Grenoble",
-       "p": 14,
-       "gd": -11,
-       "gf": 14,
-       "pts": 11
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Title race",
-    "headline": [
-     "6 clear",
-     "or back to 0?"
-    ]
-   }
+   "league": "ecu",
+   "event": "401921316",
+   "note": "Liga de Quito vs Independiente del Valle, 2026-12-05T21:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
   "3": {
    "league": "por",
@@ -1463,6 +1132,159 @@
    "note": "Barrow vs Kidderminster Harriers, 2026-12-05T20:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "11": {
+   "league": "chi",
+   "event": "401850713",
+   "note": "Palestino vs Everton CD, 2026-12-05T21:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Chilean Primera División",
+    "strap": "10th v 5th in the Chilean Primera División",
+    "mod": {
+     "type": "table",
+     "title": "Chilean Primera División · as it stands",
+     "h": "4422",
+     "a": "4129",
+     "rows": [
+      {
+       "id": "2688",
+       "n": "Colo Colo",
+       "p": 29,
+       "gd": 32,
+       "gf": 64,
+       "pts": 65
+      },
+      {
+       "id": "4139",
+       "n": "U de Chile",
+       "p": 29,
+       "gd": 30,
+       "gf": 53,
+       "pts": 57
+      },
+      {
+       "id": "885",
+       "n": "U Católica",
+       "p": 29,
+       "gd": 17,
+       "gf": 58,
+       "pts": 52
+      },
+      {
+       "id": "8186",
+       "n": "Coquimbo",
+       "p": 29,
+       "gd": 6,
+       "gf": 44,
+       "pts": 44
+      },
+      {
+       "id": "4129",
+       "n": "Everton CD",
+       "p": 29,
+       "gd": 7,
+       "gf": 46,
+       "pts": 41
+      },
+      {
+       "id": "4137",
+       "n": "La Serena",
+       "p": 29,
+       "gd": -1,
+       "gf": 44,
+       "pts": 41
+      },
+      {
+       "id": "7427",
+       "n": "Ñublense",
+       "p": 29,
+       "gd": -7,
+       "gf": 36,
+       "pts": 41
+      },
+      {
+       "id": "19195",
+       "n": "Limache",
+       "p": 29,
+       "gd": 5,
+       "gf": 50,
+       "pts": 40
+      },
+      {
+       "id": "8110",
+       "n": "Concepcion",
+       "p": 29,
+       "gd": -4,
+       "gf": 31,
+       "pts": 39
+      },
+      {
+       "id": "4422",
+       "n": "Palestino",
+       "p": 29,
+       "gd": -1,
+       "gf": 40,
+       "pts": 38
+      },
+      {
+       "id": "4134",
+       "n": "Huachipato",
+       "p": 29,
+       "gd": -7,
+       "gf": 36,
+       "pts": 37
+      },
+      {
+       "id": "4138",
+       "n": "Audax Italiano",
+       "p": 29,
+       "gd": -8,
+       "gf": 32,
+       "pts": 33
+      },
+      {
+       "id": "6072",
+       "n": "O'Higgins",
+       "p": 29,
+       "gd": -11,
+       "gf": 34,
+       "pts": 32
+      },
+      {
+       "id": "4133",
+       "n": "Cobresal",
+       "p": 29,
+       "gd": -12,
+       "gf": 42,
+       "pts": 30
+      },
+      {
+       "id": "10144",
+       "n": "Unión La Calera",
+       "p": 29,
+       "gd": -17,
+       "gf": 27,
+       "pts": 30
+      },
+      {
+       "id": "5362",
+       "n": "U Concepción",
+       "p": 29,
+       "gd": -29,
+       "gf": 25,
+       "pts": 26
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Chilean Primera División",
+    "headline": [
+     "10th v 5th",
+     "3 points apart"
+    ]
+   }
+  },
   "12": {
    "league": "laliga",
    "event": "401882783",
@@ -1648,695 +1470,436 @@
     ]
    }
   },
-  "17": {
-   "league": "seriea",
-   "event": "401874788",
-   "note": "Napoli vs Lecce, 2026-12-05T19:45:00Z",
+  "13": {
+   "league": "par",
+   "event": "401888553",
+   "note": "Sportivo Ameliano vs Libertad, 2026-12-05T21:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Serie A",
-    "strap": "9th v 15th in the Serie A",
+    "tag": "Paraguayan Primera División",
+    "strap": "9th v 2nd in the Paraguayan Primera División",
     "mod": {
      "type": "table",
-     "title": "Serie A · as it stands",
-     "h": "114",
-     "a": "113",
+     "title": "Paraguayan Primera División · as it stands",
+     "h": "21313",
+     "a": "2670",
      "rows": [
       {
-       "id": "112",
-       "n": "Lazio",
-       "p": 13,
-       "gd": 20,
-       "gf": 30,
+       "id": "2675",
+       "n": "Olimpia",
+       "p": 22,
+       "gd": 27,
+       "gf": 44,
+       "pts": 51
+      },
+      {
+       "id": "2670",
+       "n": "Libertad",
+       "p": 21,
+       "gd": 11,
+       "gf": 33,
+       "pts": 39
+      },
+      {
+       "id": "5584",
+       "n": "Nacional",
+       "p": 21,
+       "gd": 16,
+       "gf": 31,
+       "pts": 38
+      },
+      {
+       "id": "7385",
+       "n": "Guaraní",
+       "p": 22,
+       "gd": 6,
+       "gf": 26,
+       "pts": 36
+      },
+      {
+       "id": "7466",
+       "n": "Trinidense",
+       "p": 22,
+       "gd": 11,
+       "gf": 34,
        "pts": 35
       },
       {
-       "id": "104",
-       "n": "AS Roma",
-       "p": 14,
-       "gd": 28,
-       "gf": 40,
-       "pts": 33
+       "id": "6097",
+       "n": "2 de Mayo",
+       "p": 21,
+       "gd": -5,
+       "gf": 20,
+       "pts": 31
       },
       {
-       "id": "110",
-       "n": "Inter Milan",
-       "p": 13,
-       "gd": 19,
-       "gf": 36,
-       "pts": 32
-      },
-      {
-       "id": "103",
-       "n": "Milan",
-       "p": 13,
-       "gd": 15,
-       "gf": 29,
-       "pts": 30
-      },
-      {
-       "id": "2572",
-       "n": "Como",
-       "p": 14,
-       "gd": 11,
-       "gf": 23,
-       "pts": 29
-      },
-      {
-       "id": "4057",
-       "n": "Frosinone",
-       "p": 13,
-       "gd": 8,
+       "id": "2671",
+       "n": "Cerro Porteño",
+       "p": 22,
+       "gd": 2,
        "gf": 28,
-       "pts": 23
+       "pts": 31
       },
       {
-       "id": "107",
-       "n": "Bologna",
-       "p": 14,
-       "gd": 3,
-       "gf": 18,
+       "id": "5583",
+       "n": "Luqueño",
+       "p": 22,
+       "gd": -8,
+       "gf": 29,
+       "pts": 25
+      },
+      {
+       "id": "21313",
+       "n": "Ameliano",
+       "p": 21,
+       "gd": -11,
+       "gf": 21,
        "pts": 22
       },
       {
-       "id": "111",
-       "n": "Juventus",
-       "p": 13,
-       "gd": 4,
-       "gf": 19,
-       "pts": 21
+       "id": "22517",
+       "n": "Dep. Recoleta",
+       "p": 22,
+       "gd": -13,
+       "gf": 26,
+       "pts": 20
       },
       {
-       "id": "114",
-       "n": "Napoli",
-       "p": 13,
-       "gd": 5,
-       "gf": 19,
-       "pts": 19
+       "id": "10080",
+       "n": "Rubio Ñú",
+       "p": 22,
+       "gd": -19,
+       "gf": 25,
+       "pts": 17
       },
       {
-       "id": "105",
-       "n": "Atalanta",
-       "p": 13,
-       "gd": -2,
-       "gf": 23,
-       "pts": 18
+       "id": "17671",
+       "n": "San Lorenzo",
+       "p": 22,
+       "gd": -17,
+       "gf": 20,
+       "pts": 15
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Paraguayan Primera División",
+    "headline": [
+     "9th v 2nd",
+     "17 points apart"
+    ]
+   }
+  },
+  "14": {
+   "league": "ecu",
+   "event": "401921315",
+   "note": "Aucas vs Universidad Católica (Quito), 2026-12-05T21:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
+  },
+  "15": {
+   "league": "chi",
+   "event": "401850710",
+   "note": "Huachipato vs Ñublense, 2026-12-05T21:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Chilean Primera División",
+    "strap": "11th v 7th in the Chilean Primera División",
+    "mod": {
+     "type": "table",
+     "title": "Chilean Primera División · as it stands",
+     "h": "4134",
+     "a": "7427",
+     "rows": [
+      {
+       "id": "2688",
+       "n": "Colo Colo",
+       "p": 29,
+       "gd": 32,
+       "gf": 64,
+       "pts": 65
       },
       {
-       "id": "3263",
-       "n": "Genoa",
-       "p": 13,
+       "id": "4139",
+       "n": "U de Chile",
+       "p": 29,
+       "gd": 30,
+       "gf": 53,
+       "pts": 57
+      },
+      {
+       "id": "885",
+       "n": "U Católica",
+       "p": 29,
+       "gd": 17,
+       "gf": 58,
+       "pts": 52
+      },
+      {
+       "id": "8186",
+       "n": "Coquimbo",
+       "p": 29,
+       "gd": 6,
+       "gf": 44,
+       "pts": 44
+      },
+      {
+       "id": "4129",
+       "n": "Everton CD",
+       "p": 29,
+       "gd": 7,
+       "gf": 46,
+       "pts": 41
+      },
+      {
+       "id": "4137",
+       "n": "La Serena",
+       "p": 29,
+       "gd": -1,
+       "gf": 44,
+       "pts": 41
+      },
+      {
+       "id": "7427",
+       "n": "Ñublense",
+       "p": 29,
        "gd": -7,
-       "gf": 13,
-       "pts": 16
+       "gf": 36,
+       "pts": 41
       },
       {
-       "id": "2925",
-       "n": "Cagliari",
-       "p": 13,
-       "gd": -8,
-       "gf": 10,
-       "pts": 16
+       "id": "19195",
+       "n": "Limache",
+       "p": 29,
+       "gd": 5,
+       "gf": 50,
+       "pts": 40
       },
       {
-       "id": "239",
-       "n": "Torino",
-       "p": 13,
+       "id": "8110",
+       "n": "Concepcion",
+       "p": 29,
        "gd": -4,
-       "gf": 16,
-       "pts": 14
+       "gf": 31,
+       "pts": 39
       },
       {
-       "id": "4007",
-       "n": "Monza",
-       "p": 14,
+       "id": "4422",
+       "n": "Palestino",
+       "p": 29,
+       "gd": -1,
+       "gf": 40,
+       "pts": 38
+      },
+      {
+       "id": "4134",
+       "n": "Huachipato",
+       "p": 29,
        "gd": -7,
-       "gf": 22,
-       "pts": 13
+       "gf": 36,
+       "pts": 37
       },
       {
-       "id": "113",
-       "n": "Lecce",
-       "p": 13,
-       "gd": -14,
-       "gf": 13,
-       "pts": 10
+       "id": "4138",
+       "n": "Audax Italiano",
+       "p": 29,
+       "gd": -8,
+       "gf": 32,
+       "pts": 33
       },
       {
-       "id": "109",
-       "n": "Fiorentina",
-       "p": 13,
+       "id": "6072",
+       "n": "O'Higgins",
+       "p": 29,
+       "gd": -11,
+       "gf": 34,
+       "pts": 32
+      },
+      {
+       "id": "4133",
+       "n": "Cobresal",
+       "p": 29,
        "gd": -12,
-       "gf": 17,
-       "pts": 9
+       "gf": 42,
+       "pts": 30
       },
       {
-       "id": "118",
-       "n": "Udinese",
-       "p": 13,
+       "id": "10144",
+       "n": "Unión La Calera",
+       "p": 29,
+       "gd": -17,
+       "gf": 27,
+       "pts": 30
+      },
+      {
+       "id": "5362",
+       "n": "U Concepción",
+       "p": 29,
+       "gd": -29,
+       "gf": 25,
+       "pts": 26
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Chilean Primera División",
+    "headline": [
+     "11th v 7th",
+     "4 points apart"
+    ]
+   }
+  },
+  "16": {
+   "league": "chi",
+   "event": "401850715",
+   "note": "La Serena vs Audax Italiano, 2026-12-05T21:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Chilean Primera División",
+    "strap": "6th v 12th in the Chilean Primera División",
+    "mod": {
+     "type": "table",
+     "title": "Chilean Primera División · as it stands",
+     "h": "4137",
+     "a": "4138",
+     "rows": [
+      {
+       "id": "2688",
+       "n": "Colo Colo",
+       "p": 29,
+       "gd": 32,
+       "gf": 64,
+       "pts": 65
+      },
+      {
+       "id": "4139",
+       "n": "U de Chile",
+       "p": 29,
+       "gd": 30,
+       "gf": 53,
+       "pts": 57
+      },
+      {
+       "id": "885",
+       "n": "U Católica",
+       "p": 29,
+       "gd": 17,
+       "gf": 58,
+       "pts": 52
+      },
+      {
+       "id": "8186",
+       "n": "Coquimbo",
+       "p": 29,
+       "gd": 6,
+       "gf": 44,
+       "pts": 44
+      },
+      {
+       "id": "4129",
+       "n": "Everton CD",
+       "p": 29,
+       "gd": 7,
+       "gf": 46,
+       "pts": 41
+      },
+      {
+       "id": "4137",
+       "n": "La Serena",
+       "p": 29,
+       "gd": -1,
+       "gf": 44,
+       "pts": 41
+      },
+      {
+       "id": "7427",
+       "n": "Ñublense",
+       "p": 29,
+       "gd": -7,
+       "gf": 36,
+       "pts": 41
+      },
+      {
+       "id": "19195",
+       "n": "Limache",
+       "p": 29,
+       "gd": 5,
+       "gf": 50,
+       "pts": 40
+      },
+      {
+       "id": "8110",
+       "n": "Concepcion",
+       "p": 29,
+       "gd": -4,
+       "gf": 31,
+       "pts": 39
+      },
+      {
+       "id": "4422",
+       "n": "Palestino",
+       "p": 29,
+       "gd": -1,
+       "gf": 40,
+       "pts": 38
+      },
+      {
+       "id": "4134",
+       "n": "Huachipato",
+       "p": 29,
+       "gd": -7,
+       "gf": 36,
+       "pts": 37
+      },
+      {
+       "id": "4138",
+       "n": "Audax Italiano",
+       "p": 29,
+       "gd": -8,
+       "gf": 32,
+       "pts": 33
+      },
+      {
+       "id": "6072",
+       "n": "O'Higgins",
+       "p": 29,
+       "gd": -11,
+       "gf": 34,
+       "pts": 32
+      },
+      {
+       "id": "4133",
+       "n": "Cobresal",
+       "p": 29,
        "gd": -12,
-       "gf": 14,
-       "pts": 9
+       "gf": 42,
+       "pts": 30
       },
       {
-       "id": "3997",
-       "n": "Sassuolo",
-       "p": 13,
-       "gd": -15,
-       "gf": 16,
-       "pts": 9
-      },
-      {
-       "id": "115",
-       "n": "Parma",
-       "p": 13,
-       "gd": -15,
-       "gf": 10,
-       "pts": 8
-      },
-      {
-       "id": "17530",
-       "n": "Venezia",
-       "p": 13,
+       "id": "10144",
+       "n": "Unión La Calera",
+       "p": 29,
        "gd": -17,
-       "gf": 8,
-       "pts": 7
+       "gf": 27,
+       "pts": 30
+      },
+      {
+       "id": "5362",
+       "n": "U Concepción",
+       "p": 29,
+       "gd": -29,
+       "gf": 25,
+       "pts": 26
       }
      ]
     }
    },
    "th": {
-    "tag": "Serie A",
+    "tag": "Chilean Primera División",
     "headline": [
-     "9th v 15th",
-     "9 points apart"
-    ]
-   }
-  },
-  "18": {
-   "league": "ligue1",
-   "event": "401876381",
-   "note": "Paris FC vs Le Mans, 2026-12-05T19:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Ligue 1",
-    "strap": "2nd v 13th in the Ligue 1",
-    "mod": {
-     "type": "table",
-     "title": "Ligue 1 · as it stands",
-     "h": "6851",
-     "a": "2697",
-     "rows": [
-      {
-       "id": "160",
-       "n": "PSG",
-       "p": 13,
-       "gd": 17,
-       "gf": 29,
-       "pts": 32
-      },
-      {
-       "id": "6851",
-       "n": "Paris FC",
-       "p": 12,
-       "gd": 10,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "176",
-       "n": "Marseille",
-       "p": 12,
-       "gd": 9,
-       "gf": 26,
-       "pts": 21
-      },
-      {
-       "id": "6997",
-       "n": "Brest",
-       "p": 12,
-       "gd": 8,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "166",
-       "n": "Lille",
-       "p": 12,
-       "gd": 5,
-       "gf": 15,
-       "pts": 21
-      },
-      {
-       "id": "2502",
-       "n": "Nice",
-       "p": 12,
-       "gd": 5,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "167",
-       "n": "Lyon",
-       "p": 12,
-       "gd": 5,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "174",
-       "n": "Monaco",
-       "p": 12,
-       "gd": 4,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "175",
-       "n": "Lens",
-       "p": 12,
-       "gd": 5,
-       "gf": 23,
-       "pts": 17
-      },
-      {
-       "id": "179",
-       "n": "Toulouse",
-       "p": 13,
-       "gd": 0,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "169",
-       "n": "Rennes",
-       "p": 12,
-       "gd": -1,
-       "gf": 24,
-       "pts": 17
-      },
-      {
-       "id": "273",
-       "n": "Lorient",
-       "p": 12,
-       "gd": -1,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "2697",
-       "n": "Le Mans",
-       "p": 12,
-       "gd": -5,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "180",
-       "n": "Strasbourg",
-       "p": 12,
-       "gd": -3,
-       "gf": 21,
-       "pts": 13
-      },
-      {
-       "id": "170",
-       "n": "Troyes",
-       "p": 12,
-       "gd": -11,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "172",
-       "n": "Auxerre",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 11
-      },
-      {
-       "id": "7868",
-       "n": "Angers",
-       "p": 12,
-       "gd": -17,
-       "gf": 11,
-       "pts": 8
-      },
-      {
-       "id": "3236",
-       "n": "Le Havre AC",
-       "p": 12,
-       "gd": -17,
-       "gf": 11,
-       "pts": 2
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Ligue 1",
-    "headline": [
-     "2nd v 13th",
-     "9 points apart"
-    ]
-   }
-  },
-  "19": {
-   "league": "ligue1",
-   "event": "401876379",
-   "note": "Strasbourg vs Lorient, 2026-12-05T19:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Ligue 1",
-    "strap": "14th v 12th in the Ligue 1",
-    "mod": {
-     "type": "table",
-     "title": "Ligue 1 · as it stands",
-     "h": "180",
-     "a": "273",
-     "rows": [
-      {
-       "id": "160",
-       "n": "PSG",
-       "p": 13,
-       "gd": 17,
-       "gf": 29,
-       "pts": 32
-      },
-      {
-       "id": "6851",
-       "n": "Paris FC",
-       "p": 12,
-       "gd": 10,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "176",
-       "n": "Marseille",
-       "p": 12,
-       "gd": 9,
-       "gf": 26,
-       "pts": 21
-      },
-      {
-       "id": "6997",
-       "n": "Brest",
-       "p": 12,
-       "gd": 8,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "166",
-       "n": "Lille",
-       "p": 12,
-       "gd": 5,
-       "gf": 15,
-       "pts": 21
-      },
-      {
-       "id": "2502",
-       "n": "Nice",
-       "p": 12,
-       "gd": 5,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "167",
-       "n": "Lyon",
-       "p": 12,
-       "gd": 5,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "174",
-       "n": "Monaco",
-       "p": 12,
-       "gd": 4,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "175",
-       "n": "Lens",
-       "p": 12,
-       "gd": 5,
-       "gf": 23,
-       "pts": 17
-      },
-      {
-       "id": "179",
-       "n": "Toulouse",
-       "p": 13,
-       "gd": 0,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "169",
-       "n": "Rennes",
-       "p": 12,
-       "gd": -1,
-       "gf": 24,
-       "pts": 17
-      },
-      {
-       "id": "273",
-       "n": "Lorient",
-       "p": 12,
-       "gd": -1,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "2697",
-       "n": "Le Mans",
-       "p": 12,
-       "gd": -5,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "180",
-       "n": "Strasbourg",
-       "p": 12,
-       "gd": -3,
-       "gf": 21,
-       "pts": 13
-      },
-      {
-       "id": "170",
-       "n": "Troyes",
-       "p": 12,
-       "gd": -11,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "172",
-       "n": "Auxerre",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 11
-      },
-      {
-       "id": "7868",
-       "n": "Angers",
-       "p": 12,
-       "gd": -17,
-       "gf": 11,
-       "pts": 8
-      },
-      {
-       "id": "3236",
-       "n": "Le Havre AC",
-       "p": 12,
-       "gd": -17,
-       "gf": 11,
-       "pts": 2
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Ligue 1",
-    "headline": [
-     "14th v 12th",
-     "3 points apart"
-    ]
-   }
-  },
-  "20": {
-   "league": "ligue1",
-   "event": "401876382",
-   "note": "AS Monaco vs Angers, 2026-12-05T19:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "Angers can leave the bottom three with a win",
-    "mod": {
-     "type": "table",
-     "title": "Ligue 1 · as it stands",
-     "h": "174",
-     "a": "7868",
-     "rows": [
-      {
-       "id": "160",
-       "n": "PSG",
-       "p": 13,
-       "gd": 17,
-       "gf": 29,
-       "pts": 32
-      },
-      {
-       "id": "6851",
-       "n": "Paris FC",
-       "p": 12,
-       "gd": 10,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "176",
-       "n": "Marseille",
-       "p": 12,
-       "gd": 9,
-       "gf": 26,
-       "pts": 21
-      },
-      {
-       "id": "6997",
-       "n": "Brest",
-       "p": 12,
-       "gd": 8,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "166",
-       "n": "Lille",
-       "p": 12,
-       "gd": 5,
-       "gf": 15,
-       "pts": 21
-      },
-      {
-       "id": "2502",
-       "n": "Nice",
-       "p": 12,
-       "gd": 5,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "167",
-       "n": "Lyon",
-       "p": 12,
-       "gd": 5,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "174",
-       "n": "Monaco",
-       "p": 12,
-       "gd": 4,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "175",
-       "n": "Lens",
-       "p": 12,
-       "gd": 5,
-       "gf": 23,
-       "pts": 17
-      },
-      {
-       "id": "179",
-       "n": "Toulouse",
-       "p": 13,
-       "gd": 0,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "169",
-       "n": "Rennes",
-       "p": 12,
-       "gd": -1,
-       "gf": 24,
-       "pts": 17
-      },
-      {
-       "id": "273",
-       "n": "Lorient",
-       "p": 12,
-       "gd": -1,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "2697",
-       "n": "Le Mans",
-       "p": 12,
-       "gd": -5,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "180",
-       "n": "Strasbourg",
-       "p": 12,
-       "gd": -3,
-       "gf": 21,
-       "pts": 13
-      },
-      {
-       "id": "170",
-       "n": "Troyes",
-       "p": 12,
-       "gd": -11,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "172",
-       "n": "Auxerre",
-       "p": 12,
-       "gd": -13,
-       "gf": 14,
-       "pts": 11
-      },
-      {
-       "id": "7868",
-       "n": "Angers",
-       "p": 12,
-       "gd": -17,
-       "gf": 11,
-       "pts": 8
-      },
-      {
-       "id": "3236",
-       "n": "Le Havre AC",
-       "p": 12,
-       "gd": -17,
-       "gf": 11,
-       "pts": 2
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "Can Angers",
-     "climb out?"
+     "6th v 12th",
+     "8 points apart"
     ]
    }
   }
