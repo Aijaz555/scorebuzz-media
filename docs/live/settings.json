@@ -211,56 +211,6 @@
     ]
    }
   },
-  "2": {
-   "league": "nhl",
-   "event": "401892856",
-   "note": "St. Louis Blues vs Chicago Blackhawks, 2026-12-05T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: CHI leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-11-3",
-       "a": "12-15-2"
-      },
-      {
-       "k": "West seed",
-       "h": "9th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "7-2-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLL",
-       "a": "WWWWL"
-      }
-     ],
-     "note": "Season series: CHI leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "CHI leads series 1-0"
-    ]
-   },
-   "sbtrk": 0
-  },
   "3": {
    "league": "jpn",
    "event": "401877513",
