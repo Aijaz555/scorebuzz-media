@@ -198,7 +198,8 @@
  },
  "401879216": {
   "day": "2026-12-05",
-  "made": 1796490813
+  "made": 1796490813,
+  "skipped": "shot count wrong in the 'Every shot' scene (1:31-1:44): the AFC Bournemouth panel on the shot map ends on 23 SHOTS, while ESPN's boxscore has totalShots 24 and the voice/caption in the same scene ('AFC Bournemouth had 24, 8 on target') and the 'The numbers' scene both say 24. One Bournemouth shot is missing from the map (probably no coordinates), so the on-screen count contradicts the narration. Score, thumbnail and both goal scenes were fine."
  },
  "401879211": {
   "day": "2026-12-05",
