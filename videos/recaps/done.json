@@ -148,11 +148,13 @@
  },
  "401880124": {
   "day": "2026-12-05",
-  "made": 1796481393
+  "made": 1796481393,
+  "skipped": "clipped text in the goal scene (1:04-1:18, Christian Forino Joseph 42'): the 'Assist: Ruben Rodrigues' line is cut off behind the BOL 3-0 BLK score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere. (Its tags were also 551 characters, over YouTube's 500 limit.)"
  },
  "401879213": {
   "day": "2026-12-05",
-  "made": 1796481405
+  "made": 1796481405,
+  "skipped": "clipped text in the goal scene (0:39-0:52, Mois\u00e9s Caicedo 17'): the 'Assist: Pedro Neto' line is cut off behind the CHE 1-0 LIV score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere."
  },
  "401880114": {
   "day": "2026-12-05",
@@ -160,6 +162,7 @@
  },
  "401880123": {
   "day": "2026-12-05",
-  "made": 1796481419
+  "made": 1796481419,
+  "skipped": "clipped text in the goal scene (0:38-0:51, Eom Ji-Sung 4'): the 'Assist: Stephen Eust\u00e1quio' line is cut off behind the BRC 0-1 SWA score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere."
  }
 }
