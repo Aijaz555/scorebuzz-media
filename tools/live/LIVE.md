@@ -1082,3 +1082,4 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   → main channel first, ScoreBuzz Extra only when main is full. Every other league → ScoreBuzz Extra first, main only when Extra
   is full. This replaces "every game goes to main first" (1 Dec). Limits unchanged: 16 in total, 10 on main, 6 on Extra; boards
   on main only. Games already on air stay where they are.
+- 6 Dec 2026 (owner: "yes put these to main first as well"): facup, copadelrey, pokal, coppa, copabr added to `streams.mainFirst`.
