@@ -19,7 +19,7 @@ const API = 'https://www.googleapis.com/youtube/v3';
       const d = x.liveStreamingDetails || {};
       const hrs = d.actualStartTime && d.actualEndTime ? (Date.parse(d.actualEndTime) - Date.parse(d.actualStartTime)) / 36e5 : 0;
       const m = x.snippet.title.match(/\|\s*(.+?)\s+Live Scoreboard/i) || x.snippet.title.match(/\s(NBA|NHL|NFL|MLB|MLS|[A-Z][A-Za-z ]+League|LaLiga|Serie A|Ligue 1|Bundesliga)\s+Live/);
-      rows.push({ id: x.id, start: d.actualStartTime || '', end: d.actualEndTime || '', lg: (m ? m[1] : '?').replace(/\s+Week \d+/, ''), views: Number(x.statistics?.viewCount || 0), hrs, title: x.snippet.title, day: (d.actualStartTime || '').slice(0, 10), priv: x.status?.privacyStatus });
+      rows.push({ id: x.id, start: d.actualStartTime || '', end: d.actualEndTime || '', lg: (m ? m[1] : '?').replace(/\s+Week \d+/, ''), views: Number(x.statistics?.viewCount || 0), hrs, title: x.snippet.title, day: (d.actualStartTime || '').slice(0, 10), priv: x.status?.privacyStatus, likes: Number(x.statistics?.likeCount || 0), tags: x.snippet.tags || [], desc: (x.snippet.description || '').slice(0, 400), cat: x.snippet.categoryId, lang: x.snippet.defaultLanguage || '', alang: x.snippet.defaultAudioLanguage || '', peak: Number(d.concurrentViewers || 0) });
     }
   }
   const by = {};
@@ -32,6 +32,10 @@ const API = 'https://www.googleapis.com/youtube/v3';
   }
   // newest first, with the exact times each stream went on and off air (what chapter times are counted from)
   for (const r of [...rows].sort((a, c) => String(c.start).localeCompare(String(a.start))).slice(0, 60)) console.log(`REC ${r.id} | ${r.start} | ${r.end} | ${r.views} | ${r.title}`);
+  // one line of JSON per stream of the last 5 days, for title / tag / description reviews (two channels are compared)
+  for (const r of rows.filter((r) => r.start && Date.now() - Date.parse(r.start) < 5 * 864e5)) console.log('JSON ' + JSON.stringify(r));
+  const ch = await get('channels?part=snippet,statistics,brandingSettings&mine=true');
+  console.log('CHAN ' + JSON.stringify((ch.items || []).map((c) => ({ id: c.id, title: c.snippet.title, subs: c.statistics.subscriberCount, views: c.statistics.viewCount, videos: c.statistics.videoCount, kw: c.brandingSettings?.channel?.keywords, country: c.brandingSettings?.channel?.country, desc: (c.snippet.description || '').slice(0, 500) }))));
   console.log('TOP 25');
   for (const r of [...rows].sort((a, c) => c.views - a.views).slice(0, 25)) console.log(`TOP ${r.views} | ${r.day} | ${r.title}`);
 })();
