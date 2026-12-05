@@ -82,173 +82,10 @@
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
   "3": {
-   "league": "por",
-   "event": "401885382",
-   "note": "Braga vs Arouca, 2026-12-05T20:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "European places",
-    "strap": "6th v 8th, 3 points apart",
-    "mod": {
-     "type": "table",
-     "title": "Liga Portugal · as it stands",
-     "h": "2994",
-     "a": "15784",
-     "rows": [
-      {
-       "id": "437",
-       "n": "FC Porto",
-       "p": 12,
-       "gd": 24,
-       "gf": 29,
-       "pts": 36
-      },
-      {
-       "id": "1929",
-       "n": "Benfica",
-       "p": 13,
-       "gd": 28,
-       "gf": 38,
-       "pts": 34
-      },
-      {
-       "id": "2250",
-       "n": "Sporting",
-       "p": 13,
-       "gd": 12,
-       "gf": 27,
-       "pts": 27
-      },
-      {
-       "id": "12215",
-       "n": "Santa Clara",
-       "p": 12,
-       "gd": 10,
-       "gf": 18,
-       "pts": 24
-      },
-      {
-       "id": "3699",
-       "n": "Gil Vicente",
-       "p": 12,
-       "gd": 5,
-       "gf": 14,
-       "pts": 21
-      },
-      {
-       "id": "15784",
-       "n": "Arouca",
-       "p": 12,
-       "gd": 5,
-       "gf": 13,
-       "pts": 21
-      },
-      {
-       "id": "21607",
-       "n": "Académico",
-       "p": 12,
-       "gd": 1,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "2994",
-       "n": "Braga",
-       "p": 12,
-       "gd": 2,
-       "gf": 14,
-       "pts": 18
-      },
-      {
-       "id": "21613",
-       "n": "Alverca",
-       "p": 12,
-       "gd": 0,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "3696",
-       "n": "Moreirense",
-       "p": 12,
-       "gd": -7,
-       "gf": 13,
-       "pts": 14
-      },
-      {
-       "id": "12698",
-       "n": "FC Famalicao",
-       "p": 12,
-       "gd": -3,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "3472",
-       "n": "Nacional",
-       "p": 13,
-       "gd": -11,
-       "gf": 13,
-       "pts": 13
-      },
-      {
-       "id": "21610",
-       "n": "Estrela",
-       "p": 12,
-       "gd": -5,
-       "gf": 18,
-       "pts": 11
-      },
-      {
-       "id": "5309",
-       "n": "Vitória ",
-       "p": 12,
-       "gd": -1,
-       "gf": 12,
-       "pts": 10
-      },
-      {
-       "id": "21581",
-       "n": "Casa Pia",
-       "p": 12,
-       "gd": -14,
-       "gf": 7,
-       "pts": 9
-      },
-      {
-       "id": "552",
-       "n": "Maritimo",
-       "p": 12,
-       "gd": -14,
-       "gf": 12,
-       "pts": 8
-      },
-      {
-       "id": "3822",
-       "n": "Rio Ave",
-       "p": 12,
-       "gd": -15,
-       "gf": 9,
-       "pts": 8
-      },
-      {
-       "id": "12216",
-       "n": "Estoril",
-       "p": 11,
-       "gd": -17,
-       "gf": 6,
-       "pts": 2
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "European places",
-    "headline": [
-     "6th v 8th",
-     "3 points apart"
-    ]
-   }
+   "league": "mls",
+   "event": "401937601",
+   "note": "New England Revolution vs Columbus Crew, 2026-12-06T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "4": {
    "league": "chi",
@@ -1205,156 +1042,52 @@
     ]
    }
   },
-  "16": {
-   "league": "chi",
-   "event": "401850715",
-   "note": "La Serena vs Audax Italiano, 2026-12-05T21:00:00Z",
+  "17": {
+   "league": "nba",
+   "event": "401909452",
+   "note": "Detroit Pistons vs Boston Celtics, 2026-12-06T00:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Chilean Primera División",
-    "strap": "6th v 12th in the Chilean Primera División",
+    "tag": "Season series",
+    "strap": "Season series: DET leads series 1-0",
     "mod": {
-     "type": "table",
-     "title": "Chilean Primera División · as it stands",
-     "h": "4137",
-     "a": "4138",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "2688",
-       "n": "Colo Colo",
-       "p": 29,
-       "gd": 32,
-       "gf": 64,
-       "pts": 65
+       "k": "Record",
+       "h": "14-7",
+       "a": "14-8"
       },
       {
-       "id": "4139",
-       "n": "U de Chile",
-       "p": 29,
-       "gd": 30,
-       "gf": 53,
-       "pts": 57
+       "k": "East seed",
+       "h": "3rd",
+       "a": "5th"
       },
       {
-       "id": "885",
-       "n": "U Católica",
-       "p": 29,
-       "gd": 17,
-       "gf": 58,
-       "pts": 52
+       "k": "Streak",
+       "h": "W2",
+       "a": "W2"
       },
       {
-       "id": "8186",
-       "n": "Coquimbo",
-       "p": 29,
-       "gd": 6,
-       "gf": 44,
-       "pts": 44
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "4-6"
       },
       {
-       "id": "4129",
-       "n": "Everton CD",
-       "p": 29,
-       "gd": 7,
-       "gf": 46,
-       "pts": 41
-      },
-      {
-       "id": "4137",
-       "n": "La Serena",
-       "p": 29,
-       "gd": -1,
-       "gf": 44,
-       "pts": 41
-      },
-      {
-       "id": "7427",
-       "n": "Ñublense",
-       "p": 29,
-       "gd": -7,
-       "gf": 36,
-       "pts": 41
-      },
-      {
-       "id": "19195",
-       "n": "Limache",
-       "p": 29,
-       "gd": 5,
-       "gf": 50,
-       "pts": 40
-      },
-      {
-       "id": "8110",
-       "n": "Concepcion",
-       "p": 29,
-       "gd": -4,
-       "gf": 31,
-       "pts": 39
-      },
-      {
-       "id": "4422",
-       "n": "Palestino",
-       "p": 29,
-       "gd": -1,
-       "gf": 40,
-       "pts": 38
-      },
-      {
-       "id": "4134",
-       "n": "Huachipato",
-       "p": 29,
-       "gd": -7,
-       "gf": 36,
-       "pts": 37
-      },
-      {
-       "id": "4138",
-       "n": "Audax Italiano",
-       "p": 29,
-       "gd": -8,
-       "gf": 32,
-       "pts": 33
-      },
-      {
-       "id": "6072",
-       "n": "O'Higgins",
-       "p": 29,
-       "gd": -11,
-       "gf": 34,
-       "pts": 32
-      },
-      {
-       "id": "4133",
-       "n": "Cobresal",
-       "p": 29,
-       "gd": -12,
-       "gf": 42,
-       "pts": 30
-      },
-      {
-       "id": "10144",
-       "n": "Unión La Calera",
-       "p": 29,
-       "gd": -17,
-       "gf": 27,
-       "pts": 30
-      },
-      {
-       "id": "5362",
-       "n": "U Concepción",
-       "p": 29,
-       "gd": -29,
-       "gf": 25,
-       "pts": 26
+       "k": "Last 5",
+       "h": "WWLWW",
+       "a": "WLLWW"
       }
-     ]
+     ],
+     "note": "Season series: DET leads series 1-0"
     }
    },
    "th": {
-    "tag": "Chilean Primera División",
+    "tag": "Season series",
     "headline": [
-     "6th v 12th",
-     "8 points apart"
+     "Meeting two",
+     "DET leads series 1-0"
     ]
    }
   }
