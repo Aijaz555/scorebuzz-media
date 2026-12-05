@@ -702,17 +702,17 @@
   },
   "8": {
    "league": "eredivisie",
-   "event": "401875521",
-   "note": "Willem II vs Feyenoord Rotterdam, 2026-12-05T15:30:00Z",
+   "event": "401875527",
+   "note": "AZ Alkmaar vs PSV Eindhoven, 2026-12-05T19:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Eredivisie",
-    "strap": "18th v 6th in the Eredivisie",
+    "tag": "Title race",
+    "strap": "PSV lead AZ Alkmaar by 5 before kick-off",
     "mod": {
      "type": "table",
      "title": "Eredivisie · as it stands",
-     "h": "156",
-     "a": "142",
+     "h": "140",
+     "a": "148",
      "rows": [
       {
        "id": "148",
@@ -757,8 +757,8 @@
       {
        "id": "142",
        "n": "Feyenoord",
-       "p": 14,
-       "gd": 18,
+       "p": 15,
+       "gd": 17,
        "gf": 39,
        "pts": 26
       },
@@ -853,19 +853,19 @@
       {
        "id": "156",
        "n": "Willem II",
-       "p": 14,
-       "gd": -30,
-       "gf": 13,
-       "pts": 4
+       "p": 15,
+       "gd": -29,
+       "gf": 14,
+       "pts": 7
       }
      ]
     }
    },
    "th": {
-    "tag": "Eredivisie",
+    "tag": "Title race",
     "headline": [
-     "18th v 6th",
-     "22 points apart"
+     "8 clear",
+     "or back to 2?"
     ]
    }
   },
@@ -1442,17 +1442,17 @@
   },
   "12": {
    "league": "por",
-   "event": "401885379",
-   "note": "C.D. Nacional vs Benfica, 2026-12-05T15:30:00Z",
+   "event": "401885377",
+   "note": "Santa Clara vs FC Porto, 2026-12-05T18:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
     "tag": "Liga Portugal",
-    "strap": "12th v 2nd in the Liga Portugal",
+    "strap": "4th v 1st in the Liga Portugal",
     "mod": {
      "type": "table",
      "title": "Liga Portugal · as it stands",
-     "h": "3472",
-     "a": "1929",
+     "h": "12215",
+     "a": "437",
      "rows": [
       {
        "id": "437",
@@ -1465,10 +1465,10 @@
       {
        "id": "1929",
        "n": "Benfica",
-       "p": 12,
-       "gd": 24,
-       "gf": 34,
-       "pts": 31
+       "p": 13,
+       "gd": 28,
+       "gf": 38,
+       "pts": 34
       },
       {
        "id": "2250",
@@ -1545,8 +1545,8 @@
       {
        "id": "3472",
        "n": "Nacional",
-       "p": 12,
-       "gd": -7,
+       "p": 13,
+       "gd": -11,
        "gf": 13,
        "pts": 13
       },
@@ -1604,8 +1604,8 @@
    "th": {
     "tag": "Liga Portugal",
     "headline": [
-     "12th v 2nd",
-     "18 points apart"
+     "4th v 1st",
+     "12 points apart"
     ]
    }
   },
