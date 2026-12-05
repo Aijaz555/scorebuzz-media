@@ -693,6 +693,54 @@
     ]
    }
   },
+  "6": {
+   "league": "nhl",
+   "event": "401892863",
+   "note": "Calgary Flames vs Washington Capitals, 2026-12-05T20:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Flames 12-16-2, Capitals 13-13-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-16-2",
+       "a": "13-13-0"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "13th",
+       "a": "11th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-6-1",
+       "a": "3-7-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWL",
+       "a": "WLWWL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "12-16-2 v 13-13-0"
+    ]
+   }
+  },
   "7": {
    "league": "nhl",
    "event": "401892862",
@@ -1478,191 +1526,6 @@
     "headline": [
      "1st v 15th",
      "29 points apart"
-    ]
-   }
-  },
-  "15": {
-   "league": "epl",
-   "event": "401879210",
-   "note": "Manchester United vs Coventry City, 2026-12-05T15:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Premier League",
-    "strap": "19th v 14th in the Premier League",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "360",
-     "a": "388",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 13,
-       "gd": 10,
-       "gf": 20,
-       "pts": 30
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 13,
-       "gd": 10,
-       "gf": 26,
-       "pts": 26
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 13,
-       "gd": 9,
-       "gf": 21,
-       "pts": 25
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 13,
-       "gd": 16,
-       "gf": 26,
-       "pts": 23
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 13,
-       "gd": 5,
-       "gf": 20,
-       "pts": 22
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 13,
-       "gd": 13,
-       "gf": 25,
-       "pts": 21
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 13,
-       "gd": 6,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 13,
-       "gd": 3,
-       "gf": 15,
-       "pts": 19
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 13,
-       "gd": 0,
-       "gf": 24,
-       "pts": 19
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 13,
-       "gd": -1,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 13,
-       "gd": 3,
-       "gf": 17,
-       "pts": 18
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 13,
-       "gd": -2,
-       "gf": 18,
-       "pts": 18
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 13,
-       "gd": -3,
-       "gf": 14,
-       "pts": 17
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 13,
-       "gd": -9,
-       "gf": 15,
-       "pts": 15
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 13,
-       "gd": -5,
-       "gf": 13,
-       "pts": 13
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 13,
-       "gd": -3,
-       "gf": 13,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 13,
-       "gd": -9,
-       "gf": 17,
-       "pts": 12
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 13,
-       "gd": -12,
-       "gf": 9,
-       "pts": 9
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 13,
-       "gd": -14,
-       "gf": 15,
-       "pts": 8
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 13,
-       "gd": -17,
-       "gf": 15,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Premier League",
-    "headline": [
-     "19th v 14th",
-     "7 points apart"
     ]
    }
   },
