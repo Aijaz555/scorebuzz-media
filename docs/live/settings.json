@@ -1153,162 +1153,162 @@
    }
   },
   "7": {
-   "league": "ksa",
-   "event": "401900868",
-   "note": "Al Fayha vs Al Fateh, 2026-12-05T12:15:00Z",
+   "league": "ligue1",
+   "event": "401876384",
+   "note": "Lille vs AJ Auxerre, 2026-12-05T16:15:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
     "tag": "Relegation fight",
-    "strap": "13th v 16th: both in the bottom six",
+    "strap": "Auxerre can leave the bottom three with a win",
     "mod": {
      "type": "table",
-     "title": "Saudi Pro League · as it stands",
-     "h": "21827",
-     "a": "13033",
+     "title": "Ligue 1 · as it stands",
+     "h": "166",
+     "a": "172",
      "rows": [
       {
-       "id": "929",
-       "n": "Al Hilal",
+       "id": "160",
+       "n": "PSG",
        "p": 13,
-       "gd": 28,
-       "gf": 38,
-       "pts": 36
-      },
-      {
-       "id": "817",
-       "n": "Al Nassr",
-       "p": 14,
        "gd": 17,
-       "gf": 31,
-       "pts": 34
+       "gf": 29,
+       "pts": 32
       },
       {
-       "id": "22022",
-       "n": "Al Qadsiah",
-       "p": 14,
-       "gd": 21,
-       "gf": 34,
-       "pts": 31
+       "id": "6851",
+       "n": "Paris FC",
+       "p": 12,
+       "gd": 10,
+       "gf": 21,
+       "pts": 23
       },
       {
-       "id": "8346",
-       "n": "Al Ahli",
-       "p": 14,
-       "gd": 14,
-       "gf": 36,
-       "pts": 30
+       "id": "176",
+       "n": "Marseille",
+       "p": 12,
+       "gd": 9,
+       "gf": 26,
+       "pts": 21
       },
       {
-       "id": "2276",
-       "n": "Al Ittihad",
-       "p": 13,
-       "gd": 11,
-       "gf": 24,
-       "pts": 28
+       "id": "6997",
+       "n": "Brest",
+       "p": 12,
+       "gd": 8,
+       "gf": 20,
+       "pts": 21
       },
       {
-       "id": "130899",
-       "n": "Neom SC",
-       "p": 14,
+       "id": "166",
+       "n": "Lille",
+       "p": 12,
        "gd": 5,
-       "gf": 19,
-       "pts": 22
+       "gf": 15,
+       "pts": 21
       },
       {
-       "id": "793",
-       "n": "Al Shabab",
-       "p": 13,
-       "gd": 7,
-       "gf": 22,
+       "id": "2502",
+       "n": "Nice",
+       "p": 12,
+       "gd": 5,
+       "gf": 21,
        "pts": 20
       },
       {
-       "id": "8363",
-       "n": "Al Ettifaq",
-       "p": 14,
-       "gd": -2,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "22028",
-       "n": "Al Kholood",
-       "p": 13,
-       "gd": -6,
-       "gf": 22,
-       "pts": 18
-      },
-      {
-       "id": "21829",
-       "n": "Al Khaleej",
-       "p": 14,
-       "gd": -6,
-       "gf": 17,
-       "pts": 16
-      },
-      {
-       "id": "131746",
-       "n": "Al Diriyah",
-       "p": 14,
-       "gd": -6,
-       "gf": 12,
-       "pts": 16
-      },
-      {
-       "id": "21965",
-       "n": "Al Riyadh",
+       "id": "167",
+       "n": "Lyon",
        "p": 12,
-       "gd": -15,
+       "gd": 5,
+       "gf": 17,
+       "pts": 20
+      },
+      {
+       "id": "174",
+       "n": "Monaco",
+       "p": 12,
+       "gd": 4,
+       "gf": 17,
+       "pts": 20
+      },
+      {
+       "id": "175",
+       "n": "Lens",
+       "p": 12,
+       "gd": 5,
+       "gf": 23,
+       "pts": 17
+      },
+      {
+       "id": "179",
+       "n": "Toulouse",
+       "p": 13,
+       "gd": 0,
+       "gf": 19,
+       "pts": 17
+      },
+      {
+       "id": "169",
+       "n": "Rennes",
+       "p": 12,
+       "gd": -1,
+       "gf": 24,
+       "pts": 17
+      },
+      {
+       "id": "273",
+       "n": "Lorient",
+       "p": 12,
+       "gd": -1,
+       "gf": 10,
+       "pts": 16
+      },
+      {
+       "id": "2697",
+       "n": "Le Mans",
+       "p": 12,
+       "gd": -5,
+       "gf": 17,
+       "pts": 14
+      },
+      {
+       "id": "180",
+       "n": "Strasbourg",
+       "p": 12,
+       "gd": -3,
+       "gf": 21,
+       "pts": 13
+      },
+      {
+       "id": "170",
+       "n": "Troyes",
+       "p": 12,
+       "gd": -11,
        "gf": 11,
-       "pts": 12
-      },
-      {
-       "id": "21827",
-       "n": "Al Fayha",
-       "p": 13,
-       "gd": -6,
-       "gf": 16,
        "pts": 11
       },
       {
-       "id": "21446",
-       "n": "Al Faisaly",
-       "p": 14,
-       "gd": -12,
-       "gf": 16,
-       "pts": 11
-      },
-      {
-       "id": "21964",
-       "n": "Al Hazem",
-       "p": 13,
-       "gd": -7,
+       "id": "172",
+       "n": "Auxerre",
+       "p": 12,
+       "gd": -13,
        "gf": 14,
-       "pts": 10
+       "pts": 11
       },
       {
-       "id": "13033",
-       "n": "Al Fateh",
-       "p": 13,
-       "gd": -14,
+       "id": "7868",
+       "n": "Angers",
+       "p": 12,
+       "gd": -17,
        "gf": 11,
-       "pts": 9
-      },
-      {
-       "id": "18459",
-       "n": "Al Taawoun",
-       "p": 14,
-       "gd": -15,
-       "gf": 9,
        "pts": 8
       },
       {
-       "id": "21833",
-       "n": "Abha",
-       "p": 13,
-       "gd": -14,
-       "gf": 8,
-       "pts": 3
+       "id": "3236",
+       "n": "Le Havre AC",
+       "p": 12,
+       "gd": -17,
+       "gf": 11,
+       "pts": 2
       }
      ]
     }
@@ -1316,8 +1316,8 @@
    "th": {
     "tag": "Relegation fight",
     "headline": [
-     "13th v 16th",
-     "at the bottom"
+     "Can Auxerre",
+     "climb out?"
     ]
    }
   },
