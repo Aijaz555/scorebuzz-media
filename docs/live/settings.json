@@ -348,6 +348,135 @@
     ]
    }
   },
+  "3": {
+   "league": "isl",
+   "event": "401925399",
+   "note": "FC GOA vs Mumbai City FC, 2026-12-05T11:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Indian Super League",
+    "strap": "7th v 12th in the Indian Super League",
+    "mod": {
+     "type": "table",
+     "title": "Indian Super League · as it stands",
+     "h": "18003",
+     "a": "18002",
+     "rows": [
+      {
+       "id": "20774",
+       "n": "Mohun Bagan",
+       "p": 7,
+       "gd": 5,
+       "gf": 11,
+       "pts": 18
+      },
+      {
+       "id": "18851",
+       "n": "Bengaluru",
+       "p": 6,
+       "gd": 7,
+       "gf": 12,
+       "pts": 16
+      },
+      {
+       "id": "18004",
+       "n": "NorthEast",
+       "p": 8,
+       "gd": 8,
+       "gf": 12,
+       "pts": 15
+      },
+      {
+       "id": "18894",
+       "n": "Punjab FC",
+       "p": 7,
+       "gd": -1,
+       "gf": 9,
+       "pts": 11
+      },
+      {
+       "id": "131703",
+       "n": "SC Delhi",
+       "p": 7,
+       "gd": 2,
+       "gf": 13,
+       "pts": 9
+      },
+      {
+       "id": "18000",
+       "n": "Chennaiyin",
+       "p": 7,
+       "gd": 1,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "18003",
+       "n": "GOA",
+       "p": 6,
+       "gd": 0,
+       "gf": 8,
+       "pts": 8
+      },
+      {
+       "id": "17997",
+       "n": "Kerala",
+       "p": 5,
+       "gd": 0,
+       "gf": 6,
+       "pts": 8
+      },
+      {
+       "id": "8897",
+       "n": "East Bengal",
+       "p": 6,
+       "gd": 4,
+       "gf": 14,
+       "pts": 7
+      },
+      {
+       "id": "8896",
+       "n": "Churchill",
+       "p": 6,
+       "gd": -6,
+       "gf": 6,
+       "pts": 6
+      },
+      {
+       "id": "17998",
+       "n": "Odisha",
+       "p": 5,
+       "gd": -3,
+       "gf": 5,
+       "pts": 2
+      },
+      {
+       "id": "18002",
+       "n": "Mumbai City ",
+       "p": 6,
+       "gd": -6,
+       "gf": 4,
+       "pts": 2
+      },
+      {
+       "id": "22069",
+       "n": "Inter Kashi",
+       "p": 6,
+       "gd": -11,
+       "gf": 3,
+       "pts": 1
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Indian Super League",
+    "headline": [
+     "7th v 12th",
+     "6 points apart"
+    ]
+   }
+  },
   "4": {
    "league": "aleague",
    "event": "401892130",
