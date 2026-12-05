@@ -750,360 +750,6 @@
     ]
    }
   },
-  "5": {
-   "league": "ksa",
-   "event": "401900865",
-   "note": "Al Riyadh vs Al Hazem, 2026-12-05T14:40:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "13th v 15th: both in the bottom six",
-    "mod": {
-     "type": "table",
-     "title": "Saudi Pro League · as it stands",
-     "h": "21965",
-     "a": "21964",
-     "rows": [
-      {
-       "id": "929",
-       "n": "Al Hilal",
-       "p": 13,
-       "gd": 28,
-       "gf": 38,
-       "pts": 36
-      },
-      {
-       "id": "817",
-       "n": "Al Nassr",
-       "p": 14,
-       "gd": 17,
-       "gf": 31,
-       "pts": 34
-      },
-      {
-       "id": "22022",
-       "n": "Al Qadsiah",
-       "p": 14,
-       "gd": 21,
-       "gf": 34,
-       "pts": 31
-      },
-      {
-       "id": "8346",
-       "n": "Al Ahli",
-       "p": 14,
-       "gd": 14,
-       "gf": 36,
-       "pts": 30
-      },
-      {
-       "id": "2276",
-       "n": "Al Ittihad",
-       "p": 13,
-       "gd": 11,
-       "gf": 24,
-       "pts": 28
-      },
-      {
-       "id": "130899",
-       "n": "Neom SC",
-       "p": 14,
-       "gd": 5,
-       "gf": 19,
-       "pts": 22
-      },
-      {
-       "id": "793",
-       "n": "Al Shabab",
-       "p": 13,
-       "gd": 7,
-       "gf": 22,
-       "pts": 20
-      },
-      {
-       "id": "8363",
-       "n": "Al Ettifaq",
-       "p": 14,
-       "gd": -2,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "22028",
-       "n": "Al Kholood",
-       "p": 13,
-       "gd": -6,
-       "gf": 22,
-       "pts": 18
-      },
-      {
-       "id": "21829",
-       "n": "Al Khaleej",
-       "p": 14,
-       "gd": -6,
-       "gf": 17,
-       "pts": 16
-      },
-      {
-       "id": "131746",
-       "n": "Al Diriyah",
-       "p": 14,
-       "gd": -6,
-       "gf": 12,
-       "pts": 16
-      },
-      {
-       "id": "21827",
-       "n": "Al Fayha",
-       "p": 14,
-       "gd": -4,
-       "gf": 19,
-       "pts": 14
-      },
-      {
-       "id": "21965",
-       "n": "Al Riyadh",
-       "p": 12,
-       "gd": -15,
-       "gf": 11,
-       "pts": 12
-      },
-      {
-       "id": "21446",
-       "n": "Al Faisaly",
-       "p": 14,
-       "gd": -12,
-       "gf": 16,
-       "pts": 11
-      },
-      {
-       "id": "21964",
-       "n": "Al Hazem",
-       "p": 13,
-       "gd": -7,
-       "gf": 14,
-       "pts": 10
-      },
-      {
-       "id": "13033",
-       "n": "Al Fateh",
-       "p": 14,
-       "gd": -16,
-       "gf": 12,
-       "pts": 9
-      },
-      {
-       "id": "18459",
-       "n": "Al Taawoun",
-       "p": 14,
-       "gd": -15,
-       "gf": 9,
-       "pts": 8
-      },
-      {
-       "id": "21833",
-       "n": "Abha",
-       "p": 13,
-       "gd": -14,
-       "gf": 8,
-       "pts": 3
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "13th v 15th",
-     "at the bottom"
-    ]
-   }
-  },
-  "6": {
-   "league": "serieb",
-   "event": "401899514",
-   "note": "Mantova vs Ascoli, 2026-12-05T14:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "European places",
-    "strap": "3rd v 4th, 1 point apart",
-    "mod": {
-     "type": "table",
-     "title": "Serie B · as it stands",
-     "h": "3991",
-     "a": "3346",
-     "rows": [
-      {
-       "id": "2923",
-       "n": "Palermo",
-       "p": 14,
-       "gd": 16,
-       "gf": 33,
-       "pts": 33
-      },
-      {
-       "id": "2573",
-       "n": "Modena",
-       "p": 14,
-       "gd": 15,
-       "gf": 26,
-       "pts": 30
-      },
-      {
-       "id": "3991",
-       "n": "Mantova",
-       "p": 14,
-       "gd": 6,
-       "gf": 21,
-       "pts": 25
-      },
-      {
-       "id": "3346",
-       "n": "Ascoli",
-       "p": 14,
-       "gd": 8,
-       "gf": 22,
-       "pts": 24
-      },
-      {
-       "id": "3956",
-       "n": "Pisa",
-       "p": 15,
-       "gd": 5,
-       "gf": 24,
-       "pts": 23
-      },
-      {
-       "id": "4055",
-       "n": "Avellino",
-       "p": 14,
-       "gd": 8,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "3337",
-       "n": "Cesena",
-       "p": 14,
-       "gd": 4,
-       "gf": 20,
-       "pts": 22
-      },
-      {
-       "id": "4059",
-       "n": "Benevento",
-       "p": 14,
-       "gd": 4,
-       "gf": 21,
-       "pts": 19
-      },
-      {
-       "id": "3988",
-       "n": "Carrarese",
-       "p": 14,
-       "gd": -1,
-       "gf": 14,
-       "pts": 19
-      },
-      {
-       "id": "4050",
-       "n": "Cremonese",
-       "p": 14,
-       "gd": 1,
-       "gf": 16,
-       "pts": 18
-      },
-      {
-       "id": "11139",
-       "n": "Sudtirol",
-       "p": 14,
-       "gd": -3,
-       "gf": 15,
-       "pts": 18
-      },
-      {
-       "id": "119",
-       "n": "Verona",
-       "p": 14,
-       "gd": 3,
-       "gf": 22,
-       "pts": 17
-      },
-      {
-       "id": "2734",
-       "n": "Sampdoria",
-       "p": 15,
-       "gd": -7,
-       "gf": 17,
-       "pts": 17
-      },
-      {
-       "id": "3952",
-       "n": "Padova",
-       "p": 14,
-       "gd": -5,
-       "gf": 14,
-       "pts": 16
-      },
-      {
-       "id": "3257",
-       "n": "Catanzaro",
-       "p": 14,
-       "gd": -7,
-       "gf": 19,
-       "pts": 15
-      },
-      {
-       "id": "3345",
-       "n": "Arezzo",
-       "p": 14,
-       "gd": -13,
-       "gf": 11,
-       "pts": 15
-      },
-      {
-       "id": "11137",
-       "n": "Virtus Entella",
-       "p": 14,
-       "gd": -5,
-       "gf": 13,
-       "pts": 13
-      },
-      {
-       "id": "3975",
-       "n": "Juve Stabia",
-       "p": 14,
-       "gd": -5,
-       "gf": 14,
-       "pts": 12
-      },
-      {
-       "id": "120",
-       "n": "Vicenza",
-       "p": 14,
-       "gd": -11,
-       "gf": 17,
-       "pts": 11
-      },
-      {
-       "id": "2574",
-       "n": "Empoli",
-       "p": 14,
-       "gd": -13,
-       "gf": 14,
-       "pts": 10
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "European places",
-    "headline": [
-     "3rd v 4th",
-     "1 point apart"
-    ]
-   }
-  },
   "7": {
    "league": "ligue1",
    "event": "401876384",
@@ -1273,11 +919,544 @@
     ]
    }
   },
-  "8": {
-   "league": "facup",
-   "event": "401933817",
-   "note": "Chesterfield vs Cheltenham Town, 2026-12-05T15:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  "9": {
+   "league": "epl",
+   "event": "401878747",
+   "note": "Nottingham Forest vs Brighton & Hove Albion, 2026-12-05T17:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Premier League",
+    "strap": "15th v 4th in the Premier League",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "393",
+     "a": "331",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 13,
+       "gd": 10,
+       "gf": 20,
+       "pts": 30
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 13,
+       "gd": 10,
+       "gf": 26,
+       "pts": 26
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 14,
+       "gd": 6,
+       "gf": 21,
+       "pts": 25
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 13,
+       "gd": 16,
+       "gf": 26,
+       "pts": 23
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 13,
+       "gd": 5,
+       "gf": 20,
+       "pts": 22
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 14,
+       "gd": 3,
+       "gf": 27,
+       "pts": 22
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 13,
+       "gd": 13,
+       "gf": 25,
+       "pts": 21
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 13,
+       "gd": 6,
+       "gf": 17,
+       "pts": 20
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 13,
+       "gd": 3,
+       "gf": 15,
+       "pts": 19
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 13,
+       "gd": -1,
+       "gf": 18,
+       "pts": 19
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 13,
+       "gd": 3,
+       "gf": 17,
+       "pts": 18
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 13,
+       "gd": -2,
+       "gf": 18,
+       "pts": 18
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 13,
+       "gd": -3,
+       "gf": 14,
+       "pts": 17
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 13,
+       "gd": -9,
+       "gf": 15,
+       "pts": 15
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 13,
+       "gd": -5,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 13,
+       "gd": -3,
+       "gf": 13,
+       "pts": 12
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 13,
+       "gd": -9,
+       "gf": 17,
+       "pts": 12
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 13,
+       "gd": -12,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 13,
+       "gd": -14,
+       "gf": 15,
+       "pts": 8
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 13,
+       "gd": -17,
+       "gf": 15,
+       "pts": 7
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Premier League",
+    "headline": [
+     "15th v 4th",
+     "10 points apart"
+    ]
+   }
+  },
+  "10": {
+   "league": "laliga",
+   "event": "401882777",
+   "note": "Villarreal vs Real Sociedad, 2026-12-05T17:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "LaLiga",
+    "strap": "10th v 6th in the LaLiga",
+    "mod": {
+     "type": "table",
+     "title": "LaLiga · as it stands",
+     "h": "102",
+     "a": "89",
+     "rows": [
+      {
+       "id": "83",
+       "n": "Barcelona",
+       "p": 15,
+       "gd": 41,
+       "gf": 58,
+       "pts": 42
+      },
+      {
+       "id": "86",
+       "n": "Real Madrid",
+       "p": 15,
+       "gd": 25,
+       "gf": 38,
+       "pts": 36
+      },
+      {
+       "id": "1068",
+       "n": "Atlético",
+       "p": 15,
+       "gd": 16,
+       "gf": 30,
+       "pts": 34
+      },
+      {
+       "id": "244",
+       "n": "Betis",
+       "p": 14,
+       "gd": 4,
+       "gf": 21,
+       "pts": 27
+      },
+      {
+       "id": "243",
+       "n": "Sevilla",
+       "p": 14,
+       "gd": 0,
+       "gf": 22,
+       "pts": 22
+      },
+      {
+       "id": "89",
+       "n": "Real Sociedad",
+       "p": 15,
+       "gd": -6,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "96",
+       "n": "Alavés",
+       "p": 15,
+       "gd": 1,
+       "gf": 22,
+       "pts": 20
+      },
+      {
+       "id": "87",
+       "n": "Racing",
+       "p": 15,
+       "gd": -11,
+       "gf": 24,
+       "pts": 20
+      },
+      {
+       "id": "93",
+       "n": "Athletic",
+       "p": 13,
+       "gd": 4,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "102",
+       "n": "Villarreal",
+       "p": 14,
+       "gd": 2,
+       "gf": 21,
+       "pts": 18
+      },
+      {
+       "id": "90",
+       "n": "Deportivo",
+       "p": 15,
+       "gd": -4,
+       "gf": 19,
+       "pts": 18
+      },
+      {
+       "id": "88",
+       "n": "Espanyol",
+       "p": 15,
+       "gd": 0,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "97",
+       "n": "Osasuna",
+       "p": 14,
+       "gd": -10,
+       "gf": 14,
+       "pts": 16
+      },
+      {
+       "id": "101",
+       "n": "Rayo",
+       "p": 13,
+       "gd": -6,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "85",
+       "n": "Celta Vigo",
+       "p": 14,
+       "gd": -2,
+       "gf": 12,
+       "pts": 13
+      },
+      {
+       "id": "94",
+       "n": "Valencia",
+       "p": 14,
+       "gd": -11,
+       "gf": 10,
+       "pts": 13
+      },
+      {
+       "id": "2922",
+       "n": "Getafe",
+       "p": 14,
+       "gd": -13,
+       "gf": 8,
+       "pts": 13
+      },
+      {
+       "id": "1538",
+       "n": "Levante",
+       "p": 14,
+       "gd": -7,
+       "gf": 18,
+       "pts": 12
+      },
+      {
+       "id": "3751",
+       "n": "Elche",
+       "p": 14,
+       "gd": -7,
+       "gf": 17,
+       "pts": 11
+      },
+      {
+       "id": "99",
+       "n": "Málaga",
+       "p": 14,
+       "gd": -16,
+       "gf": 12,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "LaLiga",
+    "headline": [
+     "10th v 6th",
+     "4 points apart"
+    ]
+   }
+  },
+  "11": {
+   "league": "bundesliga",
+   "event": "401884714",
+   "note": "Eintracht Frankfurt vs Werder Bremen, 2026-12-05T17:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "European places",
+    "strap": "6th v 7th, 3 points apart",
+    "mod": {
+     "type": "table",
+     "title": "Bundesliga · as it stands",
+     "h": "125",
+     "a": "137",
+     "rows": [
+      {
+       "id": "132",
+       "n": "Bayern",
+       "p": 12,
+       "gd": 21,
+       "gf": 31,
+       "pts": 26
+      },
+      {
+       "id": "124",
+       "n": "Dortmund",
+       "p": 11,
+       "gd": 9,
+       "gf": 18,
+       "pts": 24
+      },
+      {
+       "id": "126",
+       "n": "Freiburg",
+       "p": 11,
+       "gd": 11,
+       "gf": 23,
+       "pts": 23
+      },
+      {
+       "id": "11420",
+       "n": "RB Leipzig",
+       "p": 11,
+       "gd": 18,
+       "gf": 34,
+       "pts": 22
+      },
+      {
+       "id": "131",
+       "n": "Leverkusen",
+       "p": 11,
+       "gd": 8,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "137",
+       "n": "Bremen",
+       "p": 11,
+       "gd": 6,
+       "gf": 24,
+       "pts": 19
+      },
+      {
+       "id": "125",
+       "n": "Frankfurt",
+       "p": 11,
+       "gd": -4,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "3841",
+       "n": "Augsburg",
+       "p": 11,
+       "gd": 6,
+       "gf": 27,
+       "pts": 15
+      },
+      {
+       "id": "134",
+       "n": "Stuttgart",
+       "p": 11,
+       "gd": 0,
+       "gf": 17,
+       "pts": 14
+      },
+      {
+       "id": "122",
+       "n": "Cologne",
+       "p": 11,
+       "gd": 1,
+       "gf": 16,
+       "pts": 13
+      },
+      {
+       "id": "3307",
+       "n": "Paderborn",
+       "p": 12,
+       "gd": -1,
+       "gf": 16,
+       "pts": 13
+      },
+      {
+       "id": "2950",
+       "n": "Mainz",
+       "p": 11,
+       "gd": -2,
+       "gf": 21,
+       "pts": 13
+      },
+      {
+       "id": "10388",
+       "n": "Elversberg",
+       "p": 11,
+       "gd": -7,
+       "gf": 17,
+       "pts": 13
+      },
+      {
+       "id": "127",
+       "n": "Hamburg",
+       "p": 11,
+       "gd": -14,
+       "gf": 10,
+       "pts": 13
+      },
+      {
+       "id": "7911",
+       "n": "Hoffenheim",
+       "p": 11,
+       "gd": -6,
+       "gf": 16,
+       "pts": 12
+      },
+      {
+       "id": "133",
+       "n": "Schalke",
+       "p": 11,
+       "gd": -13,
+       "gf": 6,
+       "pts": 7
+      },
+      {
+       "id": "598",
+       "n": "Union Berlin",
+       "p": 11,
+       "gd": -19,
+       "gf": 9,
+       "pts": 7
+      },
+      {
+       "id": "268",
+       "n": "Gladbach",
+       "p": 11,
+       "gd": -14,
+       "gf": 15,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "European places",
+    "headline": [
+     "6th v 7th",
+     "3 points apart"
+    ]
+   }
   },
   "13": {
    "league": "epl",
