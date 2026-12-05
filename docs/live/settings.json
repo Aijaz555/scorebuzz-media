@@ -461,10 +461,173 @@
    }
   },
   "4": {
-   "league": "facup",
-   "event": "401933789",
-   "note": "Dover Athletic vs Leicester City, 2026-12-05T17:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "eredivisie",
+   "event": "401875527",
+   "note": "AZ Alkmaar vs PSV Eindhoven, 2026-12-05T19:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Title race",
+    "strap": "PSV lead AZ Alkmaar by 5 before kick-off",
+    "mod": {
+     "type": "table",
+     "title": "Eredivisie · as it stands",
+     "h": "140",
+     "a": "148",
+     "rows": [
+      {
+       "id": "148",
+       "n": "PSV",
+       "p": 14,
+       "gd": 32,
+       "gf": 48,
+       "pts": 32
+      },
+      {
+       "id": "152",
+       "n": "FC Twente",
+       "p": 14,
+       "gd": 20,
+       "gf": 33,
+       "pts": 30
+      },
+      {
+       "id": "139",
+       "n": "Ajax",
+       "p": 14,
+       "gd": 20,
+       "gf": 36,
+       "pts": 29
+      },
+      {
+       "id": "140",
+       "n": "AZ Alkmaar",
+       "p": 14,
+       "gd": 12,
+       "gf": 30,
+       "pts": 27
+      },
+      {
+       "id": "146",
+       "n": "Heerenveen",
+       "p": 14,
+       "gd": 11,
+       "gf": 29,
+       "pts": 27
+      },
+      {
+       "id": "142",
+       "n": "Feyenoord",
+       "p": 15,
+       "gd": 17,
+       "gf": 39,
+       "pts": 26
+      },
+      {
+       "id": "143",
+       "n": "Fortuna",
+       "p": 14,
+       "gd": 0,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "3736",
+       "n": "Cambuur",
+       "p": 14,
+       "gd": -1,
+       "gf": 30,
+       "pts": 19
+      },
+      {
+       "id": "3706",
+       "n": "Go Ahead Eagles",
+       "p": 14,
+       "gd": -8,
+       "gf": 24,
+       "pts": 17
+      },
+      {
+       "id": "2566",
+       "n": "Excelsior",
+       "p": 14,
+       "gd": -11,
+       "gf": 20,
+       "pts": 17
+      },
+      {
+       "id": "145",
+       "n": "FC Groningen",
+       "p": 15,
+       "gd": -1,
+       "gf": 32,
+       "pts": 17
+      },
+      {
+       "id": "2565",
+       "n": "PEC Zwolle",
+       "p": 14,
+       "gd": -9,
+       "gf": 17,
+       "pts": 16
+      },
+      {
+       "id": "153",
+       "n": "FC Utrecht",
+       "p": 14,
+       "gd": -13,
+       "gf": 27,
+       "pts": 15
+      },
+      {
+       "id": "147",
+       "n": "NEC",
+       "p": 14,
+       "gd": -5,
+       "gf": 21,
+       "pts": 14
+      },
+      {
+       "id": "151",
+       "n": "Sparta",
+       "p": 14,
+       "gd": -12,
+       "gf": 24,
+       "pts": 13
+      },
+      {
+       "id": "3735",
+       "n": "Telstar",
+       "p": 15,
+       "gd": -10,
+       "gf": 20,
+       "pts": 11
+      },
+      {
+       "id": "2726",
+       "n": "ADO Den Haag",
+       "p": 14,
+       "gd": -13,
+       "gf": 19,
+       "pts": 9
+      },
+      {
+       "id": "156",
+       "n": "Willem II",
+       "p": 15,
+       "gd": -29,
+       "gf": 14,
+       "pts": 7
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Title race",
+    "headline": [
+     "8 clear",
+     "or back to 2?"
+    ]
+   }
   },
   "5": {
    "league": "nhl",
