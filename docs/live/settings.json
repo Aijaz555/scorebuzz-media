@@ -775,55 +775,6 @@
     ]
    }
   },
-  "7": {
-   "league": "nba",
-   "event": "401909451",
-   "note": "Dallas Mavericks vs San Antonio Spurs, 2026-12-05T02:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: SA leads series 2-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-9",
-       "a": "18-5"
-      },
-      {
-       "k": "West seed",
-       "h": "7th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLL",
-       "a": "LWWLW"
-      }
-     ],
-     "note": "Season series: SA leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "SA leads series 2-0"
-    ]
-   }
-  },
   "8": {
    "league": "nhl",
    "event": "401892858",
