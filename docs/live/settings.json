@@ -195,51 +195,171 @@
  },
  "slots": {
   "1": {
-   "league": "nhl",
-   "event": "401892859",
-   "note": "Boston Bruins vs Detroit Red Wings, 2026-12-05T18:00:00Z",
+   "league": "eredivisie",
+   "event": "401875526",
+   "note": "Fortuna Sittard vs PEC Zwolle, 2026-12-05T20:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: BOS leads series 1-0",
+    "tag": "Eredivisie",
+    "strap": "7th v 13th in the Eredivisie",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "Eredivisie · as it stands",
+     "h": "143",
+     "a": "2565",
      "rows": [
       {
-       "k": "Record",
-       "h": "16-10-1",
-       "a": "10-15-3"
+       "id": "148",
+       "n": "PSV",
+       "p": 14,
+       "gd": 32,
+       "gf": 48,
+       "pts": 32
       },
       {
-       "k": "East seed",
-       "h": "6th",
-       "a": "15th"
+       "id": "152",
+       "n": "FC Twente",
+       "p": 14,
+       "gd": 20,
+       "gf": 33,
+       "pts": 30
       },
       {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L3"
+       "id": "139",
+       "n": "Ajax",
+       "p": 14,
+       "gd": 20,
+       "gf": 36,
+       "pts": 29
       },
       {
-       "k": "Last 10",
-       "h": "4-6-0",
-       "a": "3-7-0"
+       "id": "140",
+       "n": "AZ Alkmaar",
+       "p": 14,
+       "gd": 12,
+       "gf": 30,
+       "pts": 27
       },
       {
-       "k": "Last 5",
-       "h": "WLLWL",
-       "a": "WWLLL"
+       "id": "146",
+       "n": "Heerenveen",
+       "p": 14,
+       "gd": 11,
+       "gf": 29,
+       "pts": 27
+      },
+      {
+       "id": "142",
+       "n": "Feyenoord",
+       "p": 15,
+       "gd": 17,
+       "gf": 39,
+       "pts": 26
+      },
+      {
+       "id": "143",
+       "n": "Fortuna",
+       "p": 14,
+       "gd": 0,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "3736",
+       "n": "Cambuur",
+       "p": 14,
+       "gd": -1,
+       "gf": 30,
+       "pts": 19
+      },
+      {
+       "id": "3706",
+       "n": "Go Ahead Eagles",
+       "p": 14,
+       "gd": -8,
+       "gf": 24,
+       "pts": 17
+      },
+      {
+       "id": "2566",
+       "n": "Excelsior",
+       "p": 14,
+       "gd": -11,
+       "gf": 20,
+       "pts": 17
+      },
+      {
+       "id": "145",
+       "n": "FC Groningen",
+       "p": 15,
+       "gd": -1,
+       "gf": 32,
+       "pts": 17
+      },
+      {
+       "id": "147",
+       "n": "NEC",
+       "p": 15,
+       "gd": -2,
+       "gf": 24,
+       "pts": 17
+      },
+      {
+       "id": "2565",
+       "n": "PEC Zwolle",
+       "p": 14,
+       "gd": -9,
+       "gf": 17,
+       "pts": 16
+      },
+      {
+       "id": "153",
+       "n": "FC Utrecht",
+       "p": 14,
+       "gd": -13,
+       "gf": 27,
+       "pts": 15
+      },
+      {
+       "id": "151",
+       "n": "Sparta",
+       "p": 15,
+       "gd": -15,
+       "gf": 24,
+       "pts": 13
+      },
+      {
+       "id": "3735",
+       "n": "Telstar",
+       "p": 15,
+       "gd": -10,
+       "gf": 20,
+       "pts": 11
+      },
+      {
+       "id": "2726",
+       "n": "ADO Den Haag",
+       "p": 14,
+       "gd": -13,
+       "gf": 19,
+       "pts": 9
+      },
+      {
+       "id": "156",
+       "n": "Willem II",
+       "p": 15,
+       "gd": -29,
+       "gf": 14,
+       "pts": 7
       }
-     ],
-     "note": "Season series: BOS leads series 1-0"
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "Eredivisie",
     "headline": [
-     "Meeting two",
-     "BOS leads series 1-0"
+     "7th v 13th",
+     "7 points apart"
     ]
    }
   },
