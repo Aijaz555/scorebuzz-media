@@ -241,123 +241,51 @@
    }
   },
   "5": {
-   "league": "par",
-   "event": "401888554",
-   "note": "2 de Mayo vs Nacional Asunción, 2026-12-05T21:00:00Z",
+   "league": "nhl",
+   "event": "401892868",
+   "note": "Minnesota Wild vs Philadelphia Flyers, 2026-12-06T01:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Paraguayan Primera División",
-    "strap": "6th v 3rd in the Paraguayan Primera División",
+    "tag": "Season series",
+    "strap": "Season series: MIN leads series 1-0",
     "mod": {
-     "type": "table",
-     "title": "Paraguayan Primera División · as it stands",
-     "h": "6097",
-     "a": "5584",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "2675",
-       "n": "Olimpia",
-       "p": 22,
-       "gd": 27,
-       "gf": 44,
-       "pts": 51
+       "k": "Record",
+       "h": "20-5-6",
+       "a": "10-15-6"
       },
       {
-       "id": "2670",
-       "n": "Libertad",
-       "p": 21,
-       "gd": 11,
-       "gf": 33,
-       "pts": 39
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "13th"
       },
       {
-       "id": "5584",
-       "n": "Nacional",
-       "p": 21,
-       "gd": 16,
-       "gf": 31,
-       "pts": 38
+       "k": "Streak",
+       "h": "W2",
+       "a": "L3"
       },
       {
-       "id": "7385",
-       "n": "Guaraní",
-       "p": 22,
-       "gd": 6,
-       "gf": 26,
-       "pts": 36
+       "k": "Last 10",
+       "h": "6-2-2",
+       "a": "5-5-0"
       },
       {
-       "id": "7466",
-       "n": "Trinidense",
-       "p": 22,
-       "gd": 11,
-       "gf": 34,
-       "pts": 35
-      },
-      {
-       "id": "6097",
-       "n": "2 de Mayo",
-       "p": 21,
-       "gd": -5,
-       "gf": 20,
-       "pts": 31
-      },
-      {
-       "id": "2671",
-       "n": "Cerro Porteño",
-       "p": 22,
-       "gd": 2,
-       "gf": 28,
-       "pts": 31
-      },
-      {
-       "id": "5583",
-       "n": "Luqueño",
-       "p": 22,
-       "gd": -8,
-       "gf": 29,
-       "pts": 25
-      },
-      {
-       "id": "21313",
-       "n": "Ameliano",
-       "p": 21,
-       "gd": -11,
-       "gf": 21,
-       "pts": 22
-      },
-      {
-       "id": "22517",
-       "n": "Dep. Recoleta",
-       "p": 22,
-       "gd": -13,
-       "gf": 26,
-       "pts": 20
-      },
-      {
-       "id": "10080",
-       "n": "Rubio Ñú",
-       "p": 22,
-       "gd": -19,
-       "gf": 25,
-       "pts": 17
-      },
-      {
-       "id": "17671",
-       "n": "San Lorenzo",
-       "p": 22,
-       "gd": -17,
-       "gf": 20,
-       "pts": 15
+       "k": "Last 5",
+       "h": "LLLWW",
+       "a": "LWLLL"
       }
-     ]
+     ],
+     "note": "Season series: MIN leads series 1-0"
     }
    },
    "th": {
-    "tag": "Paraguayan Primera División",
+    "tag": "Season series",
     "headline": [
-     "6th v 3rd",
-     "7 points apart"
+     "Meeting two",
+     "MIN leads series 1-0"
     ]
    }
   },
@@ -518,159 +446,6 @@
    "note": "Deportivo Cali vs América de Cali, 2026-12-06T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "11": {
-   "league": "chi",
-   "event": "401850713",
-   "note": "Palestino vs Everton CD, 2026-12-05T21:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Chilean Primera División",
-    "strap": "10th v 5th in the Chilean Primera División",
-    "mod": {
-     "type": "table",
-     "title": "Chilean Primera División · as it stands",
-     "h": "4422",
-     "a": "4129",
-     "rows": [
-      {
-       "id": "2688",
-       "n": "Colo Colo",
-       "p": 29,
-       "gd": 32,
-       "gf": 64,
-       "pts": 65
-      },
-      {
-       "id": "4139",
-       "n": "U de Chile",
-       "p": 29,
-       "gd": 30,
-       "gf": 53,
-       "pts": 57
-      },
-      {
-       "id": "885",
-       "n": "U Católica",
-       "p": 29,
-       "gd": 17,
-       "gf": 58,
-       "pts": 52
-      },
-      {
-       "id": "8186",
-       "n": "Coquimbo",
-       "p": 29,
-       "gd": 6,
-       "gf": 44,
-       "pts": 44
-      },
-      {
-       "id": "4129",
-       "n": "Everton CD",
-       "p": 29,
-       "gd": 7,
-       "gf": 46,
-       "pts": 41
-      },
-      {
-       "id": "4137",
-       "n": "La Serena",
-       "p": 29,
-       "gd": -1,
-       "gf": 44,
-       "pts": 41
-      },
-      {
-       "id": "7427",
-       "n": "Ñublense",
-       "p": 29,
-       "gd": -7,
-       "gf": 36,
-       "pts": 41
-      },
-      {
-       "id": "19195",
-       "n": "Limache",
-       "p": 29,
-       "gd": 5,
-       "gf": 50,
-       "pts": 40
-      },
-      {
-       "id": "8110",
-       "n": "Concepcion",
-       "p": 29,
-       "gd": -4,
-       "gf": 31,
-       "pts": 39
-      },
-      {
-       "id": "4422",
-       "n": "Palestino",
-       "p": 29,
-       "gd": -1,
-       "gf": 40,
-       "pts": 38
-      },
-      {
-       "id": "4134",
-       "n": "Huachipato",
-       "p": 29,
-       "gd": -7,
-       "gf": 36,
-       "pts": 37
-      },
-      {
-       "id": "4138",
-       "n": "Audax Italiano",
-       "p": 29,
-       "gd": -8,
-       "gf": 32,
-       "pts": 33
-      },
-      {
-       "id": "6072",
-       "n": "O'Higgins",
-       "p": 29,
-       "gd": -11,
-       "gf": 34,
-       "pts": 32
-      },
-      {
-       "id": "4133",
-       "n": "Cobresal",
-       "p": 29,
-       "gd": -12,
-       "gf": 42,
-       "pts": 30
-      },
-      {
-       "id": "10144",
-       "n": "Unión La Calera",
-       "p": 29,
-       "gd": -17,
-       "gf": 27,
-       "pts": 30
-      },
-      {
-       "id": "5362",
-       "n": "U Concepción",
-       "p": 29,
-       "gd": -29,
-       "gf": 25,
-       "pts": 26
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Chilean Primera División",
-    "headline": [
-     "10th v 5th",
-     "3 points apart"
-    ]
-   }
-  },
   "12": {
    "league": "nhl",
    "event": "401892867",
@@ -717,127 +492,6 @@
     "headline": [
      "Meeting two",
      "VGK leads series 1-0"
-    ]
-   }
-  },
-  "13": {
-   "league": "par",
-   "event": "401888553",
-   "note": "Sportivo Ameliano vs Libertad, 2026-12-05T21:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Paraguayan Primera División",
-    "strap": "9th v 2nd in the Paraguayan Primera División",
-    "mod": {
-     "type": "table",
-     "title": "Paraguayan Primera División · as it stands",
-     "h": "21313",
-     "a": "2670",
-     "rows": [
-      {
-       "id": "2675",
-       "n": "Olimpia",
-       "p": 22,
-       "gd": 27,
-       "gf": 44,
-       "pts": 51
-      },
-      {
-       "id": "2670",
-       "n": "Libertad",
-       "p": 21,
-       "gd": 11,
-       "gf": 33,
-       "pts": 39
-      },
-      {
-       "id": "5584",
-       "n": "Nacional",
-       "p": 21,
-       "gd": 16,
-       "gf": 31,
-       "pts": 38
-      },
-      {
-       "id": "7385",
-       "n": "Guaraní",
-       "p": 22,
-       "gd": 6,
-       "gf": 26,
-       "pts": 36
-      },
-      {
-       "id": "7466",
-       "n": "Trinidense",
-       "p": 22,
-       "gd": 11,
-       "gf": 34,
-       "pts": 35
-      },
-      {
-       "id": "6097",
-       "n": "2 de Mayo",
-       "p": 21,
-       "gd": -5,
-       "gf": 20,
-       "pts": 31
-      },
-      {
-       "id": "2671",
-       "n": "Cerro Porteño",
-       "p": 22,
-       "gd": 2,
-       "gf": 28,
-       "pts": 31
-      },
-      {
-       "id": "5583",
-       "n": "Luqueño",
-       "p": 22,
-       "gd": -8,
-       "gf": 29,
-       "pts": 25
-      },
-      {
-       "id": "21313",
-       "n": "Ameliano",
-       "p": 21,
-       "gd": -11,
-       "gf": 21,
-       "pts": 22
-      },
-      {
-       "id": "22517",
-       "n": "Dep. Recoleta",
-       "p": 22,
-       "gd": -13,
-       "gf": 26,
-       "pts": 20
-      },
-      {
-       "id": "10080",
-       "n": "Rubio Ñú",
-       "p": 22,
-       "gd": -19,
-       "gf": 25,
-       "pts": 17
-      },
-      {
-       "id": "17671",
-       "n": "San Lorenzo",
-       "p": 22,
-       "gd": -17,
-       "gf": 20,
-       "pts": 15
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Paraguayan Primera División",
-    "headline": [
-     "9th v 2nd",
-     "17 points apart"
     ]
    }
   },
