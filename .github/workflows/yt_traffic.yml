@@ -1,0 +1,22 @@
+name: YouTube traffic sources
+# Read-only: traffic sources, search terms and countries per channel. See tools/live/yt_traffic.js.
+on:
+  workflow_dispatch:
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: [scorebuzz, football]
+    env:
+      YT_CLIENT_ID: ${{ matrix.channel == 'football' && '780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com' || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ matrix.channel == 'football' && secrets.YT_CLIENT_SECRET_FOOTBALL || secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ matrix.channel == 'football' && secrets.YT_REFRESH_TOKEN_FOOTBALL || secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/live/yt_traffic.js
