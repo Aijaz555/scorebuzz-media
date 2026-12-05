@@ -274,6 +274,7 @@ async function slotTick() {
     window.__fitRemote = c.fit || {}; fit();
     if (window.__reloadSeen === undefined) window.__reloadSeen = c.reload ?? null; else if ((c.reload ?? null) !== window.__reloadSeen) location.reload();
     const sl = (c.slots || {})[SLOT];
+    if (sl && (sl.multi || sl.page === 'f1') && !sl.event) { location.reload(); return; }   // all-games board: back through app.html, which hands it to multi.html
     if (!sl || !sl.event) { $('app').innerHTML = '<div class="err">ScoreBuzz live scoreboard · next game coming up</div>'; event = null; return; }
     if (sl.league !== 'nba' || c.nbaPage === false) { location.replace(`dark.html${location.search}`); return; }
     noSite = sl.sbtrk === 0;

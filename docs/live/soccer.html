@@ -352,6 +352,7 @@ async function slotTick() {
     window.__fitRemote = c.fit || {}; fit();
     if (window.__reloadSeen === undefined) window.__reloadSeen = c.reload ?? null; else if ((c.reload ?? null) !== window.__reloadSeen) location.reload();
     const sl = (c.slots || {})[SLOT];
+    if (sl && (sl.multi || sl.page === 'f1') && !sl.event) { location.reload(); return; }   // all-games board: back through app.html, which hands it to multi.html
     if (!sl || !sl.event) { $('app').innerHTML = '<div class="err">ScoreBuzz live scoreboard · next game coming up</div>'; event = null; return; }
     // not football any more, or switched off: back to the main overlay, which picks the right page
     if (!PATH[sl.league] || c.soccerPage === false || (Array.isArray(c.soccerLeagues) && !c.soccerLeagues.includes(sl.league))) { location.replace(`index.html${location.search}`); return; }

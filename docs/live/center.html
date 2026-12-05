@@ -852,6 +852,7 @@ async function slotTick() {
     window.__fitRemote = c.fit || {}; fit();
     if (window.__reloadSeen === undefined) window.__reloadSeen = c.reload ?? null; else if ((c.reload ?? null) !== window.__reloadSeen) location.reload();
     const sl = SLOT ? (c.slots || {})[SLOT] : c.pin;      // no slot number = the "ScoreBuzz Main" project, whose game is settings "pin"
+    if (sl && (sl.multi || sl.page === 'f1') && !sl.event) { location.reload(); return; }   // all-games board: back through app.html, which hands it to multi.html
     if (!sl || !sl.event) { $('app').innerHTML = '<div class="err">ScoreBuzz live scoreboard · next game coming up</div>'; event = null; return; }
     // this layout is on air for the leagues in settings "centerLeagues" ("centerPage": false = off): anything else goes back through app.html
     if (!SPORT[sl.league] || c.centerPage === false || !(c.centerLeagues || []).includes(sl.league)) { location.reload(); return; }
