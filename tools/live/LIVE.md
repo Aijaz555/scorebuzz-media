@@ -1101,3 +1101,5 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   Both channels ran out of YouTube API quota on 5-6 Dec (thumbnails, tags and the unlist job all refused from ~21:45 UTC).
   Per stream: tags 50 + titles in the local language 50 + replay chapters 50 + thumbnail 50 + unlist 50 + polls. Replay
   chapters (yt_vod.js) are switched off to save quota.
+- 6 Dec 2026 12:52 PKT (owner): back to main first for EVERY league: "anytime main channel is free first start on main no matter
+  what league it is, when its full then go to extra". `streams.mainFirst` is no longer used by the planner.

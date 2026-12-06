@@ -266,8 +266,10 @@ async function games(extra) {
     // owner, 6 Dec 2026: the top leagues (settings streams.mainFirst: the big five, MLS, European club competitions, NBA, NHL,
     // NFL, MLB, college football) go to the main channel first and to Extra only when main is full; every other league goes
     // to ScoreBuzz Extra first and to main only when Extra is full
-    const topLg = !Array.isArray(cfg.mainFirst) || cfg.mainFirst.includes(g.league);
-    const order = g.board ? [MAIN] : topLg ? [MAIN, OVER] : [OVER, MAIN];
+    // owner, 6 Dec 2026 12:52 PKT (replaces the rule above): "anytime main channel is free first start on main no matter what
+    // league it is, when its full then go to extra" (J1 did well on main on 5 Dec). The top leagues still rank first for the
+    // places (league order), so they are placed before the others. streams.mainFirst is kept but no longer used.
+    const order = g.board ? [MAIN] : [MAIN, OVER];
     for (const c of order.filter(Boolean)) {
       if (c.max && chUsed(c) >= c.max) continue;
       if (isUS(g.league) && usUsed(c) >= usCap(c)) continue;
