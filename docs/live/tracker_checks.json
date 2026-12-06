@@ -1,14 +1,4 @@
 {
- "401909968": {
-  "slot": "1",
-  "league": "nba",
-  "game": "Raptors v Celtics",
-  "url": "https://scorebuzz.net/basketball/nba/raptors-vs-celtics-401909968/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-12T02:18:55+00:00"
- },
  "401909966": {
   "slot": "2",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-12-06T18:13:33+00:00"
+ },
+ "401873101": {
+  "slot": "4",
+  "league": "nfl",
+  "game": "Buccaneers v Chargers",
+  "url": "https://scorebuzz.net/american-football/nfl/buccaneers-vs-chargers-401873101/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T18:25:32+00:00"
  }
 }
