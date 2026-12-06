@@ -2929,16 +2929,6 @@
   "reason": "no tracker card on the match page",
   "at": "2026-12-06T17:52:29+00:00"
  },
- "401873101": {
-  "slot": "4",
-  "league": "nfl",
-  "game": "Buccaneers v Chargers",
-  "url": "https://scorebuzz.net/american-football/nfl/buccaneers-vs-chargers-401873101/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 44)",
-  "at": "2026-12-06T18:53:00+00:00"
- },
  "401873100": {
   "slot": "12",
   "league": "nfl",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 47)",
   "at": "2026-12-06T19:24:03+00:00"
+ },
+ "401873101": {
+  "slot": "4",
+  "league": "nfl",
+  "game": "Buccaneers v Chargers",
+  "url": "https://scorebuzz.net/american-football/nfl/buccaneers-vs-chargers-401873101/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 21)",
+  "at": "2026-12-06T19:33:41+00:00"
  }
 }
