@@ -2,6 +2,10 @@ name: YouTube broadcasts (upcoming and live)
 # Read-only list of upcoming and live broadcasts per channel. See tools/live/yt_broadcasts.js.
 on:
   workflow_dispatch:
+    inputs:
+      ids:
+        description: Video ids to look up (comma separated)
+        required: false
 jobs:
   stats:
     runs-on: ubuntu-latest
@@ -11,6 +15,7 @@ jobs:
       matrix:
         channel: [scorebuzz, football]
     env:
+      IDS: ${{ inputs.ids }}
       YT_CLIENT_ID: ${{ matrix.channel == 'football' && '780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com' || secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ matrix.channel == 'football' && secrets.YT_CLIENT_SECRET_FOOTBALL || secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ matrix.channel == 'football' && secrets.YT_REFRESH_TOKEN_FOOTBALL || secrets.YT_REFRESH_TOKEN }}

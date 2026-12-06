@@ -6,6 +6,11 @@ const { YT_CLIENT_ID: id, YT_CLIENT_SECRET: secret, YT_REFRESH_TOKEN: refresh } 
   const t = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({ client_id: id, client_secret: secret, refresh_token: refresh, grant_type: 'refresh_token' }) })).json();
   if (!t.access_token) { console.log(`::error::oauth ${t.error}`); process.exit(1); }
+  if (process.env.IDS) {      // look up given video ids: status, privacy, live times
+    const j = await (await fetch(`https://www.googleapis.com/youtube/v3/videos?part=snippet,status,liveStreamingDetails&id=${process.env.IDS}`, { headers: { authorization: `Bearer ${t.access_token}` } })).json();
+    for (const v of j.items || []) console.log(`VID ${v.id} | ${v.snippet.liveBroadcastContent} | ${v.status.privacyStatus}/${v.status.uploadStatus} | ch ${v.snippet.channelTitle} | sched ${v.liveStreamingDetails?.scheduledStartTime || ''} | start ${v.liveStreamingDetails?.actualStartTime || ''} | end ${v.liveStreamingDetails?.actualEndTime || ''} | ${v.snippet.title}`);
+    if (j.error) console.log('ERR ' + j.error.message);
+  }
   for (const st of ['upcoming', 'active']) {
     let page = '';
     do {
