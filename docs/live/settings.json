@@ -123,15 +123,6 @@
    "note": "Grêmio vs Palmeiras, 2026-12-06T19:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "3": {
-   "league": "nba",
-   "event": null,
-   "multi": "nba",
-   "board": "nba",
-   "boardRank": "nba",
-   "note": "NBA all games, Sunday, December 6",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "4": {
    "league": "nfl",
    "event": "401873101",
@@ -550,6 +541,92 @@
     ]
    }
   },
+  "8": {
+   "league": "nfl",
+   "event": "401873104",
+   "note": "Arizona Cardinals vs Philadelphia Eagles, 2026-12-06T21:05:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Cardinals have lost four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "3-9",
+       "a": "4-7"
+      },
+      {
+       "k": "National Football seed",
+       "h": "16th",
+       "a": "12th"
+      },
+      {
+       "k": "Streak",
+       "h": "L4",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLL",
+       "a": "LLLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Four defeats in a row",
+     "can the Cardinals end it?"
+    ]
+   }
+  },
+  "9": {
+   "league": "nfl",
+   "event": "401873103",
+   "note": "Denver Broncos vs Miami Dolphins, 2026-12-06T21:05:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Dolphins have lost five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-3",
+       "a": "1-10"
+      },
+      {
+       "k": "American Football seed",
+       "h": "5th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L5"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "LLLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Five defeats in a row",
+     "can the Dolphins end it?"
+    ]
+   }
+  },
   "10": {
    "league": "ligue1",
    "event": "401876383",
@@ -718,12 +795,6 @@
      "1 point apart"
     ]
    }
-  },
-  "11": {
-   "league": "mls",
-   "event": "401937455",
-   "note": "Charlotte FC vs FC Cincinnati, 2026-12-06T17:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
   "12": {
    "league": "nfl",
