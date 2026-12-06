@@ -24,49 +24,7 @@
   "SUN"
  ],
  "top25": 15,
- "pin": {
-  "league": "nfl",
-  "event": "401873102",
-  "note": "Tennessee Titans vs Washington Commanders, 2026-12-06T18:00:00Z",
-  "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-  "angle": {
-   "tag": "Losing run",
-   "strap": "Titans have lost five in a row",
-   "mod": {
-    "type": "duel",
-    "title": "Tale of the tape",
-    "rows": [
-     {
-      "k": "Record",
-      "h": "1-10",
-      "a": "5-5-1"
-     },
-     {
-      "k": "Conf. seed",
-      "h": "16th",
-      "a": "10th"
-     },
-     {
-      "k": "Streak",
-      "h": "L5",
-      "a": "W3"
-     },
-     {
-      "k": "Last 5",
-      "h": "LLLLL",
-      "a": "WLWWW"
-     }
-    ]
-   }
-  },
-  "th": {
-   "tag": "Losing run",
-   "headline": [
-    "Five defeats in a row",
-    "can the Titans end it?"
-   ]
-  }
- },
+ "pin": null,
  "slots": {
   "1": {
    "league": "nhl",
@@ -163,48 +121,6 @@
     "headline": [
      "Seven wins in a row",
      "can the Patriots stop it?"
-    ]
-   }
-  },
-  "4": {
-   "league": "nfl",
-   "event": "401873101",
-   "note": "Tampa Bay Buccaneers vs Los Angeles Chargers, 2026-12-06T18:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Buccaneers 3-8, Chargers 1-10",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "3-8",
-       "a": "1-10"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "13th",
-       "a": "15th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLLL",
-       "a": "LLWLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "3-8 v 1-10"
     ]
    }
   },
@@ -839,6 +755,49 @@
     ]
    }
   },
+  "11": {
+   "league": "nfl",
+   "event": "401873106",
+   "note": "Minnesota Vikings vs Carolina Panthers, 2026-12-06T21:25:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Vikings 8-3, Panthers 6-5",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-3",
+       "a": "6-5"
+      },
+      {
+       "k": "National Football seed",
+       "h": "6th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLW",
+       "a": "LLWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "8-3 v 6-5",
+     "6th v 4th in the National Football"
+    ]
+   }
+  },
   "12": {
    "league": "nfl",
    "event": "401873100",
@@ -879,6 +838,55 @@
     "headline": [
      "Six wins in a row",
      "can the Jaguars stop it?"
+    ]
+   }
+  },
+  "13": {
+   "league": "nhl",
+   "event": "401892872",
+   "note": "St. Louis Blues vs Nashville Predators, 2026-12-06T22:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: NSH leads series 2-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-11-3",
+       "a": "15-8-6"
+      },
+      {
+       "k": "West seed",
+       "h": "8th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-3-1",
+       "a": "5-4-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLLW",
+       "a": "LWLWL"
+      }
+     ],
+     "note": "Season series: NSH leads series 2-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "NSH leads series 2-0"
     ]
    }
   },
