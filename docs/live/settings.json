@@ -65,7 +65,8 @@
     "Five defeats in a row",
     "can the Titans end it?"
    ]
-  }
+  },
+  "sbtrk": 0
  },
  "slots": {
   "2": {
@@ -1230,7 +1231,8 @@
      "Six wins in a row",
      "can the Jaguars stop it?"
     ]
-   }
+   },
+   "sbtrk": 0
   },
   "13": {
    "league": "laliga",
@@ -1459,7 +1461,8 @@
      "1st v 3rd",
      "in the National Football"
     ]
-   }
+   },
+   "sbtrk": 0
   },
   "15": {
    "league": "nfl",
@@ -1502,7 +1505,8 @@
      "6-5 v 8-3",
      "8th v 4th in the American Football"
     ]
-   }
+   },
+   "sbtrk": 0
   },
   "16": {
    "league": "nfl",
@@ -1545,7 +1549,8 @@
      "Four defeats in a row",
      "can the Falcons end it?"
     ]
-   }
+   },
+   "sbtrk": 0
   },
   "17": {
    "league": "nfl",
@@ -1588,7 +1593,8 @@
      "3-8 v 6-5",
      "15th v 8th in the National Football"
     ]
-   }
+   },
+   "sbtrk": 0
   }
  },
  "fit": {
