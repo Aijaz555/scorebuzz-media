@@ -53,8 +53,8 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_FOOTBALL }}
         run: node tools/live/yt_tags.js && (node tools/live/yt_local.js || true)
       # replays of finished streams get chapters and a written report (tools/live/yt_vod.js); never fails the job
-      - if: ${{ !inputs.try_titles }}
-        run: node tools/live/yt_vod.js || true
+      # 6 Dec 2026: replay chapters (tools/live/yt_vod.js) are off on both channels: both ran out of YouTube API quota, and the
+      # replays are unlisted after 24 h anyway. Put the step back to turn them on again.
       # ScoreBuzz Football channel (owner, 1 Dec 2026): the same two steps with that channel's login
       - if: ${{ !inputs.try_titles }}
         continue-on-error: true
@@ -62,4 +62,4 @@ jobs:
           YT_CLIENT_ID: 780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET_FOOTBALL }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_FOOTBALL }}
-        run: node tools/live/yt_tags.js && (node tools/live/yt_local.js || true) && (node tools/live/yt_vod.js || true)
+        run: node tools/live/yt_tags.js && (node tools/live/yt_local.js || true)
