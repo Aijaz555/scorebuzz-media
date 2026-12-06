@@ -1,14 +1,4 @@
 {
- "401892683": {
-  "slot": "1",
-  "league": "nhl",
-  "game": "Maple Leafs v Avalanche",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/maple-leafs-vs-avalanche-401892683/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 83)",
-  "at": "2026-11-11T02:07:49+00:00"
- },
  "401892688": {
   "slot": "4",
   "league": "nhl",
@@ -2998,5 +2988,15 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-12-06T00:57:50+00:00"
+ },
+ "401892868": {
+  "slot": "5",
+  "league": "nhl",
+  "game": "Wild v Flyers",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/wild-vs-flyers-401892868/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T01:16:19+00:00"
  }
 }
