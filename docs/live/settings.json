@@ -148,6 +148,54 @@
    },
    "sbtrk": 0
   },
+  "6": {
+   "league": "nhl",
+   "event": "401892870",
+   "note": "Vancouver Canucks vs Dallas Stars, 2026-12-06T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Canucks have lost six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "6-23-2",
+       "a": "17-9-2"
+      },
+      {
+       "k": "West seed",
+       "h": "16th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "L6",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-6-1",
+       "a": "7-3-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "LLWWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Six defeats in a row",
+     "can the Canucks end it?"
+    ]
+   }
+  },
   "7": {
    "league": "col",
    "event": "401937616",
@@ -254,10 +302,101 @@
    "sbtrk": 0
   },
   "10": {
-   "league": "col",
-   "event": "401937615",
-   "note": "Deportivo Cali vs América de Cali, 2026-12-06T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "nhl",
+   "event": "401892869",
+   "note": "Los Angeles Kings vs Utah Mammoth, 2026-12-06T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Kings 11-13-2, Mammoth 16-12-3",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-13-2",
+       "a": "16-12-3"
+      },
+      {
+       "k": "West seed",
+       "h": "15th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4-0",
+       "a": "6-4-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "WLWWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "11-13-2 v 16-12-3",
+     "15th v 7th in the West"
+    ]
+   }
+  },
+  "11": {
+   "league": "nba",
+   "event": "401909453",
+   "note": "Portland Trail Blazers vs Memphis Grizzlies, 2026-12-06T03:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: MEM leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-7",
+       "a": "15-8"
+      },
+      {
+       "k": "West seed",
+       "h": "5th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWLW",
+       "a": "WWLLL"
+      }
+     ],
+     "note": "Season series: MEM leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "MEM leads series 1-0"
+    ]
+   }
   },
   "12": {
    "league": "nhl",
@@ -308,6 +447,32 @@
     ]
    },
    "sbtrk": 0
+  },
+  "13": {
+   "league": "ligamx",
+   "event": "401931985",
+   "note": "Cruz Azul vs Toluca, 2026-12-06T03:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Semi-final · 2nd leg",
+    "strap": "Toluca lead 2–1 on aggregate",
+    "mod": {
+     "type": "agg",
+     "title": "Semi-final · 2nd leg",
+     "first": "1st leg: Toluca 2–1 Cruz Azul",
+     "base": [
+      1,
+      2
+     ]
+    }
+   },
+   "th": {
+    "tag": "Semi-final · 2nd leg",
+    "headline": [
+     "Toluca lead 2–1",
+     "can Cruz Azul turn it round?"
+    ]
+   }
   },
   "17": {
    "league": "nba",
