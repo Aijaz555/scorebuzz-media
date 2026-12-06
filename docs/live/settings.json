@@ -397,171 +397,171 @@
    }
   },
   "3": {
-   "league": "eredivisie",
-   "event": "401875524",
-   "note": "Heerenveen vs SC Cambuur, 2026-12-06T11:15:00Z",
+   "league": "tur",
+   "event": "401888230",
+   "note": "Besiktas vs Samsunspor, 2026-12-06T13:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Eredivisie",
-    "strap": "4th v 8th in the Eredivisie",
+    "tag": "Relegation fight",
+    "strap": "Samsunspor can leave the bottom three with a win",
     "mod": {
      "type": "table",
-     "title": "Eredivisie · as it stands",
-     "h": "146",
-     "a": "3736",
+     "title": "Turkish Süper Lig · as it stands",
+     "h": "1895",
+     "a": "11429",
      "rows": [
       {
-       "id": "148",
-       "n": "PSV",
-       "p": 15,
-       "gd": 33,
-       "gf": 50,
+       "id": "432",
+       "n": "Galatasaray",
+       "p": 14,
+       "gd": 14,
+       "gf": 33,
        "pts": 35
       },
       {
-       "id": "152",
-       "n": "FC Twente",
-       "p": 14,
+       "id": "997",
+       "n": "Trabzonspor",
+       "p": 13,
        "gd": 20,
-       "gf": 33,
-       "pts": 30
+       "gf": 28,
+       "pts": 31
       },
       {
-       "id": "139",
-       "n": "Ajax",
+       "id": "132335",
+       "n": "Amed SFK",
        "p": 14,
-       "gd": 20,
-       "gf": 36,
-       "pts": 29
-      },
-      {
-       "id": "146",
-       "n": "Heerenveen",
-       "p": 14,
-       "gd": 11,
-       "gf": 29,
-       "pts": 27
-      },
-      {
-       "id": "140",
-       "n": "AZ Alkmaar",
-       "p": 15,
-       "gd": 11,
+       "gd": 12,
        "gf": 31,
        "pts": 27
       },
       {
-       "id": "142",
-       "n": "Feyenoord",
-       "p": 15,
-       "gd": 17,
-       "gf": 39,
+       "id": "1895",
+       "n": "Besiktas",
+       "p": 13,
+       "gd": 13,
+       "gf": 28,
        "pts": 26
       },
       {
-       "id": "143",
-       "n": "Fortuna",
-       "p": 15,
-       "gd": 0,
-       "gf": 22,
+       "id": "436",
+       "n": "Fenerbahce",
+       "p": 14,
+       "gd": 22,
+       "gf": 36,
        "pts": 24
       },
       {
-       "id": "3736",
-       "n": "Cambuur",
+       "id": "7914",
+       "n": "Istanbul BB",
+       "p": 14,
+       "gd": 8,
+       "gf": 30,
+       "pts": 24
+      },
+      {
+       "id": "995",
+       "n": "Kocaelispor",
+       "p": 14,
+       "gd": 5,
+       "gf": 18,
+       "pts": 24
+      },
+      {
+       "id": "6870",
+       "n": "Kasimpasa",
+       "p": 13,
+       "gd": 6,
+       "gf": 21,
+       "pts": 23
+      },
+      {
+       "id": "7656",
+       "n": "Caykur Rizespor",
        "p": 14,
        "gd": -1,
-       "gf": 30,
-       "pts": 19
+       "gf": 20,
+       "pts": 20
       },
       {
-       "id": "3706",
-       "n": "Go Ahead Eagles",
-       "p": 14,
-       "gd": -8,
-       "gf": 24,
-       "pts": 17
+       "id": "789",
+       "n": "Goztepe",
+       "p": 13,
+       "gd": 3,
+       "gf": 23,
+       "pts": 18
       },
       {
-       "id": "2566",
-       "n": "Excelsior",
+       "id": "132334",
+       "n": "Çorum FK",
+       "p": 13,
+       "gd": -3,
+       "gf": 23,
+       "pts": 16
+      },
+      {
+       "id": "19267",
+       "n": "Erzurum",
        "p": 14,
        "gd": -11,
-       "gf": 20,
-       "pts": 17
-      },
-      {
-       "id": "145",
-       "n": "FC Groningen",
-       "p": 15,
-       "gd": -1,
-       "gf": 32,
-       "pts": 17
-      },
-      {
-       "id": "147",
-       "n": "NEC",
-       "p": 15,
-       "gd": -2,
-       "gf": 24,
-       "pts": 17
-      },
-      {
-       "id": "2565",
-       "n": "PEC Zwolle",
-       "p": 15,
-       "gd": -9,
-       "gf": 17,
-       "pts": 17
-      },
-      {
-       "id": "153",
-       "n": "FC Utrecht",
-       "p": 14,
-       "gd": -13,
-       "gf": 27,
+       "gf": 12,
        "pts": 15
       },
       {
-       "id": "151",
-       "n": "Sparta",
-       "p": 15,
-       "gd": -15,
-       "gf": 24,
+       "id": "7648",
+       "n": "Konyaspor",
+       "p": 14,
+       "gd": -7,
+       "gf": 12,
+       "pts": 14
+      },
+      {
+       "id": "996",
+       "n": "Genclerbirli",
+       "p": 13,
+       "gd": -10,
+       "gf": 14,
+       "pts": 14
+      },
+      {
+       "id": "9078",
+       "n": "Alanyaspor",
+       "p": 14,
+       "gd": -11,
+       "gf": 12,
        "pts": 13
       },
       {
-       "id": "3735",
-       "n": "Telstar",
-       "p": 15,
-       "gd": -10,
-       "gf": 20,
-       "pts": 11
+       "id": "11429",
+       "n": "Samsunspor",
+       "p": 13,
+       "gd": -14,
+       "gf": 15,
+       "pts": 10
       },
       {
-       "id": "2726",
-       "n": "ADO Den Haag",
+       "id": "20070",
+       "n": "Gaziantep",
        "p": 14,
-       "gd": -13,
-       "gf": 19,
-       "pts": 9
+       "gd": -14,
+       "gf": 10,
+       "pts": 8
       },
       {
-       "id": "156",
-       "n": "Willem II",
-       "p": 15,
-       "gd": -29,
-       "gf": 14,
-       "pts": 7
+       "id": "20729",
+       "n": "Eyupspor",
+       "p": 13,
+       "gd": -32,
+       "gf": 4,
+       "pts": 3
       }
      ]
     }
    },
    "th": {
-    "tag": "Eredivisie",
+    "tag": "Relegation fight",
     "headline": [
-     "4th v 8th",
-     "8 points apart"
+     "Can Samsunspor",
+     "climb out?"
     ]
    }
   },
