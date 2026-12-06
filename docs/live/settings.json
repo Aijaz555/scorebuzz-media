@@ -27,51 +27,51 @@
  "pin": null,
  "slots": {
   "1": {
-   "league": "nhl",
-   "event": "401892871",
-   "note": "Pittsburgh Penguins vs San Jose Sharks, 2026-12-06T20:00:00Z",
+   "league": "nba",
+   "event": "401937100",
+   "note": "Minnesota Timberwolves vs LA Clippers, 2026-12-07T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
     "tag": "Season series",
-    "strap": "Season series: PIT leads series 1-0",
+    "strap": "Season series: MIN leads series 2-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "10-17-2",
-       "a": "13-17-2"
+       "h": "17-6",
+       "a": "5-16"
       },
       {
-       "k": "Conf. seed",
-       "h": "16th",
-       "a": "12th"
+       "k": "West seed",
+       "h": "4th",
+       "a": "13th"
       },
       {
        "k": "Streak",
-       "h": "L1",
-       "a": "W1"
+       "h": "W3",
+       "a": "L1"
       },
       {
        "k": "Last 10",
-       "h": "3-7-0",
-       "a": "4-6-0"
+       "h": "8-2",
+       "a": "2-8"
       },
       {
        "k": "Last 5",
-       "h": "WWLWL",
-       "a": "WLLLW"
+       "h": "WLWWW",
+       "a": "LLLWL"
       }
      ],
-     "note": "Season series: PIT leads series 1-0"
+     "note": "Season series: MIN leads series 2-0"
     }
    },
    "th": {
     "tag": "Season series",
     "headline": [
-     "Meeting two",
-     "PIT leads series 1-0"
+     "Meeting three",
+     "MIN leads series 2-0"
     ]
    }
   },
