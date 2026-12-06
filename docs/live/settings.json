@@ -68,12 +68,6 @@
   }
  },
  "slots": {
-  "1": {
-   "league": "facup",
-   "event": "401933794",
-   "note": "Crewe Alexandra vs Plymouth Argyle, 2026-12-06T15:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "2": {
    "league": "copabr",
    "event": "401913106",
@@ -307,12 +301,6 @@
     ]
    }
   },
-  "5": {
-   "league": "facup",
-   "event": "401933815",
-   "note": "Plymouth Parkway vs Barnet, 2026-12-06T17:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
-  },
   "6": {
    "league": "ligue1",
    "event": "401876380",
@@ -479,6 +467,191 @@
     "headline": [
      "12th v 6th",
      "4 points apart"
+    ]
+   }
+  },
+  "7": {
+   "league": "seriea",
+   "event": "401874995",
+   "note": "AC Milan vs Parma, 2026-12-06T19:45:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "Parma can leave the bottom three with a win",
+    "mod": {
+     "type": "table",
+     "title": "Serie A · as it stands",
+     "h": "103",
+     "a": "115",
+     "rows": [
+      {
+       "id": "112",
+       "n": "Lazio",
+       "p": 14,
+       "gd": 20,
+       "gf": 32,
+       "pts": 36
+      },
+      {
+       "id": "104",
+       "n": "AS Roma",
+       "p": 14,
+       "gd": 28,
+       "gf": 40,
+       "pts": 33
+      },
+      {
+       "id": "110",
+       "n": "Inter Milan",
+       "p": 14,
+       "gd": 19,
+       "gf": 40,
+       "pts": 33
+      },
+      {
+       "id": "103",
+       "n": "Milan",
+       "p": 13,
+       "gd": 15,
+       "gf": 29,
+       "pts": 30
+      },
+      {
+       "id": "2572",
+       "n": "Como",
+       "p": 14,
+       "gd": 11,
+       "gf": 23,
+       "pts": 29
+      },
+      {
+       "id": "4057",
+       "n": "Frosinone",
+       "p": 14,
+       "gd": 8,
+       "gf": 32,
+       "pts": 24
+      },
+      {
+       "id": "107",
+       "n": "Bologna",
+       "p": 14,
+       "gd": 3,
+       "gf": 18,
+       "pts": 22
+      },
+      {
+       "id": "111",
+       "n": "Juventus",
+       "p": 13,
+       "gd": 4,
+       "gf": 19,
+       "pts": 21
+      },
+      {
+       "id": "114",
+       "n": "Napoli",
+       "p": 14,
+       "gd": 4,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "105",
+       "n": "Atalanta",
+       "p": 14,
+       "gd": -2,
+       "gf": 25,
+       "pts": 19
+      },
+      {
+       "id": "3263",
+       "n": "Genoa",
+       "p": 14,
+       "gd": -7,
+       "gf": 15,
+       "pts": 17
+      },
+      {
+       "id": "2925",
+       "n": "Cagliari",
+       "p": 13,
+       "gd": -8,
+       "gf": 10,
+       "pts": 16
+      },
+      {
+       "id": "239",
+       "n": "Torino",
+       "p": 14,
+       "gd": -4,
+       "gf": 18,
+       "pts": 15
+      },
+      {
+       "id": "4007",
+       "n": "Monza",
+       "p": 14,
+       "gd": -7,
+       "gf": 22,
+       "pts": 13
+      },
+      {
+       "id": "113",
+       "n": "Lecce",
+       "p": 14,
+       "gd": -13,
+       "gf": 14,
+       "pts": 13
+      },
+      {
+       "id": "109",
+       "n": "Fiorentina",
+       "p": 13,
+       "gd": -12,
+       "gf": 17,
+       "pts": 9
+      },
+      {
+       "id": "118",
+       "n": "Udinese",
+       "p": 13,
+       "gd": -12,
+       "gf": 14,
+       "pts": 9
+      },
+      {
+       "id": "3997",
+       "n": "Sassuolo",
+       "p": 13,
+       "gd": -15,
+       "gf": 16,
+       "pts": 9
+      },
+      {
+       "id": "115",
+       "n": "Parma",
+       "p": 13,
+       "gd": -15,
+       "gf": 10,
+       "pts": 8
+      },
+      {
+       "id": "17530",
+       "n": "Venezia",
+       "p": 13,
+       "gd": -17,
+       "gf": 8,
+       "pts": 7
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Relegation fight",
+    "headline": [
+     "Can Parma",
+     "climb out?"
     ]
    }
   },
@@ -832,6 +1005,175 @@
     "tag": "Bundesliga",
     "headline": [
      "15th v 11th",
+     "1 point apart"
+    ]
+   }
+  },
+  "10": {
+   "league": "ligue1",
+   "event": "401876383",
+   "note": "Marseille vs Nice, 2026-12-06T19:45:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "European places",
+    "strap": "6th v 8th, 1 point apart",
+    "mod": {
+     "type": "table",
+     "title": "Ligue 1 · as it stands",
+     "h": "176",
+     "a": "2502",
+     "rows": [
+      {
+       "id": "160",
+       "n": "PSG",
+       "p": 13,
+       "gd": 17,
+       "gf": 29,
+       "pts": 32
+      },
+      {
+       "id": "6851",
+       "n": "Paris FC",
+       "p": 13,
+       "gd": 10,
+       "gf": 21,
+       "pts": 24
+      },
+      {
+       "id": "167",
+       "n": "Lyon",
+       "p": 13,
+       "gd": 6,
+       "gf": 19,
+       "pts": 23
+      },
+      {
+       "id": "174",
+       "n": "Monaco",
+       "p": 13,
+       "gd": 5,
+       "gf": 19,
+       "pts": 23
+      },
+      {
+       "id": "166",
+       "n": "Lille",
+       "p": 13,
+       "gd": 5,
+       "gf": 16,
+       "pts": 22
+      },
+      {
+       "id": "176",
+       "n": "Marseille",
+       "p": 12,
+       "gd": 9,
+       "gf": 26,
+       "pts": 21
+      },
+      {
+       "id": "6997",
+       "n": "Brest",
+       "p": 12,
+       "gd": 8,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "2502",
+       "n": "Nice",
+       "p": 12,
+       "gd": 5,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "273",
+       "n": "Lorient",
+       "p": 13,
+       "gd": 1,
+       "gf": 12,
+       "pts": 19
+      },
+      {
+       "id": "175",
+       "n": "Lens",
+       "p": 13,
+       "gd": 4,
+       "gf": 23,
+       "pts": 17
+      },
+      {
+       "id": "179",
+       "n": "Toulouse",
+       "p": 13,
+       "gd": 0,
+       "gf": 19,
+       "pts": 17
+      },
+      {
+       "id": "169",
+       "n": "Rennes",
+       "p": 12,
+       "gd": -1,
+       "gf": 24,
+       "pts": 17
+      },
+      {
+       "id": "2697",
+       "n": "Le Mans",
+       "p": 13,
+       "gd": -5,
+       "gf": 17,
+       "pts": 15
+      },
+      {
+       "id": "180",
+       "n": "Strasbourg",
+       "p": 13,
+       "gd": -5,
+       "gf": 21,
+       "pts": 13
+      },
+      {
+       "id": "172",
+       "n": "Auxerre",
+       "p": 13,
+       "gd": -13,
+       "gf": 15,
+       "pts": 12
+      },
+      {
+       "id": "170",
+       "n": "Troyes",
+       "p": 13,
+       "gd": -12,
+       "gf": 12,
+       "pts": 11
+      },
+      {
+       "id": "7868",
+       "n": "Angers",
+       "p": 13,
+       "gd": -18,
+       "gf": 12,
+       "pts": 8
+      },
+      {
+       "id": "3236",
+       "n": "Le Havre AC",
+       "p": 13,
+       "gd": -16,
+       "gf": 12,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "European places",
+    "headline": [
+     "6th v 8th",
      "1 point apart"
     ]
    }
