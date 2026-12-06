@@ -566,161 +566,340 @@
    }
   },
   "4": {
-   "league": "isl",
-   "event": "401925397",
-   "note": "Kerala Blasters FC vs Churchill Brothers, 2026-12-06T11:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "5": {
-   "league": "rpl",
-   "event": "401879784",
-   "note": "Fakel Voronezh vs Rostov, 2026-12-06T11:30:00Z",
+   "league": "eredivisie",
+   "event": "401875525",
+   "note": "Go Ahead Eagles vs FC Twente, 2026-12-06T13:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Russian Premier League",
-    "strap": "16th v 8th in the Russian Premier League",
+    "tag": "Eredivisie",
+    "strap": "9th v 2nd in the Eredivisie",
     "mod": {
      "type": "table",
-     "title": "Russian Premier League · as it stands",
-     "h": "21539",
-     "a": "3852",
+     "title": "Eredivisie · as it stands",
+     "h": "3706",
+     "a": "152",
      "rows": [
       {
-       "id": "2533",
-       "n": "Zenit",
-       "p": 17,
-       "gd": 18,
-       "gf": 38,
+       "id": "148",
+       "n": "PSV",
+       "p": 15,
+       "gd": 33,
+       "gf": 50,
        "pts": 35
       },
       {
-       "id": "596",
-       "n": "Dinamo Moscow",
-       "p": 16,
-       "gd": 10,
-       "gf": 24,
-       "pts": 33
+       "id": "152",
+       "n": "FC Twente",
+       "p": 14,
+       "gd": 20,
+       "gf": 33,
+       "pts": 30
       },
       {
-       "id": "1941",
-       "n": "Spartak",
-       "p": 16,
-       "gd": 16,
-       "gf": 28,
-       "pts": 31
+       "id": "139",
+       "n": "Ajax",
+       "p": 14,
+       "gd": 20,
+       "gf": 36,
+       "pts": 29
       },
       {
-       "id": "11336",
-       "n": "Krasnodar",
-       "p": 16,
-       "gd": 7,
-       "gf": 27,
-       "pts": 28
+       "id": "146",
+       "n": "Heerenveen",
+       "p": 14,
+       "gd": 11,
+       "gf": 29,
+       "pts": 27
       },
       {
-       "id": "1963",
-       "n": "CSKA Moscow",
-       "p": 17,
-       "gd": -1,
-       "gf": 28,
+       "id": "140",
+       "n": "AZ Alkmaar",
+       "p": 15,
+       "gd": 11,
+       "gf": 31,
+       "pts": 27
+      },
+      {
+       "id": "142",
+       "n": "Feyenoord",
+       "p": 15,
+       "gd": 17,
+       "gf": 39,
        "pts": 26
       },
       {
-       "id": "21949",
-       "n": "Baltika",
-       "p": 17,
-       "gd": 5,
-       "gf": 21,
-       "pts": 24
-      },
-      {
-       "id": "3851",
-       "n": " Rubin Kazan",
-       "p": 16,
-       "gd": 1,
-       "gf": 20,
-       "pts": 24
-      },
-      {
-       "id": "3852",
-       "n": "Rostov",
-       "p": 16,
-       "gd": 2,
+       "id": "143",
+       "n": "Fortuna",
+       "p": 15,
+       "gd": 0,
        "gf": 22,
-       "pts": 23
+       "pts": 24
       },
       {
-       "id": "3850",
-       "n": "Krylia",
-       "p": 17,
-       "gd": -3,
-       "gf": 21,
-       "pts": 22
+       "id": "3736",
+       "n": "Cambuur",
+       "p": 14,
+       "gd": -1,
+       "gf": 30,
+       "pts": 19
       },
       {
-       "id": "442",
-       "n": "Lokomotiv",
-       "p": 17,
-       "gd": -3,
-       "gf": 21,
-       "pts": 18
-      },
-      {
-       "id": "18285",
-       "n": "Orenburg",
-       "p": 17,
-       "gd": -3,
-       "gf": 16,
-       "pts": 18
-      },
-      {
-       "id": "2991",
-       "n": "Akhmat Grozny",
-       "p": 17,
-       "gd": -3,
-       "gf": 20,
-       "pts": 18
-      },
-      {
-       "id": "21927",
-       "n": "Rodina",
-       "p": 17,
-       "gd": -10,
+       "id": "3706",
+       "n": "Go Ahead Eagles",
+       "p": 14,
+       "gd": -8,
        "gf": 24,
-       "pts": 18
+       "pts": 17
       },
       {
-       "id": "22300",
-       "n": "D Makhachkala",
-       "p": 17,
+       "id": "2566",
+       "n": "Excelsior",
+       "p": 14,
        "gd": -11,
        "gf": 20,
        "pts": 17
       },
       {
-       "id": "22271",
-       "n": "Akron Tolyatti",
-       "p": 17,
+       "id": "145",
+       "n": "FC Groningen",
+       "p": 15,
+       "gd": -1,
+       "gf": 32,
+       "pts": 17
+      },
+      {
+       "id": "147",
+       "n": "NEC",
+       "p": 15,
+       "gd": -2,
+       "gf": 24,
+       "pts": 17
+      },
+      {
+       "id": "2565",
+       "n": "PEC Zwolle",
+       "p": 15,
+       "gd": -9,
+       "gf": 17,
+       "pts": 17
+      },
+      {
+       "id": "153",
+       "n": "FC Utrecht",
+       "p": 14,
        "gd": -13,
-       "gf": 18,
+       "gf": 27,
+       "pts": 15
+      },
+      {
+       "id": "151",
+       "n": "Sparta",
+       "p": 15,
+       "gd": -15,
+       "gf": 24,
        "pts": 13
       },
       {
-       "id": "21539",
-       "n": "Voronezh",
-       "p": 16,
-       "gd": -12,
-       "gf": 11,
-       "pts": 10
+       "id": "3735",
+       "n": "Telstar",
+       "p": 15,
+       "gd": -10,
+       "gf": 20,
+       "pts": 11
+      },
+      {
+       "id": "2726",
+       "n": "ADO Den Haag",
+       "p": 14,
+       "gd": -13,
+       "gf": 19,
+       "pts": 9
+      },
+      {
+       "id": "156",
+       "n": "Willem II",
+       "p": 15,
+       "gd": -29,
+       "gf": 14,
+       "pts": 7
       }
      ]
     }
    },
    "th": {
-    "tag": "Russian Premier League",
+    "tag": "Eredivisie",
     "headline": [
-     "16th v 8th",
+     "9th v 2nd",
      "13 points apart"
+    ]
+   }
+  },
+  "5": {
+   "league": "por",
+   "event": "401885383",
+   "note": "Estrela vs Gil Vicente, 2026-12-06T15:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Liga Portugal",
+    "strap": "13th v 5th in the Liga Portugal",
+    "mod": {
+     "type": "table",
+     "title": "Liga Portugal · as it stands",
+     "h": "21610",
+     "a": "3699",
+     "rows": [
+      {
+       "id": "437",
+       "n": "FC Porto",
+       "p": 13,
+       "gd": 24,
+       "gf": 31,
+       "pts": 37
+      },
+      {
+       "id": "1929",
+       "n": "Benfica",
+       "p": 13,
+       "gd": 28,
+       "gf": 38,
+       "pts": 34
+      },
+      {
+       "id": "2250",
+       "n": "Sporting",
+       "p": 13,
+       "gd": 12,
+       "gf": 27,
+       "pts": 27
+      },
+      {
+       "id": "12215",
+       "n": "Santa Clara",
+       "p": 13,
+       "gd": 10,
+       "gf": 20,
+       "pts": 25
+      },
+      {
+       "id": "3699",
+       "n": "Gil Vicente",
+       "p": 12,
+       "gd": 5,
+       "gf": 14,
+       "pts": 21
+      },
+      {
+       "id": "2994",
+       "n": "Braga",
+       "p": 13,
+       "gd": 3,
+       "gf": 17,
+       "pts": 21
+      },
+      {
+       "id": "15784",
+       "n": "Arouca",
+       "p": 13,
+       "gd": 4,
+       "gf": 15,
+       "pts": 21
+      },
+      {
+       "id": "21607",
+       "n": "Académico",
+       "p": 12,
+       "gd": 1,
+       "gf": 16,
+       "pts": 20
+      },
+      {
+       "id": "21613",
+       "n": "Alverca",
+       "p": 12,
+       "gd": 0,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "3696",
+       "n": "Moreirense",
+       "p": 12,
+       "gd": -7,
+       "gf": 13,
+       "pts": 14
+      },
+      {
+       "id": "12698",
+       "n": "FC Famalicao",
+       "p": 12,
+       "gd": -3,
+       "gf": 15,
+       "pts": 13
+      },
+      {
+       "id": "3472",
+       "n": "Nacional",
+       "p": 13,
+       "gd": -11,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "21610",
+       "n": "Estrela",
+       "p": 12,
+       "gd": -5,
+       "gf": 18,
+       "pts": 11
+      },
+      {
+       "id": "5309",
+       "n": "Vitória ",
+       "p": 12,
+       "gd": -1,
+       "gf": 12,
+       "pts": 10
+      },
+      {
+       "id": "21581",
+       "n": "Casa Pia",
+       "p": 12,
+       "gd": -14,
+       "gf": 7,
+       "pts": 9
+      },
+      {
+       "id": "552",
+       "n": "Maritimo",
+       "p": 12,
+       "gd": -14,
+       "gf": 12,
+       "pts": 8
+      },
+      {
+       "id": "3822",
+       "n": "Rio Ave",
+       "p": 12,
+       "gd": -15,
+       "gf": 9,
+       "pts": 8
+      },
+      {
+       "id": "12216",
+       "n": "Estoril",
+       "p": 11,
+       "gd": -17,
+       "gf": 6,
+       "pts": 2
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Liga Portugal",
+    "headline": [
+     "13th v 5th",
+     "10 points apart"
     ]
    }
   },
