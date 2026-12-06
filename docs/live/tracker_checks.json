@@ -1,64 +1,4 @@
 {
- "401909957": {
-  "slot": "7",
-  "league": "nba",
-  "game": "Rockets v Nuggets",
-  "url": "https://scorebuzz.net/basketball/nba/rockets-vs-nuggets-401909957/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 62)",
-  "at": "2026-11-10T03:24:26+00:00"
- },
- "401909958": {
-  "slot": "10",
-  "league": "nba",
-  "game": "Suns v Spurs",
-  "url": "https://scorebuzz.net/basketball/nba/suns-vs-spurs-401909958/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 62)",
-  "at": "2026-11-10T03:58:02+00:00"
- },
- "401873051": {
-  "slot": "6",
-  "league": "nfl",
-  "game": "Vikings v Bills",
-  "url": "https://scorebuzz.net/american-football/nfl/vikings-vs-bills-401873051/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 44)",
-  "at": "2026-11-10T04:22:14+00:00"
- },
- "401892681": {
-  "slot": "9",
-  "league": "nhl",
-  "game": "Canucks v Flyers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/canucks-vs-flyers-401892681/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 82)",
-  "at": "2026-11-10T04:54:01+00:00"
- },
- "401909959": {
-  "slot": "11",
-  "league": "nba",
-  "game": "Warriors v Pelicans",
-  "url": "https://scorebuzz.net/basketball/nba/warriors-vs-pelicans-401909959/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 67)",
-  "at": "2026-11-10T04:54:04+00:00"
- },
- "401892682": {
-  "slot": "12",
-  "league": "nhl",
-  "game": "Sharks v Islanders",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/sharks-vs-islanders-401892682/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 87)",
-  "at": "2026-11-10T05:26:17+00:00"
- },
  "401892683": {
   "slot": "1",
   "league": "nhl",
@@ -2998,5 +2938,65 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-12-05T02:10:43+00:00"
+ },
+ "401892864": {
+  "slot": "1",
+  "league": "nhl",
+  "game": "Senators v Lightning",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/senators-vs-lightning-401892864/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T00:49:26+00:00"
+ },
+ "401937601": {
+  "slot": "3",
+  "league": "mls",
+  "game": "New England v Columbus",
+  "url": "https://scorebuzz.net/football/mls/new-england-vs-columbus-401937601/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T00:51:07+00:00"
+ },
+ "401892865": {
+  "slot": "8",
+  "league": "nhl",
+  "game": "Rangers v Avalanche",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/rangers-vs-avalanche-401892865/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T00:52:48+00:00"
+ },
+ "401892866": {
+  "slot": "9",
+  "league": "nhl",
+  "game": "Hurricanes v Maple Leafs",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/hurricanes-vs-maple-leafs-401892866/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T00:54:28+00:00"
+ },
+ "401892867": {
+  "slot": "12",
+  "league": "nhl",
+  "game": "Golden Knights v Jets",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/golden-knights-vs-jets-401892867/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T00:56:09+00:00"
+ },
+ "401909452": {
+  "slot": "17",
+  "league": "nba",
+  "game": "Pistons v Celtics",
+  "url": "https://scorebuzz.net/basketball/nba/pistons-vs-celtics-401909452/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T00:57:50+00:00"
  }
 }
