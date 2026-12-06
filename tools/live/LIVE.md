@@ -1103,3 +1103,4 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   chapters (yt_vod.js) are switched off to save quota.
 - 6 Dec 2026 12:52 PKT (owner): back to main first for EVERY league: "anytime main channel is free first start on main no matter
   what league it is, when its full then go to extra". `streams.mainFirst` is no longer used by the planner.
+- 6 Dec 2026 07:42 UTC run: planner had no actions (4/16, all secondary on ScoreBuzz Extra). Streamcheck Slots 2 Sydney FC-Melbourne V (70'), 3 Gamba Osaka-Yokohama FM (75'), 5 Machida-Okayama (39'), 7 Kashiwa-Avispa Fukuoka (37') correct, all with the 3D tracker. live_thumbs run at 08:00 after the YouTube quota reset set thumbnails for all 4 (Slots 2, 3, 5, 7). End watch stopped Slot 3 at 08:08 and Slot 2 at 08:13 (~3 min after FT); re-plans had nothing new. 2 on air, both on ScoreBuzz Extra (secondary J1).
