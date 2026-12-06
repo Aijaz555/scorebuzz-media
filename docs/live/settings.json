@@ -26,68 +26,11 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "nhl",
-   "event": "401892864",
-   "note": "Ottawa Senators vs Tampa Bay Lightning, 2026-12-06T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: OTT leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-9-3",
-       "a": "17-8-2"
-      },
-      {
-       "k": "East seed",
-       "h": "3rd",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "6-4-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWL",
-       "a": "LLLWW"
-      }
-     ],
-     "note": "Season series: OTT leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "OTT leads series 1-0"
-    ]
-   },
-   "sbtrk": 0
-  },
   "2": {
    "league": "aleague",
    "event": "401892131",
    "note": "Wellington Phoenix vs Adelaide United FC, 2026-12-06T02:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
-  },
-  "3": {
-   "league": "mls",
-   "event": "401937601",
-   "note": "New England Revolution vs Columbus Crew, 2026-12-06T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0
   },
   "4": {
    "league": "nhl",
@@ -195,56 +138,6 @@
      "can the Canucks end it?"
     ]
    }
-  },
-  "8": {
-   "league": "nhl",
-   "event": "401892865",
-   "note": "New York Rangers vs Colorado Avalanche, 2026-12-06T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Avalanche have won six in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-12-1",
-       "a": "18-7-3"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "9th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W6"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5-0",
-       "a": "8-1-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLW",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Six wins in a row",
-     "can the Rangers stop it?"
-    ]
-   },
-   "sbtrk": 0
   },
   "9": {
    "league": "nhl",
@@ -391,56 +284,6 @@
      "MEM leads series 1-0"
     ]
    }
-  },
-  "12": {
-   "league": "nhl",
-   "event": "401892867",
-   "note": "Vegas Golden Knights vs Winnipeg Jets, 2026-12-06T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: VGK leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "17-7-6",
-       "a": "14-11-5"
-      },
-      {
-       "k": "West seed",
-       "h": "3rd",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-2-4",
-       "a": "5-3-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLW",
-       "a": "WWLLL"
-      }
-     ],
-     "note": "Season series: VGK leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "VGK leads series 1-0"
-    ]
-   },
-   "sbtrk": 0
   },
   "13": {
    "league": "ligamx",
