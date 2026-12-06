@@ -846,45 +846,50 @@
    }
   },
   "12": {
-   "league": "nfl",
-   "event": "401873100",
-   "note": "Chicago Bears vs Jacksonville Jaguars, 2026-12-06T18:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "league": "nba",
+   "event": "401937098",
+   "note": "Cleveland Cavaliers vs Orlando Magic, 2026-12-06T23:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Winning run",
-    "strap": "Bears have won six in a row",
+    "tag": "NBA",
+    "strap": "Cavaliers 10-12, Magic 10-10",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "9-2",
-       "a": "8-3"
+       "h": "10-12",
+       "a": "10-10"
       },
       {
-       "k": "Conf. seed",
-       "h": "2nd",
-       "a": "3rd"
+       "k": "East seed",
+       "h": "8th",
+       "a": "7th"
       },
       {
        "k": "Streak",
-       "h": "W6",
-       "a": "W1"
+       "h": "W1",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "7-3"
       },
       {
        "k": "Last 5",
-       "h": "WWWWW",
-       "a": "WWWLW"
+       "h": "LLLLW",
+       "a": "LLWWW"
       }
      ]
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "NBA",
     "headline": [
-     "Six wins in a row",
-     "can the Jaguars stop it?"
+     "10-12 v 10-10",
+     "8th v 7th in the East"
     ]
    }
   },
@@ -937,6 +942,54 @@
     ]
    }
   },
+  "14": {
+   "league": "nba",
+   "event": "401937099",
+   "note": "New York Knicks vs Washington Wizards, 2026-12-06T23:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Knicks have lost four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-10",
+       "a": "7-15"
+      },
+      {
+       "k": "East seed",
+       "h": "6th",
+       "a": "12th"
+      },
+      {
+       "k": "Streak",
+       "h": "L4",
+       "a": "L4"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "3-7"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLL",
+       "a": "WLLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Four defeats in a row",
+     "can the Knicks end it?"
+    ]
+   }
+  },
   "15": {
    "league": "nfl",
    "event": "401873097",
@@ -981,88 +1034,49 @@
    }
   },
   "16": {
-   "league": "nfl",
-   "event": "401873098",
-   "note": "Atlanta Falcons vs Detroit Lions, 2026-12-06T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "nba",
+   "event": "401937097",
+   "note": "Utah Jazz vs Milwaukee Bucks, 2026-12-06T22:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Falcons have lost four in a row",
+    "tag": "NBA",
+    "strap": "Jazz 5-18, Bucks 5-18",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "3-8",
-       "a": "8-3"
+       "h": "5-18",
+       "a": "5-18"
       },
       {
-       "k": "National Football seed",
+       "k": "Conf. seed",
        "h": "14th",
-       "a": "5th"
+       "a": "15th"
       },
       {
        "k": "Streak",
-       "h": "L4",
-       "a": "L1"
+       "h": "L1",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "4-6"
       },
       {
        "k": "Last 5",
-       "h": "WLLLL",
-       "a": "WWWWL"
+       "h": "LLWWL",
+       "a": "LLWWW"
       }
      ]
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "NBA",
     "headline": [
-     "Four defeats in a row",
-     "can the Falcons end it?"
-    ]
-   }
-  },
-  "17": {
-   "league": "nfl",
-   "event": "401873099",
-   "note": "New Orleans Saints vs Green Bay Packers, 2026-12-06T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Saints 3-8, Packers 6-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "3-8",
-       "a": "6-5"
-      },
-      {
-       "k": "National Football seed",
-       "h": "15th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LWWLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "3-8 v 6-5",
-     "15th v 8th in the National Football"
+     "5-18 v 5-18"
     ]
    }
   }
