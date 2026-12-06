@@ -65,8 +65,7 @@
     "Five defeats in a row",
     "can the Titans end it?"
    ]
-  },
-  "sbtrk": 0
+  }
  },
  "slots": {
   "1": {
@@ -307,8 +306,7 @@
      "8th v 17th",
      "12 points apart"
     ]
-   },
-   "sbtrk": 0
+   }
   },
   "4": {
    "league": "nfl",
@@ -350,8 +348,7 @@
     "headline": [
      "3-8 v 1-10"
     ]
-   },
-   "sbtrk": 0
+   }
   },
   "5": {
    "league": "mls",
@@ -902,8 +899,7 @@
    "league": "mls",
    "event": "401937455",
    "note": "Charlotte FC vs FC Cincinnati, 2026-12-06T17:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
   "12": {
    "league": "nfl",
@@ -946,8 +942,7 @@
      "Six wins in a row",
      "can the Jaguars stop it?"
     ]
-   },
-   "sbtrk": 0
+   }
   },
   "13": {
    "league": "laliga",
@@ -1132,8 +1127,7 @@
      "16th v 17th",
      "at the bottom"
     ]
-   },
-   "sbtrk": 0
+   }
   },
   "14": {
    "league": "nfl",
@@ -1176,8 +1170,7 @@
      "1st v 3rd",
      "in the National Football"
     ]
-   },
-   "sbtrk": 0
+   }
   },
   "15": {
    "league": "nfl",
@@ -1220,8 +1213,7 @@
      "6-5 v 8-3",
      "8th v 4th in the American Football"
     ]
-   },
-   "sbtrk": 0
+   }
   },
   "16": {
    "league": "nfl",
@@ -1264,8 +1256,7 @@
      "Four defeats in a row",
      "can the Falcons end it?"
     ]
-   },
-   "sbtrk": 0
+   }
   },
   "17": {
    "league": "nfl",
@@ -1308,15 +1299,14 @@
      "3-8 v 6-5",
      "15th v 8th in the National Football"
     ]
-   },
-   "sbtrk": 0
+   }
   }
  },
  "fit": {
   "win": true,
   "fit": "fill"
  },
- "reload": 72,
+ "reload": 73,
  "music": {
   "note": "Motivational stadium music only (owner, 5 Nov 2026: no playful/kids-sounding tracks — no Happy Alley, Carefree, Wholesome, Itty Bitty 8 Bit, Daily Beetle etc.). Kevin MacLeod tracks (incompetech.com, CC BY 4.0, credited in descriptions) + our originals. Stadium crowd ambience (owner, 8 Nov 2026): soccer and cricket use 30-min crowd mixes built from Pixabay recordings (Pixabay Content License, no credit needed); old soccer music kept as soccer_music_old; NBA uses the 8 Envato arena crowd recordings the owner licensed (11 Nov 2026), unmixed, in a fixed order, old funk playlist kept as basketball. NHL uses 8 Envato hockey crowd recordings (owner, 11 Nov 2026) played in a fixed order, not shuffled (music.ordered), old music kept as hockey. Soccer (owner, 11 Nov 2026) loops the single Envato \"Football Crowd Cheer\" clip, uploaded unchanged (louder than the other crowd tracks, volume 4 per owner); the Pixabay mixes are kept as soccer.",
   "playlists": {

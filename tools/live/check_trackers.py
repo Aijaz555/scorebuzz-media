@@ -179,7 +179,9 @@ def lineup_photos(url, event=None):
 
 def check_site(page, url):
     """True/False + reason. Uses the same page the stream embeds (opened at #trkSlot)."""
-    page.goto(url + "#trkSlot", wait_until="domcontentloaded", timeout=60000)
+    # 6 Dec 2026: old match addresses now redirect to the team-v-team page unless ?trk is given; the stream opens them with
+    # ?trk=3d, so the check does too (without it every page "had no tracker card" and every stream was switched off)
+    page.goto(url + "?trk=3d#trkSlot", wait_until="domcontentloaded", timeout=60000)
     deadline = time.time() + 25
     info = None
     while time.time() < deadline:
@@ -239,6 +241,10 @@ def main():
             continue  # not started yet / finished
         if lg not in SITE:
             log[ev] = {**rec, "slot": key, "league": lg, "mode": "built-in", "status": "ok", "at": now().isoformat(timespec="seconds")}
+            continue
+        if lg in SOCCER:
+            # 6 Dec 2026: football streams show the tracker-only page (scorebuzz.net/trk, found through the site's live feed),
+            # not a match page addressed by the ESPN id (those addresses 404), so this page check does not apply to them
             continue
         if a.get("sbtrk") == 0:
             continue  # already switched to the built-in tracker
