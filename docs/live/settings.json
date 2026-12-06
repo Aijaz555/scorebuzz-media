@@ -24,7 +24,49 @@
   "SUN"
  ],
  "top25": 15,
- "pin": null,
+ "pin": {
+  "league": "nfl",
+  "event": "401873102",
+  "note": "Tennessee Titans vs Washington Commanders, 2026-12-06T18:00:00Z",
+  "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+  "angle": {
+   "tag": "Losing run",
+   "strap": "Titans have lost five in a row",
+   "mod": {
+    "type": "duel",
+    "title": "Tale of the tape",
+    "rows": [
+     {
+      "k": "Record",
+      "h": "1-10",
+      "a": "5-5-1"
+     },
+     {
+      "k": "Conf. seed",
+      "h": "16th",
+      "a": "10th"
+     },
+     {
+      "k": "Streak",
+      "h": "L5",
+      "a": "W3"
+     },
+     {
+      "k": "Last 5",
+      "h": "LLLLL",
+      "a": "WLWWW"
+     }
+    ]
+   }
+  },
+  "th": {
+   "tag": "Losing run",
+   "headline": [
+    "Five defeats in a row",
+    "can the Titans end it?"
+   ]
+  }
+ },
  "slots": {
   "1": {
    "league": "epl",
@@ -581,376 +623,6 @@
     ]
    }
   },
-  "4": {
-   "league": "esp2",
-   "event": "401883099",
-   "note": "Castellón vs Almería, 2026-12-06T15:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Title race",
-    "strap": "Almería lead Castellón by 4 before kick-off",
-    "mod": {
-     "type": "table",
-     "title": "LaLiga2 · as it stands",
-     "h": "4438",
-     "a": "6832",
-     "rows": [
-      {
-       "id": "6832",
-       "n": "Almería",
-       "p": 16,
-       "gd": 17,
-       "gf": 30,
-       "pts": 38
-      },
-      {
-       "id": "4438",
-       "n": "Castellón",
-       "p": 15,
-       "gd": 21,
-       "gf": 26,
-       "pts": 34
-      },
-      {
-       "id": "3747",
-       "n": "Granada",
-       "p": 15,
-       "gd": 9,
-       "gf": 25,
-       "pts": 30
-      },
-      {
-       "id": "3752",
-       "n": "Eibar",
-       "p": 16,
-       "gd": 9,
-       "gf": 26,
-       "pts": 28
-      },
-      {
-       "id": "84",
-       "n": "Mallorca",
-       "p": 16,
-       "gd": 9,
-       "gf": 19,
-       "pts": 28
-      },
-      {
-       "id": "9812",
-       "n": "Girona",
-       "p": 16,
-       "gd": 11,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "12597",
-       "n": "Burgos",
-       "p": 16,
-       "gd": 1,
-       "gf": 21,
-       "pts": 27
-      },
-      {
-       "id": "8447",
-       "n": "Córdoba",
-       "p": 16,
-       "gd": 5,
-       "gf": 31,
-       "pts": 26
-      },
-      {
-       "id": "98",
-       "n": "Las Palmas",
-       "p": 16,
-       "gd": 2,
-       "gf": 25,
-       "pts": 26
-      },
-      {
-       "id": "3788",
-       "n": "Gijón",
-       "p": 16,
-       "gd": -4,
-       "gf": 16,
-       "pts": 23
-      },
-      {
-       "id": "95",
-       "n": "Valladolid",
-       "p": 16,
-       "gd": 3,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "92",
-       "n": "Real Oviedo",
-       "p": 17,
-       "gd": -2,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "11487",
-       "n": "CD Sabadell",
-       "p": 17,
-       "gd": -1,
-       "gf": 13,
-       "pts": 21
-      },
-      {
-       "id": "7320",
-       "n": "Eldense",
-       "p": 17,
-       "gd": -5,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "245",
-       "n": "Tenerife",
-       "p": 16,
-       "gd": -4,
-       "gf": 18,
-       "pts": 20
-      },
-      {
-       "id": "17534",
-       "n": "Leganés",
-       "p": 17,
-       "gd": -10,
-       "gf": 17,
-       "pts": 19
-      },
-      {
-       "id": "2737",
-       "n": "Albacete",
-       "p": 16,
-       "gd": -7,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "20983",
-       "n": "Real Sociedad II",
-       "p": 17,
-       "gd": -10,
-       "gf": 20,
-       "pts": 16
-      },
-      {
-       "id": "131858",
-       "n": "Celta Fortuna",
-       "p": 17,
-       "gd": -8,
-       "gf": 22,
-       "pts": 15
-      },
-      {
-       "id": "3842",
-       "n": "Cádiz",
-       "p": 16,
-       "gd": -1,
-       "gf": 21,
-       "pts": 14
-      },
-      {
-       "id": "20179",
-       "n": "FC Andorra",
-       "p": 16,
-       "gd": -10,
-       "gf": 21,
-       "pts": 14
-      },
-      {
-       "id": "5404",
-       "n": "Ceuta",
-       "p": 16,
-       "gd": -25,
-       "gf": 13,
-       "pts": 5
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Title race",
-    "headline": [
-     "7 clear",
-     "or back to 1?"
-    ]
-   }
-  },
-  "5": {
-   "league": "por",
-   "event": "401885383",
-   "note": "Estrela vs Gil Vicente, 2026-12-06T15:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Liga Portugal",
-    "strap": "13th v 5th in the Liga Portugal",
-    "mod": {
-     "type": "table",
-     "title": "Liga Portugal · as it stands",
-     "h": "21610",
-     "a": "3699",
-     "rows": [
-      {
-       "id": "437",
-       "n": "FC Porto",
-       "p": 13,
-       "gd": 24,
-       "gf": 31,
-       "pts": 37
-      },
-      {
-       "id": "1929",
-       "n": "Benfica",
-       "p": 13,
-       "gd": 28,
-       "gf": 38,
-       "pts": 34
-      },
-      {
-       "id": "2250",
-       "n": "Sporting",
-       "p": 13,
-       "gd": 12,
-       "gf": 27,
-       "pts": 27
-      },
-      {
-       "id": "12215",
-       "n": "Santa Clara",
-       "p": 13,
-       "gd": 10,
-       "gf": 20,
-       "pts": 25
-      },
-      {
-       "id": "3699",
-       "n": "Gil Vicente",
-       "p": 12,
-       "gd": 5,
-       "gf": 14,
-       "pts": 21
-      },
-      {
-       "id": "2994",
-       "n": "Braga",
-       "p": 13,
-       "gd": 3,
-       "gf": 17,
-       "pts": 21
-      },
-      {
-       "id": "15784",
-       "n": "Arouca",
-       "p": 13,
-       "gd": 4,
-       "gf": 15,
-       "pts": 21
-      },
-      {
-       "id": "21607",
-       "n": "Académico",
-       "p": 12,
-       "gd": 1,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "21613",
-       "n": "Alverca",
-       "p": 12,
-       "gd": 0,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "3696",
-       "n": "Moreirense",
-       "p": 12,
-       "gd": -7,
-       "gf": 13,
-       "pts": 14
-      },
-      {
-       "id": "12698",
-       "n": "FC Famalicao",
-       "p": 12,
-       "gd": -3,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "3472",
-       "n": "Nacional",
-       "p": 13,
-       "gd": -11,
-       "gf": 13,
-       "pts": 13
-      },
-      {
-       "id": "21610",
-       "n": "Estrela",
-       "p": 12,
-       "gd": -5,
-       "gf": 18,
-       "pts": 11
-      },
-      {
-       "id": "5309",
-       "n": "Vitória ",
-       "p": 12,
-       "gd": -1,
-       "gf": 12,
-       "pts": 10
-      },
-      {
-       "id": "21581",
-       "n": "Casa Pia",
-       "p": 12,
-       "gd": -14,
-       "gf": 7,
-       "pts": 9
-      },
-      {
-       "id": "552",
-       "n": "Maritimo",
-       "p": 12,
-       "gd": -14,
-       "gf": 12,
-       "pts": 8
-      },
-      {
-       "id": "3822",
-       "n": "Rio Ave",
-       "p": 12,
-       "gd": -15,
-       "gf": 9,
-       "pts": 8
-      },
-      {
-       "id": "12216",
-       "n": "Estoril",
-       "p": 11,
-       "gd": -17,
-       "gf": 6,
-       "pts": 2
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Liga Portugal",
-    "headline": [
-     "13th v 5th",
-     "10 points apart"
-    ]
-   }
-  },
   "6": {
    "league": "ligue1",
    "event": "401876380",
@@ -1116,191 +788,6 @@
     "tag": "Ligue 1",
     "headline": [
      "12th v 6th",
-     "4 points apart"
-    ]
-   }
-  },
-  "7": {
-   "league": "serieb",
-   "event": "401899519",
-   "note": "US Avellino vs Sudtirol, 2026-12-06T14:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Serie B",
-    "strap": "6th v 11th in the Serie B",
-    "mod": {
-     "type": "table",
-     "title": "Serie B · as it stands",
-     "h": "4055",
-     "a": "11139",
-     "rows": [
-      {
-       "id": "2923",
-       "n": "Palermo",
-       "p": 14,
-       "gd": 16,
-       "gf": 33,
-       "pts": 33
-      },
-      {
-       "id": "2573",
-       "n": "Modena",
-       "p": 15,
-       "gd": 18,
-       "gf": 29,
-       "pts": 33
-      },
-      {
-       "id": "3991",
-       "n": "Mantova",
-       "p": 15,
-       "gd": 6,
-       "gf": 23,
-       "pts": 26
-      },
-      {
-       "id": "3346",
-       "n": "Ascoli",
-       "p": 15,
-       "gd": 8,
-       "gf": 24,
-       "pts": 25
-      },
-      {
-       "id": "3956",
-       "n": "Pisa",
-       "p": 15,
-       "gd": 5,
-       "gf": 24,
-       "pts": 23
-      },
-      {
-       "id": "4055",
-       "n": "Avellino",
-       "p": 14,
-       "gd": 8,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "3337",
-       "n": "Cesena",
-       "p": 15,
-       "gd": 2,
-       "gf": 20,
-       "pts": 22
-      },
-      {
-       "id": "3988",
-       "n": "Carrarese",
-       "p": 15,
-       "gd": 1,
-       "gf": 16,
-       "pts": 22
-      },
-      {
-       "id": "4059",
-       "n": "Benevento",
-       "p": 15,
-       "gd": 3,
-       "gf": 22,
-       "pts": 19
-      },
-      {
-       "id": "4050",
-       "n": "Cremonese",
-       "p": 14,
-       "gd": 1,
-       "gf": 16,
-       "pts": 18
-      },
-      {
-       "id": "11139",
-       "n": "Sudtirol",
-       "p": 14,
-       "gd": -3,
-       "gf": 15,
-       "pts": 18
-      },
-      {
-       "id": "119",
-       "n": "Verona",
-       "p": 14,
-       "gd": 3,
-       "gf": 22,
-       "pts": 17
-      },
-      {
-       "id": "3952",
-       "n": "Padova",
-       "p": 15,
-       "gd": -5,
-       "gf": 15,
-       "pts": 17
-      },
-      {
-       "id": "2734",
-       "n": "Sampdoria",
-       "p": 15,
-       "gd": -7,
-       "gf": 17,
-       "pts": 17
-      },
-      {
-       "id": "3257",
-       "n": "Catanzaro",
-       "p": 14,
-       "gd": -7,
-       "gf": 19,
-       "pts": 15
-      },
-      {
-       "id": "3975",
-       "n": "Juve Stabia",
-       "p": 15,
-       "gd": -4,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "3345",
-       "n": "Arezzo",
-       "p": 15,
-       "gd": -16,
-       "gf": 11,
-       "pts": 15
-      },
-      {
-       "id": "11137",
-       "n": "Virtus Entella",
-       "p": 14,
-       "gd": -5,
-       "gf": 13,
-       "pts": 13
-      },
-      {
-       "id": "120",
-       "n": "Vicenza",
-       "p": 15,
-       "gd": -11,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "2574",
-       "n": "Empoli",
-       "p": 14,
-       "gd": -13,
-       "gf": 14,
-       "pts": 10
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Serie B",
-    "headline": [
-     "6th v 11th",
      "4 points apart"
     ]
    }
@@ -1659,17 +1146,54 @@
     ]
    }
   },
-  "10": {
-   "league": "facup",
-   "event": "401933792",
-   "note": "AFC Fylde vs Luton Town, 2026-12-06T14:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "11": {
    "league": "mls",
    "event": "401937455",
    "note": "Charlotte FC vs FC Cincinnati, 2026-12-06T17:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
+  },
+  "12": {
+   "league": "nfl",
+   "event": "401873100",
+   "note": "Chicago Bears vs Jacksonville Jaguars, 2026-12-06T18:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Bears have won six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "9-2",
+       "a": "8-3"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "2nd",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W6",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "WWWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Six wins in a row",
+     "can the Jaguars stop it?"
+    ]
+   }
   },
   "13": {
    "league": "laliga",
@@ -1856,373 +1380,175 @@
     ]
    }
   },
-  "17": {
-   "league": "epl",
-   "event": "401879212",
-   "note": "Everton vs Fulham, 2026-12-06T14:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+  "14": {
+   "league": "nfl",
+   "event": "401873095",
+   "note": "New York Giants vs San Francisco 49ers, 2026-12-06T18:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Premier League",
-    "strap": "13th v 16th in the Premier League",
+    "tag": "Top of the National Football",
+    "strap": "3rd v 1st in the National Football",
     "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "368",
-     "a": "370",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 13,
-       "gd": 10,
-       "gf": 20,
-       "pts": 30
+       "k": "Record",
+       "h": "7-3-1",
+       "a": "10-1"
       },
       {
-       "id": "382",
-       "n": "Man City",
-       "p": 14,
-       "gd": 10,
-       "gf": 27,
-       "pts": 27
+       "k": "National Football seed",
+       "h": "3rd",
+       "a": "1st"
       },
       {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 14,
-       "gd": 6,
-       "gf": 21,
-       "pts": 25
+       "k": "Streak",
+       "h": "W2",
+       "a": "W4"
       },
       {
-       "id": "331",
-       "n": "Brighton",
-       "p": 14,
-       "gd": 16,
-       "gf": 26,
-       "pts": 24
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 14,
-       "gd": 7,
-       "gf": 19,
-       "pts": 23
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 14,
-       "gd": 13,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 14,
-       "gd": 3,
-       "gf": 27,
-       "pts": 22
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 14,
-       "gd": 3,
-       "gf": 20,
-       "pts": 22
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 14,
-       "gd": 5,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 13,
-       "gd": 3,
-       "gf": 15,
-       "pts": 19
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 13,
-       "gd": -1,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 14,
-       "gd": -2,
-       "gf": 21,
-       "pts": 19
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 13,
-       "gd": -3,
-       "gf": 14,
-       "pts": 17
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 14,
-       "gd": -11,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 14,
-       "gd": -5,
-       "gf": 13,
-       "pts": 14
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 13,
-       "gd": -3,
-       "gf": 13,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 14,
-       "gd": -10,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 14,
-       "gd": -12,
-       "gf": 18,
-       "pts": 11
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 13,
-       "gd": -12,
-       "gf": 9,
-       "pts": 9
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 14,
-       "gd": -17,
-       "gf": 18,
-       "pts": 8
+       "k": "Last 5",
+       "h": "WWLWW",
+       "a": "LWWWW"
       }
      ]
     }
    },
    "th": {
-    "tag": "Premier League",
+    "tag": "Top of the National Football",
     "headline": [
-     "13th v 16th",
-     "5 points apart"
+     "1st v 3rd",
+     "in the National Football"
     ]
    }
   },
-  "18": {
-   "league": "seriea",
-   "event": "401875029",
-   "note": "Lazio vs Atalanta, 2026-12-06T14:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+  "15": {
+   "league": "nfl",
+   "event": "401873097",
+   "note": "Cleveland Browns vs Cincinnati Bengals, 2026-12-06T18:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Serie A",
-    "strap": "1st v 10th in the Serie A",
+    "tag": "NFL",
+    "strap": "Browns 6-5, Bengals 8-3",
     "mod": {
-     "type": "table",
-     "title": "Serie A · as it stands",
-     "h": "112",
-     "a": "105",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "112",
-       "n": "Lazio",
-       "p": 13,
-       "gd": 20,
-       "gf": 30,
-       "pts": 35
+       "k": "Record",
+       "h": "6-5",
+       "a": "8-3"
       },
       {
-       "id": "104",
-       "n": "AS Roma",
-       "p": 14,
-       "gd": 28,
-       "gf": 40,
-       "pts": 33
+       "k": "American Football seed",
+       "h": "8th",
+       "a": "4th"
       },
       {
-       "id": "110",
-       "n": "Inter Milan",
-       "p": 14,
-       "gd": 19,
-       "gf": 40,
-       "pts": 33
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
       },
       {
-       "id": "103",
-       "n": "Milan",
-       "p": 13,
-       "gd": 15,
-       "gf": 29,
-       "pts": 30
-      },
-      {
-       "id": "2572",
-       "n": "Como",
-       "p": 14,
-       "gd": 11,
-       "gf": 23,
-       "pts": 29
-      },
-      {
-       "id": "4057",
-       "n": "Frosinone",
-       "p": 14,
-       "gd": 8,
-       "gf": 32,
-       "pts": 24
-      },
-      {
-       "id": "107",
-       "n": "Bologna",
-       "p": 14,
-       "gd": 3,
-       "gf": 18,
-       "pts": 22
-      },
-      {
-       "id": "111",
-       "n": "Juventus",
-       "p": 13,
-       "gd": 4,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "114",
-       "n": "Napoli",
-       "p": 14,
-       "gd": 4,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "105",
-       "n": "Atalanta",
-       "p": 13,
-       "gd": -2,
-       "gf": 23,
-       "pts": 18
-      },
-      {
-       "id": "3263",
-       "n": "Genoa",
-       "p": 13,
-       "gd": -7,
-       "gf": 13,
-       "pts": 16
-      },
-      {
-       "id": "2925",
-       "n": "Cagliari",
-       "p": 13,
-       "gd": -8,
-       "gf": 10,
-       "pts": 16
-      },
-      {
-       "id": "239",
-       "n": "Torino",
-       "p": 13,
-       "gd": -4,
-       "gf": 16,
-       "pts": 14
-      },
-      {
-       "id": "4007",
-       "n": "Monza",
-       "p": 14,
-       "gd": -7,
-       "gf": 22,
-       "pts": 13
-      },
-      {
-       "id": "113",
-       "n": "Lecce",
-       "p": 14,
-       "gd": -13,
-       "gf": 14,
-       "pts": 13
-      },
-      {
-       "id": "109",
-       "n": "Fiorentina",
-       "p": 13,
-       "gd": -12,
-       "gf": 17,
-       "pts": 9
-      },
-      {
-       "id": "118",
-       "n": "Udinese",
-       "p": 13,
-       "gd": -12,
-       "gf": 14,
-       "pts": 9
-      },
-      {
-       "id": "3997",
-       "n": "Sassuolo",
-       "p": 13,
-       "gd": -15,
-       "gf": 16,
-       "pts": 9
-      },
-      {
-       "id": "115",
-       "n": "Parma",
-       "p": 13,
-       "gd": -15,
-       "gf": 10,
-       "pts": 8
-      },
-      {
-       "id": "17530",
-       "n": "Venezia",
-       "p": 13,
-       "gd": -17,
-       "gf": 8,
-       "pts": 7
+       "k": "Last 5",
+       "h": "WLLWL",
+       "a": "WWWLW"
       }
      ]
     }
    },
    "th": {
-    "tag": "Serie A",
+    "tag": "NFL",
     "headline": [
-     "1st v 10th",
-     "17 points apart"
+     "6-5 v 8-3",
+     "8th v 4th in the American Football"
+    ]
+   }
+  },
+  "16": {
+   "league": "nfl",
+   "event": "401873098",
+   "note": "Atlanta Falcons vs Detroit Lions, 2026-12-06T18:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Falcons have lost four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "3-8",
+       "a": "8-3"
+      },
+      {
+       "k": "National Football seed",
+       "h": "14th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "L4",
+       "a": "L1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLL",
+       "a": "WWWWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Four defeats in a row",
+     "can the Falcons end it?"
+    ]
+   }
+  },
+  "17": {
+   "league": "nfl",
+   "event": "401873099",
+   "note": "New Orleans Saints vs Green Bay Packers, 2026-12-06T18:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Saints 3-8, Packers 6-5",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "3-8",
+       "a": "6-5"
+      },
+      {
+       "k": "National Football seed",
+       "h": "15th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "L2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLLL",
+       "a": "LWWLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "3-8 v 6-5",
+     "15th v 8th in the National Football"
     ]
    }
   },
@@ -2392,175 +1718,6 @@
     "headline": [
      "Can Dortmund",
      "go top?"
-    ]
-   }
-  },
-  "20": {
-   "league": "ligue1",
-   "event": "401876377",
-   "note": "Troyes vs Lyon, 2026-12-06T14:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "Troyes can leave the bottom three with a win",
-    "mod": {
-     "type": "table",
-     "title": "Ligue 1 · as it stands",
-     "h": "170",
-     "a": "167",
-     "rows": [
-      {
-       "id": "160",
-       "n": "PSG",
-       "p": 13,
-       "gd": 17,
-       "gf": 29,
-       "pts": 32
-      },
-      {
-       "id": "6851",
-       "n": "Paris FC",
-       "p": 13,
-       "gd": 10,
-       "gf": 21,
-       "pts": 24
-      },
-      {
-       "id": "174",
-       "n": "Monaco",
-       "p": 13,
-       "gd": 5,
-       "gf": 19,
-       "pts": 23
-      },
-      {
-       "id": "166",
-       "n": "Lille",
-       "p": 13,
-       "gd": 5,
-       "gf": 16,
-       "pts": 22
-      },
-      {
-       "id": "176",
-       "n": "Marseille",
-       "p": 12,
-       "gd": 9,
-       "gf": 26,
-       "pts": 21
-      },
-      {
-       "id": "6997",
-       "n": "Brest",
-       "p": 12,
-       "gd": 8,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "2502",
-       "n": "Nice",
-       "p": 12,
-       "gd": 5,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "167",
-       "n": "Lyon",
-       "p": 12,
-       "gd": 5,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "273",
-       "n": "Lorient",
-       "p": 13,
-       "gd": 1,
-       "gf": 12,
-       "pts": 19
-      },
-      {
-       "id": "175",
-       "n": "Lens",
-       "p": 13,
-       "gd": 4,
-       "gf": 23,
-       "pts": 17
-      },
-      {
-       "id": "179",
-       "n": "Toulouse",
-       "p": 13,
-       "gd": 0,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "169",
-       "n": "Rennes",
-       "p": 12,
-       "gd": -1,
-       "gf": 24,
-       "pts": 17
-      },
-      {
-       "id": "2697",
-       "n": "Le Mans",
-       "p": 13,
-       "gd": -5,
-       "gf": 17,
-       "pts": 15
-      },
-      {
-       "id": "180",
-       "n": "Strasbourg",
-       "p": 13,
-       "gd": -5,
-       "gf": 21,
-       "pts": 13
-      },
-      {
-       "id": "172",
-       "n": "Auxerre",
-       "p": 13,
-       "gd": -13,
-       "gf": 15,
-       "pts": 12
-      },
-      {
-       "id": "170",
-       "n": "Troyes",
-       "p": 12,
-       "gd": -11,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "7868",
-       "n": "Angers",
-       "p": 13,
-       "gd": -18,
-       "gf": 12,
-       "pts": 8
-      },
-      {
-       "id": "3236",
-       "n": "Le Havre AC",
-       "p": 13,
-       "gd": -16,
-       "gf": 12,
-       "pts": 5
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "Can Troyes",
-     "climb out?"
     ]
    }
   }
