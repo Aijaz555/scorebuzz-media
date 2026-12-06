@@ -411,6 +411,191 @@
    "note": "NHL all games, Saturday, December 5",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "5": {
+   "league": "jpn",
+   "event": "401877512",
+   "note": "Machida Zelvia vs Fagiano Okayama, 2026-12-06T07:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "J1 League",
+    "strap": "3rd v 9th in the J1 League",
+    "mod": {
+     "type": "table",
+     "title": "J1 League · as it stands",
+     "h": "22167",
+     "a": "22522",
+     "rows": [
+      {
+       "id": "3384",
+       "n": "Tokyo",
+       "p": 18,
+       "gd": 29,
+       "gf": 40,
+       "pts": 41
+      },
+      {
+       "id": "7476",
+       "n": "Kashiwa",
+       "p": 16,
+       "gd": 12,
+       "gf": 34,
+       "pts": 34
+      },
+      {
+       "id": "22167",
+       "n": "Machida Zelvia",
+       "p": 16,
+       "gd": 23,
+       "gf": 34,
+       "pts": 33
+      },
+      {
+       "id": "7114",
+       "n": "Sanfreece",
+       "p": 17,
+       "gd": 20,
+       "gf": 37,
+       "pts": 32
+      },
+      {
+       "id": "7477",
+       "n": "Vissel Kobe",
+       "p": 16,
+       "gd": 10,
+       "gf": 27,
+       "pts": 30
+      },
+      {
+       "id": "7112",
+       "n": "Kawasaki",
+       "p": 18,
+       "gd": 4,
+       "gf": 32,
+       "pts": 28
+      },
+      {
+       "id": "7116",
+       "n": "Yokohama FM",
+       "p": 17,
+       "gd": 7,
+       "gf": 26,
+       "pts": 27
+      },
+      {
+       "id": "7115",
+       "n": "Kashima",
+       "p": 17,
+       "gd": 4,
+       "gf": 33,
+       "pts": 25
+      },
+      {
+       "id": "22522",
+       "n": "Okayama",
+       "p": 17,
+       "gd": -3,
+       "gf": 20,
+       "pts": 24
+      },
+      {
+       "id": "3385",
+       "n": "Urawa Reds",
+       "p": 18,
+       "gd": -8,
+       "gf": 26,
+       "pts": 24
+      },
+      {
+       "id": "21361",
+       "n": "Kyoto Sanga",
+       "p": 17,
+       "gd": -1,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "7108",
+       "n": "Nagoya",
+       "p": 18,
+       "gd": -6,
+       "gf": 18,
+       "pts": 22
+      },
+      {
+       "id": "7111",
+       "n": "JEF Utd Chiba",
+       "p": 18,
+       "gd": -9,
+       "gf": 22,
+       "pts": 19
+      },
+      {
+       "id": "131701",
+       "n": "Mito Hollyhock",
+       "p": 18,
+       "gd": -11,
+       "gf": 17,
+       "pts": 19
+      },
+      {
+       "id": "7104",
+       "n": "Shimizu",
+       "p": 18,
+       "gd": -14,
+       "gf": 14,
+       "pts": 19
+      },
+      {
+       "id": "7109",
+       "n": "Cerezo Osaka",
+       "p": 18,
+       "gd": -15,
+       "gf": 20,
+       "pts": 19
+      },
+      {
+       "id": "3393",
+       "n": "Tokyo Verdy",
+       "p": 18,
+       "gd": -13,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "19001",
+       "n": "V-Varen",
+       "p": 18,
+       "gd": -7,
+       "gf": 20,
+       "pts": 15
+      },
+      {
+       "id": "7102",
+       "n": "Gamba Osaka",
+       "p": 16,
+       "gd": -8,
+       "gf": 18,
+       "pts": 15
+      },
+      {
+       "id": "7107",
+       "n": "A Fukuoka",
+       "p": 17,
+       "gd": -14,
+       "gf": 15,
+       "pts": 8
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "J1 League",
+    "headline": [
+     "3rd v 9th",
+     "9 points apart"
+    ]
+   }
+  },
   "6": {
    "league": "nhl",
    "event": "401892870",
@@ -456,6 +641,191 @@
     "headline": [
      "Six defeats in a row",
      "can the Canucks end it?"
+    ]
+   }
+  },
+  "7": {
+   "league": "jpn",
+   "event": "401877521",
+   "note": "Kashiwa Reysol vs Avispa Fukuoka, 2026-12-06T07:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Top v bottom",
+    "strap": "2nd against 20th",
+    "mod": {
+     "type": "table",
+     "title": "J1 League · as it stands",
+     "h": "7476",
+     "a": "7107",
+     "rows": [
+      {
+       "id": "3384",
+       "n": "Tokyo",
+       "p": 18,
+       "gd": 29,
+       "gf": 40,
+       "pts": 41
+      },
+      {
+       "id": "7476",
+       "n": "Kashiwa",
+       "p": 16,
+       "gd": 12,
+       "gf": 34,
+       "pts": 34
+      },
+      {
+       "id": "22167",
+       "n": "Machida Zelvia",
+       "p": 16,
+       "gd": 23,
+       "gf": 34,
+       "pts": 33
+      },
+      {
+       "id": "7114",
+       "n": "Sanfreece",
+       "p": 17,
+       "gd": 20,
+       "gf": 37,
+       "pts": 32
+      },
+      {
+       "id": "7477",
+       "n": "Vissel Kobe",
+       "p": 16,
+       "gd": 10,
+       "gf": 27,
+       "pts": 30
+      },
+      {
+       "id": "7112",
+       "n": "Kawasaki",
+       "p": 18,
+       "gd": 4,
+       "gf": 32,
+       "pts": 28
+      },
+      {
+       "id": "7116",
+       "n": "Yokohama FM",
+       "p": 17,
+       "gd": 7,
+       "gf": 26,
+       "pts": 27
+      },
+      {
+       "id": "7115",
+       "n": "Kashima",
+       "p": 17,
+       "gd": 4,
+       "gf": 33,
+       "pts": 25
+      },
+      {
+       "id": "22522",
+       "n": "Okayama",
+       "p": 17,
+       "gd": -3,
+       "gf": 20,
+       "pts": 24
+      },
+      {
+       "id": "3385",
+       "n": "Urawa Reds",
+       "p": 18,
+       "gd": -8,
+       "gf": 26,
+       "pts": 24
+      },
+      {
+       "id": "21361",
+       "n": "Kyoto Sanga",
+       "p": 17,
+       "gd": -1,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "7108",
+       "n": "Nagoya",
+       "p": 18,
+       "gd": -6,
+       "gf": 18,
+       "pts": 22
+      },
+      {
+       "id": "7111",
+       "n": "JEF Utd Chiba",
+       "p": 18,
+       "gd": -9,
+       "gf": 22,
+       "pts": 19
+      },
+      {
+       "id": "131701",
+       "n": "Mito Hollyhock",
+       "p": 18,
+       "gd": -11,
+       "gf": 17,
+       "pts": 19
+      },
+      {
+       "id": "7104",
+       "n": "Shimizu",
+       "p": 18,
+       "gd": -14,
+       "gf": 14,
+       "pts": 19
+      },
+      {
+       "id": "7109",
+       "n": "Cerezo Osaka",
+       "p": 18,
+       "gd": -15,
+       "gf": 20,
+       "pts": 19
+      },
+      {
+       "id": "3393",
+       "n": "Tokyo Verdy",
+       "p": 18,
+       "gd": -13,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "19001",
+       "n": "V-Varen",
+       "p": 18,
+       "gd": -7,
+       "gf": 20,
+       "pts": 15
+      },
+      {
+       "id": "7102",
+       "n": "Gamba Osaka",
+       "p": 16,
+       "gd": -8,
+       "gf": 18,
+       "pts": 15
+      },
+      {
+       "id": "7107",
+       "n": "A Fukuoka",
+       "p": 17,
+       "gd": -14,
+       "gf": 15,
+       "pts": 8
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top v bottom",
+    "headline": [
+     "2nd v 20th",
+     "26 points apart"
     ]
    }
   },
@@ -553,32 +923,6 @@
     "headline": [
      "Meeting two",
      "MEM leads series 1-0"
-    ]
-   }
-  },
-  "13": {
-   "league": "ligamx",
-   "event": "401931985",
-   "note": "Cruz Azul vs Toluca, 2026-12-06T03:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Semi-final · 2nd leg",
-    "strap": "Toluca lead 2–1 on aggregate",
-    "mod": {
-     "type": "agg",
-     "title": "Semi-final · 2nd leg",
-     "first": "1st leg: Toluca 2–1 Cruz Azul",
-     "base": [
-      1,
-      2
-     ]
-    }
-   },
-   "th": {
-    "tag": "Semi-final · 2nd leg",
-    "headline": [
-     "Toluca lead 2–1",
-     "can Cruz Azul turn it round?"
     ]
    }
   }
