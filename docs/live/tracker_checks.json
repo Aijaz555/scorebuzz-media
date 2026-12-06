@@ -1,64 +1,4 @@
 {
- "401892688": {
-  "slot": "4",
-  "league": "nhl",
-  "game": "Jets v Devils",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/jets-vs-devils-401892688/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 86)",
-  "at": "2026-11-11T02:07:58+00:00"
- },
- "401892684": {
-  "slot": "2",
-  "league": "nhl",
-  "game": "Canadiens v Wild",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/canadiens-vs-wild-401892684/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 82)",
-  "at": "2026-11-11T02:42:09+00:00"
- },
- "401892685": {
-  "slot": "3",
-  "league": "nhl",
-  "game": "Senators v Capitals",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/senators-vs-capitals-401892685/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 89)",
-  "at": "2026-11-11T02:42:13+00:00"
- },
- "401909960": {
-  "slot": "5",
-  "league": "nba",
-  "game": "Knicks v Bucks",
-  "url": "https://scorebuzz.net/basketball/nba/knicks-vs-bucks-401909960/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 64)",
-  "at": "2026-11-11T02:42:16+00:00"
- },
- "401892686": {
-  "slot": "6",
-  "league": "nhl",
-  "game": "Blue Jackets v Panthers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/blue-jackets-vs-panthers-401892686/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 82)",
-  "at": "2026-11-11T02:42:19+00:00"
- },
- "401909961": {
-  "slot": "7",
-  "league": "nba",
-  "game": "76ers v Celtics",
-  "url": "https://scorebuzz.net/basketball/nba/76ers-vs-celtics-401909961/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-11T03:14:55+00:00"
- },
  "401892687": {
   "slot": "8",
   "league": "nhl",
@@ -2998,5 +2938,65 @@
   "status": "switched",
   "reason": "no tracker card on the match page",
   "at": "2026-12-06T01:16:19+00:00"
+ },
+ "401875006": {
+  "slot": "3",
+  "league": "seriea",
+  "game": "Juventus v Udinese",
+  "url": "https://scorebuzz.net/football/serie-a/juventus-vs-udinese-401875006/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T17:44:06+00:00"
+ },
+ "401876380": {
+  "slot": "6",
+  "league": "ligue1",
+  "game": "Rennes v Brest",
+  "url": "https://scorebuzz.net/football/ligue-1/rennes-vs-brest-401876380/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T17:45:46+00:00"
+ },
+ "401879209": {
+  "slot": "8",
+  "league": "epl",
+  "game": "Spurs v Arsenal",
+  "url": "https://scorebuzz.net/football/english-premier-league/spurs-vs-arsenal-401879209/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T17:47:27+00:00"
+ },
+ "401884710": {
+  "slot": "9",
+  "league": "bundesliga",
+  "game": "Elversberg v Stuttgart",
+  "url": "https://scorebuzz.net/football/bundesliga/elversberg-vs-stuttgart-401884710/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T17:49:07+00:00"
+ },
+ "401937455": {
+  "slot": "11",
+  "league": "mls",
+  "game": "Charlotte v Cincinnati",
+  "url": "https://scorebuzz.net/football/mls/charlotte-vs-cincinnati-401937455/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T17:50:48+00:00"
+ },
+ "401882782": {
+  "slot": "13",
+  "league": "laliga",
+  "game": "Getafe v Valencia",
+  "url": "https://scorebuzz.net/football/la-liga/getafe-vs-valencia-401882782/",
+  "mode": "built-in (website tracker failed)",
+  "status": "switched",
+  "reason": "no tracker card on the match page",
+  "at": "2026-12-06T17:52:29+00:00"
  }
 }
