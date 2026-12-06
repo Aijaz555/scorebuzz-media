@@ -2929,74 +2929,74 @@
   "reason": "no tracker card on the match page",
   "at": "2026-12-06T17:52:29+00:00"
  },
+ "401873101": {
+  "slot": "4",
+  "league": "nfl",
+  "game": "Buccaneers v Chargers",
+  "url": "https://scorebuzz.net/american-football/nfl/buccaneers-vs-chargers-401873101/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 44)",
+  "at": "2026-12-06T18:53:00+00:00"
+ },
  "401873100": {
   "slot": "12",
   "league": "nfl",
   "game": "Bears v Jaguars",
   "url": "https://scorebuzz.net/american-football/nfl/bears-vs-jaguars-401873100/",
-  "mode": "built-in (website tracker failed)",
-  "status": "switched",
-  "reason": "no tracker card on the match page",
-  "at": "2026-12-06T18:05:10+00:00"
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 45)",
+  "at": "2026-12-06T18:53:06+00:00"
  },
  "401873095": {
   "slot": "14",
   "league": "nfl",
   "game": "Giants v 49ers",
   "url": "https://scorebuzz.net/american-football/nfl/giants-vs-49ers-401873095/",
-  "mode": "built-in (website tracker failed)",
-  "status": "switched",
-  "reason": "no tracker card on the match page",
-  "at": "2026-12-06T18:06:51+00:00"
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 44)",
+  "at": "2026-12-06T18:53:10+00:00"
  },
  "401873097": {
   "slot": "15",
   "league": "nfl",
   "game": "Browns v Bengals",
   "url": "https://scorebuzz.net/american-football/nfl/browns-vs-bengals-401873097/",
-  "mode": "built-in (website tracker failed)",
-  "status": "switched",
-  "reason": "no tracker card on the match page",
-  "at": "2026-12-06T18:08:31+00:00"
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 46)",
+  "at": "2026-12-06T18:53:15+00:00"
  },
  "401873098": {
   "slot": "16",
   "league": "nfl",
   "game": "Falcons v Lions",
   "url": "https://scorebuzz.net/american-football/nfl/falcons-vs-lions-401873098/",
-  "mode": "built-in (website tracker failed)",
-  "status": "switched",
-  "reason": "no tracker card on the match page",
-  "at": "2026-12-06T18:10:12+00:00"
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 44)",
+  "at": "2026-12-06T18:53:20+00:00"
  },
  "401873099": {
   "slot": "17",
   "league": "nfl",
   "game": "Saints v Packers",
   "url": "https://scorebuzz.net/american-football/nfl/saints-vs-packers-401873099/",
-  "mode": "built-in (website tracker failed)",
-  "status": "switched",
-  "reason": "no tracker card on the match page",
-  "at": "2026-12-06T18:11:53+00:00"
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 46)",
+  "at": "2026-12-06T18:53:25+00:00"
  },
  "401873102": {
   "slot": "pin",
   "league": "nfl",
   "game": "Titans v Commanders",
   "url": "https://scorebuzz.net/american-football/nfl/titans-vs-commanders-401873102/",
-  "mode": "built-in (website tracker failed)",
-  "status": "switched",
-  "reason": "no tracker card on the match page",
-  "at": "2026-12-06T18:13:33+00:00"
- },
- "401873101": {
-  "slot": "4",
-  "league": "nfl",
-  "game": "Buccaneers v Chargers",
-  "url": "https://scorebuzz.net/american-football/nfl/buccaneers-vs-chargers-401873101/",
-  "mode": "built-in (website tracker failed)",
-  "status": "switched",
-  "reason": "no tracker card on the match page",
-  "at": "2026-12-06T18:25:32+00:00"
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 48)",
+  "at": "2026-12-06T18:53:30+00:00"
  }
 }
