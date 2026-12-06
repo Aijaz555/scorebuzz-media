@@ -596,54 +596,6 @@
     ]
    }
   },
-  "6": {
-   "league": "nhl",
-   "event": "401892870",
-   "note": "Vancouver Canucks vs Dallas Stars, 2026-12-06T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Canucks have lost six in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "6-23-2",
-       "a": "17-9-2"
-      },
-      {
-       "k": "West seed",
-       "h": "16th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L6",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-6-1",
-       "a": "7-3-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLL",
-       "a": "LLWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Six defeats in a row",
-     "can the Canucks end it?"
-    ]
-   }
-  },
   "7": {
    "league": "jpn",
    "event": "401877521",
@@ -826,54 +778,6 @@
     "headline": [
      "2nd v 20th",
      "26 points apart"
-    ]
-   }
-  },
-  "10": {
-   "league": "nhl",
-   "event": "401892869",
-   "note": "Los Angeles Kings vs Utah Mammoth, 2026-12-06T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Kings 11-13-2, Mammoth 16-12-3",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-13-2",
-       "a": "16-12-3"
-      },
-      {
-       "k": "West seed",
-       "h": "15th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4-0",
-       "a": "6-4-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "WLWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "11-13-2 v 16-12-3",
-     "15th v 7th in the West"
     ]
    }
   }
