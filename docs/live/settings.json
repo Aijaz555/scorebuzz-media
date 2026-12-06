@@ -76,9 +76,12 @@
    }
   },
   "2": {
-   "league": "copabr",
-   "event": "401913106",
-   "note": "Grêmio vs Palmeiras, 2026-12-06T19:00:00Z",
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Sunday, December 6",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "3": {
@@ -121,6 +124,50 @@
     "headline": [
      "Seven wins in a row",
      "can the Patriots stop it?"
+    ]
+   }
+  },
+  "4": {
+   "league": "nba",
+   "event": "401937096",
+   "note": "Houston Rockets vs Phoenix Suns, 2026-12-06T20:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Rockets have won five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-5",
+       "a": "10-11"
+      },
+      {
+       "k": "West seed",
+       "h": "2nd",
+       "a": "11th"
+      },
+      {
+       "k": "Streak",
+       "h": "W5",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "8-2",
+       "a": "5-5"
+      }
+     ],
+     "note": "Season series: Series tied 1-1"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Five wins in a row",
+     "can the Suns stop it?"
     ]
    }
   },
@@ -887,49 +934,6 @@
     "headline": [
      "Meeting three",
      "NSH leads series 2-0"
-    ]
-   }
-  },
-  "14": {
-   "league": "nfl",
-   "event": "401873095",
-   "note": "New York Giants vs San Francisco 49ers, 2026-12-06T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Top of the National Football",
-    "strap": "3rd v 1st in the National Football",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-3-1",
-       "a": "10-1"
-      },
-      {
-       "k": "National Football seed",
-       "h": "3rd",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W4"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "LWWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Top of the National Football",
-    "headline": [
-     "1st v 3rd",
-     "in the National Football"
     ]
    }
   },
