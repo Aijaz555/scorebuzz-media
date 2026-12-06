@@ -991,47 +991,10 @@
    }
   },
   "15": {
-   "league": "nfl",
-   "event": "401873097",
-   "note": "Cleveland Browns vs Cincinnati Bengals, 2026-12-06T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Browns 6-5, Bengals 8-3",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "6-5",
-       "a": "8-3"
-      },
-      {
-       "k": "American Football seed",
-       "h": "8th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLWL",
-       "a": "WWWLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "6-5 v 8-3",
-     "8th v 4th in the American Football"
-    ]
-   }
+   "league": "mls",
+   "event": "401937447",
+   "note": "Vancouver Whitecaps vs San Jose Earthquakes, 2026-12-06T23:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "16": {
    "league": "nba",
