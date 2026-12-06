@@ -27,171 +27,187 @@
  "pin": null,
  "slots": {
   "1": {
-   "league": "tur",
-   "event": "401888229",
-   "note": "Erzurum BB vs Kocaelispor, 2026-12-06T10:30:00Z",
+   "league": "epl",
+   "event": "401878748",
+   "note": "Newcastle United vs Sunderland, 2026-12-06T14:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Turkish Süper Lig",
-    "strap": "14th v 8th in the Turkish Süper Lig",
+    "tag": "Tyne-Wear derby",
+    "strap": "Tyne-Wear derby: 11th v 19th in the Premier League",
     "mod": {
      "type": "table",
-     "title": "Turkish Süper Lig · as it stands",
-     "h": "19267",
-     "a": "995",
+     "title": "Premier League · as it stands",
+     "h": "361",
+     "a": "366",
      "rows": [
       {
-       "id": "432",
-       "n": "Galatasaray",
-       "p": 14,
-       "gd": 14,
-       "gf": 33,
-       "pts": 35
-      },
-      {
-       "id": "997",
-       "n": "Trabzonspor",
+       "id": "359",
+       "n": "Arsenal",
        "p": 13,
-       "gd": 20,
-       "gf": 28,
-       "pts": 31
+       "gd": 10,
+       "gf": 20,
+       "pts": 30
       },
       {
-       "id": "132335",
-       "n": "Amed SFK",
+       "id": "382",
+       "n": "Man City",
        "p": 14,
-       "gd": 12,
-       "gf": 31,
+       "gd": 10,
+       "gf": 27,
        "pts": 27
       },
       {
-       "id": "1895",
-       "n": "Besiktas",
-       "p": 13,
-       "gd": 13,
-       "gf": 28,
-       "pts": 26
-      },
-      {
-       "id": "436",
-       "n": "Fenerbahce",
+       "id": "364",
+       "n": "Liverpool",
        "p": 14,
-       "gd": 22,
-       "gf": 36,
-       "pts": 24
-      },
-      {
-       "id": "7914",
-       "n": "Istanbul BB",
-       "p": 14,
-       "gd": 8,
-       "gf": 30,
-       "pts": 24
-      },
-      {
-       "id": "6870",
-       "n": "Kasimpasa",
-       "p": 13,
        "gd": 6,
        "gf": 21,
-       "pts": 23
+       "pts": 25
       },
       {
-       "id": "995",
-       "n": "Kocaelispor",
-       "p": 13,
-       "gd": 5,
-       "gf": 16,
-       "pts": 23
-      },
-      {
-       "id": "7656",
-       "n": "Caykur Rizespor",
+       "id": "331",
+       "n": "Brighton",
        "p": 14,
-       "gd": -1,
-       "gf": 20,
-       "pts": 20
+       "gd": 16,
+       "gf": 26,
+       "pts": 24
       },
       {
-       "id": "789",
-       "n": "Goztepe",
+       "id": "357",
+       "n": "Leeds",
+       "p": 14,
+       "gd": 7,
+       "gf": 19,
+       "pts": 23
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 14,
+       "gd": 13,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 14,
+       "gd": 3,
+       "gf": 27,
+       "pts": 22
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 14,
+       "gd": 3,
+       "gf": 20,
+       "pts": 22
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 14,
+       "gd": 5,
+       "gf": 19,
+       "pts": 21
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
        "p": 13,
        "gd": 3,
-       "gf": 23,
-       "pts": 18
+       "gf": 15,
+       "pts": 19
       },
       {
-       "id": "132334",
-       "n": "Çorum FK",
+       "id": "361",
+       "n": "Newcastle",
+       "p": 13,
+       "gd": -1,
+       "gf": 18,
+       "pts": 19
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 14,
+       "gd": -2,
+       "gf": 21,
+       "pts": 19
+      },
+      {
+       "id": "368",
+       "n": "Everton",
        "p": 13,
        "gd": -3,
-       "gf": 23,
-       "pts": 16
-      },
-      {
-       "id": "7648",
-       "n": "Konyaspor",
-       "p": 14,
-       "gd": -7,
-       "gf": 12,
-       "pts": 14
-      },
-      {
-       "id": "996",
-       "n": "Genclerbirli",
-       "p": 13,
-       "gd": -10,
        "gf": 14,
+       "pts": 17
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 14,
+       "gd": -11,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 14,
+       "gd": -5,
+       "gf": 13,
        "pts": 14
       },
       {
-       "id": "19267",
-       "n": "Erzurum",
+       "id": "370",
+       "n": "Fulham",
        "p": 13,
-       "gd": -11,
-       "gf": 10,
-       "pts": 14
+       "gd": -3,
+       "gf": 13,
+       "pts": 12
       },
       {
-       "id": "9078",
-       "n": "Alanyaspor",
+       "id": "373",
+       "n": "Ipswich",
        "p": 14,
-       "gd": -11,
-       "gf": 12,
-       "pts": 13
+       "gd": -10,
+       "gf": 18,
+       "pts": 12
       },
       {
-       "id": "11429",
-       "n": "Samsunspor",
+       "id": "360",
+       "n": "Man Utd",
+       "p": 14,
+       "gd": -12,
+       "gf": 18,
+       "pts": 11
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
        "p": 13,
-       "gd": -14,
-       "gf": 15,
-       "pts": 10
+       "gd": -12,
+       "gf": 9,
+       "pts": 9
       },
       {
-       "id": "20070",
-       "n": "Gaziantep",
+       "id": "384",
+       "n": "C Palace",
        "p": 14,
-       "gd": -14,
-       "gf": 10,
+       "gd": -17,
+       "gf": 18,
        "pts": 8
-      },
-      {
-       "id": "20729",
-       "n": "Eyupspor",
-       "p": 13,
-       "gd": -32,
-       "gf": 4,
-       "pts": 3
       }
      ]
     }
    },
    "th": {
-    "tag": "Turkish Süper Lig",
+    "tag": "Tyne-Wear derby",
     "headline": [
-     "14th v 8th",
-     "9 points apart"
+     "Tyne-Wear derby",
+     "11th v 19th, 10 points apart"
     ]
    }
   },
@@ -1824,332 +1840,702 @@
     ]
    }
   },
-  "13": {
-   "league": "eredivisie",
-   "event": "401875525",
-   "note": "Go Ahead Eagles vs FC Twente, 2026-12-06T13:30:00Z",
+  "17": {
+   "league": "epl",
+   "event": "401879212",
+   "note": "Everton vs Fulham, 2026-12-06T14:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Eredivisie",
-    "strap": "9th v 2nd in the Eredivisie",
+    "tag": "Premier League",
+    "strap": "13th v 16th in the Premier League",
     "mod": {
      "type": "table",
-     "title": "Eredivisie · as it stands",
-     "h": "3706",
-     "a": "152",
+     "title": "Premier League · as it stands",
+     "h": "368",
+     "a": "370",
      "rows": [
       {
-       "id": "148",
-       "n": "PSV",
-       "p": 15,
-       "gd": 33,
-       "gf": 50,
-       "pts": 35
-      },
-      {
-       "id": "152",
-       "n": "FC Twente",
-       "p": 14,
-       "gd": 20,
-       "gf": 33,
+       "id": "359",
+       "n": "Arsenal",
+       "p": 13,
+       "gd": 10,
+       "gf": 20,
        "pts": 30
       },
       {
-       "id": "139",
-       "n": "Ajax",
+       "id": "382",
+       "n": "Man City",
        "p": 14,
-       "gd": 20,
-       "gf": 36,
-       "pts": 29
-      },
-      {
-       "id": "146",
-       "n": "Heerenveen",
-       "p": 14,
-       "gd": 11,
-       "gf": 29,
+       "gd": 10,
+       "gf": 27,
        "pts": 27
       },
       {
-       "id": "140",
-       "n": "AZ Alkmaar",
-       "p": 15,
-       "gd": 11,
-       "gf": 31,
-       "pts": 27
+       "id": "364",
+       "n": "Liverpool",
+       "p": 14,
+       "gd": 6,
+       "gf": 21,
+       "pts": 25
       },
       {
-       "id": "142",
-       "n": "Feyenoord",
-       "p": 15,
-       "gd": 17,
-       "gf": 39,
-       "pts": 26
-      },
-      {
-       "id": "143",
-       "n": "Fortuna",
-       "p": 15,
-       "gd": 0,
-       "gf": 22,
+       "id": "331",
+       "n": "Brighton",
+       "p": 14,
+       "gd": 16,
+       "gf": 26,
        "pts": 24
       },
       {
-       "id": "3736",
-       "n": "Cambuur",
+       "id": "357",
+       "n": "Leeds",
        "p": 14,
-       "gd": -1,
-       "gf": 30,
+       "gd": 7,
+       "gf": 19,
+       "pts": 23
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 14,
+       "gd": 13,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 14,
+       "gd": 3,
+       "gf": 27,
+       "pts": 22
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 14,
+       "gd": 3,
+       "gf": 20,
+       "pts": 22
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 14,
+       "gd": 5,
+       "gf": 19,
+       "pts": 21
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 13,
+       "gd": 3,
+       "gf": 15,
        "pts": 19
       },
       {
-       "id": "3706",
-       "n": "Go Ahead Eagles",
+       "id": "361",
+       "n": "Newcastle",
+       "p": 13,
+       "gd": -1,
+       "gf": 18,
+       "pts": 19
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
        "p": 14,
-       "gd": -8,
-       "gf": 24,
+       "gd": -2,
+       "gf": 21,
+       "pts": 19
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 13,
+       "gd": -3,
+       "gf": 14,
        "pts": 17
       },
       {
-       "id": "2566",
-       "n": "Excelsior",
+       "id": "388",
+       "n": "Coventry",
        "p": 14,
        "gd": -11,
-       "gf": 20,
-       "pts": 17
-      },
-      {
-       "id": "145",
-       "n": "FC Groningen",
-       "p": 15,
-       "gd": -1,
-       "gf": 32,
-       "pts": 17
-      },
-      {
-       "id": "147",
-       "n": "NEC",
-       "p": 15,
-       "gd": -2,
-       "gf": 24,
-       "pts": 17
-      },
-      {
-       "id": "2565",
-       "n": "PEC Zwolle",
-       "p": 15,
-       "gd": -9,
-       "gf": 17,
-       "pts": 17
-      },
-      {
-       "id": "153",
-       "n": "FC Utrecht",
-       "p": 14,
-       "gd": -13,
-       "gf": 27,
+       "gf": 16,
        "pts": 15
       },
       {
-       "id": "151",
-       "n": "Sparta",
-       "p": 15,
-       "gd": -15,
-       "gf": 24,
-       "pts": 13
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 14,
+       "gd": -5,
+       "gf": 13,
+       "pts": 14
       },
       {
-       "id": "3735",
-       "n": "Telstar",
-       "p": 15,
+       "id": "370",
+       "n": "Fulham",
+       "p": 13,
+       "gd": -3,
+       "gf": 13,
+       "pts": 12
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 14,
        "gd": -10,
-       "gf": 20,
+       "gf": 18,
+       "pts": 12
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 14,
+       "gd": -12,
+       "gf": 18,
        "pts": 11
       },
       {
-       "id": "2726",
-       "n": "ADO Den Haag",
-       "p": 14,
-       "gd": -13,
-       "gf": 19,
+       "id": "366",
+       "n": "Sunderland",
+       "p": 13,
+       "gd": -12,
+       "gf": 9,
        "pts": 9
       },
       {
-       "id": "156",
-       "n": "Willem II",
-       "p": 15,
-       "gd": -29,
+       "id": "384",
+       "n": "C Palace",
+       "p": 14,
+       "gd": -17,
+       "gf": 18,
+       "pts": 8
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Premier League",
+    "headline": [
+     "13th v 16th",
+     "5 points apart"
+    ]
+   }
+  },
+  "18": {
+   "league": "seriea",
+   "event": "401875029",
+   "note": "Lazio vs Atalanta, 2026-12-06T14:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Serie A",
+    "strap": "1st v 10th in the Serie A",
+    "mod": {
+     "type": "table",
+     "title": "Serie A · as it stands",
+     "h": "112",
+     "a": "105",
+     "rows": [
+      {
+       "id": "112",
+       "n": "Lazio",
+       "p": 13,
+       "gd": 20,
+       "gf": 30,
+       "pts": 35
+      },
+      {
+       "id": "104",
+       "n": "AS Roma",
+       "p": 14,
+       "gd": 28,
+       "gf": 40,
+       "pts": 33
+      },
+      {
+       "id": "110",
+       "n": "Inter Milan",
+       "p": 14,
+       "gd": 19,
+       "gf": 40,
+       "pts": 33
+      },
+      {
+       "id": "103",
+       "n": "Milan",
+       "p": 13,
+       "gd": 15,
+       "gf": 29,
+       "pts": 30
+      },
+      {
+       "id": "2572",
+       "n": "Como",
+       "p": 14,
+       "gd": 11,
+       "gf": 23,
+       "pts": 29
+      },
+      {
+       "id": "4057",
+       "n": "Frosinone",
+       "p": 14,
+       "gd": 8,
+       "gf": 32,
+       "pts": 24
+      },
+      {
+       "id": "107",
+       "n": "Bologna",
+       "p": 14,
+       "gd": 3,
+       "gf": 18,
+       "pts": 22
+      },
+      {
+       "id": "111",
+       "n": "Juventus",
+       "p": 13,
+       "gd": 4,
+       "gf": 19,
+       "pts": 21
+      },
+      {
+       "id": "114",
+       "n": "Napoli",
+       "p": 14,
+       "gd": 4,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "105",
+       "n": "Atalanta",
+       "p": 13,
+       "gd": -2,
+       "gf": 23,
+       "pts": 18
+      },
+      {
+       "id": "3263",
+       "n": "Genoa",
+       "p": 13,
+       "gd": -7,
+       "gf": 13,
+       "pts": 16
+      },
+      {
+       "id": "2925",
+       "n": "Cagliari",
+       "p": 13,
+       "gd": -8,
+       "gf": 10,
+       "pts": 16
+      },
+      {
+       "id": "239",
+       "n": "Torino",
+       "p": 13,
+       "gd": -4,
+       "gf": 16,
+       "pts": 14
+      },
+      {
+       "id": "4007",
+       "n": "Monza",
+       "p": 14,
+       "gd": -7,
+       "gf": 22,
+       "pts": 13
+      },
+      {
+       "id": "113",
+       "n": "Lecce",
+       "p": 14,
+       "gd": -13,
        "gf": 14,
+       "pts": 13
+      },
+      {
+       "id": "109",
+       "n": "Fiorentina",
+       "p": 13,
+       "gd": -12,
+       "gf": 17,
+       "pts": 9
+      },
+      {
+       "id": "118",
+       "n": "Udinese",
+       "p": 13,
+       "gd": -12,
+       "gf": 14,
+       "pts": 9
+      },
+      {
+       "id": "3997",
+       "n": "Sassuolo",
+       "p": 13,
+       "gd": -15,
+       "gf": 16,
+       "pts": 9
+      },
+      {
+       "id": "115",
+       "n": "Parma",
+       "p": 13,
+       "gd": -15,
+       "gf": 10,
+       "pts": 8
+      },
+      {
+       "id": "17530",
+       "n": "Venezia",
+       "p": 13,
+       "gd": -17,
+       "gf": 8,
        "pts": 7
       }
      ]
     }
    },
    "th": {
-    "tag": "Eredivisie",
+    "tag": "Serie A",
     "headline": [
-     "9th v 2nd",
-     "13 points apart"
+     "1st v 10th",
+     "17 points apart"
     ]
    }
   },
-  "14": {
-   "league": "tur",
-   "event": "401888230",
-   "note": "Besiktas vs Samsunspor, 2026-12-06T13:00:00Z",
+  "19": {
+   "league": "bundesliga",
+   "event": "401884711",
+   "note": "Schalke 04 vs Borussia Dortmund, 2026-12-06T14:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Relegation fight",
-    "strap": "Samsunspor can leave the bottom three with a win",
+    "tag": "Top spot",
+    "strap": "Dortmund go top with a win",
     "mod": {
      "type": "table",
-     "title": "Turkish Süper Lig · as it stands",
-     "h": "1895",
-     "a": "11429",
+     "title": "Bundesliga · as it stands",
+     "h": "133",
+     "a": "124",
      "rows": [
       {
-       "id": "432",
-       "n": "Galatasaray",
-       "p": 14,
-       "gd": 14,
-       "gf": 33,
-       "pts": 35
-      },
-      {
-       "id": "997",
-       "n": "Trabzonspor",
-       "p": 13,
-       "gd": 20,
-       "gf": 28,
-       "pts": 31
-      },
-      {
-       "id": "132335",
-       "n": "Amed SFK",
-       "p": 14,
-       "gd": 12,
+       "id": "132",
+       "n": "Bayern",
+       "p": 12,
+       "gd": 21,
        "gf": 31,
-       "pts": 27
-      },
-      {
-       "id": "1895",
-       "n": "Besiktas",
-       "p": 13,
-       "gd": 13,
-       "gf": 28,
        "pts": 26
       },
       {
-       "id": "436",
-       "n": "Fenerbahce",
-       "p": 14,
-       "gd": 22,
-       "gf": 36,
+       "id": "131",
+       "n": "Leverkusen",
+       "p": 12,
+       "gd": 10,
+       "gf": 29,
+       "pts": 25
+      },
+      {
+       "id": "126",
+       "n": "Freiburg",
+       "p": 12,
+       "gd": 11,
+       "gf": 24,
        "pts": 24
       },
       {
-       "id": "7914",
-       "n": "Istanbul BB",
-       "p": 14,
-       "gd": 8,
-       "gf": 30,
+       "id": "124",
+       "n": "Dortmund",
+       "p": 11,
+       "gd": 9,
+       "gf": 18,
        "pts": 24
       },
       {
-       "id": "6870",
-       "n": "Kasimpasa",
-       "p": 13,
-       "gd": 6,
-       "gf": 21,
-       "pts": 23
+       "id": "11420",
+       "n": "RB Leipzig",
+       "p": 12,
+       "gd": 16,
+       "gf": 35,
+       "pts": 22
       },
       {
-       "id": "995",
-       "n": "Kocaelispor",
-       "p": 13,
+       "id": "137",
+       "n": "Bremen",
+       "p": 12,
        "gd": 5,
-       "gf": 16,
-       "pts": 23
+       "gf": 25,
+       "pts": 19
       },
       {
-       "id": "7656",
-       "n": "Caykur Rizespor",
-       "p": 14,
-       "gd": -1,
+       "id": "125",
+       "n": "Frankfurt",
+       "p": 12,
+       "gd": -3,
        "gf": 20,
-       "pts": 20
+       "pts": 19
       },
       {
-       "id": "789",
-       "n": "Goztepe",
-       "p": 13,
-       "gd": 3,
-       "gf": 23,
+       "id": "3841",
+       "n": "Augsburg",
+       "p": 12,
+       "gd": 8,
+       "gf": 29,
        "pts": 18
       },
       {
-       "id": "132334",
-       "n": "Çorum FK",
-       "p": 13,
-       "gd": -3,
-       "gf": 23,
+       "id": "2950",
+       "n": "Mainz",
+       "p": 12,
+       "gd": 0,
+       "gf": 24,
        "pts": 16
       },
       {
-       "id": "7648",
-       "n": "Konyaspor",
-       "p": 14,
-       "gd": -7,
+       "id": "127",
+       "n": "Hamburg",
+       "p": 12,
+       "gd": -13,
        "gf": 12,
+       "pts": 16
+      },
+      {
+       "id": "134",
+       "n": "Stuttgart",
+       "p": 11,
+       "gd": 0,
+       "gf": 17,
        "pts": 14
       },
       {
-       "id": "996",
-       "n": "Genclerbirli",
-       "p": 13,
-       "gd": -10,
-       "gf": 14,
-       "pts": 14
-      },
-      {
-       "id": "19267",
-       "n": "Erzurum",
-       "p": 13,
-       "gd": -11,
-       "gf": 10,
-       "pts": 14
-      },
-      {
-       "id": "9078",
-       "n": "Alanyaspor",
-       "p": 14,
-       "gd": -11,
-       "gf": 12,
+       "id": "122",
+       "n": "Cologne",
+       "p": 12,
+       "gd": -1,
+       "gf": 16,
        "pts": 13
       },
       {
-       "id": "11429",
-       "n": "Samsunspor",
-       "p": 13,
-       "gd": -14,
-       "gf": 15,
-       "pts": 10
+       "id": "3307",
+       "n": "Paderborn",
+       "p": 12,
+       "gd": -1,
+       "gf": 16,
+       "pts": 13
       },
       {
-       "id": "20070",
-       "n": "Gaziantep",
-       "p": 14,
-       "gd": -14,
+       "id": "7911",
+       "n": "Hoffenheim",
+       "p": 12,
+       "gd": -6,
+       "gf": 17,
+       "pts": 13
+      },
+      {
+       "id": "10388",
+       "n": "Elversberg",
+       "p": 11,
+       "gd": -7,
+       "gf": 17,
+       "pts": 13
+      },
+      {
+       "id": "133",
+       "n": "Schalke",
+       "p": 11,
+       "gd": -13,
+       "gf": 6,
+       "pts": 7
+      },
+      {
+       "id": "598",
+       "n": "Union Berlin",
+       "p": 12,
+       "gd": -20,
        "gf": 10,
+       "pts": 7
+      },
+      {
+       "id": "268",
+       "n": "Gladbach",
+       "p": 12,
+       "gd": -16,
+       "gf": 16,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top spot",
+    "headline": [
+     "Can Dortmund",
+     "go top?"
+    ]
+   }
+  },
+  "20": {
+   "league": "ligue1",
+   "event": "401876377",
+   "note": "Troyes vs Lyon, 2026-12-06T14:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "Troyes can leave the bottom three with a win",
+    "mod": {
+     "type": "table",
+     "title": "Ligue 1 · as it stands",
+     "h": "170",
+     "a": "167",
+     "rows": [
+      {
+       "id": "160",
+       "n": "PSG",
+       "p": 13,
+       "gd": 17,
+       "gf": 29,
+       "pts": 32
+      },
+      {
+       "id": "6851",
+       "n": "Paris FC",
+       "p": 13,
+       "gd": 10,
+       "gf": 21,
+       "pts": 24
+      },
+      {
+       "id": "174",
+       "n": "Monaco",
+       "p": 13,
+       "gd": 5,
+       "gf": 19,
+       "pts": 23
+      },
+      {
+       "id": "166",
+       "n": "Lille",
+       "p": 13,
+       "gd": 5,
+       "gf": 16,
+       "pts": 22
+      },
+      {
+       "id": "176",
+       "n": "Marseille",
+       "p": 12,
+       "gd": 9,
+       "gf": 26,
+       "pts": 21
+      },
+      {
+       "id": "6997",
+       "n": "Brest",
+       "p": 12,
+       "gd": 8,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "2502",
+       "n": "Nice",
+       "p": 12,
+       "gd": 5,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "167",
+       "n": "Lyon",
+       "p": 12,
+       "gd": 5,
+       "gf": 17,
+       "pts": 20
+      },
+      {
+       "id": "273",
+       "n": "Lorient",
+       "p": 13,
+       "gd": 1,
+       "gf": 12,
+       "pts": 19
+      },
+      {
+       "id": "175",
+       "n": "Lens",
+       "p": 13,
+       "gd": 4,
+       "gf": 23,
+       "pts": 17
+      },
+      {
+       "id": "179",
+       "n": "Toulouse",
+       "p": 13,
+       "gd": 0,
+       "gf": 19,
+       "pts": 17
+      },
+      {
+       "id": "169",
+       "n": "Rennes",
+       "p": 12,
+       "gd": -1,
+       "gf": 24,
+       "pts": 17
+      },
+      {
+       "id": "2697",
+       "n": "Le Mans",
+       "p": 13,
+       "gd": -5,
+       "gf": 17,
+       "pts": 15
+      },
+      {
+       "id": "180",
+       "n": "Strasbourg",
+       "p": 13,
+       "gd": -5,
+       "gf": 21,
+       "pts": 13
+      },
+      {
+       "id": "172",
+       "n": "Auxerre",
+       "p": 13,
+       "gd": -13,
+       "gf": 15,
+       "pts": 12
+      },
+      {
+       "id": "170",
+       "n": "Troyes",
+       "p": 12,
+       "gd": -11,
+       "gf": 11,
+       "pts": 11
+      },
+      {
+       "id": "7868",
+       "n": "Angers",
+       "p": 13,
+       "gd": -18,
+       "gf": 12,
        "pts": 8
       },
       {
-       "id": "20729",
-       "n": "Eyupspor",
+       "id": "3236",
+       "n": "Le Havre AC",
        "p": 13,
-       "gd": -32,
-       "gf": 4,
-       "pts": 3
+       "gd": -16,
+       "gf": 12,
+       "pts": 5
       }
      ]
     }
@@ -2157,346 +2543,8 @@
    "th": {
     "tag": "Relegation fight",
     "headline": [
-     "Can Samsunspor",
+     "Can Troyes",
      "climb out?"
-    ]
-   }
-  },
-  "15": {
-   "league": "eredivisie",
-   "event": "401875528",
-   "note": "Ajax Amsterdam vs FC Utrecht, 2026-12-06T13:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Eredivisie",
-    "strap": "3rd v 14th in the Eredivisie",
-    "mod": {
-     "type": "table",
-     "title": "Eredivisie · as it stands",
-     "h": "139",
-     "a": "153",
-     "rows": [
-      {
-       "id": "148",
-       "n": "PSV",
-       "p": 15,
-       "gd": 33,
-       "gf": 50,
-       "pts": 35
-      },
-      {
-       "id": "152",
-       "n": "FC Twente",
-       "p": 14,
-       "gd": 20,
-       "gf": 33,
-       "pts": 30
-      },
-      {
-       "id": "139",
-       "n": "Ajax",
-       "p": 14,
-       "gd": 20,
-       "gf": 36,
-       "pts": 29
-      },
-      {
-       "id": "146",
-       "n": "Heerenveen",
-       "p": 14,
-       "gd": 11,
-       "gf": 29,
-       "pts": 27
-      },
-      {
-       "id": "140",
-       "n": "AZ Alkmaar",
-       "p": 15,
-       "gd": 11,
-       "gf": 31,
-       "pts": 27
-      },
-      {
-       "id": "142",
-       "n": "Feyenoord",
-       "p": 15,
-       "gd": 17,
-       "gf": 39,
-       "pts": 26
-      },
-      {
-       "id": "143",
-       "n": "Fortuna",
-       "p": 15,
-       "gd": 0,
-       "gf": 22,
-       "pts": 24
-      },
-      {
-       "id": "3736",
-       "n": "Cambuur",
-       "p": 14,
-       "gd": -1,
-       "gf": 30,
-       "pts": 19
-      },
-      {
-       "id": "3706",
-       "n": "Go Ahead Eagles",
-       "p": 14,
-       "gd": -8,
-       "gf": 24,
-       "pts": 17
-      },
-      {
-       "id": "2566",
-       "n": "Excelsior",
-       "p": 14,
-       "gd": -11,
-       "gf": 20,
-       "pts": 17
-      },
-      {
-       "id": "145",
-       "n": "FC Groningen",
-       "p": 15,
-       "gd": -1,
-       "gf": 32,
-       "pts": 17
-      },
-      {
-       "id": "147",
-       "n": "NEC",
-       "p": 15,
-       "gd": -2,
-       "gf": 24,
-       "pts": 17
-      },
-      {
-       "id": "2565",
-       "n": "PEC Zwolle",
-       "p": 15,
-       "gd": -9,
-       "gf": 17,
-       "pts": 17
-      },
-      {
-       "id": "153",
-       "n": "FC Utrecht",
-       "p": 14,
-       "gd": -13,
-       "gf": 27,
-       "pts": 15
-      },
-      {
-       "id": "151",
-       "n": "Sparta",
-       "p": 15,
-       "gd": -15,
-       "gf": 24,
-       "pts": 13
-      },
-      {
-       "id": "3735",
-       "n": "Telstar",
-       "p": 15,
-       "gd": -10,
-       "gf": 20,
-       "pts": 11
-      },
-      {
-       "id": "2726",
-       "n": "ADO Den Haag",
-       "p": 14,
-       "gd": -13,
-       "gf": 19,
-       "pts": 9
-      },
-      {
-       "id": "156",
-       "n": "Willem II",
-       "p": 15,
-       "gd": -29,
-       "gf": 14,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Eredivisie",
-    "headline": [
-     "3rd v 14th",
-     "14 points apart"
-    ]
-   }
-  },
-  "16": {
-   "league": "tur",
-   "event": "401888233",
-   "note": "Genclerbirligi vs Eyupspor, 2026-12-06T13:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "13th v 18th: both in the bottom six",
-    "mod": {
-     "type": "table",
-     "title": "Turkish Süper Lig · as it stands",
-     "h": "996",
-     "a": "20729",
-     "rows": [
-      {
-       "id": "432",
-       "n": "Galatasaray",
-       "p": 14,
-       "gd": 14,
-       "gf": 33,
-       "pts": 35
-      },
-      {
-       "id": "997",
-       "n": "Trabzonspor",
-       "p": 13,
-       "gd": 20,
-       "gf": 28,
-       "pts": 31
-      },
-      {
-       "id": "132335",
-       "n": "Amed SFK",
-       "p": 14,
-       "gd": 12,
-       "gf": 31,
-       "pts": 27
-      },
-      {
-       "id": "1895",
-       "n": "Besiktas",
-       "p": 13,
-       "gd": 13,
-       "gf": 28,
-       "pts": 26
-      },
-      {
-       "id": "436",
-       "n": "Fenerbahce",
-       "p": 14,
-       "gd": 22,
-       "gf": 36,
-       "pts": 24
-      },
-      {
-       "id": "7914",
-       "n": "Istanbul BB",
-       "p": 14,
-       "gd": 8,
-       "gf": 30,
-       "pts": 24
-      },
-      {
-       "id": "6870",
-       "n": "Kasimpasa",
-       "p": 13,
-       "gd": 6,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "995",
-       "n": "Kocaelispor",
-       "p": 13,
-       "gd": 5,
-       "gf": 16,
-       "pts": 23
-      },
-      {
-       "id": "7656",
-       "n": "Caykur Rizespor",
-       "p": 14,
-       "gd": -1,
-       "gf": 20,
-       "pts": 20
-      },
-      {
-       "id": "789",
-       "n": "Goztepe",
-       "p": 13,
-       "gd": 3,
-       "gf": 23,
-       "pts": 18
-      },
-      {
-       "id": "132334",
-       "n": "Çorum FK",
-       "p": 13,
-       "gd": -3,
-       "gf": 23,
-       "pts": 16
-      },
-      {
-       "id": "7648",
-       "n": "Konyaspor",
-       "p": 14,
-       "gd": -7,
-       "gf": 12,
-       "pts": 14
-      },
-      {
-       "id": "996",
-       "n": "Genclerbirli",
-       "p": 13,
-       "gd": -10,
-       "gf": 14,
-       "pts": 14
-      },
-      {
-       "id": "19267",
-       "n": "Erzurum",
-       "p": 13,
-       "gd": -11,
-       "gf": 10,
-       "pts": 14
-      },
-      {
-       "id": "9078",
-       "n": "Alanyaspor",
-       "p": 14,
-       "gd": -11,
-       "gf": 12,
-       "pts": 13
-      },
-      {
-       "id": "11429",
-       "n": "Samsunspor",
-       "p": 13,
-       "gd": -14,
-       "gf": 15,
-       "pts": 10
-      },
-      {
-       "id": "20070",
-       "n": "Gaziantep",
-       "p": 14,
-       "gd": -14,
-       "gf": 10,
-       "pts": 8
-      },
-      {
-       "id": "20729",
-       "n": "Eyupspor",
-       "p": 13,
-       "gd": -32,
-       "gf": 4,
-       "pts": 3
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "13th v 18th",
-     "at the bottom"
     ]
    }
   }
