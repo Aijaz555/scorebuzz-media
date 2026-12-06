@@ -1,74 +1,4 @@
 {
- "401909966": {
-  "slot": "2",
-  "league": "nba",
-  "game": "Pacers v Wizards",
-  "url": "https://scorebuzz.net/basketball/nba/pacers-vs-wizards-401909966/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 66)",
-  "at": "2026-11-12T02:18:58+00:00"
- },
- "401909967": {
-  "slot": "3",
-  "league": "nba",
-  "game": "Knicks v Cavaliers",
-  "url": "https://scorebuzz.net/basketball/nba/knicks-vs-cavaliers-401909967/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-12T02:19:02+00:00"
- },
- "401892690": {
-  "slot": "4",
-  "league": "nhl",
-  "game": "Sabres v Lightning",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/sabres-vs-lightning-401892690/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 86)",
-  "at": "2026-11-12T02:19:05+00:00"
- },
- "401892691": {
-  "slot": "5",
-  "league": "nhl",
-  "game": "Flames v Rangers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/flames-vs-rangers-401892691/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 81)",
-  "at": "2026-11-12T02:50:58+00:00"
- },
- "401909969": {
-  "slot": "7",
-  "league": "nba",
-  "game": "Bulls v Spurs",
-  "url": "https://scorebuzz.net/basketball/nba/bulls-vs-spurs-401909969/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 64)",
-  "at": "2026-11-12T02:51:05+00:00"
- },
- "401909971": {
-  "slot": "6",
-  "league": "nba",
-  "game": "Bucks v Lakers",
-  "url": "https://scorebuzz.net/basketball/nba/bucks-vs-lakers-401909971/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 66)",
-  "at": "2026-11-12T03:23:50+00:00"
- },
- "401909970": {
-  "slot": "8",
-  "league": "nba",
-  "game": "Grizzlies v Nuggets",
-  "url": "https://scorebuzz.net/basketball/nba/grizzlies-vs-nuggets-401909970/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-12T03:23:53+00:00"
- },
  "401909972": {
   "slot": "9",
   "league": "nba",
@@ -2998,5 +2928,75 @@
   "status": "ok",
   "reason": "ok (contrast 21)",
   "at": "2026-12-06T19:33:41+00:00"
+ },
+ "401873105": {
+  "slot": "3",
+  "league": "nfl",
+  "game": "Patriots v Bills",
+  "url": "https://scorebuzz.net/american-football/nfl/patriots-vs-bills-401873105/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 44)",
+  "at": "2026-12-06T23:55:57+00:00"
+ },
+ "401873104": {
+  "slot": "8",
+  "league": "nfl",
+  "game": "Cardinals v Eagles",
+  "url": "https://scorebuzz.net/american-football/nfl/cardinals-vs-eagles-401873104/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 44)",
+  "at": "2026-12-06T23:56:03+00:00"
+ },
+ "401873103": {
+  "slot": "9",
+  "league": "nfl",
+  "game": "Broncos v Dolphins",
+  "url": "https://scorebuzz.net/american-football/nfl/broncos-vs-dolphins-401873103/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 46)",
+  "at": "2026-12-06T23:56:09+00:00"
+ },
+ "401873106": {
+  "slot": "11",
+  "league": "nfl",
+  "game": "Vikings v Panthers",
+  "url": "https://scorebuzz.net/american-football/nfl/vikings-vs-panthers-401873106/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 45)",
+  "at": "2026-12-06T23:56:15+00:00"
+ },
+ "401937098": {
+  "slot": "12",
+  "league": "nba",
+  "game": "Cavaliers v Magic",
+  "url": "https://scorebuzz.net/basketball/nba/cavaliers-vs-magic-401937098/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 76)",
+  "at": "2026-12-06T23:56:19+00:00"
+ },
+ "401892872": {
+  "slot": "13",
+  "league": "nhl",
+  "game": "Blues v Predators",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/blues-vs-predators-401892872/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 60)",
+  "at": "2026-12-06T23:56:24+00:00"
+ },
+ "401937099": {
+  "slot": "14",
+  "league": "nba",
+  "game": "Knicks v Wizards",
+  "url": "https://scorebuzz.net/basketball/nba/knicks-vs-wizards-401937099/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 76)",
+  "at": "2026-12-06T23:56:29+00:00"
  }
 }
