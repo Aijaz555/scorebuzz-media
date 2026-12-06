@@ -623,6 +623,48 @@
     ]
    }
   },
+  "4": {
+   "league": "nfl",
+   "event": "401873101",
+   "note": "Tampa Bay Buccaneers vs Los Angeles Chargers, 2026-12-06T18:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Buccaneers 3-8, Chargers 1-10",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "3-8",
+       "a": "1-10"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "13th",
+       "a": "15th"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "L2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLL",
+       "a": "LLWLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "3-8 v 1-10"
+    ]
+   }
+  },
   "6": {
    "league": "ligue1",
    "event": "401876380",
