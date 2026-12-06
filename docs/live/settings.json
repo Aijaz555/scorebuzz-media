@@ -226,56 +226,6 @@
    "note": "NHL all games, Saturday, December 5",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "5": {
-   "league": "nhl",
-   "event": "401892868",
-   "note": "Minnesota Wild vs Philadelphia Flyers, 2026-12-06T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: MIN leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "20-5-6",
-       "a": "10-15-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-2-2",
-       "a": "5-5-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWW",
-       "a": "LWLLL"
-      }
-     ],
-     "note": "Season series: MIN leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "MIN leads series 1-0"
-    ]
-   },
-   "sbtrk": 0
-  },
   "6": {
    "league": "nhl",
    "event": "401892870",
