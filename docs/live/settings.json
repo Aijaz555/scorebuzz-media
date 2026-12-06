@@ -272,6 +272,49 @@
     ]
    }
   },
+  "7": {
+   "league": "nfl",
+   "event": "401873107",
+   "note": "Pittsburgh Steelers vs Houston Texans, 2026-12-07T01:20:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Steelers 7-4, Texans 5-6",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-4",
+       "a": "5-6"
+      },
+      {
+       "k": "American Football seed",
+       "h": "6th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLW",
+       "a": "LWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "7-4 v 5-6",
+     "6th v 9th in the American Football"
+    ]
+   }
+  },
   "8": {
    "league": "nfl",
    "event": "401873104",
@@ -551,53 +594,6 @@
    "event": "401937447",
    "note": "Vancouver Whitecaps vs San Jose Earthquakes, 2026-12-06T23:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "16": {
-   "league": "nba",
-   "event": "401937097",
-   "note": "Utah Jazz vs Milwaukee Bucks, 2026-12-06T22:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Jazz 5-18, Bucks 5-18",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "5-18",
-       "a": "5-18"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "14th",
-       "a": "15th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWL",
-       "a": "LLWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "5-18 v 5-18"
-    ]
-   }
   },
   "17": {
    "league": "nhl",
