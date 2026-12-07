@@ -1141,3 +1141,4 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   Undo all four after the test.
 - 7 Dec 2026 (owner): unlisting ended streams after 24 h now runs on the main channel only; ScoreBuzz Extra's replays stay public.
   The leftover-broadcast clean-up (yt_orphans.js) still runs on both.
+- 7 Dec 2026 13:42 UTC run: planner scheduled Slot 3 Burgos-Cádiz (LaLiga2, ScoreBuzz) 14:45. Streamcheck Slots 1 Abha-Al Kholood, 2 Pakhtakor-Tractor (vertical canvas tests, run by hand) correct (custom thumbnails, matchups right; thumbnails already set). No prechecks due, end watch had nothing to stop.
