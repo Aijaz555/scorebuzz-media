@@ -383,6 +383,54 @@
    "note": "NBA all games, Monday, December 7",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "4": {
+   "league": "nba",
+   "event": "401937104",
+   "note": "Toronto Raptors vs Charlotte Hornets, 2026-12-08T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Raptors 8-13, Hornets 5-15",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-13",
+       "a": "5-15"
+      },
+      {
+       "k": "East seed",
+       "h": "9th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "2-8"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLL",
+       "a": "LLLWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "8-13 v 5-15",
+     "9th v 14th in the East"
+    ]
+   }
+  },
   "6": {
    "league": "nhl",
    "event": null,
@@ -634,54 +682,6 @@
     "headline": [
      "Meeting two",
      "CHI leads series 1-0"
-    ]
-   }
-  },
-  "18": {
-   "league": "nba",
-   "event": "401937104",
-   "note": "Toronto Raptors vs Charlotte Hornets, 2026-12-08T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Raptors 8-13, Hornets 5-15",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-13",
-       "a": "5-15"
-      },
-      {
-       "k": "East seed",
-       "h": "9th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "2-8"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLL",
-       "a": "LLLWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "8-13 v 5-15",
-     "9th v 14th in the East"
     ]
    }
   },
