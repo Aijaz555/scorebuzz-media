@@ -1,44 +1,4 @@
 {
- "401909972": {
-  "slot": "9",
-  "league": "nba",
-  "game": "Pelicans v Nets",
-  "url": "https://scorebuzz.net/basketball/nba/pelicans-vs-nets-401909972/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 66)",
-  "at": "2026-11-12T03:23:56+00:00"
- },
- "401892692": {
-  "slot": "11",
-  "league": "nhl",
-  "game": "Oilers v Flyers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/oilers-vs-flyers-401892692/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 88)",
-  "at": "2026-11-12T04:00:45+00:00"
- },
- "401909973": {
-  "slot": "12",
-  "league": "nba",
-  "game": "Jazz v Magic",
-  "url": "https://scorebuzz.net/basketball/nba/jazz-vs-magic-401909973/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-12T04:00:48+00:00"
- },
- "401909974": {
-  "slot": "10",
-  "league": "nba",
-  "game": "Rockets v Warriors",
-  "url": "https://scorebuzz.net/basketball/nba/rockets-vs-warriors-401909974/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-12T04:50:18+00:00"
- },
  "401892693": {
   "slot": "13",
   "league": "nhl",
@@ -2998,5 +2958,45 @@
   "status": "ok",
   "reason": "ok (contrast 76)",
   "at": "2026-12-06T23:56:29+00:00"
+ },
+ "401937100": {
+  "slot": "1",
+  "league": "nba",
+  "game": "Timberwolves v Clippers",
+  "url": "https://scorebuzz.net/basketball/nba/timberwolves-vs-clippers-401937100/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 75)",
+  "at": "2026-12-07T00:13:23+00:00"
+ },
+ "401892873": {
+  "slot": "6",
+  "league": "nhl",
+  "game": "Canadiens v Senators",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/canadiens-vs-senators-401892873/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 89)",
+  "at": "2026-12-07T00:13:27+00:00"
+ },
+ "401892874": {
+  "slot": "17",
+  "league": "nhl",
+  "game": "Blackhawks v Oilers",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/blackhawks-vs-oilers-401892874/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 77)",
+  "at": "2026-12-07T00:13:30+00:00"
+ },
+ "401937101": {
+  "slot": "18",
+  "league": "nba",
+  "game": "Thunder v Lakers",
+  "url": "https://scorebuzz.net/basketball/nba/thunder-vs-lakers-401937101/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 61)",
+  "at": "2026-12-07T00:13:34+00:00"
  }
 }
