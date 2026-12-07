@@ -385,52 +385,13 @@
    }
   },
   "12": {
-   "league": "nba",
-   "event": "401937098",
-   "note": "Cleveland Cavaliers vs Orlando Magic, 2026-12-06T23:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Cavaliers 10-12, Magic 10-10",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-12",
-       "a": "10-10"
-      },
-      {
-       "k": "East seed",
-       "h": "8th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLW",
-       "a": "LLWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "10-12 v 10-10",
-     "8th v 7th in the East"
-    ]
-   }
+   "league": "nhl",
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Sunday, December 6",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "14": {
    "league": "nba",
