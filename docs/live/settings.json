@@ -1658,6 +1658,299 @@
      "17 points apart"
     ]
    }
+  },
+  "10": {
+   "league": "nhl",
+   "event": "401892879",
+   "note": "New York Rangers vs New Jersey Devils, 2026-12-08T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Devils have won seven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-12-2",
+       "a": "22-8-0"
+      },
+      {
+       "k": "East seed",
+       "h": "9th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W7"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-4-1",
+       "a": "8-2-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWL",
+       "a": "WWWWW"
+      }
+     ],
+     "note": "Season series: NJ leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Seven wins in a row",
+     "can the Rangers stop it?"
+    ]
+   }
+  },
+  "11": {
+   "league": "nhl",
+   "event": "401892878",
+   "note": "Tampa Bay Lightning vs Columbus Blue Jackets, 2026-12-08T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: TB leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-9-2",
+       "a": "12-14-1"
+      },
+      {
+       "k": "East seed",
+       "h": "5th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5-0",
+       "a": "5-4-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWL",
+       "a": "LLWWW"
+      }
+     ],
+     "note": "Season series: TB leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "TB leads series 1-0"
+    ]
+   }
+  },
+  "12": {
+   "league": "nba",
+   "event": "401937106",
+   "note": "New Orleans Pelicans vs Golden State Warriors, 2026-12-08T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: Series tied 1-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-16",
+       "a": "11-10"
+      },
+      {
+       "k": "West seed",
+       "h": "12th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "3-7"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWL",
+       "a": "WWLWL"
+      }
+     ],
+     "note": "Season series: Series tied 1-1"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "tied 1-1"
+    ]
+   }
+  },
+  "13": {
+   "league": "nba",
+   "event": "401937103",
+   "note": "Indiana Pacers vs Miami Heat, 2026-12-08T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Heat have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-14",
+       "a": "14-7"
+      },
+      {
+       "k": "East seed",
+       "h": "11th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W4"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "9-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWW",
+       "a": "LWWWW"
+      }
+     ],
+     "note": "Season series: MIA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Pacers stop it?"
+    ]
+   }
+  },
+  "16": {
+   "league": "nba",
+   "event": "401937105",
+   "note": "Chicago Bulls vs Brooklyn Nets, 2026-12-08T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: CHI leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-13",
+       "a": "6-15"
+      },
+      {
+       "k": "East seed",
+       "h": "10th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "3-7"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "WLWLW"
+      }
+     ],
+     "note": "Season series: CHI leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "CHI leads series 1-0"
+    ]
+   }
+  },
+  "18": {
+   "league": "nba",
+   "event": "401937104",
+   "note": "Toronto Raptors vs Charlotte Hornets, 2026-12-08T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Raptors 8-13, Hornets 5-15",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-13",
+       "a": "5-15"
+      },
+      {
+       "k": "East seed",
+       "h": "9th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "2-8"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLL",
+       "a": "LLLWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "8-13 v 5-15",
+     "9th v 14th in the East"
+    ]
+   }
   }
  },
  "fit": {
@@ -2205,7 +2498,14 @@
    "copabr"
   ],
   "manualGoLive": [
-   "1"
+   "1",
+   "10",
+   "11",
+   "12",
+   "13",
+   "16",
+   "18",
+   "19"
   ],
   "manualLeadMinutes": 60,
   "manualGoLiveNote_7dec": "Owner, 7 Dec 2026: slots listed in manualGoLive have YouTube Auto-start off in LiveReacting. They start 60 min before kick-off and wait on YouTube; the owner sets Vertical canvas > Fit to phone width and clicks Go Live. yt_golive.yml puts any still waiting live 15 min before kick-off. Add a slot only after its Auto-start is off in LiveReacting."
