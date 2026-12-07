@@ -1144,3 +1144,17 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
 - 7 Dec 2026 13:42 UTC run: planner scheduled Slot 3 Burgos-Cádiz (LaLiga2, ScoreBuzz) 14:45. Streamcheck Slots 1 Abha-Al Kholood, 2 Pakhtakor-Tractor (vertical canvas tests, run by hand) correct (custom thumbnails, matchups right; thumbnails already set). No prechecks due, end watch had nothing to stop.
 - 7 Dec 2026 14:42 UTC run: planner assigned and scheduled Slots 4 Al Qadsiah-Al-Shamal, 5 Al Wasl-Al Ittihad (ACL Elite, ScoreBuzz) 15:30, both live 15:30 with thumbnails queued ~2 min later. Slot 3 Burgos-Cádiz live 14:45, thumbnail queued 14:47; precheck ok (preview shows the custom thumbnail, status LIVE, no error). Streamcheck Slots 1-2 matchups right. End watch had nothing to stop.
 - 7 Dec 2026 15:42 UTC run: planner assigned and scheduled Slots 7 Kasimpasa-Goztepe (Süper Lig) 16:30, 6 Venezia-Sassuolo (Serie A) and 8 Córdoba-Las Palmas (LaLiga2) 17:00, all ScoreBuzz. Streamcheck Slots 1-5 correct (custom thumbnails, matchups right). Prechecks Slots 4 Al Qadsiah-Al-Shamal, 5 Al Wasl-Al Ittihad ok (LIVE, no destination error; previews = custom thumbnails). End watch stopped Slots 1 Abha-Al Kholood and 2 Pakhtakor-Tractor (vertical canvas tests) 15:46, both already final at first look. Slot 7 live 16:30, thumbnail queued 16:31.
+
+## Manual Go Live with the vertical layout (added 7 Dec 2026)
+
+Test on 7 Dec: Abha v Al Kholood with "Vertical canvas → Fit to phone width" set by hand got 820 views; Pakhtakor v Tractor at the
+same time on main without vertical got 213. YouTube does not carry the vertical setting from one broadcast to the next, and it
+can't be set while live or through any API. Owner's decision: streams on chosen slots start early and wait on YouTube; he sets
+the layout and clicks Go Live himself.
+- LiveReacting project setting "Disable Auto-start (YouTube)" on (owner sets it in LiveReacting Studio, per project).
+- `streams.manualGoLive`: those slots (now ["1"]). The planner starts their streams `streams.manualLeadMinutes` (60) before
+  kick-off instead of 30; pre_checks skips them.
+- `yt_golive.yml` (every 5 min, main channel): any of their broadcasts still waiting 15 min before kick-off is put live through
+  the API (vertical off), so no game is missed.
+- For these slots, a stream that is LIVE in LiveReacting but not yet live on YouTube before kick-off is normal: don't restart it.
+- Turning Auto-start back on in LiveReacting for a slot: remove it from `manualGoLive` at the same time.

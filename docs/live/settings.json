@@ -1557,12 +1557,6 @@
    "nba": [
     "401910086",
     "401910089"
-   ],
-   "ksa": [
-    "401900898"
-   ],
-   "acle": [
-    "401912580"
    ]
   },
   "fill": [
@@ -1627,7 +1621,7 @@
     "name": "ScoreBuzz (main, monetized)",
     "id": "UC1sD0qi1KiGkClI11V7yKig",
     "role": "main",
-    "max": 8,
+    "max": 10,
     "legacySlots": [
      "1",
      "2",
@@ -1708,11 +1702,11 @@
    "coppa",
    "copabr"
   ],
-  "manualSlots": [
-   "1",
-   "2"
+  "manualGoLive": [
+   "1"
   ],
-  "manualSlotsNote_7dec": "Vertical-canvas test (owner, 7 Dec 2026): Slots 1 and 2 run by hand with YouTube Auto-start off (Abha v Al Kholood, Pakhtakor v Tractor); main channel max lowered to 8 while they run. Remove after the test."
+  "manualLeadMinutes": 60,
+  "manualGoLiveNote_7dec": "Owner, 7 Dec 2026: slots listed in manualGoLive have YouTube Auto-start off in LiveReacting. They start 60 min before kick-off and wait on YouTube; the owner sets Vertical canvas > Fit to phone width and clicks Go Live. yt_golive.yml puts any still waiting live 15 min before kick-off. Add a slot only after its Auto-start is off in LiveReacting."
  },
  "gsScores": true,
  "story": true,

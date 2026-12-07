@@ -199,7 +199,9 @@ async function games(extra) {
     // 5 Dec 2026 (Dover v Leicester got a new stream at 19:02 UTC for a 17:15 kick-off and went on air for the last minutes):
     // a game that is not on air yet is not started once it is well into its second half / final period
     if (g.state === 'in') return !!g.board || now - new Date(g.start).getTime() < (feed.LEAGUES[g.league] && feed.LEAGUES[g.league].soccer ? 70 : g.league === 'nba' || g.league === 'nhl' ? 100 : 140) * MIN;
-    return g.state === 'pre' && new Date(g.start).getTime() - cfg.leadMinutes * MIN <= now + cfg.lookaheadMinutes * MIN;
+    // slots with YouTube Auto-start off (streams.manualGoLive) start earlier (streams.manualLeadMinutes), so look that far ahead
+    const leadMax = (cfg.manualGoLive || []).length ? Math.max(cfg.leadMinutes, cfg.manualLeadMinutes || cfg.leadMinutes) : cfg.leadMinutes;
+    return g.state === 'pre' && new Date(g.start).getTime() - leadMax * MIN <= now + cfg.lookaheadMinutes * MIN;
   }).sort((a, b) => fill(a) - fill(b) || (a.league === 'nba') - (b.league === 'nba') || top(b) - top(a) || (b.state === 'in') - (a.state === 'in') || favX(b) - favX(a) || pri(a) - pri(b) || fav(b) - fav(a) || (b.winPct ?? 0.5) - (a.winPct ?? 0.5) || a.start.localeCompare(b.start));
   // FILL SPREAD (owner, 1 Dec 2026: "cover the maximum football leagues possible"): among fill games, a league's 2nd game only
   // comes after every other league's 1st, its 3rd after every 2nd, and so on (streams already running count), so the free
@@ -346,7 +348,11 @@ async function games(extra) {
       continue;
     }
     const kick = new Date(g.start).getTime();
-    const startAt = kick - cfg.leadMinutes * MIN;
+    // owner, 7 Dec 2026: on slots with YouTube Auto-start off the stream waits on YouTube until the owner sets the vertical layout
+    // ("Fit to phone width") and clicks Go Live, so it starts streams.manualLeadMinutes (60) before kick-off instead of 30;
+    // tools/live/yt_golive.js puts any still waiting 15 minutes before kick-off live by itself
+    const manual = (cfg.manualGoLive || []).map(String).includes(p.key);
+    const startAt = kick - (manual ? cfg.manualLeadMinutes || 60 : cfg.leadMinutes) * MIN;
     const endAt = kick + hoursFor(g.league) * 3600e3;
     const at = startAt - now > 4 * MIN ? iso(startAt) : 'now';
     // a game still in play past its usual length (extra time, pens) gets at least an hour, like a restart; the end watch stops it at the final

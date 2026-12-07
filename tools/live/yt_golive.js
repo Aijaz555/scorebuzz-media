@@ -1,0 +1,37 @@
+// Backup Go Live for streams whose YouTube Auto-start is off (owner, 7 Dec 2026).
+// Slots in settings.streams.manualGoLive start 60 minutes before kick-off and wait on YouTube so the owner can set the vertical
+// layout ("Fit to phone width") and click Go Live in Studio. If one is still waiting GOLIVE_MIN (15) minutes before its kick-off,
+// this puts it live through the API (vertical stays as it is), so no game is missed. 50 units per stream it has to go live.
+// Read-only when nothing is due: one list call per run.
+const fs = require('fs'), path = require('path');
+const { YT_CLIENT_ID: id, YT_CLIENT_SECRET: secret, YT_REFRESH_TOKEN: refresh } = process.env;
+const API = 'https://www.googleapis.com/youtube/v3', GOLIVE_MIN = Number(process.env.GOLIVE_MIN || 15);
+const settings = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'docs', 'live', 'settings.json'), 'utf8'));
+const manual = ((settings.streams || {}).manualGoLive || []).map(String);
+const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+(async () => {
+  if (!manual.length) { console.log('no manual go-live slots'); return; }
+  // the games on those slots: "<Home> vs <Away>, <kick-off ISO>"
+  const games = manual.map((k) => ({ k, sl: (settings.slots || {})[k] })).filter((x) => x.sl && x.sl.note)
+    .map(({ k, sl }) => { const m = sl.note.match(/^(.*), (\d{4}-\d\d-\d\dT[\d:]+Z)$/); return m ? { k, match: norm(m[1]), kick: Date.parse(m[2]) } : null; }).filter(Boolean);
+  const due = games.filter((g) => g.kick - Date.now() <= GOLIVE_MIN * 60e3 && Date.now() - g.kick < 3 * 3600e3);
+  if (!due.length) { console.log('nothing due:', games.map((g) => `${g.k} ${g.match} in ${Math.round((g.kick - Date.now()) / 60e3)} min`).join('; ')); return; }
+  const t = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({ client_id: id, client_secret: secret, refresh_token: refresh, grant_type: 'refresh_token' }) })).json();
+  if (!t.access_token) { console.log(`::error::oauth ${t.error}`); process.exit(1); }
+  const call = async (method, u) => { const r = await fetch(`${API}/${u}`, { method, headers: { authorization: `Bearer ${t.access_token}` } });
+    const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error?.message || String(r.status)); return j; };
+  const up = (await call('GET', 'liveBroadcasts?part=snippet,status,contentDetails&broadcastStatus=upcoming&broadcastType=all&maxResults=50')).items || [];
+  for (const g of due) {
+    const b = up.find((x) => norm(x.snippet.title).startsWith(g.match) && ['ready', 'testing', 'testStarting'].includes(x.status.lifeCycleStatus));
+    if (!b) { console.log(`slot ${g.k} ${g.match}: no waiting broadcast (already live, or not started yet)`); continue; }
+    try {
+      if (b.status.lifeCycleStatus === 'ready' && b.contentDetails?.monitorStream?.enableMonitorStream) {
+        await call('POST', `liveBroadcasts/transition?broadcastStatus=testing&id=${b.id}&part=status`);
+        await new Promise((r) => setTimeout(r, 15000));
+      }
+      await call('POST', `liveBroadcasts/transition?broadcastStatus=live&id=${b.id}&part=status`);
+      console.log(`WENT LIVE slot ${g.k} ${b.id} | ${b.snippet.title}`);
+    } catch (e) { console.log(`::warning::slot ${g.k} ${b.id} go-live failed: ${e.message}`); }
+  }
+})().catch((e) => { console.log(`::error::${e.message}`); process.exit(1); });
