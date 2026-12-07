@@ -393,60 +393,6 @@
    "note": "NHL all games, Sunday, December 6",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "14": {
-   "league": "nba",
-   "event": "401937099",
-   "note": "New York Knicks vs Washington Wizards, 2026-12-06T23:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Knicks have lost four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-10",
-       "a": "7-15"
-      },
-      {
-       "k": "East seed",
-       "h": "6th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "L4",
-       "a": "L4"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "3-7"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLL",
-       "a": "WLLLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Four defeats in a row",
-     "can the Knicks end it?"
-    ]
-   }
-  },
-  "15": {
-   "league": "mls",
-   "event": "401937447",
-   "note": "Vancouver Whitecaps vs San Jose Earthquakes, 2026-12-06T23:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "17": {
    "league": "nhl",
    "event": "401892874",
