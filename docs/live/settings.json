@@ -1047,203 +1047,187 @@
    }
   },
   "8": {
-   "league": "esp2",
-   "event": "401883098",
-   "note": "Córdoba vs Las Palmas, 2026-12-07T17:30:00Z",
+   "league": "ned2",
+   "event": "401875834",
+   "note": "FC Dordrecht vs Vitesse, 2026-12-07T19:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "European places",
-    "strap": "8th v 9th, level on points",
+    "tag": "Relegation fight",
+    "strap": "18th v 19th: both in the bottom six",
     "mod": {
      "type": "table",
-     "title": "LaLiga2 · as it stands",
-     "h": "8447",
-     "a": "98",
+     "title": "Dutch Eerste Divisie · as it stands",
+     "h": "4426",
+     "a": "154",
      "rows": [
       {
-       "id": "6832",
-       "n": "Almería",
+       "id": "3708",
+       "n": "Heracles",
+       "p": 18,
+       "gd": 38,
+       "gf": 59,
+       "pts": 45
+      },
+      {
+       "id": "141",
+       "n": "NAC Breda",
+       "p": 18,
+       "gd": 13,
+       "gf": 39,
+       "pts": 34
+      },
+      {
+       "id": "3731",
+       "n": "VVV Venlo",
        "p": 17,
-       "gd": 15,
-       "gf": 30,
-       "pts": 38
+       "gd": 14,
+       "gf": 41,
+       "pts": 32
       },
       {
-       "id": "4438",
-       "n": "Castellón",
-       "p": 16,
-       "gd": 23,
-       "gf": 28,
-       "pts": 37
-      },
-      {
-       "id": "3747",
-       "n": "Granada",
-       "p": 16,
-       "gd": 9,
-       "gf": 25,
+       "id": "5291",
+       "n": "Almere City",
+       "p": 17,
+       "gd": 16,
+       "gf": 37,
        "pts": 31
       },
       {
-       "id": "9812",
-       "n": "Girona",
-       "p": 17,
-       "gd": 13,
-       "gf": 30,
-       "pts": 30
-      },
-      {
-       "id": "3752",
-       "n": "Eibar",
-       "p": 16,
-       "gd": 9,
-       "gf": 26,
+       "id": "149",
+       "n": "Roda JC",
+       "p": 18,
+       "gd": 0,
+       "gf": 22,
        "pts": 28
       },
       {
-       "id": "84",
-       "n": "Mallorca",
-       "p": 16,
-       "gd": 9,
-       "gf": 19,
-       "pts": 28
-      },
-      {
-       "id": "12597",
-       "n": "Burgos",
-       "p": 16,
-       "gd": 1,
-       "gf": 21,
-       "pts": 27
-      },
-      {
-       "id": "8447",
-       "n": "Córdoba",
-       "p": 16,
-       "gd": 5,
-       "gf": 31,
+       "id": "3730",
+       "n": "Maastricht",
+       "p": 18,
+       "gd": -13,
+       "gf": 24,
        "pts": 26
       },
       {
-       "id": "98",
-       "n": "Las Palmas",
-       "p": 16,
-       "gd": 2,
-       "gf": 25,
-       "pts": 26
-      },
-      {
-       "id": "3788",
-       "n": "Gijón",
+       "id": "2727",
+       "n": "FC Volendam",
        "p": 17,
-       "gd": -4,
-       "gf": 16,
+       "gd": 7,
+       "gf": 36,
+       "pts": 25
+      },
+      {
+       "id": "3707",
+       "n": "Emmen",
+       "p": 17,
+       "gd": -10,
+       "gf": 28,
+       "pts": 25
+      },
+      {
+       "id": "144",
+       "n": "De Graafschap",
+       "p": 17,
+       "gd": -6,
+       "gf": 24,
        "pts": 24
       },
       {
-       "id": "95",
-       "n": "Valladolid",
+       "id": "10597",
+       "n": "Jong Ajax",
+       "p": 18,
+       "gd": -4,
+       "gf": 33,
+       "pts": 24
+      },
+      {
+       "id": "155",
+       "n": "RKC Waalwijk",
+       "p": 17,
+       "gd": 10,
+       "gf": 33,
+       "pts": 23
+      },
+      {
+       "id": "3728",
+       "n": "TOP Oss",
        "p": 17,
        "gd": 1,
-       "gf": 26,
-       "pts": 22
+       "gf": 25,
+       "pts": 23
       },
       {
-       "id": "92",
-       "n": "Real Oviedo",
+       "id": "271",
+       "n": "FC Den Bosch",
+       "p": 18,
+       "gd": -5,
+       "gf": 29,
+       "pts": 23
+      },
+      {
+       "id": "18748",
+       "n": "Jong AZ",
        "p": 17,
        "gd": -2,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "11487",
-       "n": "CD Sabadell",
-       "p": 17,
-       "gd": -1,
-       "gf": 13,
-       "pts": 21
-      },
-      {
-       "id": "7320",
-       "n": "Eldense",
-       "p": 17,
-       "gd": -5,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "245",
-       "n": "Tenerife",
-       "p": 16,
-       "gd": -4,
-       "gf": 18,
+       "gf": 36,
        "pts": 20
       },
       {
-       "id": "17534",
-       "n": "Leganés",
+       "id": "9983",
+       "n": "Jong PSV",
        "p": 17,
-       "gd": -10,
-       "gf": 17,
-       "pts": 19
+       "gd": -5,
+       "gf": 24,
+       "pts": 20
       },
       {
-       "id": "2737",
-       "n": "Albacete",
+       "id": "3732",
+       "n": "FC Eindhoven",
+       "p": 17,
+       "gd": -10,
+       "gf": 24,
+       "pts": 20
+      },
+      {
+       "id": "3775",
+       "n": "Helmond Spor",
+       "p": 17,
+       "gd": -5,
+       "gf": 34,
+       "pts": 18
+      },
+      {
+       "id": "154",
+       "n": "Vitesse",
        "p": 17,
        "gd": -7,
-       "gf": 18,
-       "pts": 17
-      },
-      {
-       "id": "20983",
-       "n": "Real Sociedad II",
-       "p": 17,
-       "gd": -10,
        "gf": 20,
-       "pts": 16
+       "pts": 18
       },
       {
-       "id": "131858",
-       "n": "Celta Fortuna",
+       "id": "4426",
+       "n": "Dordrecht",
        "p": 17,
-       "gd": -8,
+       "gd": -19,
        "gf": 22,
        "pts": 15
       },
       {
-       "id": "3842",
-       "n": "Cádiz",
-       "p": 16,
-       "gd": -1,
-       "gf": 21,
-       "pts": 14
-      },
-      {
-       "id": "20179",
-       "n": "FC Andorra",
-       "p": 16,
-       "gd": -10,
-       "gf": 21,
-       "pts": 14
-      },
-      {
-       "id": "5404",
-       "n": "Ceuta",
+       "id": "18278",
+       "n": "Jong Utrecht",
        "p": 17,
-       "gd": -25,
-       "gf": 13,
-       "pts": 6
+       "gd": -13,
+       "gf": 27,
+       "pts": 14
       }
      ]
     }
    },
    "th": {
-    "tag": "European places",
+    "tag": "Relegation fight",
     "headline": [
-     "8th v 9th",
-     "level on points"
+     "18th v 19th",
+     "at the bottom"
     ]
    }
   },
