@@ -1,20 +1,14 @@
 [
  {
-  "slug": "el-sardineros",
-  "name": "El Sardineros",
-  "city": "Santander",
+  "slug": "san-mames",
+  "name": "San Mamés",
+  "city": "Bilbao",
   "country": "Spain"
  },
  {
   "slug": "estadio-de-la-ceramica",
   "name": "Estadio de la Cerámica",
   "city": "Villarreal",
-  "country": "Spain"
- },
- {
-  "slug": "san-mames",
-  "name": "San Mamés",
-  "city": "Bilbao",
   "country": "Spain"
  },
  {
@@ -42,6 +36,12 @@
   "country": ""
  },
  {
+  "slug": "benchmark-international-arena",
+  "name": "Benchmark International Arena",
+  "city": "Tampa",
+  "country": "USA"
+ },
+ {
   "slug": "lenovo-center",
   "name": "Lenovo Center",
   "city": "Raleigh",
@@ -51,12 +51,6 @@
   "slug": "grand-casino-arena",
   "name": "Grand Casino Arena",
   "city": "Saint Paul",
-  "country": "USA"
- },
- {
-  "slug": "benchmark-international-arena",
-  "name": "Benchmark International Arena",
-  "city": "Tampa",
   "country": "USA"
  }
 ]
