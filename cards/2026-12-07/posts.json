@@ -1,0 +1,349 @@
+[
+ {
+  "id": "01-atletico-betis",
+  "time": "2026-12-07T11:00:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "score",
+  "label": "LALIGA · SUNDAY",
+  "home": "Atlético Madrid",
+  "homeScore": 5,
+  "away": "Real Betis",
+  "awayScore": 6,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+  "venue": "Riyadh Air Metropolitano",
+  "headline": "An 11-goal classic in Madrid",
+  "sub": "Betis led 4-2, trailed 5-4, then Ezzalzouli won it in the 99th minute.",
+  "caption": "🤯 Atlético Madrid 5–6 Real Betis.\n\nBetis were 2-0 down, went 4-2 up, fell 5-4 behind, then Troy Parrott equalised and Abde Ezzalzouli won it in the ninth minute of stoppage time.\n\nGame of the season so far? 👇\n\n#RealBetis #Atleti #LaLiga"
+ },
+ {
+  "id": "02-spurs-arsenal",
+  "time": "2026-12-07T11:50:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · NORTH LONDON DERBY",
+  "home": "Tottenham Hotspur",
+  "homeScore": 1,
+  "away": "Arsenal",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "venue": "Tottenham Hotspur Stadium",
+  "headline": "Gabriel rescues Arsenal at Spurs",
+  "sub": "Kudus 37'; Gabriel 74'. Arsenal's fourth Premier League draw in a row, but still 4 points clear.",
+  "caption": "⚪🔴 Tottenham 1–1 Arsenal.\n\nMohammed Kudus volleyed Spurs ahead, and Gabriel headed in Declan Rice's free-kick to level. Arsenal stay four points clear of Man City, but that's four Premier League draws in a row.\n\nGood point or two dropped for Arsenal? 👇\n\n#COYS #Arsenal #NLD"
+ },
+ {
+  "id": "03-newcastle-sunderland",
+  "time": "2026-12-07T13:30:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · TYNE-WEAR DERBY",
+  "home": "Newcastle United",
+  "homeScore": 0,
+  "away": "Sunderland",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "venue": "St. James' Park",
+  "headline": "Sunderland own the derby again",
+  "sub": "Hume pen 45+5'. Dedic sent off for Newcastle. Sunderland's 9th win in 10 Premier League derbies.",
+  "caption": "🔴⚪ Newcastle 0–1 Sunderland.\n\nTrai Hume's penalty on the stroke of half-time did it, and Amar Dedic was sent off minutes later. That's nine Sunderland wins in their last ten Premier League meetings with Newcastle.\n\nHow do Sunderland keep doing it? 👇\n\n#SAFC #NUFC #PremierLeague"
+ },
+ {
+  "id": "04-epl-table",
+  "time": "2026-12-07T14:20:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · TABLE AFTER 14 GAMES",
+  "headline": "Arsenal still four clear",
+  "rows": [
+   [
+    "1",
+    "Arsenal",
+    "31 pts"
+   ],
+   [
+    "2",
+    "Man City",
+    "27 pts"
+   ],
+   [
+    "3",
+    "Liverpool",
+    "25 pts"
+   ],
+   [
+    "4",
+    "Brighton",
+    "24 pts"
+   ],
+   [
+    "5",
+    "Leeds United",
+    "23 pts"
+   ],
+   [
+    "6",
+    "Brentford",
+    "22 pts"
+   ]
+  ],
+  "sub": "Chelsea and Bournemouth also on 22. Man United 19th on 11.",
+  "caption": "📊 The Premier League top six after the weekend.\n\nArsenal drew at Spurs but are still four points clear of Man City. Brighton and Leeds are in the top five, and Man United are 19th.\n\nWho finishes in the top four? 👇\n\n#PremierLeague #Arsenal #EPL"
+ },
+ {
+  "id": "05-athletic-real",
+  "time": "2026-12-07T16:00:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "score",
+  "label": "LALIGA · SUNDAY",
+  "home": "Athletic Club",
+  "homeScore": 1,
+  "away": "Real Madrid",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+  "venue": "San Mamés",
+  "headline": "10-man Madrid fall 8 behind Barça",
+  "sub": "Tchouaméni sent off 33'. Laporte 51'; Huijsen 56'.",
+  "caption": "⚪ Athletic Club 1–1 Real Madrid.\n\nAurélien Tchouaméni was sent off after a VAR review, Aymeric Laporte headed Athletic in front and Dean Huijsen hit back five minutes later. Madrid are now eight points behind Barcelona.\n\nIs the LaLiga title race over already? 👇\n\n#RealMadrid #AthleticClub #LaLiga"
+ },
+ {
+  "id": "06-elversberg-stuttgart",
+  "time": "2026-12-07T17:40:00",
+  "sport": "football",
+  "league": "bundesliga",
+  "kind": "score",
+  "label": "BUNDESLIGA · SUNDAY",
+  "home": "SV Elversberg",
+  "homeScore": 5,
+  "away": "VfB Stuttgart",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+  "venue": "URSAPHARM-Arena an der Kaiserlinde",
+  "headline": "Elversberg hit Stuttgart for five",
+  "sub": "Onyeka 13', Futkeu 19' & 41', Krattenmacher 72', Günther 79'. Dortmund top after winning at Schalke.",
+  "caption": "😮 SV Elversberg 5–2 VfB Stuttgart.\n\nNoel Futkeu scored twice and Elversberg led 4-0 before Stuttgart pulled two back. Elsewhere, Serhou Guirassy's goal won the Revierderby at Schalke and keeps Dortmund top.\n\nBiggest shock of the Bundesliga season? 👇\n\n#Bundesliga #Elversberg #VfB"
+ },
+ {
+  "id": "07-milan-parma",
+  "time": "2026-12-07T19:20:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "score",
+  "label": "SERIE A · SUNDAY",
+  "home": "AC Milan",
+  "homeScore": 1,
+  "away": "Parma",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+  "venue": "San Siro",
+  "headline": "Jashari's overhead kick wins it",
+  "sub": "83rd-minute winner from the bench. Five straight Serie A wins, level on points with Inter.",
+  "caption": "🔴⚫ AC Milan 1–0 Parma.\n\nSubstitute Ardon Jashari's overhead kick in the 83rd minute won it, Milan's fifth Serie A win in a row. Lazio lead on 36, with Roma, Inter and Milan all on 33.\n\nWho wins Serie A this season? 👇\n\n#ACMilan #SerieA #Jashari"
+ },
+ {
+  "id": "08-patriots-bills",
+  "time": "2026-12-07T20:10:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL · WEEK 13",
+  "home": "New England Patriots",
+  "homeScore": 26,
+  "away": "Buffalo Bills",
+  "awayScore": 24,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+  "venue": "Gillette Stadium",
+  "headline": "Patriots stop Josh Allen at the goal line",
+  "sub": "DeVito 265 yds, 2 TD. First season sweep of Buffalo since 2019.",
+  "caption": "🏈 Patriots 26, Bills 24.\n\nNew England stuffed Josh Allen's fourth-down sneak from inside the 1 with under two minutes left. Tommy DeVito threw two TDs and is 2-0 since Drake Maye got hurt.\n\nRight call to go for it, Bills fans? 👇\n\n#ForeverNE #BillsMafia #NFL"
+ },
+ {
+  "id": "09-cardinals-eagles",
+  "time": "2026-12-07T21:50:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL · WEEK 13",
+  "home": "Arizona Cardinals",
+  "homeScore": 39,
+  "away": "Philadelphia Eagles",
+  "awayScore": 38,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+  "venue": "State Farm Stadium",
+  "headline": "Cardinals erase a 15-point deficit",
+  "sub": "Slovis 309 yds, 3 TD in his first start. Mack Wilson 2 INTs in the 4th. Home losing streak over at 12.",
+  "caption": "😱 Cardinals 39, Eagles 38.\n\nPhiladelphia led 35-20 in the third quarter. Kedon Slovis threw for 309 yards and three TDs in his first NFL start, Mack Wilson Sr. picked off two passes late, and Chad Ryland kicked the winner.\n\nWorst loss of the Eagles' season? 👇\n\n#BirdCityFootball #FlyEaglesFly #NFL"
+ },
+ {
+  "id": "10-steelers-texans",
+  "time": "2026-12-07T22:40:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL · SUNDAY NIGHT FOOTBALL",
+  "home": "Pittsburgh Steelers",
+  "homeScore": 13,
+  "away": "Houston Texans",
+  "awayScore": 10,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+  "venue": "Acrisure Stadium",
+  "headline": "Boswell wins it as time expires",
+  "sub": "32-yard field goal at the gun. Rudolph 286 yds. Steelers 8-4, level with the Bengals atop the AFC North.",
+  "caption": "🏈 Steelers 13, Texans 10.\n\nChris Boswell's 32-yard field goal as time expired settled it. Mason Rudolph threw for 286 yards and is 2-0 as the starter, and Pittsburgh are 8-4, level with Cincinnati at the top of the AFC North.\n\nCan Rudolph take them deep in January? 👇\n\n#HereWeGo #Steelers #SNF"
+ },
+ {
+  "id": "11-ucl-tuesday",
+  "time": "2026-12-08T00:20:00",
+  "sport": "football",
+  "league": "ucl",
+  "kind": "list",
+  "label": "CHAMPIONS LEAGUE · TUESDAY 8 DEC",
+  "headline": "Big nights in Europe this week",
+  "rows": [
+   [
+    "Barcelona",
+    "v",
+    "Man City"
+   ],
+   [
+    "Aston Villa",
+    "v",
+    "PSG"
+   ],
+   [
+    "Man United",
+    "v",
+    "RB Leipzig"
+   ],
+   [
+    "Bayern",
+    "v",
+    "Slavia Prague"
+   ],
+   [
+    "Roma",
+    "v",
+    "Sporting CP"
+   ]
+  ],
+  "sub": "Kick-offs 20:00 GMT (3pm ET). Arsenal v Real Madrid follows on Wednesday.",
+  "caption": "⭐ Champions League is back on Tuesday.\n\nBarcelona host Man City, Aston Villa face holders PSG and Man United welcome RB Leipzig, all at 20:00 GMT (3pm ET). Arsenal v Real Madrid is on Wednesday.\n\nWhich game are you watching? 👇\n\n#UCL #ChampionsLeague #FCBarcelona"
+ },
+ {
+  "id": "12-nfl-standouts",
+  "time": "2026-12-08T01:10:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "list",
+  "label": "NFL · WEEK 13 SUNDAY",
+  "headline": "The big numbers from Sunday",
+  "rows": [
+   [
+    "219",
+    "Justin Jefferson",
+    "rec yds"
+   ],
+   [
+    "344",
+    "Jordan Love",
+    "pass yds"
+   ],
+   [
+    "4",
+    "Brock Purdy",
+    "TD passes"
+   ],
+   [
+    "309",
+    "Kedon Slovis",
+    "1st start"
+   ],
+   [
+    "187",
+    "Carnell Tate",
+    "rec yds"
+   ]
+  ],
+  "sub": "Vikings 30-17 Panthers · Packers 33-20 Saints · 49ers 33-23 Giants · Cardinals 39-38 Eagles · Titans 27-20 Commanders",
+  "caption": "📈 Sunday's biggest NFL numbers.\n\nJustin Jefferson caught 13 passes for 219 yards, Jordan Love threw for 344, Brock Purdy had four TD passes and Kedon Slovis threw for 309 in his first start.\n\nBest performance of Week 13? 👇\n\n#NFL #Vikings #Packers"
+ },
+ {
+  "id": "13-lakers-thunder",
+  "time": "2026-12-08T02:50:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · SUNDAY",
+  "home": "Oklahoma City Thunder",
+  "homeScore": 113,
+  "away": "Los Angeles Lakers",
+  "awayScore": 117,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+  "venue": "Paycom Center",
+  "headline": "Lakers win in OKC, move to 18-5",
+  "sub": "Doncic 27, Reaves 26 (12 in the 4th). First meeting since the playoffs. OKC fall to 11-12.",
+  "caption": "🏀 Lakers 117, Thunder 113.\n\nLuka Doncic scored 27 and Austin Reaves had 12 of his 26 in the fourth quarter. The Lakers are 18-5, while OKC are below .500 at 11-12.\n\nAre the Lakers the team to beat in the West? 👇\n\n#LakeShow #ThunderUp #NBA"
+ },
+ {
+  "id": "14-wizards-knicks",
+  "time": "2026-12-08T03:40:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · SUNDAY",
+  "home": "New York Knicks",
+  "homeScore": 112,
+  "away": "Washington Wizards",
+  "awayScore": 115,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+  "venue": "Madison Square Garden",
+  "headline": "Champions' skid hits five",
+  "sub": "Anthony Davis 37 pts, 16 reb. Brunson 37. First win for Wizards interim coach Adam Caporn.",
+  "caption": "😬 Wizards 115, Knicks 112.\n\nAnthony Davis had 37 points and 16 rebounds at the Garden, and the defending champions have now lost five straight. Jalen Brunson scored 37 in defeat.\n\nHow worried should Knicks fans be? 👇\n\n#Knicks #Wizards #NBA"
+ },
+ {
+  "id": "15-oilers-blackhawks",
+  "time": "2026-12-08T05:30:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · SUNDAY",
+  "home": "Chicago Blackhawks",
+  "homeScore": 2,
+  "away": "Edmonton Oilers",
+  "awayScore": 4,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+  "venue": "United Center",
+  "headline": "Draisaitl hits 28, Oilers win 4 straight",
+  "sub": "Leon Draisaitl: NHL-leading 28th goal plus 2 assists. Edmonton 21-7-4.",
+  "caption": "🚨 Oilers 4, Blackhawks 2.\n\nLeon Draisaitl scored his NHL-leading 28th goal and added two assists, and Edmonton have won four straight.\n\nHow many goals does Draisaitl finish with? 👇\n\n#LetsGoOilers #Draisaitl #NHL"
+ }
+]
