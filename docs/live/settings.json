@@ -24,7 +24,159 @@
   "SUN"
  ],
  "top25": 15,
- "pin": null,
+ "pin": {
+  "league": "bol",
+  "event": "401936941",
+  "note": "Blooming vs Real Potosí, 2026-12-07T23:00:00Z",
+  "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+  "angle": {
+   "tag": "Bolivian División Profesional",
+   "strap": "10th v 4th in the Bolivian División Profesional",
+   "mod": {
+    "type": "table",
+    "title": "Bolivian División Profesional · as it stands",
+    "h": "6047",
+    "a": "6051",
+    "rows": [
+     {
+      "id": "2681",
+      "n": "Bolívar",
+      "p": 29,
+      "gd": 39,
+      "gf": 68,
+      "pts": 67
+     },
+     {
+      "id": "19425",
+      "n": "Always Ready",
+      "p": 29,
+      "gd": 56,
+      "gf": 77,
+      "pts": 67
+     },
+     {
+      "id": "2687",
+      "n": "Strongest",
+      "p": 28,
+      "gd": 20,
+      "gf": 53,
+      "pts": 52
+     },
+     {
+      "id": "6051",
+      "n": "Real Potosí",
+      "p": 28,
+      "gd": 15,
+      "gf": 36,
+      "pts": 46
+     },
+     {
+      "id": "2682",
+      "n": "Oriente",
+      "p": 29,
+      "gd": 5,
+      "gf": 45,
+      "pts": 43
+     },
+     {
+      "id": "6046",
+      "n": "Aurora",
+      "p": 29,
+      "gd": 5,
+      "gf": 42,
+      "pts": 43
+     },
+     {
+      "id": "10311",
+      "n": "N Potosí",
+      "p": 28,
+      "gd": 13,
+      "gf": 49,
+      "pts": 40
+     },
+     {
+      "id": "9497",
+      "n": "Guabirá",
+      "p": 29,
+      "gd": -7,
+      "gf": 45,
+      "pts": 40
+     },
+     {
+      "id": "20889",
+      "n": "CI Petrolero",
+      "p": 28,
+      "gd": -7,
+      "gf": 39,
+      "pts": 35
+     },
+     {
+      "id": "6047",
+      "n": "Blooming",
+      "p": 28,
+      "gd": -2,
+      "gf": 35,
+      "pts": 34
+     },
+     {
+      "id": "21379",
+      "n": "Univ. de Vinto",
+      "p": 29,
+      "gd": -11,
+      "gf": 38,
+      "pts": 32
+     },
+     {
+      "id": "22523",
+      "n": "Real Oruro",
+      "p": 29,
+      "gd": -28,
+      "gf": 43,
+      "pts": 31
+     },
+     {
+      "id": "22137",
+      "n": "Bulo Bulo",
+      "p": 28,
+      "gd": -26,
+      "gf": 30,
+      "pts": 30
+     },
+     {
+      "id": "20890",
+      "n": "Tomayapo",
+      "p": 29,
+      "gd": -27,
+      "gf": 21,
+      "pts": 27
+     },
+     {
+      "id": "130875",
+      "n": "ABB",
+      "p": 29,
+      "gd": -18,
+      "gf": 44,
+      "pts": 26
+     },
+     {
+      "id": "22174",
+      "n": "GV San José",
+      "p": 29,
+      "gd": -27,
+      "gf": 33,
+      "pts": 20
+     }
+    ]
+   }
+  },
+  "th": {
+   "tag": "Bolivian División Profesional",
+   "headline": [
+    "10th v 4th",
+    "12 points apart"
+   ]
+  }
+ },
  "slots": {
   "1": {
    "league": "seriea",
@@ -1104,6 +1256,202 @@
     ]
    }
   },
+  "10": {
+   "league": "nhl",
+   "event": "401892879",
+   "note": "New York Rangers vs New Jersey Devils, 2026-12-08T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Devils have won seven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-12-2",
+       "a": "22-8-0"
+      },
+      {
+       "k": "East seed",
+       "h": "9th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W7"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-4-1",
+       "a": "8-2-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWL",
+       "a": "WWWWW"
+      }
+     ],
+     "note": "Season series: NJ leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Seven wins in a row",
+     "can the Rangers stop it?"
+    ]
+   }
+  },
+  "11": {
+   "league": "nhl",
+   "event": "401892878",
+   "note": "Tampa Bay Lightning vs Columbus Blue Jackets, 2026-12-08T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: TB leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-9-2",
+       "a": "12-14-1"
+      },
+      {
+       "k": "East seed",
+       "h": "5th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5-0",
+       "a": "5-4-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWL",
+       "a": "LLWWW"
+      }
+     ],
+     "note": "Season series: TB leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "TB leads series 1-0"
+    ]
+   }
+  },
+  "12": {
+   "league": "nba",
+   "event": "401937106",
+   "note": "New Orleans Pelicans vs Golden State Warriors, 2026-12-08T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: Series tied 1-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-16",
+       "a": "11-10"
+      },
+      {
+       "k": "West seed",
+       "h": "12th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "3-7"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWL",
+       "a": "WWLWL"
+      }
+     ],
+     "note": "Season series: Series tied 1-1"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "tied 1-1"
+    ]
+   }
+  },
+  "13": {
+   "league": "nba",
+   "event": "401937103",
+   "note": "Indiana Pacers vs Miami Heat, 2026-12-08T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Heat have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-14",
+       "a": "14-7"
+      },
+      {
+       "k": "East seed",
+       "h": "11th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W4"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "9-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWW",
+       "a": "LWWWW"
+      }
+     ],
+     "note": "Season series: MIA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Pacers stop it?"
+    ]
+   }
+  },
   "14": {
    "league": "ned2",
    "event": "401875831",
@@ -1474,6 +1822,55 @@
     ]
    }
   },
+  "16": {
+   "league": "nba",
+   "event": "401937105",
+   "note": "Chicago Bulls vs Brooklyn Nets, 2026-12-08T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: CHI leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-13",
+       "a": "6-15"
+      },
+      {
+       "k": "East seed",
+       "h": "10th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "3-7"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "WLWLW"
+      }
+     ],
+     "note": "Season series: CHI leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "CHI leads series 1-0"
+    ]
+   }
+  },
   "17": {
    "league": "laliga",
    "event": "401882778",
@@ -1659,251 +2056,6 @@
     ]
    }
   },
-  "10": {
-   "league": "nhl",
-   "event": "401892879",
-   "note": "New York Rangers vs New Jersey Devils, 2026-12-08T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Devils have won seven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-12-2",
-       "a": "22-8-0"
-      },
-      {
-       "k": "East seed",
-       "h": "9th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W7"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-4-1",
-       "a": "8-2-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWL",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: NJ leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Seven wins in a row",
-     "can the Rangers stop it?"
-    ]
-   }
-  },
-  "11": {
-   "league": "nhl",
-   "event": "401892878",
-   "note": "Tampa Bay Lightning vs Columbus Blue Jackets, 2026-12-08T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: TB leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "17-9-2",
-       "a": "12-14-1"
-      },
-      {
-       "k": "East seed",
-       "h": "5th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5-0",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWL",
-       "a": "LLWWW"
-      }
-     ],
-     "note": "Season series: TB leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "TB leads series 1-0"
-    ]
-   }
-  },
-  "12": {
-   "league": "nba",
-   "event": "401937106",
-   "note": "New Orleans Pelicans vs Golden State Warriors, 2026-12-08T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: Series tied 1-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-16",
-       "a": "11-10"
-      },
-      {
-       "k": "West seed",
-       "h": "12th",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "3-7"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWL",
-       "a": "WWLWL"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "tied 1-1"
-    ]
-   }
-  },
-  "13": {
-   "league": "nba",
-   "event": "401937103",
-   "note": "Indiana Pacers vs Miami Heat, 2026-12-08T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Heat have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-14",
-       "a": "14-7"
-      },
-      {
-       "k": "East seed",
-       "h": "11th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W4"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "9-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLWW",
-       "a": "LWWWW"
-      }
-     ],
-     "note": "Season series: MIA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Pacers stop it?"
-    ]
-   }
-  },
-  "16": {
-   "league": "nba",
-   "event": "401937105",
-   "note": "Chicago Bulls vs Brooklyn Nets, 2026-12-08T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: CHI leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-13",
-       "a": "6-15"
-      },
-      {
-       "k": "East seed",
-       "h": "10th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "3-7"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "WLWLW"
-      }
-     ],
-     "note": "Season series: CHI leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "CHI leads series 1-0"
-    ]
-   }
-  },
   "18": {
    "league": "nba",
    "event": "401937104",
@@ -1949,6 +2101,159 @@
     "headline": [
      "8-13 v 5-15",
      "9th v 14th in the East"
+    ]
+   }
+  },
+  "20": {
+   "league": "bol",
+   "event": "401936957",
+   "note": "Independiente Petrolero vs The Strongest, 2026-12-07T23:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Bolivian División Profesional",
+    "strap": "9th v 3rd in the Bolivian División Profesional",
+    "mod": {
+     "type": "table",
+     "title": "Bolivian División Profesional · as it stands",
+     "h": "20889",
+     "a": "2687",
+     "rows": [
+      {
+       "id": "2681",
+       "n": "Bolívar",
+       "p": 29,
+       "gd": 39,
+       "gf": 68,
+       "pts": 67
+      },
+      {
+       "id": "19425",
+       "n": "Always Ready",
+       "p": 29,
+       "gd": 56,
+       "gf": 77,
+       "pts": 67
+      },
+      {
+       "id": "2687",
+       "n": "Strongest",
+       "p": 28,
+       "gd": 20,
+       "gf": 53,
+       "pts": 52
+      },
+      {
+       "id": "6051",
+       "n": "Real Potosí",
+       "p": 28,
+       "gd": 15,
+       "gf": 36,
+       "pts": 46
+      },
+      {
+       "id": "2682",
+       "n": "Oriente",
+       "p": 29,
+       "gd": 5,
+       "gf": 45,
+       "pts": 43
+      },
+      {
+       "id": "6046",
+       "n": "Aurora",
+       "p": 29,
+       "gd": 5,
+       "gf": 42,
+       "pts": 43
+      },
+      {
+       "id": "10311",
+       "n": "N Potosí",
+       "p": 28,
+       "gd": 13,
+       "gf": 49,
+       "pts": 40
+      },
+      {
+       "id": "9497",
+       "n": "Guabirá",
+       "p": 29,
+       "gd": -7,
+       "gf": 45,
+       "pts": 40
+      },
+      {
+       "id": "20889",
+       "n": "CI Petrolero",
+       "p": 28,
+       "gd": -7,
+       "gf": 39,
+       "pts": 35
+      },
+      {
+       "id": "6047",
+       "n": "Blooming",
+       "p": 28,
+       "gd": -2,
+       "gf": 35,
+       "pts": 34
+      },
+      {
+       "id": "21379",
+       "n": "Univ. de Vinto",
+       "p": 29,
+       "gd": -11,
+       "gf": 38,
+       "pts": 32
+      },
+      {
+       "id": "22523",
+       "n": "Real Oruro",
+       "p": 29,
+       "gd": -28,
+       "gf": 43,
+       "pts": 31
+      },
+      {
+       "id": "22137",
+       "n": "Bulo Bulo",
+       "p": 28,
+       "gd": -26,
+       "gf": 30,
+       "pts": 30
+      },
+      {
+       "id": "20890",
+       "n": "Tomayapo",
+       "p": 29,
+       "gd": -27,
+       "gf": 21,
+       "pts": 27
+      },
+      {
+       "id": "130875",
+       "n": "ABB",
+       "p": 29,
+       "gd": -18,
+       "gf": 44,
+       "pts": 26
+      },
+      {
+       "id": "22174",
+       "n": "GV San José",
+       "p": 29,
+       "gd": -27,
+       "gf": 33,
+       "pts": 20
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Bolivian División Profesional",
+    "headline": [
+     "9th v 3rd",
+     "17 points apart"
     ]
    }
   }
