@@ -1158,6 +1158,12 @@ the layout and clicks Go Live himself.
 - `yt_golive.yml` (every 5 min, main channel): any of their broadcasts still waiting 15 min before kick-off is put live through
   the API (vertical off), so no game is missed.
 - For these slots, a stream that is LIVE in LiveReacting but not yet live on YouTube before kick-off is normal: don't restart it.
+- GitHub's 5-minute schedule for yt_golive.yml is unreliable (on 7 Dec it didn't run once in 4 hours, and Fiorentina v Cagliari
+  stayed waiting past kick-off). So THE HOURLY MANAGER'S WATCH LOOP must do it: in every round of the loop (step h, next to the
+  pre-game check) run `node tools/live/yt_golive.js --check`. If it prints a line starting with "DUE", run the workflow at once:
+  `gh workflow run yt_golive.yml --ref main` (or mcp__github__actions_run_trigger), wait for it (about 1 minute) and note
+  "golive: slot N <matchup>" in the run's commit message. Plan the loop's waits so a round falls about 15 minutes before each
+  manualGoLive slot's kick-off.
 - Turning Auto-start back on in LiveReacting for a slot: remove it from `manualGoLive` at the same time.
 - 7 Dec 2026 16:42 UTC run: planner assigned and scheduled Slots 9 Islanders-Avalanche (NHL) and 10 Viborg-Sønderjyske (Danish Superliga) 17:30 on ScoreBuzz, 11-13 ACL Elite (Al Hilal-Al Ain, Esteghlal-Neftchi, Al Sadd-Al-Quwa) 17:45 on Extra. Streamcheck Slots 3, 4, 5, 7 correct (custom thumbnails, matchups right). Thumbnails Slots 6, 8 (17:03, ~3 min after going live), 9, 10 (17:33). Prechecks Slots 7, 6, 8 ok. End watch stopped Slot 3 Burgos-Cádiz 17:19 (~4 min after FT); re-plan assigned Slots 1 Fiorentina-Cagliari 18:45, 2 Guiseley-Notts County (FA Cup) 19:00, 3 Rodez-Reims (Ligue 2) 19:15 on ScoreBuzz and 14-16 Eerste Divisie 18:30 on Extra. Skipped at cap 16: NHL all-games board, Dordrecht-Vitesse.
 - 7 Dec 2026 17:42 UTC run: Slot 16 Jong PSV-De Graafschap gave way; Slot 17 Sevilla-Málaga (LaLiga, Extra) 19:30. Streamcheck Slots 4-10 correct. End watch stopped Slot 5 Al Wasl-Al Ittihad 17:58 and Slot 4 Al Qadsiah-Al-Shamal 18:01 (~3-4 min after FT); re-plan assigned Slot 5 Alverca-Moreirense 19:45 and Slot 4 Hibernian-Rangers 19:30 on ScoreBuzz. Thumbnails Slots 11-13 (17:48, ~3 min after live), 14-15 (18:32, ~2 min). Prechecks Slots 9, 10, 11, 12, 13 ok. Skipped at cap 16: NHL all-games board, 2 Eerste Divisie.

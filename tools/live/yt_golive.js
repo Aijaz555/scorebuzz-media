@@ -16,6 +16,8 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
     .map(({ k, sl }) => { const m = sl.note.match(/^(.*), (\d{4}-\d\d-\d\dT[\d:]+Z)$/); return m ? { k, match: norm(m[1]), kick: Date.parse(m[2]) } : null; }).filter(Boolean);
   const due = games.filter((g) => g.kick - Date.now() <= GOLIVE_MIN * 60e3 && Date.now() - g.kick < 3 * 3600e3);
   if (!due.length) { console.log('nothing due:', games.map((g) => `${g.k} ${g.match} in ${Math.round((g.kick - Date.now()) / 60e3)} min`).join('; ')); return; }
+  // --check (used by the hourly manager's watch loop, which has no YouTube login): only say whether a go-live is due now
+  if (process.argv.includes('--check')) { console.log('DUE ' + due.map((g) => `slot ${g.k} ${g.match}`).join('; ')); return; }
   const t = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({ client_id: id, client_secret: secret, refresh_token: refresh, grant_type: 'refresh_token' }) })).json();
   if (!t.access_token) { console.log(`::error::oauth ${t.error}`); process.exit(1); }
