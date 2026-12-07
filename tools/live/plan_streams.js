@@ -327,7 +327,10 @@ async function games(extra) {
     if (occupied >= cfg.maxLive) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: `cap ${cfg.maxLive}` }); continue; }
     const c = pickCh(g);
     if (CH && !c) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'channels full' }); continue; }
-    const p = free.shift();
+    // an all-games board has no kick-off in its note, so yt_golive.js can't put it live: keep it off manualGoLive slots
+    // (YouTube Auto-start off) while another free project exists (7 Dec 2026: the NBA board was about to land on Slot 1)
+    const mi = g.board ? free.findIndex((x) => !(cfg.manualGoLive || []).map(String).includes(x.key)) : 0;
+    const p = mi > 0 ? free.splice(mi, 1)[0] : free.shift();
     if (!p) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'no free project' }); continue; }
     occupied++;
     if (c) { chAdded.set(c, (chAdded.get(c) || 0) + 1); if (isUS(g.league)) usAdded.set(c, (usAdded.get(c) || 0) + 1); }
