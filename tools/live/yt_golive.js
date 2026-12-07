@@ -25,7 +25,13 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
     const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error?.message || String(r.status)); return j; };
   const up = (await call('GET', 'liveBroadcasts?part=snippet,status,contentDetails&broadcastStatus=upcoming&broadcastType=all&maxResults=50')).items || [];
   for (const g of due) {
-    const b = up.find((x) => norm(x.snippet.title).startsWith(g.match) && ['ready', 'testing', 'testStarting'].includes(x.status.lifeCycleStatus));
+    // titles use short names ("Rangers vs Devils Live Score | NHL ..."), notes full names ("New York Rangers vs New Jersey Devils")
+    const sides = (s) => s.split(' vs ').map((x) => x.split(' ').filter(Boolean));
+    const sub = (a, b) => a.length > 0 && a.every((w) => b.includes(w));
+    const same = (title) => { const t = norm(title); if (t.startsWith(g.match)) return true;
+      const h = sides(norm(String(title).split(/live score/i)[0])), m = sides(g.match);
+      return h.length === 2 && m.length === 2 && ((sub(h[0], m[0]) && sub(h[1], m[1])) || (sub(h[0], m[1]) && sub(h[1], m[0]))); };
+    const b = up.find((x) => same(x.snippet.title) && ['ready', 'testing', 'testStarting'].includes(x.status.lifeCycleStatus));
     if (!b) { console.log(`slot ${g.k} ${g.match}: no waiting broadcast (already live, or not started yet)`); continue; }
     try {
       if (b.status.lifeCycleStatus === 'ready' && b.contentDetails?.monitorStream?.enableMonitorStream) {
