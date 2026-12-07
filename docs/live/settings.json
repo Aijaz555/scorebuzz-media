@@ -358,6 +358,32 @@
    "note": "Once Caldas vs Independiente Santa Fe, 2026-12-07T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
+  "11": {
+   "league": "arg2",
+   "event": "401937353",
+   "note": "Tristán Suárez vs Colón (Santa Fe), 2026-12-07T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Semi-final · 2nd leg",
+    "strap": "Colón SF lead 1–0 on aggregate",
+    "mod": {
+     "type": "agg",
+     "title": "Semi-final · 2nd leg",
+     "first": "1st leg: Colón SF 1–0 Tristán Suárez",
+     "base": [
+      0,
+      1
+     ]
+    }
+   },
+   "th": {
+    "tag": "Semi-final · 2nd leg",
+    "headline": [
+     "Colón SF lead 1–0",
+     "can Tristán Suárez turn it round?"
+    ]
+   }
+  },
   "12": {
    "league": "nba",
    "event": "401937098",
@@ -403,55 +429,6 @@
     "headline": [
      "10-12 v 10-10",
      "8th v 7th in the East"
-    ]
-   }
-  },
-  "13": {
-   "league": "nhl",
-   "event": "401892872",
-   "note": "St. Louis Blues vs Nashville Predators, 2026-12-06T22:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: NSH leads series 2-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-11-3",
-       "a": "15-8-6"
-      },
-      {
-       "k": "West seed",
-       "h": "8th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLW",
-       "a": "LWLWL"
-      }
-     ],
-     "note": "Season series: NSH leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "NSH leads series 2-0"
     ]
    }
   },
