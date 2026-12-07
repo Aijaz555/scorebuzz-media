@@ -1139,3 +1139,5 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   by hand at 13:00 UTC. `streams.manualSlots: ["1"]` keeps the planner off Slot 1 and pre_checks skips it; the game is in
   `skipEvents.ksa` so the planner doesn't stream it elsewhere; main channel max is 9 while it runs. The end watch still stops it.
   Undo all four after the test.
+- 7 Dec 2026 (owner): unlisting ended streams after 24 h now runs on the main channel only; ScoreBuzz Extra's replays stay public.
+  The leftover-broadcast clean-up (yt_orphans.js) still runs on both.

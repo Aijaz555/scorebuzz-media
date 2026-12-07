@@ -34,7 +34,10 @@ jobs:
           YT_CLIENT_ID: ${{ matrix.channel == 'football' && '780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com' || secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ matrix.channel == 'football' && secrets.YT_CLIENT_SECRET_FOOTBALL || secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ matrix.channel == 'football' && secrets.YT_REFRESH_TOKEN_FOOTBALL || secrets.YT_REFRESH_TOKEN }}
-      - run: node tools/live/yt_unlist.js
+      # owner, 7 Dec 2026: "keep doing unlist job from ur end, for now just do it for main channel": ended streams on ScoreBuzz
+      # Extra stay public. The clean-up step above still runs on both channels.
+      - if: ${{ matrix.channel == 'football' }}
+        run: node tools/live/yt_unlist.js
         env:
           UNLIST_DRY: ${{ inputs.dry == 'yes' && '1' || '' }}
           UNLIST_MAX: '40'
