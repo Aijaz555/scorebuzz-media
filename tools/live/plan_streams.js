@@ -124,7 +124,10 @@ async function games(extra) {
     const m = /^slot\s*(\d+)$/i.exec(String(p.name).trim());
     const key = /^scorebuzz main$/i.test(String(p.name).trim()) ? 'main' : m ? m[1] : null;
     return key ? { ...p, key } : null;
-  }).filter(Boolean);
+  }).filter(Boolean)
+    // streams.manualSlots: projects run by hand (owner, 7 Dec 2026: vertical-canvas test with "Disable Auto-start" on Slot 1).
+    // The planner neither assigns, starts, stops nor cancels them; the end watch still stops them after the final whistle.
+    .filter((p) => !((settings.streams || {}).manualSlots || []).map(String).includes(p.key));
 
   const slots = { ...(settings.slots || {}) };
   // also look up leagues of games already on a project (e.g. a pinned Europa League match) so they can be stopped

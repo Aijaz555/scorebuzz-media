@@ -11,7 +11,7 @@ const skip = new Set(String(arg('--skip', '')).split(',').filter(Boolean));
 const s = JSON.parse(fs.readFileSync(process.env.LIVE_SETTINGS || path.join(__dirname, '../../docs/live/settings.json'), 'utf8'));
 const now = Date.now(), due = []; let next = null;
 for (const [slot, cfg] of Object.entries(s.slots || {})) {
-  if (!cfg || !cfg.event || skip.has(slot)) continue;
+  if (!cfg || !cfg.event || skip.has(slot) || ((s.streams || {}).manualSlots || []).map(String).includes(slot)) continue;   // manual slots: go-live by hand
   const m = String(cfg.note || '').match(/^(.*?),\s*(\d{4}-\d\d-\d\dT[\d:.]+Z?)/); if (!m) continue;
   const mins = (Date.parse(m[2]) - now) / 60e3; if (isNaN(mins)) continue;
   if (mins >= from && mins <= to) due.push({ slot, project: 'Slot ' + slot, league: cfg.league, event: cfg.event, matchup: m[1], kickoff: m[2], minutesToKickoff: Math.round(mins) });

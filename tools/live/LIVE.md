@@ -1132,3 +1132,10 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
 - 7 Dec 2026 03:42 UTC run: planner had no actions (7 live at start, 2 in grace). Streamcheck Slots 2 (NBA board), 7 Steelers-Texans, 8 Guadalajara-Monterrey (3D tracker), 9 Nuggets-Kings, 12 (NHL board) correct. live_thumbs re-dispatched for Slots 7, 8, 9 (refused earlier on quota). End watch stopped Slots 4 Kraken-Sabres and 5 Ducks-Jets 03:45, Slot 7 Steelers-Texans 04:13, Slot 8 Guadalajara-Monterrey 04:14, Slot 9 Nuggets-Kings 04:22 (~3 min after each final). Re-plans had nothing new. 2 on air (NBA and NHL boards, ScoreBuzz).
 - 7 Dec 2026 04:42 UTC run: Slot 12 NHL board had gone offline at its planned end (all NHL finals); planner freed the slot, no other actions. Streamcheck Slot 2 (NBA board, all 7 finals) correct. No prechecks due, nothing pending. 1 on air (ScoreBuzz).
 - 7 Dec 2026 05:42 UTC run: Slot 2 NBA board had gone offline at its planned end; planner freed the slot, no other actions. Nothing live or scheduled, no prechecks due, end watch idle.
+
+- 7 Dec 2026, VERTICAL CANVAS TEST (owner: "ok do it"): LiveReacting added "Disable Auto-start (YouTube)" per project. With it on,
+  the YouTube broadcast waits after the stream starts, so the vertical layout can be set in Studio ("Vertical canvas" → Edit
+  layout → "Fit to phone width") before clicking Go Live. Test: Slot 1, Abha v Al Kholood (Saudi Pro League, 13:40 UTC), started
+  by hand at 13:00 UTC. `streams.manualSlots: ["1"]` keeps the planner off Slot 1 and pre_checks skips it; the game is in
+  `skipEvents.ksa` so the planner doesn't stream it elsewhere; main channel max is 9 while it runs. The end watch still stops it.
+  Undo all four after the test.
