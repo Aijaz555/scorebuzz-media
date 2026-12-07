@@ -316,45 +316,28 @@
    }
   },
   "8": {
-   "league": "nfl",
-   "event": "401873104",
-   "note": "Arizona Cardinals vs Philadelphia Eagles, 2026-12-06T21:05:00Z",
+   "league": "ligamx",
+   "event": "401931987",
+   "note": "Guadalajara vs Monterrey, 2026-12-07T02:07:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Cardinals have lost four in a row",
+    "tag": "Semi-final · 2nd leg",
+    "strap": "Level at 0–0 on aggregate",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "3-9",
-       "a": "4-7"
-      },
-      {
-       "k": "National Football seed",
-       "h": "16th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "L4",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLL",
-       "a": "LLLWW"
-      }
+     "type": "agg",
+     "title": "Semi-final · 2nd leg",
+     "first": "1st leg: Monterrey 0–0 Guadalajara",
+     "base": [
+      0,
+      0
      ]
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "Semi-final · 2nd leg",
     "headline": [
-     "Four defeats in a row",
-     "can the Cardinals end it?"
+     "0–0 after leg one",
+     "winner reaches the final"
     ]
    }
   },
