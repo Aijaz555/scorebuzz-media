@@ -968,6 +968,194 @@
      "level on points"
     ]
    }
+  },
+  "9": {
+   "league": "nhl",
+   "event": "401892877",
+   "note": "New York Islanders vs Colorado Avalanche, 2026-12-07T18:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Avalanche have won seven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "14-10-5",
+       "a": "19-7-3"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "8th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W7"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-4-1",
+       "a": "8-1-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWL",
+       "a": "WWWWW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Seven wins in a row",
+     "can the Islanders stop it?"
+    ]
+   }
+  },
+  "10": {
+   "league": "den",
+   "event": "401874729",
+   "note": "Viborg FF vs Sønderjyske Fodbold, 2026-12-07T18:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Danish Superliga",
+    "strap": "3rd v 12th in the Danish Superliga",
+    "mod": {
+     "type": "table",
+     "title": "Danish Superliga · as it stands",
+     "h": "3153",
+     "a": "8118",
+     "rows": [
+      {
+       "id": "572",
+       "n": "Midtjylland",
+       "p": 17,
+       "gd": 16,
+       "gf": 34,
+       "pts": 39
+      },
+      {
+       "id": "909",
+       "n": "København",
+       "p": 17,
+       "gd": 12,
+       "gf": 31,
+       "pts": 34
+      },
+      {
+       "id": "3153",
+       "n": "Viborg",
+       "p": 16,
+       "gd": 11,
+       "gf": 26,
+       "pts": 30
+      },
+      {
+       "id": "3101",
+       "n": "Nordsjælland",
+       "p": 17,
+       "gd": 12,
+       "gf": 32,
+       "pts": 27
+      },
+      {
+       "id": "575",
+       "n": "Brøndby",
+       "p": 17,
+       "gd": 0,
+       "gf": 26,
+       "pts": 24
+      },
+      {
+       "id": "11550",
+       "n": "Odense",
+       "p": 17,
+       "gd": -1,
+       "gf": 22,
+       "pts": 24
+      },
+      {
+       "id": "7853",
+       "n": "AGF",
+       "p": 17,
+       "gd": 2,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "3585",
+       "n": "AC Horsens",
+       "p": 17,
+       "gd": 1,
+       "gf": 28,
+       "pts": 20
+      },
+      {
+       "id": "3132",
+       "n": "Randers",
+       "p": 17,
+       "gd": -12,
+       "gf": 17,
+       "pts": 16
+      },
+      {
+       "id": "607",
+       "n": "Silkeborg",
+       "p": 17,
+       "gd": -13,
+       "gf": 20,
+       "pts": 15
+      },
+      {
+       "id": "7860",
+       "n": "Lyngby",
+       "p": 17,
+       "gd": -13,
+       "gf": 22,
+       "pts": 12
+      },
+      {
+       "id": "8118",
+       "n": "Sønderjyske",
+       "p": 16,
+       "gd": -15,
+       "gf": 21,
+       "pts": 10
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Danish Superliga",
+    "headline": [
+     "3rd v 12th",
+     "20 points apart"
+    ]
+   }
+  },
+  "11": {
+   "league": "acle",
+   "event": "401912578",
+   "note": "Al Hilal vs Al Ain, 2026-12-07T18:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
+  },
+  "12": {
+   "league": "acle",
+   "event": "401912590",
+   "note": "Esteghlal FC vs Neftchi Fergana, 2026-12-07T18:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
+  },
+  "13": {
+   "league": "acle",
+   "event": "401912568",
+   "note": "Al Sadd vs Al-Quwa Al-Jawiya, 2026-12-07T18:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   }
  },
  "fit": {
