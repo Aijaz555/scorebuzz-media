@@ -393,10 +393,173 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "5": {
-   "league": "acle",
-   "event": "401912579",
-   "note": "Al Wasl vs Al Ittihad, 2026-12-07T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "por",
+   "event": "401885384",
+   "note": "Alverca vs Moreirense, 2026-12-07T20:15:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Liga Portugal",
+    "strap": "10th v 11th in the Liga Portugal",
+    "mod": {
+     "type": "table",
+     "title": "Liga Portugal · as it stands",
+     "h": "21613",
+     "a": "3696",
+     "rows": [
+      {
+       "id": "437",
+       "n": "FC Porto",
+       "p": 13,
+       "gd": 24,
+       "gf": 31,
+       "pts": 37
+      },
+      {
+       "id": "1929",
+       "n": "Benfica",
+       "p": 13,
+       "gd": 28,
+       "gf": 38,
+       "pts": 34
+      },
+      {
+       "id": "2250",
+       "n": "Sporting",
+       "p": 13,
+       "gd": 12,
+       "gf": 27,
+       "pts": 27
+      },
+      {
+       "id": "12215",
+       "n": "Santa Clara",
+       "p": 13,
+       "gd": 10,
+       "gf": 20,
+       "pts": 25
+      },
+      {
+       "id": "3699",
+       "n": "Gil Vicente",
+       "p": 13,
+       "gd": 4,
+       "gf": 14,
+       "pts": 21
+      },
+      {
+       "id": "2994",
+       "n": "Braga",
+       "p": 13,
+       "gd": 3,
+       "gf": 17,
+       "pts": 21
+      },
+      {
+       "id": "15784",
+       "n": "Arouca",
+       "p": 13,
+       "gd": 4,
+       "gf": 15,
+       "pts": 21
+      },
+      {
+       "id": "21607",
+       "n": "Académico",
+       "p": 13,
+       "gd": -1,
+       "gf": 17,
+       "pts": 20
+      },
+      {
+       "id": "12698",
+       "n": "FC Famalicao",
+       "p": 13,
+       "gd": -1,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "21613",
+       "n": "Alverca",
+       "p": 12,
+       "gd": 0,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "3696",
+       "n": "Moreirense",
+       "p": 12,
+       "gd": -7,
+       "gf": 13,
+       "pts": 14
+      },
+      {
+       "id": "21610",
+       "n": "Estrela",
+       "p": 13,
+       "gd": -4,
+       "gf": 19,
+       "pts": 14
+      },
+      {
+       "id": "3472",
+       "n": "Nacional",
+       "p": 13,
+       "gd": -11,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "5309",
+       "n": "Vitória ",
+       "p": 13,
+       "gd": -1,
+       "gf": 12,
+       "pts": 11
+      },
+      {
+       "id": "21581",
+       "n": "Casa Pia",
+       "p": 13,
+       "gd": -14,
+       "gf": 9,
+       "pts": 10
+      },
+      {
+       "id": "3822",
+       "n": "Rio Ave",
+       "p": 13,
+       "gd": -15,
+       "gf": 11,
+       "pts": 9
+      },
+      {
+       "id": "552",
+       "n": "Maritimo",
+       "p": 12,
+       "gd": -14,
+       "gf": 12,
+       "pts": 8
+      },
+      {
+       "id": "12216",
+       "n": "Estoril",
+       "p": 12,
+       "gd": -17,
+       "gf": 6,
+       "pts": 3
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Liga Portugal",
+    "headline": [
+     "10th v 11th",
+     "1 point apart"
+    ]
+   }
   },
   "6": {
    "league": "seriea",
