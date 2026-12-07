@@ -604,6 +604,9 @@
    ],
    "ksa": [
     "401900898"
+   ],
+   "acle": [
+    "401912580"
    ]
   },
   "fill": [
@@ -668,7 +671,7 @@
     "name": "ScoreBuzz (main, monetized)",
     "id": "UC1sD0qi1KiGkClI11V7yKig",
     "role": "main",
-    "max": 9,
+    "max": 8,
     "legacySlots": [
      "1",
      "2",
@@ -750,9 +753,10 @@
    "copabr"
   ],
   "manualSlots": [
-   "1"
+   "1",
+   "2"
   ],
-  "manualSlotsNote_7dec": "Vertical-canvas test (owner, 7 Dec 2026): Slot 1 runs Abha v Al Kholood by hand with YouTube Auto-start off; main channel max lowered to 9 while it runs. Remove both after the test."
+  "manualSlotsNote_7dec": "Vertical-canvas test (owner, 7 Dec 2026): Slots 1 and 2 run by hand with YouTube Auto-start off (Abha v Al Kholood, Pakhtakor v Tractor); main channel max lowered to 8 while they run. Remove after the test."
  },
  "gsScores": true,
  "story": true,
