@@ -352,48 +352,11 @@
     ]
    }
   },
-  "11": {
-   "league": "nfl",
-   "event": "401873106",
-   "note": "Minnesota Vikings vs Carolina Panthers, 2026-12-06T21:25:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Vikings 8-3, Panthers 6-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-3",
-       "a": "6-5"
-      },
-      {
-       "k": "National Football seed",
-       "h": "6th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLW",
-       "a": "LLWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "8-3 v 6-5",
-     "6th v 4th in the National Football"
-    ]
-   }
+  "10": {
+   "league": "col",
+   "event": "401937614",
+   "note": "Once Caldas vs Independiente Santa Fe, 2026-12-07T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
   "12": {
    "league": "nba",
