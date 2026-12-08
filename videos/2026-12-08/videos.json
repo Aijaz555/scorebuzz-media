@@ -1,0 +1,4293 @@
+[
+  {
+    "id": "epl-mw14",
+    "sport": "football",
+    "league": "epl",
+    "format": "video",
+    "title": "Chelsea Thrash Liverpool 3–0, Arsenal Held Again | Premier League Matchweek 14 Recap ⚽",
+    "description": "Chelsea beat 10-man Liverpool 3–0 at Stamford Bridge with goals from Moisés Caicedo, Emmanuel Emegha and Estêvão, while Arsenal were held 1–1 by Spurs for a fourth league draw in a row. Man City also drew, 1–1 at Brentford, so Arsenal stay four points clear on 31. Aston Villa came back from 3–0 down to draw with Crystal Palace, Hull ended Bournemouth's 12-match unbeaten run, and Manchester United beat Coventry 3–1 after a kick-off delayed by fan protests. Next weekend Man City host Chelsea on Saturday evening.\n\n0:00 Intro\n0:06 Chelsea 3–0 Liverpool\n0:22 Arsenal held again\n1:03 Premier League table\n1:18 What moved in the table\n1:41 Villa's comeback\n1:57 Man Utd & the Tyne-Wear derby\n2:43 All Matchweek 14 results\n2:57 Relegation fight\n3:21 What to watch next\n3:30 Matchweek 15 fixtures\n\nPremier League live scores, table and fixtures: https://scorebuzz.net\n\n#PremierLeague #Chelsea #Arsenal #ScoreBuzz\n\nMusic: \"Groove Grove\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/)",
+    "tags": [
+      "premier league",
+      "premier league matchweek 14",
+      "Chelsea vs Liverpool",
+      "Liverpool vs Chelsea",
+      "Chelsea",
+      "Liverpool",
+      "Tottenham vs Arsenal",
+      "Arsenal",
+      "Manchester City",
+      "Aston Villa vs Crystal Palace",
+      "Moises Caicedo",
+      "Estevao",
+      "Gabriel Magalhaes",
+      "Ibrahim Mbaye",
+      "Hull City",
+      "Manchester United",
+      "Sunderland",
+      "premier league table",
+      "scorebuzz"
+    ],
+    "tt": {
+      "league": "epl",
+      "name": "Premier League",
+      "mw": 14,
+      "season": "2026/27",
+      "zones": {
+        "ucl": 4,
+        "rel": 3
+      },
+      "result": {
+        "home": "Chelsea",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+        "hs": 3,
+        "away": "Liverpool",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "as": 0,
+        "venue": "Stamford Bridge"
+      },
+      "table": [
+        {
+          "rank": 1,
+          "team": "Arsenal",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "p": 14,
+          "gd": "+10",
+          "pts": 31
+        },
+        {
+          "rank": 2,
+          "team": "Man City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "p": 14,
+          "gd": "+10",
+          "pts": 27
+        },
+        {
+          "rank": 3,
+          "team": "Liverpool",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "p": 14,
+          "gd": "+6",
+          "pts": 25
+        },
+        {
+          "rank": 4,
+          "team": "Brighton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "p": 14,
+          "gd": "+16",
+          "pts": 24
+        },
+        {
+          "rank": 5,
+          "team": "Leeds",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "p": 14,
+          "gd": "+7",
+          "pts": 23
+        },
+        {
+          "rank": 6,
+          "team": "Brentford",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "p": 14,
+          "gd": "+13",
+          "pts": 22
+        },
+        {
+          "rank": 7,
+          "team": "Chelsea",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "p": 14,
+          "gd": "+3",
+          "pts": 22
+        },
+        {
+          "rank": 8,
+          "team": "Bournemouth",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "p": 14,
+          "gd": "+3",
+          "pts": 22
+        },
+        {
+          "rank": 9,
+          "team": "Hull",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "p": 14,
+          "gd": "+5",
+          "pts": 21
+        },
+        {
+          "rank": 10,
+          "team": "Spurs",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "p": 14,
+          "gd": "+3",
+          "pts": 20
+        },
+        {
+          "rank": 11,
+          "team": "Aston Villa",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "p": 14,
+          "gd": "-2",
+          "pts": 19
+        },
+        {
+          "rank": 12,
+          "team": "Newcastle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "p": 14,
+          "gd": "-2",
+          "pts": 19
+        },
+        {
+          "rank": 13,
+          "team": "Everton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "p": 14,
+          "gd": "-3",
+          "pts": 18
+        },
+        {
+          "rank": 14,
+          "team": "Coventry",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "p": 14,
+          "gd": "-11",
+          "pts": 15
+        },
+        {
+          "rank": 15,
+          "team": "Nottm Forest",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "p": 14,
+          "gd": "-5",
+          "pts": 14
+        },
+        {
+          "rank": 16,
+          "team": "Fulham",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "p": 14,
+          "gd": "-3",
+          "pts": 13
+        },
+        {
+          "rank": 17,
+          "team": "Ipswich",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "p": 14,
+          "gd": "-10",
+          "pts": 12
+        },
+        {
+          "rank": 18,
+          "team": "Sunderland",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "p": 14,
+          "gd": "-11",
+          "pts": 12
+        },
+        {
+          "rank": 19,
+          "team": "Man Utd",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "p": 14,
+          "gd": "-12",
+          "pts": 11
+        },
+        {
+          "rank": 20,
+          "team": "C Palace",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "p": 14,
+          "gd": "-17",
+          "pts": 8
+        }
+      ],
+      "fixtures": [
+        {
+          "date": "2026-12-12T15:00Z",
+          "home": "Fulham",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "away": "Brentford",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+        },
+        {
+          "date": "2026-12-12T15:00Z",
+          "home": "Ipswich",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "away": "Newcastle",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+        },
+        {
+          "date": "2026-12-12T15:00Z",
+          "home": "Liverpool",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "away": "Leeds",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
+        },
+        {
+          "date": "2026-12-12T17:30Z",
+          "home": "Man City",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "away": "Chelsea",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+        },
+        {
+          "date": "2026-12-13T14:00Z",
+          "home": "Arsenal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "away": "Bournemouth",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+        },
+        {
+          "date": "2026-12-13T14:00Z",
+          "home": "Brighton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "away": "Everton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+        },
+        {
+          "date": "2026-12-13T14:00Z",
+          "home": "Sunderland",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "away": "Nottm Forest",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+        },
+        {
+          "date": "2026-12-13T16:30Z",
+          "home": "Coventry",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "away": "Aston Villa",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+        },
+        {
+          "date": "2026-12-13T19:00Z",
+          "home": "C Palace",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "away": "Man Utd",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+        },
+        {
+          "date": "2026-12-14T20:00Z",
+          "home": "Hull",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "away": "Spurs",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+        }
+      ]
+    },
+    "thumb": {
+      "kicker": "Premier League · Matchweek 14",
+      "big": "3–0",
+      "hook": "Chelsea *crush* Liverpool",
+      "sticker": "STATEMENT",
+      "emoji": "⚽"
+    },
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 6,
+        "kicker": "Premier League · Matchweek 14",
+        "title": "Chelsea 3–0 Liverpool. Arsenal draw again.",
+        "sub": "The leaders' fourth league draw in a row"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "The big one",
+        "title": "Chelsea 3–0 Liverpool",
+        "sub": "Caicedo headed in after 17 minutes, Barcola was sent off for a second yellow on the hour, and Emegha and Estêvão scored late. Chelsea's best display under Xabi Alonso."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sat 5 Dec",
+        "home": "Chelsea",
+        "homeAbbr": "CHE",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+        "homeScore": 3,
+        "away": "Liverpool",
+        "awayAbbr": "LIV",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "CHE: M. Caicedo 17' · E. Emegha 82' · Estêvão 87'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Title race",
+        "title": "Arsenal held at Spurs, 1–1",
+        "sub": "Kudus volleyed Spurs ahead before Gabriel headed in Declan Rice's free-kick on 74 minutes. Arsenal have drawn four league games in a row."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sun 6 Dec",
+        "home": "Spurs",
+        "homeAbbr": "TOT",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+        "homeScore": 1,
+        "away": "Arsenal",
+        "awayAbbr": "ARS",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "TOT: M. Kudus 37'  |  ARS: G. Magalhães 74'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sat 5 Dec",
+        "home": "Brentford",
+        "homeAbbr": "BRE",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+        "homeScore": 1,
+        "away": "Man City",
+        "awayAbbr": "MNC",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "BRE: I. Thiago 88'  |  MNC: E. Haaland 45' pen"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Title race",
+        "title": "Arsenal 31 · Man City 27",
+        "sub": "City led at Brentford through Haaland's penalty until the 88th minute, when Marc Guéhi's clearance hit Rúben Dias and Igor Thiago tapped in."
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Midweek · Matchweek 13",
+        "title": "The gap was 6, now it is 4",
+        "sub": "In midweek Man City beat Leeds 2–0 while Arsenal drew 1–1 at Brentford. Liverpool beat Sunderland 2–1 and Newcastle beat Man Utd 2–1."
+      },
+      {
+        "type": "table",
+        "dur": 15,
+        "label": "Premier League table · after Matchweek 14",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            1,
+            "Arsenal",
+            14,
+            9,
+            4,
+            1,
+            "+10",
+            31
+          ],
+          [
+            2,
+            "Man City",
+            14,
+            8,
+            3,
+            3,
+            "+10",
+            27
+          ],
+          [
+            3,
+            "Liverpool",
+            14,
+            7,
+            4,
+            3,
+            "+6",
+            25
+          ],
+          [
+            4,
+            "Brighton",
+            14,
+            7,
+            3,
+            4,
+            "+16",
+            24
+          ],
+          [
+            5,
+            "Leeds",
+            14,
+            6,
+            5,
+            3,
+            "+7",
+            23
+          ],
+          [
+            6,
+            "Brentford",
+            14,
+            5,
+            7,
+            2,
+            "+13",
+            22
+          ],
+          [
+            7,
+            "Chelsea",
+            14,
+            7,
+            1,
+            6,
+            "+3",
+            22
+          ],
+          [
+            8,
+            "Bournemouth",
+            14,
+            6,
+            4,
+            4,
+            "+3",
+            22
+          ],
+          [
+            9,
+            "Hull",
+            14,
+            5,
+            6,
+            3,
+            "+5",
+            21
+          ],
+          [
+            10,
+            "Spurs",
+            14,
+            5,
+            5,
+            4,
+            "+3",
+            20
+          ]
+        ],
+        "highlight": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Top 4: Champions League places"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "What moved",
+        "title": "Leeds up to 5th. Bournemouth down to 8th.",
+        "sub": "Calvert-Lewin's 91st-minute header beat Ipswich for Leeds' fourth win in five. Hull ended Bournemouth's 12-match unbeaten run with a 2–0 win at the Vitality."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sat 5 Dec",
+        "home": "Leeds",
+        "homeAbbr": "LEE",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+        "homeScore": 2,
+        "away": "Ipswich",
+        "awayAbbr": "IPS",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "LEE: D. Calvert-Lewin 4', 90'+1'  |  IPS: Florentino 68'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sat 5 Dec",
+        "home": "Bournemouth",
+        "homeAbbr": "BOU",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+        "homeScore": 0,
+        "away": "Hull",
+        "awayAbbr": "HUL",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "HUL: L. Gourna-Douath 29' · M. Belloumi 67'"
+      },
+      {
+        "type": "stat",
+        "dur": 9,
+        "label": "Villa Park",
+        "value": "3",
+        "unit": "goals down, still a point",
+        "text": "Palace led 3–0 at half-time. Alysson, Brian Madjo and Ibrahim Mbaye in the 95th minute made it 3–3: Villa are unbeaten in 10 league games."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sat 5 Dec",
+        "home": "Aston Villa",
+        "homeAbbr": "AVL",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+        "homeScore": 3,
+        "away": "C Palace",
+        "awayAbbr": "CRY",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "awayScore": 3,
+        "status": "FULL TIME",
+        "note": "AVL: Alysson 79' · B. Madjo 84' · I. Mbaye 90'+5'  |  CRY: J. Mateta 13', 42' · Y. Pino 35'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Old Trafford",
+        "title": "Fan protests, a 4:37 kick-off, then a win",
+        "sub": "Cunha scored twice in two minutes and Bruno Fernandes added a third. Pochettino's first win ends 11 league games without one for Man Utd."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sat 5 Dec",
+        "home": "Man Utd",
+        "homeAbbr": "MAN",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "homeScore": 3,
+        "away": "Coventry",
+        "awayAbbr": "COV",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "MAN: M. Cunha 8', 10' · B. Fernandes 30'  |  COV: J. Rudoni 53' pen"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Tyne-Wear derby",
+        "title": "Sunderland win at Newcastle again",
+        "sub": "Trai Hume's penalty beat 10-man Newcastle 1–0: Sunderland's ninth win in their last 10 Premier League games against their rivals."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sun 6 Dec",
+        "home": "Newcastle",
+        "homeAbbr": "NEW",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+        "homeScore": 0,
+        "away": "Sunderland",
+        "awayAbbr": "SUN",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "SUN: T. Hume 45'+5' pen"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sat 5 Dec",
+        "home": "Nottm Forest",
+        "homeAbbr": "NFO",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+        "homeScore": 0,
+        "away": "Brighton",
+        "awayAbbr": "BHA",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "No goals"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sun 6 Dec",
+        "home": "Everton",
+        "homeAbbr": "EVE",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+        "homeScore": 2,
+        "away": "Fulham",
+        "awayAbbr": "FUL",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "EVE: T. Barry 19' · K. Dewsbury-Hall 68'  |  FUL: H. Larsson 22' · K. Tete 82'"
+      },
+      {
+        "type": "table",
+        "dur": 14,
+        "label": "Premier League · Matchweek 14 results",
+        "cols": [
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "",
+            "Chelsea v Liverpool",
+            3,
+            0
+          ],
+          [
+            "",
+            "Bournemouth v Hull",
+            0,
+            2
+          ],
+          [
+            "",
+            "Aston Villa v C Palace",
+            3,
+            3
+          ],
+          [
+            "",
+            "Leeds v Ipswich",
+            2,
+            1
+          ],
+          [
+            "",
+            "Man Utd v Coventry",
+            3,
+            1
+          ],
+          [
+            "",
+            "Nottm Forest v Brighton",
+            0,
+            0
+          ],
+          [
+            "",
+            "Brentford v Man City",
+            1,
+            1
+          ],
+          [
+            "",
+            "Everton v Fulham",
+            2,
+            2
+          ],
+          [
+            "",
+            "Newcastle v Sunderland",
+            0,
+            1
+          ],
+          [
+            "",
+            "Spurs v Arsenal",
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "dur": 15,
+        "label": "Premier League table · after Matchweek 14 (11–20)",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            11,
+            "Aston Villa",
+            14,
+            4,
+            7,
+            3,
+            "-2",
+            19
+          ],
+          [
+            12,
+            "Newcastle",
+            14,
+            5,
+            4,
+            5,
+            "-2",
+            19
+          ],
+          [
+            13,
+            "Everton",
+            14,
+            4,
+            6,
+            4,
+            "-3",
+            18
+          ],
+          [
+            14,
+            "Coventry",
+            14,
+            5,
+            0,
+            9,
+            "-11",
+            15
+          ],
+          [
+            15,
+            "Nottm Forest",
+            14,
+            3,
+            5,
+            6,
+            "-5",
+            14
+          ],
+          [
+            16,
+            "Fulham",
+            14,
+            2,
+            7,
+            5,
+            "-3",
+            13
+          ],
+          [
+            17,
+            "Ipswich",
+            14,
+            3,
+            3,
+            8,
+            "-10",
+            12
+          ],
+          [
+            18,
+            "Sunderland",
+            14,
+            3,
+            3,
+            8,
+            "-11",
+            12
+          ],
+          [
+            19,
+            "Man Utd",
+            14,
+            2,
+            5,
+            7,
+            "-12",
+            11
+          ],
+          [
+            20,
+            "C Palace",
+            14,
+            2,
+            2,
+            10,
+            "-17",
+            8
+          ]
+        ],
+        "danger": [
+          18,
+          19,
+          20
+        ],
+        "note": "Bottom 3: relegation zone"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "The bottom",
+        "title": "Palace bottom on 8 points",
+        "sub": "In the drop zone: Sunderland 12, Man Utd 11, Palace 8. Ipswich are 17th on 12, ahead on goal difference. Palace boss Thomas Frank is still waiting for a first win."
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Next up · Sat 12 Dec",
+        "title": "Man City v Chelsea",
+        "sub": "City need a win to keep the gap at four or less before Arsenal host Bournemouth on Sunday. Also on Saturday: Liverpool v Leeds."
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "Premier League · Matchweek 15 fixtures (UK · ET)",
+        "rows": [
+          [
+            "Sat 12 Dec",
+            "Fulham v Brentford",
+            "15:00 · 10:00 AM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Ipswich v Newcastle",
+            "15:00 · 10:00 AM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Liverpool v Leeds",
+            "15:00 · 10:00 AM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Man City v Chelsea",
+            "17:30 · 12:30 PM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Arsenal v Bournemouth",
+            "14:00 · 9:00 AM"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "Premier League · Matchweek 15 fixtures (UK · ET) cont.",
+        "rows": [
+          [
+            "Sun 13 Dec",
+            "Brighton v Everton",
+            "14:00 · 9:00 AM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Sunderland v Nottm Forest",
+            "14:00 · 9:00 AM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Coventry v Aston Villa",
+            "16:30 · 11:30 AM"
+          ],
+          [
+            "Sun 13 Dec",
+            "C Palace v Man Utd",
+            "19:00 · 2:00 PM"
+          ],
+          [
+            "Mon 14 Dec",
+            "Hull v Spurs",
+            "20:00 · 3:00 PM"
+          ]
+        ]
+      },
+      {
+        "type": "cta",
+        "dur": 6,
+        "title": "Four draws in a row: are Arsenal starting to wobble?",
+        "sub": "Tell us in the comments"
+      }
+    ],
+    "music": "Groove Grove"
+  },
+  {
+    "id": "laliga-mw15",
+    "sport": "football",
+    "league": "laliga",
+    "format": "video",
+    "title": "Betis Win 6–5 at Atlético in 11-Goal Thriller, Barça 8 Clear | LaLiga Matchweek 15 Recap ⚽",
+    "description": "Real Betis won an 11-goal game 6–5 at Atlético Madrid, Abde Ezzalzouli scoring the winner in the ninth minute of stoppage time after Betis had been 2–0 up, 4–2 up and 5–4 down. Raphinha reached 100 goals for Barcelona with two in a 4–1 win over Celta Vigo, and 10-man Real Madrid drew 1–1 at Athletic Club, so Barcelona are eight points clear. Villarreal climbed to seventh, Sevilla beat Málaga 6–1, and Málaga are still without a league win. Next up, Barcelona travel to bottom side Málaga on Saturday.\n\n0:00 Intro\n0:06 Atlético 5–6 Betis\n0:31 Raphinha's 100\n0:47 Title race\n1:12 LaLiga table\n1:27 What moved\n2:25 All Matchweek 15 results\n2:39 Relegation fight\n3:03 What to watch next\n3:12 Matchweek 16 fixtures\n\nLaLiga live scores, table and fixtures: https://scorebuzz.net\n\n#LaLiga #RealBetis #Barcelona #ScoreBuzz\n\nMusic: \"Cut and Run\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/)",
+    "tags": [
+      "laliga",
+      "laliga matchweek 15",
+      "Atletico Madrid vs Real Betis",
+      "Real Betis vs Atletico Madrid",
+      "Atletico Madrid",
+      "Real Betis",
+      "Abde Ezzalzouli",
+      "Troy Parrott",
+      "Barcelona",
+      "Raphinha",
+      "Real Madrid",
+      "Athletic Club",
+      "Dean Huijsen",
+      "Villarreal",
+      "Sevilla",
+      "laliga table",
+      "scorebuzz"
+    ],
+    "tt": {
+      "league": "laliga",
+      "name": "LaLiga",
+      "mw": 15,
+      "season": "2026/27",
+      "zones": {
+        "ucl": 4,
+        "rel": 3
+      },
+      "result": {
+        "home": "Atlético",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+        "hs": 5,
+        "away": "Betis",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+        "as": 6,
+        "venue": "Riyadh Air Metropolitano"
+      },
+      "table": [
+        {
+          "rank": 1,
+          "team": "Barcelona",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "p": 16,
+          "gd": "+44",
+          "pts": 45
+        },
+        {
+          "rank": 2,
+          "team": "Real Madrid",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "p": 16,
+          "gd": "+25",
+          "pts": 37
+        },
+        {
+          "rank": 3,
+          "team": "Atlético",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "p": 16,
+          "gd": "+15",
+          "pts": 34
+        },
+        {
+          "rank": 4,
+          "team": "Betis",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "p": 15,
+          "gd": "+5",
+          "pts": 30
+        },
+        {
+          "rank": 5,
+          "team": "Sevilla",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+          "p": 15,
+          "gd": "+5",
+          "pts": 25
+        },
+        {
+          "rank": 6,
+          "team": "Real Sociedad",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "p": 16,
+          "gd": "-8",
+          "pts": 22
+        },
+        {
+          "rank": 7,
+          "team": "Villarreal",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "p": 15,
+          "gd": "+4",
+          "pts": 21
+        },
+        {
+          "rank": 8,
+          "team": "Athletic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "p": 14,
+          "gd": "+4",
+          "pts": 20
+        },
+        {
+          "rank": 9,
+          "team": "Alavés",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+          "p": 15,
+          "gd": "+1",
+          "pts": 20
+        },
+        {
+          "rank": 10,
+          "team": "Racing",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+          "p": 15,
+          "gd": "-11",
+          "pts": 20
+        },
+        {
+          "rank": 11,
+          "team": "Osasuna",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "p": 15,
+          "gd": "-8",
+          "pts": 19
+        },
+        {
+          "rank": 12,
+          "team": "Deportivo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+          "p": 15,
+          "gd": "-4",
+          "pts": 18
+        },
+        {
+          "rank": 13,
+          "team": "Rayo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "p": 14,
+          "gd": "-5",
+          "pts": 18
+        },
+        {
+          "rank": 14,
+          "team": "Espanyol",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+          "p": 15,
+          "gd": "0",
+          "pts": 17
+        },
+        {
+          "rank": 15,
+          "team": "Valencia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "p": 15,
+          "gd": "-8",
+          "pts": 16
+        },
+        {
+          "rank": 16,
+          "team": "Celta Vigo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "p": 15,
+          "gd": "-5",
+          "pts": 13
+        },
+        {
+          "rank": 17,
+          "team": "Getafe",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "p": 15,
+          "gd": "-16",
+          "pts": 13
+        },
+        {
+          "rank": 18,
+          "team": "Levante",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "p": 15,
+          "gd": "-8",
+          "pts": 12
+        },
+        {
+          "rank": 19,
+          "team": "Elche",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+          "p": 15,
+          "gd": "-9",
+          "pts": 11
+        },
+        {
+          "rank": 20,
+          "team": "Málaga",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+          "p": 15,
+          "gd": "-21",
+          "pts": 5
+        }
+      ],
+      "fixtures": [
+        {
+          "date": "2026-12-09T19:00Z",
+          "home": "Rayo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "away": "Athletic",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+        },
+        {
+          "date": "2026-12-11T20:00Z",
+          "home": "Elche",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+          "away": "Sevilla",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+        },
+        {
+          "date": "2026-12-12T13:00Z",
+          "home": "Levante",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "away": "Alavés",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+        },
+        {
+          "date": "2026-12-12T15:15Z",
+          "home": "Villarreal",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "away": "Rayo",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
+        },
+        {
+          "date": "2026-12-12T17:30Z",
+          "home": "Málaga",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+          "away": "Barcelona",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+        },
+        {
+          "date": "2026-12-12T20:00Z",
+          "home": "Betis",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "away": "Racing",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+        },
+        {
+          "date": "2026-12-13T13:00Z",
+          "home": "Atlético",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "away": "Valencia",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
+        },
+        {
+          "date": "2026-12-13T15:15Z",
+          "home": "Deportivo",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+          "away": "Athletic",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+        },
+        {
+          "date": "2026-12-13T17:30Z",
+          "home": "Real Sociedad",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "away": "Getafe",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+        },
+        {
+          "date": "2026-12-13T20:00Z",
+          "home": "Real Madrid",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "away": "Osasuna",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+        }
+      ]
+    },
+    "thumb": {
+      "kicker": "LaLiga · Matchweek 15",
+      "big": "5–6",
+      "hook": "An *11-goal* thriller",
+      "sticker": "WILD",
+      "emoji": "🤯"
+    },
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 6,
+        "kicker": "LaLiga · Matchweek 15",
+        "title": "6–5. Betis win it in the 99th minute.",
+        "sub": "An 11-goal epic at the Metropolitano"
+      },
+      {
+        "type": "stat",
+        "dur": 9,
+        "label": "Metropolitano",
+        "value": "11",
+        "unit": "goals",
+        "text": "Atlético led 2–0, Betis led 4–2, Atlético led 5–4 after Grimaldo's 81st-minute penalty, then Troy Parrott (86') and Abde Ezzalzouli (90+9') won it for Betis."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "LaLiga · Sun 6 Dec",
+        "home": "Atlético",
+        "homeAbbr": "ATM",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+        "homeScore": 5,
+        "away": "Betis",
+        "awayAbbr": "BET",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+        "awayScore": 6,
+        "status": "FULL TIME",
+        "note": "ATM: M. Pubill 6' · G. Simeone 31' · Á. Baena 64' · J. David 67' · A. Grimaldo 81' pen  |  BET: Isco 39' · A. Ezzalzouli 46', 90'+9' · C. Hernández 51' · N. Deossa 55' · T. Parrott 86'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Betis",
+        "title": "Abde scores first and last",
+        "sub": "Ezzalzouli levelled at 2–2 seconds into the second half and finished a counter-attack with the final kick. Betis stay 4th, a game in hand on the top three."
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Barcelona",
+        "title": "Raphinha reaches 100 Barça goals",
+        "sub": "Two in the 4–1 win over Celta, after Gavi and Anthony Gordon: 21 league goals in 15 appearances this season and 100 in 196 games for the club."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "LaLiga · Sat 5 Dec",
+        "home": "Barcelona",
+        "homeAbbr": "BAR",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "homeScore": 4,
+        "away": "Celta Vigo",
+        "awayAbbr": "CEL",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "BAR: Gavi 42' · A. Gordon 57' · Raphinha 68', 81'  |  CEL: W. Swedberg 89'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Title race",
+        "title": "Barcelona 8 points clear",
+        "sub": "10-man Real Madrid drew 1–1 at Athletic: Tchouaméni was sent off after 33 minutes, Laporte headed in, and Dean Huijsen equalised five minutes later."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "LaLiga · Sun 6 Dec",
+        "home": "Athletic",
+        "homeAbbr": "ATH",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+        "homeScore": 1,
+        "away": "Real Madrid",
+        "awayAbbr": "RMA",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "ATH: A. Laporte 51'  |  RMA: D. Huijsen 56'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Midweek",
+        "title": "15 wins from 16 for Barcelona",
+        "sub": "In midweek Barcelona beat Atlético 2–1 and Real Madrid won 4–0 at Real Sociedad. Barça have 45 points, Real Madrid 37, Atlético 34."
+      },
+      {
+        "type": "table",
+        "dur": 15,
+        "label": "LaLiga table · after Matchweek 15",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            1,
+            "Barcelona",
+            16,
+            15,
+            0,
+            1,
+            "+44",
+            45
+          ],
+          [
+            2,
+            "Real Madrid",
+            16,
+            12,
+            1,
+            3,
+            "+25",
+            37
+          ],
+          [
+            3,
+            "Atlético",
+            16,
+            11,
+            1,
+            4,
+            "+15",
+            34
+          ],
+          [
+            4,
+            "Betis",
+            15,
+            9,
+            3,
+            3,
+            "+5",
+            30
+          ],
+          [
+            5,
+            "Sevilla",
+            15,
+            7,
+            4,
+            4,
+            "+5",
+            25
+          ],
+          [
+            6,
+            "Real Sociedad",
+            16,
+            7,
+            1,
+            8,
+            "-8",
+            22
+          ],
+          [
+            7,
+            "Villarreal",
+            15,
+            6,
+            3,
+            6,
+            "+4",
+            21
+          ],
+          [
+            8,
+            "Athletic",
+            14,
+            5,
+            5,
+            4,
+            "+4",
+            20
+          ],
+          [
+            9,
+            "Alavés",
+            15,
+            5,
+            5,
+            5,
+            "+1",
+            20
+          ],
+          [
+            10,
+            "Racing",
+            15,
+            6,
+            2,
+            7,
+            "-11",
+            20
+          ]
+        ],
+        "highlight": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Top 4: Champions League places"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "What moved",
+        "title": "Villarreal up three places to 7th",
+        "sub": "Carlos Romero, Georges Mikautadze and Ayoze Pérez scored in a 3–1 win over Real Sociedad. Racing dropped from 7th to 10th after losing at home to Deportivo."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "LaLiga · Sat 5 Dec",
+        "home": "Villarreal",
+        "homeAbbr": "VIL",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+        "homeScore": 3,
+        "away": "Real Sociedad",
+        "awayAbbr": "RSO",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "VIL: C. Romero 57' · G. Mikautadze 67' · A. Pérez 89'  |  RSO: L. Sucic 78'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "LaLiga · Sat 5 Dec",
+        "home": "Racing",
+        "homeAbbr": "RAC",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+        "homeScore": 1,
+        "away": "Deportivo",
+        "awayAbbr": "DEP",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "RAC: S. Canales 26'  |  DEP: G. Quagliata 38' · P. Aubameyang 47'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "LaLiga · Mon 7 Dec",
+        "home": "Sevilla",
+        "homeAbbr": "SEV",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+        "homeScore": 6,
+        "away": "Málaga",
+        "awayAbbr": "MCF",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "SEV: R. Vargas 8', 68' · G. Suazo 30' · Y. Fofana 50' · Peque 81' · I. Romero 85'  |  MCF: E. Salas (og) 13'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "LaLiga · Fri 4 Dec",
+        "home": "Alavés",
+        "homeAbbr": "ALA",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "homeScore": 2,
+        "away": "Espanyol",
+        "awayAbbr": "ESP",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "ALA: L. Boyé 11' pen · T. Martínez 90'+4' pen  |  ESP: C. Riedel 43' · R. Fernández 76'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "LaLiga · Sat 5 Dec",
+        "home": "Rayo",
+        "homeAbbr": "RAY",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+        "homeScore": 2,
+        "away": "Levante",
+        "awayAbbr": "LEV",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "RAY: J. de Frutos 24' · Á. García 57'  |  LEV: E. Eyong 79'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "LaLiga · Sun 6 Dec",
+        "home": "Osasuna",
+        "homeAbbr": "OSA",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+        "homeScore": 2,
+        "away": "Elche",
+        "awayAbbr": "ELC",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "OSA: A. Oroz 3' · A. Budimir 50' pen"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "LaLiga · Sun 6 Dec",
+        "home": "Getafe",
+        "homeAbbr": "GET",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+        "homeScore": 0,
+        "away": "Valencia",
+        "awayAbbr": "VAL",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+        "awayScore": 3,
+        "status": "FULL TIME",
+        "note": "VAL: Pepelu 65' pen · A. Danjuma 68', 78'"
+      },
+      {
+        "type": "table",
+        "dur": 14,
+        "label": "LaLiga · Matchweek 15 results",
+        "cols": [
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "",
+            "Alavés v Espanyol",
+            2,
+            2
+          ],
+          [
+            "",
+            "Racing v Deportivo",
+            1,
+            2
+          ],
+          [
+            "",
+            "Rayo v Levante",
+            2,
+            1
+          ],
+          [
+            "",
+            "Villarreal v Real Sociedad",
+            3,
+            1
+          ],
+          [
+            "",
+            "Barcelona v Celta Vigo",
+            4,
+            1
+          ],
+          [
+            "",
+            "Osasuna v Elche",
+            2,
+            0
+          ],
+          [
+            "",
+            "Athletic v Real Madrid",
+            1,
+            1
+          ],
+          [
+            "",
+            "Getafe v Valencia",
+            0,
+            3
+          ],
+          [
+            "",
+            "Atlético v Betis",
+            5,
+            6
+          ],
+          [
+            "",
+            "Sevilla v Málaga",
+            6,
+            1
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "dur": 15,
+        "label": "LaLiga table · after Matchweek 15 (11–20)",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            11,
+            "Osasuna",
+            15,
+            5,
+            4,
+            6,
+            "-8",
+            19
+          ],
+          [
+            12,
+            "Deportivo",
+            15,
+            4,
+            6,
+            5,
+            "-4",
+            18
+          ],
+          [
+            13,
+            "Rayo",
+            14,
+            5,
+            3,
+            6,
+            "-5",
+            18
+          ],
+          [
+            14,
+            "Espanyol",
+            15,
+            4,
+            5,
+            6,
+            "0",
+            17
+          ],
+          [
+            15,
+            "Valencia",
+            15,
+            4,
+            4,
+            7,
+            "-8",
+            16
+          ],
+          [
+            16,
+            "Celta Vigo",
+            15,
+            2,
+            7,
+            6,
+            "-5",
+            13
+          ],
+          [
+            17,
+            "Getafe",
+            15,
+            3,
+            4,
+            8,
+            "-16",
+            13
+          ],
+          [
+            18,
+            "Levante",
+            15,
+            2,
+            6,
+            7,
+            "-8",
+            12
+          ],
+          [
+            19,
+            "Elche",
+            15,
+            2,
+            5,
+            8,
+            "-9",
+            11
+          ],
+          [
+            20,
+            "Málaga",
+            15,
+            0,
+            5,
+            10,
+            "-21",
+            5
+          ]
+        ],
+        "danger": [
+          18,
+          19,
+          20
+        ],
+        "note": "Bottom 3: relegation zone"
+      },
+      {
+        "type": "stat",
+        "dur": 9,
+        "label": "Málaga",
+        "value": "0",
+        "unit": "wins in 15",
+        "text": "Bottom on 5 points after a 6–1 defeat at Sevilla, where Rubén Vargas scored twice. Getafe are first above the drop zone on 13, eight points clear of them."
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Next up · Sat 12 Dec",
+        "title": "Málaga v Barcelona",
+        "sub": "The bottom side host the leaders. On Sunday Atlético host Valencia and Real Madrid host Osasuna."
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "LaLiga · Matchweek 16 fixtures (UK · ET)",
+        "rows": [
+          [
+            "Fri 11 Dec",
+            "Elche v Sevilla",
+            "20:00 · 3:00 PM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Levante v Alavés",
+            "13:00 · 8:00 AM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Villarreal v Rayo",
+            "15:15 · 10:15 AM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Málaga v Barcelona",
+            "17:30 · 12:30 PM"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "LaLiga · Matchweek 16 fixtures (UK · ET) cont.",
+        "rows": [
+          [
+            "Sat 12 Dec",
+            "Betis v Racing",
+            "20:00 · 3:00 PM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Atlético v Valencia",
+            "13:00 · 8:00 AM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Deportivo v Athletic",
+            "15:15 · 10:15 AM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Real Sociedad v Getafe",
+            "17:30 · 12:30 PM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Real Madrid v Osasuna",
+            "20:00 · 3:00 PM"
+          ]
+        ]
+      },
+      {
+        "type": "cta",
+        "dur": 6,
+        "title": "Atlético 5–6 Betis: the best game of the season so far?",
+        "sub": "Tell us in the comments"
+      }
+    ],
+    "music": "Cut and Run"
+  },
+  {
+    "id": "seriea-mw14",
+    "sport": "football",
+    "league": "seriea",
+    "format": "video",
+    "title": "Inter Rescue 4–4 From 4–1 Down, Lazio Stay Top | Serie A Matchweek 14 Recap ⚽",
+    "description": "Lazio are still unbeaten and three points clear at the top of Serie A after a 2–2 draw with Atalanta, while Roma, Inter and AC Milan are level on 33 points. Inter were 4–1 down at half-time at Frosinone and drew 4–4 with two goals in stoppage time from Francesco Pio Esposito and Luis Henrique, and Ardon Jashari's overhead kick gave Milan a fifth straight league win. Roma lost 1–0 at Bologna, Napoli lost at home to Lecce, and Venezia climbed out of the bottom three. Next Sunday brings the Rome derby, Lazio v Roma.\n\n0:00 Intro\n0:06 Serie A table\n0:21 Title race\n0:44 Inter's comeback\n1:00 Milan make it five\n1:16 Napoli stunned\n2:07 All Matchweek 14 results\n2:21 Relegation fight\n2:52 What to watch next\n3:01 Matchweek 15 fixtures\n\nSerie A live scores, table and fixtures: https://scorebuzz.net\n\n#SerieA #Inter #Lazio #ScoreBuzz\n\nMusic: \"Hitman\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/)",
+    "tags": [
+      "serie a",
+      "serie a matchweek 14",
+      "Frosinone vs Inter",
+      "Inter vs Frosinone",
+      "Inter Milan",
+      "Frosinone",
+      "Francesco Pio Esposito",
+      "Lazio",
+      "AS Roma",
+      "AC Milan",
+      "Ardon Jashari",
+      "Napoli vs Lecce",
+      "Napoli",
+      "Lecce",
+      "Venezia",
+      "Lazio vs Roma",
+      "serie a table",
+      "scorebuzz"
+    ],
+    "tt": {
+      "league": "seriea",
+      "name": "Serie A",
+      "mw": 14,
+      "season": "2026/27",
+      "zones": {
+        "ucl": 4,
+        "rel": 3
+      },
+      "result": {
+        "home": "Frosinone",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+        "hs": 4,
+        "away": "Inter Milan",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+        "as": 4,
+        "venue": "Stadio Benito Stirpe"
+      },
+      "table": [
+        {
+          "rank": 1,
+          "team": "Lazio",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "p": 14,
+          "gd": "+20",
+          "pts": 36
+        },
+        {
+          "rank": 2,
+          "team": "AS Roma",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+          "p": 14,
+          "gd": "+28",
+          "pts": 33
+        },
+        {
+          "rank": 3,
+          "team": "Inter Milan",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "p": 14,
+          "gd": "+19",
+          "pts": 33
+        },
+        {
+          "rank": 4,
+          "team": "Milan",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "p": 14,
+          "gd": "+16",
+          "pts": 33
+        },
+        {
+          "rank": 5,
+          "team": "Como",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "p": 14,
+          "gd": "+11",
+          "pts": 29
+        },
+        {
+          "rank": 6,
+          "team": "Frosinone",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+          "p": 14,
+          "gd": "+8",
+          "pts": 24
+        },
+        {
+          "rank": 7,
+          "team": "Juventus",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "p": 14,
+          "gd": "+8",
+          "pts": 24
+        },
+        {
+          "rank": 8,
+          "team": "Bologna",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+          "p": 14,
+          "gd": "+3",
+          "pts": 22
+        },
+        {
+          "rank": 9,
+          "team": "Napoli",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "p": 14,
+          "gd": "+4",
+          "pts": 19
+        },
+        {
+          "rank": 10,
+          "team": "Atalanta",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "p": 14,
+          "gd": "-2",
+          "pts": 19
+        },
+        {
+          "rank": 11,
+          "team": "Genoa",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+          "p": 14,
+          "gd": "-7",
+          "pts": 17
+        },
+        {
+          "rank": 12,
+          "team": "Cagliari",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "p": 14,
+          "gd": "-10",
+          "pts": 16
+        },
+        {
+          "rank": 13,
+          "team": "Torino",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+          "p": 14,
+          "gd": "-4",
+          "pts": 15
+        },
+        {
+          "rank": 14,
+          "team": "Monza",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+          "p": 14,
+          "gd": "-7",
+          "pts": 13
+        },
+        {
+          "rank": 15,
+          "team": "Lecce",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "p": 14,
+          "gd": "-13",
+          "pts": 13
+        },
+        {
+          "rank": 16,
+          "team": "Fiorentina",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "p": 14,
+          "gd": "-10",
+          "pts": 12
+        },
+        {
+          "rank": 17,
+          "team": "Venezia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "p": 14,
+          "gd": "-16",
+          "pts": 10
+        },
+        {
+          "rank": 18,
+          "team": "Sassuolo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "p": 14,
+          "gd": "-16",
+          "pts": 9
+        },
+        {
+          "rank": 19,
+          "team": "Udinese",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+          "p": 14,
+          "gd": "-16",
+          "pts": 9
+        },
+        {
+          "rank": 20,
+          "team": "Parma",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+          "p": 14,
+          "gd": "-16",
+          "pts": 8
+        }
+      ],
+      "fixtures": [
+        {
+          "date": "2026-12-11T19:45Z",
+          "home": "Udinese",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+          "away": "Frosinone",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+        },
+        {
+          "date": "2026-12-12T14:00Z",
+          "home": "Cagliari",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "away": "Venezia",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png"
+        },
+        {
+          "date": "2026-12-12T17:00Z",
+          "home": "Lecce",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+          "away": "Sassuolo",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
+        },
+        {
+          "date": "2026-12-12T19:45Z",
+          "home": "Como",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "away": "Bologna",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
+        },
+        {
+          "date": "2026-12-13T11:30Z",
+          "home": "Lazio",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "away": "AS Roma",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+        },
+        {
+          "date": "2026-12-13T14:00Z",
+          "home": "Inter Milan",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "away": "Torino",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
+        },
+        {
+          "date": "2026-12-13T17:00Z",
+          "home": "Parma",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+          "away": "Fiorentina",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
+        },
+        {
+          "date": "2026-12-13T19:45Z",
+          "home": "Napoli",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "away": "Milan",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
+        },
+        {
+          "date": "2026-12-14T17:30Z",
+          "home": "Atalanta",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "away": "Genoa",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
+        },
+        {
+          "date": "2026-12-14T19:45Z",
+          "home": "Juventus",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "away": "Monza",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
+        }
+      ]
+    },
+    "thumb": {
+      "kicker": "Serie A · Matchweek 14",
+      "big": "4–4",
+      "hook": "Inter *escape* from 4–1",
+      "sticker": "COMEBACK",
+      "emoji": "😮"
+    },
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 6,
+        "kicker": "Serie A · Matchweek 14",
+        "title": "Lazio stay top. Three clubs on 33.",
+        "sub": "And Inter came back from 4–1 down"
+      },
+      {
+        "type": "table",
+        "dur": 15,
+        "label": "Serie A table · after Matchweek 14",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            1,
+            "Lazio",
+            14,
+            11,
+            3,
+            0,
+            "+20",
+            36
+          ],
+          [
+            2,
+            "AS Roma",
+            14,
+            10,
+            3,
+            1,
+            "+28",
+            33
+          ],
+          [
+            3,
+            "Inter Milan",
+            14,
+            10,
+            3,
+            1,
+            "+19",
+            33
+          ],
+          [
+            4,
+            "Milan",
+            14,
+            10,
+            3,
+            1,
+            "+16",
+            33
+          ],
+          [
+            5,
+            "Como",
+            14,
+            9,
+            2,
+            3,
+            "+11",
+            29
+          ],
+          [
+            6,
+            "Frosinone",
+            14,
+            7,
+            3,
+            4,
+            "+8",
+            24
+          ],
+          [
+            7,
+            "Juventus",
+            14,
+            7,
+            3,
+            4,
+            "+8",
+            24
+          ],
+          [
+            8,
+            "Bologna",
+            14,
+            6,
+            4,
+            4,
+            "+3",
+            22
+          ],
+          [
+            9,
+            "Napoli",
+            14,
+            5,
+            4,
+            5,
+            "+4",
+            19
+          ],
+          [
+            10,
+            "Atalanta",
+            14,
+            5,
+            4,
+            5,
+            "-2",
+            19
+          ]
+        ],
+        "highlight": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Top 4: Champions League places"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Title race",
+        "title": "Lazio still unbeaten, 3 points clear",
+        "sub": "Lazio came from 2–0 down to draw 2–2 with Atalanta and finished with 10 men. Roma lost 1–0 at Bologna, so Roma, Inter and Milan are all level on 33."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Serie A · Sun 6 Dec",
+        "home": "Lazio",
+        "homeAbbr": "LAZ",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+        "homeScore": 2,
+        "away": "Atalanta",
+        "awayAbbr": "ATA",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "LAZ: R. Floriani 35' · M. Zaccagni 46'  |  ATA: F. Kessié 20' pen · N. Krstovic 27'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Serie A · Fri 4 Dec",
+        "home": "Bologna",
+        "homeAbbr": "BOL",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+        "homeScore": 1,
+        "away": "AS Roma",
+        "awayAbbr": "ROMA",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "BOL: T. Pobega 44'"
+      },
+      {
+        "type": "stat",
+        "dur": 9,
+        "label": "Frosinone 4–4 Inter",
+        "value": "4–1",
+        "unit": "down at half-time",
+        "text": "Francesco Pio Esposito scored on 73 minutes, Luis Henrique on 90 and Esposito again in stoppage time to rescue a point for Inter."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Serie A · Sat 5 Dec",
+        "home": "Frosinone",
+        "homeAbbr": "FRO",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+        "homeScore": 4,
+        "away": "Inter Milan",
+        "awayAbbr": "INT",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+        "awayScore": 4,
+        "status": "FULL TIME",
+        "note": "FRO: F. Ghedjemis 2' · A. Oyono 23' · T. Bobcek 30' · A. Zerbin 45'+2'  |  INT: M. Thuram 9' · P. Esposito 73', 90'+1' · Luis Henrique 90'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "AC Milan",
+        "title": "Jashari's overhead kick: five wins in a row",
+        "sub": "The substitute's late bicycle kick beat Parma 1–0 at San Siro and lifted Milan level on points with Inter."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Serie A · Sun 6 Dec",
+        "home": "Milan",
+        "homeAbbr": "MIL",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+        "homeScore": 1,
+        "away": "Parma",
+        "awayAbbr": "PAR",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "MIL: A. Jashari 83'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Shock of the week",
+        "title": "Napoli lose at home to Lecce",
+        "sub": "McTominay had a 9th-minute penalty saved by Falcone. A minute later Willem Geubbels scored the only goal of the game."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Serie A · Sat 5 Dec",
+        "home": "Napoli",
+        "homeAbbr": "NAP",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+        "homeScore": 0,
+        "away": "Lecce",
+        "awayAbbr": "LEC",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "LEC: W. Geubbels 10'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Serie A · Sun 6 Dec",
+        "home": "Juventus",
+        "homeAbbr": "JUV",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+        "homeScore": 4,
+        "away": "Udinese",
+        "awayAbbr": "UDI",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "JUV: C. Kabasele (og) 17' · N. Woltemade 51' · K. Alajbegovic 77' · J. Boga 80'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Serie A · Sat 5 Dec",
+        "home": "Monza",
+        "homeAbbr": "MON",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+        "homeScore": 2,
+        "away": "Como",
+        "awayAbbr": "COMO",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "MON: G. Varela 29' · R. Mangas 56'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Serie A · Sun 6 Dec",
+        "home": "Genoa",
+        "homeAbbr": "GEN",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+        "homeScore": 2,
+        "away": "Torino",
+        "awayAbbr": "TOR",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "GEN: H. Traoré 35' · J. Messias 61'  |  TOR: C. Casadei 13' · P. Pellegri 89'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Serie A · Mon 7 Dec",
+        "home": "Venezia",
+        "homeAbbr": "VEN",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+        "homeScore": 2,
+        "away": "Sassuolo",
+        "awayAbbr": "SAS",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "VEN: A. Adorante 48', 73'  |  SAS: K. Bowie 11'"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Serie A · Mon 7 Dec",
+        "home": "Fiorentina",
+        "homeAbbr": "FIO",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+        "homeScore": 3,
+        "away": "Cagliari",
+        "awayAbbr": "CAG",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "FIO: M. Pellegrino 39', 44' · C. Inao Oulaï 90'+2'  |  CAG: M. Adopo 14'"
+      },
+      {
+        "type": "table",
+        "dur": 14,
+        "label": "Serie A · Matchweek 14 results",
+        "cols": [
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "",
+            "Bologna v AS Roma",
+            1,
+            0
+          ],
+          [
+            "",
+            "Monza v Como",
+            2,
+            0
+          ],
+          [
+            "",
+            "Frosinone v Inter Milan",
+            4,
+            4
+          ],
+          [
+            "",
+            "Napoli v Lecce",
+            0,
+            1
+          ],
+          [
+            "",
+            "Genoa v Torino",
+            2,
+            2
+          ],
+          [
+            "",
+            "Lazio v Atalanta",
+            2,
+            2
+          ],
+          [
+            "",
+            "Juventus v Udinese",
+            4,
+            0
+          ],
+          [
+            "",
+            "Milan v Parma",
+            1,
+            0
+          ],
+          [
+            "",
+            "Venezia v Sassuolo",
+            2,
+            1
+          ],
+          [
+            "",
+            "Fiorentina v Cagliari",
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Relegation fight",
+        "title": "Venezia climb out of the bottom three",
+        "sub": "Andrea Adorante scored twice against 10-man Sassuolo to lift Venezia from 20th to 17th. Parma are now bottom on 8 points."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Serie A · Mon 7 Dec",
+        "home": "Venezia",
+        "homeAbbr": "VEN",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+        "homeScore": 2,
+        "away": "Sassuolo",
+        "awayAbbr": "SAS",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "VEN: A. Adorante 48', 73'  |  SAS: K. Bowie 11'"
+      },
+      {
+        "type": "table",
+        "dur": 15,
+        "label": "Serie A table · after Matchweek 14 (11–20)",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            11,
+            "Genoa",
+            14,
+            5,
+            2,
+            7,
+            "-7",
+            17
+          ],
+          [
+            12,
+            "Cagliari",
+            14,
+            5,
+            1,
+            8,
+            "-10",
+            16
+          ],
+          [
+            13,
+            "Torino",
+            14,
+            4,
+            3,
+            7,
+            "-4",
+            15
+          ],
+          [
+            14,
+            "Monza",
+            14,
+            4,
+            1,
+            9,
+            "-7",
+            13
+          ],
+          [
+            15,
+            "Lecce",
+            14,
+            4,
+            1,
+            9,
+            "-13",
+            13
+          ],
+          [
+            16,
+            "Fiorentina",
+            14,
+            3,
+            3,
+            8,
+            "-10",
+            12
+          ],
+          [
+            17,
+            "Venezia",
+            14,
+            3,
+            1,
+            10,
+            "-16",
+            10
+          ],
+          [
+            18,
+            "Sassuolo",
+            14,
+            2,
+            3,
+            9,
+            "-16",
+            9
+          ],
+          [
+            19,
+            "Udinese",
+            14,
+            2,
+            3,
+            9,
+            "-16",
+            9
+          ],
+          [
+            20,
+            "Parma",
+            14,
+            2,
+            2,
+            10,
+            "-16",
+            8
+          ]
+        ],
+        "danger": [
+          18,
+          19,
+          20
+        ],
+        "note": "Bottom 3: relegation zone"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Next up · Sun 13 Dec",
+        "title": "Lazio v Roma",
+        "sub": "The Rome derby: first against second, three points apart. Later on Sunday Napoli host Milan, and Inter host Torino."
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "Serie A · Matchweek 15 fixtures (UK · ET)",
+        "rows": [
+          [
+            "Fri 11 Dec",
+            "Udinese v Frosinone",
+            "19:45 · 2:45 PM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Cagliari v Venezia",
+            "14:00 · 9:00 AM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Lecce v Sassuolo",
+            "17:00 · 12:00 PM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Como v Bologna",
+            "19:45 · 2:45 PM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Lazio v AS Roma",
+            "11:30 · 6:30 AM"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "Serie A · Matchweek 15 fixtures (UK · ET) cont.",
+        "rows": [
+          [
+            "Sun 13 Dec",
+            "Inter Milan v Torino",
+            "14:00 · 9:00 AM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Parma v Fiorentina",
+            "17:00 · 12:00 PM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Napoli v Milan",
+            "19:45 · 2:45 PM"
+          ],
+          [
+            "Mon 14 Dec",
+            "Atalanta v Genoa",
+            "17:30 · 12:30 PM"
+          ],
+          [
+            "Mon 14 Dec",
+            "Juventus v Monza",
+            "19:45 · 2:45 PM"
+          ]
+        ]
+      },
+      {
+        "type": "cta",
+        "dur": 6,
+        "title": "Who wins the Rome derby on Sunday?",
+        "sub": "Tell us in the comments"
+      }
+    ],
+    "music": "Hitman"
+  },
+  {
+    "id": "bundesliga-mw12",
+    "sport": "football",
+    "league": "bundesliga",
+    "format": "video",
+    "title": "Dortmund Win Revierderby, Schick Hat-Trick | Bundesliga Matchweek 12 Recap ⚽",
+    "description": "Borussia Dortmund won the Revierderby 1–0 at Schalke through Serhou Guirassy and stay top of the Bundesliga, one point ahead of unbeaten Bayern Munich. Patrik Schick scored a hat-trick in the last ten minutes plus stoppage time as Bayer Leverkusen came from behind to beat Gladbach 3–1 and move up to third. Elversberg thrashed Stuttgart 5–2, Mainz won 3–1 at RB Leipzig, and only five points now separate the top five. Next up, Bayern visit Hoffenheim on Sunday.\n\n0:00 Intro\n0:06 Schalke 0–1 Dortmund\n0:23 Schick's hat-trick\n0:40 Elversberg hit five\n0:57 All Matchweek 12 results\n1:59 Bundesliga table\n2:14 Title race\n2:32 Relegation fight\n2:56 What to watch next\n3:05 Matchweek 13 fixtures\n\nBundesliga live scores, table and fixtures: https://scorebuzz.net\n\n#Bundesliga #BVB #Leverkusen #ScoreBuzz\n\nMusic: \"Volatile Reaction\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/)",
+    "tags": [
+      "bundesliga",
+      "bundesliga matchweek 12",
+      "Schalke vs Dortmund",
+      "Dortmund vs Schalke",
+      "Revierderby",
+      "Borussia Dortmund",
+      "Schalke 04",
+      "Serhou Guirassy",
+      "Bayer Leverkusen",
+      "Patrik Schick",
+      "Bayern Munich",
+      "Elversberg vs Stuttgart",
+      "Elversberg",
+      "Mainz",
+      "bundesliga table",
+      "scorebuzz"
+    ],
+    "tt": {
+      "league": "bundesliga",
+      "name": "Bundesliga",
+      "mw": 12,
+      "season": "2026/27",
+      "zones": {
+        "ucl": 4,
+        "rel": 2
+      },
+      "result": {
+        "home": "Schalke",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+        "hs": 0,
+        "away": "Dortmund",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+        "as": 1,
+        "venue": "Veltins Arena"
+      },
+      "table": [
+        {
+          "rank": 1,
+          "team": "Dortmund",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "p": 12,
+          "gd": "+10",
+          "pts": 27
+        },
+        {
+          "rank": 2,
+          "team": "Bayern",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "p": 12,
+          "gd": "+21",
+          "pts": 26
+        },
+        {
+          "rank": 3,
+          "team": "Leverkusen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "p": 12,
+          "gd": "+10",
+          "pts": 25
+        },
+        {
+          "rank": 4,
+          "team": "Freiburg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+          "p": 12,
+          "gd": "+11",
+          "pts": 24
+        },
+        {
+          "rank": 5,
+          "team": "RB Leipzig",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+          "p": 12,
+          "gd": "+16",
+          "pts": 22
+        },
+        {
+          "rank": 6,
+          "team": "Bremen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "p": 12,
+          "gd": "+5",
+          "pts": 19
+        },
+        {
+          "rank": 7,
+          "team": "Frankfurt",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+          "p": 12,
+          "gd": "-3",
+          "pts": 19
+        },
+        {
+          "rank": 8,
+          "team": "Augsburg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "p": 12,
+          "gd": "+8",
+          "pts": 18
+        },
+        {
+          "rank": 9,
+          "team": "Mainz",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+          "p": 12,
+          "gd": "0",
+          "pts": 16
+        },
+        {
+          "rank": 10,
+          "team": "Elversberg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+          "p": 12,
+          "gd": "-4",
+          "pts": 16
+        },
+        {
+          "rank": 11,
+          "team": "Hamburg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+          "p": 12,
+          "gd": "-13",
+          "pts": 16
+        },
+        {
+          "rank": 12,
+          "team": "Stuttgart",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "p": 12,
+          "gd": "-3",
+          "pts": 14
+        },
+        {
+          "rank": 13,
+          "team": "Cologne",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "p": 12,
+          "gd": "-1",
+          "pts": 13
+        },
+        {
+          "rank": 14,
+          "team": "Paderborn",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+          "p": 12,
+          "gd": "-1",
+          "pts": 13
+        },
+        {
+          "rank": 15,
+          "team": "Hoffenheim",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "p": 12,
+          "gd": "-6",
+          "pts": 13
+        },
+        {
+          "rank": 16,
+          "team": "Schalke",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+          "p": 12,
+          "gd": "-14",
+          "pts": 7
+        },
+        {
+          "rank": 17,
+          "team": "Union Berlin",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+          "p": 12,
+          "gd": "-20",
+          "pts": 7
+        },
+        {
+          "rank": 18,
+          "team": "Gladbach",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+          "p": 12,
+          "gd": "-16",
+          "pts": 5
+        }
+      ],
+      "fixtures": [
+        {
+          "date": "2026-12-11T19:30Z",
+          "home": "Hamburg",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+          "away": "Schalke",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
+        },
+        {
+          "date": "2026-12-12T14:30Z",
+          "home": "Dortmund",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "away": "Augsburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
+        },
+        {
+          "date": "2026-12-12T14:30Z",
+          "home": "Cologne",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+          "away": "RB Leipzig",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
+        },
+        {
+          "date": "2026-12-12T14:30Z",
+          "home": "Paderborn",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+          "away": "Elversberg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png"
+        },
+        {
+          "date": "2026-12-12T14:30Z",
+          "home": "Stuttgart",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "away": "Union Berlin",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png"
+        },
+        {
+          "date": "2026-12-12T17:30Z",
+          "home": "Gladbach",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+          "away": "Frankfurt",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
+        },
+        {
+          "date": "2026-12-13T14:30Z",
+          "home": "Mainz",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+          "away": "Freiburg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+        },
+        {
+          "date": "2026-12-13T16:30Z",
+          "home": "Hoffenheim",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "away": "Bayern",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+        },
+        {
+          "date": "2026-12-13T18:30Z",
+          "home": "Bremen",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "away": "Leverkusen",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
+        }
+      ]
+    },
+    "thumb": {
+      "kicker": "Bundesliga · Matchweek 12",
+      "big": "5 PTS",
+      "hook": "Top five *within* 5",
+      "sticker": "TITLE RACE",
+      "emoji": "🔥"
+    },
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 6,
+        "kicker": "Bundesliga · Matchweek 12",
+        "title": "Dortmund win the Revierderby",
+        "sub": "Top by one point, with five clubs within five"
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Bundesliga · Sun 6 Dec",
+        "home": "Schalke",
+        "homeAbbr": "S04",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+        "homeScore": 0,
+        "away": "Dortmund",
+        "awayAbbr": "DOR",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "DOR: S. Guirassy 19'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Revierderby",
+        "title": "Guirassy settles it",
+        "sub": "Serhou Guirassy scored after 19 minutes in Gelsenkirchen. Schalke stay 16th on 7 points; Dortmund stay top on 27."
+      },
+      {
+        "type": "stat",
+        "dur": 9,
+        "label": "Bayer Leverkusen",
+        "value": "3",
+        "unit": "goals for Patrik Schick",
+        "text": "Gladbach led from the 4th minute. Schick scored a penalty on 80, a header on 89 and another penalty in stoppage time: Leverkusen up from 5th to 3rd."
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Bundesliga · Sat 5 Dec",
+        "home": "Leverkusen",
+        "homeAbbr": "B04",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+        "homeScore": 3,
+        "away": "Gladbach",
+        "awayAbbr": "BMG",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "B04: P. Schick 80' pen, 89', 90'+6' pen  |  BMG: W. Mohya 4'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Upset",
+        "title": "Elversberg 5–2 Stuttgart",
+        "sub": "Noel Futkeu scored twice as Elversberg went 4–0 up. Stuttgart pulled two back, Lasse Günther made it five, and Stuttgart dropped from 9th to 12th."
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Bundesliga · Sun 6 Dec",
+        "home": "Elversberg",
+        "homeAbbr": "ELV",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+        "homeScore": 5,
+        "away": "Stuttgart",
+        "awayAbbr": "VFB",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "ELV: F. Onyeka 13' · N. Futkeu 19', 41' · M. Krattenmacher 72' · L. Günther 79'  |  VFB: D. Undav 74' · D. Pejcinovic 76'"
+      },
+      {
+        "type": "table",
+        "dur": 14,
+        "label": "Bundesliga · Matchweek 12 results",
+        "cols": [
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "",
+            "Bayern v Paderborn",
+            1,
+            0
+          ],
+          [
+            "",
+            "Union Berlin v Hamburg",
+            1,
+            2
+          ],
+          [
+            "",
+            "Leverkusen v Gladbach",
+            3,
+            1
+          ],
+          [
+            "",
+            "Augsburg v Cologne",
+            2,
+            0
+          ],
+          [
+            "",
+            "RB Leipzig v Mainz",
+            1,
+            3
+          ],
+          [
+            "",
+            "Freiburg v Hoffenheim",
+            1,
+            1
+          ],
+          [
+            "",
+            "Frankfurt v Bremen",
+            2,
+            1
+          ],
+          [
+            "",
+            "Schalke v Dortmund",
+            0,
+            1
+          ],
+          [
+            "",
+            "Elversberg v Stuttgart",
+            5,
+            2
+          ]
+        ]
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Bundesliga · Fri 4 Dec",
+        "home": "Bayern",
+        "homeAbbr": "MUN",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+        "homeScore": 1,
+        "away": "Paderborn",
+        "awayAbbr": "SCP",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "MUN: M. Olise 11'"
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Bundesliga · Sat 5 Dec",
+        "home": "RB Leipzig",
+        "homeAbbr": "RBL",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+        "homeScore": 1,
+        "away": "Mainz",
+        "awayAbbr": "M05",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+        "awayScore": 3,
+        "status": "FULL TIME",
+        "note": "RBL: R. Reitz 10'  |  M05: P. Tietz 2' · L. Jae-Sung 82' · M. Finkgrafe (og) 85'"
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Bundesliga · Sat 5 Dec",
+        "home": "Union Berlin",
+        "homeAbbr": "FCU",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+        "homeScore": 1,
+        "away": "Hamburg",
+        "awayAbbr": "HSV",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "FCU: A. Ilic 20'  |  HSV: F. Vieira 17' pen · N. Capaldo 90'+2'"
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Bundesliga · Sat 5 Dec",
+        "home": "Augsburg",
+        "homeAbbr": "FCA",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+        "homeScore": 2,
+        "away": "Cologne",
+        "awayAbbr": "KOE",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "FCA: B. Sosa (og) 75' · J. Simpson-Pusey (og) 90'+1'"
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Bundesliga · Sat 5 Dec",
+        "home": "Freiburg",
+        "homeAbbr": "SCF",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+        "homeScore": 1,
+        "away": "Hoffenheim",
+        "awayAbbr": "TSG",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "SCF: V. Grifo 26'  |  TSG: A. Daghim 37'"
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Bundesliga · Sat 5 Dec",
+        "home": "Frankfurt",
+        "homeAbbr": "SGE",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+        "homeScore": 2,
+        "away": "Bremen",
+        "awayAbbr": "SVW",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "SGE: M. Friedl (og) 29' · F. Chaïbi 64'  |  SVW: M. Schmetgens 20'"
+      },
+      {
+        "type": "table",
+        "dur": 15,
+        "label": "Bundesliga table · after Matchweek 12",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            1,
+            "Dortmund",
+            12,
+            8,
+            3,
+            1,
+            "+10",
+            27
+          ],
+          [
+            2,
+            "Bayern",
+            12,
+            7,
+            5,
+            0,
+            "+21",
+            26
+          ],
+          [
+            3,
+            "Leverkusen",
+            12,
+            8,
+            1,
+            3,
+            "+10",
+            25
+          ],
+          [
+            4,
+            "Freiburg",
+            12,
+            7,
+            3,
+            2,
+            "+11",
+            24
+          ],
+          [
+            5,
+            "RB Leipzig",
+            12,
+            7,
+            1,
+            4,
+            "+16",
+            22
+          ],
+          [
+            6,
+            "Bremen",
+            12,
+            5,
+            4,
+            3,
+            "+5",
+            19
+          ],
+          [
+            7,
+            "Frankfurt",
+            12,
+            5,
+            4,
+            3,
+            "-3",
+            19
+          ],
+          [
+            8,
+            "Augsburg",
+            12,
+            5,
+            3,
+            4,
+            "+8",
+            18
+          ],
+          [
+            9,
+            "Mainz",
+            12,
+            5,
+            1,
+            6,
+            "0",
+            16
+          ]
+        ],
+        "highlight": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Top 4: Champions League places"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Title race",
+        "title": "Five clubs, five points",
+        "sub": "Dortmund 27, Bayern 26, Leverkusen 25, Freiburg 24, Leipzig 22. Bayern, 1–0 winners over Paderborn, are the only unbeaten side: 7 wins, 5 draws."
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "What moved",
+        "title": "Three wins, three climbers",
+        "sub": "Mainz, Elversberg and Hamburg all moved up to 16 points. Mainz won 3–1 at Leipzig and Nicolás Capaldo scored a stoppage-time winner for Hamburg at Union Berlin. Leipzig slipped to 5th."
+      },
+      {
+        "type": "table",
+        "dur": 15,
+        "label": "Bundesliga table · after Matchweek 12 (10–18)",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            10,
+            "Elversberg",
+            12,
+            5,
+            1,
+            6,
+            "-4",
+            16
+          ],
+          [
+            11,
+            "Hamburg",
+            12,
+            5,
+            1,
+            6,
+            "-13",
+            16
+          ],
+          [
+            12,
+            "Stuttgart",
+            12,
+            4,
+            2,
+            6,
+            "-3",
+            14
+          ],
+          [
+            13,
+            "Cologne",
+            12,
+            3,
+            4,
+            5,
+            "-1",
+            13
+          ],
+          [
+            14,
+            "Paderborn",
+            12,
+            3,
+            4,
+            5,
+            "-1",
+            13
+          ],
+          [
+            15,
+            "Hoffenheim",
+            12,
+            4,
+            1,
+            7,
+            "-6",
+            13
+          ],
+          [
+            16,
+            "Schalke",
+            12,
+            1,
+            4,
+            7,
+            "-14",
+            7
+          ],
+          [
+            17,
+            "Union Berlin",
+            12,
+            1,
+            4,
+            7,
+            "-20",
+            7
+          ],
+          [
+            18,
+            "Gladbach",
+            12,
+            1,
+            2,
+            9,
+            "-16",
+            5
+          ]
+        ],
+        "danger": [
+          17,
+          18
+        ],
+        "note": "Bottom 2: relegation zone"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "The bottom",
+        "title": "Gladbach bottom on 5 points",
+        "sub": "Schalke and Union Berlin have 7 each. Hoffenheim are 15th on 13, six clear of the bottom three."
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Next up · Sun 13 Dec",
+        "title": "Hoffenheim v Bayern",
+        "sub": "Bayern go to Hoffenheim and Leverkusen visit Bremen on Sunday, after leaders Dortmund host Augsburg on Saturday."
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "Bundesliga · Matchweek 13 fixtures (UK · ET)",
+        "rows": [
+          [
+            "Fri 11 Dec",
+            "Hamburg v Schalke",
+            "19:30 · 2:30 PM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Dortmund v Augsburg",
+            "14:30 · 9:30 AM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Cologne v RB Leipzig",
+            "14:30 · 9:30 AM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Paderborn v Elversberg",
+            "14:30 · 9:30 AM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Stuttgart v Union Berlin",
+            "14:30 · 9:30 AM"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "Bundesliga · Matchweek 13 fixtures (UK · ET) cont.",
+        "rows": [
+          [
+            "Sat 12 Dec",
+            "Gladbach v Frankfurt",
+            "17:30 · 12:30 PM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Mainz v Freiburg",
+            "14:30 · 9:30 AM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Hoffenheim v Bayern",
+            "16:30 · 11:30 AM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Bremen v Leverkusen",
+            "18:30 · 1:30 PM"
+          ]
+        ]
+      },
+      {
+        "type": "cta",
+        "dur": 6,
+        "title": "Dortmund, Bayern or Leverkusen: who is top at Christmas?",
+        "sub": "Tell us in the comments"
+      }
+    ],
+    "music": "Volatile Reaction"
+  },
+  {
+    "id": "ligue1-mw13",
+    "sport": "football",
+    "league": "ligue1",
+    "format": "video",
+    "title": "PSG Win 10th Straight, Højbjerg Wins It in 94th Minute | Ligue 1 Matchweek 13 Recap ⚽",
+    "description": "Paris Saint-Germain won 2–0 at Toulouse for a 10th straight Ligue 1 win, despite Senny Mayulu's red card, and lead by eight points. Pierre-Emile Højbjerg's 94th-minute strike beat Nice and moved Marseille up to second, but only two points separate the five clubs behind PSG. Rennes beat Brest 4–3 in a seven-goal game and Le Havre won for the first time this season, 1–0 at Lens. Next weekend brings the Paris derby, PSG v Paris FC, and Lyon v Marseille.\n\n0:00 Intro\n0:06 PSG make it 10\n0:23 Marseille snatch it\n0:40 Ligue 1 table\n0:55 The race for second\n1:20 Rennes 4–3 Brest\n1:37 Relegation fight\n2:33 All Matchweek 13 results\n2:47 What to watch next\n2:56 Matchweek 14 fixtures\n\nLigue 1 live scores, table and fixtures: https://scorebuzz.net\n\n#Ligue1 #PSG #OM #ScoreBuzz\n\nMusic: \"Funk Game Loop\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/)",
+    "tags": [
+      "ligue 1",
+      "ligue 1 matchweek 13",
+      "Toulouse vs PSG",
+      "PSG vs Toulouse",
+      "Paris Saint-Germain",
+      "Toulouse",
+      "Ferran Torres",
+      "Marseille vs Nice",
+      "Marseille",
+      "Pierre-Emile Hojbjerg",
+      "Rennes vs Brest",
+      "Esteban Lepaul",
+      "Le Havre",
+      "Lyon",
+      "PSG vs Paris FC",
+      "ligue 1 table",
+      "scorebuzz"
+    ],
+    "tt": {
+      "league": "ligue1",
+      "name": "Ligue 1",
+      "mw": 13,
+      "season": "2026/27",
+      "zones": {
+        "ucl": 3,
+        "rel": 2
+      },
+      "result": {
+        "home": "Toulouse",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+        "hs": 0,
+        "away": "PSG",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+        "as": 2,
+        "venue": "Stadium Municipal de Toulouse"
+      },
+      "table": [
+        {
+          "rank": 1,
+          "team": "PSG",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+          "p": 13,
+          "gd": "+17",
+          "pts": 32
+        },
+        {
+          "rank": 2,
+          "team": "Marseille",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+          "p": 13,
+          "gd": "+10",
+          "pts": 24
+        },
+        {
+          "rank": 3,
+          "team": "Paris FC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+          "p": 13,
+          "gd": "+10",
+          "pts": 24
+        },
+        {
+          "rank": 4,
+          "team": "Lyon",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+          "p": 13,
+          "gd": "+6",
+          "pts": 23
+        },
+        {
+          "rank": 5,
+          "team": "Monaco",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+          "p": 13,
+          "gd": "+5",
+          "pts": 23
+        },
+        {
+          "rank": 6,
+          "team": "Lille",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+          "p": 13,
+          "gd": "+5",
+          "pts": 22
+        },
+        {
+          "rank": 7,
+          "team": "Brest",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+          "p": 13,
+          "gd": "+7",
+          "pts": 21
+        },
+        {
+          "rank": 8,
+          "team": "Nice",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+          "p": 13,
+          "gd": "+4",
+          "pts": 20
+        },
+        {
+          "rank": 9,
+          "team": "Rennes",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+          "p": 13,
+          "gd": "0",
+          "pts": 20
+        },
+        {
+          "rank": 10,
+          "team": "Lorient",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+          "p": 13,
+          "gd": "+1",
+          "pts": 19
+        },
+        {
+          "rank": 11,
+          "team": "Lens",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+          "p": 13,
+          "gd": "+4",
+          "pts": 17
+        },
+        {
+          "rank": 12,
+          "team": "Toulouse",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+          "p": 13,
+          "gd": "0",
+          "pts": 17
+        },
+        {
+          "rank": 13,
+          "team": "Le Mans",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+          "p": 13,
+          "gd": "-5",
+          "pts": 15
+        },
+        {
+          "rank": 14,
+          "team": "Strasbourg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+          "p": 13,
+          "gd": "-5",
+          "pts": 13
+        },
+        {
+          "rank": 15,
+          "team": "Auxerre",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+          "p": 13,
+          "gd": "-13",
+          "pts": 12
+        },
+        {
+          "rank": 16,
+          "team": "Troyes",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+          "p": 13,
+          "gd": "-12",
+          "pts": 11
+        },
+        {
+          "rank": 17,
+          "team": "Angers",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+          "p": 13,
+          "gd": "-18",
+          "pts": 8
+        },
+        {
+          "rank": 18,
+          "team": "Le Havre AC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+          "p": 13,
+          "gd": "-16",
+          "pts": 5
+        }
+      ],
+      "fixtures": [
+        {
+          "date": "2026-12-11T19:45Z",
+          "home": "Auxerre",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+          "away": "Toulouse",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
+        },
+        {
+          "date": "2026-12-12T16:15Z",
+          "home": "PSG",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+          "away": "Paris FC",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png"
+        },
+        {
+          "date": "2026-12-12T19:45Z",
+          "home": "Angers",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+          "away": "Strasbourg",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png"
+        },
+        {
+          "date": "2026-12-12T19:45Z",
+          "home": "Brest",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+          "away": "Troyes",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png"
+        },
+        {
+          "date": "2026-12-12T19:45Z",
+          "home": "Le Havre AC",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+          "away": "Le Mans",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png"
+        },
+        {
+          "date": "2026-12-12T19:45Z",
+          "home": "Nice",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+          "away": "Lens",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
+        },
+        {
+          "date": "2026-12-13T14:00Z",
+          "home": "Lorient",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+          "away": "Lille",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
+        },
+        {
+          "date": "2026-12-13T16:15Z",
+          "home": "Rennes",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+          "away": "Monaco",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
+        },
+        {
+          "date": "2026-12-13T19:45Z",
+          "home": "Lyon",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+          "away": "Marseille",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
+        }
+      ]
+    },
+    "thumb": {
+      "kicker": "Ligue 1 · Matchweek 13",
+      "big": "10",
+      "hook": "PSG win *ten* in a row",
+      "sticker": "STREAK",
+      "emoji": "🔥"
+    },
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 6,
+        "kicker": "Ligue 1 · Matchweek 13",
+        "title": "PSG make it 10 in a row",
+        "sub": "Eight points clear, and five clubs fighting for second"
+      },
+      {
+        "type": "stat",
+        "dur": 9,
+        "label": "Paris Saint-Germain",
+        "value": "10",
+        "unit": "straight league wins",
+        "text": "A Mark McKenzie own goal and Ferran Torres' sixth of the season won it 2–0 at Toulouse, even after Senny Mayulu's red card on 64 minutes."
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Ligue 1 · Fri 4 Dec",
+        "home": "Toulouse",
+        "homeAbbr": "TOU",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+        "homeScore": 0,
+        "away": "PSG",
+        "awayAbbr": "PSG",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "PSG: M. McKenzie (og) 15' · F. Torres 30'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Late drama",
+        "title": "Højbjerg's 94th-minute winner",
+        "sub": "Pierre-Emile Højbjerg hit the top corner from outside the box to beat Nice 1–0 and lift Marseille into 2nd."
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Ligue 1 · Sun 6 Dec",
+        "home": "Marseille",
+        "homeAbbr": "OLM",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+        "homeScore": 1,
+        "away": "Nice",
+        "awayAbbr": "NICE",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "OLM: P. Højbjerg 90'+4'"
+      },
+      {
+        "type": "table",
+        "dur": 15,
+        "label": "Ligue 1 table · after Matchweek 13",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            1,
+            "PSG",
+            13,
+            10,
+            2,
+            1,
+            "+17",
+            32
+          ],
+          [
+            2,
+            "Marseille",
+            13,
+            8,
+            0,
+            5,
+            "+10",
+            24
+          ],
+          [
+            3,
+            "Paris FC",
+            13,
+            7,
+            3,
+            3,
+            "+10",
+            24
+          ],
+          [
+            4,
+            "Lyon",
+            13,
+            7,
+            2,
+            4,
+            "+6",
+            23
+          ],
+          [
+            5,
+            "Monaco",
+            13,
+            6,
+            5,
+            2,
+            "+5",
+            23
+          ],
+          [
+            6,
+            "Lille",
+            13,
+            6,
+            4,
+            3,
+            "+5",
+            22
+          ],
+          [
+            7,
+            "Brest",
+            13,
+            6,
+            3,
+            4,
+            "+7",
+            21
+          ],
+          [
+            8,
+            "Nice",
+            13,
+            6,
+            2,
+            5,
+            "+4",
+            20
+          ],
+          [
+            9,
+            "Rennes",
+            13,
+            6,
+            2,
+            5,
+            "0",
+            20
+          ]
+        ],
+        "highlight": [
+          1,
+          2,
+          3
+        ],
+        "note": "Top 3: Champions League places"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "The chase",
+        "title": "Five clubs within two points of 2nd",
+        "sub": "Marseille 24, Paris FC 24, Lyon 23, Monaco 23, Lille 22. PSG are on 32. Lyon and Monaco both won to climb into the top five."
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Ligue 1 · Sun 6 Dec",
+        "home": "Troyes",
+        "homeAbbr": "TRY",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+        "homeScore": 1,
+        "away": "Lyon",
+        "awayAbbr": "LYON",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "TRY: L. Maronnier 71'  |  LYON: A. Rodríguez 23' · R. Himbert 49'"
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Ligue 1 · Sat 5 Dec",
+        "home": "Monaco",
+        "homeAbbr": "MON",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+        "homeScore": 2,
+        "away": "Angers",
+        "awayAbbr": "ANG",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "MON: M. Abline 25', 89'  |  ANG: A. El Ouazzani 6'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Seven-goal thriller",
+        "title": "Rennes 4–3 Brest",
+        "sub": "Estéban Lepaul scored twice and set up Arnaud Nordin in stoppage time. Brest scored again in the 97th minute but dropped out of the top five."
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Ligue 1 · Sun 6 Dec",
+        "home": "Rennes",
+        "homeAbbr": "REN",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+        "homeScore": 4,
+        "away": "Brest",
+        "awayAbbr": "BRE",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+        "awayScore": 3,
+        "status": "FULL TIME",
+        "note": "REN: E. Lepaul 34', 72' · E. Mayenda 37' · A. Nordin 90'+3'  |  BRE: G. Versini 23' · L. Ajorque 78' · G. Lloris 90'+7'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "The bottom",
+        "title": "Le Havre win at last",
+        "sub": "Vincent Sasso's 10th-minute header won it 1–0 at Lens: Le Havre's first league win of the season. They are still bottom, on 5 points."
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Ligue 1 · Sat 5 Dec",
+        "home": "Lens",
+        "homeAbbr": "RCL",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+        "homeScore": 0,
+        "away": "Le Havre AC",
+        "awayAbbr": "HAC",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "HAC: V. Sasso 10'"
+      },
+      {
+        "type": "table",
+        "dur": 15,
+        "label": "Ligue 1 table · after Matchweek 13 (10–18)",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            10,
+            "Lorient",
+            13,
+            5,
+            4,
+            4,
+            "+1",
+            19
+          ],
+          [
+            11,
+            "Lens",
+            13,
+            5,
+            2,
+            6,
+            "+4",
+            17
+          ],
+          [
+            12,
+            "Toulouse",
+            13,
+            4,
+            5,
+            4,
+            "0",
+            17
+          ],
+          [
+            13,
+            "Le Mans",
+            13,
+            3,
+            6,
+            4,
+            "-5",
+            15
+          ],
+          [
+            14,
+            "Strasbourg",
+            13,
+            4,
+            1,
+            8,
+            "-5",
+            13
+          ],
+          [
+            15,
+            "Auxerre",
+            13,
+            3,
+            3,
+            7,
+            "-13",
+            12
+          ],
+          [
+            16,
+            "Troyes",
+            13,
+            3,
+            2,
+            8,
+            "-12",
+            11
+          ],
+          [
+            17,
+            "Angers",
+            13,
+            2,
+            2,
+            9,
+            "-18",
+            8
+          ],
+          [
+            18,
+            "Le Havre AC",
+            13,
+            1,
+            2,
+            10,
+            "-16",
+            5
+          ]
+        ],
+        "danger": [
+          17,
+          18
+        ],
+        "note": "Bottom 2: relegation zone"
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Ligue 1 · Sat 5 Dec",
+        "home": "Lille",
+        "homeAbbr": "LILL",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+        "homeScore": 1,
+        "away": "Auxerre",
+        "awayAbbr": "AUX",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "LILL: A. Ueda 67' pen  |  AUX: C. Archer 11'"
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Ligue 1 · Sat 5 Dec",
+        "home": "Paris FC",
+        "homeAbbr": "PAR",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+        "homeScore": 0,
+        "away": "Le Mans",
+        "awayAbbr": "MNS",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "No goals"
+      },
+      {
+        "type": "score",
+        "dur": 8,
+        "label": "Ligue 1 · Sat 5 Dec",
+        "home": "Strasbourg",
+        "homeAbbr": "STR",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+        "homeScore": 0,
+        "away": "Lorient",
+        "awayAbbr": "LOR",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "LOR: M. Koné 49', 58'"
+      },
+      {
+        "type": "table",
+        "dur": 14,
+        "label": "Ligue 1 · Matchweek 13 results",
+        "cols": [
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "",
+            "Toulouse v PSG",
+            0,
+            2
+          ],
+          [
+            "",
+            "Lille v Auxerre",
+            1,
+            1
+          ],
+          [
+            "",
+            "Monaco v Angers",
+            2,
+            1
+          ],
+          [
+            "",
+            "Lens v Le Havre AC",
+            0,
+            1
+          ],
+          [
+            "",
+            "Paris FC v Le Mans",
+            0,
+            0
+          ],
+          [
+            "",
+            "Strasbourg v Lorient",
+            0,
+            2
+          ],
+          [
+            "",
+            "Troyes v Lyon",
+            1,
+            2
+          ],
+          [
+            "",
+            "Rennes v Brest",
+            4,
+            3
+          ],
+          [
+            "",
+            "Marseille v Nice",
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Next up",
+        "title": "PSG v Paris FC, then Lyon v Marseille",
+        "sub": "The Paris derby is on Saturday, PSG against the third-placed side. On Sunday night 4th-placed Lyon host 2nd-placed Marseille."
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "Ligue 1 · Matchweek 14 fixtures (UK · ET)",
+        "rows": [
+          [
+            "Fri 11 Dec",
+            "Auxerre v Toulouse",
+            "19:45 · 2:45 PM"
+          ],
+          [
+            "Sat 12 Dec",
+            "PSG v Paris FC",
+            "16:15 · 11:15 AM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Angers v Strasbourg",
+            "19:45 · 2:45 PM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Brest v Troyes",
+            "19:45 · 2:45 PM"
+          ],
+          [
+            "Sat 12 Dec",
+            "Le Havre AC v Le Mans",
+            "19:45 · 2:45 PM"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "Ligue 1 · Matchweek 14 fixtures (UK · ET) cont.",
+        "rows": [
+          [
+            "Sat 12 Dec",
+            "Nice v Lens",
+            "19:45 · 2:45 PM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Lorient v Lille",
+            "14:00 · 9:00 AM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Rennes v Monaco",
+            "16:15 · 11:15 AM"
+          ],
+          [
+            "Sun 13 Dec",
+            "Lyon v Marseille",
+            "19:45 · 2:45 PM"
+          ]
+        ]
+      },
+      {
+        "type": "cta",
+        "dur": 6,
+        "title": "Who finishes second behind PSG this season?",
+        "sub": "Tell us in the comments"
+      }
+    ],
+    "music": "Funk Game Loop"
+  }
+]
