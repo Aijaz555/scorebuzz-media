@@ -1211,3 +1211,24 @@ of both groups after about a week (yt_broadcasts.js IDS lookup), then keep the w
 Also added the same day: Liga F (ligaf, esp.w.1), Women's Super League (wsl, eng.w.1), Greek Super League (gre, gre.1) as
 free-slot leagues; women's teams carry "(W)" in titles. ESPN has no UEFA Youth League, Ukrainian or Azerbaijani league.
 - 8 Dec 2026 17:42 UTC run: planner put Napoli-Brugge and Bayern-Slavia (UCL) on ScoreBuzz Extra only because Slots 4 and 7 (ACL, Serie B) were still counted on main; both held back and re-planned after those ended, so all 9 Champions League games are on main (Slots 1, 2, 10-13, 16, 18, 19; the 20:00 ones manual Go Live from 19:00). Slots 15 QPR-Wolves, 9 Swansea-Bolton, 4 West Ham-Boro (Championship) on Extra. End watch stopped Slot 4 Al-Gharafa-Al Nassr 18:05 and Slot 7 Ascoli-Juve Stabia 18:11 (~3 min after FT). Backup go-live 17:42/18:00/18:05: Slots 1-3 already live. Streamcheck Slots 1-4, 7, 8 correct. Thumbnails Slot 5 (18:04, ~4 min after live), 6 (18:33). Precheck Slot 5 ok (status; preview = custom thumbnail). Planner note: channel counts ignore streams that end before a game's start time.
+
+## Tonight only: NBA and NHL on main, NHL board and football on Extra (owner, 9 Dec 2026 02:00 PKT)
+Owner: "make sure to cover all nba and nhl games on main channel today, all can be covered easily. Run all games nhl stream on
+extra & if there is any football games." Night of 8-9 Dec (US): 10 NHL games (00:00-03:00 UTC) and 2 NBA games (00:00, 02:30 UTC).
+`settings.json` `streams.tonight` (read by plan_streams.js, expires by itself at `until` = 9 Dec 07:30 UTC, so Wednesday evening's
+Champions League games follow the usual rules):
+- `soccerExtra`: football goes to ScoreBuzz Extra first (main only when Extra is full and the place is not needed by a top game).
+- `boards`: replaces `streams.boards` for the night: the NHL all-games board runs on ScoreBuzz Extra (`"ch": "overflow"`), ranked
+  ahead of the football games there. No NBA board (two games).
+- `mainWait` / `mainWaitMinutes` (35): an NBA or NHL game that finds the main channel full is NOT put on Extra while its start is
+  more than 35 minutes away. The planner lists it under "skipped" with reason "waiting for a main-channel place": that is expected,
+  no notification. It gets its main place from the next run or from the re-plan after a stopped stream (step h2). Inside 35
+  minutes it takes Extra, so it is never missed; a game placed under 30 minutes before its start takes an ordinary slot
+  (Auto-start on) so it is on air at once.
+- YouTube allows 10 live or scheduled broadcasts on a channel. The ten games that start by 01:00 UTC fill main; Sharks-Kraken
+  (03:00 UTC) should get a main place when the 00:00 games end; Grizzlies-Spurs (02:30 UTC) gets one only if a 00:00 game has
+  ended by about 02:00-02:10 UTC, otherwise it runs on Extra.
+- Checked with PLAN_NOW dry runs: 21:41 UTC (Champions League still on air: 3 NHL games to main, the rest wait), 22:45 UTC (9 NHL
+  + Hawks-Celtics on main, NHL board + Colombia x2 + Peru on Extra), 00:41 and 01:41 UTC (late games wait), 02:10 UTC (main still
+  full: Grizzlies-Spurs to Extra at once).
+- To remove early: delete `streams.tonight`.

@@ -1948,6 +1948,23 @@
   "titleTest": {
    "note": "Owner, 8 Dec 2026: test Fry Irish-style titles on half the football streams (odd ESPN event id): '✅ LIVE | A VS B LIVE SCORE | LEAGUE LIVE SCOREBOARD' in capitals; the slot records tt 'caps' or 'plain' so views can be compared.",
    "on": true
+  },
+  "tonight": {
+   "note": "Owner, 9 Dec 2026 02:00 PKT: 'cover all nba and nhl games on main channel today, all can be covered easily. Run all games nhl stream on extra & if there is any football games'. Until 'until': every NBA and NHL game on the main channel (YouTube allows 10 at a time; a game that finds main full waits for a place while its start is more than mainWaitMinutes away, then takes Extra so it is never missed), the NHL all-games board on ScoreBuzz Extra, football on Extra first. Expires by itself; safe to delete after 9 Dec.",
+   "until": "2026-12-09T07:30:00Z",
+   "soccerExtra": true,
+   "boards": [
+    {
+     "league": "nhl",
+     "rank": "nba",
+     "ch": "overflow"
+    }
+   ],
+   "mainWait": [
+    "nba",
+    "nhl"
+   ],
+   "mainWaitMinutes": 35
   }
  },
  "gsScores": true,

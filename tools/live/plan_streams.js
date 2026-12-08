@@ -42,6 +42,15 @@ const MIN = 60000;
 // "streams": {"maxLiveTemp": {"value": N, "until": "<ISO>"}} overrides maxLive until that time (e.g. one busy night)
 if (cfg.maxLiveTemp && now < Date.parse(cfg.maxLiveTemp.until)) cfg.maxLive = cfg.maxLiveTemp.value;
 if (cfg.until) cfg.leagues = cfg.leagues.filter((l) => !cfg.until[l] || now < Date.parse(cfg.until[l]));
+// "streams": {"tonight": {"until": "<ISO>", "soccerExtra": true, "boards": [{"league", "rank", "ch": "overflow"}]}} (owner,
+// 9 Dec 2026 02:00 PKT: "cover all nba and nhl games on main channel today, all can be covered easily. Run all games nhl stream
+// on extra & if there is any football games"): until that time football games go to ScoreBuzz Extra first (the main channel only
+// when Extra is full and a main place is not needed by a top-league game), and `boards` replaces streams.boards; a board with
+// "ch": "overflow" runs on ScoreBuzz Extra instead of the main channel. After `until` the usual rules apply again.
+// "mainWait": ["nba", "nhl"] + "mainWaitMinutes": N: a game of those leagues that finds the main channel full is not sent to Extra
+// while its start is more than N minutes away; it is listed under "skipped" (reason "waiting for a main-channel place") and placed
+// by the next run, or by the re-plan that follows a stopped stream. Inside N minutes it takes Extra as usual, so it is never missed.
+const TN = cfg.tonight && cfg.tonight.until && now < Date.parse(cfg.tonight.until) ? cfg.tonight : null;
 const iso = (t) => new Date(t).toISOString().replace(/\.\d+Z$/, 'Z');
 const favs = (settings.teams || []).map((t) => String(t).toUpperCase());
 
@@ -232,14 +241,14 @@ async function games(extra) {
   // every single NBA game (it shows the NBA games that get no stream of their own) but behind every other main league; rank
   // "last" = only a place nothing else wants (behind every fill game, and the first to give way). Needs 3+ games that night.
   const boardOn = new Set(projects.filter((q) => { const a = getA(q.key); return a && a.board && (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0) && !stopped.has(q.id); }).map((q) => getA(q.key).board));
-  for (const b of cfg.boards || []) {
+  for (const b of (TN && Array.isArray(TN.boards) ? TN.boards : cfg.boards) || []) {
     if (!feed.LEAGUES[b.league] || boardOn.has(b.league)) continue;
     const night = [...all.values()].filter((g) => g.league === b.league && !OFF.test(g.status) && g.state !== 'post' && new Date(g.start).getTime() < now + 16 * 3600e3 && new Date(g.start).getTime() > now - 6 * 3600e3);
     if (night.length < 3) continue;
     const first = Math.min(...night.map((g) => new Date(g.start).getTime())), last = Math.max(...night.map((g) => new Date(g.start).getTime()));
     if (first - cfg.leadMinutes * MIN > now + cfg.lookaheadMinutes * MIN) continue;
     const L = feed.LEAGUES[b.league], name = L.name || L.label;
-    const bg = { board: b.league, rank: b.rank || 'last', league: b.league, id: null, state: night.some((g) => g.state === 'in') ? 'in' : 'pre', start: iso(first), lastStart: last, matchup: `${name} all games (${night.length})`, winPct: 9, abbrs: [], night };
+    const bg = { board: b.league, rank: b.rank || 'last', league: b.league, id: null, state: night.some((g) => g.state === 'in') ? 'in' : 'pre', start: iso(first), lastStart: last, matchup: `${name} all games (${night.length})`, winPct: 9, abbrs: [], night, ch: b.ch || '' };
     if (bg.rank === 'nba') { const i = want.findIndex((g) => g.league === 'nba' || fill(g)); want.splice(i < 0 ? want.length : i, 0, bg); } else want.push(bg);
   }
   // CHANNELS (owner, 1 Dec 2026: football on its own YouTube channel, ScoreBuzz = US sports only).
@@ -274,7 +283,9 @@ async function games(extra) {
     // owner, 6 Dec 2026 12:52 PKT (replaces the rule above): "anytime main channel is free first start on main no matter what
     // league it is, when its full then go to extra" (J1 did well on main on 5 Dec). The top leagues still rank first for the
     // places (league order), so they are placed before the others. streams.mainFirst is kept but no longer used.
-    const order = g.board ? [MAIN] : [MAIN, OVER];
+    // owner, 9 Dec 2026 (streams.tonight): a board marked "ch": "overflow" runs on ScoreBuzz Extra; football goes to Extra first
+    const soc = !!(feed.LEAGUES[g.league] && feed.LEAGUES[g.league].soccer);
+    const order = g.board ? [g.ch === 'overflow' && OVER ? OVER : MAIN] : TN && TN.soccerExtra && soc && OVER ? [OVER, MAIN] : [MAIN, OVER];
     // owner, 8 Dec 2026 ("big games tonight, want to make sure all have mobile ready streams"): a game outside the top leagues
     // (streams.mainFirst) uses the main channel only if that still leaves a main place for every top-league game starting in
     // the 200 minutes after its own kick-off (streams.mainReserveMinutes), so an afternoon of secondary games can't push the evening's Champions League,
@@ -300,6 +311,12 @@ async function games(extra) {
   const gone = new Set();
   const placed = new Set();      // games given a project in this run (for the main-channel reserve)
   for (const g of want) {
+    // streams.tonight.mainWait (owner, 9 Dec 2026: every NBA and NHL game on the main channel): main is full now, the game is
+    // still far enough away: leave it for the next run instead of putting it on ScoreBuzz Extra
+    if (TN && MAIN && OVER && !g.board && Array.isArray(TN.mainWait) && TN.mainWait.includes(g.league) && g.state === 'pre'
+      && new Date(g.start).getTime() - now > (TN.mainWaitMinutes || 35) * MIN && MAIN.max && chUsed(MAIN) >= MAIN.max) {
+      skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'waiting for a main-channel place' }); continue;
+    }
     // at the cap, a game from the main leagues takes the place of a free-slot ("fill") stream: one that has not started yet
     // if there is one, else a running one (27 Nov 2026: fill games must never cost an NFL / NHL / NBA / top-league stream)
     if (occupied >= cfg.maxLive && !fill(g)) {
@@ -346,7 +363,10 @@ async function games(extra) {
     // takes a manualGoLive slot first (Auto-start off: the owner can set the vertical layout); games for Extra and boards take
     // an ordinary slot first. Games are placed in rank order, so the biggest main-channel games get the manual slots.
     const MG = (cfg.manualGoLive || []).map(String), toMain = !!(c && MAIN && c.id === MAIN.id && !g.board && (!Array.isArray(cfg.mainFirst) || cfg.mainFirst.includes(g.league)));   // top leagues only (streams.mainFirst)
-    let mi = free.findIndex((x) => toMain ? MG.includes(x.key) : !MG.includes(x.key));
+    // streams.tonight: a game placed less than 30 min before its start (it waited for a main place) takes an ordinary slot
+    // (YouTube Auto-start on), so it is on air at once instead of waiting for Go Live
+    const late = !!TN && new Date(g.start).getTime() - now < 30 * MIN;
+    let mi = free.findIndex((x) => toMain && !late ? MG.includes(x.key) : !MG.includes(x.key));
     if (mi < 0) mi = 0;
     const p = free.splice(mi, 1)[0];
     if (!p) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'no free project' }); continue; }
