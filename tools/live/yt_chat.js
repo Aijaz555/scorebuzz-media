@@ -9,8 +9,9 @@ const { chatMessage } = require('./telegram');
 const DIR = path.join(__dirname, '..', '..', 'thumbs', 'live');
 const { YT_CLIENT_ID: id, YT_CLIENT_SECRET: secret, YT_REFRESH_TOKEN: refresh, VIDEO_IDS = '' } = process.env;
 const API = 'https://www.googleapis.com/youtube/v3';
+const REMOVE = process.env.CHAT_REMOVE === '1'; // deletes the messages this script posted (ids in chat_done.json)
 (async () => {
-  if (!chatMessage) { console.log('no telegram.chatMessage in settings.json'); return; }
+  if (!chatMessage && !REMOVE) { console.log('no telegram.chatMessage in settings.json'); return; }
   if ([...chatMessage].length > 200) { console.log('::error::telegram.chatMessage is over 200 characters'); process.exit(1); }
   const t = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({ client_id: id, client_secret: secret, refresh_token: refresh, grant_type: 'refresh_token' }) })).json();
@@ -19,6 +20,13 @@ const API = 'https://www.googleapis.com/youtube/v3';
   const mine = (await (await fetch(`${API}/channels?part=id&mine=true`, { headers: h })).json()).items?.[0]?.id;
   const doneFile = path.join(DIR, 'chat_done.json');
   const done = fs.existsSync(doneFile) ? JSON.parse(fs.readFileSync(doneFile, 'utf8')) : {};
+  if (REMOVE) {
+    for (const v of VIDEO_IDS.split(',').map((s) => s.trim()).filter((v) => done[v])) {
+      const r = await fetch(`${API}/liveChat/messages?id=${encodeURIComponent(done[v])}`, { method: 'DELETE', headers: h });
+      if (r.ok || r.status === 404) { console.log(`REMOVED ${v}`); delete done[v]; } else console.log(`::warning::${v} remove: ${(await r.json().catch(() => ({}))).error?.message || r.status}`);
+    }
+    fs.writeFileSync(doneFile, JSON.stringify(done, null, 1) + '\n'); return;
+  }
   const ids = VIDEO_IDS.split(',').map((s) => s.trim()).filter((v) => /^[\w-]{11}$/.test(v) && !done[v]);
   if (!ids.length) { console.log('nothing to post'); return; }
   const vids = (await (await fetch(`${API}/videos?part=snippet,liveStreamingDetails&id=${ids.join(',')}`, { headers: h })).json()).items || [];

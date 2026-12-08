@@ -1199,3 +1199,6 @@ the layout and clicks Go Live himself.
   Action also runs tools/live/yt_chat.js: it posts telegram.chatMessage (max 200 characters) once in each new stream's live chat,
   each channel only in its own chats (thumbs/live/chat_done.json). YouTube has no API to pin it: the owner pins it in the Live
   Control Room when he sets the vertical layout (or Claude does in his Chrome).
+- 8 Dec 2026 23:01 PKT (owner): Telegram switched OFF "for now, we will do once we have good youtube viewership, like
+  100-200k views per day on live streams". settings.json "telegram" renamed "telegramOff" (no description lines, no chat
+  message). The chat messages already posted were deleted (live_thumbs.yml input chat_remove=yes).

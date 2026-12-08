@@ -7,6 +7,9 @@ on:
       video_ids:
         description: Comma-separated YouTube video ids
         required: true
+      chat_remove:
+        description: 'yes = delete the Telegram chat messages posted on these videos'
+        required: false
 permissions:
   contents: write
 concurrency: live-thumbs
@@ -30,6 +33,7 @@ jobs:
       - run: node tools/live/yt_chat.js
         continue-on-error: true
         env:
+          CHAT_REMOVE: ${{ inputs.chat_remove == 'yes' && '1' || '' }}
           VIDEO_IDS: ${{ inputs.video_ids }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -47,6 +51,7 @@ jobs:
       - run: node tools/live/yt_chat.js
         continue-on-error: true
         env:
+          CHAT_REMOVE: ${{ inputs.chat_remove == 'yes' && '1' || '' }}
           VIDEO_IDS: ${{ inputs.video_ids }}
           YT_CLIENT_ID: 780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET_FOOTBALL }}
