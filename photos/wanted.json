@@ -1,11 +1,5 @@
 [
  {
-  "slug": "san-mames",
-  "name": "San Mamés",
-  "city": "Bilbao",
-  "country": "Spain"
- },
- {
   "slug": "estadio-de-la-ceramica",
   "name": "Estadio de la Cerámica",
   "city": "Villarreal",
@@ -18,21 +12,63 @@
   "country": "Greece"
  },
  {
-  "slug": "huntington-bank-field",
-  "name": "Huntington Bank Field",
-  "city": "Cleveland",
-  "country": "USA"
+  "slug": "lotto-park",
+  "name": "Lotto Park",
+  "city": "Brussels",
+  "country": "Belgium"
  },
  {
-  "slug": "acrisure-stadium",
-  "name": "Acrisure Stadium",
-  "city": "Pittsburgh",
-  "country": "USA"
+  "slug": "vazgen-sargsyan-republican-stadium",
+  "name": "Vazgen Sargsyan Republican Stadium",
+  "city": "Yerevan",
+  "country": "Armenia"
+ },
+ {
+  "slug": "stadion-miejski-bialystok",
+  "name": "Stadion Miejski Bialystok",
+  "city": "Bialystok",
+  "country": "Poland"
+ },
+ {
+  "slug": "stadion-z-dezele",
+  "name": "Stadion Z'dezele",
+  "city": "Celje",
+  "country": "Slovenia"
+ },
+ {
+  "slug": "gsp-stadium",
+  "name": "GSP Stadium",
+  "city": "Nicosia",
+  "country": "Cyprus"
+ },
+ {
+  "slug": "municipal-stadium-poznan",
+  "name": "Municipal Stadium-Poznan",
+  "city": "Poznan",
+  "country": "Poland"
+ },
+ {
+  "slug": "reale-arena",
+  "name": "Reale Arena",
+  "city": "San Sebastian",
+  "country": "Spain"
  },
  {
   "slug": "gainbridge-fieldhouse",
   "name": "Gainbridge Fieldhouse",
   "city": "Indianapolis",
+  "country": ""
+ },
+ {
+  "slug": "xfinity-mobile-arena",
+  "name": "Xfinity Mobile Arena",
+  "city": "Philadelphia",
+  "country": ""
+ },
+ {
+  "slug": "mortgage-matchup-center",
+  "name": "Mortgage Matchup Center",
+  "city": "Phoenix",
   "country": ""
  },
  {
