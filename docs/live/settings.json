@@ -26,49 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "nfl",
-   "event": "401873108",
-   "note": "Seattle Seahawks vs Dallas Cowboys, 2026-12-08T01:15:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Seahawks 6-5, Cowboys 5-7",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "6-5",
-       "a": "5-7"
-      },
-      {
-       "k": "National Football seed",
-       "h": "9th",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWL",
-       "a": "LWLWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "6-5 v 5-7",
-     "9th v 11th in the National Football"
-    ]
-   }
-  },
   "3": {
    "league": "nba",
    "event": null,
