@@ -1181,3 +1181,7 @@ the layout and clicks Go Live himself.
   every top-league game starting within 200 min after its own kick-off (`streams.mainReserveMinutes`). Simulated for tonight:
   without it, the afternoon's Serie B / National League games filled main and four 20:00 Champions League games (incl.
   Barcelona v Man City) went to ScoreBuzz Extra; with it, 8 of the 9 Champions League games stay on main, on manual slots.
+- 8 Dec 2026 (owner: "let me know when any game is scheduled and need my input and click go live button"): when a manualGoLive
+  slot's stream starts waiting on YouTube, the manager sends the owner a push notification at once:
+  "Waiting for Go Live: <matchup> (<league>), kick-off HH:MM PKT. Studio → Manage → open it → Vertical canvas → Fit to phone
+  width → Go Live. Auto go-live at HH:MM PKT." One notification per stream; several starting together go in one message.
