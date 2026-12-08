@@ -78,55 +78,6 @@
    "note": "NBA all games, Monday, December 7",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "12": {
-   "league": "nba",
-   "event": "401937106",
-   "note": "New Orleans Pelicans vs Golden State Warriors, 2026-12-08T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: Series tied 1-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-16",
-       "a": "11-10"
-      },
-      {
-       "k": "West seed",
-       "h": "12th",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "3-7"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWL",
-       "a": "WWLWL"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "tied 1-1"
-    ]
-   }
-  },
   "19": {
    "league": "nhl",
    "event": "401892880",
