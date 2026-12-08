@@ -38,6 +38,12 @@
    "note": "Viking FK vs Feyenoord Rotterdam, 2026-12-08T17:45:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "3": {
+   "league": "acle",
+   "event": "401912566",
+   "note": "Al Ahli vs Shabab Al Ahli, 2026-12-08T18:15:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
   "4": {
    "league": "acle",
    "event": "401912567",
@@ -226,6 +232,223 @@
     "headline": [
      "Can Modena",
      "go top?"
+    ]
+   }
+  },
+  "6": {
+   "league": "natl",
+   "event": "401889150",
+   "note": "Boreham Wood vs Sutton United, 2026-12-08T19:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "English National League",
+    "strap": "1st v 11th in the English National League",
+    "mod": {
+     "type": "table",
+     "title": "English National League · as it stands",
+     "h": "2595",
+     "a": "3231",
+     "rows": [
+      {
+       "id": "2595",
+       "n": "Boreham Wood",
+       "p": 20,
+       "gd": 33,
+       "gf": 56,
+       "pts": 54
+      },
+      {
+       "id": "19262",
+       "n": "Harrogate",
+       "p": 20,
+       "gd": 16,
+       "gf": 43,
+       "pts": 39
+      },
+      {
+       "id": "310",
+       "n": "Southend Utd",
+       "p": 21,
+       "gd": 14,
+       "gf": 47,
+       "pts": 39
+      },
+      {
+       "id": "128663",
+       "n": "Worthing",
+       "p": 21,
+       "gd": 9,
+       "gf": 42,
+       "pts": 36
+      },
+      {
+       "id": "284",
+       "n": "Yeovil",
+       "p": 20,
+       "gd": 15,
+       "gf": 43,
+       "pts": 35
+      },
+      {
+       "id": "322",
+       "n": "Carlisle",
+       "p": 20,
+       "gd": 15,
+       "gf": 40,
+       "pts": 35
+      },
+      {
+       "id": "642",
+       "n": "Barrow",
+       "p": 19,
+       "gd": 10,
+       "gf": 32,
+       "pts": 34
+      },
+      {
+       "id": "13884",
+       "n": "AFC Fylde",
+       "p": 20,
+       "gd": 4,
+       "gf": 34,
+       "pts": 33
+      },
+      {
+       "id": "633",
+       "n": "Altrincham",
+       "p": 21,
+       "gd": -2,
+       "gf": 31,
+       "pts": 33
+      },
+      {
+       "id": "312",
+       "n": "Halifax",
+       "p": 20,
+       "gd": 13,
+       "gf": 37,
+       "pts": 31
+      },
+      {
+       "id": "3231",
+       "n": "Sutton Utd",
+       "p": 20,
+       "gd": -5,
+       "gf": 21,
+       "pts": 28
+      },
+      {
+       "id": "10167",
+       "n": "Hornchurh",
+       "p": 21,
+       "gd": -11,
+       "gf": 23,
+       "pts": 28
+      },
+      {
+       "id": "632",
+       "n": "Aldershot",
+       "p": 21,
+       "gd": -4,
+       "gf": 26,
+       "pts": 27
+      },
+      {
+       "id": "319",
+       "n": "Kid'minster",
+       "p": 20,
+       "gd": 1,
+       "gf": 23,
+       "pts": 26
+      },
+      {
+       "id": "282",
+       "n": "Forest Green",
+       "p": 18,
+       "gd": 1,
+       "gf": 33,
+       "pts": 25
+      },
+      {
+       "id": "323",
+       "n": "Hartlepool",
+       "p": 21,
+       "gd": -4,
+       "gf": 27,
+       "pts": 25
+      },
+      {
+       "id": "3897",
+       "n": "Eastleigh",
+       "p": 21,
+       "gd": -6,
+       "gf": 28,
+       "pts": 25
+      },
+      {
+       "id": "3887",
+       "n": "Wealdstone",
+       "p": 21,
+       "gd": -7,
+       "gf": 31,
+       "pts": 25
+      },
+      {
+       "id": "290",
+       "n": "Woking",
+       "p": 20,
+       "gd": -5,
+       "gf": 31,
+       "pts": 24
+      },
+      {
+       "id": "13061",
+       "n": "Solihull",
+       "p": 21,
+       "gd": -20,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "645",
+       "n": "Tamworth",
+       "p": 20,
+       "gd": -11,
+       "gf": 31,
+       "pts": 21
+      },
+      {
+       "id": "3256",
+       "n": "Boston Utd",
+       "p": 21,
+       "gd": -16,
+       "gf": 21,
+       "pts": 18
+      },
+      {
+       "id": "313",
+       "n": "Scunthorpe",
+       "p": 19,
+       "gd": -11,
+       "gf": 25,
+       "pts": 14
+      },
+      {
+       "id": "3138",
+       "n": "Gateshead",
+       "p": 20,
+       "gd": -29,
+       "gf": 16,
+       "pts": 10
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "English National League",
+    "headline": [
+     "1st v 11th",
+     "26 points apart"
     ]
    }
   },
@@ -599,13 +822,7 @@
     ]
    }
   },
-  "9": null,
-  "3": {
-   "league": "acle",
-   "event": "401912566",
-   "note": "Al Ahli vs Shabab Al Ahli, 2026-12-08T18:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  }
+  "9": null
  },
  "fit": {
   "win": true,
