@@ -209,6 +209,8 @@ function description(o) {
     '',
     'More live scores, fixtures and results: https://scorebuzz.net',
     '',
+    // owner, 8 Dec 2026: our Telegram channels, the game's own sport first
+    ...(() => { const t = require('./telegram').lines(o.league, L.soccer); return t.length ? [...t, ''] : []; })(),
     tags.join(' '),
   ].join('\n');
 }

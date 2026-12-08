@@ -614,6 +614,8 @@ async function list(league, date) {
         '',
         'More live scores, fixtures and results: https://scorebuzz.net',
         '',
+        // owner, 8 Dec 2026: our Telegram channels, the game's own sport first (tools/live/telegram.js)
+        ...(() => { const t = require('./telegram').lines(league, L.soccer); return t.length ? [...t, ''] : []; })(),
         `#${(L.name || L.label).replace(/\s/g, '')} #LiveScore #ScoreBuzz`,
       ].join('\n'),
     };
