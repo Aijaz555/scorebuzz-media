@@ -822,7 +822,254 @@
     ]
    }
   },
-  "9": null
+  "9": null,
+  "10": {
+   "league": "ucl",
+   "event": "401915285",
+   "note": "Barcelona vs Manchester City, 2026-12-08T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "11": {
+   "league": "ucl",
+   "event": "401915286",
+   "note": "Aston Villa vs Paris Saint-Germain, 2026-12-08T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "12": {
+   "league": "ucl",
+   "event": "401915289",
+   "note": "AEK Athens vs Galatasaray, 2026-12-08T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "13": {
+   "league": "ucl",
+   "event": "401915288",
+   "note": "AS Roma vs Sporting CP, 2026-12-08T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "15": {
+   "league": "champ",
+   "event": "401880109",
+   "note": "Queens Park Rangers vs Wolverhampton Wanderers, 2026-12-08T19:45:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "EFL Championship",
+    "strap": "8th v 1st in the EFL Championship",
+    "mod": {
+     "type": "table",
+     "title": "EFL Championship · as it stands",
+     "h": "334",
+     "a": "380",
+     "rows": [
+      {
+       "id": "380",
+       "n": "Wolves",
+       "p": 19,
+       "gd": 15,
+       "gf": 35,
+       "pts": 38
+      },
+      {
+       "id": "383",
+       "n": "West Brom",
+       "p": 19,
+       "gd": 13,
+       "gf": 31,
+       "pts": 38
+      },
+      {
+       "id": "336",
+       "n": "Stoke",
+       "p": 19,
+       "gd": 8,
+       "gf": 28,
+       "pts": 38
+      },
+      {
+       "id": "369",
+       "n": "Boro",
+       "p": 19,
+       "gd": 12,
+       "gf": 35,
+       "pts": 36
+      },
+      {
+       "id": "318",
+       "n": "Swansea",
+       "p": 19,
+       "gd": 8,
+       "gf": 32,
+       "pts": 33
+      },
+      {
+       "id": "392",
+       "n": "Birmingham",
+       "p": 19,
+       "gd": 12,
+       "gf": 33,
+       "pts": 32
+      },
+      {
+       "id": "376",
+       "n": "Southampton",
+       "p": 19,
+       "gd": 15,
+       "gf": 35,
+       "pts": 31
+      },
+      {
+       "id": "334",
+       "n": "QPR",
+       "p": 19,
+       "gd": 6,
+       "gf": 27,
+       "pts": 29
+      },
+      {
+       "id": "371",
+       "n": "West Ham",
+       "p": 19,
+       "gd": 14,
+       "gf": 40,
+       "pts": 28
+      },
+      {
+       "id": "398",
+       "n": "Sheffield Utd",
+       "p": 19,
+       "gd": 6,
+       "gf": 28,
+       "pts": 28
+      },
+      {
+       "id": "365",
+       "n": "Blackburn",
+       "p": 19,
+       "gd": -1,
+       "gf": 27,
+       "pts": 28
+      },
+      {
+       "id": "381",
+       "n": "Norwich City",
+       "p": 19,
+       "gd": 9,
+       "gf": 37,
+       "pts": 27
+      },
+      {
+       "id": "352",
+       "n": "Wrexham",
+       "p": 19,
+       "gd": 0,
+       "gf": 22,
+       "pts": 26
+      },
+      {
+       "id": "385",
+       "n": "Portsmouth",
+       "p": 19,
+       "gd": 0,
+       "gf": 22,
+       "pts": 26
+      },
+      {
+       "id": "358",
+       "n": "Bolton",
+       "p": 19,
+       "gd": -7,
+       "gf": 29,
+       "pts": 24
+      },
+      {
+       "id": "372",
+       "n": "Charlton",
+       "p": 19,
+       "gd": -7,
+       "gf": 20,
+       "pts": 23
+      },
+      {
+       "id": "391",
+       "n": "Millwall",
+       "p": 19,
+       "gd": -6,
+       "gf": 26,
+       "pts": 21
+      },
+      {
+       "id": "347",
+       "n": "Cardiff",
+       "p": 19,
+       "gd": -7,
+       "gf": 31,
+       "pts": 21
+      },
+      {
+       "id": "333",
+       "n": "Bristol City",
+       "p": 19,
+       "gd": -13,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "395",
+       "n": "Watford",
+       "p": 19,
+       "gd": -16,
+       "gf": 14,
+       "pts": 16
+      },
+      {
+       "id": "314",
+       "n": "Lincoln City",
+       "p": 19,
+       "gd": -17,
+       "gf": 17,
+       "pts": 16
+      },
+      {
+       "id": "379",
+       "n": "Burnley",
+       "p": 19,
+       "gd": -10,
+       "gf": 26,
+       "pts": 15
+      },
+      {
+       "id": "394",
+       "n": "Preston",
+       "p": 19,
+       "gd": -13,
+       "gf": 20,
+       "pts": 14
+      },
+      {
+       "id": "374",
+       "n": "Derby",
+       "p": 19,
+       "gd": -21,
+       "gf": 15,
+       "pts": 12
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "EFL Championship",
+    "headline": [
+     "8th v 1st",
+     "9 points apart"
+    ]
+   }
+  },
+  "16": {
+   "league": "ucl",
+   "event": "401915371",
+   "note": "Manchester United vs RB Leipzig, 2026-12-08T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  }
  },
  "fit": {
   "win": true,
