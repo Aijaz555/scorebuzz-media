@@ -1329,7 +1329,7 @@
   "win": true,
   "fit": "fill"
  },
- "reload": 74,
+ "reload": 75,
  "music": {
   "note": "Motivational stadium music only (owner, 5 Nov 2026: no playful/kids-sounding tracks — no Happy Alley, Carefree, Wholesome, Itty Bitty 8 Bit, Daily Beetle etc.). Kevin MacLeod tracks (incompetech.com, CC BY 4.0, credited in descriptions) + our originals. Stadium crowd ambience (owner, 8 Nov 2026): soccer and cricket use 30-min crowd mixes built from Pixabay recordings (Pixabay Content License, no credit needed); old soccer music kept as soccer_music_old; NBA uses the 8 Envato arena crowd recordings the owner licensed (11 Nov 2026), unmixed, in a fixed order, old funk playlist kept as basketball. NHL uses 8 Envato hockey crowd recordings (owner, 11 Nov 2026) played in a fixed order, not shuffled (music.ordered), old music kept as hockey. Soccer (owner, 11 Nov 2026) loops the single Envato \"Football Crowd Cheer\" clip, uploaded unchanged (louder than the other crowd tracks, volume 4 per owner); the Pixabay mixes are kept as soccer.",
   "playlists": {
@@ -1603,7 +1603,10 @@
   "rpl",
   "natl",
   "arg2",
-  "u17wc"
+  "u17wc",
+  "ligaf",
+  "wsl",
+  "gre"
  ],
  "usLeagues": [
   "nhl",
@@ -1700,7 +1703,10 @@
    "rpl",
    "natl",
    "arg2",
-   "u17wc"
+   "u17wc",
+   "ligaf",
+   "wsl",
+   "gre"
   ],
   "until": {
    "unl": "2026-11-17T23:59:00Z"
@@ -1771,7 +1777,10 @@
    "isl",
    "rpl",
    "natl",
-   "arg2"
+   "arg2",
+   "ligaf",
+   "wsl",
+   "gre"
   ],
   "endGraceMinutes": 3,
   "endGraceUnseenMinutes": 2,
@@ -1886,7 +1895,11 @@
    "3"
   ],
   "manualLeadMinutes": 60,
-  "manualGoLiveNote_7dec": "Owner, 7 Dec 2026: slots listed in manualGoLive have YouTube Auto-start off in LiveReacting. They start 60 min before kick-off and wait on YouTube; the owner sets Vertical canvas > Fit to phone width and clicks Go Live. yt_golive.yml puts any still waiting live 15 min before kick-off. Add a slot only after its Auto-start is off in LiveReacting."
+  "manualGoLiveNote_7dec": "Owner, 7 Dec 2026: slots listed in manualGoLive have YouTube Auto-start off in LiveReacting. They start 60 min before kick-off and wait on YouTube; the owner sets Vertical canvas > Fit to phone width and clicks Go Live. yt_golive.yml puts any still waiting live 15 min before kick-off. Add a slot only after its Auto-start is off in LiveReacting.",
+  "titleTest": {
+   "note": "Owner, 8 Dec 2026: test Fry Irish-style titles on half the football streams (odd ESPN event id): '✅ LIVE | A VS B LIVE SCORE | LEAGUE LIVE SCOREBOARD' in capitals; the slot records tt 'caps' or 'plain' so views can be compared.",
+   "on": true
+  }
  },
  "gsScores": true,
  "story": true,

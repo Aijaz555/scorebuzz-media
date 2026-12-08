@@ -157,6 +157,7 @@ async function angle(key, id) {
   const L = feed.LEAGUES[key]; if (!L) throw new Error(`unknown league ${key}`);
   const sum = await J(`${SITE}/${L.path}/summary?event=${id}`), comp = sum.header.competitions[0];
   const H = teamOf(comp.competitors.find((c) => c.homeAway === 'home')), A = teamOf(comp.competitors.find((c) => c.homeAway === 'away'));
+  if (L.women) for (const T of [H, A]) T.short += ' (W)'; // women's leagues: "Arsenal (W)" (owner, 8 Dec 2026)
   const out = { league: key, leagueName: L.name || L.label, event: String(id), home: H, away: A, start: comp.date, venue: sum.gameInfo?.venue?.fullName || '', facts: [] };
   const cands = L.soccer ? await soccer(L, key, id, sum, H, A, out) : await american(L, key, id, sum, H, A, out);
   // facts every game has: form, the men to watch, the last meetings

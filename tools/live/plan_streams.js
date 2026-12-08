@@ -384,10 +384,18 @@ async function games(extra) {
     let ang = null;
     try { ang = await Promise.race([angle(g.league, g.id), new Promise((_, no) => setTimeout(() => no(new Error('slow')), 20000))]); } catch (e) { ang = null; }
     const ref = `Ref: ${g.league}·${g.id}`;
-    setA(p.key, { league: g.league, event: g.id, note: `${g.matchup}, ${iso(kick)}`, ...(c ? { ch: c.id } : {}), ...(ang && ang.stream && ang.stream.strap ? { angle: ang.stream, th: { tag: ang.angle.tag, headline: ang.angle.headline } } : {}) });
+    // owner, 8 Dec 2026 (after looking at Fry Irish, ~100k views a day): title test on football. Odd ESPN event id → the
+    // capitals style "✅ LIVE | A VS B LIVE SCORE | LEAGUE LIVE SCOREBOARD" (same words as ours, so only the style differs);
+    // even → our usual title. The slot keeps tt so views can be compared (tools/live/LIVE.md "Title test").
+    const L0 = feed.LEAGUES[g.league] || {};
+    const tt = cfg.titleTest?.on && L0.soccer && g.short ? (Number(g.id) % 2 ? 'caps' : 'plain') : '';
+    const capsTitle = tt === 'caps' ? (() => { const sn = (x) => String(x).trim() + (L0.women && !/\(W\)$/.test(String(x).trim()) ? ' (W)' : '');
+      const t = `✅ LIVE | ${sn(g.short[0])} VS ${sn(g.short[1])} LIVE SCORE | ${L0.name || L0.label} LIVE SCOREBOARD`.toUpperCase();
+      return t.length <= 100 ? t : `✅ LIVE | ${sn(g.short[0])} VS ${sn(g.short[1])} | LIVE SCOREBOARD`.toUpperCase().slice(0, 100); })() : '';
+    setA(p.key, { league: g.league, event: g.id, note: `${g.matchup}, ${iso(kick)}`, ...(c ? { ch: c.id } : {}), ...(tt ? { tt } : {}), ...(ang && ang.stream && ang.stream.strap ? { angle: ang.stream, th: { tag: ang.angle.tag, headline: ang.angle.headline } } : {}) });
     const music = musicFor(g, p.key);
     const descr = ang ? [angleText(ang), ...musicCredit(music), '', ref].join('\n') : `${describe(g, music)}\n\n${ref}`;
-    actions.push({ type: 'assign', ...dest, projectId: p.id, project: p.name, league: g.league, event: g.id, title: ang ? ang.title : g.title, angle: ang ? ang.angle.type : '', description: descr, tags: ytTags(g), category: 'Sports', durationSec: Math.min(dur, 8 * 3600 - 120), at,
+    actions.push({ type: 'assign', ...dest, projectId: p.id, project: p.name, league: g.league, event: g.id, title: capsTitle || (ang ? ang.title : g.title), angle: ang ? ang.angle.type : '', description: descr, tags: ytTags(g), category: 'Sports', durationSec: Math.min(dur, 8 * 3600 - 120), at,
       music: music && { layerId: music.layerId, volume: music.volume, files: music.files } });
   }
 

@@ -1202,3 +1202,11 @@ the layout and clicks Go Live himself.
 - 8 Dec 2026 23:01 PKT (owner): Telegram switched OFF "for now, we will do once we have good youtube viewership, like
   100-200k views per day on live streams". settings.json "telegram" renamed "telegramOff" (no description lines, no chat
   message). The chat messages already posted were deleted (live_thumbs.yml input chat_remove=yes).
+
+## Title test (owner, 8 Dec 2026)
+After looking at Fry Irish (@fryirish, ~100k live views a day, ~50 football streams a day), half the football streams get his
+title style: odd ESPN event id → "✅ LIVE | A VS B LIVE SCORE | LEAGUE LIVE SCOREBOARD" in capitals (same words as ours, so only
+the style differs; it still says Scoreboard); even id → our usual title. settings.slots[N].tt = "caps" / "plain". Compare views
+of both groups after about a week (yt_broadcasts.js IDS lookup), then keep the winner. Off: streams.titleTest.on = false.
+Also added the same day: Liga F (ligaf, esp.w.1), Women's Super League (wsl, eng.w.1), Greek Super League (gre, gre.1) as
+free-slot leagues; women's teams carry "(W)" in titles. ESPN has no UEFA Youth League, Ukrainian or Azerbaijani league.
