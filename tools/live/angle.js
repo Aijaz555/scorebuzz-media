@@ -34,7 +34,8 @@ const DERBIES = [
 const derby = (a, b) => (DERBIES.find((d) => (d[0] === a && d[1] === b) || (d[0] === b && d[1] === a)) || [])[2] || '';
 
 // ESPN shortens some clubs to an initial ("S Bratislava"): nobody searches that, so those keep the full name (same rule as feed.js)
-const nick = (t) => { const s = t.shortDisplayName || t.name || t.displayName; return /^[A-Z]\.? \S/.test(s) ? (t.displayName || t.name || s) : s; };
+// youth teams keep "U17" ("Spain U17"), like feed.js (owner, 8 Dec 2026: U-17 World Cup)
+const nick = (t) => { if (/\bU-?\d\d\b/i.test(t.displayName || '')) return String(t.displayName).trim(); const s = String(t.shortDisplayName || t.name || t.displayName).trim(); return /^[A-Z]\.? \S/.test(s) ? (t.displayName || t.name || s) : s; };
 const teamOf = (c) => { const t = c.team || {}; return { id: String(c.id || t.id), name: t.displayName, short: nick(t), abbr: t.abbreviation, color: t.color || '', alt: t.alternateColor || '', logo: (t.logos || [])[0]?.href || t.logo || '' }; };
 const stat = (e, k, disp) => { const s = (e.stats || []).find((x) => x.name === k); return s ? (disp ? s.displayValue : s.value) : undefined; };
 
