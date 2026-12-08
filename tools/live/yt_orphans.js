@@ -9,6 +9,9 @@
 const { YT_CLIENT_ID: id, YT_CLIENT_SECRET: secret, YT_REFRESH_TOKEN: refresh } = process.env;
 const API = 'https://www.googleapis.com/youtube/v3', DRY = process.env.ORPHANS_DRY === '1';
 const IDLE_MIN = 20, LATE_MIN = 90;
+// owner, 8 Dec 2026: "cancel unlist task from extra channel as its decreasing my watch time": ORPHANS_NO_UNLIST=1 (set for
+// ScoreBuzz Extra) keeps every video public; only idle live broadcasts are ended.
+const NO_UNLIST = process.env.ORPHANS_NO_UNLIST === '1';
 (async () => {
   const t = await (await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({ client_id: id, client_secret: secret, refresh_token: refresh, grant_type: 'refresh_token' }) })).json();
@@ -36,7 +39,7 @@ const IDLE_MIN = 20, LATE_MIN = 90;
     let act = '';
     // a live broadcast whose input is idle: YouTube reports the input "inactive" / health "noData" once LiveReacting stopped
     if (b.st === 'active' && started && now - started > IDLE_MIN * 60e3 && (!s || s.streamStatus === 'inactive' || s.healthStatus?.status === 'noData')) act = 'end';
-    if (b.st === 'upcoming' && sched && now - sched > LATE_MIN * 60e3 && b.status.privacyStatus === 'public') act = 'unlist';
+    if (b.st === 'upcoming' && sched && now - sched > LATE_MIN * 60e3 && b.status.privacyStatus === 'public' && !NO_UNLIST) act = 'unlist';
     console.log(`${act ? act.toUpperCase().padEnd(6) : 'ok    '} ${b.id} | ${b.status.lifeCycleStatus} | input ${input} | sched ${b.snippet.scheduledStartTime || ''} | ${b.snippet.title}`);
     if (!act || DRY) continue;
     try {

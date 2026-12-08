@@ -1143,6 +1143,8 @@ about :45. The manager's watch loop now sets a new stream's thumbnail within min
   `skipEvents.ksa` so the planner doesn't stream it elsewhere; main channel max is 9 while it runs. The end watch still stops it.
   Undo all four after the test.
 - 7 Dec 2026 (owner): unlisting ended streams after 24 h now runs on the main channel only; ScoreBuzz Extra's replays stay public.
+- 8 Dec 2026 (owner): "cancel unlist task from extra channel as its decreasing my watch time". No unlisting of any kind on
+  ScoreBuzz Extra: the orphan sweep there only ends idle live broadcasts (ORPHANS_NO_UNLIST=1); main is unchanged.
   The leftover-broadcast clean-up (yt_orphans.js) still runs on both.
 - 7 Dec 2026 13:42 UTC run: planner scheduled Slot 3 Burgos-Cádiz (LaLiga2, ScoreBuzz) 14:45. Streamcheck Slots 1 Abha-Al Kholood, 2 Pakhtakor-Tractor (vertical canvas tests, run by hand) correct (custom thumbnails, matchups right; thumbnails already set). No prechecks due, end watch had nothing to stop.
 - 7 Dec 2026 14:42 UTC run: planner assigned and scheduled Slots 4 Al Qadsiah-Al-Shamal, 5 Al Wasl-Al Ittihad (ACL Elite, ScoreBuzz) 15:30, both live 15:30 with thumbnails queued ~2 min later. Slot 3 Burgos-Cádiz live 14:45, thumbnail queued 14:47; precheck ok (preview shows the custom thumbnail, status LIVE, no error). Streamcheck Slots 1-2 matchups right. End watch had nothing to stop.
