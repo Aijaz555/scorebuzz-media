@@ -64,6 +64,7 @@ const LEAGUES = {
   copadelrey: { path: 'soccer/esp.copa_del_rey', label: 'COPA DEL REY', name: 'Copa del Rey', sport: 'football', periods: 2, soccer: true },
   coppa: { path: 'soccer/ita.coppa_italia', label: 'COPPA ITALIA', name: 'Coppa Italia', sport: 'football', periods: 2, soccer: true },
   copabr: { path: 'soccer/bra.copa_do_brazil', label: 'COPA DO BRASIL', name: 'Copa do Brasil', sport: 'football', periods: 2, soccer: true },
+  u17wc: { path: 'soccer/fifa.world.u17', label: 'FIFA U-17 WORLD CUP', name: 'FIFA U-17 World Cup', sport: 'football', periods: 2, soccer: true },
   pokal: { path: 'soccer/ger.dfb_pokal', label: 'DFB-POKAL', name: 'DFB-Pokal', sport: 'football', periods: 2, soccer: true },
   isl: { path: 'soccer/ind.1', label: 'ISL', name: 'Indian Super League', sport: 'football', periods: 2, soccer: true },
   rpl: { path: 'soccer/rus.1', label: 'PREMIER LEAGUE', name: 'Russian Premier League', sport: 'football', periods: 2, soccer: true },
@@ -581,7 +582,8 @@ async function list(league, date) {
     // and "Live Scoreboard" stays at the end so nobody expects match video. The description keeps the full names.
     // ESPN abbreviates some club names to an initial ("S Bratislava"); nobody searches that, so use the full name then
     // (24 Nov 2026, UCL night: owner asked for SEO-clean titles on every stream)
-    const nick = (t) => { const s = t.shortDisplayName || t.name || t.displayName; return /^[A-Z]\.? \S/.test(s) ? (t.displayName || t.name || s) : s; };
+    // youth tournaments (owner, 8 Dec 2026: U-17 World Cup): people search "spain u17 vs senegal u17", so keep the "U17"
+    const nick = (t) => { if (league === 'u17wc') return String(t.displayName || t.name || t.shortDisplayName).trim(); const s = (t.shortDisplayName || t.name || t.displayName).trim(); return /^[A-Z]\.? \S/.test(s) ? (t.displayName || t.name || s) : s; };
     const title = `${nick(t1)} vs ${nick(t2)} Live Score | ${tag} Live Scoreboard`;
     const v = c.venue || {};
     const place = [v.fullName, [v.address?.city, v.address?.state || v.address?.country].filter(Boolean).join(', ')].filter(Boolean).join(', ');

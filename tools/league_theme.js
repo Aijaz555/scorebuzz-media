@@ -57,6 +57,7 @@ const THEMES = {
   cafcl:      { name: 'CAF Champions League', primary: '#0B3D2E', accent: '#D4AF37', ink: '#FFFFFF', text: '#0B3D2E', hot: '#D4AF37', tint: '#F4F4F4' },
   copadelrey: { name: 'Copa del Rey', primary: '#8B0000', accent: '#F1BF00', ink: '#FFFFFF', text: '#8B0000', hot: '#F1BF00', tint: '#F4F4F4' },
   copabr:     { name: 'Copa do Brasil',   primary: '#0B3D1E', accent: '#FFDF00', ink: '#0B3D1E', text: '#0B3D1E', hot: '#FFDF00', tint: '#EEF5EF' },
+  u17wc:      { name: 'FIFA U-17 World Cup', primary: '#0B2E59', accent: '#C9A227', ink: '#0B2E59', text: '#0B2E59', hot: '#C9A227', tint: '#EEF2F8' },
   coppa:      { name: 'Coppa Italia', primary: '#0B3D91', accent: '#00A859', ink: '#FFFFFF', text: '#0B3D91', hot: '#00A859', tint: '#F4F4F4' },
   pokal:      { name: 'DFB-Pokal', primary: '#1B1B1B', accent: '#D4AF37', ink: '#FFFFFF', text: '#1B1B1B', hot: '#D4AF37', tint: '#F4F4F4' },
   isl:        { name: 'Indian Super League', primary: '#1E1E5C', accent: '#F26522', ink: '#FFFFFF', text: '#1E1E5C', hot: '#F26522', tint: '#F4F4F4' },

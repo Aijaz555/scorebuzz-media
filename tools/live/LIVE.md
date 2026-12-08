@@ -1190,3 +1190,6 @@ the layout and clicks Go Live himself.
 - 8 Dec 2026 (owner: "why dont u schedule stream first so i can set mobile layout", about the AFC Champions League Elite):
   `acle` added to `streams.mainFirst`, so its games get main-channel manual (vertical) slots like the other top competitions.
   Al Ahli v Shabab Al Ahli moved by hand from Slot 9 (Extra, Auto-start on) to Slot 3 (main, manual), waiting from 17:15 UTC.
+- 8 Dec 2026 (owner): FIFA U-17 World Cup added as `u17wc` (ESPN soccer/fifa.world.u17): feed, app/center pages, theme
+  (navy/gold), local titles, streams.leagues, centerLeagues and mainFirst, so the semi-finals (10 Dec) and final go to main on
+  manual vertical slots. Titles keep "U17" in the team names ("Spain U17 vs Senegal U17 Live Score | FIFA U-17 World Cup ...").
