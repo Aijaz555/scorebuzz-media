@@ -26,24 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "ucl",
-   "event": "401915372",
-   "note": "Villarreal vs Sabah FK, 2026-12-08T17:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "2": {
-   "league": "ucl",
-   "event": "401915290",
-   "note": "Viking FK vs Feyenoord Rotterdam, 2026-12-08T17:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "3": {
-   "league": "acle",
-   "event": "401912566",
-   "note": "Al Ahli vs Shabab Al Ahli, 2026-12-08T18:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "4": {
    "league": "champ",
    "event": "401880106",
@@ -663,188 +645,221 @@
     ]
    }
   },
-  "8": {
-   "league": "ned2",
-   "event": "401876061",
-   "note": "VVV-Venlo vs RKC Waalwijk, 2026-12-08T17:45:00Z",
+  "7": {
+   "league": "champ",
+   "event": "401880111",
+   "note": "Blackburn Rovers vs Norwich City, 2026-12-08T19:45:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
    "angle": {
-    "tag": "Dutch Eerste Divisie",
-    "strap": "3rd v 11th in the Dutch Eerste Divisie",
+    "tag": "EFL Championship",
+    "strap": "11th v 12th in the EFL Championship",
     "mod": {
      "type": "table",
-     "title": "Dutch Eerste Divisie · as it stands",
-     "h": "3731",
-     "a": "155",
+     "title": "EFL Championship · as it stands",
+     "h": "365",
+     "a": "381",
      "rows": [
       {
-       "id": "3708",
-       "n": "Heracles",
-       "p": 18,
-       "gd": 38,
-       "gf": 59,
-       "pts": 45
+       "id": "380",
+       "n": "Wolves",
+       "p": 19,
+       "gd": 15,
+       "gf": 35,
+       "pts": 38
       },
       {
-       "id": "141",
-       "n": "NAC Breda",
-       "p": 18,
+       "id": "383",
+       "n": "West Brom",
+       "p": 19,
        "gd": 13,
-       "gf": 39,
-       "pts": 34
+       "gf": 31,
+       "pts": 38
       },
       {
-       "id": "3731",
-       "n": "VVV Venlo",
-       "p": 17,
-       "gd": 14,
-       "gf": 41,
+       "id": "336",
+       "n": "Stoke",
+       "p": 19,
+       "gd": 8,
+       "gf": 28,
+       "pts": 38
+      },
+      {
+       "id": "369",
+       "n": "Boro",
+       "p": 19,
+       "gd": 12,
+       "gf": 35,
+       "pts": 36
+      },
+      {
+       "id": "318",
+       "n": "Swansea",
+       "p": 19,
+       "gd": 8,
+       "gf": 32,
+       "pts": 33
+      },
+      {
+       "id": "392",
+       "n": "Birmingham",
+       "p": 19,
+       "gd": 12,
+       "gf": 33,
        "pts": 32
       },
       {
-       "id": "5291",
-       "n": "Almere City",
-       "p": 18,
-       "gd": 14,
-       "gf": 38,
+       "id": "376",
+       "n": "Southampton",
+       "p": 19,
+       "gd": 15,
+       "gf": 35,
        "pts": 31
       },
       {
-       "id": "149",
-       "n": "Roda JC",
-       "p": 18,
-       "gd": 0,
-       "gf": 22,
+       "id": "334",
+       "n": "QPR",
+       "p": 19,
+       "gd": 6,
+       "gf": 27,
+       "pts": 29
+      },
+      {
+       "id": "371",
+       "n": "West Ham",
+       "p": 19,
+       "gd": 14,
+       "gf": 40,
        "pts": 28
       },
       {
-       "id": "3730",
-       "n": "Maastricht",
-       "p": 18,
-       "gd": -13,
-       "gf": 24,
+       "id": "398",
+       "n": "Sheffield Utd",
+       "p": 19,
+       "gd": 6,
+       "gf": 28,
+       "pts": 28
+      },
+      {
+       "id": "365",
+       "n": "Blackburn",
+       "p": 19,
+       "gd": -1,
+       "gf": 27,
+       "pts": 28
+      },
+      {
+       "id": "381",
+       "n": "Norwich City",
+       "p": 19,
+       "gd": 9,
+       "gf": 37,
+       "pts": 27
+      },
+      {
+       "id": "352",
+       "n": "Wrexham",
+       "p": 19,
+       "gd": 0,
+       "gf": 22,
        "pts": 26
       },
       {
-       "id": "2727",
-       "n": "FC Volendam",
-       "p": 17,
-       "gd": 7,
-       "gf": 36,
-       "pts": 25
-      },
-      {
-       "id": "3707",
-       "n": "Emmen",
-       "p": 17,
-       "gd": -10,
-       "gf": 28,
-       "pts": 25
-      },
-      {
-       "id": "10597",
-       "n": "Jong Ajax",
-       "p": 18,
-       "gd": -4,
-       "gf": 33,
-       "pts": 24
-      },
-      {
-       "id": "144",
-       "n": "De Graafschap",
-       "p": 18,
-       "gd": -8,
-       "gf": 25,
-       "pts": 24
-      },
-      {
-       "id": "155",
-       "n": "RKC Waalwijk",
-       "p": 17,
-       "gd": 10,
-       "gf": 33,
-       "pts": 23
-      },
-      {
-       "id": "3728",
-       "n": "TOP Oss",
-       "p": 18,
+       "id": "385",
+       "n": "Portsmouth",
+       "p": 19,
        "gd": 0,
-       "gf": 25,
-       "pts": 23
+       "gf": 22,
+       "pts": 26
       },
       {
-       "id": "18748",
-       "n": "Jong AZ",
-       "p": 18,
-       "gd": -1,
-       "gf": 37,
-       "pts": 23
-      },
-      {
-       "id": "9983",
-       "n": "Jong PSV",
-       "p": 18,
-       "gd": -3,
-       "gf": 27,
-       "pts": 23
-      },
-      {
-       "id": "271",
-       "n": "FC Den Bosch",
-       "p": 18,
-       "gd": -5,
+       "id": "358",
+       "n": "Bolton",
+       "p": 19,
+       "gd": -7,
        "gf": 29,
+       "pts": 24
+      },
+      {
+       "id": "372",
+       "n": "Charlton",
+       "p": 19,
+       "gd": -7,
+       "gf": 20,
        "pts": 23
       },
       {
-       "id": "3732",
-       "n": "FC Eindhoven",
-       "p": 17,
+       "id": "391",
+       "n": "Millwall",
+       "p": 19,
+       "gd": -6,
+       "gf": 26,
+       "pts": 21
+      },
+      {
+       "id": "347",
+       "n": "Cardiff",
+       "p": 19,
+       "gd": -7,
+       "gf": 31,
+       "pts": 21
+      },
+      {
+       "id": "333",
+       "n": "Bristol City",
+       "p": 19,
+       "gd": -13,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "395",
+       "n": "Watford",
+       "p": 19,
+       "gd": -16,
+       "gf": 14,
+       "pts": 16
+      },
+      {
+       "id": "314",
+       "n": "Lincoln City",
+       "p": 19,
+       "gd": -17,
+       "gf": 17,
+       "pts": 16
+      },
+      {
+       "id": "379",
+       "n": "Burnley",
+       "p": 19,
        "gd": -10,
-       "gf": 24,
-       "pts": 20
+       "gf": 26,
+       "pts": 15
       },
       {
-       "id": "3775",
-       "n": "Helmond Spor",
-       "p": 17,
-       "gd": -5,
-       "gf": 34,
-       "pts": 18
+       "id": "394",
+       "n": "Preston",
+       "p": 19,
+       "gd": -13,
+       "gf": 20,
+       "pts": 14
       },
       {
-       "id": "154",
-       "n": "Vitesse",
-       "p": 18,
-       "gd": -8,
-       "gf": 21,
-       "pts": 18
-      },
-      {
-       "id": "4426",
-       "n": "Dordrecht",
-       "p": 18,
-       "gd": -18,
-       "gf": 24,
-       "pts": 18
-      },
-      {
-       "id": "18278",
-       "n": "Jong Utrecht",
-       "p": 18,
-       "gd": -11,
-       "gf": 30,
-       "pts": 17
+       "id": "374",
+       "n": "Derby",
+       "p": 19,
+       "gd": -21,
+       "gf": 15,
+       "pts": 12
       }
      ]
     }
    },
    "th": {
-    "tag": "Dutch Eerste Divisie",
+    "tag": "EFL Championship",
     "headline": [
-     "3rd v 11th",
-     "9 points apart"
+     "11th v 12th",
+     "1 point apart"
     ]
    }
   },
