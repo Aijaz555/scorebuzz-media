@@ -1177,3 +1177,7 @@ the layout and clicks Go Live himself.
   all-games boards take ordinary slots first. Simulated for 19:15 UTC tonight: the 8 manual slots took the Champions League
   games (Barcelona v Man City, Aston Villa v PSG, Man Utd v Leipzig, Roma v Sporting, Napoli v Brugge, AEK v Galatasaray,
   Villarreal v Sabah, Viking v Feyenoord); Bayern v Slavia went to Slot 2 (Auto-start on).
+- 8 Dec 2026: main-channel reserve. A game outside `streams.mainFirst` uses the main channel only if a main place stays free for
+  every top-league game starting within 200 min after its own kick-off (`streams.mainReserveMinutes`). Simulated for tonight:
+  without it, the afternoon's Serie B / National League games filled main and four 20:00 Champions League games (incl.
+  Barcelona v Man City) went to ScoreBuzz Extra; with it, 8 of the 9 Champions League games stay on main, on manual slots.

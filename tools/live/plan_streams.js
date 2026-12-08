@@ -275,8 +275,20 @@ async function games(extra) {
     // league it is, when its full then go to extra" (J1 did well on main on 5 Dec). The top leagues still rank first for the
     // places (league order), so they are placed before the others. streams.mainFirst is kept but no longer used.
     const order = g.board ? [MAIN] : [MAIN, OVER];
+    // owner, 8 Dec 2026 ("big games tonight, want to make sure all have mobile ready streams"): a game outside the top leagues
+    // (streams.mainFirst) uses the main channel only if that still leaves a main place for every top-league game starting in
+    // the 200 minutes after its own kick-off (streams.mainReserveMinutes), so an afternoon of secondary games can't push the evening's Champions League,
+    // NBA or NHL games onto ScoreBuzz Extra.
+    const topLg = (lg) => !Array.isArray(cfg.mainFirst) || cfg.mainFirst.includes(lg);
+    const reserve = () => {
+      if (topLg(g.league)) return 0;
+      // a secondary game holds its slot until about 2 h after its kick-off, so count the top games that start before then (+1 h lead)
+      const horizon = Math.max(now, new Date(g.start).getTime()) + (cfg.mainReserveMinutes || 200) * MIN;
+      return [...all.values()].filter((x) => topLg(x.league) && cfg.leagues.includes(x.league) && !placed.has(`${x.league}:${x.id}`) && !busy.has(`${x.league}:${x.id}`)
+        && x.state === 'pre' && new Date(x.start).getTime() <= horizon && !(cfg.skipEvents?.[x.league] || []).map(String).includes(String(x.id))).length;
+    };
     for (const c of order.filter(Boolean)) {
-      if (c.max && chUsed(c) >= c.max) continue;
+      if (c.max && chUsed(c) + (c === MAIN ? reserve() : 0) >= c.max) continue;
       if (isUS(g.league) && usUsed(c) >= usCap(c)) continue;
       return c;
     }
@@ -286,6 +298,7 @@ async function games(extra) {
   free.sort((a, b) => (a.key === 'main') - (b.key === 'main') || Number(a.key) - Number(b.key));
   const skipped = [];
   const gone = new Set();
+  const placed = new Set();      // games given a project in this run (for the main-channel reserve)
   for (const g of want) {
     // at the cap, a game from the main leagues takes the place of a free-slot ("fill") stream: one that has not started yet
     // if there is one, else a running one (27 Nov 2026: fill games must never cost an NFL / NHL / NBA / top-league stream)
@@ -332,12 +345,13 @@ async function games(extra) {
     // owner, 8 Dec 2026 ("big games tonight, want to make sure all have mobile ready streams"): a game going to the MAIN channel
     // takes a manualGoLive slot first (Auto-start off: the owner can set the vertical layout); games for Extra and boards take
     // an ordinary slot first. Games are placed in rank order, so the biggest main-channel games get the manual slots.
-    const MG = (cfg.manualGoLive || []).map(String), toMain = !!(c && MAIN && c.id === MAIN.id && !g.board);
+    const MG = (cfg.manualGoLive || []).map(String), toMain = !!(c && MAIN && c.id === MAIN.id && !g.board && (!Array.isArray(cfg.mainFirst) || cfg.mainFirst.includes(g.league)));   // top leagues only (streams.mainFirst)
     let mi = free.findIndex((x) => toMain ? MG.includes(x.key) : !MG.includes(x.key));
     if (mi < 0) mi = 0;
     const p = free.splice(mi, 1)[0];
     if (!p) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'no free project' }); continue; }
     occupied++;
+    placed.add(`${g.league}:${g.id}`);
     if (c) { chAdded.set(c, (chAdded.get(c) || 0) + 1); if (isUS(g.league)) usAdded.set(c, (usAdded.get(c) || 0) + 1); }
     const dest = c && c.id ? { destinationIds: [c.id], channel: c.name } : {};
     if (g.board) {
