@@ -1232,3 +1232,4 @@ Champions League games follow the usual rules):
   + Hawks-Celtics on main, NHL board + Colombia x2 + Peru on Extra), 00:41 and 01:41 UTC (late games wait), 02:10 UTC (main still
   full: Grizzlies-Spurs to Extra at once).
 - To remove early: delete `streams.tonight`.
+- 8 Dec 2026 20:42 UTC run: planner filled freed Extra places with Championship games: Slot 7 Blackburn-Norwich (20:43), Slot 5 West Brom-Cardiff (20:46, after Sampdoria-Modena ended), Slot 6 Birmingham-Watford (21:00, after Boreham Wood-Sutton stopped 20:59, ~3 min after FT). Thumbnails for Slots 15, 9, 4 had been missing since 19:15/19:30 and were set at 20:44; new Slots 7, 5, 6 within ~1 min of going live. Streamcheck Slots 4, 9, 15 correct (UCL slots and Slot 6 previews showed the custom thumbnail). One live_thumbs run failed only on its commit-back (concurrent runs); the thumbnail itself was set.
