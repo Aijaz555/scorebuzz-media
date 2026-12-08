@@ -182,6 +182,20 @@
    "note": "NHL all games, Tuesday, December 8",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
+  "5": {
+   "league": "col",
+   "event": "401937811",
+   "note": "América de Cali vs Atlético Bucaramanga, 2026-12-09T01:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps"
+  },
+  "6": {
+   "league": "col",
+   "event": "401937812",
+   "note": "Millonarios vs Deportivo Cali, 2026-12-09T01:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain"
+  },
   "7": {
    "league": "per",
    "event": "401936454",
@@ -287,6 +301,55 @@
     ]
    }
   },
+  "12": {
+   "league": "nhl",
+   "event": "401892889",
+   "note": "Minnesota Wild vs Edmonton Oilers, 2026-12-09T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Top of the West",
+    "strap": "1st v 2nd in the West",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "21-5-6",
+       "a": "21-7-4"
+      },
+      {
+       "k": "West seed",
+       "h": "1st",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W4"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-2-2",
+       "a": "5-4-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWW",
+       "a": "LWWWW"
+      }
+     ],
+     "note": "Season series: EDM leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Top of the West",
+    "headline": [
+     "1st v 2nd",
+     "in the West"
+    ]
+   }
+  },
   "13": {
    "league": "nhl",
    "event": "401892884",
@@ -382,6 +445,103 @@
     "headline": [
      "Meeting two",
      "ATL leads series 1-0"
+    ]
+   }
+  },
+  "18": {
+   "league": "nhl",
+   "event": "401892886",
+   "note": "St. Louis Blues vs Colorado Avalanche, 2026-12-09T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Avalanche have won eight in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "16-11-3",
+       "a": "20-7-3"
+      },
+      {
+       "k": "West seed",
+       "h": "7th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W8"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-2-1",
+       "a": "9-1-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWW",
+       "a": "WWWWW"
+      }
+     ],
+     "note": "Season series: COL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Eight wins in a row",
+     "can the Blues stop it?"
+    ]
+   }
+  },
+  "19": {
+   "league": "nhl",
+   "event": "401892888",
+   "note": "Calgary Flames vs Nashville Predators, 2026-12-09T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Flames 12-17-2, Predators 15-8-7",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-17-2",
+       "a": "15-8-7"
+      },
+      {
+       "k": "West seed",
+       "h": "14th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-6-1",
+       "a": "4-4-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLL",
+       "a": "WLWLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "12-17-2 v 15-8-7",
+     "14th v 6th in the West"
     ]
    }
   }
