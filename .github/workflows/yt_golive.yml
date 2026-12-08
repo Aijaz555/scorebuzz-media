@@ -12,8 +12,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        channel: [football]      # manual go-live is used on the main channel only
+        channel: [football, extra]      # main channel (football login) and ScoreBuzz Extra (default login); 7 Dec 2026: Slot 1 NFL waits on Extra
     env:
+      YT_CH: ${{ matrix.channel == 'football' && 'UC1sD0qi1KiGkClI11V7yKig' || 'UCEqYnHP5uOa11Zspr7TNmOA' }}
       YT_CLIENT_ID: ${{ matrix.channel == 'football' && '780245122170-8sbsdt25pqqp3m4hv6lgb36bgm941rra.apps.googleusercontent.com' || secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ matrix.channel == 'football' && secrets.YT_CLIENT_SECRET_FOOTBALL || secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ matrix.channel == 'football' && secrets.YT_REFRESH_TOKEN_FOOTBALL || secrets.YT_REFRESH_TOKEN }}
