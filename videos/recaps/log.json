@@ -485,13 +485,33 @@
   "league": "uefa.champions",
   "day": "2026-12-08",
   "channel": "scorebuzz-football",
-  "scheduledPKT": "2026-12-09T01:30:00",
-  "scheduledUTC": "2026-12-08T20:30:00Z",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=6555589978434457203",
-  "afterFinalMin": 54,
+  "scheduledPKT": "2026-12-09T03:00:00",
+  "scheduledUTC": "2026-12-08T22:00:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=8397729979644331877",
+  "afterFinalMin": 144,
   "fb": {
    "timePKT": "2026-12-09T01:30:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-9153117117267424004"
+  },
+  "youtubeError": {
+   "timePKT": "2026-12-09T01:30:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=6555589978434457203",
+   "error": "The request metadata specifies invalid video keywords (tags 523 chars, YouTube limit 500)"
+  },
+  "note": "re-scheduled with 2 tags removed (456 chars)"
+ },
+ "401915372": {
+  "title": "Villarreal vs Sabah FK 4-2 | Villarreal Take the Points | UEFA Champions League Match Recap",
+  "league": "uefa.champions",
+  "day": "2026-12-08",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-09T02:30:00",
+  "scheduledUTC": "2026-12-08T21:30:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=4292200057140036742",
+  "afterFinalMin": 112,
+  "fb": {
+   "timePKT": "2026-12-09T02:30:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-1141367351685656642"
   }
  }
 }

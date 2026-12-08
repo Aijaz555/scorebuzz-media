@@ -138,6 +138,9 @@ const scorers = [...new Set(goals.filter((g) => !g.own).map((g) => g.scorer))];
 const yr = new Date(comp.date).getUTCFullYear();
 const tags = [...new Set([`${short(hN)} vs ${short(aN)}`, `${short(aN)} vs ${short(hN)}`, short(hN), short(aN), `${short(hN)} vs ${short(aN)} ${hs}-${as}`, `${short(hN)} ${short(aN)} goals`, ...scorers.slice(0, 4),
   `${short(hN)} vs ${short(aN)} highlights`, `${short(hN)} ${short(aN)} highlights`, lg, `${lg} highlights`, `${lg} ${yr}`, `${lg} match recap`, `${short(hN)} ${short(aN)} recap`, 'match recap', 'scorebuzz'])].filter((t) => t.length <= 60).slice(0, 18);
+// YouTube refuses the upload ("invalid video keywords") when the tags add up to more than 500 characters; a tag with a space counts 2 extra (8 Dec 2026)
+const tagLen = (a) => a.reduce((n, t) => n + t.length + (/\s/.test(t) ? 2 : 0), 0) + a.length - 1;
+while (tagLen(tags) > 470) tags.pop();
 fs.mkdirSync(out, { recursive: true });
 fs.writeFileSync(out + '/recap.json', JSON.stringify({ meta: M, mom, shots, goals, moments, stats, table, form: { h: fh, a: fa }, lineups: lu, next: nx, halfShots, title, thumb, tags, scorers, scenes }, null, 1));
 console.log(scenes.map((s) => `[${s.id}] ${s.say}`).join('\n'));
