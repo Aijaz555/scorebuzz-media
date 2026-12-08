@@ -262,5 +262,9 @@
   "day": "2026-12-08",
   "made": 1796767986,
   "skipped": "narration wrong in the 'Every shot' scene (1:37-1:49): voice and caption say 'Club Brugge had 19, 7 on target, and scored with 2 of them' but Club Brugge scored 1 (Napoli 2-1 Club Brugge; the 2 goals were Napoli's; the shot map panel itself is right: Napoli 18 shots 2 goals, Club Brugge 19 shots 1 goal). Same builder fault as 401880121, 401874975, 401874984, 401879217: build_recap.js 'shots' line appends the winner's 'scored with N of them' after the away team's count even when the winner is the home team. Not published anywhere (9 Dec 2026)."
+ },
+ "401915284": {
+  "day": "2026-12-08",
+  "made": 1796768271
  }
 }
