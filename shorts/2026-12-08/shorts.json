@@ -1,0 +1,890 @@
+[
+ {
+  "id": "s01-laliga-table",
+  "sport": "football",
+  "league": "laliga",
+  "bed": "anthem",
+  "venue": "Spotify Camp Nou",
+  "fb": "2026-12-08T12:40:00",
+  "title": "LaLiga Table: Barcelona 45 From 48, Málaga Still Winless ⚽ #shorts",
+  "thumb": {
+   "kicker": "LaLiga · after 16 games",
+   "big": "45",
+   "hook": "Barça *8 clear*",
+   "sticker": "TABLE",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "LaLiga table",
+    "title": "15 wins from 16 for Barcelona",
+    "sub": "And 0 wins from 15 for Málaga"
+   },
+   {
+    "type": "table",
+    "dur": 6.0,
+    "label": "LaLiga · top five",
+    "cols": [
+     "P",
+     "W",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Barcelona",
+      16,
+      15,
+      45
+     ],
+     [
+      2,
+      "Real Madrid",
+      16,
+      12,
+      37
+     ],
+     [
+      3,
+      "Atlético Madrid",
+      16,
+      11,
+      34
+     ],
+     [
+      4,
+      "Real Betis",
+      15,
+      9,
+      30
+     ],
+     [
+      5,
+      "Sevilla",
+      15,
+      7,
+      25
+     ]
+    ],
+    "highlight": [
+     1
+    ],
+    "note": "After Monday 7 Dec 2026"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Barcelona lead by",
+    "value": 8,
+    "unit": "points",
+    "text": "Real Madrid drew 1-1 at Athletic on Sunday"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Málaga, bottom of LaLiga",
+    "value": 0,
+    "unit": "wins",
+    "text": "5 draws, 10 defeats, 5 points. Lost 6-1 at Sevilla on Monday"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Can anyone catch Barça?",
+    "sub": "Follow ScoreBuzz for every table"
+   }
+  ],
+  "fbtext": "🔥 Barcelona have 45 points from 16 LaLiga games, eight clear of Real Madrid.\n\nAt the other end, Málaga lost 6-1 at Sevilla on Monday and are still waiting for a first win after 15 games.\n\nIs the title race already over? 👇\n\n#LaLiga #FCBarcelona #Reels"
+ },
+ {
+  "id": "s02-ev-barca-city",
+  "sport": "football",
+  "league": "ucl",
+  "bed": "drama",
+  "evergreen": true,
+  "venue": "Spotify Camp Nou",
+  "yt": "2026-12-08T15:30:00",
+  "ytBrand": "8486098",
+  "fb": "2026-12-08T15:10:00",
+  "title": "Barcelona vs Man City: Barça Have Won 5 of 6 in the UCL ⚽ #shorts",
+  "description": "Barcelona vs Manchester City in the Champions League: Barcelona have won five of the six meetings, with 12 goals to City's 5. Barça won both last-16 ties, 4-1 on aggregate in 2014 and 3-1 in 2015 (Luis Suárez scored twice at the Etihad), and beat City 4-0 at the Camp Nou in October 2016 with a Lionel Messi hat-trick. City's only win was 3-1 in Manchester two weeks later. Barcelona host Man City again on Tuesday 8 December 2026. Record as of 8 December 2026.\n\nBarcelona vs Man City live score and Champions League results: https://scorebuzz.net\n\n#FCBarcelona #ManCity #ChampionsLeague",
+  "tags": [
+   "barcelona vs man city",
+   "man city vs barcelona",
+   "barcelona manchester city head to head",
+   "barcelona vs manchester city champions league",
+   "messi hat trick vs man city",
+   "champions league 2026",
+   "barcelona",
+   "manchester city",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Champions League · head to head",
+   "big": "5/6",
+   "hook": "Barça *own* City",
+   "sticker": "HISTORY",
+   "teams": [
+    "BAR",
+    "MCI"
+   ],
+   "emoji": "😳"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Barcelona v Man City · tonight",
+    "title": "City have beaten Barça ONCE",
+    "sub": "in 6 Champions League meetings"
+   },
+   {
+    "type": "list",
+    "dur": 6.2,
+    "label": "Every Champions League meeting",
+    "title": "Barça 5 wins, City 1",
+    "rows": [
+     [
+      "2014",
+      "Man City 0-2 Barça",
+      "R16"
+     ],
+     [
+      "2014",
+      "Barça 2-1 Man City",
+      "R16"
+     ],
+     [
+      "2015",
+      "Man City 1-2 Barça",
+      "R16"
+     ],
+     [
+      "2015",
+      "Barça 1-0 Man City",
+      "R16"
+     ],
+     [
+      "2016",
+      "Barça 4-0 Man City",
+      "Group"
+     ],
+     [
+      "2016",
+      "Man City 3-1 Barça",
+      "Group"
+     ]
+    ],
+    "note": "As of 8 Dec 2026"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "October 2016 · Camp Nou",
+    "home": "Barcelona",
+    "homeAbbr": "BAR",
+    "homeScore": 4,
+    "away": "Man City",
+    "awayAbbr": "MCI",
+    "awayScore": 0,
+    "status": "FULL TIME",
+    "note": "Messi hat-trick + Neymar",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Goals in six games",
+    "value": 12,
+    "unit": "Barça goals",
+    "text": "City have scored 5"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Does City finally win in Barcelona?",
+    "sub": "Follow ScoreBuzz for every record"
+   }
+  ],
+  "fbtext": "😳 Man City have played Barcelona six times in the Champions League. They've won once.\n\nBarça knocked City out in 2014 and 2015, then Messi scored a hat-trick in a 4-0 at the Camp Nou in 2016. They meet again tonight.\n\nDoes City's luck change? 👇\n\n#FCBarcelona #ManCity #Reels"
+ },
+ {
+  "id": "s03-ucl-tuesday-board",
+  "sport": "football",
+  "league": "ucl",
+  "bed": "hype",
+  "fb": "2026-12-08T17:40:00",
+  "title": "Champions League Predictions Tonight: Barça vs City & More ⚽ #shorts",
+  "thumb": {
+   "kicker": "Champions League · Matchday 6",
+   "big": "9",
+   "hook": "games *tonight*",
+   "sticker": "PREDICT",
+   "emoji": "🔮"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 17.9,
+    "first": 1.0,
+    "step": 1.7,
+    "kicker": "Champions League · Matchday 6",
+    "title": "Tonight's games",
+    "badge": "PREDICT",
+    "rows": [
+     {
+      "home": "Viking FK",
+      "homeAbbr": "VIK",
+      "hs": "?",
+      "away": "Feyenoord",
+      "awayAbbr": "FEY",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png"
+     },
+     {
+      "home": "Villarreal",
+      "homeAbbr": "VIL",
+      "hs": "?",
+      "away": "Sabah FK",
+      "awayAbbr": "SAB",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png"
+     },
+     {
+      "home": "AEK Athens",
+      "homeAbbr": "AEK",
+      "hs": "?",
+      "away": "Galatasaray",
+      "awayAbbr": "GAL",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png"
+     },
+     {
+      "home": "AS Roma",
+      "homeAbbr": "ROM",
+      "hs": "?",
+      "away": "Sporting CP",
+      "awayAbbr": "SCP",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+     },
+     {
+      "home": "Aston Villa",
+      "homeAbbr": "AVL",
+      "hs": "?",
+      "away": "PSG",
+      "awayAbbr": "PSG",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+     },
+     {
+      "home": "Barcelona",
+      "homeAbbr": "BAR",
+      "hs": "?",
+      "away": "Man City",
+      "awayAbbr": "MCI",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+     },
+     {
+      "home": "Bayern Munich",
+      "homeAbbr": "BAY",
+      "hs": "?",
+      "away": "Slavia Prague",
+      "awayAbbr": "SLA",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png"
+     },
+     {
+      "home": "Man United",
+      "homeAbbr": "MUN",
+      "hs": "?",
+      "away": "RB Leipzig",
+      "awayAbbr": "RBL",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png"
+     },
+     {
+      "home": "Napoli",
+      "homeAbbr": "NAP",
+      "hs": "?",
+      "away": "Club Brugge",
+      "awayAbbr": "BRU",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Predict the scores",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "fbtext": "🔮 Champions League Tuesday: nine games, one question.\n\nBarcelona v Man City, Aston Villa v PSG and Man United v RB Leipzig kick off at 20:00 GMT (3pm ET), with Viking v Feyenoord and Villarreal v Sabah at 17:45.\n\nPredict tonight's scores 👇\n\n#UCL #ChampionsLeague #Reels"
+ },
+ {
+  "id": "s04-monday-night-board",
+  "sport": "other",
+  "bed": "hype",
+  "fb": "2026-12-08T20:10:00",
+  "title": "NBA & NHL Scores Monday: Curry 47, Devils Score 9 🏀🏒 #shorts",
+  "thumb": {
+   "kicker": "NBA · NHL · Monday",
+   "big": "9–2",
+   "hook": "Monday *madness*",
+   "sticker": "FINAL",
+   "emoji": "🔥",
+   "teams": [
+    "NYR",
+    "NJ"
+   ]
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 17.0,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "NBA & NHL · Monday night",
+    "title": "Final scores",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Pelicans",
+      "homeAbbr": "NO",
+      "hs": "119",
+      "away": "Warriors",
+      "awayAbbr": "GS",
+      "as": "120",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+     },
+     {
+      "home": "Pacers",
+      "homeAbbr": "IND",
+      "hs": "138",
+      "away": "Heat",
+      "awayAbbr": "MIA",
+      "as": "110",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+     },
+     {
+      "home": "Raptors",
+      "homeAbbr": "TOR",
+      "hs": "117",
+      "away": "Hornets",
+      "awayAbbr": "CHA",
+      "as": "111",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+     },
+     {
+      "home": "Bulls",
+      "homeAbbr": "CHI",
+      "hs": "91",
+      "away": "Nets",
+      "awayAbbr": "BKN",
+      "as": "118",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+     },
+     {
+      "home": "Rangers",
+      "homeAbbr": "NYR",
+      "hs": "2",
+      "away": "Devils",
+      "awayAbbr": "NJ",
+      "as": "9",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+     },
+     {
+      "home": "Canucks",
+      "homeAbbr": "VAN",
+      "hs": "2",
+      "away": "Capitals",
+      "awayAbbr": "WSH",
+      "as": "4",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+     },
+     {
+      "home": "Islanders",
+      "homeAbbr": "NYI",
+      "hs": "1",
+      "away": "Avalanche",
+      "awayAbbr": "COL",
+      "as": "2",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+      "note": "SO"
+     },
+     {
+      "home": "Lightning",
+      "homeAbbr": "TB",
+      "hs": "2",
+      "away": "Blue Jackets",
+      "awayAbbr": "CBJ",
+      "as": "3",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+      "note": "SO"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Best result of the night?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "fbtext": "🔥 Every NBA and NHL final from Monday night.\n\nStephen Curry scored 47 in his comeback, Scottie Barnes dropped 54, and the Devils put nine past the Rangers.\n\nWhich performance was the best? 👇\n\n#NBA #NHL #Reels"
+ },
+ {
+  "id": "s05-ev-heisman-receivers",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "anthem",
+  "evergreen": true,
+  "yt": "2026-12-08T21:30:00",
+  "ytBrand": "7677948",
+  "fb": "2026-12-08T21:50:00",
+  "title": "Only 5 Wide Receivers Have Won the Heisman 🏆 #Heisman #shorts",
+  "description": "Only five wide receivers have won the Heisman Trophy: Johnny Rodgers (Nebraska, 1972), Tim Brown (Notre Dame, 1987), Desmond Howard (Michigan, 1991), DeVonta Smith (Alabama, 2020) and Travis Hunter (Colorado, 2024), who also played cornerback. Running backs have won it 40 times and quarterbacks 39. Ohio State receiver Jeremiah Smith is a 2026 Heisman finalist with quarterbacks Devon Dampier (Utah), Gio Lopez (Wake Forest) and Darian Mensah (Miami). Records as of 8 December 2026.\n\nCollege football scores and Heisman news: https://scorebuzz.net\n\n#Heisman #JeremiahSmith #CollegeFootball",
+  "tags": [
+   "heisman trophy",
+   "heisman finalists 2026",
+   "jeremiah smith",
+   "jeremiah smith heisman",
+   "wide receiver heisman winners",
+   "travis hunter heisman",
+   "devonta smith heisman",
+   "desmond howard",
+   "ohio state football",
+   "college football",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Heisman Trophy · history",
+   "big": "5",
+   "hook": "receivers *ever*",
+   "sticker": "HISTORY",
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Heisman Trophy",
+    "title": "Only FIVE receivers have ever won it",
+    "sub": "Jeremiah Smith wants to be No. 6"
+   },
+   {
+    "type": "list",
+    "dur": 6.0,
+    "label": "Every wide receiver to win the Heisman",
+    "title": "Five since 1935",
+    "rows": [
+     [
+      "1972",
+      "Johnny Rodgers",
+      "Nebraska"
+     ],
+     [
+      "1987",
+      "Tim Brown",
+      "Notre Dame"
+     ],
+     [
+      "1991",
+      "Desmond Howard",
+      "Michigan"
+     ],
+     [
+      "2020",
+      "DeVonta Smith",
+      "Alabama"
+     ],
+     [
+      "2024",
+      "Travis Hunter",
+      "Colorado"
+     ]
+    ],
+    "note": "Hunter also played cornerback"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Heisman winners who were running backs",
+    "value": 40,
+    "unit": "RBs",
+    "text": "Quarterbacks have won it 39 times"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "2026 finalists",
+    "title": "Jeremiah Smith v three QBs",
+    "sub": "Dampier (Utah), Lopez (Wake Forest), Mensah (Miami)"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Does Smith become No. 6?",
+    "sub": "Follow ScoreBuzz for every record"
+   }
+  ],
+  "fbtext": "🏆 Only five wide receivers have ever won the Heisman.\n\nJohnny Rodgers, Tim Brown, Desmond Howard, DeVonta Smith and Travis Hunter. Ohio State's Jeremiah Smith is a finalist against three quarterbacks this year.\n\nDoes Smith become No. 6? 👇\n\n#Heisman #CollegeFootball #Reels"
+ },
+ {
+  "id": "s06-devils-rangers",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "hype",
+  "venue": "Madison Square Garden",
+  "fb": "2026-12-08T23:30:00",
+  "title": "Devils 9-2 Rangers: Six Goals in One Period 🏒 #NHL #shorts",
+  "thumb": {
+   "kicker": "NHL · Devils at Rangers",
+   "big": "9–2",
+   "hook": "*SIX* in one period",
+   "sticker": "ROUT",
+   "teams": [
+    "NJ",
+    "NYR"
+   ],
+   "emoji": "😳"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.5,
+    "kicker": "Madison Square Garden",
+    "title": "Six goals in ONE period",
+    "sub": "Devils at Rangers, Monday night"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "NHL · Monday",
+    "home": "Rangers",
+    "homeAbbr": "NYR",
+    "homeScore": 2,
+    "away": "Devils",
+    "awayAbbr": "NJ",
+    "awayScore": 9,
+    "status": "FINAL",
+    "note": "A Devils record for goals against the Rangers",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Second period",
+    "value": 5,
+    "unit": "goals",
+    "text": "in under nine minutes"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Luke Evangelista",
+    "value": 6,
+    "unit": "points",
+    "text": "1 goal, 5 assists. Hischier had a career-best 5"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "New Jersey win streak",
+    "value": 8,
+    "unit": "straight",
+    "text": "One point behind Carolina for 1st in the East"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Best team in the East?",
+    "sub": "Follow ScoreBuzz for every result"
+   }
+  ],
+  "fbtext": "😳 Devils 9, Rangers 2, at Madison Square Garden.\n\nNew Jersey scored six in the second period, Luke Evangelista had six points and Nico Hischier five. That's eight straight wins.\n\nAre the Devils the best team in the East? 👇\n\n#NJDevils #NYR #Reels"
+ },
+ {
+  "id": "s07-cfp-first-round",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "hype",
+  "fb": "2026-12-09T01:10:00",
+  "title": "College Football Playoff First Round Predictions 🏈 #CFP #shorts",
+  "thumb": {
+   "kicker": "College Football Playoff",
+   "big": "4",
+   "hook": "first-round *games*",
+   "sticker": "PREDICT",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 11.4,
+    "first": 1.0,
+    "step": 2.2,
+    "kicker": "CFP · First round · Dec 18-19",
+    "title": "Pick the winners",
+    "badge": "PREDICT",
+    "rows": [
+     {
+      "home": "BYU",
+      "homeAbbr": "BYU",
+      "hs": "?",
+      "away": "Indiana",
+      "awayAbbr": "IND",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+      "note": "Fri 8pm ET"
+     },
+     {
+      "home": "Tennessee",
+      "homeAbbr": "TENN",
+      "hs": "?",
+      "away": "Iowa",
+      "awayAbbr": "IOWA",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+      "note": "Sat 12pm ET"
+     },
+     {
+      "home": "Texas",
+      "homeAbbr": "TEX",
+      "hs": "?",
+      "away": "Boise State",
+      "awayAbbr": "BSU",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+      "note": "Sat 3:30pm ET"
+     },
+     {
+      "home": "Miami",
+      "homeAbbr": "MIA",
+      "hs": "?",
+      "away": "Texas Tech",
+      "awayAbbr": "TTU",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+      "note": "Sat 7:30pm ET"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "First-round byes",
+    "title": "Georgia · Utah · Notre Dame · Wake Forest",
+    "sub": "They play in the quarterfinals on 30 Dec and 1 Jan"
+   },
+   {
+    "type": "cta",
+    "dur": 3.0,
+    "title": "Who wins the title?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "fbtext": "🏈 The College Football Playoff first round is set.\n\nIndiana start their title defence at BYU on Friday 18 December, then Iowa at Tennessee, Boise State at Texas and Texas Tech at Miami on Saturday. Georgia, Utah, Notre Dame and Wake Forest have byes.\n\nPick your four winners 👇\n\n#CFP #CollegeFootball #Reels"
+ },
+ {
+  "id": "s08-ev-raptors-50",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "anthem",
+  "evergreen": true,
+  "venue": "Scotiabank Arena",
+  "yt": "2026-12-09T03:30:00",
+  "ytBrand": "7677948",
+  "fb": "2026-12-09T03:40:00",
+  "title": "Scottie Barnes 54: Every 50-Point Game in Raptors History 🔥 #shorts",
+  "description": "Scottie Barnes scored 54 points in the Toronto Raptors' 117-111 win over the Charlotte Hornets on 7 December 2026, tying Fred VanVleet's franchise record. Only six Raptors have scored 50 in a game: Barnes 54, VanVleet 54, DeMar DeRozan 52, Pascal Siakam 52, Vince Carter 51 and Terrence Ross 51. Barnes made 23 of 38 shots, a Raptors record for field goals, and scored 31 in the first half, tying Chris Bosh and DeRozan for the club record for a half. Records as of 8 December 2026.\n\nRaptors vs Hornets final score and NBA scores today: https://scorebuzz.net\n\n#ScottieBarnes #Raptors #NBA",
+  "tags": [
+   "scottie barnes",
+   "scottie barnes 54 points",
+   "raptors vs hornets",
+   "hornets vs raptors",
+   "raptors record",
+   "raptors 50 point games",
+   "fred vanvleet 54",
+   "demar derozan",
+   "vince carter",
+   "nba scores today",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Raptors · franchise record",
+   "big": "54",
+   "hook": "Barnes ties *the record*",
+   "sticker": "RECORD",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Toronto Raptors",
+    "title": "Only 6 Raptors have ever scored 50",
+    "sub": "Scottie Barnes just joined them"
+   },
+   {
+    "type": "list",
+    "dur": 6.0,
+    "label": "Most points in a game, Raptors history",
+    "title": "The 50-point club",
+    "rows": [
+     [
+      "54",
+      "Scottie Barnes",
+      "2026"
+     ],
+     [
+      "54",
+      "Fred VanVleet",
+      ""
+     ],
+     [
+      "52",
+      "DeMar DeRozan",
+      ""
+     ],
+     [
+      "52",
+      "Pascal Siakam",
+      ""
+     ],
+     [
+      "51",
+      "Vince Carter",
+      ""
+     ],
+     [
+      "51",
+      "Terrence Ross",
+      ""
+     ]
+    ],
+    "note": "As of 8 Dec 2026"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Barnes field goals v Charlotte",
+    "value": 23,
+    "unit": "made",
+    "text": "of 38 shots, a Raptors record"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "First-half points",
+    "value": 31,
+    "unit": "points",
+    "text": "ties Chris Bosh and DeMar DeRozan for a Raptors half"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "One free throw away",
+    "title": "Made the first, missed the second",
+    "sub": "55 would have been a new Raptors record"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Does Barnes get 55 one day?",
+    "sub": "Follow ScoreBuzz for every record"
+   }
+  ],
+  "fbtext": "🔥 Only six Raptors have ever scored 50 in a game. Scottie Barnes just joined the club with 54.\n\nThat ties Fred VanVleet's franchise record. He had a late free throw to break it outright and missed.\n\nWill Barnes break it this season? 👇\n\n#WeTheNorth #ScottieBarnes #Reels"
+ },
+ {
+  "id": "s09-curry-47",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "drama",
+  "venue": "Smoothie King Center",
+  "fb": "2026-12-09T06:10:00",
+  "title": "Stephen Curry 47 in His Return: Warriors 120-119 Pelicans 🏀 #shorts",
+  "thumb": {
+   "kicker": "NBA · Warriors at Pelicans",
+   "big": "47",
+   "hook": "Curry is *back*",
+   "sticker": "RETURN",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.5,
+    "kicker": "Stephen Curry",
+    "title": "Nine games out. Then 47 points.",
+    "sub": "Warriors at Pelicans, Monday"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Curry from three",
+    "value": 9,
+    "unit": "of 12",
+    "text": "He made his first seven"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "NBA · Monday",
+    "home": "Pelicans",
+    "homeAbbr": "NO",
+    "homeScore": 119,
+    "away": "Warriors",
+    "awayAbbr": "GS",
+    "awayScore": 120,
+    "status": "FINAL",
+    "note": "Warriors erased a 7-point deficit in the last 4:08",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Zion Williamson",
+    "title": "29 points, 9 rebounds",
+    "sub": "New Orleans led 105-100 with 6:49 left"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Can Curry carry the Warriors?",
+    "sub": "Follow ScoreBuzz for every result"
+   }
+  ],
+  "fbtext": "🔥 Stephen Curry missed nine games. In his first game back he scored 47.\n\nHe made his first seven threes, finished 9 of 12 from deep, and the Warriors came from seven down late to win 120-119 in New Orleans.\n\nIs Curry still the best shooter ever? 👇\n\n#DubNation #StephCurry #Reels"
+ }
+]

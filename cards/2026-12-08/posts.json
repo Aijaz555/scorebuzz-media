@@ -1,0 +1,408 @@
+[
+ {
+  "id": "01-sevilla-malaga",
+  "time": "2026-12-08T11:00:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "score",
+  "label": "LALIGA · MONDAY",
+  "home": "Sevilla",
+  "homeScore": 6,
+  "away": "Málaga",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+  "venue": "Ramón Sánchez Pizjuán Stadium",
+  "headline": "Six for Sevilla, still no win for Málaga",
+  "sub": "Rubén Vargas scored twice. Sevilla are 5th; Málaga are bottom with 0 wins in 15.",
+  "caption": "🔥 Sevilla 6–1 Málaga.\n\nRubén Vargas scored twice, and Suazo, Fofana, Peque Fernández and Isaac Romero also netted. Sevilla are 5th, while Málaga are still looking for their first LaLiga win after 15 games.\n\nCan Málaga stay up from here? 👇\n\n#SevillaFC #LaLiga #Sevilla"
+ },
+ {
+  "id": "02-fiorentina-cagliari",
+  "time": "2026-12-08T11:50:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "score",
+  "label": "SERIE A · MONDAY",
+  "home": "Fiorentina",
+  "homeScore": 3,
+  "away": "Cagliari",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+  "venue": "Stadio Artemio Franchi",
+  "headline": "Pellegrino turns it around for Fiorentina",
+  "sub": "Adopo 14'; Pellegrino 39', 44'; Inao Oulaï 90+2'. Cagliari's Paul Mendy was sent off late.",
+  "caption": "💜 Fiorentina 3–1 Cagliari.\n\nCagliari led through Michel Adopo, then Mateo Pellegrino scored twice in five minutes before half-time. Christ Inao Oulaï added the third in stoppage time.\n\nIs this the start of a Fiorentina revival? 👇\n\n#Fiorentina #SerieA #ACFFiorentina"
+ },
+ {
+  "id": "03-epl-bottom",
+  "time": "2026-12-08T13:30:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · BOTTOM FIVE AFTER 14 GAMES",
+  "headline": "Man United are in the drop zone",
+  "rows": [
+   [
+    "16",
+    "Fulham",
+    "13 pts"
+   ],
+   [
+    "17",
+    "Ipswich Town",
+    "12 pts"
+   ],
+   [
+    "18",
+    "Sunderland",
+    "12 pts"
+   ],
+   [
+    "19",
+    "Man United",
+    "11 pts"
+   ],
+   [
+    "20",
+    "Crystal Palace",
+    "8 pts"
+   ]
+  ],
+  "sub": "Ipswich stay out of the bottom three on goal difference. Palace are four points from safety.",
+  "caption": "😬 The Premier League relegation zone after 14 games.\n\nMan United are 19th on 11 points with two league wins all season. Sunderland beat Newcastle but are 18th on goal difference, and Crystal Palace are bottom on 8.\n\nWhich three go down? 👇\n\n#PremierLeague #MUFC #EPL"
+ },
+ {
+  "id": "04-ucl-top8",
+  "time": "2026-12-08T14:20:00",
+  "sport": "football",
+  "league": "ucl",
+  "kind": "list",
+  "label": "CHAMPIONS LEAGUE · AFTER 5 OF 8 GAMES",
+  "headline": "The race for the top eight",
+  "rows": [
+   [
+    "1",
+    "Real Madrid",
+    "15 pts"
+   ],
+   [
+    "2",
+    "Paris Saint-Germain",
+    "13 pts"
+   ],
+   [
+    "3",
+    "Como",
+    "12 pts"
+   ],
+   [
+    "4",
+    "Barcelona",
+    "12 pts"
+   ],
+   [
+    "5",
+    "Liverpool",
+    "12 pts"
+   ],
+   [
+    "6",
+    "Real Betis",
+    "12 pts"
+   ],
+   [
+    "7",
+    "Arsenal",
+    "11 pts"
+   ],
+   [
+    "8",
+    "Man City",
+    "10 pts"
+   ]
+  ],
+  "sub": "Top eight go straight to the last 16.",
+  "caption": "📊 Champions League top eight with three games to play.\n\nReal Madrid have won all five. Como and Betis are in the top six, and Barcelona host Man City tonight with both teams inside the top eight.\n\nWho finishes top? 👇\n\n#UCL #ChampionsLeague #Como"
+ },
+ {
+  "id": "05-barca-city",
+  "time": "2026-12-08T16:00:00",
+  "sport": "football",
+  "league": "ucl",
+  "kind": "score",
+  "label": "CHAMPIONS LEAGUE · TONIGHT",
+  "home": "Barcelona",
+  "homeScore": "",
+  "away": "Manchester City",
+  "awayScore": "",
+  "status": "3pm ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+  "venue": "Spotify Camp Nou",
+  "headline": "Barça have won 5 of 6 against City",
+  "sub": "Kick-off 20:00 GMT. Barcelona are 4th on 12 points, City 8th on 10.",
+  "caption": "🔵🔴 Barcelona v Man City tonight at 20:00 GMT (3pm ET).\n\nBarça have won five of their six Champions League meetings with City. They're 4th in the league phase, two points ahead of City in 8th.\n\nYour score prediction? 👇\n\n#FCBarcelona #ManCity #UCL"
+ },
+ {
+  "id": "06-villa-psg",
+  "time": "2026-12-08T16:50:00",
+  "sport": "football",
+  "league": "ucl",
+  "kind": "score",
+  "label": "CHAMPIONS LEAGUE · TONIGHT",
+  "home": "Aston Villa",
+  "homeScore": "",
+  "away": "Paris Saint-Germain",
+  "awayScore": "",
+  "status": "3pm ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+  "venue": "Villa Park",
+  "headline": "Villa host unbeaten PSG",
+  "sub": "Kick-off 20:00 GMT. PSG are 2nd and unbeaten in five; Villa are 11th on 9 points.",
+  "caption": "🦁 Aston Villa v PSG at Villa Park tonight, 20:00 GMT (3pm ET).\n\nPSG are 2nd and still unbeaten in this Champions League. A Villa win would lift them to 12 points, one behind the Parisians.\n\nCan Villa do it? 👇\n\n#AVFC #PSG #UCL"
+ },
+ {
+  "id": "07-united-leipzig",
+  "time": "2026-12-08T18:30:00",
+  "sport": "football",
+  "league": "ucl",
+  "kind": "score",
+  "label": "CHAMPIONS LEAGUE · TONIGHT",
+  "home": "Manchester United",
+  "homeScore": "",
+  "away": "RB Leipzig",
+  "awayScore": "",
+  "status": "3pm ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+  "venue": "Old Trafford",
+  "headline": "A big night at Old Trafford",
+  "sub": "Kick-off 20:00 GMT. United are 19th in the league phase on 7 points, Leipzig 23rd on 6.",
+  "caption": "🔴 Man United v RB Leipzig tonight at 20:00 GMT (3pm ET).\n\nUnited are 19th in the Premier League and 19th in the Champions League table. Leipzig are one point behind them in 23rd.\n\nWhat's your prediction? 👇\n\n#MUFC #RBLeipzig #UCL"
+ },
+ {
+  "id": "08-heisman-finalists",
+  "time": "2026-12-08T19:20:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "list",
+  "label": "COLLEGE FOOTBALL · HEISMAN TROPHY",
+  "headline": "The four Heisman finalists",
+  "rows": [
+   [
+    "WR",
+    "Jeremiah Smith",
+    "Ohio State"
+   ],
+   [
+    "QB",
+    "Devon Dampier",
+    "Utah"
+   ],
+   [
+    "QB",
+    "Gio Lopez",
+    "Wake Forest"
+   ],
+   [
+    "QB",
+    "Darian Mensah",
+    "Miami"
+   ]
+  ],
+  "sub": "Only five wide receivers have ever won the Heisman. Smith would be the sixth.",
+  "caption": "🏆 The Heisman finalists are in.\n\nOhio State receiver Jeremiah Smith is joined by three quarterbacks: Utah's Devon Dampier, Wake Forest's Gio Lopez and Miami's Darian Mensah. Only five receivers have ever won it.\n\nWho wins the Heisman? 👇\n\n#Heisman #CollegeFootball #GoBucks"
+ },
+ {
+  "id": "09-seahawks-cowboys",
+  "time": "2026-12-08T21:00:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL · MONDAY NIGHT FOOTBALL",
+  "home": "Seattle Seahawks",
+  "homeScore": 36,
+  "away": "Dallas Cowboys",
+  "awayScore": 10,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+  "venue": "Lumen Field",
+  "headline": "Seattle run all over Dallas",
+  "sub": "Charbonnet 111 yards, 2 TD. Seattle scored on all five first-half drives and forced three Prescott turnovers.",
+  "caption": "🏈 Seahawks 36, Cowboys 10.\n\nZach Charbonnet ran for 111 yards and two TDs, AJ Barner added two tush-push scores, and Seattle had four rushing TDs for the first time since 2014. Dak Prescott threw two picks and lost a fumble.\n\nAre the Seahawks a playoff team? 👇\n\n#Seahawks #GoHawks #MNF"
+ },
+ {
+  "id": "10-nfl-playoff-picture",
+  "time": "2026-12-08T22:40:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "list",
+  "label": "NFL · NFC PLAYOFF PICTURE AFTER WEEK 13",
+  "headline": "If the season ended today",
+  "rows": [
+   [
+    "1",
+    "San Francisco 49ers",
+    "11-1"
+   ],
+   [
+    "2",
+    "Chicago Bears",
+    "10-2"
+   ],
+   [
+    "3",
+    "New York Giants",
+    "7-4-1"
+   ],
+   [
+    "4",
+    "Carolina Panthers",
+    "6-6"
+   ],
+   [
+    "5",
+    "Detroit Lions",
+    "9-3"
+   ],
+   [
+    "6",
+    "Minnesota Vikings",
+    "9-3"
+   ],
+   [
+    "7",
+    "Green Bay Packers",
+    "7-5"
+   ]
+  ],
+  "sub": "Seattle and the LA Rams are both 7-5 and just outside. Seeds per ESPN after Monday night.",
+  "caption": "📊 The NFC playoff picture after Week 13.\n\nThe 49ers (11-1) hold the No. 1 seed, the 6-6 Panthers lead the NFC South, and Seattle (7-5) are first out after Monday's win, level with the Packers and Rams.\n\nWho's your NFC Super Bowl pick? 👇\n\n#NFL #49ers #NFLPlayoffs"
+ },
+ {
+  "id": "11-nhl-streaks",
+  "time": "2026-12-09T00:20:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "list",
+  "label": "NHL · WIN STREAKS",
+  "headline": "Two teams, eight straight wins",
+  "rows": [
+   [
+    "NJ",
+    "Devils: 9-2 at the Rangers",
+    "W8"
+   ],
+   [
+    "COL",
+    "Avalanche: 2-1 SO at the Islanders",
+    "W8"
+   ],
+   [
+    "MIN",
+    "Wild: top of the West, 48 pts",
+    "W3"
+   ],
+   [
+    "CAR",
+    "Hurricanes: top of the East, 47 pts",
+    "W1"
+   ]
+  ],
+  "sub": "The Devils (46 pts) are one point behind Carolina. Colorado go for nine in St. Louis on Tuesday.",
+  "caption": "🏒 The Devils and Avalanche have both won eight in a row.\n\nNew Jersey hammered the Rangers 9-2 and sit one point behind Carolina in the East. Colorado beat the Islanders in a shootout and visit St. Louis tonight.\n\nWhich streak lasts longer? 👇\n\n#NJDevils #GoAvsGo #NHL"
+ },
+ {
+  "id": "12-nba-cup-semis",
+  "time": "2026-12-09T02:00:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "list",
+  "label": "NBA CUP · SEMIFINALS TONIGHT",
+  "headline": "Two games from the NBA Cup final",
+  "rows": [
+   [
+    "7pm ET",
+    "Celtics (15-8) at Hawks (14-8)",
+    "Prime"
+   ],
+   [
+    "9:30pm ET",
+    "Spurs (19-5) at Grizzlies (16-8)",
+    "Prime"
+   ]
+  ],
+  "sub": "Both semifinals are on Prime Video. The winners meet in the NBA Cup final.",
+  "caption": "🏆 NBA Cup semifinal night.\n\nThe Celtics visit the Hawks at 7pm ET, then the 19-5 Spurs go to Memphis at 9:30pm ET. Both games are on Prime Video.\n\nWho reaches the final? 👇\n\n#NBACup #NBA #Spurs"
+ },
+ {
+  "id": "13-barnes-54",
+  "time": "2026-12-09T02:50:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · MONDAY",
+  "home": "Toronto Raptors",
+  "homeScore": 117,
+  "away": "Charlotte Hornets",
+  "awayScore": 111,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+  "venue": "Scotiabank Arena",
+  "headline": "Scottie Barnes drops 54",
+  "sub": "23 made shots, a Raptors record. His 54 ties Fred VanVleet's franchise scoring mark.",
+  "caption": "🔥 Scottie Barnes scored 54 as the Raptors beat the Hornets 117-111.\n\nThat ties Fred VanVleet's Raptors record. He made 23 shots, a franchise record, and missed a late free throw that would have broken the points record outright.\n\nBest Raptors performance ever? 👇\n\n#WeTheNorth #Raptors #NBA"
+ },
+ {
+  "id": "14-ufc-335",
+  "time": "2026-12-09T04:30:00",
+  "sport": "mma",
+  "league": "ufc",
+  "kind": "list",
+  "label": "UFC 335 · SATURDAY · LAS VEGAS",
+  "headline": "Oliveira v Lopes headlines UFC 335",
+  "rows": [
+   [
+    "LW",
+    "Charles Oliveira v Diego Lopes",
+    "Main"
+   ],
+   [
+    "HW",
+    "Sergei Pavlovich v Alex Pereira",
+    ""
+   ],
+   [
+    "FLY",
+    "Brandon Moreno v Charles Johnson",
+    ""
+   ],
+   [
+    "CW",
+    "King Green v Jared Gordon",
+    ""
+   ]
+  ],
+  "sub": "At T-Mobile Arena on Saturday 12 December.",
+  "caption": "🥊 UFC 335 is this Saturday at T-Mobile Arena.\n\nCharles Oliveira meets Diego Lopes at lightweight in the main event, and Alex Pereira takes on Sergei Pavlovich at heavyweight.\n\nWho wins the main event? 👇\n\n#UFC335 #UFC #Oliveira"
+ },
+ {
+  "id": "15-f1-abu-dhabi-2040",
+  "time": "2026-12-09T05:20:00",
+  "sport": "racing",
+  "league": "f1",
+  "kind": "headline",
+  "label": "FORMULA 1 · CALENDAR",
+  "headline": "Abu Dhabi stays on the F1 calendar until 2040",
+  "sub": "The new deal was announced on finale weekend. Max Verstappen won Sunday's race.",
+  "venue": "Yas Marina Circuit",
+  "caption": "🏁 The Abu Dhabi Grand Prix will stay on the F1 calendar until 2040 under a new deal.\n\nAbu Dhabi hosted this year's season finale on Sunday, won by Max Verstappen.\n\nShould Abu Dhabi stay the finale? 👇\n\n#F1 #AbuDhabiGP #Formula1"
+ }
+]
