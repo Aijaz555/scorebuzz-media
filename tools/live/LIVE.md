@@ -1185,3 +1185,6 @@ the layout and clicks Go Live himself.
   slot's stream starts waiting on YouTube, the manager sends the owner a push notification at once:
   "Waiting for Go Live: <matchup> (<league>), kick-off HH:MM PKT. Studio → Manage → open it → Vertical canvas → Fit to phone
   width → Go Live. Auto go-live at HH:MM PKT." One notification per stream; several starting together go in one message.
+- 8 Dec 2026 (owner: "why dont u schedule stream first so i can set mobile layout", about the AFC Champions League Elite):
+  `acle` added to `streams.mainFirst`, so its games get main-channel manual (vertical) slots like the other top competitions.
+  Al Ahli v Shabab Al Ahli moved by hand from Slot 9 (Extra, Auto-start on) to Slot 3 (main, manual), waiting from 17:15 UTC.
