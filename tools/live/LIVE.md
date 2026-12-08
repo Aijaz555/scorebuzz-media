@@ -1193,3 +1193,4 @@ the layout and clicks Go Live himself.
 - 8 Dec 2026 (owner): FIFA U-17 World Cup added as `u17wc` (ESPN soccer/fifa.world.u17): feed, app/center pages, theme
   (navy/gold), local titles, streams.leagues, centerLeagues and mainFirst, so the semi-finals (10 Dec) and final go to main on
   manual vertical slots. Titles keep "U17" in the team names ("Spain U17 vs Senegal U17 Live Score | FIFA U-17 World Cup ...").
+- 8 Dec 2026 16:42 UTC run: planner assigned Slot 6 Boreham Wood-Sutton Utd (National League) 18:30 on ScoreBuzz Extra. Streamcheck Slots 4, 7 correct. Waiting alerts sent for Slots 1, 2 (16:47) and 3 (17:17). Thumbnails Slots 1, 2 (16:48), 3, 8 (17:20). Precheck Slot 8 ok. Backup go-live 17:30/17:35: Slots 1, 2 already live (owner clicked). End watch had nothing to stop.
