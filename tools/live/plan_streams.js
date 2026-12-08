@@ -329,8 +329,13 @@ async function games(extra) {
     if (CH && !c) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'channels full' }); continue; }
     // an all-games board has no kick-off in its note, so yt_golive.js can't put it live: keep it off manualGoLive slots
     // (YouTube Auto-start off) while another free project exists (7 Dec 2026: the NBA board was about to land on Slot 1)
-    const mi = g.board ? free.findIndex((x) => !(cfg.manualGoLive || []).map(String).includes(x.key)) : 0;
-    const p = mi > 0 ? free.splice(mi, 1)[0] : free.shift();
+    // owner, 8 Dec 2026 ("big games tonight, want to make sure all have mobile ready streams"): a game going to the MAIN channel
+    // takes a manualGoLive slot first (Auto-start off: the owner can set the vertical layout); games for Extra and boards take
+    // an ordinary slot first. Games are placed in rank order, so the biggest main-channel games get the manual slots.
+    const MG = (cfg.manualGoLive || []).map(String), toMain = !!(c && MAIN && c.id === MAIN.id && !g.board);
+    let mi = free.findIndex((x) => toMain ? MG.includes(x.key) : !MG.includes(x.key));
+    if (mi < 0) mi = 0;
+    const p = free.splice(mi, 1)[0];
     if (!p) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'no free project' }); continue; }
     occupied++;
     if (c) { chAdded.set(c, (chAdded.get(c) || 0) + 1); if (isUS(g.league)) usAdded.set(c, (usAdded.get(c) || 0) + 1); }
