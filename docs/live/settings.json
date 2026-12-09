@@ -83,54 +83,6 @@
      "SJ leads series 1-0"
     ]
    }
-  },
-  "8": {
-   "league": "nba",
-   "event": "401937080",
-   "note": "Memphis Grizzlies vs San Antonio Spurs, 2026-12-09T02:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Grizzlies 16-8, Spurs 19-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "16-8",
-       "a": "19-5"
-      },
-      {
-       "k": "West seed",
-       "h": "5th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLW",
-       "a": "WWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "16-8 v 19-5",
-     "5th v 1st in the West"
-    ]
-   }
   }
  },
  "fit": {
