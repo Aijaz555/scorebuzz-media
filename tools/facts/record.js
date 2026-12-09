@@ -4,7 +4,7 @@ const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path'), { spawn, execFileSync } = require('child_process');
 const [dir, out] = process.argv.slice(2), arg = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const F = JSON.parse(fs.readFileSync(path.join(dir, 'timed.json'), 'utf8')), FPS = 30, W = 1920, H = 1080;
-const html = 'file://' + path.join(__dirname, 'facts.html');
+const html = 'file://' + path.join(__dirname, arg('--page') || 'desk.html');      // desk.html = broadcast package (v2); facts.html = first flat version
 async function page(browser) {
   const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   await ctx.addInitScript((f) => { window.FACTS = f; }, F);

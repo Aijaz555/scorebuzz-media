@@ -35,9 +35,10 @@
  "scenes": [
   {
    "type": "intro",
-   "kicker": "RECORD WATCH · THE COUNTDOWN",
+   "kicker": "RECORD WATCH: THE COUNTDOWN",
    "title": "7 NBA RECORDS THAT MAY <em>NEVER</em> BE BROKEN",
-   "sub": "The numbers, who set them, and why nobody has come close since."
+   "sub": "The numbers, who set them, and why nobody has come close since.",
+   "title2": "NBA RECORDS THAT MAY <em>NEVER</em> BE BROKEN"
   },
   {
    "type": "rec",

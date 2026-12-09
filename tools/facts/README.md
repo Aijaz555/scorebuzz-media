@@ -13,3 +13,13 @@ Owner's idea (9 Dec 2026): videos about interesting facts and records for sports
 
 Rules kept: no footage, no photos, no logos (numbers, bars and type only); the strip above the ticker says so. Every figure is
 checked against a named source before it goes in; ticker facts must not give away records still to come in the countdown.
+
+## Two looks
+
+- `desk.html` (default): broadcast package in the sports-network tradition: red, black, white and yellow, a studio backdrop
+  (video wall, light beams, floor grid), slanted metallic straps, a stat board, the countdown rundown, a bottom-line ticker and
+  a wipe between records. An original design: no network's logos, names or marks.
+- `facts.html`: the first, flat navy look. Use it with `--page facts.html`.
+
+`desk.html` takes about three times as long to film as `facts.html` (blur and blend effects): allow 15 to 20 minutes for a
+3.5 minute video.
