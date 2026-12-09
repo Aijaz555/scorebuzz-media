@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8">
+<!-- Thumbnail for a facts countdown (1280x720). ?big=100&unit=POINTS IN ONE GAME&n=7&l1=NBA RECORDS&l2=NEVER&l3=BROKEN? -->
+<style>
+@font-face{font-family:BC;font-weight:700;src:url(../recap/fonts/barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:BC;font-weight:800;src:url(../recap/fonts/barlow-condensed-latin-800-normal.woff2)}
+*{margin:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#0B0B0E;color:#fff;font-family:BC,Impact,sans-serif}
+#set{position:absolute;inset:0;background:radial-gradient(1000px 620px at 72% 30%,#7A0F18 0%,#2A070B 46%,#0B0B0E 82%)}
+#wall{position:absolute;left:-80px;top:-20px;width:1500px;height:520px;display:grid;grid-template-columns:repeat(6,1fr);gap:10px;opacity:.55;filter:blur(1px)}
+#wall i{border:2px solid rgba(255,255,255,.1);background:linear-gradient(160deg,rgba(255,60,70,.3),rgba(40,10,14,.35) 55%,rgba(255,255,255,.06))}
+#wall i:nth-child(3n){background:linear-gradient(200deg,rgba(255,255,255,.16),rgba(120,12,20,.3) 60%,rgba(0,0,0,.3))}
+#shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,6,8,.94) 0%,rgba(6,6,8,.78) 40%,rgba(6,6,8,.05) 72%),linear-gradient(0deg,rgba(0,0,0,.75),transparent 40%)}
+.slab{position:absolute;right:-70px;top:-40px;width:640px;height:820px;background:linear-gradient(180deg,#F5222F,#B10A14 55%,#6E040B);transform:skewX(-12deg);box-shadow:-18px 0 0 #fff,-30px 0 0 #FFD21F,-60px 0 60px rgba(0,0,0,.6)}
+.big{position:absolute;right:6px;top:110px;width:560px;text-align:center;font:800 360px/1 BC;letter-spacing:-6px;background:linear-gradient(180deg,#fff 35%,#D5D8DF 78%,#A3A8B3);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(9px 9px 0 rgba(0,0,0,.45))}
+.unit{position:absolute;right:44px;top:478px;width:500px;text-align:center;background:linear-gradient(180deg,#FFE34D,#F2B800);color:#111;font:800 50px/80px BC;letter-spacing:1px;transform:skewX(-12deg);box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.unit span{display:block;transform:skewX(12deg)}
+.left{position:absolute;left:54px;top:70px;width:640px}
+.tag{display:inline-block;background:#fff;color:#111;font:800 62px/88px BC;padding:0 24px 0 0;transform:skewX(-12deg)}
+.tag b{display:inline-block;background:linear-gradient(180deg,#F5222F,#A50912);color:#fff;padding:0 26px;margin-right:22px;font-weight:800}
+.tag span{display:inline-block;transform:skewX(12deg)}.tag b span{transform:skewX(12deg)}
+h1{font:800 178px/0.92 BC;margin-top:40px;text-shadow:0 8px 0 rgba(0,0,0,.55),0 0 50px rgba(0,0,0,.6)}
+h1 em{font-style:normal;color:#FFD21F;display:block}
+.site{position:absolute;left:54px;bottom:40px;font:800 40px/1 BC;letter-spacing:3px;color:#fff}.site b{color:#FFD21F}
+</style>
+<div id="set"><div id="wall"></div></div><div id="shade"></div>
+<div class="slab"></div><div class="big" id="big"></div><div class="unit"><span id="unit"></span></div>
+<div class="left"><div class="tag"><b><span id="n"></span></b><span id="l1"></span></div><h1><span id="l2"></span><em id="l3"></em></h1></div>
+<div class="site">SCORE<b>BUZZ</b>.NET</div>
+<script>
+var q=new URLSearchParams(location.search);['big','unit','n','l1','l2','l3'].forEach(function(k){document.getElementById(k).textContent=q.get(k)||''});
+document.getElementById('wall').innerHTML=new Array(19).join('<i></i>');
+</script>
