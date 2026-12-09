@@ -1256,3 +1256,17 @@ Champions League games follow the usual rules):
   cards, but no full play-by-play and few club crests. Planner: a game that has already kicked off (or starts within 5 minutes)
   takes an ordinary Auto-start slot even when it is a main-channel top game, so it is on air at once.
 
+## Tonight only: Serie B on main, the smaller Champions League games on Extra (owner, 9 Dec 2026 22:06 PKT)
+Owner: "put all serie b games live on main channel and switch low rank champions league games to extra, we got good views for
+serie b yesterday". This overrides, for tonight, the rule that Champions League games never go to ScoreBuzz Extra.
+- The five Serie B games are on the main channel: Slot 5 Palermo-Cremonese (already there), and Slots 6 Verona-Avellino (17:30
+  UTC), 8 Arezzo-Cesena, 9 Catanzaro-Virtus Entella, 14 Empoli-Sudtirol (18:30 UTC) moved from Extra by hand at ~17:15 UTC
+  (schedule cancelled, destination changed to the main channel, scheduled again; settings.slots[N].ch = main).
+- `streams.tonight` (until 23:00 UTC): `mainWait: ["ucl"]`, `mainWaitMinutes: 85`. The seven 20:00 UTC Champions League games take
+  the main places that are free once the four AFC Champions League Two streams have ended (~17:55 UTC), biggest game first
+  (manual Go Live slots); the rest are listed as "waiting for a main-channel place" until 85 minutes before kick-off, so the
+  18:41 UTC run sends them to ScoreBuzz Extra. Expected: three on main (with Slots 1, 2 and the five Serie B games that makes
+  ten), four on Extra.
+- FOR THE HOURLY MANAGER: carry the planner's actions out as they come. Do not hold a Champions League game back from Extra
+  tonight and do not move one to main later; that is what the owner asked for.
+

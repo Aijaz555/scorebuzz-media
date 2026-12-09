@@ -390,7 +390,7 @@
    "league": "serieb",
    "event": "401899503",
    "note": "Hellas Verona vs US Avellino, 2026-12-09T18:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
    "angle": {
     "tag": "Serie B",
@@ -730,7 +730,7 @@
    "league": "serieb",
    "event": "401899509",
    "note": "Arezzo vs Cesena, 2026-12-09T19:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
    "angle": {
     "tag": "Serie B",
@@ -916,7 +916,7 @@
    "league": "serieb",
    "event": "401899505",
    "note": "Catanzaro vs Virtus Entella, 2026-12-09T19:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
    "angle": {
     "tag": "Relegation fight",
@@ -1102,7 +1102,7 @@
    "league": "serieb",
    "event": "401899504",
    "note": "Empoli vs Sudtirol, 2026-12-09T19:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
    "angle": {
     "tag": "Serie B",
@@ -1885,21 +1885,12 @@
    "on": true
   },
   "tonight": {
-   "note": "Owner, 9 Dec 2026 02:00 PKT: 'cover all nba and nhl games on main channel today, all can be covered easily. Run all games nhl stream on extra & if there is any football games'. Until 'until': every NBA and NHL game on the main channel (YouTube allows 10 at a time; a game that finds main full waits for a place while its start is more than mainWaitMinutes away, then takes Extra so it is never missed), the NHL all-games board on ScoreBuzz Extra, football on Extra first. Expires by itself; safe to delete after 9 Dec.",
-   "until": "2026-12-09T07:30:00Z",
-   "soccerExtra": true,
-   "boards": [
-    {
-     "league": "nhl",
-     "rank": "nba",
-     "ch": "overflow"
-    }
-   ],
+   "note": "Owner, 9 Dec 2026 22:06 PKT: 'put all serie b games live on main channel and switch low rank champions league games to extra, we got good views for serie b yesterday'. Tonight only: the five Serie B games are on the main channel (Slots 5, 6, 8, 9, 14; the four that were scheduled on Extra were moved by hand). The 20:00 UTC Champions League games take the main places that are left, biggest game first; the ones that find main full wait (mainWait) until 85 minutes before kick-off and then go to ScoreBuzz Extra. This is the owner's wish for tonight: do NOT hold those games back for a main place or move them to main later. Expires by itself; safe to delete after 9 Dec.",
+   "until": "2026-12-09T23:00:00Z",
    "mainWait": [
-    "nba",
-    "nhl"
+    "ucl"
    ],
-   "mainWaitMinutes": 35
+   "mainWaitMinutes": 85
   }
  },
  "gsScores": true,
