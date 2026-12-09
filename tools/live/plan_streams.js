@@ -315,6 +315,15 @@ async function games(extra) {
     // still far enough away: leave it for the next run instead of putting it on ScoreBuzz Extra
     if (TN && MAIN && OVER && !g.board && Array.isArray(TN.mainWait) && TN.mainWait.includes(g.league) && g.state === 'pre'
       && new Date(g.start).getTime() - now > (TN.mainWaitMinutes || 35) * MIN && MAIN.max && chUsed(MAIN) >= MAIN.max) {
+      // streams.tonight.mainWaitHold (9 Dec 2026 22:06 PKT, Champions League games that end up on Extra): the game will need a
+      // stream later, so keep it one now: an ordinary (Auto-start) project, one of the concurrent streams and one of Extra's
+      // places are left unused by the smaller games placed after it. Otherwise it found only manual Go Live projects free
+      // and waited on Extra, where the backup go-live is unproven.
+      if (TN.mainWaitHold) {
+        const mgh = (cfg.manualGoLive || []).map(String), hi = free.findIndex((x) => !mgh.includes(x.key));
+        if (hi >= 0) free.splice(hi, 1);
+        occupied++; chAdded.set(OVER, (chAdded.get(OVER) || 0) + 1);
+      }
       skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'waiting for a main-channel place' }); continue;
     }
     // at the cap, a game from the main leagues takes the place of a free-slot ("fill") stream: one that has not started yet

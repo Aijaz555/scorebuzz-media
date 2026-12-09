@@ -1890,7 +1890,8 @@
    "mainWait": [
     "ucl"
    ],
-   "mainWaitMinutes": 85
+   "mainWaitMinutes": 85,
+   "mainWaitHold": true
   }
  },
  "gsScores": true,

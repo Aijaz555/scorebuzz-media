@@ -1269,4 +1269,10 @@ serie b yesterday". This overrides, for tonight, the rule that Champions League 
   ten), four on Extra.
 - FOR THE HOURLY MANAGER: carry the planner's actions out as they come. Do not hold a Champions League game back from Extra
   tonight and do not move one to main later; that is what the owner asked for.
+- `streams.tonight.mainWaitHold: true`: each waiting Champions League game keeps an ordinary (Auto-start) project, one of the 16
+  concurrent streams and one of Extra's places for itself, so the smaller games placed after it cannot take them and it does not
+  end up on a manual Go Live project on Extra. Simulated: 17:41 UTC all seven wait (the four AFC streams still count on main);
+  after those stop, Arsenal-Real Madrid, Liverpool-Porto, Dortmund-Inter take main (Slots 3, 10, 11, manual, 19:00 UTC); the
+  18:41 UTC run puts LASK-Fenerbahce, Lens-Bodo/Glimt, PSV-Atlético, Stuttgart-Lille on Extra (ordinary slots, 19:30 UTC).
+- All four Serie B moves done 17:09 UTC (Slots 6, 8, 9, 14 scheduled again with the main channel as destination).
 
