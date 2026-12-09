@@ -477,6 +477,103 @@
   "fbtext": "🔮 Nine Champions League games today, headlined by Arsenal v Real Madrid and Liverpool v Porto.\n\nBetis v Como kicks off at 17:45 GMT (12:45pm ET), the rest at 20:00 GMT (3pm ET).\n\nYour score predictions? 👇\n\n#UCL #ChampionsLeague #Arsenal #Reels"
  },
  {
+  "id": "s05-nba-cup-final",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "anthem",
+  "venue": "FedExForum",
+  "yt": "2026-12-09T20:45:00",
+  "ytBrand": "7677948",
+  "fb": "2026-12-09T21:20:00",
+  "title": "Celtics vs Spurs: NBA Cup Final Set After Tatum 33, Wemby 35 🏆 #shorts",
+  "description": "The Boston Celtics and San Antonio Spurs will meet in the 2026 NBA Cup final. Jayson Tatum scored 33 points with a season-high seven 3-pointers as the Celtics beat the Atlanta Hawks 111-97 to reach the NBA Cup final for the first time, and Victor Wembanyama had 35 points and 14 rebounds as the Spurs beat the Memphis Grizzlies 109-91. The final is on Friday 11 December at 8pm ET at Hinkle Fieldhouse in Indianapolis, streamed on Prime Video.\n\nCeltics vs Spurs live score and NBA scores: https://scorebuzz.net\n\n#Celtics #Spurs #NBACup",
+  "tags": [
+   "celtics vs spurs",
+   "spurs vs celtics",
+   "nba cup final",
+   "nba cup 2026",
+   "celtics vs hawks",
+   "spurs vs grizzlies",
+   "jayson tatum",
+   "victor wembanyama",
+   "nba cup semifinals",
+   "nba scores today",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NBA Cup · final set",
+   "big": "FRI",
+   "hook": "Celtics v *Spurs*",
+   "sticker": "FINAL",
+   "teams": [
+    "BOS",
+    "SA"
+   ],
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA Cup",
+    "title": "Celtics v Spurs for the NBA Cup",
+    "sub": "Here's how they got there"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "Semifinal 1 · Atlanta",
+    "home": "Hawks",
+    "homeAbbr": "ATL",
+    "homeScore": 97,
+    "away": "Celtics",
+    "awayAbbr": "BOS",
+    "awayScore": 111,
+    "status": "FINAL",
+    "note": "Tatum 33 pts, season-high 7 threes",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "Semifinal 2 · Memphis",
+    "home": "Grizzlies",
+    "homeAbbr": "MEM",
+    "homeScore": 91,
+    "away": "Spurs",
+    "awayAbbr": "SA",
+    "awayScore": 109,
+    "status": "FINAL",
+    "note": "Wembanyama 35 pts, 14 reb",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Boston in the NBA Cup",
+    "value": 1,
+    "unit": "st final",
+    "text": "The Celtics' first trip to the NBA Cup final"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "The final",
+    "title": "Friday, 8pm ET",
+    "sub": "Hinkle Fieldhouse, Indianapolis · Prime Video"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Celtics or Spurs?",
+    "sub": "Follow ScoreBuzz for every result"
+   }
+  ],
+  "fbtext": "🏆 The NBA Cup final is set: Celtics v Spurs.\n\nJayson Tatum hit seven 3-pointers in a 33-point night as Boston beat Atlanta 111–97, and Victor Wembanyama had 35 and 14 as San Antonio beat Memphis 109–91. The final is Friday at 8pm ET in Indianapolis.\n\nWho lifts the Cup? 👇\n\n#Celtics #Spurs #NBACup #Reels"
+ },
+ {
   "id": "s07-ev-nhl-win-streaks",
   "sport": "nhl",
   "league": "nhl",
