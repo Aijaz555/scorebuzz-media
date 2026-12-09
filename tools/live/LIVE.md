@@ -1277,3 +1277,9 @@ serie b yesterday". This overrides, for tonight, the rule that Champions League 
 - All four Serie B moves done 17:09 UTC (Slots 6, 8, 9, 14 scheduled again with the main channel as destination).
 
 - 9 Dec 2026 16:42 UTC run: planner started 4 AFC Champions League Two games (kicked off 16:00) on ScoreBuzz at 16:44: Slots 15 Al-Rayyan-Al Taawoun, 17 Al Wahda-Nasaf, 20 Al-Khaldiya-Kuwait SC, Main Al-Nahda-Al-Faisaly; scheduled Serie B 18:30: Slot 5 Palermo-Cremonese (ScoreBuzz), 8 Arezzo-Cesena, 9 Catanzaro-Virtus Entella, 14 Empoli-Sudtirol (Extra). Skipped Sevilla (W)-Granada (W) (channels full). live_thumbs.js has no "main" slot (Main's game sits in settings.pin): made its card by copying pin into slots.main temporarily. Thumbnails: ACL2 streams ~3 min after live; Slots 1, 2 (UCL, waiting) needed a second workflow run (first login refused "not properly authorized", the second set them) ~20 min after start; Slots 6, 7 ~2 min after live. Waiting alert sent for Slots 1, 2 (16:46). Backup go-live 17:30 and 17:35: "no waiting broadcast" both times (Slots 1, 2 LIVE on LiveReacting since 16:45 with a viewer: owner had clicked). Streamcheck Slot 4 correct; precheck Slot 4 ok (status; preview = custom thumbnail). End watch had nothing to stop.
+- 22:46 PKT (owner: "why VERONA VS AVELLINO LIVE without setting mobile layout?"): the Serie B moves had kept their Auto-start
+  projects, so Verona-Avellino (Slot 6) went live on main at 17:30 UTC without the phone layout. The four 19:00 UTC games were
+  moved again at ~17:52 UTC to manual Go Live projects: Slot 12 Palermo-Cremonese, 13 Arezzo-Cesena, 16 Catanzaro-Virtus
+  Entella, 18 Empoli-Sudtirol (main channel, waiting from 18:00 UTC; phone layout and Go Live set in the owner's Chrome).
+  Slots 5, 8, 9, 14 are free again.
+

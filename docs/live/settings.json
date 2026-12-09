@@ -200,192 +200,6 @@
     ]
    }
   },
-  "5": {
-   "league": "serieb",
-   "event": "401899501",
-   "note": "Palermo vs Cremonese, 2026-12-09T19:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "angle": {
-    "tag": "Serie B",
-    "strap": "1st v 11th in the Serie B",
-    "mod": {
-     "type": "table",
-     "title": "Serie B · as it stands",
-     "h": "2923",
-     "a": "4050",
-     "rows": [
-      {
-       "id": "2923",
-       "n": "Palermo",
-       "p": 15,
-       "gd": 16,
-       "gf": 35,
-       "pts": 34
-      },
-      {
-       "id": "2573",
-       "n": "Modena",
-       "p": 16,
-       "gd": 17,
-       "gf": 29,
-       "pts": 33
-      },
-      {
-       "id": "3991",
-       "n": "Mantova",
-       "p": 16,
-       "gd": 9,
-       "gf": 27,
-       "pts": 29
-      },
-      {
-       "id": "3346",
-       "n": "Ascoli",
-       "p": 16,
-       "gd": 8,
-       "gf": 27,
-       "pts": 26
-      },
-      {
-       "id": "3988",
-       "n": "Carrarese",
-       "p": 16,
-       "gd": 3,
-       "gf": 18,
-       "pts": 25
-      },
-      {
-       "id": "4055",
-       "n": "Avellino",
-       "p": 15,
-       "gd": 8,
-       "gf": 23,
-       "pts": 23
-      },
-      {
-       "id": "3956",
-       "n": "Pisa",
-       "p": 16,
-       "gd": 3,
-       "gf": 24,
-       "pts": 23
-      },
-      {
-       "id": "3337",
-       "n": "Cesena",
-       "p": 15,
-       "gd": 2,
-       "gf": 20,
-       "pts": 22
-      },
-      {
-       "id": "4059",
-       "n": "Benevento",
-       "p": 16,
-       "gd": 5,
-       "gf": 25,
-       "pts": 22
-      },
-      {
-       "id": "2734",
-       "n": "Sampdoria",
-       "p": 16,
-       "gd": -6,
-       "gf": 18,
-       "pts": 20
-      },
-      {
-       "id": "4050",
-       "n": "Cremonese",
-       "p": 15,
-       "gd": 1,
-       "gf": 17,
-       "pts": 19
-      },
-      {
-       "id": "11139",
-       "n": "Sudtirol",
-       "p": 15,
-       "gd": -3,
-       "gf": 16,
-       "pts": 19
-      },
-      {
-       "id": "119",
-       "n": "Verona",
-       "p": 15,
-       "gd": 3,
-       "gf": 24,
-       "pts": 18
-      },
-      {
-       "id": "3952",
-       "n": "Padova",
-       "p": 16,
-       "gd": -7,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "3257",
-       "n": "Catanzaro",
-       "p": 15,
-       "gd": -7,
-       "gf": 20,
-       "pts": 16
-      },
-      {
-       "id": "3975",
-       "n": "Juve Stabia",
-       "p": 16,
-       "gd": -4,
-       "gf": 19,
-       "pts": 16
-      },
-      {
-       "id": "3345",
-       "n": "Arezzo",
-       "p": 15,
-       "gd": -16,
-       "gf": 11,
-       "pts": 15
-      },
-      {
-       "id": "11137",
-       "n": "Virtus Entella",
-       "p": 15,
-       "gd": -5,
-       "gf": 14,
-       "pts": 14
-      },
-      {
-       "id": "120",
-       "n": "Vicenza",
-       "p": 16,
-       "gd": -14,
-       "gf": 19,
-       "pts": 12
-      },
-      {
-       "id": "2574",
-       "n": "Empoli",
-       "p": 15,
-       "gd": -13,
-       "gf": 15,
-       "pts": 11
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Serie B",
-    "headline": [
-     "1st v 11th",
-     "15 points apart"
-    ]
-   }
-  },
   "6": {
    "league": "serieb",
    "event": "401899503",
@@ -726,7 +540,214 @@
     ]
    }
   },
-  "8": {
+  "15": {
+   "league": "acl2",
+   "event": "401912684",
+   "note": "Al-Rayyan SC vs Al Taawoun, 2026-12-09T16:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
+  },
+  "17": {
+   "league": "acl2",
+   "event": "401912686",
+   "note": "Al Wahda FC vs FC Nasaf, 2026-12-09T16:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
+  },
+  "20": {
+   "league": "acl2",
+   "event": "401912687",
+   "note": "Al-Khaldiya SC vs Kuwait SC, 2026-12-09T16:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
+  },
+  "12": {
+   "league": "serieb",
+   "event": "401899501",
+   "note": "Palermo vs Cremonese, 2026-12-09T19:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "angle": {
+    "tag": "Serie B",
+    "strap": "1st v 11th in the Serie B",
+    "mod": {
+     "type": "table",
+     "title": "Serie B · as it stands",
+     "h": "2923",
+     "a": "4050",
+     "rows": [
+      {
+       "id": "2923",
+       "n": "Palermo",
+       "p": 15,
+       "gd": 16,
+       "gf": 35,
+       "pts": 34
+      },
+      {
+       "id": "2573",
+       "n": "Modena",
+       "p": 16,
+       "gd": 17,
+       "gf": 29,
+       "pts": 33
+      },
+      {
+       "id": "3991",
+       "n": "Mantova",
+       "p": 16,
+       "gd": 9,
+       "gf": 27,
+       "pts": 29
+      },
+      {
+       "id": "3346",
+       "n": "Ascoli",
+       "p": 16,
+       "gd": 8,
+       "gf": 27,
+       "pts": 26
+      },
+      {
+       "id": "3988",
+       "n": "Carrarese",
+       "p": 16,
+       "gd": 3,
+       "gf": 18,
+       "pts": 25
+      },
+      {
+       "id": "4055",
+       "n": "Avellino",
+       "p": 15,
+       "gd": 8,
+       "gf": 23,
+       "pts": 23
+      },
+      {
+       "id": "3956",
+       "n": "Pisa",
+       "p": 16,
+       "gd": 3,
+       "gf": 24,
+       "pts": 23
+      },
+      {
+       "id": "3337",
+       "n": "Cesena",
+       "p": 15,
+       "gd": 2,
+       "gf": 20,
+       "pts": 22
+      },
+      {
+       "id": "4059",
+       "n": "Benevento",
+       "p": 16,
+       "gd": 5,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "2734",
+       "n": "Sampdoria",
+       "p": 16,
+       "gd": -6,
+       "gf": 18,
+       "pts": 20
+      },
+      {
+       "id": "4050",
+       "n": "Cremonese",
+       "p": 15,
+       "gd": 1,
+       "gf": 17,
+       "pts": 19
+      },
+      {
+       "id": "11139",
+       "n": "Sudtirol",
+       "p": 15,
+       "gd": -3,
+       "gf": 16,
+       "pts": 19
+      },
+      {
+       "id": "119",
+       "n": "Verona",
+       "p": 15,
+       "gd": 3,
+       "gf": 24,
+       "pts": 18
+      },
+      {
+       "id": "3952",
+       "n": "Padova",
+       "p": 16,
+       "gd": -7,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "3257",
+       "n": "Catanzaro",
+       "p": 15,
+       "gd": -7,
+       "gf": 20,
+       "pts": 16
+      },
+      {
+       "id": "3975",
+       "n": "Juve Stabia",
+       "p": 16,
+       "gd": -4,
+       "gf": 19,
+       "pts": 16
+      },
+      {
+       "id": "3345",
+       "n": "Arezzo",
+       "p": 15,
+       "gd": -16,
+       "gf": 11,
+       "pts": 15
+      },
+      {
+       "id": "11137",
+       "n": "Virtus Entella",
+       "p": 15,
+       "gd": -5,
+       "gf": 14,
+       "pts": 14
+      },
+      {
+       "id": "120",
+       "n": "Vicenza",
+       "p": 16,
+       "gd": -14,
+       "gf": 19,
+       "pts": 12
+      },
+      {
+       "id": "2574",
+       "n": "Empoli",
+       "p": 15,
+       "gd": -13,
+       "gf": 15,
+       "pts": 11
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Serie B",
+    "headline": [
+     "1st v 11th",
+     "15 points apart"
+    ]
+   }
+  },
+  "13": {
    "league": "serieb",
    "event": "401899509",
    "note": "Arezzo vs Cesena, 2026-12-09T19:00:00Z",
@@ -912,7 +933,7 @@
     ]
    }
   },
-  "9": {
+  "16": {
    "league": "serieb",
    "event": "401899505",
    "note": "Catanzaro vs Virtus Entella, 2026-12-09T19:00:00Z",
@@ -1098,7 +1119,7 @@
     ]
    }
   },
-  "14": {
+  "18": {
    "league": "serieb",
    "event": "401899504",
    "note": "Empoli vs Sudtirol, 2026-12-09T19:00:00Z",
@@ -1283,27 +1304,6 @@
      "8 points apart"
     ]
    }
-  },
-  "15": {
-   "league": "acl2",
-   "event": "401912684",
-   "note": "Al-Rayyan SC vs Al Taawoun, 2026-12-09T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
-  },
-  "17": {
-   "league": "acl2",
-   "event": "401912686",
-   "note": "Al Wahda FC vs FC Nasaf, 2026-12-09T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
-  },
-  "20": {
-   "league": "acl2",
-   "event": "401912687",
-   "note": "Al-Khaldiya SC vs Kuwait SC, 2026-12-09T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
   }
  },
  "fit": {
@@ -1885,7 +1885,7 @@
    "on": true
   },
   "tonight": {
-   "note": "Owner, 9 Dec 2026 22:06 PKT: 'put all serie b games live on main channel and switch low rank champions league games to extra, we got good views for serie b yesterday'. Tonight only: the five Serie B games are on the main channel (Slots 5, 6, 8, 9, 14; the four that were scheduled on Extra were moved by hand). The 20:00 UTC Champions League games take the main places that are left, biggest game first; the ones that find main full wait (mainWait) until 85 minutes before kick-off and then go to ScoreBuzz Extra. This is the owner's wish for tonight: do NOT hold those games back for a main place or move them to main later. Expires by itself; safe to delete after 9 Dec.",
+   "note": "Owner, 9 Dec 2026 22:06 PKT: 'put all serie b games live on main channel and switch low rank champions league games to extra, we got good views for serie b yesterday'. Tonight only: the five Serie B games are on the main channel (Slots 5, 6, 8, 9, 14; the four that were scheduled on Extra were moved by hand). The 20:00 UTC Champions League games take the main places that are left, biggest game first; the ones that find main full wait (mainWait) until 85 minutes before kick-off and then go to ScoreBuzz Extra. This is the owner's wish for tonight: do NOT hold those games back for a main place or move them to main later. Expires by itself; safe to delete after 9 Dec. 22:50 PKT: the four 19:00 UTC Serie B games moved again, from Auto-start Slots 5, 8, 9, 14 to manual Go Live Slots 12, 13, 16, 18 (owner: phone layout before going live); they wait on YouTube from 18:00 UTC.",
    "until": "2026-12-09T23:00:00Z",
    "mainWait": [
     "ucl"
