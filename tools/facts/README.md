@@ -23,3 +23,11 @@ checked against a named source before it goes in; ticker facts must not give awa
 
 `desk.html` takes about three times as long to film as `facts.html` (blur and blend effects): allow 15 to 20 minutes for a
 3.5 minute video.
+
+## Publishing (first one: 10 Dec 2026)
+
+The owner approved the NBA demo and asked for it on the main channel "with proper seo". Each video gets, next to the mp4 in
+`videos/facts/<date>/`: a 1280x720 thumbnail from `thumb.html` (query: big, unit, n, l1, l2, l3) and a `.json` with title,
+description (chapters from the scene start times in `timed.json`), and tags (under 480 characters in all). Publish through
+Metricool brand 8486098 (main channel) as a YouTube video, category SPORTS, with commit-pinned raw GitHub URLs, inside the
+12 uploads per rolling 24 hours cap and 30 minutes from any other upload. Log it in `videos/facts/log.json`.
