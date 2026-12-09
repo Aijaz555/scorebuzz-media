@@ -25,17 +25,7 @@
  ],
  "top25": 15,
  "pin": null,
- "slots": {
-  "4": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "nba",
-   "note": "NHL all games, Tuesday, December 8",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
-  }
- },
+ "slots": {},
  "fit": {
   "win": true,
   "fit": "fill"
