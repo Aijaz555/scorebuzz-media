@@ -1,0 +1,347 @@
+{
+ "name": "facts_nba7",
+ "topRight": "NBA · ALL-TIME RECORDS",
+ "music": "drama",
+ "ticker": [
+  [
+   "73-9",
+   "Golden State's 2015-16 season, the best record in NBA history"
+  ],
+  [
+   "33",
+   "The Lakers' winning streak in 1971-72, still the longest ever"
+  ],
+  [
+   "5.56",
+   "Mark Eaton's blocks per game in 1984-85, a season record"
+  ],
+  [
+   "3,830",
+   "Hakeem Olajuwon's career blocks, the most of all time"
+  ],
+  [
+   "6,731",
+   "Moses Malone's offensive rebounds, about 2,000 more than anyone else"
+  ],
+  [
+   "41",
+   "Rasheed Wallace's technical fouls in the 2000-01 season"
+  ],
+  [
+   "88",
+   "Games Walt Bellamy played in one 82-game season, after a trade in 1968-69"
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "intro",
+   "kicker": "RECORD WATCH · THE COUNTDOWN",
+   "title": "7 NBA RECORDS THAT MAY <em>NEVER</em> BE BROKEN",
+   "sub": "The numbers, who set them, and why nobody has come close since."
+  },
+  {
+   "type": "rec",
+   "n": 7,
+   "head": "MOST ASSISTS IN A GAME",
+   "value": 30,
+   "show": "30",
+   "unit": "ASSISTS IN ONE GAME",
+   "short": "Assists in a game",
+   "who": "SCOTT SKILES",
+   "when": "ORLANDO MAGIC · 30 DEC 1990",
+   "chips": [
+    "Orlando 155-116 Denver",
+    "Old record stood since 1978",
+    "Stuck on 29 for six minutes"
+   ],
+   "bars": [
+    [
+     "SCOTT SKILES, 1990",
+     30
+    ],
+    [
+     "PREVIOUS RECORD (K. PORTER, 1978)",
+     29
+    ],
+    [
+     "BEST THIS CENTURY (R. RONDO, 2017)",
+     25
+    ]
+   ],
+   "cue": {
+    "big": "Thirty assists",
+    "who": "Scott Skiles",
+    "chips": [
+     "155 to 116",
+     "old record",
+     "six long minutes"
+    ],
+    "bars": [
+     "Scott Skiles",
+     "old record",
+     "This century"
+    ]
+   }
+  },
+  {
+   "type": "rec",
+   "n": 6,
+   "head": "MOST CONSECUTIVE GAMES",
+   "value": 1192,
+   "show": "1,192",
+   "unit": "GAMES IN A ROW",
+   "short": "Games in a row",
+   "who": "A.C. GREEN",
+   "when": "NOV 1986 TO APR 2001",
+   "chips": [
+    "Never missed a game in 14 years",
+    "Four different teams",
+    "Stars now rest on purpose"
+   ],
+   "bars": [
+    [
+     "A.C. GREEN",
+     1192
+    ],
+    [
+     "PREVIOUS RECORD (RANDY SMITH)",
+     906
+    ],
+    [
+     "ONE FULL SEASON",
+     82
+    ]
+   ],
+   "cue": {
+    "big": "One thousand",
+    "who": "A.C. Green",
+    "chips": [
+     "did not miss",
+     "suit up",
+     "rested on purpose"
+    ],
+    "bars": [
+     "A.C. Green",
+     "906",
+     "fourteen straight seasons"
+    ]
+   }
+  },
+  {
+   "type": "rec",
+   "n": 5,
+   "head": "MOST REBOUNDS IN A GAME",
+   "value": 55,
+   "show": "55",
+   "unit": "REBOUNDS IN ONE GAME",
+   "short": "Rebounds in a game",
+   "who": "WILT CHAMBERLAIN",
+   "when": "v BOSTON · 24 NOV 1960",
+   "chips": [
+    "Against Bill Russell",
+    "Lost by three points",
+    "Top 12 nights: all Wilt or Russell"
+   ],
+   "bars": [
+    [
+     "WILT CHAMBERLAIN, 1960",
+     55
+    ],
+    [
+     "RUSSELL'S OLD RECORD",
+     51
+    ],
+    [
+     "A HEADLINE NIGHT TODAY",
+     30
+    ]
+   ],
+   "cue": {
+    "big": "Fifty-five",
+    "who": "Wilt Chamberlain",
+    "chips": [
+     "Bill Russell",
+     "lost by three",
+     "twelve biggest"
+    ],
+    "bars": [
+     "Wilt Chamberlain",
+     "Bill Russell",
+     "thirty in a game"
+    ]
+   }
+  },
+  {
+   "type": "rec",
+   "n": 4,
+   "head": "MOST CAREER ASSISTS",
+   "value": 15806,
+   "show": "15,806",
+   "unit": "CAREER ASSISTS",
+   "short": "Career assists",
+   "who": "JOHN STOCKTON",
+   "when": "UTAH JAZZ · 1984 TO 2003",
+   "chips": [
+    "19 seasons, one team",
+    "Led the league 9 years running",
+    "10 a night for almost 20 years to catch him"
+   ],
+   "bars": [
+    [
+     "JOHN STOCKTON",
+     15806
+    ],
+    [
+     "CHRIS PAUL",
+     12552
+    ],
+    [
+     "JASON KIDD",
+     12091
+    ]
+   ],
+   "cue": {
+    "big": "Fifteen thousand",
+    "who": "John Stockton",
+    "chips": [
+     "nineteen seasons",
+     "Utah Jazz",
+     "ten assists a night"
+    ],
+    "bars": [
+     "John Stockton",
+     "Chris Paul",
+     "three thousand short"
+    ]
+   }
+  },
+  {
+   "type": "rec",
+   "n": 3,
+   "head": "MOST TITLES IN A ROW",
+   "value": 8,
+   "show": "8",
+   "unit": "STRAIGHT CHAMPIONSHIPS",
+   "short": "Titles in a row",
+   "who": "BOSTON CELTICS",
+   "when": "1959 TO 1966",
+   "chips": [
+    "Every title for eight years",
+    "No other team has won four straight",
+    "Bill Russell: 11 rings in 13 seasons"
+   ],
+   "bars": [
+    [
+     "BOSTON CELTICS, 1959-66",
+     8
+    ],
+    [
+     "BEST BY ANY OTHER TEAM",
+     3
+    ]
+   ],
+   "cue": {
+    "big": "Eight championships",
+    "who": "Boston Celtics",
+    "chips": [
+     "every title",
+     "No other team",
+     "eleven rings"
+    ],
+    "bars": [
+     "Boston Celtics",
+     "more than three"
+    ]
+   }
+  },
+  {
+   "type": "rec",
+   "n": 2,
+   "head": "MOST MINUTES PER GAME",
+   "value": 48.5,
+   "dec": 1,
+   "show": "48.5",
+   "unit": "MINUTES PER GAME",
+   "short": "Minutes per game",
+   "who": "WILT CHAMBERLAIN",
+   "when": "1961-62 SEASON",
+   "chips": [
+    "A game lasts 48 minutes",
+    "Sat out 8 minutes all season",
+    "Also averaged 50.4 points"
+   ],
+   "bars": [
+    [
+     "WILT CHAMBERLAIN, 1961-62",
+     48.5
+    ],
+    [
+     "LENGTH OF AN NBA GAME",
+     48.0
+    ]
+   ],
+   "barFrom": 40,
+   "cue": {
+    "big": "Forty-eight point five",
+    "who": "Wilt Chamberlain",
+    "chips": [
+     "lasts forty-eight",
+     "eight minutes",
+     "50.4"
+    ],
+    "bars": [
+     "Wilt Chamberlain",
+     "lasts forty-eight"
+    ]
+   }
+  },
+  {
+   "type": "rec",
+   "n": 1,
+   "head": "MOST POINTS IN A GAME",
+   "value": 100,
+   "show": "100",
+   "unit": "POINTS IN ONE GAME",
+   "short": "Points in a game",
+   "who": "WILT CHAMBERLAIN",
+   "when": "HERSHEY, PA · 2 MAR 1962",
+   "chips": [
+    "Warriors 169-147 Knicks",
+    "No TV cameras",
+    "About 4,000 people saw it"
+   ],
+   "bars": [
+    [
+     "WILT CHAMBERLAIN, 1962",
+     100
+    ],
+    [
+     "BAM ADEBAYO, 2026",
+     83
+    ],
+    [
+     "KOBE BRYANT, 2006",
+     81
+    ]
+   ],
+   "cue": {
+    "big": "One hundred points",
+    "who": "Wilt Chamberlain",
+    "chips": [
+     "169 to 147",
+     "no television",
+     "four thousand"
+    ],
+    "bars": [
+     "scored a hundred",
+     "Bam Adebayo",
+     "second-highest"
+    ]
+   }
+  },
+  {
+   "type": "outro",
+   "title": "WHICH ONE FALLS <em>FIRST?</em>"
+  }
+ ]
+}
