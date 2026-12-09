@@ -24,13 +24,7 @@
   "SUN"
  ],
  "top25": 15,
- "pin": {
-  "league": "acl2",
-  "event": "401912685",
-  "note": "Al-Nahda Club vs Al-Faisaly SC, 2026-12-09T16:00:00Z",
-  "ch": "UC1sD0qi1KiGkClI11V7yKig",
-  "tt": "caps"
- },
+ "pin": null,
  "slots": {
   "1": {
    "league": "ucl",
@@ -45,6 +39,13 @@
    "note": "Slovan Bratislava vs Shakhtar Donetsk, 2026-12-09T17:45:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain"
+  },
+  "3": {
+   "league": "ucl",
+   "event": "401915367",
+   "note": "Arsenal vs Real Madrid, 2026-12-09T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
   },
   "4": {
    "league": "ligaf",
@@ -540,6 +541,20 @@
     ]
    }
   },
+  "10": {
+   "league": "ucl",
+   "event": "401915369",
+   "note": "Liverpool vs FC Porto, 2026-12-09T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
+  },
+  "11": {
+   "league": "ucl",
+   "event": "401915368",
+   "note": "Borussia Dortmund vs Internazionale, 2026-12-09T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
+  },
   "12": {
    "league": "serieb",
    "event": "401899501",
@@ -912,13 +927,6 @@
     ]
    }
   },
-  "15": {
-   "league": "acl2",
-   "event": "401912684",
-   "note": "Al-Rayyan SC vs Al Taawoun, 2026-12-09T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
-  },
   "16": {
    "league": "serieb",
    "event": "401899505",
@@ -1290,13 +1298,6 @@
      "8 points apart"
     ]
    }
-  },
-  "20": {
-   "league": "acl2",
-   "event": "401912687",
-   "note": "Al-Khaldiya SC vs Kuwait SC, 2026-12-09T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
   }
  },
  "fit": {
