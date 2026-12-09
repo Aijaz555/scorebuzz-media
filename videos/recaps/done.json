@@ -99,7 +99,7 @@
  "401841339": {
   "day": "2026-12-03",
   "made": 1796312772,
-  "skipped": "narration wrong in the 'Every shot' scene (1:39-1:52): voice and caption say 'Atlético-MG had 14, 4 on target, and scored with 2 of them' but Atlético-MG scored 1 (Bahia 2-1 Atlético-MG; the 2 goals were Bahia's). Same builder fault as 401879217 and 401841340: the 'scored with N of them' clause is attached to the wrong team. Score, thumbnail and the shot map panel (Bahia 12 shots/2 goals, Atlético-MG 14/1) were correct."
+  "skipped": "narration wrong in the 'Every shot' scene (1:39-1:52): voice and caption say 'Atl\u00e9tico-MG had 14, 4 on target, and scored with 2 of them' but Atl\u00e9tico-MG scored 1 (Bahia 2-1 Atl\u00e9tico-MG; the 2 goals were Bahia's). Same builder fault as 401879217 and 401841340: the 'scored with N of them' clause is attached to the wrong team. Score, thumbnail and the shot map panel (Bahia 12 shots/2 goals, Atl\u00e9tico-MG 14/1) were correct."
  },
  "401841344": {
   "day": "2026-12-03",
@@ -154,7 +154,7 @@
  "401879213": {
   "day": "2026-12-05",
   "made": 1796481405,
-  "skipped": "clipped text in the goal scene (0:39-0:52, Moisés Caicedo 17'): the 'Assist: Pedro Neto' line is cut off behind the CHE 1-0 LIV score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere."
+  "skipped": "clipped text in the goal scene (0:39-0:52, Mois\u00e9s Caicedo 17'): the 'Assist: Pedro Neto' line is cut off behind the CHE 1-0 LIV score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere."
  },
  "401880114": {
   "day": "2026-12-05",
@@ -163,7 +163,7 @@
  "401880123": {
   "day": "2026-12-05",
   "made": 1796481419,
-  "skipped": "clipped text in the goal scene (0:38-0:51, Eom Ji-Sung 4'): the 'Assist: Stephen Eustáquio' line is cut off behind the BRC 0-1 SWA score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere."
+  "skipped": "clipped text in the goal scene (0:38-0:51, Eom Ji-Sung 4'): the 'Assist: Stephen Eust\u00e1quio' line is cut off behind the BRC 0-1 SWA score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere."
  },
  "401880119": {
   "day": "2026-12-05",
@@ -303,7 +303,7 @@
  "401882849": {
   "day": "2026-12-09",
   "made": 1796851112,
-  "skipped": "'Goal: Aymeric Laporte 73'' scene (1:29-1:42): on the goal card the line 'Assist: Álex Berenguer' is overlapped by the 'RAY 0-4 ATH' score bar (lower half of the text hidden) for most of the scene; the three tags (Header, Centre of the area, From a corner) wrap to two rows and push the assist line under the bar. Score, thumbnail and shot map (15/9 shots, 0/5 goals) were right."
+  "skipped": "'Goal: Aymeric Laporte 73'' scene (1:29-1:42): on the goal card the line 'Assist: \u00c1lex Berenguer' is overlapped by the 'RAY 0-4 ATH' score bar (lower half of the text hidden) for most of the scene; the three tags (Header, Centre of the area, From a corner) wrap to two rows and push the assist line under the bar. Score, thumbnail and shot map (15/9 shots, 0/5 goals) were right."
  },
  "401880104": {
   "day": "2026-12-09",
@@ -322,5 +322,9 @@
  "401915367": {
   "day": "2026-12-09",
   "made": 1796854676
+ },
+ "401915366": {
+  "day": "2026-12-09",
+  "made": 1796855260
  }
 }
