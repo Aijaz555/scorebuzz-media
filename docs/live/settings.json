@@ -25,7 +25,15 @@
  ],
  "top25": 15,
  "pin": null,
- "slots": {},
+ "slots": {
+  "4": {
+   "league": "isl",
+   "event": "401925395",
+   "note": "Odisha FC vs FC GOA, 2026-12-09T11:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
+  }
+ },
  "fit": {
   "win": true,
   "fit": "fill"
