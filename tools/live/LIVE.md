@@ -1244,3 +1244,4 @@ Champions League games follow the usual rules):
 - 9 Dec 2026 06:42 UTC run: planner had no actions; NHL board (Slot 4) already offline, its slot released. Nothing live, nothing due before the next run.
 - 9 Dec 2026 09:42 UTC run: planner assigned and scheduled Slot 4 Odisha-Goa (ISL) 11:00 on ScoreBuzz. Nothing live; no stream check, thumbnail, pre-game check or go-live due before the next run.
 - 9 Dec 2026 10:42 UTC run: planner had no actions. Slot 4 Odisha-Goa (ISL) went live 11:00 on ScoreBuzz; thumbnail set 11:03 (~3 min after live). Precheck Slot 4 ok (LIVE, no error; preview = custom thumbnail). Nothing else live or due before the next run.
+- 9 Dec 2026 11:42 UTC run: planner assigned and scheduled Slot 5 Mohun Bagan-Bengaluru (ISL) 13:30 on ScoreBuzz. Streamcheck Slot 4 Odisha-Goa correct (custom thumbnail; thumbnail already set). No go-live or pre-game check due. End watch had nothing to stop.
