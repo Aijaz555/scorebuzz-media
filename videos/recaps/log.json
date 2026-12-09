@@ -639,5 +639,33 @@
    "timePKT": "2026-12-10T04:20:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-3079778424599329709"
   }
+ },
+ "401915367": {
+  "title": "Arsenal vs Real Madrid 2-4 | Real Madrid Take the Points | UEFA Champions League Match Recap",
+  "league": "uefa.champions",
+  "day": "2026-12-09",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-10T03:31:00",
+  "scheduledUTC": "2026-12-09T22:31:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=4843379139957247643",
+  "afterFinalMin": 40,
+  "fb": {
+   "timePKT": "2026-12-10T05:20:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=6231201205663843463"
+  }
+ },
+ "401915369": {
+  "title": "Liverpool vs Porto 1-2 | Late Winner for Porto | UEFA Champions League Match Recap",
+  "league": "uefa.champions",
+  "day": "2026-12-09",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-10T04:01:00",
+  "scheduledUTC": "2026-12-09T23:01:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=2156921891359706207",
+  "afterFinalMin": 70,
+  "fb": {
+   "timePKT": "2026-12-10T05:40:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=8793199991124283097"
+  }
  }
 }
