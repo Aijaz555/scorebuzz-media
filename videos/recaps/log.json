@@ -583,5 +583,29 @@
    "timePKT": "2026-12-09T15:36:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=1113167087334739331"
   }
+ },
+ "401880112": {
+  "title": "Birmingham City vs Watford 3-3 | 6-Goal Draw | League Championship Match Recap",
+  "league": "eng.2",
+  "day": "2026-12-09",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-09T15:31:00",
+  "scheduledUTC": "2026-12-09T10:31:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=-4472199937118354881",
+  "afterFinalMin": 758,
+  "fb": {
+   "timePKT": "2026-12-09T16:30:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=4859151102144563605"
+  }
+ },
+ "401880111": {
+  "title": "Blackburn Rovers vs Norwich City 2-2 | 4-Goal Draw | League Championship Match Recap",
+  "league": "eng.2",
+  "day": "2026-12-09",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-09T16:01:00",
+  "scheduledUTC": "2026-12-09T11:01:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=1028920792355130536",
+  "afterFinalMin": 803
  }
 }
