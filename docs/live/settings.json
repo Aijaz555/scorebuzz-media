@@ -35,20 +35,6 @@
    "note": "NHL all games, Tuesday, December 8",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
-  "5": {
-   "league": "col",
-   "event": "401937811",
-   "note": "América de Cali vs Atlético Bucaramanga, 2026-12-09T01:15:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps"
-  },
-  "6": {
-   "league": "col",
-   "event": "401937812",
-   "note": "Millonarios vs Deportivo Cali, 2026-12-09T01:15:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain"
-  },
   "7": {
    "league": "nhl",
    "event": "401892890",
@@ -192,55 +178,6 @@
     "headline": [
      "1st v 2nd",
      "in the West"
-    ]
-   }
-  },
-  "13": {
-   "league": "nhl",
-   "event": "401892884",
-   "note": "Pittsburgh Penguins vs Chicago Blackhawks, 2026-12-09T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: CHI leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-17-2",
-       "a": "12-17-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "15th",
-       "a": "15th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6-0",
-       "a": "6-4-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLW",
-       "a": "WWLLL"
-      }
-     ],
-     "note": "Season series: CHI leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "CHI leads series 1-0"
     ]
    }
   },
