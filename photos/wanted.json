@@ -18,12 +18,6 @@
   "country": "Belgium"
  },
  {
-  "slug": "vazgen-sargsyan-republican-stadium",
-  "name": "Vazgen Sargsyan Republican Stadium",
-  "city": "Yerevan",
-  "country": "Armenia"
- },
- {
   "slug": "stadion-miejski-bialystok",
   "name": "Stadion Miejski Bialystok",
   "city": "Bialystok",
@@ -54,16 +48,10 @@
   "country": "Spain"
  },
  {
-  "slug": "gainbridge-fieldhouse",
-  "name": "Gainbridge Fieldhouse",
-  "city": "Indianapolis",
-  "country": ""
- },
- {
   "slug": "xfinity-mobile-arena",
   "name": "Xfinity Mobile Arena",
   "city": "Philadelphia",
-  "country": ""
+  "country": "USA"
  },
  {
   "slug": "mortgage-matchup-center",
@@ -72,10 +60,10 @@
   "country": ""
  },
  {
-  "slug": "benchmark-international-arena",
-  "name": "Benchmark International Arena",
-  "city": "Tampa",
-  "country": "USA"
+  "slug": "hinkle-fieldhouse",
+  "name": "Hinkle Fieldhouse",
+  "city": "Indianapolis",
+  "country": ""
  },
  {
   "slug": "lenovo-center",
@@ -87,6 +75,12 @@
   "slug": "grand-casino-arena",
   "name": "Grand Casino Arena",
   "city": "Saint Paul",
+  "country": "USA"
+ },
+ {
+  "slug": "benchmark-international-arena",
+  "name": "Benchmark International Arena",
+  "city": "Tampa",
   "country": "USA"
  }
 ]
