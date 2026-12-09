@@ -26,6 +26,160 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "4": {
+   "league": "ligaf",
+   "event": "401882442",
+   "note": "Deportivo vs Real Sociedad, 2026-12-09T17:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "angle": {
+    "tag": "Liga F",
+    "strap": "11th v 9th in the Liga F",
+    "mod": {
+     "type": "table",
+     "title": "Liga F · as it stands",
+     "h": "21145",
+     "a": "21428",
+     "rows": [
+      {
+       "id": "20091",
+       "n": "Barcelona",
+       "p": 13,
+       "gd": 45,
+       "gf": 52,
+       "pts": 34
+      },
+      {
+       "id": "21128",
+       "n": "Real Madrid",
+       "p": 13,
+       "gd": 17,
+       "gf": 39,
+       "pts": 30
+      },
+      {
+       "id": "20093",
+       "n": "Atlético Madrid",
+       "p": 13,
+       "gd": 14,
+       "gf": 28,
+       "pts": 28
+      },
+      {
+       "id": "21372",
+       "n": "Athletic ",
+       "p": 13,
+       "gd": -1,
+       "gf": 19,
+       "pts": 20
+      },
+      {
+       "id": "21425",
+       "n": "Madrid CFF",
+       "p": 13,
+       "gd": -11,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "21154",
+       "n": "Espanyol",
+       "p": 13,
+       "gd": 0,
+       "gf": 18,
+       "pts": 18
+      },
+      {
+       "id": "131393",
+       "n": "Tenerife",
+       "p": 12,
+       "gd": -2,
+       "gf": 17,
+       "pts": 17
+      },
+      {
+       "id": "21175",
+       "n": " Dux Logroño",
+       "p": 12,
+       "gd": 0,
+       "gf": 17,
+       "pts": 16
+      },
+      {
+       "id": "21428",
+       "n": "Real Sociedad",
+       "p": 12,
+       "gd": -4,
+       "gf": 15,
+       "pts": 16
+      },
+      {
+       "id": "21149",
+       "n": "Badalona",
+       "p": 13,
+       "gd": -9,
+       "gf": 17,
+       "pts": 15
+      },
+      {
+       "id": "21145",
+       "n": "Deportivo",
+       "p": 12,
+       "gd": -3,
+       "gf": 13,
+       "pts": 12
+      },
+      {
+       "id": "21376",
+       "n": "Eibar",
+       "p": 12,
+       "gd": -6,
+       "gf": 12,
+       "pts": 12
+      },
+      {
+       "id": "21378",
+       "n": "Alavés",
+       "p": 12,
+       "gd": -8,
+       "gf": 11,
+       "pts": 12
+      },
+      {
+       "id": "21140",
+       "n": "Granada",
+       "p": 12,
+       "gd": -11,
+       "gf": 10,
+       "pts": 12
+      },
+      {
+       "id": "21424",
+       "n": "Sevilla",
+       "p": 12,
+       "gd": -7,
+       "gf": 12,
+       "pts": 10
+      },
+      {
+       "id": "21374",
+       "n": "Valencia",
+       "p": 13,
+       "gd": -14,
+       "gf": 10,
+       "pts": 7
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Liga F",
+    "headline": [
+     "11th v 9th",
+     "4 points apart"
+    ]
+   }
+  },
   "5": {
    "league": "isl",
    "event": "401925394",
