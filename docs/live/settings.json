@@ -540,27 +540,6 @@
     ]
    }
   },
-  "15": {
-   "league": "acl2",
-   "event": "401912684",
-   "note": "Al-Rayyan SC vs Al Taawoun, 2026-12-09T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
-  },
-  "17": {
-   "league": "acl2",
-   "event": "401912686",
-   "note": "Al Wahda FC vs FC Nasaf, 2026-12-09T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
-  },
-  "20": {
-   "league": "acl2",
-   "event": "401912687",
-   "note": "Al-Khaldiya SC vs Kuwait SC, 2026-12-09T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
-  },
   "12": {
    "league": "serieb",
    "event": "401899501",
@@ -933,6 +912,13 @@
     ]
    }
   },
+  "15": {
+   "league": "acl2",
+   "event": "401912684",
+   "note": "Al-Rayyan SC vs Al Taawoun, 2026-12-09T16:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
+  },
   "16": {
    "league": "serieb",
    "event": "401899505",
@@ -1304,6 +1290,13 @@
      "8 points apart"
     ]
    }
+  },
+  "20": {
+   "league": "acl2",
+   "event": "401912687",
+   "note": "Al-Khaldiya SC vs Kuwait SC, 2026-12-09T16:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
   }
  },
  "fit": {
