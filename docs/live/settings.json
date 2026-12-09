@@ -34,55 +34,6 @@
    "boardRank": "nba",
    "note": "NHL all games, Tuesday, December 8",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
-  },
-  "7": {
-   "league": "nhl",
-   "event": "401892890",
-   "note": "San Jose Sharks vs Seattle Kraken, 2026-12-09T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: SJ leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-17-3",
-       "a": "14-12-2"
-      },
-      {
-       "k": "West seed",
-       "h": "12th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-6-1",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWL",
-       "a": "LLWLW"
-      }
-     ],
-     "note": "Season series: SJ leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "SJ leads series 1-0"
-    ]
-   }
   }
  },
  "fit": {
