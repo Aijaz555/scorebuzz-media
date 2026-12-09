@@ -1249,3 +1249,10 @@ Champions League games follow the usual rules):
 - 9 Dec 2026 13:42 UTC run: planner had no actions. Streamcheck Slot 5 Mohun Bagan-Bengaluru correct (custom thumbnail; thumbnail already set). Precheck Slot 5 ok (LIVE, no error; preview = custom thumbnail). No go-live due. End watch idle (game kicks off 14:00).
 - 9 Dec 2026 14:42 UTC run: planner assigned and scheduled Slot 4 Deportivo (W)-Real Sociedad (W) (Liga F) 16:30 on ScoreBuzz Extra (main kept for tonight's Champions League). Streamcheck Slot 5 Mohun Bagan-Bengaluru correct (custom thumbnail; thumbnail already set). No go-live or pre-game check due. End watch had nothing to stop (Slot 5 game still in play at 15:31).
 - 9 Dec 2026 15:42 UTC run: planner assigned and scheduled Slots 1 Betis-Como (UCL, manual Go Live), 2 Slovan Bratislava-Shakhtar (UCL, manual Go Live) 16:45 on ScoreBuzz, 6 Verona-Avellino (Serie B), 7 Eibar (W)-Dux Logroño (W) (Liga F) 17:30 on Extra. Streamcheck Slot 5 Mohun Bagan-Bengaluru correct (custom thumbnail). End watch stopped Slot 5 16:00 (~1 min after FT); re-plan had nothing to assign. Slot 4 Deportivo (W)-Real Sociedad (W) live 16:30 on Extra; thumbnail dispatched 16:32 (~2 min after live). Waiting alerts for Slots 1, 2 (16:47) and Slot 4 precheck fall to the next run.
+- 9 Dec 2026 21:33 PKT (owner: "why we are not covering AFC games on main channel?"): the day's AFC games were AFC Champions
+  League Two (ESPN soccer/afc.cup), which was only in the scoreboard app, not in the stream feed or `streams.leagues`; only the
+  Elite competition (`acle`) was streamed. Added `acl2` to feed.js, themes, local titles, `streams.leagues`, `fill` and `mainFirst`
+  (same treatment as `acle`: main channel, manual vertical slots). ESPN data for it: scores, line-ups, team stats, goals and
+  cards, but no full play-by-play and few club crests. Planner: a game that has already kicked off (or starts within 5 minutes)
+  takes an ordinary Auto-start slot even when it is a main-channel top game, so it is on air at once.
+

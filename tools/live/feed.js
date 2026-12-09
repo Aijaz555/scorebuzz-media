@@ -39,6 +39,9 @@ const LEAGUES = {
   esp2: { path: 'soccer/esp.2', label: 'LALIGA2', name: 'LaLiga2', sport: 'football', periods: 2, soccer: true },
   bel: { path: 'soccer/bel.1', label: 'PRO LEAGUE', name: 'Belgian Pro League', sport: 'football', periods: 2, soccer: true },
   acle: { path: 'soccer/afc.champions', label: 'AFC CHAMPIONS LEAGUE', name: 'AFC Champions League Elite', sport: 'football', periods: 2, soccer: true },
+  // owner, 9 Dec 2026 ("why we are not covering AFC games on main channel?"): the second AFC club competition. ESPN has scores,
+  // line-ups, team stats and the goals/cards for it, but no full play-by-play, and few club crests.
+  acl2: { path: 'soccer/afc.cup', label: 'AFC CHAMPIONS LEAGUE TWO', name: 'AFC Champions League Two', sport: 'football', periods: 2, soccer: true },
   libertadores: { path: 'soccer/conmebol.libertadores', label: 'LIBERTADORES', name: 'Copa Libertadores', sport: 'football', periods: 2, soccer: true },
   sudamericana: { path: 'soccer/conmebol.sudamericana', label: 'SUDAMERICANA', name: 'Copa Sudamericana', sport: 'football', periods: 2, soccer: true },
   // more competitions with full ESPN data (owner, 1 Dec 2026: "cover the maximum football leagues possible")

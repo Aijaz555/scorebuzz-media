@@ -34,6 +34,7 @@ const THEMES = {
   esp2:       { name: 'LaLiga2', primary: '#1B1B1B', accent: '#E4002B', ink: '#FFFFFF', text: '#B8001F', hot: '#E4002B', tint: '#F6F0F0' },
   bel:        { name: 'Belgian Pro League', primary: '#111111', accent: '#E30613', ink: '#FFFFFF', text: '#B3050F', hot: '#FDDA24', tint: '#F7F1F1' },
   acle:       { name: 'AFC Champions League', primary: '#0A2A6B', accent: '#F5B700', ink: '#0A2A6B', text: '#0A2A6B', hot: '#F5B700', tint: '#EEF1F8' },
+  acl2:       { name: 'AFC Champions League Two', primary: '#0A2A6B', accent: '#F5B700', ink: '#0A2A6B', text: '#0A2A6B', hot: '#F5B700', tint: '#EEF1F8' },
   libertadores: { name: 'Copa Libertadores', primary: '#101010', accent: '#C9A227', ink: '#101010', text: '#8E6F12', hot: '#C9A227', tint: '#F5F3EC' },
   sudamericana: { name: 'Copa Sudamericana', primary: '#0B2545', accent: '#00A3E0', ink: '#0B2545', text: '#0B2545', hot: '#00A3E0', tint: '#EDF3F8' },
   league1:    { name: 'EFL League One', primary: '#0B1E4D', accent: '#E4002B', ink: '#FFFFFF', text: '#0B1E4D', hot: '#E4002B', tint: '#F4F4F4' },

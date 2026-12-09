@@ -365,7 +365,9 @@ async function games(extra) {
     const MG = (cfg.manualGoLive || []).map(String), toMain = !!(c && MAIN && c.id === MAIN.id && !g.board && (!Array.isArray(cfg.mainFirst) || cfg.mainFirst.includes(g.league)));   // top leagues only (streams.mainFirst)
     // streams.tonight: a game placed less than 30 min before its start (it waited for a main place) takes an ordinary slot
     // (YouTube Auto-start on), so it is on air at once instead of waiting for Go Live
-    const late = !!TN && new Date(g.start).getTime() - now < 30 * MIN;
+    // 9 Dec 2026: the same for any game that has already kicked off or starts within 5 minutes (a competition added while its
+    // games were in play: AFC Champions League Two): there is no time left to wait for Go Live
+    const late = new Date(g.start).getTime() - now < (TN ? 30 : 5) * MIN;
     let mi = free.findIndex((x) => toMain && !late ? MG.includes(x.key) : !MG.includes(x.key));
     if (mi < 0) mi = 0;
     const p = free.splice(mi, 1)[0];
