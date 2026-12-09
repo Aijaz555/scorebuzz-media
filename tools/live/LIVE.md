@@ -1282,4 +1282,10 @@ serie b yesterday". This overrides, for tonight, the rule that Champions League 
   moved again at ~17:52 UTC to manual Go Live projects: Slot 12 Palermo-Cremonese, 13 Arezzo-Cesena, 16 Catanzaro-Virtus
   Entella, 18 Empoli-Sudtirol (main channel, waiting from 18:00 UTC; phone layout and Go Live set in the owner's Chrome).
   Slots 5, 8, 9, 14 are free again.
+- 9 Dec 2026 ~17:53-18:00 UTC: Slots 12, 13, 16, 18 (Serie B, main) started by hand at 17:52 UTC, then in the owner's Chrome each
+  got Vertical canvas → Edit layout → Fit to phone width → Save → Go live (all four live by ~18:00 UTC, preview checked).
+  Studio steps: open studio.youtube.com/video/<id>/livestreaming; the menu at the top of the right-hand panel says "Vertical
+  stream off": choose "Vertical canvas"; wait ~15 s for the preview; "Edit layout" (the first click sometimes shows an info
+  box "Vertical layout editing": Done, then click again); "Content position" list → "Fit to phone width"; Save; wait ~25 s
+  until the status says PREVIEW and the right-hand panel shows the whole scoreboard; "Go live". Once live the layout is locked.
 
