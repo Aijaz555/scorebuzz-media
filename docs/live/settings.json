@@ -196,6 +196,103 @@
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain"
   },
+  "7": {
+   "league": "nhl",
+   "event": "401892890",
+   "note": "San Jose Sharks vs Seattle Kraken, 2026-12-09T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: SJ leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-17-3",
+       "a": "14-12-2"
+      },
+      {
+       "k": "West seed",
+       "h": "12th",
+       "a": "10th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-6-1",
+       "a": "5-4-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWL",
+       "a": "LLWLW"
+      }
+     ],
+     "note": "Season series: SJ leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "SJ leads series 1-0"
+    ]
+   }
+  },
+  "8": {
+   "league": "nba",
+   "event": "401937080",
+   "note": "Memphis Grizzlies vs San Antonio Spurs, 2026-12-09T02:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Grizzlies 16-8, Spurs 19-5",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "16-8",
+       "a": "19-5"
+      },
+      {
+       "k": "West seed",
+       "h": "5th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLW",
+       "a": "WWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "16-8 v 19-5",
+     "5th v 1st in the West"
+    ]
+   }
+  },
   "10": {
    "league": "nhl",
    "event": "401892882",
@@ -389,55 +486,6 @@
     "headline": [
      "Meeting two",
      "CHI leads series 1-0"
-    ]
-   }
-  },
-  "16": {
-   "league": "nba",
-   "event": "401937079",
-   "note": "Atlanta Hawks vs Boston Celtics, 2026-12-09T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: ATL leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-8",
-       "a": "15-8"
-      },
-      {
-       "k": "East seed",
-       "h": "5th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLLW",
-       "a": "LLWWW"
-      }
-     ],
-     "note": "Season series: ATL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "ATL leads series 1-0"
     ]
    }
   },
