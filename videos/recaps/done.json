@@ -354,10 +354,12 @@
  },
  "401915495": {
   "day": "2026-12-10",
-  "made": 1796932361
+  "made": 1796932361,
+  "skipped": "'Goal: Hugo \u00c1lvarez 70'' scene (0:48-1:02): on the goal card the line 'Assist: Pablo Dur\u00e1n' is overlapped by the 'OLM 0-1 CEL' score bar (lower half of the text hidden); the three tags (Right foot, Centre of the area, Through ball) wrap to two rows and push the assist line into the bar. Not published anywhere (Marseille 1-1 Celta Vigo)."
  },
  "401915498": {
   "day": "2026-12-10",
-  "made": 1796932396
+  "made": 1796932396,
+  "skipped": "'Every shot' scene (2:04-2:16): the shot map panel shows Celtic 17 shots but ESPN's boxscore totalShots is 18 (and the scene's own caption says 'Celtic had 18'); Omonia 20 matches. Not published anywhere (Omonia Nicosia 2-3 Celtic)."
  }
 }
