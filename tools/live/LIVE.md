@@ -1316,3 +1316,9 @@ upload went out at 03:00 PKT (a Short), so the removal came between then and 15:
   channels to get round a termination, and that would put the main channel at risk. Waiting on the owner's appeal.
 - Open with the owner: which games take the 10 main places on big NBA/NHL nights (boards first or single games first), what to
   do with the daily Shorts (they were published to Extra through Metricool brand 7677948), and risk-lowering changes on main.
+
+### Restored the same day (10 Dec 2026, 18:29 PKT)
+Owner: "we got back extra channel, turn on normal schedule". The channel page is back (checked 13:29 UTC). `off` is removed
+from the Extra entry in `streams.channels`, so the normal rules apply again: every game to main while it has a place, Extra
+when main is full, 10 on main and 6 on Extra. The "FOR THE HOURLY MANAGER" lines in the section above no longer apply. If the
+first stream to Extra fails with AUTH_ERROR, the owner has to reconnect that channel in LiveReacting.
