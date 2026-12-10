@@ -123,6 +123,55 @@
     ]
    }
   },
+  "3": {
+   "league": "nhl",
+   "event": "401892893",
+   "note": "Los Angeles Kings vs San Jose Sharks, 2026-12-10T02:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: Series tied 1-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-13-2",
+       "a": "14-17-3"
+      },
+      {
+       "k": "West seed",
+       "h": "14th",
+       "a": "11th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3-0",
+       "a": "4-5-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWLW",
+       "a": "LLWLW"
+      }
+     ],
+     "note": "Season series: Series tied 1-1"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "tied 1-1"
+    ]
+   }
+  },
   "4": {
    "league": "col",
    "event": "401937810",
