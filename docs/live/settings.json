@@ -24,20 +24,26 @@
   "SUN"
  ],
  "top25": 15,
- "pin": null,
+ "pin": {
+  "league": "uecl",
+  "event": "401915795",
+  "note": "AGF vs FC Twente, 2026-12-10T20:00:00Z",
+  "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+  "tt": "caps"
+ },
  "slots": {
   "1": {
-   "league": "uel",
-   "event": "401915496",
-   "note": "Jagiellonia Bialystok vs Crystal Palace, 2026-12-10T17:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "uecl",
+   "event": "401915792",
+   "note": "Hajduk Split vs FC Nordsjælland, 2026-12-10T20:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain"
   },
   "2": {
-   "league": "uel",
-   "event": "401915497",
-   "note": "Stade Rennais vs Dinamo Zagreb, 2026-12-10T17:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "uecl",
+   "event": "401915629",
+   "note": "Egnatia vs Kauno Zalgiris, 2026-12-10T20:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps"
   },
   "3": {
@@ -48,95 +54,88 @@
    "tt": "plain"
   },
   "4": {
-   "league": "uecl",
-   "event": "401915798",
-   "note": "Lincoln Red Imps vs FC Midtjylland, 2026-12-10T17:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain"
+   "league": "uel",
+   "event": "401915493",
+   "note": "AC Milan vs Sunderland, 2026-12-10T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
   },
   "5": {
-   "league": "uecl",
-   "event": "401915733",
-   "note": "SC Freiburg vs Panathinaikos, 2026-12-10T17:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps"
+   "league": "uel",
+   "event": "401915492",
+   "note": "Bayer Leverkusen vs Besiktas, 2026-12-10T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
   },
   "6": {
-   "league": "uecl",
-   "event": "401915734",
-   "note": "Riga FC vs Atalanta, 2026-12-10T17:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain"
+   "league": "uel",
+   "event": "401915491",
+   "note": "Benfica vs OFI Crete, 2026-12-10T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
   },
   "7": {
-   "league": "uecl",
-   "event": "401915800",
-   "note": "F.C. København vs FC Lugano, 2026-12-10T17:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain"
+   "league": "uel",
+   "event": "401915485",
+   "note": "Lyon vs Union St.-Gilloise, 2026-12-10T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
   },
   "8": {
-   "league": "uecl",
-   "event": "401915797",
-   "note": "SK Brann vs Braga, 2026-12-10T17:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps"
+   "league": "uel",
+   "event": "401915486",
+   "note": "Lech Poznan vs Ferencvaros, 2026-12-10T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
   },
   "9": {
+   "league": "uel",
+   "event": "401915489",
+   "note": "RB Salzburg vs Sparta Prague, 2026-12-10T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
+  },
+  "10": {
    "league": "uecl",
-   "event": "401915796",
-   "note": "Trabzonspor vs Jablonec, 2026-12-10T17:45:00Z",
+   "event": "401915794",
+   "note": "FC Thun vs KAA Gent, 2026-12-10T20:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain"
   },
-  "10": {
-   "league": "uel",
-   "event": "401915511",
-   "note": "Anderlecht vs TSG Hoffenheim, 2026-12-10T17:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
-  },
   "11": {
+   "league": "uecl",
+   "event": "401915628",
+   "note": "Mjällby AIF vs Pafos, 2026-12-10T20:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain"
+  },
+  "14": {
    "league": "uel",
-   "event": "401915494",
-   "note": "AZ Alkmaar vs SK Sturm Graz, 2026-12-10T17:45:00Z",
+   "event": "401915490",
+   "note": "Real Sociedad vs Torreense, 2026-12-10T20:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain"
   },
-  "12": {
+  "15": {
    "league": "uel",
-   "event": "401915499",
-   "note": "Hapoel Be'er vs Juventus, 2026-12-10T17:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
-  },
-  "13": {
-   "league": "uel",
-   "event": "401915487",
-   "note": "NK Celje vs Olympiacos, 2026-12-10T17:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
-  },
-  "16": {
-   "league": "uel",
-   "event": "401915498",
-   "note": "Omonia Nicosia vs Celtic, 2026-12-10T17:45:00Z",
+   "event": "401915510",
+   "note": "Levski Sofia vs Lillestrom, 2026-12-10T20:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain"
   },
-  "18": {
-   "league": "uel",
-   "event": "401915500",
-   "note": "Ararat-Armenia vs NEC Nijmegen, 2026-12-10T17:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+  "17": {
+   "league": "uecl",
+   "event": "401915732",
+   "note": "Brighton & Hove Albion vs AS Monaco, 2026-12-10T20:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain"
   },
-  "19": {
-   "league": "uel",
-   "event": "401915495",
-   "note": "Marseille vs Celta Vigo, 2026-12-10T17:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
+  "20": {
+   "league": "uecl",
+   "event": "401915630",
+   "note": "Sint-Truidense vs Ajax Amsterdam, 2026-12-10T20:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain"
   }
  },
  "fit": {
