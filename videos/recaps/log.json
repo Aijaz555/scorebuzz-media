@@ -709,5 +709,18 @@
    "timePKT": "2026-12-10T16:31:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=3686132297177909061"
   }
+ },
+ "401880101": {
+  "title": "Southampton vs Burnley 1-1 | Points Shared | League Championship Match Recap",
+  "league": "eng.2",
+  "day": "2026-12-10",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-10T15:32:00",
+  "scheduledUTC": "2026-12-10T10:32:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=-5200124548211062996",
+  "afterFinalMin": 760,
+  "fb": {
+   "skipped": "YouTube only: Facebook already has 8 recap videos in the 24 hours to 01:51 PKT 11 Dec (the cap)"
+  }
  }
 }
