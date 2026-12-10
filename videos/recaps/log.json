@@ -168,7 +168,7 @@
   }
  },
  "401882700": {
-  "title": "Barcelona vs Atlético Madrid 2-1 | Barcelona Take the Points | LaLiga Match Recap",
+  "title": "Barcelona vs Atl\u00e9tico Madrid 2-1 | Barcelona Take the Points | LaLiga Match Recap",
   "league": "esp.1",
   "day": "2026-12-02",
   "channel": "scorebuzz-football",
@@ -257,7 +257,7 @@
   }
  },
  "401882786": {
-  "title": "Alavés vs Espanyol 2-2 | 4-Goal Draw | LaLiga Match Recap",
+  "title": "Alav\u00e9s vs Espanyol 2-2 | 4-Goal Draw | LaLiga Match Recap",
   "league": "esp.1",
   "day": "2026-12-04",
   "channel": "scorebuzz-football",
@@ -453,7 +453,7 @@
   }
  },
  "401882778": {
-  "title": "Sevilla vs Málaga 6-1 | Sevilla Run Riot | LaLiga Match Recap",
+  "title": "Sevilla vs M\u00e1laga 6-1 | Sevilla Run Riot | LaLiga Match Recap",
   "league": "esp.1",
   "day": "2026-12-08",
   "channel": "scorebuzz-football",
@@ -669,7 +669,7 @@
   }
  },
  "401915366": {
-  "title": "PSV Eindhoven vs Atlético Madrid 1-1 | Points Shared | UEFA Champions League Match Recap",
+  "title": "PSV Eindhoven vs Atl\u00e9tico Madrid 1-1 | Points Shared | UEFA Champions League Match Recap",
   "league": "uefa.champions",
   "day": "2026-12-09",
   "channel": "scorebuzz-football",
@@ -680,6 +680,20 @@
   "fb": {
    "timePKT": "2026-12-10T14:47:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-2671969316927159193"
+  }
+ },
+ "401915281": {
+  "title": "LASK Linz vs Fenerbahce 2-2 | 4-Goal Draw | UEFA Champions League Match Recap",
+  "league": "uefa.champions",
+  "day": "2026-12-10",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-10T14:26:00",
+  "scheduledUTC": "2026-12-10T09:26:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=-5670176142074232307",
+  "afterFinalMin": 694,
+  "fb": {
+   "timePKT": "2026-12-10T15:37:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-7133753928438299895"
   }
  }
 }
