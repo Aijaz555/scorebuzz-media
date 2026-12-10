@@ -928,13 +928,12 @@
    "on": true
   },
   "tonight": {
-   "note": "Owner, 9 Dec 2026 22:06 PKT: 'put all serie b games live on main channel and switch low rank champions league games to extra, we got good views for serie b yesterday'. Tonight only: the five Serie B games are on the main channel (Slots 5, 6, 8, 9, 14; the four that were scheduled on Extra were moved by hand). The 20:00 UTC Champions League games take the main places that are left, biggest game first; the ones that find main full wait (mainWait) until 85 minutes before kick-off and then go to ScoreBuzz Extra. This is the owner's wish for tonight: do NOT hold those games back for a main place or move them to main later. Expires by itself; safe to delete after 9 Dec. 22:50 PKT: the four 19:00 UTC Serie B games moved again, from Auto-start Slots 5, 8, 9, 14 to manual Go Live Slots 12, 13, 16, 18 (owner: phone layout before going live); they wait on YouTube from 18:00 UTC.",
-   "until": "2026-12-09T23:00:00Z",
+   "note": "Owner, 10 Dec 2026 19:50 PKT: 'make sure we cover all Europa League games on main channel today'. 18 games: 9 at 17:45 UTC, 9 at 20:00 UTC; the main channel holds 10. A Europa League game that finds main full is NOT put on ScoreBuzz Extra: it waits (skipped as 'waiting for a main-channel place') and takes the main place freed when an earlier game ends and the manager re-plans. Only 10 minutes after its kick-off may it go to Extra. The 20:00 games get their places when the 17:45 games end (about 19:40-19:50 UTC). Expires by itself.",
+   "until": "2026-12-10T22:30:00Z",
    "mainWait": [
-    "ucl"
+    "uel"
    ],
-   "mainWaitMinutes": 85,
-   "mainWaitHold": true
+   "mainWaitMinutes": -10
   }
  },
  "gsScores": true,

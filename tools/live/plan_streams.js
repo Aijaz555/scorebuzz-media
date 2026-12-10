@@ -313,8 +313,12 @@ async function games(extra) {
   for (const g of want) {
     // streams.tonight.mainWait (owner, 9 Dec 2026: every NBA and NHL game on the main channel): main is full now, the game is
     // still far enough away: leave it for the next run instead of putting it on ScoreBuzz Extra
-    if (TN && MAIN && OVER && !g.board && Array.isArray(TN.mainWait) && TN.mainWait.includes(g.league) && g.state === 'pre'
-      && new Date(g.start).getTime() - now > (TN.mainWaitMinutes || 35) * MIN && MAIN.max && chUsed(MAIN) >= MAIN.max) {
+    // owner, 10 Dec 2026 ("make sure we cover all Europa League games on main channel today"): a negative mainWaitMinutes keeps
+    // the game waiting for a main place until that many minutes AFTER kick-off (the place comes when an earlier game ends and
+    // the manager re-plans); only then may it go to ScoreBuzz Extra, so it is not left without a stream
+    const mwMin = TN && Number.isFinite(TN.mainWaitMinutes) ? TN.mainWaitMinutes : 35;
+    if (TN && MAIN && OVER && !g.board && Array.isArray(TN.mainWait) && TN.mainWait.includes(g.league) && (g.state === 'pre' || (mwMin < 0 && g.state === 'in'))
+      && new Date(g.start).getTime() - now > mwMin * MIN && MAIN.max && chUsed(MAIN) >= MAIN.max) {
       // streams.tonight.mainWaitHold (9 Dec 2026 22:06 PKT, Champions League games that end up on Extra): the game will need a
       // stream later, so keep it one now: an ordinary (Auto-start) project, one of the concurrent streams and one of Extra's
       // places are left unused by the smaller games placed after it. Otherwise it found only manual Go Live projects free

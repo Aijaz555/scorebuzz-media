@@ -1323,3 +1323,15 @@ Owner: "we got back extra channel, turn on normal schedule". The channel page is
 from the Extra entry in `streams.channels`, so the normal rules apply again: every game to main while it has a place, Extra
 when main is full, 10 on main and 6 on Extra. The "FOR THE HOURLY MANAGER" lines in the section above no longer apply. If the
 first stream to Extra fails with AUTH_ERROR, the owner has to reconnect that channel in LiveReacting.
+
+## Today only: every Europa League game on the main channel (owner, 10 Dec 2026 19:50 PKT)
+Owner: "make sure we cover all Europa League games on main channel today". 18 games: 9 at 17:45 UTC and 9 at 20:00 UTC; main
+holds 10. `streams.tonight` (expires 22:30 UTC): `mainWait: ["uel"]`, `mainWaitMinutes: -10`.
+- A Europa League game that finds main full is listed under skipped as "waiting for a main-channel place". That is intended.
+  FOR THE HOURLY MANAGER: do not put it on ScoreBuzz Extra by hand. Re-run the planner after every stopped stream as usual: the
+  waiting game takes the freed main place. Only 10 minutes after its kick-off does the planner itself let it go to Extra.
+- Expected: 15:41 UTC run places 7 of the 17:45 games on main (manual Go Live slots, waiting from 16:45); the other two follow
+  when Chennaiyin-Churchill (~15:55) and France U17-Italy U17 (~16:55) end. The 20:00 games all wait at the 18:41 run and take
+  the places of the 17:45 games as those end (about 19:40-19:50 UTC); placed that late they use Auto-start slots when one is
+  free, so they are on air at once. Conference League games fill ScoreBuzz Extra and whatever main place is left.
+- In the 19:41 UTC run keep the end watch going until every 20:00 Europa League game has a stream.
