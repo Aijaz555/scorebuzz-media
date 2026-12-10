@@ -1397,3 +1397,10 @@ Owner, 11 Dec 01:28 PKT: "put NBA all-games scoreboard on main as well". `stream
 before this a second board of the same league was never planned). Test, clean copy, 22:41 UTC: main = 8 NHL + NFL + NBA board;
 Extra = NBA board + 5 NBA games; 00:41 UTC: no second pair of boards, the three later NHL games take three NBA single places.
 Tonight only (until 09:00 UTC 11 Dec); afterwards `streams.boards` applies again (NBA board on main only, when it has a place).
+
+Owner, 11 Dec 01:43 PKT: "put it on main only, as extra already covering that game". The NBA all-games board runs on MAIN
+ONLY this morning, not on Extra. `streams.tonight.boards` = [{nba, rank nba}, {nhl, rank last}]. Test, clean copy, 22:41 UTC:
+main = 8 NHL + NFL + NBA board; Extra = 6 NBA games (76ers-Pistons, Magic-Bulls, Hornets-Knicks, Wizards-Pacers, Heat-Cavaliers,
+Mavericks-Trail Blazers); 00:41 UTC: the three later NHL games take the places of the three lowest-ranked NBA single games
+(they go out on Extra). The one-board-per-league-per-channel planner change stays in the code, unused for now.
+FOR THE HOURLY MANAGER: the NBA board belongs on main only. Do not start one on Extra.
