@@ -243,9 +243,12 @@ async function games(extra) {
   // that league tonight (docs/live/multi.html), from 30 min before the first game to the end of the last. rank "nba" = ahead of
   // every single NBA game (it shows the NBA games that get no stream of their own) but behind every other main league; rank
   // "last" = only a place nothing else wants (behind every fill game, and the first to give way). Needs 3+ games that night.
-  const boardOn = new Set(projects.filter((q) => { const a = getA(q.key); return a && a.board && (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0) && !stopped.has(q.id); }).map((q) => getA(q.key).board));
+  const XID = ((cfg.channels || []).find((c) => c.role === 'overflow' && !c.off) || {}).id || '';      // ScoreBuzz Extra, when it is in use
+  const boardOn = new Set(projects.filter((q) => { const a = getA(q.key); return a && a.board && (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0) && !stopped.has(q.id); }).map((q) => { const a = getA(q.key); return `${a.board}:${XID && a.ch === XID ? 'overflow' : ''}`; }));      // per channel (11 Dec 2026: the NBA board on main AND on Extra)
   for (const b of (TN && Array.isArray(TN.boards) ? TN.boards : cfg.boards) || []) {
-    if (!feed.LEAGUES[b.league] || boardOn.has(b.league)) continue;
+    const bk = `${b.league}:${b.ch === 'overflow' && XID ? 'overflow' : ''}`;
+    if (!feed.LEAGUES[b.league] || boardOn.has(bk)) continue;
+    boardOn.add(bk);
     const night = [...all.values()].filter((g) => g.league === b.league && !OFF.test(g.status) && g.state !== 'post' && new Date(g.start).getTime() < now + 16 * 3600e3 && new Date(g.start).getTime() > now - 6 * 3600e3);
     if (night.length < 3) continue;
     const first = Math.min(...night.map((g) => new Date(g.start).getTime())), last = Math.max(...night.map((g) => new Date(g.start).getTime()));

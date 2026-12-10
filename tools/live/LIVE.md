@@ -1391,3 +1391,9 @@ games. The three later NHL games (02:00, 02:00, 02:30 UTC) take the places of th
 standing rule says; those NBA games stay on the board. The Europa/Conference League override was removed with this change
 (every game had kicked off; Extra is back to 6).
 FOR THE HOURLY MANAGER: nothing special to do. Run the planner as usual; do not stop the NBA board on Extra for a single NBA game.
+
+Owner, 11 Dec 01:28 PKT: "put NBA all-games scoreboard on main as well". `streams.tonight.boards` now lists the NBA board twice
+(main, and `ch: overflow` for Extra). The planner keeps one board per league PER CHANNEL (boardOn is keyed league + channel;
+before this a second board of the same league was never planned). Test, clean copy, 22:41 UTC: main = 8 NHL + NFL + NBA board;
+Extra = NBA board + 5 NBA games; 00:41 UTC: no second pair of boards, the three later NHL games take three NBA single places.
+Tonight only (until 09:00 UTC 11 Dec); afterwards `streams.boards` applies again (NBA board on main only, when it has a place).

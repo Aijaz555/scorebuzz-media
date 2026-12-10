@@ -872,6 +872,10 @@
    "boards": [
     {
      "league": "nba",
+     "rank": "nba"
+    },
+    {
+     "league": "nba",
      "rank": "nba",
      "ch": "overflow"
     },
@@ -879,7 +883,8 @@
      "league": "nhl",
      "rank": "last"
     }
-   ]
+   ],
+   "note2": "Owner, 11 Dec 01:28 PKT: 'put NBA all-games scoreboard on main as well'. The NBA board runs on main AND on Extra tonight."
   },
   "moreLeaguesNote_11dec": "Owner, 11 Dec 2026 00:01 PKT: 'for now just try to increase streams on main channel'. 45 more ESPN competitions added as free-slot leagues (cups in fillTop). They take a main-channel place when one is free and no top-league game needs it, on Auto-start slots."
  },
