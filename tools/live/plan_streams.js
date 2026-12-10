@@ -221,10 +221,13 @@ async function games(extra) {
     const firstFill = want.findIndex((g) => fill(g));
     if (firstFill >= 0) {
       const head = want.slice(0, firstFill), tail = want.slice(firstFill), seen = { ...run };
-      const fills = tail.filter((g) => fill(g) && !g.board).map((g, i) => ({ g, i, round: (seen[g.league] = (seen[g.league] || 0) + 1) }));
+      // streams.tonight.fillFirst (10 Dec 2026, Conference League on Extra): these secondary leagues come before every other
+      // secondary league tonight, all of their games, without the spread across leagues
+      const ff = (g) => !!(TN && Array.isArray(TN.fillFirst) && TN.fillFirst.includes(g.league));
+      const fills = tail.filter((g) => fill(g) && !g.board).map((g, i) => ({ g, i, round: ff(g) ? 0 : (seen[g.league] = (seen[g.league] || 0) + 1) }));
       // owner, 1 Dec 2026: secondary leagues in two tiers (streams.fillTop first), each league's biggest game first (the sort
       // above already orders a league's games by the two teams' win %), spread so many leagues get a place
-      const tier = (g) => ((cfg.fillTop || []).includes(g.league) ? 0 : 1);
+      const tier = (g) => (ff(g) ? -1 : (cfg.fillTop || []).includes(g.league) ? 0 : 1);
       fills.sort((a, b) => tier(a.g) - tier(b.g) || a.round - b.round || a.i - b.i);
       const rest = tail.filter((g) => !(fill(g) && !g.board));
       want.length = 0; want.push(...head, ...fills.map((x) => x.g), ...rest);
@@ -285,7 +288,9 @@ async function games(extra) {
     // places (league order), so they are placed before the others. streams.mainFirst is kept but no longer used.
     // owner, 9 Dec 2026 (streams.tonight): a board marked "ch": "overflow" runs on ScoreBuzz Extra; football goes to Extra first
     const soc = !!(feed.LEAGUES[g.league] && feed.LEAGUES[g.league].soccer);
-    const order = g.board ? [g.ch === 'overflow' && OVER ? OVER : MAIN] : TN && TN.soccerExtra && soc && OVER ? [OVER, MAIN] : [MAIN, OVER];
+    // owner, 10 Dec 2026 ("and cover Conference League on extra"): streams.tonight.extraOnly leagues go to ScoreBuzz Extra only
+    const xOnly = !!(TN && OVER && !g.board && Array.isArray(TN.extraOnly) && TN.extraOnly.includes(g.league));
+    const order = xOnly ? [OVER] : g.board ? [g.ch === 'overflow' && OVER ? OVER : MAIN] : TN && TN.soccerExtra && soc && OVER ? [OVER, MAIN] : [MAIN, OVER];
     // owner, 8 Dec 2026 ("big games tonight, want to make sure all have mobile ready streams"): a game outside the top leagues
     // (streams.mainFirst) uses the main channel only if that still leaves a main place for every top-league game starting in
     // the 200 minutes after its own kick-off (streams.mainReserveMinutes), so an afternoon of secondary games can't push the evening's Champions League,
@@ -299,7 +304,10 @@ async function games(extra) {
         && x.state === 'pre' && new Date(x.start).getTime() <= horizon && !(cfg.skipEvents?.[x.league] || []).map(String).includes(String(x.id))).length;
     };
     for (const c of order.filter(Boolean)) {
-      if (c.max && chUsed(c) + (c === MAIN ? reserve() : 0) >= c.max) continue;
+      // streams.tonight.chMax {"<channel id>": N}: that channel's limit for tonight (10 Dec 2026: Extra 7 while main keeps 9 for
+      // the Europa League, still 16 streams in all)
+      const mx = (TN && TN.chMax && TN.chMax[c.id]) || c.max;
+      if (mx && chUsed(c) + (c === MAIN ? reserve() : 0) >= mx) continue;
       if (isUS(g.league) && usUsed(c) >= usCap(c)) continue;
       return c;
     }

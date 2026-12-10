@@ -1335,3 +1335,8 @@ holds 10. `streams.tonight` (expires 22:30 UTC): `mainWait: ["uel"]`, `mainWaitM
   the places of the 17:45 games as those end (about 19:40-19:50 UTC); placed that late they use Auto-start slots when one is
   free, so they are on air at once. Conference League games fill ScoreBuzz Extra and whatever main place is left.
 - In the 19:41 UTC run keep the end watch going until every 20:00 Europa League game has a stream.
+- Owner, 20:09 PKT: "and cover Conference League on extra". `streams.tonight` also has `extraOnly: ["uecl"]` (Conference League
+  goes to ScoreBuzz Extra only), `fillFirst: ["uecl"]` (ahead of every other secondary league) and `chMax` Extra 7 (9 Europa
+  League on main + 7 on Extra = LiveReacting's 16). 9 Conference League games at 17:45 UTC and 8 at 20:00: the 7 biggest of
+  each round get a stream; the others are skipped ("cap 16" / "channels full"), which is expected. Kairat-Craiova (15:30) was
+  already live on main and stays there. FOR THE HOURLY MANAGER: do not move Conference League games to main by hand tonight.
