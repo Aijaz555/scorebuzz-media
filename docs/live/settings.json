@@ -224,136 +224,6 @@
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps"
   },
-  "6": {
-   "league": "isl",
-   "event": "401925392",
-   "note": "Chennaiyin FC vs Churchill Brothers, 2026-12-10T14:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "angle": {
-    "tag": "Indian Super League",
-    "strap": "5th v 10th in the Indian Super League",
-    "mod": {
-     "type": "table",
-     "title": "Indian Super League · as it stands",
-     "h": "18000",
-     "a": "8896",
-     "rows": [
-      {
-       "id": "18851",
-       "n": "Bengaluru",
-       "p": 7,
-       "gd": 8,
-       "gf": 13,
-       "pts": 19
-      },
-      {
-       "id": "20774",
-       "n": "Mohun Bagan",
-       "p": 9,
-       "gd": 4,
-       "gf": 13,
-       "pts": 19
-      },
-      {
-       "id": "18004",
-       "n": "NorthEast",
-       "p": 9,
-       "gd": 6,
-       "gf": 13,
-       "pts": 15
-      },
-      {
-       "id": "18003",
-       "n": "GOA",
-       "p": 8,
-       "gd": 4,
-       "gf": 15,
-       "pts": 14
-      },
-      {
-       "id": "18000",
-       "n": "Chennaiyin",
-       "p": 8,
-       "gd": 3,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "17997",
-       "n": "Kerala",
-       "p": 6,
-       "gd": 3,
-       "gf": 10,
-       "pts": 11
-      },
-      {
-       "id": "18894",
-       "n": "Punjab FC",
-       "p": 7,
-       "gd": -1,
-       "gf": 9,
-       "pts": 11
-      },
-      {
-       "id": "131703",
-       "n": "SC Delhi",
-       "p": 7,
-       "gd": 2,
-       "gf": 13,
-       "pts": 9
-      },
-      {
-       "id": "8897",
-       "n": "East Bengal",
-       "p": 6,
-       "gd": 4,
-       "gf": 14,
-       "pts": 7
-      },
-      {
-       "id": "8896",
-       "n": "Churchill",
-       "p": 7,
-       "gd": -9,
-       "gf": 7,
-       "pts": 6
-      },
-      {
-       "id": "17998",
-       "n": "Odisha",
-       "p": 6,
-       "gd": -5,
-       "gf": 8,
-       "pts": 2
-      },
-      {
-       "id": "18002",
-       "n": "Mumbai City ",
-       "p": 7,
-       "gd": -8,
-       "gf": 4,
-       "pts": 2
-      },
-      {
-       "id": "22069",
-       "n": "Inter Kashi",
-       "p": 7,
-       "gd": -11,
-       "gf": 5,
-       "pts": 2
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Indian Super League",
-    "headline": [
-     "5th v 10th",
-     "6 points apart"
-    ]
-   }
-  },
   "7": {
    "league": "uecl",
    "event": "401915800",
@@ -423,6 +293,13 @@
    "note": "Ararat-Armenia vs NEC Nijmegen, 2026-12-10T17:45:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain"
+  },
+  "19": {
+   "league": "uel",
+   "event": "401915495",
+   "note": "Marseille vs Celta Vigo, 2026-12-10T17:45:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
   }
  },
  "fit": {
