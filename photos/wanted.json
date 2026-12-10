@@ -6,10 +6,10 @@
   "country": "Spain"
  },
  {
-  "slug": "opap-arena",
-  "name": "OPAP Arena",
-  "city": "Athens",
-  "country": "Greece"
+  "slug": "stade-raymond-kopa",
+  "name": "Stade Raymond Kopa",
+  "city": "Angers",
+  "country": "France"
  },
  {
   "slug": "lotto-park",
@@ -66,6 +66,12 @@
   "country": ""
  },
  {
+  "slug": "benchmark-international-arena",
+  "name": "Benchmark International Arena",
+  "city": "Tampa",
+  "country": "USA"
+ },
+ {
   "slug": "lenovo-center",
   "name": "Lenovo Center",
   "city": "Raleigh",
@@ -75,12 +81,6 @@
   "slug": "grand-casino-arena",
   "name": "Grand Casino Arena",
   "city": "Saint Paul",
-  "country": "USA"
- },
- {
-  "slug": "benchmark-international-arena",
-  "name": "Benchmark International Arena",
-  "city": "Tampa",
   "country": "USA"
  }
 ]
