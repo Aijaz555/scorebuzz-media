@@ -1202,6 +1202,7 @@ the layout and clicks Go Live himself.
 - 8 Dec 2026 23:01 PKT (owner): Telegram switched OFF "for now, we will do once we have good youtube viewership, like
   100-200k views per day on live streams". settings.json "telegram" renamed "telegramOff" (no description lines, no chat
   message). The chat messages already posted were deleted (live_thumbs.yml input chat_remove=yes).
+- 10 Dec 2026 19:42 UTC run: end watch stopped 15 streams (Thu 17:45 UEL/UECL, ~2 min after FT, 19:44); re-plan started 15 x 20:00 games: main Slots 4-9, 14, 15 (UEL) + Slot 3 Bournemouth-Plzen (manual, already waiting); Extra Slots 17, 20, Main project (AGF-Twente) and manual Slots 1, 2, 10, 11 (UECL). Backup go-live put Slots 3, 1, 2, 10, 11 live 19:53. Thumbnails for 14 new streams 19:51 (~3 min after live; ScoreBuzz Main project not covered by live_thumbs.js). Prechecks Slots 4-9, 14, 15, 17, 20, main ok. Skipped at cap 16: Hearts-Borac, Leicester-Sheff Wed, Xelajú-Antigua, 2 Copa Chile.
 
 ## Title test (owner, 8 Dec 2026)
 After looking at Fry Irish (@fryirish, ~100k live views a day, ~50 football streams a day), half the football streams get his
