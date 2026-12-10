@@ -29,8 +29,9 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
     // titles use short names ("Rangers vs Devils Live Score | NHL ..."), notes full names ("New York Rangers vs New Jersey Devils")
     const sides = (s) => s.split(' vs ').map((x) => x.split(' ').filter(Boolean));
     const sub = (a, b) => a.length > 0 && a.every((w) => b.includes(w));
-    const same = (title) => { const t = norm(title); if (t.startsWith(g.match)) return true;
-      const h = sides(norm(String(title).split(/live score/i)[0])), m = sides(g.match);
+    // the capitals title style starts "✅ LIVE | A VS B LIVE SCORE ...": drop that leading "live" before matching
+    const same = (title) => { const t = norm(title).replace(/^live /, ''); if (t.startsWith(g.match)) return true;
+      const h = sides(norm(String(title).split(/live score/i)[0]).replace(/^live /, '')), m = sides(g.match);
       return h.length === 2 && m.length === 2 && ((sub(h[0], m[0]) && sub(h[1], m[1])) || (sub(h[0], m[1]) && sub(h[1], m[0]))); };
     const b = up.find((x) => same(x.snippet.title) && ['ready', 'testing', 'testStarting'].includes(x.status.lifeCycleStatus));
     if (!b) { console.log(`slot ${g.k} ${g.match}: no waiting broadcast (already live, or not started yet)`); continue; }
