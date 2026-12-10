@@ -168,7 +168,7 @@
   }
  },
  "401882700": {
-  "title": "Barcelona vs Atl\u00e9tico Madrid 2-1 | Barcelona Take the Points | LaLiga Match Recap",
+  "title": "Barcelona vs Atlético Madrid 2-1 | Barcelona Take the Points | LaLiga Match Recap",
   "league": "esp.1",
   "day": "2026-12-02",
   "channel": "scorebuzz-football",
@@ -257,7 +257,7 @@
   }
  },
  "401882786": {
-  "title": "Alav\u00e9s vs Espanyol 2-2 | 4-Goal Draw | LaLiga Match Recap",
+  "title": "Alavés vs Espanyol 2-2 | 4-Goal Draw | LaLiga Match Recap",
   "league": "esp.1",
   "day": "2026-12-04",
   "channel": "scorebuzz-football",
@@ -453,7 +453,7 @@
   }
  },
  "401882778": {
-  "title": "Sevilla vs M\u00e1laga 6-1 | Sevilla Run Riot | LaLiga Match Recap",
+  "title": "Sevilla vs Málaga 6-1 | Sevilla Run Riot | LaLiga Match Recap",
   "league": "esp.1",
   "day": "2026-12-08",
   "channel": "scorebuzz-football",
@@ -669,7 +669,7 @@
   }
  },
  "401915366": {
-  "title": "PSV Eindhoven vs Atl\u00e9tico Madrid 1-1 | Points Shared | UEFA Champions League Match Recap",
+  "title": "PSV Eindhoven vs Atlético Madrid 1-1 | Points Shared | UEFA Champions League Match Recap",
   "league": "uefa.champions",
   "day": "2026-12-09",
   "channel": "scorebuzz-football",
@@ -719,6 +719,19 @@
   "scheduledUTC": "2026-12-10T10:32:00Z",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=-5200124548211062996",
   "afterFinalMin": 760,
+  "fb": {
+   "skipped": "YouTube only: Facebook already has 8 recap videos in the 24 hours to 01:51 PKT 11 Dec (the cap)"
+  }
+ },
+ "401880102": {
+  "title": "Preston North End vs Portsmouth 0-1 | Portsmouth Take the Points | League Championship Match Recap",
+  "league": "eng.2",
+  "day": "2026-12-10",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-10T16:02:00",
+  "scheduledUTC": "2026-12-10T11:02:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=2801836798572055052",
+  "afterFinalMin": 805,
   "fb": {
    "skipped": "YouTube only: Facebook already has 8 recap videos in the 24 hours to 01:51 PKT 11 Dec (the cap)"
   }
