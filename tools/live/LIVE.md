@@ -1301,6 +1301,7 @@ serie b yesterday". This overrides, for tonight, the rule that Champions League 
 - 10 Dec 2026 05:42 UTC run: planner had no actions. End watch stopped Slot 3 Kings-Sharks 05:44 (~2 min after FT); re-plan had nothing to assign. Slot 6 NHL board ended on its own at its planned duration (~05:45). Nothing live or due before the next run.
 - 10 Dec 2026 06:42 UTC run: planner had no actions; Slot 6 NHL board slot released (already offline). Nothing live, nothing due before the next run.
 - 10 Dec 2026 09:42 UTC run: planner assigned and scheduled Slot 4 Kerala-SC Delhi (ISL, ScoreBuzz) 11:00. Nothing live; no pre-game check, go-live or thumbnail due before the next run.
+- 10 Dec 2026 10:42 UTC run: planner assigned and scheduled 12:00 Slot 1 Spain U17-Senegal U17 (U-17 World Cup, manual Go Live) and Slot 5 Abha-Al Riyadh (Saudi Pro League), both on ScoreBuzz (Extra off). Slot 4 Kerala-SC Delhi (ISL) live 11:00; thumbnail dispatched 11:02 (~2 min after live). Precheck Slot 4 ok (LIVE, no error; preview = custom thumbnail). Waiting alert / backup go-live for Slot 1 fall to the next runs.
 
 ## ScoreBuzz Extra removed by YouTube (10 Dec 2026)
 Owner, 15:33 PKT: "youtube has deleted our extra channel"; 15:36: removed under the "Spam, deceptive practices and scams" policy,
