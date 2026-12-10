@@ -1,0 +1,322 @@
+[
+ {
+  "id": "01-arsenal-madrid",
+  "time": "2026-12-10T11:00:00",
+  "sport": "football",
+  "league": "ucl",
+  "kind": "score",
+  "label": "CHAMPIONS LEAGUE · WEDNESDAY",
+  "home": "Arsenal",
+  "homeScore": 2,
+  "away": "Real Madrid",
+  "awayScore": 4,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+  "venue": "Emirates Stadium",
+  "headline": "Mbappé double, Madrid make it 6 from 6",
+  "sub": "Mbappé 2', 19'; Diomande 4'; Bellingham 45'. Ødegaard 13' and Gyökeres 38' for Arsenal. Six goals before half-time.",
+  "caption": "⚪ Arsenal 2–4 Real Madrid at the Emirates.\n\nKylian Mbappé scored twice in the first 19 minutes and all six goals came before half-time. Real Madrid have now won all six Champions League games and lead the table on 18 points.\n\nCan anyone stop this Madrid side? 👇\n\n#RealMadrid #Arsenal #UCL"
+ },
+ {
+  "id": "02-dortmund-inter",
+  "time": "2026-12-10T11:45:00",
+  "sport": "football",
+  "league": "ucl",
+  "kind": "score",
+  "label": "CHAMPIONS LEAGUE · WEDNESDAY",
+  "home": "Borussia Dortmund",
+  "homeScore": 2,
+  "away": "Inter",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+  "venue": "Signal Iduna Park",
+  "headline": "Beier wins it in the 95th minute",
+  "sub": "Dimarco 44' put Inter ahead, Guirassy levelled from the spot (63'), Beier scored at 90+5'. Dortmund move up to 6th.",
+  "caption": "🟡⚫ Dortmund 2–1 Inter, and the winner came in the 95th minute.\n\nFederico Dimarco gave Inter the lead just before half-time, Serhou Guirassy equalised with a penalty and Maximilian Beier poked in the winner at 90+5. Dortmund are up to 6th on 13 points; Inter drop to 13th.\n\nBest finish to a game this week? 👇\n\n#BVB #Inter #UCL"
+ },
+ {
+  "id": "03-ucl-table",
+  "time": "2026-12-10T13:15:00",
+  "sport": "football",
+  "league": "ucl",
+  "kind": "list",
+  "label": "CHAMPIONS LEAGUE · AFTER MATCHDAY 6",
+  "headline": "Top eight after Matchday 6",
+  "rows": [
+   [
+    "1",
+    "Real Madrid",
+    "18 pts"
+   ],
+   [
+    "2",
+    "Barcelona",
+    "15 pts"
+   ],
+   [
+    "3",
+    "Paris Saint-Germain",
+    "14 pts"
+   ],
+   [
+    "4",
+    "Como",
+    "13 pts"
+   ],
+   [
+    "5",
+    "Real Betis",
+    "13 pts"
+   ],
+   [
+    "6",
+    "Borussia Dortmund",
+    "13 pts"
+   ],
+   [
+    "7",
+    "Liverpool",
+    "12 pts"
+   ],
+   [
+    "8",
+    "Sporting CP",
+    "11 pts"
+   ]
+  ],
+  "caption": "📊 The Champions League top eight after Matchday 6.\n\nReal Madrid are perfect on 18 points. Arsenal slipped to 9th after losing to Madrid, level on 11 with 8th-placed Sporting, and Liverpool are 7th despite their home defeat to Porto.\n\nWho ends up in the top eight? 👇\n\n#UCL #ChampionsLeague #RealMadrid"
+ },
+ {
+  "id": "04-rayo-athletic",
+  "time": "2026-12-10T17:05:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "score",
+  "label": "LALIGA · WEDNESDAY",
+  "home": "Rayo Vallecano",
+  "homeScore": 0,
+  "away": "Athletic Club",
+  "awayScore": 5,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+  "venue": "Estadio de Vallecas",
+  "headline": "Athletic hit five in Vallecas",
+  "sub": "Gerenabarrena 37', Sancet 45+2', Ruiz de Galarreta 64', Laporte 73', Berenguer 90+2'. Two of the five were headers.",
+  "caption": "🔴⚪ Rayo Vallecano 0–5 Athletic Club.\n\nFive different scorers for Athletic in Madrid: Beñat Gerenabarrena, Oihan Sancet, Iñigo Ruiz de Galarreta, Aymeric Laporte and Alex Berenguer. Athletic move on to 23 points.\n\nBiggest away win in LaLiga this season? 👇\n\n#AthleticClub #RayoVallecano #LaLiga"
+ },
+ {
+  "id": "05-epl-weekend",
+  "time": "2026-12-10T18:35:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · THIS WEEKEND",
+  "headline": "The big games (UK time)",
+  "rows": [
+   [
+    "SAT 15:00",
+    "Liverpool v Leeds",
+    ""
+   ],
+   [
+    "SAT 17:30",
+    "Man City v Chelsea",
+    ""
+   ],
+   [
+    "SUN 14:00",
+    "Arsenal v Bournemouth",
+    ""
+   ],
+   [
+    "SUN 14:00",
+    "Brighton v Everton",
+    ""
+   ],
+   [
+    "SUN 14:00",
+    "Sunderland v Nottm Forest",
+    ""
+   ],
+   [
+    "SUN 16:30",
+    "Coventry v Aston Villa",
+    ""
+   ],
+   [
+    "SUN 19:00",
+    "Crystal Palace v Man United",
+    ""
+   ],
+   [
+    "MON 20:00",
+    "Hull City v Tottenham",
+    ""
+   ]
+  ],
+  "caption": "📅 Premier League weekend fixtures.\n\nMan City v Chelsea is Saturday's late game (17:30 UK, 12:30pm ET), leaders Arsenal host Bournemouth on Sunday, and bottom side Crystal Palace host 19th-placed Man United on Sunday night.\n\nWhich game are you watching? 👇\n\n#PremierLeague #ManCity #Arsenal"
+ },
+ {
+  "id": "06-vikings-patriots",
+  "time": "2026-12-10T19:20:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "THURSDAY NIGHT FOOTBALL · WEEK 14",
+  "home": "New England Patriots",
+  "homeScore": "",
+  "away": "Minnesota Vikings",
+  "awayScore": "",
+  "status": "8:15 PM ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+  "venue": "Gillette Stadium",
+  "headline": "Cousins v DeVito in Foxborough",
+  "sub": "Vikings 9-3, Patriots 7-5. Drake Maye is out (fibula); Tommy DeVito has won both his starts, including Sunday's upset of Buffalo.",
+  "caption": "🏈 Vikings at Patriots opens NFL Week 14 tonight, 8:15pm ET (01:15 GMT).\n\nKirk Cousins, back in Minnesota after a deadline trade, starts for the 9-3 Vikings. Tommy DeVito starts again for the 7-5 Patriots with Drake Maye out, after two straight wins including Sunday's upset of the Bills.\n\nWho wins it? 👇\n\n#Vikings #Patriots #TNF"
+ },
+ {
+  "id": "07-brunson-time",
+  "time": "2026-12-10T20:50:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "headline",
+  "label": "NBA · KNICKS",
+  "headline": "Jalen Brunson is Time's 2026 Athlete of the Year",
+  "sub": "An NBA title, Finals MVP and the NBA Cup. The Knicks play at Charlotte tonight, 7pm ET.",
+  "caption": "👑 Jalen Brunson has been named Time's 2026 Athlete of the Year.\n\nThe Knicks guard led New York to the NBA title and was Finals MVP, after also winning the NBA Cup. The Knicks are at Charlotte tonight at 7pm ET.\n\nRight choice? 👇\n\n#Knicks #JalenBrunson #NBA"
+ },
+ {
+  "id": "08-milan-sunderland",
+  "time": "2026-12-10T21:35:00",
+  "sport": "football",
+  "league": "uel",
+  "kind": "score",
+  "label": "EUROPA LEAGUE · TONIGHT",
+  "home": "AC Milan",
+  "homeScore": "",
+  "away": "Sunderland",
+  "awayScore": "",
+  "status": "20:00 GMT",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "venue": "San Siro",
+  "headline": "Sunderland at the San Siro",
+  "sub": "Sunderland are 13th on 8 points, Milan 20th on 6. Kick-off 20:00 GMT (3pm ET).",
+  "caption": "🔴⚫ Sunderland play AC Milan at the San Siro tonight, 20:00 GMT (3pm ET).\n\nSunderland are 13th in the Europa League table on 8 points after five games. Milan are 20th on 6, outside the top-eight places.\n\nCan the Black Cats get a result in Milan? 👇\n\n#SAFC #ACMilan #UEL"
+ },
+ {
+  "id": "09-oettinger",
+  "time": "2026-12-10T23:05:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · WEDNESDAY",
+  "home": "Dallas Stars",
+  "homeScore": 3,
+  "away": "Toronto Maple Leafs",
+  "awayScore": 0,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/tor.png",
+  "venue": "American Airlines Center",
+  "headline": "Oettinger's 6th shutout leads the NHL",
+  "sub": "30 saves: a career-high 6th shutout, twice as many as any other NHL goalie this season.",
+  "caption": "🧱 Stars 3, Maple Leafs 0.\n\nJake Oettinger stopped all 30 shots for his sixth shutout of the season, a career high and double any other NHL goalie. Tyler Seguin, Nils Lundqvist and Jason Robertson scored, and Toronto have lost four straight to Dallas.\n\nIs Oettinger the Vezina favourite? 👇\n\n#TexasHockey #LeafsForever #NHL"
+ },
+ {
+  "id": "10-brighton-monaco",
+  "time": "2026-12-10T23:50:00",
+  "sport": "football",
+  "league": "uecl",
+  "kind": "score",
+  "label": "CONFERENCE LEAGUE · TONIGHT",
+  "home": "Brighton",
+  "homeScore": "",
+  "away": "AS Monaco",
+  "awayScore": "",
+  "status": "20:00 GMT",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+  "venue": "American Express Stadium",
+  "headline": "1st v 2nd at the Amex",
+  "sub": "Monaco have won all four (12 pts). Brighton are unbeaten in 2nd (10 pts). Kick-off 20:00 GMT (3pm ET).",
+  "caption": "🔵⚪ Top of the table in the Conference League tonight: Brighton v Monaco, 20:00 GMT (3pm ET).\n\nMonaco lead with four wins from four. Brighton are second, unbeaten with three wins and a draw.\n\nScore prediction? 👇\n\n#BHAFC #ASMonaco #UECL"
+ },
+ {
+  "id": "11-luka-out",
+  "time": "2026-12-11T01:20:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "headline",
+  "label": "NBA · TONIGHT",
+  "headline": "Luka Dončić ruled out against the Jazz",
+  "sub": "The Lakers say he has a right calf contusion. Utah at LA tips off at 10pm ET.",
+  "venue": "crypto.com Arena",
+  "caption": "🚑 No Luka tonight.\n\nThe Lakers have ruled Luka Dončić out of tonight's home game against the Utah Jazz with a right calf contusion. Tip-off is 10pm ET.\n\nCan the Lakers win without him? 👇\n\n#Lakers #LukaDoncic #NBA"
+ },
+ {
+  "id": "12-verstappen",
+  "time": "2026-12-11T02:05:00",
+  "sport": "racing",
+  "league": "f1",
+  "kind": "headline",
+  "label": "FORMULA 1 · 2026 IN REVIEW",
+  "headline": "Verstappen won 5 of the last 8 races",
+  "sub": "Including the Abu Dhabi finale, where he passed Oscar Piastri on the penultimate lap. Kimi Antonelli is the 2026 champion.",
+  "venue": "Yas Marina Circuit",
+  "caption": "🏁 Max Verstappen finished 2026 with five wins in the last eight races.\n\nThe last of them came in Abu Dhabi, where he passed Oscar Piastri on the penultimate lap. Kimi Antonelli took the 2026 title, but Verstappen ended the year as the form driver.\n\nIs he the favourite for 2027? 👇\n\n#F1 #Verstappen #Formula1"
+ },
+ {
+  "id": "13-nfl-best-records",
+  "time": "2026-12-11T03:35:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "list",
+  "label": "NFL · AFTER WEEK 13",
+  "headline": "The NFL's best records",
+  "rows": [
+   [
+    "1",
+    "San Francisco 49ers",
+    "11-1"
+   ],
+   [
+    "2",
+    "Buffalo Bills",
+    "10-2"
+   ],
+   [
+    "3",
+    "Chicago Bears",
+    "10-2"
+   ],
+   [
+    "4",
+    "Denver Broncos",
+    "9-3"
+   ],
+   [
+    "5",
+    "Kansas City Chiefs",
+    "9-3"
+   ],
+   [
+    "6",
+    "Detroit Lions",
+    "9-3"
+   ],
+   [
+    "7",
+    "Minnesota Vikings",
+    "9-3"
+   ]
+  ],
+  "sub": "The 49ers have won five straight, the Bears seven straight. Minnesota play at New England tonight.",
+  "caption": "🏈 The best records in the NFL going into Week 14.\n\nThe 49ers are 11-1 and have won five in a row. The Bears are 10-2 on a seven-game winning streak, level with Buffalo. The Vikings (9-3) play at New England tonight.\n\nWho's the best team in football right now? 👇\n\n#NFL #49ers #Bears"
+ }
+]

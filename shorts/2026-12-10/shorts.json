@@ -1,0 +1,784 @@
+[
+ {
+  "id": "s01-ucl-wednesday-board",
+  "sport": "football",
+  "league": "ucl",
+  "bed": "hype",
+  "fb": "2026-12-10T12:30:00",
+  "title": "Champions League Results: Mbappé Double at Arsenal ⚽ #shorts",
+  "thumb": {
+   "kicker": "Champions League · Wednesday",
+   "big": "2-4",
+   "hook": "Madrid *perfect*",
+   "sticker": "RESULTS",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 17.8,
+    "first": 1.0,
+    "step": 1.7,
+    "kicker": "Champions League · Matchday 6",
+    "title": "Wednesday's results",
+    "badge": "FULL TIME",
+    "rows": [
+     {
+      "home": "Betis",
+      "homeAbbr": "BET",
+      "hs": "0",
+      "away": "Como",
+      "awayAbbr": "COMO",
+      "as": "0",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+     },
+     {
+      "home": "S Bratislava",
+      "homeAbbr": "SLB",
+      "hs": "0",
+      "away": "Shakhtar",
+      "awayAbbr": "SHK",
+      "as": "3",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png"
+     },
+     {
+      "home": "Arsenal",
+      "homeAbbr": "ARS",
+      "hs": "2",
+      "away": "Real Madrid",
+      "awayAbbr": "RMA",
+      "as": "4",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+     },
+     {
+      "home": "Dortmund",
+      "homeAbbr": "BVB",
+      "hs": "2",
+      "away": "Inter",
+      "awayAbbr": "INT",
+      "as": "1",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+     },
+     {
+      "home": "LASK",
+      "homeAbbr": "LASK",
+      "hs": "2",
+      "away": "Fenerbahçe",
+      "awayAbbr": "FEN",
+      "as": "2",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png"
+     },
+     {
+      "home": "Lens",
+      "homeAbbr": "RCL",
+      "hs": "4",
+      "away": "Bodø/Glimt",
+      "awayAbbr": "BODO",
+      "as": "0",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png"
+     },
+     {
+      "home": "Liverpool",
+      "homeAbbr": "LIV",
+      "hs": "1",
+      "away": "Porto",
+      "awayAbbr": "FCP",
+      "as": "2",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
+     },
+     {
+      "home": "PSV",
+      "homeAbbr": "PSV",
+      "hs": "1",
+      "away": "Atlético",
+      "awayAbbr": "ATM",
+      "as": "1",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+     },
+     {
+      "home": "Stuttgart",
+      "homeAbbr": "VFB",
+      "hs": "0",
+      "away": "Lille",
+      "awayAbbr": "LILL",
+      "as": "1",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Which result surprised you most?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "⚽ Every Champions League result from Wednesday.\n\nReal Madrid won 4–2 at Arsenal to make it six wins from six, Porto came from behind to win 2–1 at Anfield, and Dortmund beat Inter with a 95th-minute winner.\n\nWhich result surprised you most? 👇\n\n#UCL #ChampionsLeague #RealMadrid #Reels"
+ },
+ {
+  "id": "s02-ev-english-uel-winners",
+  "sport": "football",
+  "league": "uel",
+  "bed": "anthem",
+  "evergreen": true,
+  "venue": "Villa Park",
+  "fb": "2026-12-10T14:00:00",
+  "title": "Every English Club to Win the UEFA Cup / Europa League 🏆 #UEL #shorts",
+  "thumb": {
+   "kicker": "Europa League · history",
+   "big": "11",
+   "hook": "English *winners*",
+   "sticker": "HISTORY",
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "UEFA Cup & Europa League",
+    "title": "English clubs have won it 11 times",
+    "sub": "Here's every one"
+   },
+   {
+    "type": "list",
+    "dur": 6.0,
+    "label": "English winners",
+    "title": "1972-2001",
+    "rows": [
+     [
+      "1972",
+      "Tottenham Hotspur",
+      "v Wolves"
+     ],
+     [
+      "1973",
+      "Liverpool",
+      "v M'gladbach"
+     ],
+     [
+      "1976",
+      "Liverpool",
+      "v Club Brugge"
+     ],
+     [
+      "1981",
+      "Ipswich Town",
+      "v AZ"
+     ],
+     [
+      "1984",
+      "Tottenham Hotspur",
+      "v Anderlecht"
+     ],
+     [
+      "2001",
+      "Liverpool",
+      "v Alavés"
+     ]
+    ],
+    "note": "1972 and 1984 finals over two legs"
+   },
+   {
+    "type": "list",
+    "dur": 5.6,
+    "label": "English winners",
+    "title": "2013-2026",
+    "rows": [
+     [
+      "2013",
+      "Chelsea",
+      "2-1 Benfica"
+     ],
+     [
+      "2017",
+      "Manchester United",
+      "2-0 Ajax"
+     ],
+     [
+      "2019",
+      "Chelsea",
+      "4-1 Arsenal"
+     ],
+     [
+      "2025",
+      "Tottenham Hotspur",
+      "1-0 Man Utd"
+     ],
+     [
+      "2026",
+      "Aston Villa",
+      "3-0 Freiburg"
+     ]
+    ],
+    "note": "Source: UEFA roll of honour"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Most by an English club",
+    "value": 3,
+    "unit": "titles each",
+    "text": "Liverpool and Tottenham. Only Sevilla (7) have more"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "This season",
+    "title": "Bournemouth are top: 5 wins from 5",
+    "sub": "Sunderland play at AC Milan and Crystal Palace at Jagiellonia on Thursday"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Who makes it 12?",
+    "sub": "Follow ScoreBuzz for every record"
+   }
+  ],
+  "fbtext": "🏆 English clubs have won the UEFA Cup / Europa League 11 times.\n\nLiverpool and Spurs have three each, Chelsea two, and Ipswich, Man United and Aston Villa one each. Villa are the holders after beating Freiburg 3–0 in May. This season Bournemouth have won all five league-phase games.\n\nWho makes it 12? 👇\n\n#EuropaLeague #AVFC #AFCB #Reels"
+ },
+ {
+  "id": "s03-devils-nine-straight",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "hype",
+  "venue": "Prudential Center",
+  "fb": "2026-12-10T17:50:00",
+  "title": "Devils Win 9 Straight: Hischier Hat Trick in 7-1 Rout 🔥 #NHL #shorts",
+  "thumb": {
+   "kicker": "NHL · New Jersey Devils",
+   "big": "9",
+   "hook": "wins in a *row*",
+   "sticker": "STREAK",
+   "teams": [
+    "NJ",
+    "DET"
+   ],
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NHL · Wednesday",
+    "title": "The Devils have won 9 in a row",
+    "sub": "And this one was a rout"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "Final",
+    "home": "Devils",
+    "homeAbbr": "NJ",
+    "homeScore": 7,
+    "away": "Red Wings",
+    "awayAbbr": "DET",
+    "awayScore": 1,
+    "status": "FINAL",
+    "note": "Nico Hischier hat trick · Gritsyuk 2",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/det.png"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Connor Hellebuyck",
+    "value": 14,
+    "unit": "wins, 1 loss",
+    "text": "His record since the October trade from Winnipeg"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Last three games",
+    "value": 23,
+    "unit": "goals scored",
+    "text": "New Jersey have outscored their last three opponents 23-7"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Can anyone stop New Jersey?",
+    "sub": "Follow ScoreBuzz for every NHL result"
+   }
+  ],
+  "fbtext": "🔥 Nine straight wins for the New Jersey Devils.\n\nNico Hischier scored a hat trick in a 7–1 rout of Detroit, and Connor Hellebuyck is now 14–1 since his October trade from Winnipeg. The Devils have outscored their last three opponents 23–7.\n\nCan anyone stop them? 👇\n\n#NJDevils #NHL #Hischier #Reels"
+ },
+ {
+  "id": "s04-uel-thursday-predict",
+  "sport": "football",
+  "league": "uel",
+  "bed": "hype",
+  "fb": "2026-12-10T20:05:00",
+  "title": "Europa League Predictions: Milan vs Sunderland & More ⚽ #shorts",
+  "thumb": {
+   "kicker": "Europa League · Thursday",
+   "big": "18",
+   "hook": "games *tonight*",
+   "sticker": "PREDICT",
+   "emoji": "🔮"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 17.8,
+    "first": 1.0,
+    "step": 1.7,
+    "kicker": "Europa League · Matchday 6",
+    "title": "Tonight's big games",
+    "badge": "PREDICT",
+    "rows": [
+     {
+      "home": "Jagiellonia",
+      "homeAbbr": "JAG",
+      "hs": "?",
+      "away": "Crystal Palace",
+      "awayAbbr": "CRY",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+     },
+     {
+      "home": "Omonia",
+      "homeAbbr": "OMO",
+      "hs": "?",
+      "away": "Celtic",
+      "awayAbbr": "CEL",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png"
+     },
+     {
+      "home": "Marseille",
+      "homeAbbr": "OM",
+      "hs": "?",
+      "away": "Celta Vigo",
+      "awayAbbr": "CEL",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
+     },
+     {
+      "home": "Hapoel Be'er",
+      "homeAbbr": "HBS",
+      "hs": "?",
+      "away": "Juventus",
+      "awayAbbr": "JUV",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+     },
+     {
+      "home": "AC Milan",
+      "homeAbbr": "MIL",
+      "hs": "?",
+      "away": "Sunderland",
+      "awayAbbr": "SUN",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+     },
+     {
+      "home": "Bournemouth",
+      "homeAbbr": "BOU",
+      "hs": "?",
+      "away": "Plzeň",
+      "awayAbbr": "PLZ",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png"
+     },
+     {
+      "home": "Leverkusen",
+      "homeAbbr": "B04",
+      "hs": "?",
+      "away": "Beşiktaş",
+      "awayAbbr": "BJK",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png"
+     },
+     {
+      "home": "Benfica",
+      "homeAbbr": "BEN",
+      "hs": "?",
+      "away": "OFI Crete",
+      "awayAbbr": "OFI",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png"
+     },
+     {
+      "home": "Lyon",
+      "homeAbbr": "OL",
+      "hs": "?",
+      "away": "Union SG",
+      "awayAbbr": "USG",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Drop your score predictions",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🔮 Europa League night: Sunderland go to AC Milan, Crystal Palace visit Jagiellonia and Celtic play Omonia.\n\nThe early games kick off at 17:45 GMT (12:45pm ET), the late ones at 20:00 GMT (3pm ET). Bournemouth, top with five wins from five, host Viktoria Plzeň.\n\nYour score predictions? 👇\n\n#EuropaLeague #SAFC #CPFC #Reels"
+ },
+ {
+  "id": "s05-ev-nhl-shutouts",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "drama",
+  "evergreen": true,
+  "venue": "American Airlines Center",
+  "yt": "2026-12-10T23:00:00",
+  "ytBrand": "7677948",
+  "fb": "2026-12-10T22:20:00",
+  "title": "Most Shutouts in One NHL Season: The Record Is 22 🧱 #NHL #shorts",
+  "description": "The NHL record for most shutouts in one season is 22, set by George Hainsworth in 1928-29. Tony Esposito's 15 for the Chicago Blackhawks in 1969-70 is the modern-era record, and Dominik Hasek's 13 in 1997-98 is the most by any goalie since 1970-71. Dallas Stars goalie Jake Oettinger has six shutouts this season after a 3-0 win over the Toronto Maple Leafs, a career high and twice as many as any other NHL goaltender. Records as of 10 December 2026.\n\nNHL scores and standings: https://scorebuzz.net\n\n#NHL #TexasHockey #Oettinger",
+  "tags": [
+   "most shutouts in a season nhl",
+   "nhl shutout record",
+   "george hainsworth 22 shutouts",
+   "tony esposito 15 shutouts",
+   "dominik hasek",
+   "jake oettinger",
+   "jake oettinger shutout",
+   "stars vs maple leafs",
+   "dallas stars",
+   "nhl records",
+   "nhl shorts",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NHL · all-time record",
+   "big": "22",
+   "hook": "shutouts in *one* season",
+   "sticker": "RECORD",
+   "emoji": "🧱"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NHL record book",
+    "title": "22 shutouts in ONE season",
+    "sub": "The record is almost 100 years old"
+   },
+   {
+    "type": "list",
+    "dur": 6.4,
+    "label": "Most shutouts in a season",
+    "title": "NHL goaltenders",
+    "rows": [
+     [
+      "22",
+      "George Hainsworth",
+      "1928-29"
+     ],
+     [
+      "15",
+      "Alec Connell",
+      "1925-26"
+     ],
+     [
+      "15",
+      "Alec Connell",
+      "1927-28"
+     ],
+     [
+      "15",
+      "Hal Winkler",
+      "1927-28"
+     ],
+     [
+      "15",
+      "Tony Esposito",
+      "1969-70"
+     ],
+     [
+      "14",
+      "George Hainsworth",
+      "1926-27"
+     ],
+     [
+      "13",
+      "Dominik Hašek",
+      "1997-98"
+     ]
+    ],
+    "note": "Source: Hockey-Reference · as of 10 Dec 2026"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Modern-era record",
+    "value": 15,
+    "unit": "shutouts",
+    "text": "Tony Esposito, Chicago Blackhawks, 1969-70"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Most since 1970-71",
+    "value": 13,
+    "unit": "shutouts",
+    "text": "Dominik Hašek, 1997-98"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "This season",
+    "title": "Jake Oettinger already has 6",
+    "sub": "A career high, and twice as many as any other NHL goalie"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Can Oettinger reach 13?",
+    "sub": "Follow ScoreBuzz for every record"
+   }
+  ],
+  "fbtext": "🧱 The NHL record for shutouts in one season is 22, set by George Hainsworth in 1928-29.\n\nTony Esposito's 15 in 1969-70 is the modern-era mark, and nobody has had more than Dominik Hašek's 13 since. Jake Oettinger already has 6 this season after blanking Toronto.\n\nHow many does he finish with? 👇\n\n#NHL #TexasHockey #Oettinger #Reels"
+ },
+ {
+  "id": "s06-ev-army-navy",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "anthem",
+  "evergreen": true,
+  "venue": "MetLife Stadium",
+  "yt": "2026-12-11T03:30:00",
+  "ytBrand": "7677948",
+  "fb": "2026-12-11T00:35:00",
+  "title": "Army vs Navy Series Record: Every Number Before Game 127 🏈 #shorts",
+  "description": "Army vs Navy: Navy lead the all-time series 64-55 with 7 ties after 126 games, through Navy's 17-16 win in 2025. The first Army-Navy game was played at West Point in 1890, and Navy won it 24-0. Navy's 14 straight wins from 2002 to 2015 are the longest streak in the rivalry. The 127th Army-Navy Game is on Saturday 12 December 2026 at MetLife Stadium, kick-off 3pm ET.\n\nArmy vs Navy live score and college football scores: https://scorebuzz.net\n\n#ArmyNavy #CollegeFootball #GoNavy",
+  "tags": [
+   "army vs navy",
+   "navy vs army",
+   "army navy game",
+   "army navy game 2026",
+   "army navy series record",
+   "army black knights",
+   "navy midshipmen",
+   "army navy history",
+   "college football",
+   "college football shorts",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "College football · rivalry",
+   "big": "64-55",
+   "hook": "Navy *lead* the series",
+   "sticker": "HISTORY",
+   "teams": [
+    "ARMY",
+    "NAVY"
+   ],
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Army vs Navy",
+    "title": "126 games. One rivalry.",
+    "sub": "Every number before Saturday"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "All-time series",
+    "value": 64,
+    "unit": "Navy wins",
+    "text": "Army 55 · 7 ties (through 2025)"
+   },
+   {
+    "type": "list",
+    "dur": 5.6,
+    "label": "The last five",
+    "title": "Army vs Navy",
+    "rows": [
+     [
+      "2025",
+      "Navy",
+      "17-16"
+     ],
+     [
+      "2024",
+      "Navy",
+      "31-13"
+     ],
+     [
+      "2023",
+      "Army",
+      "17-11"
+     ],
+     [
+      "2022",
+      "Army",
+      "20-17 2OT"
+     ],
+     [
+      "2021",
+      "Navy",
+      "17-13"
+     ]
+    ],
+    "note": "Winner listed first"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Longest streak",
+    "value": 14,
+    "unit": "straight Navy wins",
+    "text": "2002-2015"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "Where it started",
+    "title": "1890: Navy 24, Army 0",
+    "sub": "The first game was played at West Point"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "Saturday",
+    "title": "Game 127 at MetLife Stadium",
+    "sub": "3pm ET · 20:00 GMT"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Army or Navy?",
+    "sub": "Follow ScoreBuzz for every big game"
+   }
+  ],
+  "fbtext": "🏈 Army vs Navy, game 127, is Saturday at MetLife Stadium (3pm ET).\n\nNavy lead the series 64–55 with 7 ties, won the first game 24–0 in 1890 and once won 14 in a row (2002–2015). Navy won last year's game 17–16.\n\nArmy or Navy? 👇\n\n#ArmyNavy #CollegeFootball #Reels"
+ },
+ {
+  "id": "s07-ufc-335-preview",
+  "sport": "mma",
+  "league": "ufc",
+  "bed": "drama",
+  "venue": "T-Mobile Arena",
+  "fb": "2026-12-11T02:50:00",
+  "title": "UFC 335: Oliveira vs Lopes for the BMF Title 🥊 #UFC #shorts",
+  "thumb": {
+   "kicker": "UFC 335 · Saturday",
+   "big": "BMF",
+   "hook": "Oliveira v *Lopes*",
+   "sticker": "FIGHT WEEK",
+   "emoji": "🥊"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "UFC 335 · Las Vegas",
+    "title": "The BMF belt is on the line Saturday",
+    "sub": "Oliveira vs Lopes"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Main event",
+    "title": "Charles Oliveira defends the BMF title",
+    "sub": "He won it by unanimous decision over Max Holloway at UFC 326"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "The challenger",
+    "title": "Diego Lopes moves up to lightweight",
+    "sub": "A two-time featherweight title challenger. His only UFC losses: Volkanovski and Evloev"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Co-main event",
+    "title": "Alex Pereira v Sergei Pavlovich",
+    "sub": "Pereira's second heavyweight fight. Pavlovich has won three in a row"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Who leaves with the BMF belt?",
+    "sub": "Follow ScoreBuzz for fight week"
+   }
+  ],
+  "fbtext": "🥊 UFC 335 is Saturday in Las Vegas, and the BMF title is on the line.\n\nCharles Oliveira defends against Diego Lopes, who is making his lightweight debut. In the co-main, Alex Pereira has his second heavyweight fight against Sergei Pavlovich, who has won three straight.\n\nWho wins the BMF belt? 👇\n\n#UFC335 #UFC #CharlesOliveira #Reels"
+ },
+ {
+  "id": "s08-vikings-patriots-tnf",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "venue": "Gillette Stadium",
+  "fb": "2026-12-11T04:20:00",
+  "title": "Vikings vs Patriots Tonight: Cousins vs DeVito on TNF 🏈 #shorts",
+  "thumb": {
+   "kicker": "Thursday Night Football",
+   "big": "TNF",
+   "hook": "Cousins v *DeVito*",
+   "sticker": "TONIGHT",
+   "teams": [
+    "MIN",
+    "NE"
+   ],
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL Week 14",
+    "title": "Kirk Cousins vs the Patriots tonight",
+    "sub": "Thursday Night Football in Foxborough"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Tonight · 8:15 PM ET",
+    "title": "Vikings at Patriots",
+    "sub": "Gillette Stadium · 01:15 GMT (Friday)"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Vikings · 9-3",
+    "title": "3-1 with Cousins starting",
+    "sub": "Minnesota got him back in a trade-deadline deal"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Patriots · 7-5",
+    "title": "Tommy DeVito is 2-0 as the starter",
+    "sub": "Drake Maye is out (fibula). Sunday: an upset win over Buffalo"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Who wins tonight?",
+    "sub": "Follow ScoreBuzz for every NFL score"
+   }
+  ],
+  "fbtext": "🏈 Vikings at Patriots tonight, 8:15pm ET.\n\nKirk Cousins is 3–1 as Minnesota's starter since the trade that brought him back. Tommy DeVito has won both his starts for New England with Drake Maye out, including Sunday's upset of Buffalo.\n\nWho wins it? 👇\n\n#Vikings #Patriots #TNF #Reels"
+ }
+]
