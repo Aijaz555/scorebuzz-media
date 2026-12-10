@@ -123,13 +123,6 @@
     ]
    }
   },
-  "3": {
-   "league": "uel",
-   "event": "401915488",
-   "note": "AFC Bournemouth vs Viktoria Plzen, 2026-12-10T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
-  },
   "4": {
    "league": "nba",
    "event": "401938680",
@@ -623,6 +616,15 @@
      "BKN leads series 1-0"
     ]
    }
+  },
+  "15": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Thursday, December 10",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "16": {
    "league": "nhl",
