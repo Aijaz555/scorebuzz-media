@@ -26,54 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "2": {
-   "league": "nhl",
-   "event": "401892892",
-   "note": "Dallas Stars vs Toronto Maple Leafs, 2026-12-10T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Stars 18-9-2, Maple Leafs 11-15-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-9-2",
-       "a": "11-15-5"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "5th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3-0",
-       "a": "3-4-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLW",
-       "a": "WLWLL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "18-9-2 v 11-15-5"
-    ]
-   }
-  },
   "3": {
    "league": "nhl",
    "event": "401892893",
