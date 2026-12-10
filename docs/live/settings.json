@@ -123,6 +123,48 @@
     ]
    }
   },
+  "3": {
+   "league": "nfl",
+   "event": "401873109",
+   "note": "New England Patriots vs Minnesota Vikings, 2026-12-11T01:15:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Patriots 7-5, Vikings 9-3",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-5",
+       "a": "9-3"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "7th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWW",
+       "a": "LWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "7-5 v 9-3"
+    ]
+   }
+  },
   "4": {
    "league": "nba",
    "event": "401938680",
@@ -171,15 +213,6 @@
      "tied 1-1"
     ]
    }
-  },
-  "5": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Thursday, December 10",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "6": {
    "league": "nba",
