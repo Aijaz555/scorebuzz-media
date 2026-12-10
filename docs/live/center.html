@@ -584,7 +584,7 @@ function render(s, sb) {
   if (FOOT() && live && !OWN && !noSite && Date.now() - TRKIDX.t > 60e3) { TRKIDX.t = Date.now(); const k = gsId ? gsId.slice(-7) : '';
     // 4 Dec 2026 (Juventus v Sassuolo: tracker data, but no match page on the site): the game's feed row is also found by the two
     // team names, and when it has an in-play id but no usable match page the stream opens the site's tracker-only page (/trk)
-    const nz = (x) => String(x || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\b(fc|afc|cf|sc|ac|cd|ud|sd|ca|rcd|club|de|real)\b/g, '').replace(/[^a-z ]/g, ' ').trim().replace(/\s+/g, ' ');
+    const nz = (x) => String(x || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’`]/g, '')      /* 10 Dec 2026: Hapoel Be'er Sheva = H. Beer Sheva (the apostrophe split the name and the tracker was not found) */.replace(/\b(fc|afc|cf|sc|ac|cd|ud|sd|ca|rcd|club|de|real)\b/g, '').replace(/[^a-z ]/g, ' ').trim().replace(/\s+/g, ' ');
     const nmt = (a, b) => { if (!a || !b) return false; if (a === b) return true; let x = a.split(' '), y = b.split(' '); if (x.length > y.length) [x, y] = [y, x]; return (x.length > 1 || x[0].length >= 3) && x.every((w) => y.some((v) => v.startsWith(w) || (v.length >= 3 && w.startsWith(v)))); };
     const hn = [H.name, H.nick, shortOf(H), fullOf(H)].map(nz).filter(Boolean), an = [A.name, A.nick, shortOf(A), fullOf(A)].map(nz).filter(Boolean), hit = (v, arr) => arr.some((n) => nmt(nz(v), n));
     fetch(`https://scorebuzz.net/api/live/football.json`, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (!j || !j.m) return;
