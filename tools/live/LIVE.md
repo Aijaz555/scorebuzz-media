@@ -1353,3 +1353,26 @@ holds 10. `streams.tonight` (expires 22:30 UTC): `mainWait: ["uel"]`, `mainWaitM
 - Slot 12 Hapoel Be'er Sheva v Juventus showed play-by-play in place of the tracker: the site's feed calls the team
   "H. Beer Sheva" and the name match failed on the apostrophe. `trkp` 401915499 = 142137148 added by hand; center.html now
   drops apostrophes before comparing names.
+
+## 45 more competitions as free-slot leagues (owner, 11 Dec 2026, 00:01 PKT)
+
+Owner: "for now just try to increase streams on main channel and i will keep unlisting live streams to avoid spam issue".
+His later plan (not started): a LiveReacting plan with 30 streams and no 2D, a third channel once Extra is monetized,
+then a decision on which leagues go to which channel.
+
+What changed: every competition ESPN lists that we did not stream and that is in season, or returns within weeks, is now
+a free-slot ("fill") league. Keys: rsa, crc, hon, gua, slv, uru, ven, mex2, mexw, ileague, aleaguew, fraw, nedw, cdf, knvb,
+tacapt, scocup, scolc, scochal, kingscup, copaarg, copacol, copachi, efltrophy, supercoppa, supercopa, tdc, uefasc, uwcl,
+cafcc, ficup, ccc, leaguescup, usopen, recopa, paulista, carioca, gaucho, mineiro, usl, nwsl, csl, bra2, arg3, ncaas.
+Cups and finals with bigger clubs are also in `streams.fillTop`: cdf, knvb, tacapt, scocup, scolc, supercoppa, supercopa,
+tdc, uefasc, uwcl, ficup, ccc, leaguescup, recopa. None is in `mainFirst`.
+
+Registered in: `tools/live/feed.js` LEAGUES, `docs/live/app.html` (LEAGUES, SB_LEAGUE), `docs/live/center.html` (FPATH,
+SITE: only where scorebuzz.net has the league page), `settings.json` (`centerLeagues`, `streams.leagues`, `streams.fill`,
+`streams.fillTop`). A new competition needs all of these.
+
+Rules that did not change: these games take a place only when one is free and no top-league game needs it, on Auto-start
+slots; main first, Extra only when main is full; 10 on main, 6 on Extra, 16 in all; NHL and NBA are never missed.
+Thumbnails use the generic theme (no entry in `tools/league_theme.js` yet). Not checked: which of these get the 3D tracker
+(it needs in-play data in the site feed at kick-off); without it the stream shows the scoreboard with play-by-play.
+Planner test on a clean copy (only these leagues + Premier League): games went to main Auto-start slots first, then Extra.
