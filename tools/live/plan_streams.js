@@ -262,7 +262,7 @@ async function games(extra) {
   const chById = (id) => (CH ? CH.find((c) => c.id === id) || null : null);
   const chOf = (key) => { if (!CH) return null; const a = getA(key); if (a && a.ch) return chById(a.ch);
     return CH.find((c) => (c.legacySlots || []).map(String).includes(String(key))) || null; };
-  const MAIN = CH ? CH.find((c) => c.role === 'main') || CH[0] : null, OVER = CH ? CH.find((c) => c.role === 'overflow') || null : null;
+  const MAIN = CH ? CH.find((c) => c.role === 'main') || CH[0] : null, OVER = CH ? CH.find((c) => c.role === 'overflow' && !c.off) || null : null;   // "off": true = channel unavailable (10 Dec 2026: YouTube removed ScoreBuzz Extra), nothing new is placed on it
   const busyP = (q) => q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0;
   const chAdded = new Map(), usAdded = new Map();
   const restartIds = () => new Set(actions.filter((x) => x.type === 'restart').map((x) => x.projectId));

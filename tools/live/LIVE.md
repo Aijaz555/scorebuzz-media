@@ -1301,3 +1301,16 @@ serie b yesterday". This overrides, for tonight, the rule that Champions League 
 - 10 Dec 2026 05:42 UTC run: planner had no actions. End watch stopped Slot 3 Kings-Sharks 05:44 (~2 min after FT); re-plan had nothing to assign. Slot 6 NHL board ended on its own at its planned duration (~05:45). Nothing live or due before the next run.
 - 10 Dec 2026 06:42 UTC run: planner had no actions; Slot 6 NHL board slot released (already offline). Nothing live, nothing due before the next run.
 - 10 Dec 2026 09:42 UTC run: planner assigned and scheduled Slot 4 Kerala-SC Delhi (ISL, ScoreBuzz) 11:00. Nothing live; no pre-game check, go-live or thumbnail due before the next run.
+
+## ScoreBuzz Extra removed by YouTube (10 Dec 2026)
+Owner, 15:33 PKT: "youtube has deleted our extra channel"; 15:36: removed under the "Spam, deceptive practices and scams" policy,
+appeal available. The channel page shows "This channel was removed because it violated our Community Guidelines." Its last
+upload went out at 03:00 PKT (a Short), so the removal came between then and 15:30 PKT. The main channel is up.
+- `streams.channels[]` entry for ScoreBuzz Extra has `"off": true`: the planner treats it as absent, so every stream goes to the
+  main channel (max 10) and games past that are listed as skipped ("channels full"). Remove `off` only if YouTube restores it.
+- FOR THE HOURLY MANAGER: do not schedule or start anything on ScoreBuzz Extra (destination UCEqYnHP5uOa11Zspr7TNmOA), do not
+  run the Extra channel's YouTube Actions (thumbnails, polls, chat, checks) and do not treat their failures as faults to fix.
+- Do NOT create or connect a replacement channel: YouTube's terms forbid a terminated creator from using or creating other
+  channels to get round a termination, and that would put the main channel at risk. Waiting on the owner's appeal.
+- Open with the owner: which games take the 10 main places on big NBA/NHL nights (boards first or single games first), what to
+  do with the daily Shorts (they were published to Extra through Metricool brand 7677948), and risk-lowering changes on main.
