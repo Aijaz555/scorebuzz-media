@@ -1379,3 +1379,15 @@ slots; main first, Extra only when main is full; 10 on main, 6 on Extra, 16 in a
 Thumbnails use the generic theme (no entry in `tools/league_theme.js` yet). Not checked: which of these get the 3D tracker
 (it needs in-play data in the site feed at kick-off); without it the stream shows the scoreboard with play-by-play.
 Planner test on a clean copy (only these leagues + Premier League): games went to main Auto-start slots first, then Extra.
+
+## US night of Thu 10 Dec (Fri 11 Dec morning PKT): NBA all-games board on Extra (set 11 Dec 01:30 PKT)
+
+Owner asked "how we are going to cover morning nhl nba games?". The night has 11 NHL, 13 NBA and 1 NFL game for 16 places.
+Without a change the planner gave every NHL game and the NFL game a stream, 5 NBA games a stream, and NO NBA board (boards
+run on main only and main was full of NHL), so 8 NBA games would have had nothing. `streams.tonight` (until 09:00 UTC 11 Dec)
+now carries `boards: [{nba, rank nba, ch overflow}, {nhl, rank last}]`: the NBA board takes an Extra place ahead of the single
+NBA games. Planner test (clean copy, 22:41 UTC): main = 8 NHL (00:00 UTC) + NFL + 76ers-Pistons; Extra = NBA board + 5 NBA
+games. The three later NHL games (02:00, 02:00, 02:30 UTC) take the places of the lowest-ranked NBA single games, as the
+standing rule says; those NBA games stay on the board. The Europa/Conference League override was removed with this change
+(every game had kicked off; Extra is back to 6).
+FOR THE HOURLY MANAGER: nothing special to do. Run the planner as usual; do not stop the NBA board on Extra for a single NBA game.

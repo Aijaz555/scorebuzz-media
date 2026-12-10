@@ -867,22 +867,19 @@
    "on": true
   },
   "tonight": {
-   "note": "Owner, 10 Dec 2026 19:50 PKT: 'make sure we cover all Europa League games on main channel today'. 18 games: 9 at 17:45 UTC, 9 at 20:00 UTC; the main channel holds 10. A Europa League game that finds main full is NOT put on ScoreBuzz Extra: it waits (skipped as 'waiting for a main-channel place') and takes the main place freed when an earlier game ends and the manager re-plans. Only 10 minutes after its kick-off may it go to Extra. The 20:00 games get their places when the 17:45 games end (about 19:40-19:50 UTC). Expires by itself.",
-   "until": "2026-12-10T22:30:00Z",
-   "mainWait": [
-    "uel"
-   ],
-   "mainWaitMinutes": -10,
-   "extraOnly": [
-    "uecl"
-   ],
-   "fillFirst": [
-    "uecl"
-   ],
-   "chMax": {
-    "UCEqYnHP5uOa11Zspr7TNmOA": 7
-   },
-   "note2": "Owner, 10 Dec 2026 20:09 PKT: 'and cover Conference League on extra'. Conference League games go to ScoreBuzz Extra only (extraOnly), ahead of every other secondary league (fillFirst). Extra holds 7 tonight (chMax): 9 Europa League on main + 7 on Extra = the 16 streams LiveReacting allows. 9 Conference League games at 17:45 UTC and 8 at 20:00: the 7 biggest of each round get a stream."
+   "note": "US night of Thu 10 Dec (Fri morning PKT): 11 NHL + 13 NBA + 1 NFL game for 16 places. Owner's standing rule: never miss any NBA/NHL game at any cost. Every NHL game and the NFL game get their own stream; the NBA all-games scoreboard runs on ScoreBuzz Extra (main is full of NHL) so every NBA game is on air even when it has no stream of its own. Set 11 Dec 01:30 PKT after the owner asked how the morning NHL/NBA games are covered. Replaces the Europa/Conference League override (all those games had kicked off).",
+   "until": "2026-12-11T09:00:00Z",
+   "boards": [
+    {
+     "league": "nba",
+     "rank": "nba",
+     "ch": "overflow"
+    },
+    {
+     "league": "nhl",
+     "rank": "last"
+    }
+   ]
   },
   "moreLeaguesNote_11dec": "Owner, 11 Dec 2026 00:01 PKT: 'for now just try to increase streams on main channel'. 45 more ESPN competitions added as free-slot leagues (cups in fillTop). They take a main-channel place when one is free and no top-league game needs it, on Auto-start slots."
  },
