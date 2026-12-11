@@ -360,51 +360,52 @@
     ]
    }
   },
-  "8": {
+  "9": {
    "league": "nba",
-   "event": "401937107",
-   "note": "Charlotte Hornets vs New York Knicks, 2026-12-11T00:00:00Z",
+   "event": "401937109",
+   "note": "Washington Wizards vs Indiana Pacers, 2026-12-11T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Knicks have lost five in a row",
+    "tag": "Season series",
+    "strap": "Season series: IND leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "5-16",
-       "a": "12-11"
+       "h": "8-15",
+       "a": "9-14"
       },
       {
        "k": "East seed",
-       "h": "14th",
-       "a": "7th"
+       "h": "12th",
+       "a": "10th"
       },
       {
        "k": "Streak",
-       "h": "L2",
-       "a": "L5"
+       "h": "W1",
+       "a": "W3"
       },
       {
        "k": "Last 10",
-       "h": "1-9",
-       "a": "5-5"
+       "h": "4-6",
+       "a": "4-6"
       },
       {
        "k": "Last 5",
-       "h": "LLWLL",
-       "a": "LLLLL"
+       "h": "LLLLW",
+       "a": "LLWWW"
       }
-     ]
+     ],
+     "note": "Season series: IND leads series 1-0"
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "Season series",
     "headline": [
-     "Five defeats in a row",
-     "can the Knicks end it?"
+     "Meeting two",
+     "IND leads series 1-0"
     ]
    }
   },
