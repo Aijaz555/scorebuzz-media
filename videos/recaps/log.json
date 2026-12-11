@@ -831,5 +831,33 @@
   "fb": {
    "skipped": "YouTube only: Facebook already has 8 recap videos in the 24 hours to 14:27 PKT 11 Dec (the cap)"
   }
+ },
+ "401938871": {
+  "title": "Cruz Azul vs Guadalajara 2-1 | Cruz Azul Take the Points | Mexican Liga BBVA MX Match Recap",
+  "league": "mex.1",
+  "day": "2026-12-11",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-11T14:57:00",
+  "scheduledUTC": "2026-12-11T09:57:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=-6239108390918994983",
+  "afterFinalMin": 365,
+  "fb": {
+   "timePKT": "2026-12-11T15:11:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=1129282537404712225"
+  }
+ },
+ "401915489": {
+  "title": "RB Salzburg vs Sparta Prague 1-0 | RB Salzburg Take the Points | UEFA Europa League Match Recap",
+  "league": "uefa.europa",
+  "day": "2026-12-11",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-11T15:33:00",
+  "scheduledUTC": "2026-12-11T10:33:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=4986438869094843645",
+  "afterFinalMin": 761,
+  "fb": {
+   "timePKT": "2026-12-11T15:38:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=3709120076604850430"
+  }
  }
 }
