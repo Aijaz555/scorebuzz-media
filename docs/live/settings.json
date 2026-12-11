@@ -167,50 +167,44 @@
   },
   "4": {
    "league": "nba",
-   "event": "401938680",
-   "note": "Philadelphia 76ers vs Detroit Pistons, 2026-12-11T00:00:00Z",
+   "event": "401938765",
+   "note": "Dallas Mavericks vs Portland Trail Blazers, 2026-12-11T01:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: Series tied 1-1",
+    "tag": "NBA",
+    "strap": "Mavericks 12-10, Trail Blazers 15-8",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "18-6",
-       "a": "14-8"
+       "h": "12-10",
+       "a": "15-8"
       },
       {
-       "k": "East seed",
-       "h": "1st",
-       "a": "4th"
+       "k": "West seed",
+       "h": "8th",
+       "a": "5th"
       },
       {
        "k": "Streak",
-       "h": "L1",
+       "h": "L3",
        "a": "L1"
       },
       {
        "k": "Last 10",
-       "h": "7-3",
+       "h": "5-5",
        "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWL",
-       "a": "WLWWL"
       }
-     ],
-     "note": "Season series: Series tied 1-1"
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "NBA",
     "headline": [
-     "Meeting three",
-     "tied 1-1"
+     "12-10 v 15-8",
+     "8th v 5th in the West"
     ]
    }
   },
