@@ -26,6 +26,54 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "nba",
+   "event": "401909456",
+   "note": "Boston Celtics vs San Antonio Spurs, 2026-12-12T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Celtics have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "16-8",
+       "a": "20-5"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "2nd",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W4",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "8-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWW",
+       "a": "WLWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Spurs stop it?"
+    ]
+   }
+  },
   "2": {
    "league": "nhl",
    "event": "401892906",
@@ -238,12 +286,12 @@
    "note": "NHL all games, Friday, December 11",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "8": {
-   "league": "ecu",
-   "event": "401921357",
-   "note": "Mushuc Runa vs Deportivo Cuenca, 2026-12-11T20:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps"
+  "6": {
+   "league": "mexw",
+   "event": "401932076",
+   "note": "Pumas UNAM vs América, 2026-12-12T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
   },
   "12": {
    "league": "nhl",
