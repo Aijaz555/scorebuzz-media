@@ -147,55 +147,6 @@
    "note": "NHL all games, Thursday, December 10",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "14": {
-   "league": "nba",
-   "event": "401937116",
-   "note": "Sacramento Kings vs Minnesota Timberwolves, 2026-12-11T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Kings have lost six in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "2-20",
-       "a": "18-6"
-      },
-      {
-       "k": "West seed",
-       "h": "15th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L6",
-       "a": "W4"
-      },
-      {
-       "k": "Last 10",
-       "h": "1-9",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLL",
-       "a": "LWWWW"
-      }
-     ],
-     "note": "Season series: MIN leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Six defeats in a row",
-     "can the Kings end it?"
-    ]
-   }
-  },
   "15": {
    "league": "nba",
    "event": null,
