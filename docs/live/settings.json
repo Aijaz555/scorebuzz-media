@@ -197,172 +197,51 @@
    }
   },
   "2": {
-   "league": "bundesliga",
-   "event": "401884704",
-   "note": "Hamburg SV vs Schalke 04, 2026-12-11T19:30:00Z",
+   "league": "nhl",
+   "event": "401892906",
+   "note": "Philadelphia Flyers vs Calgary Flames, 2026-12-12T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
    "angle": {
-    "tag": "Bundesliga",
-    "strap": "11th v 16th in the Bundesliga",
+    "tag": "Losing run",
+    "strap": "Flyers have lost five in a row",
     "mod": {
-     "type": "table",
-     "title": "Bundesliga · as it stands",
-     "h": "127",
-     "a": "133",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "124",
-       "n": "Dortmund",
-       "p": 12,
-       "gd": 10,
-       "gf": 19,
-       "pts": 27
+       "k": "Record",
+       "h": "10-17-6",
+       "a": "14-17-2"
       },
       {
-       "id": "132",
-       "n": "Bayern",
-       "p": 12,
-       "gd": 21,
-       "gf": 31,
-       "pts": 26
+       "k": "Conf. seed",
+       "h": "15th",
+       "a": "13th"
       },
       {
-       "id": "131",
-       "n": "Leverkusen",
-       "p": 12,
-       "gd": 10,
-       "gf": 29,
-       "pts": 25
+       "k": "Streak",
+       "h": "L5",
+       "a": "W2"
       },
       {
-       "id": "126",
-       "n": "Freiburg",
-       "p": 12,
-       "gd": 11,
-       "gf": 24,
-       "pts": 24
+       "k": "Last 10",
+       "h": "4-6-0",
+       "a": "4-5-1"
       },
       {
-       "id": "11420",
-       "n": "RB Leipzig",
-       "p": 12,
-       "gd": 16,
-       "gf": 35,
-       "pts": 22
-      },
-      {
-       "id": "137",
-       "n": "Bremen",
-       "p": 12,
-       "gd": 5,
-       "gf": 25,
-       "pts": 19
-      },
-      {
-       "id": "125",
-       "n": "Frankfurt",
-       "p": 12,
-       "gd": -3,
-       "gf": 20,
-       "pts": 19
-      },
-      {
-       "id": "3841",
-       "n": "Augsburg",
-       "p": 12,
-       "gd": 8,
-       "gf": 29,
-       "pts": 18
-      },
-      {
-       "id": "2950",
-       "n": "Mainz",
-       "p": 12,
-       "gd": 0,
-       "gf": 24,
-       "pts": 16
-      },
-      {
-       "id": "10388",
-       "n": "Elversberg",
-       "p": 12,
-       "gd": -4,
-       "gf": 22,
-       "pts": 16
-      },
-      {
-       "id": "127",
-       "n": "Hamburg",
-       "p": 12,
-       "gd": -13,
-       "gf": 12,
-       "pts": 16
-      },
-      {
-       "id": "134",
-       "n": "Stuttgart",
-       "p": 12,
-       "gd": -3,
-       "gf": 19,
-       "pts": 14
-      },
-      {
-       "id": "122",
-       "n": "Cologne",
-       "p": 12,
-       "gd": -1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "3307",
-       "n": "Paderborn",
-       "p": 12,
-       "gd": -1,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "7911",
-       "n": "Hoffenheim",
-       "p": 12,
-       "gd": -6,
-       "gf": 17,
-       "pts": 13
-      },
-      {
-       "id": "133",
-       "n": "Schalke",
-       "p": 12,
-       "gd": -14,
-       "gf": 6,
-       "pts": 7
-      },
-      {
-       "id": "598",
-       "n": "Union Berlin",
-       "p": 12,
-       "gd": -20,
-       "gf": 10,
-       "pts": 7
-      },
-      {
-       "id": "268",
-       "n": "Gladbach",
-       "p": 12,
-       "gd": -16,
-       "gf": 16,
-       "pts": 5
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "WLLWW"
       }
-     ]
+     ],
+     "note": "Season series: CGY leads series 1-0"
     }
    },
    "th": {
-    "tag": "Bundesliga",
+    "tag": "Losing run",
     "headline": [
-     "11th v 16th",
-     "9 points apart"
+     "Five defeats in a row",
+     "can the Flyers end it?"
     ]
    }
   },
@@ -1142,112 +1021,6 @@
     ]
    }
   },
-  "7": {
-   "league": "sco2",
-   "event": "401878511",
-   "note": "Arbroath vs Partick Thistle, 2026-12-11T19:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "angle": {
-    "tag": "Scottish Championship",
-    "strap": "7th v 1st in the Scottish Championship",
-    "mod": {
-     "type": "table",
-     "title": "Scottish Championship · as it stands",
-     "h": "252",
-     "a": "247",
-     "rows": [
-      {
-       "id": "247",
-       "n": "Partick",
-       "p": 17,
-       "gd": 14,
-       "gf": 24,
-       "pts": 35
-      },
-      {
-       "id": "259",
-       "n": "Livingston",
-       "p": 17,
-       "gd": 14,
-       "gf": 28,
-       "pts": 30
-      },
-      {
-       "id": "265",
-       "n": "Dunfermline",
-       "p": 16,
-       "gd": 9,
-       "gf": 17,
-       "pts": 29
-      },
-      {
-       "id": "405",
-       "n": "Stenhousem'r",
-       "p": 17,
-       "gd": 2,
-       "gf": 20,
-       "pts": 29
-      },
-      {
-       "id": "249",
-       "n": "Raith",
-       "p": 17,
-       "gd": 5,
-       "gf": 22,
-       "pts": 25
-      },
-      {
-       "id": "253",
-       "n": "Inverness CT",
-       "p": 17,
-       "gd": 1,
-       "gf": 22,
-       "pts": 24
-      },
-      {
-       "id": "252",
-       "n": "Arbroath",
-       "p": 17,
-       "gd": -10,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "248",
-       "n": "Ayr",
-       "p": 16,
-       "gd": -3,
-       "gf": 17,
-       "pts": 19
-      },
-      {
-       "id": "411",
-       "n": "Morton",
-       "p": 15,
-       "gd": -10,
-       "gf": 17,
-       "pts": 13
-      },
-      {
-       "id": "422",
-       "n": "Queen's Park",
-       "p": 17,
-       "gd": -22,
-       "gf": 10,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Scottish Championship",
-    "headline": [
-     "7th v 1st",
-     "15 points apart"
-    ]
-   }
-  },
   "8": {
    "league": "ecu",
    "event": "401921357",
@@ -1730,6 +1503,104 @@
     "headline": [
      "15th v 12th",
      "5 points apart"
+    ]
+   }
+  },
+  "12": {
+   "league": "nhl",
+   "event": "401892907",
+   "note": "Carolina Hurricanes vs New York Islanders, 2026-12-12T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: CAR leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "23-4-3",
+       "a": "14-11-6"
+      },
+      {
+       "k": "East seed",
+       "h": "1st",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "8-1-1",
+       "a": "4-5-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWW",
+       "a": "LWLLL"
+      }
+     ],
+     "note": "Season series: CAR leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "CAR leads series 1-0"
+    ]
+   }
+  },
+  "13": {
+   "league": "nhl",
+   "event": "401892905",
+   "note": "Detroit Red Wings vs New York Rangers, 2026-12-12T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Red Wings have lost five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-17-3",
+       "a": "15-14-2"
+      },
+      {
+       "k": "East seed",
+       "h": "16th",
+       "a": "10th"
+      },
+      {
+       "k": "Streak",
+       "h": "L5",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7-0",
+       "a": "3-6-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "LWLLL"
+      }
+     ],
+     "note": "Season series: NYR lead series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Five defeats in a row",
+     "can the Red Wings end it?"
     ]
    }
   },
