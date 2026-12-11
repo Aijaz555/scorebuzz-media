@@ -263,6 +263,55 @@
     ]
    }
   },
+  "6": {
+   "league": "nhl",
+   "event": "401892904",
+   "note": "Seattle Kraken vs Washington Capitals, 2026-12-11T02:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: SEA leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "14-12-3",
+       "a": "15-13-0"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "10th",
+       "a": "11th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-4-2",
+       "a": "5-5-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWL",
+       "a": "WWLWW"
+      }
+     ],
+     "note": "Season series: SEA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "SEA leads series 1-0"
+    ]
+   }
+  },
   "7": {
    "league": "nba",
    "event": "401937108",
@@ -356,55 +405,6 @@
     "headline": [
      "Five defeats in a row",
      "can the Knicks end it?"
-    ]
-   }
-  },
-  "9": {
-   "league": "nba",
-   "event": "401937109",
-   "note": "Washington Wizards vs Indiana Pacers, 2026-12-11T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: IND leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-15",
-       "a": "9-14"
-      },
-      {
-       "k": "East seed",
-       "h": "12th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLW",
-       "a": "LLWWW"
-      }
-     ],
-     "note": "Season series: IND leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "IND leads series 1-0"
     ]
    }
   },
