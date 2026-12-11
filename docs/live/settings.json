@@ -24,7 +24,13 @@
   "SUN"
  ],
  "top25": 15,
- "pin": null,
+ "pin": {
+  "league": "crc",
+  "event": "401915249",
+  "note": "Sporting San José vs Cartaginés, 2026-12-11T02:00:00Z",
+  "ch": "UC1sD0qi1KiGkClI11V7yKig",
+  "tt": "caps"
+ },
  "slots": {
   "1": {
    "league": "nhl",
@@ -494,54 +500,6 @@
     "headline": [
      "Meeting two",
      "PIT leads series 1-0"
-    ]
-   }
-  },
-  "13": {
-   "league": "nhl",
-   "event": "401892895",
-   "note": "Montreal Canadiens vs Anaheim Ducks, 2026-12-11T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Canadiens 15-12-5, Ducks 14-16-2",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-12-5",
-       "a": "14-16-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "7th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-7-1",
-       "a": "3-6-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLL",
-       "a": "LLWWL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "15-12-5 v 14-16-2"
     ]
    }
   },
