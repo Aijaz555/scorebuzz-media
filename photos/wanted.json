@@ -6,6 +6,12 @@
   "country": "Spain"
  },
  {
+  "slug": "reale-arena",
+  "name": "Reale Arena",
+  "city": "San Sebastian",
+  "country": "Spain"
+ },
+ {
   "slug": "stade-raymond-kopa",
   "name": "Stade Raymond Kopa",
   "city": "Angers",
@@ -16,12 +22,6 @@
   "name": "Lotto Park",
   "city": "Brussels",
   "country": "Belgium"
- },
- {
-  "slug": "stadion-miejski-bialystok",
-  "name": "Stadion Miejski Bialystok",
-  "city": "Bialystok",
-  "country": "Poland"
  },
  {
   "slug": "stadion-z-dezele",
@@ -42,10 +42,10 @@
   "country": "Poland"
  },
  {
-  "slug": "reale-arena",
-  "name": "Reale Arena",
-  "city": "San Sebastian",
-  "country": "Spain"
+  "slug": "huntington-bank-field",
+  "name": "Huntington Bank Field",
+  "city": "Cleveland",
+  "country": "USA"
  },
  {
   "slug": "xfinity-mobile-arena",
@@ -60,9 +60,15 @@
   "country": ""
  },
  {
-  "slug": "hinkle-fieldhouse",
-  "name": "Hinkle Fieldhouse",
+  "slug": "gainbridge-fieldhouse",
+  "name": "Gainbridge Fieldhouse",
   "city": "Indianapolis",
+  "country": ""
+ },
+ {
+  "slug": "frost-bank-center",
+  "name": "Frost Bank Center",
+  "city": "San Antonio",
   "country": ""
  },
  {
