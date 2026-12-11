@@ -1434,3 +1434,4 @@ First read (data for 6-8 Dec): MAIN 24,314 views, average view 92 s, 71% from Yo
 phones 65% of views (63 s each), TVs 23% of views but 44% of watch time (138 s); subscribed viewers watch 315 s against 88 s.
 EXTRA 16,344 views, 78 s, 78% search; TVs 49% of watch time. Top country on both is Brazil (searches "<team> ao vivo"),
 59 s per view on main; US viewers 224 s. Use these before changing the tracker or titles.
+- 11 Dec 2026 15:42 UTC run: backup go-live not due. Planner assigned Slots 6 Magdeburg-Nürnberg, 8 Bielefeld-Kaiserslautern (2. Bundesliga) and 7 Al Ittihad-Al Ahli (Saudi Pro League), main, scheduled 17:00. Streamcheck Slot 4 Al Kholood-Al Hilal correct (custom thumbnail). Slot 5 Çorum FK-Amed SFK live 16:30, thumbnail dispatched 16:32 (~2 min). No game ended by 16:32. Live: Slots 4, 5 (main).
