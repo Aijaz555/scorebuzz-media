@@ -130,49 +130,6 @@
     ]
    }
   },
-  "4": {
-   "league": "nba",
-   "event": "401938765",
-   "note": "Dallas Mavericks vs Portland Trail Blazers, 2026-12-11T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Mavericks 12-10, Trail Blazers 15-8",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-10",
-       "a": "15-8"
-      },
-      {
-       "k": "West seed",
-       "h": "8th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "6-4"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "12-10 v 15-8",
-     "8th v 5th in the West"
-    ]
-   }
-  },
   "5": {
    "league": "nhl",
    "event": "401892902",
