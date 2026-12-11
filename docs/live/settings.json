@@ -285,173 +285,375 @@
     ]
    }
   },
-  "4": {
-   "league": "ksa",
-   "event": "401900859",
-   "note": "Al Kholood vs Al Hilal, 2026-12-11T14:50:00Z",
+  "2": {
+   "league": "bundesliga",
+   "event": "401884704",
+   "note": "Hamburg SV vs Schalke 04, 2026-12-11T19:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "tt": "plain",
    "angle": {
-    "tag": "Saudi Pro League",
-    "strap": "9th v 1st in the Saudi Pro League",
+    "tag": "Bundesliga",
+    "strap": "11th v 16th in the Bundesliga",
     "mod": {
      "type": "table",
-     "title": "Saudi Pro League · as it stands",
-     "h": "22028",
-     "a": "929",
+     "title": "Bundesliga · as it stands",
+     "h": "127",
+     "a": "133",
      "rows": [
       {
-       "id": "929",
-       "n": "Al Hilal",
-       "p": 13,
-       "gd": 28,
-       "gf": 38,
-       "pts": 36
+       "id": "124",
+       "n": "Dortmund",
+       "p": 12,
+       "gd": 10,
+       "gf": 19,
+       "pts": 27
       },
       {
-       "id": "817",
-       "n": "Al Nassr",
-       "p": 14,
-       "gd": 17,
-       "gf": 31,
-       "pts": 34
-      },
-      {
-       "id": "22022",
-       "n": "Al Qadsiah",
-       "p": 14,
+       "id": "132",
+       "n": "Bayern",
+       "p": 12,
        "gd": 21,
-       "gf": 34,
-       "pts": 31
+       "gf": 31,
+       "pts": 26
       },
       {
-       "id": "8346",
-       "n": "Al Ahli",
-       "p": 14,
-       "gd": 14,
-       "gf": 36,
-       "pts": 30
+       "id": "131",
+       "n": "Leverkusen",
+       "p": 12,
+       "gd": 10,
+       "gf": 29,
+       "pts": 25
       },
       {
-       "id": "2276",
-       "n": "Al Ittihad",
-       "p": 13,
+       "id": "126",
+       "n": "Freiburg",
+       "p": 12,
        "gd": 11,
        "gf": 24,
-       "pts": 28
+       "pts": 24
       },
       {
-       "id": "130899",
-       "n": "Neom SC",
-       "p": 14,
-       "gd": 5,
-       "gf": 19,
+       "id": "11420",
+       "n": "RB Leipzig",
+       "p": 12,
+       "gd": 16,
+       "gf": 35,
        "pts": 22
       },
       {
-       "id": "793",
-       "n": "Al Shabab",
-       "p": 13,
-       "gd": 7,
-       "gf": 22,
-       "pts": 20
-      },
-      {
-       "id": "8363",
-       "n": "Al Ettifaq",
-       "p": 14,
-       "gd": -2,
-       "gf": 19,
+       "id": "137",
+       "n": "Bremen",
+       "p": 12,
+       "gd": 5,
+       "gf": 25,
        "pts": 19
       },
       {
-       "id": "22028",
-       "n": "Al Kholood",
-       "p": 14,
-       "gd": -6,
-       "gf": 23,
+       "id": "125",
+       "n": "Frankfurt",
+       "p": 12,
+       "gd": -3,
+       "gf": 20,
        "pts": 19
       },
       {
-       "id": "131746",
-       "n": "Al Diriyah",
-       "p": 15,
-       "gd": -6,
-       "gf": 13,
-       "pts": 17
+       "id": "3841",
+       "n": "Augsburg",
+       "p": 12,
+       "gd": 8,
+       "gf": 29,
+       "pts": 18
       },
       {
-       "id": "21829",
-       "n": "Al Khaleej",
-       "p": 15,
-       "gd": -8,
-       "gf": 18,
+       "id": "2950",
+       "n": "Mainz",
+       "p": 12,
+       "gd": 0,
+       "gf": 24,
        "pts": 16
       },
       {
-       "id": "21827",
-       "n": "Al Fayha",
-       "p": 15,
+       "id": "10388",
+       "n": "Elversberg",
+       "p": 12,
        "gd": -4,
-       "gf": 20,
-       "pts": 15
+       "gf": 22,
+       "pts": 16
       },
       {
-       "id": "21446",
-       "n": "Al Faisaly",
-       "p": 15,
-       "gd": -10,
+       "id": "127",
+       "n": "Hamburg",
+       "p": 12,
+       "gd": -13,
+       "gf": 12,
+       "pts": 16
+      },
+      {
+       "id": "134",
+       "n": "Stuttgart",
+       "p": 12,
+       "gd": -3,
        "gf": 19,
        "pts": 14
       },
       {
-       "id": "21964",
-       "n": "Al Hazem",
-       "p": 14,
-       "gd": -3,
-       "gf": 20,
+       "id": "122",
+       "n": "Cologne",
+       "p": 12,
+       "gd": -1,
+       "gf": 16,
        "pts": 13
       },
       {
-       "id": "21965",
-       "n": "Al Riyadh",
-       "p": 14,
-       "gd": -19,
-       "gf": 13,
+       "id": "3307",
+       "n": "Paderborn",
+       "p": 12,
+       "gd": -1,
+       "gf": 16,
        "pts": 13
       },
       {
-       "id": "13033",
-       "n": "Al Fateh",
-       "p": 14,
-       "gd": -16,
-       "gf": 12,
-       "pts": 9
+       "id": "7911",
+       "n": "Hoffenheim",
+       "p": 12,
+       "gd": -6,
+       "gf": 17,
+       "pts": 13
       },
       {
-       "id": "18459",
-       "n": "Al Taawoun",
-       "p": 14,
-       "gd": -15,
-       "gf": 9,
-       "pts": 8
-      },
-      {
-       "id": "21833",
-       "n": "Abha",
-       "p": 15,
+       "id": "133",
+       "n": "Schalke",
+       "p": 12,
        "gd": -14,
-       "gf": 9,
+       "gf": 6,
+       "pts": 7
+      },
+      {
+       "id": "598",
+       "n": "Union Berlin",
+       "p": 12,
+       "gd": -20,
+       "gf": 10,
+       "pts": 7
+      },
+      {
+       "id": "268",
+       "n": "Gladbach",
+       "p": 12,
+       "gd": -16,
+       "gf": 16,
        "pts": 5
       }
      ]
     }
    },
    "th": {
-    "tag": "Saudi Pro League",
+    "tag": "Bundesliga",
     "headline": [
-     "9th v 1st",
-     "17 points apart"
+     "11th v 16th",
+     "9 points apart"
+    ]
+   }
+  },
+  "4": {
+   "league": "esp2",
+   "event": "401883094",
+   "note": "Almería vs Albacete, 2026-12-11T19:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "angle": {
+    "tag": "Top spot",
+    "strap": "Almería go top with a win",
+    "mod": {
+     "type": "table",
+     "title": "LaLiga2 · as it stands",
+     "h": "6832",
+     "a": "2737",
+     "rows": [
+      {
+       "id": "4438",
+       "n": "Castellón",
+       "p": 17,
+       "gd": 25,
+       "gf": 30,
+       "pts": 40
+      },
+      {
+       "id": "6832",
+       "n": "Almería",
+       "p": 17,
+       "gd": 15,
+       "gf": 30,
+       "pts": 38
+      },
+      {
+       "id": "3747",
+       "n": "Granada",
+       "p": 17,
+       "gd": 7,
+       "gf": 25,
+       "pts": 31
+      },
+      {
+       "id": "9812",
+       "n": "Girona",
+       "p": 17,
+       "gd": 13,
+       "gf": 30,
+       "pts": 30
+      },
+      {
+       "id": "12597",
+       "n": "Burgos",
+       "p": 17,
+       "gd": 2,
+       "gf": 25,
+       "pts": 30
+      },
+      {
+       "id": "8447",
+       "n": "Córdoba",
+       "p": 17,
+       "gd": 8,
+       "gf": 35,
+       "pts": 29
+      },
+      {
+       "id": "84",
+       "n": "Mallorca",
+       "p": 17,
+       "gd": 8,
+       "gf": 19,
+       "pts": 28
+      },
+      {
+       "id": "3752",
+       "n": "Eibar",
+       "p": 17,
+       "gd": 7,
+       "gf": 26,
+       "pts": 28
+      },
+      {
+       "id": "98",
+       "n": "Las Palmas",
+       "p": 17,
+       "gd": -1,
+       "gf": 26,
+       "pts": 26
+      },
+      {
+       "id": "3788",
+       "n": "Gijón",
+       "p": 17,
+       "gd": -4,
+       "gf": 16,
+       "pts": 24
+      },
+      {
+       "id": "245",
+       "n": "Tenerife",
+       "p": 17,
+       "gd": -2,
+       "gf": 20,
+       "pts": 23
+      },
+      {
+       "id": "95",
+       "n": "Valladolid",
+       "p": 17,
+       "gd": 1,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "92",
+       "n": "Real Oviedo",
+       "p": 17,
+       "gd": -2,
+       "gf": 22,
+       "pts": 22
+      },
+      {
+       "id": "11487",
+       "n": "CD Sabadell",
+       "p": 17,
+       "gd": -1,
+       "gf": 13,
+       "pts": 21
+      },
+      {
+       "id": "7320",
+       "n": "Eldense",
+       "p": 17,
+       "gd": -5,
+       "gf": 19,
+       "pts": 21
+      },
+      {
+       "id": "17534",
+       "n": "Leganés",
+       "p": 17,
+       "gd": -10,
+       "gf": 17,
+       "pts": 19
+      },
+      {
+       "id": "2737",
+       "n": "Albacete",
+       "p": 17,
+       "gd": -7,
+       "gf": 18,
+       "pts": 17
+      },
+      {
+       "id": "20179",
+       "n": "FC Andorra",
+       "p": 17,
+       "gd": -9,
+       "gf": 22,
+       "pts": 17
+      },
+      {
+       "id": "20983",
+       "n": "Real Sociedad II",
+       "p": 17,
+       "gd": -10,
+       "gf": 20,
+       "pts": 16
+      },
+      {
+       "id": "131858",
+       "n": "Celta Fortuna",
+       "p": 17,
+       "gd": -8,
+       "gf": 22,
+       "pts": 15
+      },
+      {
+       "id": "3842",
+       "n": "Cádiz",
+       "p": 17,
+       "gd": -2,
+       "gf": 24,
+       "pts": 14
+      },
+      {
+       "id": "5404",
+       "n": "Ceuta",
+       "p": 17,
+       "gd": -25,
+       "gf": 13,
+       "pts": 6
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top spot",
+    "headline": [
+     "Can Almería",
+     "go top?"
     ]
    }
   },
