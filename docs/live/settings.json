@@ -82,54 +82,12 @@
     ]
    }
   },
-  "6": {
-   "league": "nhl",
-   "event": "401892904",
-   "note": "Seattle Kraken vs Washington Capitals, 2026-12-11T02:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: SEA leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-12-3",
-       "a": "15-13-0"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "10th",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-4-2",
-       "a": "5-5-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWL",
-       "a": "WWLWW"
-      }
-     ],
-     "note": "Season series: SEA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "SEA leads series 1-0"
-    ]
-   }
+  "4": {
+   "league": "aleaguew",
+   "event": "401913224",
+   "note": "Western Sydney  vs Newcastle Jets , 2026-12-11T08:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
   },
   "7": {
    "league": "nba",
