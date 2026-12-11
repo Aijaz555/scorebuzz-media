@@ -195,6 +195,176 @@
      "17 points apart"
     ]
    }
+  },
+  "5": {
+   "league": "tur",
+   "event": "401888364",
+   "note": "Çorum FK vs Amed SFK, 2026-12-11T17:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "angle": {
+    "tag": "Turkish Süper Lig",
+    "strap": "11th v 4th in the Turkish Süper Lig",
+    "mod": {
+     "type": "table",
+     "title": "Turkish Süper Lig · as it stands",
+     "h": "132334",
+     "a": "132335",
+     "rows": [
+      {
+       "id": "432",
+       "n": "Galatasaray",
+       "p": 14,
+       "gd": 14,
+       "gf": 33,
+       "pts": 35
+      },
+      {
+       "id": "997",
+       "n": "Trabzonspor",
+       "p": 14,
+       "gd": 23,
+       "gf": 31,
+       "pts": 34
+      },
+      {
+       "id": "1895",
+       "n": "Besiktas",
+       "p": 14,
+       "gd": 17,
+       "gf": 34,
+       "pts": 29
+      },
+      {
+       "id": "132335",
+       "n": "Amed SFK",
+       "p": 14,
+       "gd": 12,
+       "gf": 31,
+       "pts": 27
+      },
+      {
+       "id": "436",
+       "n": "Fenerbahce",
+       "p": 14,
+       "gd": 22,
+       "gf": 36,
+       "pts": 24
+      },
+      {
+       "id": "7914",
+       "n": "Istanbul BB",
+       "p": 14,
+       "gd": 8,
+       "gf": 30,
+       "pts": 24
+      },
+      {
+       "id": "6870",
+       "n": "Kasimpasa",
+       "p": 14,
+       "gd": 6,
+       "gf": 22,
+       "pts": 24
+      },
+      {
+       "id": "995",
+       "n": "Kocaelispor",
+       "p": 14,
+       "gd": 5,
+       "gf": 18,
+       "pts": 24
+      },
+      {
+       "id": "7656",
+       "n": "Caykur Rizespor",
+       "p": 14,
+       "gd": -1,
+       "gf": 20,
+       "pts": 20
+      },
+      {
+       "id": "789",
+       "n": "Goztepe",
+       "p": 14,
+       "gd": 3,
+       "gf": 24,
+       "pts": 19
+      },
+      {
+       "id": "132334",
+       "n": "Çorum FK",
+       "p": 14,
+       "gd": -6,
+       "gf": 23,
+       "pts": 16
+      },
+      {
+       "id": "996",
+       "n": "Genclerbirli",
+       "p": 14,
+       "gd": -10,
+       "gf": 14,
+       "pts": 15
+      },
+      {
+       "id": "19267",
+       "n": "Erzurum",
+       "p": 14,
+       "gd": -11,
+       "gf": 12,
+       "pts": 15
+      },
+      {
+       "id": "7648",
+       "n": "Konyaspor",
+       "p": 14,
+       "gd": -7,
+       "gf": 12,
+       "pts": 14
+      },
+      {
+       "id": "9078",
+       "n": "Alanyaspor",
+       "p": 14,
+       "gd": -11,
+       "gf": 12,
+       "pts": 13
+      },
+      {
+       "id": "11429",
+       "n": "Samsunspor",
+       "p": 14,
+       "gd": -18,
+       "gf": 17,
+       "pts": 10
+      },
+      {
+       "id": "20070",
+       "n": "Gaziantep",
+       "p": 14,
+       "gd": -14,
+       "gf": 10,
+       "pts": 8
+      },
+      {
+       "id": "20729",
+       "n": "Eyupspor",
+       "p": 14,
+       "gd": -32,
+       "gf": 4,
+       "pts": 4
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Turkish Süper Lig",
+    "headline": [
+     "11th v 4th",
+     "11 points apart"
+    ]
+   }
   }
  },
  "fit": {
