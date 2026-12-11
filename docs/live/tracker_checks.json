@@ -1,14 +1,4 @@
 {
- "401892703": {
-  "slot": "10",
-  "league": "nhl",
-  "game": "Stars v Jets",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/stars-vs-jets-401892703/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 88)",
-  "at": "2026-11-13T03:07:29+00:00"
- },
  "401892702": {
   "slot": "12",
   "league": "nhl",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 84)",
   "at": "2026-12-11T01:07:26+00:00"
+ },
+ "401873109": {
+  "slot": "3",
+  "league": "nfl",
+  "game": "Patriots v Vikings",
+  "url": "https://scorebuzz.net/american-football/nfl/patriots-vs-vikings-401873109/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 63)",
+  "at": "2026-12-11T01:23:39+00:00"
  }
 }
