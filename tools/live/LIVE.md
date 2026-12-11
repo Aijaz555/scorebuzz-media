@@ -1423,3 +1423,14 @@ FOR THE HOURLY MANAGER: the NBA board belongs on main only. Do not start one on 
 - 11 Dec 2026 12:42 UTC run: backup go-live not due. Planner assigned Slot 4 Al Kholood-Al Hilal (Saudi Pro League, main) scheduled 14:20. Streamcheck Slot 7 correct (custom thumbnail; thumbnails already set). End watch stopped Slot 6 Perth Glory-Melbourne City 12:44 (~2 min after FT); re-plan had nothing to assign. No pre-game check due; Slot 7 Al Qadsiah-Al Fateh still live at 13:30.
 - 11 Dec 2026 13:42 UTC run: backup go-live not due. Planner had no actions at first. Slot 7 Al Qadsiah-Al Fateh was in its grace period (no stream check); end watch stopped it 13:45 (~3 min after FT); re-plan had nothing to assign. Slot 4 Al Kholood-Al Hilal (Saudi Pro League, main) live 14:20, thumbnail 14:21 (~1 min); precheck Slot 4 ok (LIVE, no error; preview = custom thumbnail). Live at 14:31: Slot 4 (main).
 - 11 Dec 2026 14:42 UTC run: backup go-live not due. Planner assigned Slot 5 Çorum FK-Amed SFK (Süper Lig, main) scheduled 16:30. Streamcheck Slot 4 Al Kholood-Al Hilal correct (custom thumbnail; thumbnail already set). Precheck Slot 4 ok (LIVE, no error). No game ended by 14:45; next pre-game check after this run. Live: Slot 4 (main).
+
+## YouTube Analytics API enabled on both Google projects (11 Dec 2026, owner asked, done in his Chrome)
+
+Projects: "Scorebuzz" (scorebuzz-513318, number 780245122170, first Google account; the `football` job = MAIN channel) and
+"ScoreBuzz Live Streams" (number 55285678846, second Google account, authuser=1; the `scorebuzz` job = ScoreBuzz Extra).
+The existing sign-ins (scope `youtube`) are enough; `yt_traffic.yml` now returns data (start it with
+`gh api -X POST repos/Aijaz555/scorebuzz-media/actions/workflows/yt_traffic.yml/dispatches -f ref=main`; `gh workflow run` fails here).
+First read (data for 6-8 Dec): MAIN 24,314 views, average view 92 s, 71% from YouTube search, 34 subscribers gained;
+phones 65% of views (63 s each), TVs 23% of views but 44% of watch time (138 s); subscribed viewers watch 315 s against 88 s.
+EXTRA 16,344 views, 78 s, 78% search; TVs 49% of watch time. Top country on both is Brazil (searches "<team> ao vivo"),
+59 s per view on main; US viewers 224 s. Use these before changing the tracker or titles.
