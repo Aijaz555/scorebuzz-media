@@ -89,55 +89,6 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain"
   },
-  "9": {
-   "league": "nba",
-   "event": "401937115",
-   "note": "Los Angeles Lakers vs Utah Jazz, 2026-12-11T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: LAL lead series 2-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-5",
-       "a": "6-18"
-      },
-      {
-       "k": "West seed",
-       "h": "3rd",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWW",
-       "a": "LWWLW"
-      }
-     ],
-     "note": "Season series: LAL lead series 2-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting four",
-     "LAL lead series 2-1"
-    ]
-   }
-  },
   "10": {
    "league": "nhl",
    "event": null,
