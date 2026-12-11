@@ -75,409 +75,168 @@
     ]
    }
   },
-  "3": {
-   "league": "laliga",
-   "event": "401882773",
-   "note": "Elche vs Sevilla, 2026-12-11T20:00:00Z",
+  "4": {
+   "league": "bol",
+   "event": "401938063",
+   "note": "Oriente Petrolero vs Real Oruro, 2026-12-12T00:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
    "angle": {
-    "tag": "Relegation fight",
-    "strap": "Elche can leave the bottom three with a win",
+    "tag": "Bolivian División Profesional",
+    "strap": "6th v 12th in the Bolivian División Profesional",
     "mod": {
      "type": "table",
-     "title": "LaLiga · as it stands",
-     "h": "3751",
-     "a": "243",
+     "title": "Bolivian División Profesional · as it stands",
+     "h": "2682",
+     "a": "22523",
      "rows": [
       {
-       "id": "83",
-       "n": "Barcelona",
-       "p": 16,
-       "gd": 44,
-       "gf": 62,
-       "pts": 45
+       "id": "2681",
+       "n": "Bolívar",
+       "p": 29,
+       "gd": 39,
+       "gf": 68,
+       "pts": 67
       },
       {
-       "id": "86",
-       "n": "Real Madrid",
-       "p": 16,
-       "gd": 25,
-       "gf": 39,
-       "pts": 37
+       "id": "19425",
+       "n": "Always Ready",
+       "p": 29,
+       "gd": 56,
+       "gf": 77,
+       "pts": 67
       },
       {
-       "id": "1068",
-       "n": "Atlético",
-       "p": 16,
-       "gd": 15,
+       "id": "2687",
+       "n": "Strongest",
+       "p": 29,
+       "gd": 22,
+       "gf": 58,
+       "pts": 55
+      },
+      {
+       "id": "6051",
+       "n": "Real Potosí",
+       "p": 29,
+       "gd": 17,
+       "gf": 38,
+       "pts": 49
+      },
+      {
+       "id": "10311",
+       "n": "N Potosí",
+       "p": 29,
+       "gd": 16,
+       "gf": 52,
+       "pts": 43
+      },
+      {
+       "id": "2682",
+       "n": "Oriente",
+       "p": 29,
+       "gd": 5,
+       "gf": 45,
+       "pts": 43
+      },
+      {
+       "id": "6046",
+       "n": "Aurora",
+       "p": 29,
+       "gd": 5,
+       "gf": 42,
+       "pts": 43
+      },
+      {
+       "id": "9497",
+       "n": "Guabirá",
+       "p": 29,
+       "gd": -7,
+       "gf": 45,
+       "pts": 40
+      },
+      {
+       "id": "20889",
+       "n": "CI Petrolero",
+       "p": 29,
+       "gd": -9,
+       "gf": 42,
+       "pts": 35
+      },
+      {
+       "id": "6047",
+       "n": "Blooming",
+       "p": 29,
+       "gd": -4,
        "gf": 35,
        "pts": 34
       },
       {
-       "id": "244",
-       "n": "Betis",
-       "p": 15,
-       "gd": 5,
-       "gf": 27,
+       "id": "21379",
+       "n": "Univ. de Vinto",
+       "p": 29,
+       "gd": -11,
+       "gf": 38,
+       "pts": 32
+      },
+      {
+       "id": "22523",
+       "n": "Real Oruro",
+       "p": 29,
+       "gd": -28,
+       "gf": 43,
+       "pts": 31
+      },
+      {
+       "id": "22137",
+       "n": "Bulo Bulo",
+       "p": 29,
+       "gd": -29,
+       "gf": 30,
        "pts": 30
       },
       {
-       "id": "243",
-       "n": "Sevilla",
-       "p": 15,
-       "gd": 5,
-       "gf": 28,
-       "pts": 25
+       "id": "20890",
+       "n": "Tomayapo",
+       "p": 29,
+       "gd": -27,
+       "gf": 21,
+       "pts": 27
       },
       {
-       "id": "93",
-       "n": "Athletic",
-       "p": 15,
-       "gd": 9,
-       "gf": 25,
-       "pts": 23
+       "id": "130875",
+       "n": "ABB",
+       "p": 29,
+       "gd": -18,
+       "gf": 44,
+       "pts": 26
       },
       {
-       "id": "89",
-       "n": "Real Sociedad",
-       "p": 16,
-       "gd": -8,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "102",
-       "n": "Villarreal",
-       "p": 15,
-       "gd": 4,
-       "gf": 24,
-       "pts": 21
-      },
-      {
-       "id": "96",
-       "n": "Alavés",
-       "p": 15,
-       "gd": 1,
-       "gf": 22,
+       "id": "22174",
+       "n": "GV San José",
+       "p": 29,
+       "gd": -27,
+       "gf": 33,
        "pts": 20
-      },
-      {
-       "id": "87",
-       "n": "Racing",
-       "p": 15,
-       "gd": -11,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "97",
-       "n": "Osasuna",
-       "p": 15,
-       "gd": -8,
-       "gf": 16,
-       "pts": 19
-      },
-      {
-       "id": "90",
-       "n": "Deportivo",
-       "p": 15,
-       "gd": -4,
-       "gf": 19,
-       "pts": 18
-      },
-      {
-       "id": "101",
-       "n": "Rayo",
-       "p": 15,
-       "gd": -10,
-       "gf": 18,
-       "pts": 18
-      },
-      {
-       "id": "88",
-       "n": "Espanyol",
-       "p": 15,
-       "gd": 0,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "94",
-       "n": "Valencia",
-       "p": 15,
-       "gd": -8,
-       "gf": 13,
-       "pts": 16
-      },
-      {
-       "id": "85",
-       "n": "Celta Vigo",
-       "p": 15,
-       "gd": -5,
-       "gf": 13,
-       "pts": 13
-      },
-      {
-       "id": "2922",
-       "n": "Getafe",
-       "p": 15,
-       "gd": -16,
-       "gf": 8,
-       "pts": 13
-      },
-      {
-       "id": "1538",
-       "n": "Levante",
-       "p": 15,
-       "gd": -8,
-       "gf": 19,
-       "pts": 12
-      },
-      {
-       "id": "3751",
-       "n": "Elche",
-       "p": 15,
-       "gd": -9,
-       "gf": 17,
-       "pts": 11
-      },
-      {
-       "id": "99",
-       "n": "Málaga",
-       "p": 15,
-       "gd": -21,
-       "gf": 13,
-       "pts": 5
       }
      ]
     }
    },
    "th": {
-    "tag": "Relegation fight",
+    "tag": "Bolivian División Profesional",
     "headline": [
-     "Can Elche",
-     "climb out?"
+     "6th v 12th",
+     "12 points apart"
     ]
    }
   },
   "5": {
-   "league": "champ",
-   "event": "401880099",
-   "note": "Bolton Wanderers vs Wrexham, 2026-12-11T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "angle": {
-    "tag": "EFL Championship",
-    "strap": "15th v 10th in the EFL Championship",
-    "mod": {
-     "type": "table",
-     "title": "EFL Championship · as it stands",
-     "h": "358",
-     "a": "352",
-     "rows": [
-      {
-       "id": "380",
-       "n": "Wolves",
-       "p": 20,
-       "gd": 16,
-       "gf": 36,
-       "pts": 41
-      },
-      {
-       "id": "369",
-       "n": "Boro",
-       "p": 20,
-       "gd": 14,
-       "gf": 37,
-       "pts": 39
-      },
-      {
-       "id": "383",
-       "n": "West Brom",
-       "p": 20,
-       "gd": 13,
-       "gf": 32,
-       "pts": 39
-      },
-      {
-       "id": "336",
-       "n": "Stoke",
-       "p": 20,
-       "gd": 6,
-       "gf": 28,
-       "pts": 38
-      },
-      {
-       "id": "392",
-       "n": "Birmingham",
-       "p": 20,
-       "gd": 12,
-       "gf": 36,
-       "pts": 33
-      },
-      {
-       "id": "318",
-       "n": "Swansea",
-       "p": 20,
-       "gd": 7,
-       "gf": 33,
-       "pts": 33
-      },
-      {
-       "id": "376",
-       "n": "Southampton",
-       "p": 20,
-       "gd": 15,
-       "gf": 36,
-       "pts": 32
-      },
-      {
-       "id": "398",
-       "n": "Sheffield Utd",
-       "p": 20,
-       "gd": 6,
-       "gf": 30,
-       "pts": 29
-      },
-      {
-       "id": "334",
-       "n": "QPR",
-       "p": 20,
-       "gd": 5,
-       "gf": 27,
-       "pts": 29
-      },
-      {
-       "id": "352",
-       "n": "Wrexham",
-       "p": 20,
-       "gd": 2,
-       "gf": 24,
-       "pts": 29
-      },
-      {
-       "id": "385",
-       "n": "Portsmouth",
-       "p": 20,
-       "gd": 1,
-       "gf": 23,
-       "pts": 29
-      },
-      {
-       "id": "365",
-       "n": "Blackburn",
-       "p": 20,
-       "gd": -1,
-       "gf": 29,
-       "pts": 29
-      },
-      {
-       "id": "371",
-       "n": "West Ham",
-       "p": 20,
-       "gd": 12,
-       "gf": 40,
-       "pts": 28
-      },
-      {
-       "id": "381",
-       "n": "Norwich City",
-       "p": 20,
-       "gd": 9,
-       "gf": 39,
-       "pts": 28
-      },
-      {
-       "id": "358",
-       "n": "Bolton",
-       "p": 20,
-       "gd": -6,
-       "gf": 31,
-       "pts": 27
-      },
-      {
-       "id": "372",
-       "n": "Charlton",
-       "p": 20,
-       "gd": -9,
-       "gf": 20,
-       "pts": 23
-      },
-      {
-       "id": "391",
-       "n": "Millwall",
-       "p": 20,
-       "gd": -6,
-       "gf": 28,
-       "pts": 22
-      },
-      {
-       "id": "347",
-       "n": "Cardiff",
-       "p": 20,
-       "gd": -7,
-       "gf": 32,
-       "pts": 22
-      },
-      {
-       "id": "314",
-       "n": "Lincoln City",
-       "p": 20,
-       "gd": -15,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "333",
-       "n": "Bristol City",
-       "p": 20,
-       "gd": -16,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "395",
-       "n": "Watford",
-       "p": 20,
-       "gd": -16,
-       "gf": 17,
-       "pts": 17
-      },
-      {
-       "id": "379",
-       "n": "Burnley",
-       "p": 20,
-       "gd": -10,
-       "gf": 27,
-       "pts": 16
-      },
-      {
-       "id": "374",
-       "n": "Derby",
-       "p": 20,
-       "gd": -18,
-       "gf": 18,
-       "pts": 15
-      },
-      {
-       "id": "394",
-       "n": "Preston",
-       "p": 20,
-       "gd": -14,
-       "gf": 20,
-       "pts": 14
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "EFL Championship",
-    "headline": [
-     "15th v 10th",
-     "2 points apart"
-    ]
-   }
+   "league": "nhl",
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Friday, December 11",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "6": {
    "league": "por",
@@ -655,128 +414,6 @@
    "note": "Mushuc Runa vs Deportivo Cuenca, 2026-12-11T20:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps"
-  },
-  "9": {
-   "league": "fraw",
-   "event": "401885597",
-   "note": "Paris FC vs Marseille, 2026-12-11T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "angle": {
-    "tag": "French Première Ligue",
-    "strap": "3rd v 4th in the French Première Ligue",
-    "mod": {
-     "type": "table",
-     "title": "French Première Ligue · as it stands",
-     "h": "21640",
-     "a": "131298",
-     "rows": [
-      {
-       "id": "19256",
-       "n": "Lyonnes",
-       "p": 10,
-       "gd": 46,
-       "gf": 54,
-       "pts": 30
-      },
-      {
-       "id": "19258",
-       "n": "PSG",
-       "p": 10,
-       "gd": 11,
-       "gf": 17,
-       "pts": 25
-      },
-      {
-       "id": "21640",
-       "n": "Paris FC",
-       "p": 9,
-       "gd": 12,
-       "gf": 23,
-       "pts": 22
-      },
-      {
-       "id": "131298",
-       "n": "Marseille",
-       "p": 10,
-       "gd": -3,
-       "gf": 12,
-       "pts": 16
-      },
-      {
-       "id": "22328",
-       "n": "Nantes",
-       "p": 10,
-       "gd": 3,
-       "gf": 14,
-       "pts": 15
-      },
-      {
-       "id": "21637",
-       "n": "Fleury",
-       "p": 10,
-       "gd": 2,
-       "gf": 19,
-       "pts": 15
-      },
-      {
-       "id": "22329",
-       "n": "Strasbourg",
-       "p": 10,
-       "gd": -4,
-       "gf": 17,
-       "pts": 11
-      },
-      {
-       "id": "21638",
-       "n": "Montpellier",
-       "p": 10,
-       "gd": -6,
-       "gf": 10,
-       "pts": 9
-      },
-      {
-       "id": "21635",
-       "n": "Le Havre AC",
-       "p": 10,
-       "gd": -12,
-       "gf": 9,
-       "pts": 9
-      },
-      {
-       "id": "131876",
-       "n": "Toulouse",
-       "p": 10,
-       "gd": -21,
-       "gf": 10,
-       "pts": 6
-      },
-      {
-       "id": "131875",
-       "n": "Saint-Malo",
-       "p": 9,
-       "gd": -11,
-       "gf": 5,
-       "pts": 3
-      },
-      {
-       "id": "131297",
-       "n": "Lens",
-       "p": 10,
-       "gd": -17,
-       "gf": 7,
-       "pts": 3
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "French Première Ligue",
-    "headline": [
-     "3rd v 4th",
-     "6 points apart"
-    ]
-   }
   },
   "12": {
    "league": "nhl",
