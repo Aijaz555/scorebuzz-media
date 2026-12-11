@@ -29,7 +29,8 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
   const up = (await call('GET', 'liveBroadcasts?part=snippet,status,contentDetails&broadcastStatus=upcoming&broadcastType=all&maxResults=50')).items || [];
   for (const g of due) {
     // titles use short names ("Rangers vs Devils Live Score | NHL ..."), notes full names ("New York Rangers vs New Jersey Devils")
-    const sides = (s) => s.split(' vs ').map((x) => x.split(' ').filter(Boolean));
+    // titles may also shorten "United" to "Utd" and mark women's teams "(W)" ("ADELAIDE UTD (W) VS SYDNEY FC (W)", 11 Dec 2026)
+    const sides = (s) => s.split(' vs ').map((x) => x.split(' ').filter((w) => w && w !== 'w').map((w) => (w === 'utd' ? 'united' : w)));
     const sub = (a, b) => a.length > 0 && a.every((w) => b.includes(w));
     // the capitals title style starts "✅ LIVE | A VS B LIVE SCORE ...": drop that leading "live" before matching
     const same = (title) => { const t = norm(title).replace(/^live /, ''); if (t.startsWith(g.match)) return true;
