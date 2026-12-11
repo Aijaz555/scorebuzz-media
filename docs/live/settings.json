@@ -39,6 +39,128 @@
    "note": "Adelaide United FC vs Macarthur FC, 2026-12-11T08:40:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain"
+  },
+  "6": {
+   "league": "aleague",
+   "event": "401892127",
+   "note": "Perth Glory FC vs Melbourne City FC, 2026-12-11T10:45:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "angle": {
+    "tag": "Race for the top places",
+    "strap": "7th v 8th, level on points",
+    "mod": {
+     "type": "table",
+     "title": "A-League · as it stands",
+     "h": "5322",
+     "a": "11143",
+     "rows": [
+      {
+       "id": "8352",
+       "n": "Wellington",
+       "p": 6,
+       "gd": 6,
+       "gf": 10,
+       "pts": 13
+      },
+      {
+       "id": "13696",
+       "n": "Western Sydney",
+       "p": 6,
+       "gd": 5,
+       "gf": 11,
+       "pts": 11
+      },
+      {
+       "id": "19340",
+       "n": "Macarthur",
+       "p": 6,
+       "gd": 3,
+       "gf": 8,
+       "pts": 11
+      },
+      {
+       "id": "5327",
+       "n": "Sydney FC",
+       "p": 6,
+       "gd": 3,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "22344",
+       "n": "Auckland",
+       "p": 6,
+       "gd": 0,
+       "gf": 10,
+       "pts": 9
+      },
+      {
+       "id": "5326",
+       "n": "Brisbane",
+       "p": 4,
+       "gd": 2,
+       "gf": 5,
+       "pts": 8
+      },
+      {
+       "id": "5322",
+       "n": "Perth Glory",
+       "p": 6,
+       "gd": 2,
+       "gf": 8,
+       "pts": 7
+      },
+      {
+       "id": "11143",
+       "n": "Melbourne C",
+       "p": 5,
+       "gd": -2,
+       "gf": 6,
+       "pts": 7
+      },
+      {
+       "id": "5328",
+       "n": "Melbourne V",
+       "p": 6,
+       "gd": -1,
+       "gf": 8,
+       "pts": 5
+      },
+      {
+       "id": "5325",
+       "n": "CC Mariners",
+       "p": 6,
+       "gd": -6,
+       "gf": 6,
+       "pts": 3
+      },
+      {
+       "id": "5323",
+       "n": "Newcastle Jets",
+       "p": 4,
+       "gd": -4,
+       "gf": 4,
+       "pts": 2
+      },
+      {
+       "id": "5321",
+       "n": "Adelaide Utd",
+       "p": 5,
+       "gd": -8,
+       "gf": 6,
+       "pts": 1
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Race for the top places",
+    "headline": [
+     "7th v 8th",
+     "level on points"
+    ]
+   }
   }
  },
  "fit": {
