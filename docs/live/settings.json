@@ -75,51 +75,51 @@
    }
   },
   "2": {
-   "league": "nhl",
-   "event": "401892896",
-   "note": "Ottawa Senators vs Vegas Golden Knights, 2026-12-11T00:00:00Z",
+   "league": "nba",
+   "event": "401937117",
+   "note": "LA Clippers vs Houston Rockets, 2026-12-11T03:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: VGK leads series 1-0",
+    "tag": "Winning run",
+    "strap": "Rockets have won six in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "21-9-3",
-       "a": "19-7-6"
+       "h": "5-17",
+       "a": "18-5"
       },
       {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "3rd"
+       "k": "West seed",
+       "h": "14th",
+       "a": "2nd"
       },
       {
        "k": "Streak",
-       "h": "W3",
-       "a": "W3"
+       "h": "L2",
+       "a": "W6"
       },
       {
        "k": "Last 10",
-       "h": "7-3-0",
-       "a": "6-1-3"
+       "h": "1-9",
+       "a": "8-2"
       },
       {
        "k": "Last 5",
-       "h": "WLWWW",
-       "a": "WLWWW"
+       "h": "LLWLL",
+       "a": "WWWWW"
       }
      ],
-     "note": "Season series: VGK leads series 1-0"
+     "note": "Season series: HOU leads series 1-0"
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "Winning run",
     "headline": [
-     "Meeting two",
-     "VGK leads series 1-0"
+     "Six wins in a row",
+     "can the Clippers stop it?"
     ]
    }
   },
@@ -308,49 +308,50 @@
   },
   "7": {
    "league": "nba",
-   "event": "401937108",
-   "note": "Orlando Magic vs Chicago Bulls, 2026-12-11T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "event": "401937114",
+   "note": "Golden State Warriors vs Denver Nuggets, 2026-12-11T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Winning run",
-    "strap": "Magic have won four in a row",
+    "tag": "Season series",
+    "strap": "Season series: GS leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "11-10",
-       "a": "8-14"
+       "h": "12-10",
+       "a": "12-9"
       },
       {
-       "k": "East seed",
-       "h": "6th",
-       "a": "11th"
+       "k": "West seed",
+       "h": "9th",
+       "a": "7th"
       },
       {
        "k": "Streak",
-       "h": "W4",
-       "a": "L2"
+       "h": "W1",
+       "a": "W1"
       },
       {
        "k": "Last 10",
-       "h": "7-3",
+       "h": "4-6",
        "a": "5-5"
       },
       {
        "k": "Last 5",
-       "h": "LWWWW",
-       "a": "WWWLL"
+       "h": "WLWLW",
+       "a": "WLLLW"
       }
-     ]
+     ],
+     "note": "Season series: GS leads series 1-0"
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "Season series",
     "headline": [
-     "Four wins in a row",
-     "can the Bulls stop it?"
+     "Meeting two",
+     "GS leads series 1-0"
     ]
    }
   },
@@ -398,101 +399,52 @@
     ]
    }
   },
-  "10": {
-   "league": "nhl",
-   "event": "401892894",
-   "note": "Buffalo Sabres vs Edmonton Oilers, 2026-12-11T00:00:00Z",
+  "9": {
+   "league": "nba",
+   "event": "401937115",
+   "note": "Los Angeles Lakers vs Utah Jazz, 2026-12-11T03:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Winning run",
-    "strap": "Oilers have won five in a row",
+    "tag": "Season series",
+    "strap": "Season series: LAL lead series 2-1",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "13-12-5",
-       "a": "22-7-4"
+       "h": "18-5",
+       "a": "6-18"
       },
       {
-       "k": "Conf. seed",
-       "h": "10th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W5"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-4-1",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWL",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: EDM leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Sabres stop it?"
-    ]
-   }
-  },
-  "11": {
-   "league": "nhl",
-   "event": "401892900",
-   "note": "Columbus Blue Jackets vs Minnesota Wild, 2026-12-11T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Blue Jackets have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-14-1",
-       "a": "21-6-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "12th",
-       "a": "1st"
+       "k": "West seed",
+       "h": "3rd",
+       "a": "13th"
       },
       {
        "k": "Streak",
-       "h": "W4",
-       "a": "L1"
+       "h": "W2",
+       "a": "W1"
       },
       {
        "k": "Last 10",
-       "h": "6-3-1",
-       "a": "5-3-2"
+       "h": "7-3",
+       "a": "5-5"
       },
       {
        "k": "Last 5",
-       "h": "LWWWW",
-       "a": "LWWWL"
+       "h": "LWLWW",
+       "a": "LWWLW"
       }
      ],
-     "note": "Season series: MIN leads series 1-0"
+     "note": "Season series: LAL lead series 2-1"
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "Season series",
     "headline": [
-     "Four wins in a row",
-     "can the Wild stop it?"
+     "Meeting four",
+     "LAL lead series 2-1"
     ]
    }
   },
@@ -590,6 +542,55 @@
     "tag": "NHL",
     "headline": [
      "15-12-5 v 14-16-2"
+    ]
+   }
+  },
+  "14": {
+   "league": "nba",
+   "event": "401937116",
+   "note": "Sacramento Kings vs Minnesota Timberwolves, 2026-12-11T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Kings have lost six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "2-20",
+       "a": "18-6"
+      },
+      {
+       "k": "West seed",
+       "h": "15th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "L6",
+       "a": "W4"
+      },
+      {
+       "k": "Last 10",
+       "h": "1-9",
+       "a": "8-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "LWWWW"
+      }
+     ],
+     "note": "Season series: MIN leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Six defeats in a row",
+     "can the Kings end it?"
     ]
    }
   },
@@ -698,54 +699,12 @@
     ]
    }
   },
-  "18": {
-   "league": "nhl",
-   "event": "401892901",
-   "note": "Winnipeg Jets vs Chicago Blackhawks, 2026-12-11T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Blackhawks have lost four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-13-5",
-       "a": "12-18-2"
-      },
-      {
-       "k": "West seed",
-       "h": "9th",
-       "a": "15th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L4"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-4-2",
-       "a": "6-4-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLW",
-       "a": "WLLLL"
-      }
-     ],
-     "note": "Season series: CHI leads series 2-1"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Four defeats in a row",
-     "can the Blackhawks end it?"
-    ]
-   }
+  "20": {
+   "league": "ligamx",
+   "event": "401938871",
+   "note": "Cruz Azul vs Guadalajara, 2026-12-11T02:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps"
   }
  },
  "fit": {
