@@ -1,0 +1,336 @@
+[
+ {
+  "id": "01-bournemouth-plzen",
+  "time": "2026-12-11T11:30:00",
+  "sport": "football",
+  "league": "uel",
+  "kind": "score",
+  "label": "EUROPA LEAGUE · THURSDAY",
+  "home": "Bournemouth",
+  "homeScore": 2,
+  "away": "Viktoria Plzeň",
+  "awayScore": 3,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
+  "venue": "Vitality Stadium",
+  "headline": "Bournemouth's perfect run is over",
+  "sub": "Kroupi 7' and Adli 40' for the Cherries. Kabongo 17', Prebsl 46' and Paliscák 66' won it for Plzeň.",
+  "caption": "🍒 Bournemouth's 100% Europa League record is gone.\n\nViktoria Plzeň won 3–2 at the Vitality Stadium, with Tobiáš Paliscák scoring the winner on 66 minutes. Bournemouth had won all five league-phase games and drop to 4th on 15 points.\n\nJust a blip, or a warning sign? 👇\n\n#AFCB #EuropaLeague #UEL"
+ },
+ {
+  "id": "02-milan-sunderland",
+  "time": "2026-12-11T12:20:00",
+  "sport": "football",
+  "league": "uel",
+  "kind": "score",
+  "label": "EUROPA LEAGUE · THURSDAY",
+  "home": "AC Milan",
+  "homeScore": 3,
+  "away": "Sunderland",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "venue": "San Siro",
+  "headline": "Three first-half goals sink Sunderland",
+  "sub": "Gonçalo Ramos 12', Ardon Jashari 34', Francesco Camarda 38'. Sunderland held firm after the break but the damage was done.",
+  "caption": "🔴⚫ Sunderland's big night at San Siro ended 3–0 to AC Milan.\n\nGonçalo Ramos, Ardon Jashari and Francesco Camarda all scored inside the first 38 minutes. Régis Le Bris's side have two league-phase games left to secure their place in the knockouts.\n\nCan Sunderland still go through? 👇\n\n#SAFC #ACMilan #UEL"
+ },
+ {
+  "id": "04-uel-table",
+  "time": "2026-12-11T14:00:00",
+  "sport": "football",
+  "league": "uel",
+  "kind": "list",
+  "label": "EUROPA LEAGUE · AFTER MATCHDAY 6",
+  "headline": "Juventus top, Bournemouth slip to 4th",
+  "rows": [
+   [
+    "1",
+    "Juventus",
+    "16"
+   ],
+   [
+    "2",
+    "Bayer Leverkusen",
+    "15"
+   ],
+   [
+    "3",
+    "Benfica",
+    "15"
+   ],
+   [
+    "4",
+    "Bournemouth",
+    "15"
+   ],
+   [
+    "5",
+    "Ferencváros",
+    "13"
+   ],
+   [
+    "6",
+    "NEC Nijmegen",
+    "13"
+   ]
+  ],
+  "sub": "Top eight go straight to the last 16. Points shown.",
+  "caption": "📊 The Europa League leaders after Matchday 6.\n\nJuventus went top after a 5–1 win in Be'er Sheva, Leverkusen beat Beşiktaş 4–0 and Benfica hit OFI Crete for six. Bournemouth's defeat drops them to 4th, level on 15 with Leverkusen and Benfica.\n\nWho wins this competition? 👇\n\n#EuropaLeague #Juventus #AFCB"
+ },
+ {
+  "id": "05-palace-jagiellonia",
+  "time": "2026-12-11T14:50:00",
+  "sport": "football",
+  "league": "uel",
+  "kind": "score",
+  "label": "EUROPA LEAGUE · THURSDAY",
+  "home": "Jagiellonia",
+  "homeScore": 2,
+  "away": "Crystal Palace",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+  "venue": "Stadion Miejski Bialystok",
+  "headline": "Nketiah's header rescues a point in the snow",
+  "sub": "Strand Larsen 16' put Palace ahead; Sow 22' and a Szmyt penalty 45+5' turned it round before Nketiah 64'.",
+  "caption": "❄️ Crystal Palace came from behind to draw 2–2 in snowy Białystok.\n\nJørgen Strand Larsen scored first, Jagiellonia hit back through Ousmane Sow and a penalty in first-half stoppage time, and Eddie Nketiah headed the equaliser on 64 minutes.\n\nA good point for Palace? 👇\n\n#CPFC #Nketiah #UEL"
+ },
+ {
+  "id": "07-celtic-omonia",
+  "time": "2026-12-11T16:30:00",
+  "sport": "football",
+  "league": "uel",
+  "kind": "score",
+  "label": "EUROPA LEAGUE · THURSDAY",
+  "home": "Omonia Nicosia",
+  "homeScore": 2,
+  "away": "Celtic",
+  "awayScore": 3,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+  "headline": "Høgh penalty wins it for Celtic at the death",
+  "sub": "Celtic trailed twice. Durán 23' and Yang 48' levelled, then Kasper Høgh scored from the spot on 89'.",
+  "caption": "🍀 Celtic came from behind twice and won it with a late penalty.\n\nOmonia led 1–0 and 2–1 in Nicosia, but Camilo Durán and Yang Hyun-jun drew Celtic level and Kasper Høgh converted on 89 minutes for a 3–2 win.\n\nCeltic's best result of the campaign? 👇\n\n#Celtic #UEL #COYBIG"
+ },
+ {
+  "id": "08-brighton-monaco",
+  "time": "2026-12-11T17:20:00",
+  "sport": "football",
+  "league": "uecl",
+  "kind": "score",
+  "label": "CONFERENCE LEAGUE · THURSDAY",
+  "home": "Brighton",
+  "homeScore": 2,
+  "away": "Monaco",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+  "venue": "American Express Stadium",
+  "headline": "Brighton lead 2–0, Diop scores twice in 2 minutes",
+  "sub": "Ibrahim Osman 6' and Yasin Ayari 54' for Brighton. Edan Diop 73' and 75' for Monaco.",
+  "caption": "🔵⚪ Top v second in the Conference League ended 2–2.\n\nBrighton were 2–0 up through Ibrahim Osman and Yasin Ayari, but Edan Diop scored twice in two minutes to rescue Monaco. Both sides stay unbeaten.\n\nWho deserved to win it? 👇\n\n#BHAFC #ASMonaco #UECL"
+ },
+ {
+  "id": "10-city-chelsea",
+  "time": "2026-12-11T19:00:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "headline",
+  "label": "PREMIER LEAGUE · SATURDAY 17:30 GMT",
+  "venue": "Etihad Stadium",
+  "headline": "Man City v Chelsea: 2nd v 7th",
+  "sub": "City are 4 points behind leaders Arsenal. Chelsea are 5 points off City. Kick-off 17:30 GMT, 12:30pm ET.",
+  "stat": [
+   "27 v 22",
+   "points after 14 games"
+  ],
+  "caption": "🔥 Saturday's big one: Man City v Chelsea at the Etihad, 17:30 GMT (12:30pm ET).\n\nCity are second on 27 points, four behind Arsenal. Chelsea are seventh on 22 after seven wins and six defeats.\n\nYour score prediction? 👇\n\n#MCFC #CFC #PremierLeague"
+ },
+ {
+  "id": "11-barcelona-malaga",
+  "time": "2026-12-11T19:50:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "headline",
+  "label": "LALIGA · SATURDAY 17:30 GMT",
+  "venue": "La Rosaleda",
+  "headline": "Barcelona: 15 wins from 16",
+  "sub": "Leaders Barça (45 pts) visit bottom side Málaga, still without a win. Kick-off 17:30 GMT, 12:30pm ET.",
+  "stat": [
+   "45",
+   "points · 8 clear of Real Madrid"
+  ],
+  "caption": "🔵🔴 Barcelona have won 15 of their 16 LaLiga games.\n\nThey are 8 points clear of Real Madrid going into Saturday's trip to Málaga, who are bottom and still looking for their first win (0-5-10).\n\nCan anyone stop Barça winning the league? 👇\n\n#Barca #LaLiga #FCBarcelona"
+ },
+ {
+  "id": "13-vikings-patriots",
+  "time": "2026-12-11T21:30:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL · THURSDAY NIGHT FOOTBALL",
+  "home": "Patriots",
+  "homeScore": 9,
+  "away": "Vikings",
+  "awayScore": 10,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+  "venue": "Gillette Stadium",
+  "headline": "Vikings win at New England for the first time since 2000",
+  "sub": "Jordan Mason scored the only TD. Jacob Thomas picked off Tommy DeVito in the final minute. Minnesota are 10-3.",
+  "caption": "🏈 Vikings 10, Patriots 9.\n\nKirk Cousins threw two interceptions and lost a fumble, but Jordan Mason's touchdown and a last-minute Jacob Thomas interception of Tommy DeVito sealed it. It's Minnesota's first win at New England since 2000.\n\nUgly win or statement win? 👇\n\n#Skol #Vikings #Patriots"
+ },
+ {
+  "id": "14-heat-cavs",
+  "time": "2026-12-11T22:20:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · THURSDAY",
+  "home": "Heat",
+  "homeScore": 139,
+  "away": "Cavaliers",
+  "awayScore": 89,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+  "venue": "Kaseya Center",
+  "headline": "A 50-point rout in Miami",
+  "sub": "Giannis Antetokounmpo 21 pts, Bam Adebayo 20 pts & 11 reb. Second-biggest win in Heat history.",
+  "caption": "🔥 Heat 139, Cavaliers 89.\n\nGiannis Antetokounmpo scored 21 and Bam Adebayo had 20 and 11 as Miami won by 50, the second-biggest margin in franchise history and Cleveland's worst loss since 2019.\n\nHow good is this Heat team? 👇\n\n#HEATCulture #Giannis #NBA"
+ },
+ {
+  "id": "16-raptors-bucks",
+  "time": "2026-12-12T00:00:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · THURSDAY",
+  "home": "Bucks",
+  "homeScore": 119,
+  "away": "Raptors",
+  "awayScore": 130,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+  "venue": "Fiserv Forum",
+  "headline": "Scottie Barnes stays hot: 27 points, 11 assists",
+  "sub": "Three nights after his 54-point game. Jamison Battle scored all 23 of his points in the first half.",
+  "caption": "🦖 Scottie Barnes is on a tear.\n\nThree nights after tying the Raptors' scoring record with 54, he had 27 points and a season-high 11 assists in a 130–119 win in Milwaukee. RJ Barrett scored 17 on his return from injury.\n\nIs Barnes an All-Star starter this year? 👇\n\n#WeTheNorth #ScottieBarnes #NBA"
+ },
+ {
+  "id": "18-friday-slate",
+  "time": "2026-12-12T02:00:00",
+  "sport": "other",
+  "kind": "list",
+  "label": "FRIDAY NIGHT · TIMES ET",
+  "headline": "Tonight's games to watch",
+  "rows": [
+   [
+    "7:00pm",
+    "Islanders at Hurricanes",
+    "NHL"
+   ],
+   [
+    "7:00pm",
+    "Rangers at Red Wings",
+    "NHL"
+   ],
+   [
+    "7:00pm",
+    "Flames at Flyers",
+    "NHL"
+   ],
+   [
+    "8:00pm",
+    "Spurs v Celtics",
+    "NBA"
+   ],
+   [
+    "10:00pm",
+    "Kings at Sharks",
+    "NHL"
+   ]
+  ],
+  "sub": "Carolina are 23-4-3 with four games in hand on Edmonton.",
+  "caption": "📺 Friday night's slate (ET).\n\nThe Hurricanes (23-4-3, only four regulation losses) host the Islanders at 7pm, and the Celtics play the Spurs at 8pm at Hinkle Fieldhouse in Indianapolis. Kings at Sharks closes the night at 10pm.\n\nWhich game are you watching? 👇\n\n#NHL #NBA #Celtics"
+ },
+ {
+  "id": "20-oilers-sabres",
+  "time": "2026-12-12T03:40:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · THURSDAY",
+  "home": "Sabres",
+  "homeScore": 1,
+  "away": "Oilers",
+  "awayScore": 3,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/buf.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
+  "venue": "KeyBank Center",
+  "headline": "McDavid scores twice, Oilers win 6 straight",
+  "sub": "His first goal was his 20th of the season. Edmonton are 23-7-4.",
+  "caption": "🏒 Connor McDavid scored twice in Buffalo, the first his 20th goal of the season, and the Oilers won 3–1.\n\nThat's six straight wins for Edmonton, now 23-7-4.\n\nHow many goals does McDavid finish with? 👇\n\n#LetsGoOilers #McDavid #NHL"
+ },
+ {
+  "id": "22-knicks-hornets",
+  "time": "2026-12-12T05:30:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · THURSDAY",
+  "home": "Hornets",
+  "homeScore": 103,
+  "away": "Knicks",
+  "awayScore": 114,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+  "venue": "Spectrum Center",
+  "headline": "Towns 33 & 10 as Knicks snap 5-game skid",
+  "sub": "New York came back from 13 down. Jalen Brunson scored 18 of his 22 after half-time.",
+  "caption": "🗽 The Knicks' losing streak is over.\n\nKarl-Anthony Towns had 33 points and 10 rebounds, Jalen Brunson scored 18 of his 22 after the break, and New York came back from 13 down to win 114–103 in Charlotte.\n\nAre the Knicks back on track? 👇\n\n#Knicks #KAT #NBA"
+ },
+ {
+  "id": "25-ufc-335",
+  "time": "2026-12-12T08:00:00",
+  "sport": "mma",
+  "league": "ufc",
+  "kind": "list",
+  "label": "UFC 335 · LAS VEGAS · SATURDAY",
+  "headline": "Oliveira v Lopes for the BMF belt",
+  "rows": [
+   [
+    "Oliveira",
+    "v",
+    "Lopes"
+   ],
+   [
+    "Pavlovich",
+    "v",
+    "Pereira"
+   ],
+   [
+    "Moreno",
+    "v",
+    "Johnson"
+   ],
+   [
+    "Green",
+    "v",
+    "Gordon"
+   ]
+  ],
+  "sub": "Main card from 9pm ET (02:00 GMT Sunday) at T-Mobile Arena.",
+  "caption": "🥊 UFC 335 is Saturday night in Las Vegas.\n\nCharles Oliveira puts the BMF title on the line against Diego Lopes, Alex Pereira faces Sergei Pavlovich at heavyweight, and Brandon Moreno meets Charles Johnson.\n\nWho leaves with the BMF belt? 👇\n\n#UFC335 #CharlesOliveira #UFC"
+ }
+]
