@@ -1560,6 +1560,14 @@ async function loadSettings() {
             document.open(); document.write(html); document.close(); })
           .catch(() => { window.__toAud = 0; });
         return; }
+      // new stream screen test (owner, 12 Dec 2026): settings "plusTest": {"slot": "N", "url": "https://scorebuzz.net/demo/stream-plus/live/?p=..&fx=..&stream=1"}
+      // shows that page full screen on that one slot. Only that address is accepted. The frame page re-reads the settings every
+      // minute and goes back to the normal stream page when the entry is removed or changed. Nothing happens without the entry.
+      if (c.plusTest && String(c.plusTest.slot) === String(SLOT) && /^https:\/\/scorebuzz\.net\/demo\/stream-plus\/live\/\?[\w=&%.-]+$/.test(c.plusTest.url || '')) { if (window.__toPlus) return; window.__toPlus = 1;
+        const pu = c.plusTest.url, top = setTimeout(() => {}, 0); for (let i = 1; i <= top + 50; i++) { clearTimeout(i); clearInterval(i); }
+        document.open(); document.write('<!doctype html><meta charset="utf-8"><title>ScoreBuzz live</title><body style="margin:0;background:#0a1430;overflow:hidden"><iframe src="' + pu.replace(/"/g, '') + '" style="position:fixed;inset:0;width:100vw;height:100vh;border:0" allow="autoplay"></iframe>' +
+          '<script>setInterval(function(){fetch("https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/settings.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(c){var p=c.plusTest;if(!p||String(p.slot)!==' + JSON.stringify(String(SLOT)) + '||p.url!==' + JSON.stringify(pu) + ')location.reload()}).catch(function(){})},60000)<\/script></body>'); document.close();
+        return; }
       // dark broadcast layout (docs/live/dark.html) for the leagues listed in settings "dark": hand the slot over to it
       // NBA broadcast layout (docs/live/nba.html, owner 9 Nov 2026): loaded fresh from raw GitHub like the cricket page,
       // because the stream host caches docs/live/*.html for hours. settings "nbaPage": false falls back to dark.html.
