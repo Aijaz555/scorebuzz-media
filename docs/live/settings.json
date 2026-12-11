@@ -354,52 +354,47 @@
     ]
    }
   },
-  "9": {
+  "8": {
    "league": "nba",
-   "event": "401937109",
-   "note": "Washington Wizards vs Indiana Pacers, 2026-12-11T00:00:00Z",
+   "event": "401937113",
+   "note": "Phoenix Suns vs Oklahoma City Thunder, 2026-12-11T02:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
     "tag": "Season series",
-    "strap": "Season series: IND leads series 1-0",
+    "strap": "Season series: OKC leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "8-15",
-       "a": "9-14"
+       "h": "10-12",
+       "a": "11-12"
       },
       {
-       "k": "East seed",
-       "h": "12th",
+       "k": "West seed",
+       "h": "11th",
        "a": "10th"
       },
       {
        "k": "Streak",
-       "h": "W1",
-       "a": "W3"
+       "h": "L1",
+       "a": "L2"
       },
       {
        "k": "Last 10",
-       "h": "4-6",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLW",
-       "a": "LLWWW"
+       "h": "5-5",
+       "a": "3-7"
       }
      ],
-     "note": "Season series: IND leads series 1-0"
+     "note": "Season series: OKC leads series 1-0"
     }
    },
    "th": {
     "tag": "Season series",
     "headline": [
      "Meeting two",
-     "IND leads series 1-0"
+     "OKC leads series 1-0"
     ]
    }
   },
