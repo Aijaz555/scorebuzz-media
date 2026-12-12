@@ -37,15 +37,21 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
     const same = (title) => { const t = norm(title).replace(/^live /, ''); if (t.startsWith(g.match)) return true;
       const h = sides(norm(String(title).split(/live score/i)[0]).replace(/^live /, '')), m = sides(g.match);
       return h.length === 2 && m.length === 2 && ((sub(h[0], m[0]) && sub(h[1], m[1])) || (sub(h[0], m[1]) && sub(h[1], m[0]))); };
-    const b = up.find((x) => same(x.snippet.title) && ['ready', 'testing', 'testStarting'].includes(x.status.lifeCycleStatus));
-    if (!b) { console.log(`slot ${g.k} ${g.match}: no waiting broadcast (already live, or not started yet)`); continue; }
-    try {
-      if (b.status.lifeCycleStatus === 'ready' && b.contentDetails?.monitorStream?.enableMonitorStream) {
-        await call('POST', `liveBroadcasts/transition?broadcastStatus=testing&id=${b.id}&part=status`);
-        await new Promise((r) => setTimeout(r, 15000));
-      }
-      await call('POST', `liveBroadcasts/transition?broadcastStatus=live&id=${b.id}&part=status`);
-      console.log(`WENT LIVE slot ${g.k} ${b.id} | ${b.snippet.title}`);
-    } catch (e) { console.log(`::warning::slot ${g.k} ${b.id} go-live failed: ${e.message}`); }
+    // every waiting broadcast of this game, newest first: a failed LiveReacting restart can leave an older one waiting with no
+    // video ("Stream is inactive"), so try each until one goes live (12 Dec 2026, Slot 1 PSG-Paris FC)
+    const cands = up.filter((x) => same(x.snippet.title) && ['ready', 'testing', 'testStarting'].includes(x.status.lifeCycleStatus))
+      .sort((a, b) => String(b.snippet.publishedAt || '').localeCompare(String(a.snippet.publishedAt || '')));
+    if (!cands.length) { console.log(`slot ${g.k} ${g.match}: no waiting broadcast (already live, or not started yet)`); continue; }
+    for (const b of cands) {
+      try {
+        if (b.status.lifeCycleStatus === 'ready' && b.contentDetails?.monitorStream?.enableMonitorStream) {
+          await call('POST', `liveBroadcasts/transition?broadcastStatus=testing&id=${b.id}&part=status`);
+          await new Promise((r) => setTimeout(r, 15000));
+        }
+        await call('POST', `liveBroadcasts/transition?broadcastStatus=live&id=${b.id}&part=status`);
+        console.log(`WENT LIVE slot ${g.k} ${b.id} | ${b.snippet.title}`);
+        break;
+      } catch (e) { console.log(`::warning::slot ${g.k} ${b.id} go-live failed: ${e.message}`); }
+    }
   }
 })().catch((e) => { console.log(`::error::${e.message}`); process.exit(1); });
