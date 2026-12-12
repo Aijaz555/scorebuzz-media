@@ -418,6 +418,19 @@
     ]
    }
   },
+  "7": {
+   "league": "sb1359",
+   "event": "7433638",
+   "note": "Metalul Buzau vs CSM Resita, 2026-12-12T10:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "28520",
+    "aid": "14674",
+    "fx": "4424006",
+    "lg": "Romania Liga 2"
+   }
+  },
   "8": {
    "league": "bundesliga2",
    "event": "401885026",
@@ -771,19 +784,6 @@
     "lg": "Germany Bundesliga Women"
    }
   },
-  "11": {
-   "league": "sb1359",
-   "event": "7432671",
-   "note": "FC ASA Tg. Mures vs Popesti Leordeni, 2026-12-12T09:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "38399",
-    "aid": "22476",
-    "fx": "4424003",
-    "lg": "Romania Liga 2"
-   }
-  },
   "12": {
    "league": "laliga",
    "event": "401882771",
@@ -971,16 +971,16 @@
    }
   },
   "14": {
-   "league": "sb1359",
-   "event": "7432669",
-   "note": "Chindia Targoviste vs CSC Dumbravita, 2026-12-12T09:00:00Z",
+   "league": "sb1449",
+   "event": "7397662",
+   "note": "Hong Linh Ha Tinh vs Da Nang, 2026-12-12T11:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "tt": "plain",
    "sb": {
-    "hid": "14566",
-    "aid": "30186",
-    "fx": "4424000",
-    "lg": "Romania Liga 2"
+    "hid": "30426",
+    "aid": "17576",
+    "fx": "4452781",
+    "lg": "Vietnam V.League 1"
    }
   },
   "15": {
@@ -2273,7 +2273,7 @@
   "38456": "7397226:1"
  },
  "sbEspn": {
-  "1425": "tur:3",
-  "38239": "aleague:4"
+  "1425": "tur:4",
+  "38239": "aleague:5"
  }
 }
