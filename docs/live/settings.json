@@ -26,6 +26,45 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "sb1449",
+   "event": "7397661",
+   "note": "Hai Phong vs Bac Ninh, 2026-12-12T11:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "17579",
+    "aid": "42791",
+    "fx": "4452780",
+    "lg": "Vietnam V.League 1"
+   }
+  },
+  "2": {
+   "league": "sb1448",
+   "event": "7428770",
+   "note": "Xuan Thien Phu Tho vs Aurora Saigon United, 2026-12-12T11:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "42988",
+    "aid": "17578",
+    "fx": "4453473",
+    "lg": "Vietnam V.League 2"
+   }
+  },
+  "3": {
+   "league": "sb2479",
+   "event": "7499020",
+   "note": "Fountain Gate vs Polisi Tanzania, 2026-12-12T11:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "36982",
+    "aid": "31830",
+    "fx": "4421490",
+    "lg": "Tanzanian Premier League"
+   }
+  },
   "4": {
    "league": "tur",
    "event": "401888221",
@@ -942,6 +981,32 @@
     ]
    }
   },
+  "10": {
+   "league": "sb1014",
+   "event": "7372502",
+   "note": "Werder Bremen vs Eintracht Frankfurt, 2026-12-12T11:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "31100",
+    "aid": "33375",
+    "fx": "4413806",
+    "lg": "Germany Bundesliga Women"
+   }
+  },
+  "11": {
+   "league": "sb1359",
+   "event": "7432671",
+   "note": "FC ASA Tg. Mures vs Popesti Leordeni, 2026-12-12T09:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "38399",
+    "aid": "22476",
+    "fx": "4424003",
+    "lg": "Romania Liga 2"
+   }
+  },
   "14": {
    "league": "sb1359",
    "event": "7432669",
@@ -953,6 +1018,455 @@
     "aid": "30186",
     "fx": "4424000",
     "lg": "Romania Liga 2"
+   }
+  },
+  "15": {
+   "league": "champ",
+   "event": "401880091",
+   "note": "Stoke City vs West Bromwich Albion, 2026-12-12T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "angle": {
+    "tag": "Top spot",
+    "strap": "West Brom go top with a win",
+    "mod": {
+     "type": "table",
+     "title": "EFL Championship · as it stands",
+     "h": "336",
+     "a": "383",
+     "rows": [
+      {
+       "id": "380",
+       "n": "Wolves",
+       "p": 20,
+       "gd": 16,
+       "gf": 36,
+       "pts": 41
+      },
+      {
+       "id": "369",
+       "n": "Boro",
+       "p": 20,
+       "gd": 14,
+       "gf": 37,
+       "pts": 39
+      },
+      {
+       "id": "383",
+       "n": "West Brom",
+       "p": 20,
+       "gd": 13,
+       "gf": 32,
+       "pts": 39
+      },
+      {
+       "id": "336",
+       "n": "Stoke",
+       "p": 20,
+       "gd": 6,
+       "gf": 28,
+       "pts": 38
+      },
+      {
+       "id": "392",
+       "n": "Birmingham",
+       "p": 20,
+       "gd": 12,
+       "gf": 36,
+       "pts": 33
+      },
+      {
+       "id": "318",
+       "n": "Swansea",
+       "p": 20,
+       "gd": 7,
+       "gf": 33,
+       "pts": 33
+      },
+      {
+       "id": "376",
+       "n": "Southampton",
+       "p": 20,
+       "gd": 15,
+       "gf": 36,
+       "pts": 32
+      },
+      {
+       "id": "358",
+       "n": "Bolton",
+       "p": 21,
+       "gd": -5,
+       "gf": 32,
+       "pts": 30
+      },
+      {
+       "id": "398",
+       "n": "Sheffield Utd",
+       "p": 20,
+       "gd": 6,
+       "gf": 30,
+       "pts": 29
+      },
+      {
+       "id": "334",
+       "n": "QPR",
+       "p": 20,
+       "gd": 5,
+       "gf": 27,
+       "pts": 29
+      },
+      {
+       "id": "352",
+       "n": "Wrexham",
+       "p": 21,
+       "gd": 1,
+       "gf": 24,
+       "pts": 29
+      },
+      {
+       "id": "385",
+       "n": "Portsmouth",
+       "p": 20,
+       "gd": 1,
+       "gf": 23,
+       "pts": 29
+      },
+      {
+       "id": "365",
+       "n": "Blackburn",
+       "p": 20,
+       "gd": -1,
+       "gf": 29,
+       "pts": 29
+      },
+      {
+       "id": "371",
+       "n": "West Ham",
+       "p": 20,
+       "gd": 12,
+       "gf": 40,
+       "pts": 28
+      },
+      {
+       "id": "381",
+       "n": "Norwich City",
+       "p": 20,
+       "gd": 9,
+       "gf": 39,
+       "pts": 28
+      },
+      {
+       "id": "372",
+       "n": "Charlton",
+       "p": 20,
+       "gd": -9,
+       "gf": 20,
+       "pts": 23
+      },
+      {
+       "id": "391",
+       "n": "Millwall",
+       "p": 20,
+       "gd": -6,
+       "gf": 28,
+       "pts": 22
+      },
+      {
+       "id": "347",
+       "n": "Cardiff",
+       "p": 20,
+       "gd": -7,
+       "gf": 32,
+       "pts": 22
+      },
+      {
+       "id": "314",
+       "n": "Lincoln City",
+       "p": 20,
+       "gd": -15,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "333",
+       "n": "Bristol City",
+       "p": 20,
+       "gd": -16,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "395",
+       "n": "Watford",
+       "p": 20,
+       "gd": -16,
+       "gf": 17,
+       "pts": 17
+      },
+      {
+       "id": "379",
+       "n": "Burnley",
+       "p": 20,
+       "gd": -10,
+       "gf": 27,
+       "pts": 16
+      },
+      {
+       "id": "374",
+       "n": "Derby",
+       "p": 20,
+       "gd": -18,
+       "gf": 18,
+       "pts": 15
+      },
+      {
+       "id": "394",
+       "n": "Preston",
+       "p": 20,
+       "gd": -14,
+       "gf": 20,
+       "pts": 14
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top spot",
+    "headline": [
+     "Can West Brom",
+     "go top?"
+    ]
+   }
+  },
+  "17": {
+   "league": "league1",
+   "event": "401880062",
+   "note": "Stevenage vs Stockport County, 2026-12-12T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "angle": {
+    "tag": "EFL League One",
+    "strap": "13th v 1st in the EFL League One",
+    "mod": {
+     "type": "table",
+     "title": "EFL League One · as it stands",
+     "h": "285",
+     "a": "400",
+     "rows": [
+      {
+       "id": "400",
+       "n": "Stockport",
+       "p": 18,
+       "gd": 18,
+       "gf": 35,
+       "pts": 35
+      },
+      {
+       "id": "335",
+       "n": "Huddersfield",
+       "p": 17,
+       "gd": 17,
+       "gf": 32,
+       "pts": 35
+      },
+      {
+       "id": "311",
+       "n": "Oxford Utd",
+       "p": 17,
+       "gd": 13,
+       "gf": 31,
+       "pts": 34
+      },
+      {
+       "id": "301",
+       "n": "Luton",
+       "p": 17,
+       "gd": 9,
+       "gf": 33,
+       "pts": 31
+      },
+      {
+       "id": "375",
+       "n": "Leicester",
+       "p": 18,
+       "gd": 4,
+       "gf": 27,
+       "pts": 29
+      },
+      {
+       "id": "387",
+       "n": "Bradford",
+       "p": 17,
+       "gd": 5,
+       "gf": 18,
+       "pts": 28
+      },
+      {
+       "id": "399",
+       "n": "Sheffield Wed",
+       "p": 19,
+       "gd": 6,
+       "gf": 29,
+       "pts": 27
+      },
+      {
+       "id": "351",
+       "n": "Cambridge",
+       "p": 17,
+       "gd": 1,
+       "gf": 26,
+       "pts": 27
+      },
+      {
+       "id": "309",
+       "n": "Leyton Orient",
+       "p": 16,
+       "gd": 10,
+       "gf": 27,
+       "pts": 26
+      },
+      {
+       "id": "338",
+       "n": "Reading",
+       "p": 18,
+       "gd": 9,
+       "gf": 31,
+       "pts": 25
+      },
+      {
+       "id": "307",
+       "n": "Plymouth",
+       "p": 18,
+       "gd": -3,
+       "gf": 24,
+       "pts": 25
+      },
+      {
+       "id": "390",
+       "n": "MK Dons",
+       "p": 17,
+       "gd": 6,
+       "gf": 30,
+       "pts": 24
+      },
+      {
+       "id": "285",
+       "n": "Stevenage",
+       "p": 16,
+       "gd": 4,
+       "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "344",
+       "n": "Wycombe",
+       "p": 17,
+       "gd": -3,
+       "gf": 29,
+       "pts": 21
+      },
+      {
+       "id": "2567",
+       "n": "Burton Albion",
+       "p": 18,
+       "gd": -5,
+       "gf": 25,
+       "pts": 21
+      },
+      {
+       "id": "304",
+       "n": "Mansfield",
+       "p": 16,
+       "gd": -1,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "3802",
+       "n": "Wimbledon",
+       "p": 17,
+       "gd": -12,
+       "gf": 14,
+       "pts": 20
+      },
+      {
+       "id": "350",
+       "n": "Wigan",
+       "p": 18,
+       "gd": -9,
+       "gf": 17,
+       "pts": 19
+      },
+      {
+       "id": "340",
+       "n": "Notts County",
+       "p": 15,
+       "gd": -2,
+       "gf": 14,
+       "pts": 16
+      },
+      {
+       "id": "279",
+       "n": "Doncaster",
+       "p": 16,
+       "gd": -8,
+       "gf": 20,
+       "pts": 16
+      },
+      {
+       "id": "346",
+       "n": "Blackpool",
+       "p": 17,
+       "gd": -8,
+       "gf": 19,
+       "pts": 14
+      },
+      {
+       "id": "342",
+       "n": "Peterborough",
+       "p": 17,
+       "gd": -12,
+       "gf": 16,
+       "pts": 14
+      },
+      {
+       "id": "3129",
+       "n": "Bromley",
+       "p": 17,
+       "gd": -22,
+       "gf": 17,
+       "pts": 14
+      },
+      {
+       "id": "397",
+       "n": "Barnsley",
+       "p": 17,
+       "gd": -17,
+       "gf": 16,
+       "pts": 10
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "EFL League One",
+    "headline": [
+     "13th v 1st",
+     "14 points apart"
+    ]
+   }
+  },
+  "20": {
+   "league": "sb1302",
+   "event": "7365514",
+   "note": "Selangor vs Negeri Sembilan, 2026-12-12T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "12813",
+    "aid": "12798",
+    "fx": "4422400",
+    "lg": "Malaysia Super League"
    }
   }
  },
@@ -1774,5 +2288,19 @@
   "nba": "https://t.me/+U9Mx-k7l9nc0OTc0",
   "nhl": "https://t.me/+m8A_RfTxeVQzZTRk",
   "chatMessage": "Join ScoreBuzz on Telegram 👇\n⚽ Football: https://t.me/+tH6iRLVTA9w5NmM0\n🏈 NFL: https://t.me/+BZueD04XRl04M2Zk\n🏀 NBA: https://t.me/+U9Mx-k7l9nc0OTc0\n🏒 NHL: https://t.me/+m8A_RfTxeVQzZTRk"
+ },
+ "sbSeen": {
+  "1252": "7433150:1",
+  "1302": "7369425:1",
+  "1359": "7432669:1 7432670:0 7432671:1 7432672:1 7432673:1 7432674:0",
+  "1448": "7428769:1",
+  "2612": "7431882:1 7431883:1",
+  "19255": "7464747:1",
+  "19262": "7464472:0 7464474:1 7464475:1",
+  "38239": "7371871:1",
+  "38456": "7397226:1"
+ },
+ "sbEspn": {
+  "38239": "aleague:1"
  }
 }
