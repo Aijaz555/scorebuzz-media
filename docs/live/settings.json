@@ -123,6 +123,55 @@
     ]
    }
   },
+  "3": {
+   "league": "nhl",
+   "event": "401892908",
+   "note": "San Jose Sharks vs Los Angeles Kings, 2026-12-12T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: LA leads series 2-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "14-18-3",
+       "a": "13-13-2"
+      },
+      {
+       "k": "West seed",
+       "h": "12th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-6-1",
+       "a": "8-2-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWL",
+       "a": "WWLWW"
+      }
+     ],
+     "note": "Season series: LA leads series 2-1"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting four",
+     "LA leads series 2-1"
+    ]
+   }
+  },
   "4": {
    "league": "bol",
    "event": "401938063",
@@ -558,160 +607,6 @@
    "note": "Marshall vs Cornell, 2026-12-11T23:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps"
-  },
-  "17": {
-   "league": "bol",
-   "event": "401938064",
-   "note": "Aurora vs Blooming, 2026-12-11T22:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "angle": {
-    "tag": "Bolivian División Profesional",
-    "strap": "7th v 10th in the Bolivian División Profesional",
-    "mod": {
-     "type": "table",
-     "title": "Bolivian División Profesional · as it stands",
-     "h": "6046",
-     "a": "6047",
-     "rows": [
-      {
-       "id": "2681",
-       "n": "Bolívar",
-       "p": 29,
-       "gd": 39,
-       "gf": 68,
-       "pts": 67
-      },
-      {
-       "id": "19425",
-       "n": "Always Ready",
-       "p": 29,
-       "gd": 56,
-       "gf": 77,
-       "pts": 67
-      },
-      {
-       "id": "2687",
-       "n": "Strongest",
-       "p": 29,
-       "gd": 22,
-       "gf": 58,
-       "pts": 55
-      },
-      {
-       "id": "6051",
-       "n": "Real Potosí",
-       "p": 29,
-       "gd": 17,
-       "gf": 38,
-       "pts": 49
-      },
-      {
-       "id": "10311",
-       "n": "N Potosí",
-       "p": 29,
-       "gd": 16,
-       "gf": 52,
-       "pts": 43
-      },
-      {
-       "id": "2682",
-       "n": "Oriente",
-       "p": 29,
-       "gd": 5,
-       "gf": 45,
-       "pts": 43
-      },
-      {
-       "id": "6046",
-       "n": "Aurora",
-       "p": 29,
-       "gd": 5,
-       "gf": 42,
-       "pts": 43
-      },
-      {
-       "id": "9497",
-       "n": "Guabirá",
-       "p": 29,
-       "gd": -7,
-       "gf": 45,
-       "pts": 40
-      },
-      {
-       "id": "20889",
-       "n": "CI Petrolero",
-       "p": 29,
-       "gd": -9,
-       "gf": 42,
-       "pts": 35
-      },
-      {
-       "id": "6047",
-       "n": "Blooming",
-       "p": 29,
-       "gd": -4,
-       "gf": 35,
-       "pts": 34
-      },
-      {
-       "id": "21379",
-       "n": "Univ. de Vinto",
-       "p": 29,
-       "gd": -11,
-       "gf": 38,
-       "pts": 32
-      },
-      {
-       "id": "22523",
-       "n": "Real Oruro",
-       "p": 29,
-       "gd": -28,
-       "gf": 43,
-       "pts": 31
-      },
-      {
-       "id": "22137",
-       "n": "Bulo Bulo",
-       "p": 29,
-       "gd": -29,
-       "gf": 30,
-       "pts": 30
-      },
-      {
-       "id": "20890",
-       "n": "Tomayapo",
-       "p": 29,
-       "gd": -27,
-       "gf": 21,
-       "pts": 27
-      },
-      {
-       "id": "130875",
-       "n": "ABB",
-       "p": 29,
-       "gd": -18,
-       "gf": 44,
-       "pts": 26
-      },
-      {
-       "id": "22174",
-       "n": "GV San José",
-       "p": 29,
-       "gd": -27,
-       "gf": 33,
-       "pts": 20
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Bolivian División Profesional",
-    "headline": [
-     "7th v 10th",
-     "9 points apart"
-    ]
-   }
   }
  },
  "fit": {
