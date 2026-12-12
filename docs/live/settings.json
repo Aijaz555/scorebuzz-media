@@ -383,188 +383,172 @@
    }
   },
   "4": {
-   "league": "epl",
-   "event": "401878744",
-   "note": "Ipswich Town vs Newcastle United, 2026-12-12T15:00:00Z",
+   "league": "tur",
+   "event": "401888227",
+   "note": "Eyupspor vs Galatasaray, 2026-12-12T16:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
+   "tt": "caps",
    "angle": {
-    "tag": "Premier League",
-    "strap": "17th v 12th in the Premier League",
+    "tag": "Top v bottom",
+    "strap": "1st against 18th",
     "mod": {
      "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "373",
-     "a": "361",
+     "title": "Turkish Süper Lig · as it stands",
+     "h": "20729",
+     "a": "432",
      "rows": [
       {
-       "id": "359",
-       "n": "Arsenal",
+       "id": "432",
+       "n": "Galatasaray",
        "p": 14,
-       "gd": 10,
-       "gf": 21,
-       "pts": 31
+       "gd": 14,
+       "gf": 33,
+       "pts": 35
       },
       {
-       "id": "382",
-       "n": "Man City",
+       "id": "997",
+       "n": "Trabzonspor",
        "p": 14,
-       "gd": 10,
-       "gf": 27,
+       "gd": 23,
+       "gf": 31,
+       "pts": 34
+      },
+      {
+       "id": "132335",
+       "n": "Amed SFK",
+       "p": 15,
+       "gd": 16,
+       "gf": 35,
+       "pts": 30
+      },
+      {
+       "id": "1895",
+       "n": "Besiktas",
+       "p": 14,
+       "gd": 17,
+       "gf": 34,
+       "pts": 29
+      },
+      {
+       "id": "6870",
+       "n": "Kasimpasa",
+       "p": 15,
+       "gd": 7,
+       "gf": 23,
        "pts": 27
       },
       {
-       "id": "364",
-       "n": "Liverpool",
+       "id": "436",
+       "n": "Fenerbahce",
        "p": 14,
-       "gd": 6,
-       "gf": 21,
-       "pts": 25
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 14,
-       "gd": 16,
-       "gf": 26,
+       "gd": 22,
+       "gf": 36,
        "pts": 24
       },
       {
-       "id": "357",
-       "n": "Leeds",
+       "id": "7914",
+       "n": "Istanbul BB",
        "p": 14,
-       "gd": 7,
-       "gf": 19,
-       "pts": 23
+       "gd": 8,
+       "gf": 30,
+       "pts": 24
       },
       {
-       "id": "337",
-       "n": "Brentford",
-       "p": 14,
-       "gd": 13,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 14,
-       "gd": 3,
-       "gf": 27,
-       "pts": 22
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 14,
-       "gd": 3,
-       "gf": 20,
-       "pts": 22
-      },
-      {
-       "id": "306",
-       "n": "Hull",
+       "id": "995",
+       "n": "Kocaelispor",
        "p": 14,
        "gd": 5,
-       "gf": 19,
-       "pts": 21
+       "gf": 18,
+       "pts": 24
       },
       {
-       "id": "367",
-       "n": "Spurs",
+       "id": "7656",
+       "n": "Caykur Rizespor",
        "p": 14,
-       "gd": 3,
-       "gf": 16,
+       "gd": -1,
+       "gf": 20,
        "pts": 20
       },
       {
-       "id": "362",
-       "n": "Aston Villa",
+       "id": "789",
+       "n": "Goztepe",
        "p": 14,
-       "gd": -2,
-       "gf": 21,
+       "gd": 3,
+       "gf": 24,
        "pts": 19
       },
       {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 14,
-       "gd": -2,
-       "gf": 18,
-       "pts": 19
+       "id": "132334",
+       "n": "Çorum FK",
+       "p": 15,
+       "gd": -10,
+       "gf": 23,
+       "pts": 16
       },
       {
-       "id": "368",
-       "n": "Everton",
+       "id": "996",
+       "n": "Genclerbirli",
        "p": 14,
-       "gd": -3,
-       "gf": 16,
-       "pts": 18
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 14,
-       "gd": -11,
-       "gf": 16,
+       "gd": -10,
+       "gf": 14,
        "pts": 15
       },
       {
-       "id": "393",
-       "n": "Nottm Forest",
+       "id": "19267",
+       "n": "Erzurum",
+       "p": 15,
+       "gd": -12,
+       "gf": 12,
+       "pts": 15
+      },
+      {
+       "id": "7648",
+       "n": "Konyaspor",
        "p": 14,
-       "gd": -5,
-       "gf": 13,
+       "gd": -7,
+       "gf": 12,
        "pts": 14
       },
       {
-       "id": "370",
-       "n": "Fulham",
-       "p": 14,
-       "gd": -3,
-       "gf": 15,
+       "id": "9078",
+       "n": "Alanyaspor",
+       "p": 15,
+       "gd": -12,
+       "gf": 13,
        "pts": 13
       },
       {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 14,
-       "gd": -10,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 14,
-       "gd": -11,
-       "gf": 10,
-       "pts": 12
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 14,
-       "gd": -12,
-       "gf": 18,
-       "pts": 11
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 14,
+       "id": "11429",
+       "n": "Samsunspor",
+       "p": 15,
        "gd": -17,
-       "gf": 18,
+       "gf": 19,
+       "pts": 13
+      },
+      {
+       "id": "20070",
+       "n": "Gaziantep",
+       "p": 14,
+       "gd": -14,
+       "gf": 10,
        "pts": 8
+      },
+      {
+       "id": "20729",
+       "n": "Eyupspor",
+       "p": 14,
+       "gd": -32,
+       "gf": 4,
+       "pts": 4
       }
      ]
     }
    },
    "th": {
-    "tag": "Premier League",
+    "tag": "Top v bottom",
     "headline": [
-     "17th v 12th",
-     "7 points apart"
+     "1st v 18th",
+     "31 points apart"
     ]
    }
   },
@@ -1094,224 +1078,6 @@
     ]
    }
   },
-  "8": {
-   "league": "champ",
-   "event": "401880089",
-   "note": "Wolverhampton Wanderers vs Millwall, 2026-12-12T15:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "angle": {
-    "tag": "Top spot",
-    "strap": "Wolves go top with a win",
-    "mod": {
-     "type": "table",
-     "title": "EFL Championship · as it stands",
-     "h": "380",
-     "a": "391",
-     "rows": [
-      {
-       "id": "369",
-       "n": "Boro",
-       "p": 21,
-       "gd": 16,
-       "gf": 40,
-       "pts": 42
-      },
-      {
-       "id": "380",
-       "n": "Wolves",
-       "p": 20,
-       "gd": 16,
-       "gf": 36,
-       "pts": 41
-      },
-      {
-       "id": "336",
-       "n": "Stoke",
-       "p": 21,
-       "gd": 7,
-       "gf": 29,
-       "pts": 41
-      },
-      {
-       "id": "383",
-       "n": "West Brom",
-       "p": 21,
-       "gd": 12,
-       "gf": 32,
-       "pts": 39
-      },
-      {
-       "id": "392",
-       "n": "Birmingham",
-       "p": 20,
-       "gd": 12,
-       "gf": 36,
-       "pts": 33
-      },
-      {
-       "id": "318",
-       "n": "Swansea",
-       "p": 20,
-       "gd": 7,
-       "gf": 33,
-       "pts": 33
-      },
-      {
-       "id": "376",
-       "n": "Southampton",
-       "p": 20,
-       "gd": 15,
-       "gf": 36,
-       "pts": 32
-      },
-      {
-       "id": "334",
-       "n": "QPR",
-       "p": 21,
-       "gd": 6,
-       "gf": 30,
-       "pts": 32
-      },
-      {
-       "id": "358",
-       "n": "Bolton",
-       "p": 21,
-       "gd": -5,
-       "gf": 32,
-       "pts": 30
-      },
-      {
-       "id": "398",
-       "n": "Sheffield Utd",
-       "p": 20,
-       "gd": 6,
-       "gf": 30,
-       "pts": 29
-      },
-      {
-       "id": "352",
-       "n": "Wrexham",
-       "p": 21,
-       "gd": 1,
-       "gf": 24,
-       "pts": 29
-      },
-      {
-       "id": "385",
-       "n": "Portsmouth",
-       "p": 20,
-       "gd": 1,
-       "gf": 23,
-       "pts": 29
-      },
-      {
-       "id": "365",
-       "n": "Blackburn",
-       "p": 20,
-       "gd": -1,
-       "gf": 29,
-       "pts": 29
-      },
-      {
-       "id": "371",
-       "n": "West Ham",
-       "p": 20,
-       "gd": 12,
-       "gf": 40,
-       "pts": 28
-      },
-      {
-       "id": "381",
-       "n": "Norwich City",
-       "p": 20,
-       "gd": 9,
-       "gf": 39,
-       "pts": 28
-      },
-      {
-       "id": "372",
-       "n": "Charlton",
-       "p": 20,
-       "gd": -9,
-       "gf": 20,
-       "pts": 23
-      },
-      {
-       "id": "391",
-       "n": "Millwall",
-       "p": 20,
-       "gd": -6,
-       "gf": 28,
-       "pts": 22
-      },
-      {
-       "id": "347",
-       "n": "Cardiff",
-       "p": 20,
-       "gd": -7,
-       "gf": 32,
-       "pts": 22
-      },
-      {
-       "id": "314",
-       "n": "Lincoln City",
-       "p": 20,
-       "gd": -15,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "333",
-       "n": "Bristol City",
-       "p": 20,
-       "gd": -16,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "395",
-       "n": "Watford",
-       "p": 21,
-       "gd": -17,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "379",
-       "n": "Burnley",
-       "p": 20,
-       "gd": -10,
-       "gf": 27,
-       "pts": 16
-      },
-      {
-       "id": "374",
-       "n": "Derby",
-       "p": 20,
-       "gd": -18,
-       "gf": 18,
-       "pts": 15
-      },
-      {
-       "id": "394",
-       "n": "Preston",
-       "p": 21,
-       "gd": -16,
-       "gf": 21,
-       "pts": 14
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Top spot",
-    "headline": [
-     "Can Wolves",
-     "go top?"
-    ]
-   }
-  },
   "9": {
    "league": "nhl",
    "event": "401892910",
@@ -1772,378 +1538,6 @@
    "boardRank": "last",
    "note": "NHL all games, Saturday, December 12",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "16": {
-   "league": "epl",
-   "event": "401878743",
-   "note": "Liverpool vs Leeds United, 2026-12-12T15:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "angle": {
-    "tag": "European places",
-    "strap": "3rd v 5th, 2 points apart",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "364",
-     "a": "357",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 14,
-       "gd": 10,
-       "gf": 21,
-       "pts": 31
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 14,
-       "gd": 10,
-       "gf": 27,
-       "pts": 27
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 14,
-       "gd": 6,
-       "gf": 21,
-       "pts": 25
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 14,
-       "gd": 16,
-       "gf": 26,
-       "pts": 24
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 14,
-       "gd": 7,
-       "gf": 19,
-       "pts": 23
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 14,
-       "gd": 13,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 14,
-       "gd": 3,
-       "gf": 27,
-       "pts": 22
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 14,
-       "gd": 3,
-       "gf": 20,
-       "pts": 22
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 14,
-       "gd": 5,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 14,
-       "gd": 3,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 14,
-       "gd": -2,
-       "gf": 21,
-       "pts": 19
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 14,
-       "gd": -2,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 14,
-       "gd": -3,
-       "gf": 16,
-       "pts": 18
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 14,
-       "gd": -11,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 14,
-       "gd": -5,
-       "gf": 13,
-       "pts": 14
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 14,
-       "gd": -3,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 14,
-       "gd": -10,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 14,
-       "gd": -11,
-       "gf": 10,
-       "pts": 12
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 14,
-       "gd": -12,
-       "gf": 18,
-       "pts": 11
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 14,
-       "gd": -17,
-       "gf": 18,
-       "pts": 8
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "European places",
-    "headline": [
-     "3rd v 5th",
-     "2 points apart"
-    ]
-   }
-  },
-  "18": {
-   "league": "epl",
-   "event": "401879206",
-   "note": "Fulham vs Brentford, 2026-12-12T15:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "angle": {
-    "tag": "Premier League",
-    "strap": "16th v 6th in the Premier League",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "370",
-     "a": "337",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 14,
-       "gd": 10,
-       "gf": 21,
-       "pts": 31
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 14,
-       "gd": 10,
-       "gf": 27,
-       "pts": 27
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 14,
-       "gd": 6,
-       "gf": 21,
-       "pts": 25
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 14,
-       "gd": 16,
-       "gf": 26,
-       "pts": 24
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 14,
-       "gd": 7,
-       "gf": 19,
-       "pts": 23
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 14,
-       "gd": 13,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 14,
-       "gd": 3,
-       "gf": 27,
-       "pts": 22
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 14,
-       "gd": 3,
-       "gf": 20,
-       "pts": 22
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 14,
-       "gd": 5,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 14,
-       "gd": 3,
-       "gf": 16,
-       "pts": 20
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 14,
-       "gd": -2,
-       "gf": 21,
-       "pts": 19
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 14,
-       "gd": -2,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 14,
-       "gd": -3,
-       "gf": 16,
-       "pts": 18
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 14,
-       "gd": -11,
-       "gf": 16,
-       "pts": 15
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 14,
-       "gd": -5,
-       "gf": 13,
-       "pts": 14
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 14,
-       "gd": -3,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 14,
-       "gd": -10,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 14,
-       "gd": -11,
-       "gf": 10,
-       "pts": 12
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 14,
-       "gd": -12,
-       "gf": 18,
-       "pts": 11
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 14,
-       "gd": -17,
-       "gf": 18,
-       "pts": 8
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Premier League",
-    "headline": [
-     "16th v 6th",
-     "9 points apart"
-    ]
-   }
   },
   "19": {
    "league": "laliga",
@@ -3235,7 +2629,7 @@
   "1982": "7397337:1 7397338:1 7398656:1",
   "2014": "7464649:1 7464650:1",
   "2024": "7456826:1 7456831:1 7456833:1",
-  "2030": "7488295:0 7488296:1 7488297:1",
+  "2030": "7488295:0 7488296:1 7488297:1 7488298:0",
   "2351": "7398186:0 7431717:1 7431718:0 7431719:0 7432741:0",
   "2449": "7433600:1 7433601:1",
   "2479": "7499020:0 7499021:1",
@@ -3298,31 +2692,31 @@
   "38239": "7371871:1",
   "38401": "7373630:0 7397312:0",
   "38402": "7372373:0",
-  "38403": "7394163:0",
+  "38403": "7383955:1 7394163:0",
   "38445": "7385123:1 7385126:1 7385127:1",
   "38446": "7464738:0 7464739:0 7464740:0 7464741:0",
   "38454": "7493830:0",
   "38456": "7397226:1 7397229:1"
  },
  "sbEspn": {
-  "1093": "aut:3",
-  "1102": "bel:6",
+  "1093": "aut:4",
+  "1102": "bel:7",
   "1197": "league2:9",
-  "1204": "epl:7",
+  "1204": "epl:8",
   "1205": "champ:9",
   "1206": "league1:9",
   "1217": "ligue2:9",
-  "1221": "ligue1:3",
+  "1221": "ligue1:4",
   "1225": "bundesliga2:9",
   "1229": "bundesliga:9",
-  "1232": "gre:7",
+  "1232": "gre:8",
   "1265": "serieb:9",
   "1269": "seriea:9",
-  "1322": "eredivisie:5",
-  "1352": "por:5",
+  "1322": "eredivisie:6",
+  "1352": "por:6",
   "1368": "ksa:9",
-  "1370": "spl:7",
-  "1373": "sco2:7",
+  "1370": "spl:8",
+  "1373": "sco2:8",
   "1398": "esp2:9",
   "1399": "laliga:9",
   "1425": "tur:9",
