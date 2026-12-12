@@ -1707,7 +1707,42 @@
     "start": "2026-12-15T00:00Z"
    }
   ],
-  "mustNote_12dec": "Owner, 12 Dec 2026 13:52 PKT ('yes do it'): the two NCAA soccer finals are guaranteed a main-channel place whatever else is on. Entries are harmless once the games are over; remove them after 15 Dec."
+  "mustNote_12dec": "Owner, 12 Dec 2026 13:52 PKT ('yes do it'): the two NCAA soccer finals are guaranteed a main-channel place whatever else is on. Entries are harmless once the games are over; remove them after 15 Dec.",
+  "sbFeed": {
+   "on": false,
+   "top": [
+    "1302",
+    "1252",
+    "2612",
+    "1274",
+    "3362",
+    "1367",
+    "1449",
+    "1448",
+    "1098",
+    "2024",
+    "1068",
+    "2479",
+    "1094",
+    "1361",
+    "1359",
+    "1230",
+    "1014",
+    "1090",
+    "37860",
+    "1795",
+    "37915",
+    "19092",
+    "1415",
+    "1313",
+    "1420",
+    "1431",
+    "1243"
+   ],
+   "skip": [],
+   "minRatio": 0.6
+  },
+  "sbFeedNote_12dec": "Owner, 12 Dec 2026 14:28 PKT: 'yes do it, cover max leagues from espn or our feed doesnt matter but keep covering max leagues'. Competitions of scorebuzz.net's own live list are stream leagues 'sb<id>' (tools/live/sbfeed.js, learned list tools/live/sb_leagues.json). top = our league ids that take part before a tracker has been seen in them and rank with the fillTop leagues: Malaysia Super League 1302, Indonesia Super League 1252 + Championship 2612, Japan J2 1274 + J3 3362, Saudi Division 1 1367, Vietnam 1449/1448, Bangladesh 1098, Iraq 2024, Algeria 1068, Tanzania 2479, Azerbaijan 1094, Romania 1361/1359, Germany 3. Liga 1230, Bundesliga Women 1014, Austria 2. Liga 1090, Bulgarian Cup 37860/1795, K League relegation 37915, Australian Championship 19092, Thai League 1 1415, Morocco 1313, Tunisia 1420, UAE 1431, Hong Kong 1243 (the leagues Fry Irish streams that ESPN does not carry). on: false switches the whole thing off."
  },
  "gsScores": true,
  "story": true,

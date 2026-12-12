@@ -19,6 +19,7 @@ const bstat = (sum, id, k) => { const t = (sum.boxscore?.teams || []).find((x) =
 
 async function notes(key, id, startIso) {
   const L = feed.LEAGUES[key]; if (!L) throw new Error(`unknown league ${key}`);
+  if (L.sb) throw new Error('a game of our own feed: no ESPN match report');
   const sum = await J(`${SITE}/${L.path}/summary?event=${id}`), comp = sum.header.competitions[0];
   if (comp.status?.type?.state !== 'post') throw new Error('game is not finished');
   const H = teamOf(comp.competitors.find((c) => c.homeAway === 'home')), A = teamOf(comp.competitors.find((c) => c.homeAway === 'away'));

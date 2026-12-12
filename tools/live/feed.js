@@ -620,6 +620,8 @@ async function game(league, eventId) {
 // Today's games for a league, with a ready-made YouTube title and description.
 async function list(league, date) {
   const L = LEAGUES[league];
+  // a league of OUR OWN feed (key "sb<id>", tools/live/sbfeed.js): its games come from scorebuzz.net's live list, same shape
+  if (L && L.sb) return sbfeed.list(league);
   const sb = await scoreboard(league, date);
   return (sb.events || []).map((e) => {
     const c = e.competitions[0];
@@ -676,4 +678,8 @@ async function list(league, date) {
   });
 }
 
-module.exports = { LEAGUES, game, list, scoreboard };
+// leagues learned from our own feed (tools/live/sb_leagues.json) are stream leagues too: "sb<our league id>"
+const sbfeed = require('./sbfeed');
+sbfeed.register(LEAGUES);
+
+module.exports = { LEAGUES, game, list, scoreboard, sbfeed };

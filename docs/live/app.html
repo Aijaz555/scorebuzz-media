@@ -1569,6 +1569,15 @@ async function loadSettings() {
         document.open(); document.write('<!doctype html><meta charset="utf-8"><title>ScoreBuzz live</title><body style="margin:0;background:#0a1430;overflow:hidden"><iframe src="' + pu.replace(/"/g, '') + '" style="position:fixed;inset:0;width:100vw;height:100vh;border:0" allow="autoplay"></iframe>' +
           '<script>setInterval(function(){fetch("https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/settings.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(c){var p=c.plusTest;if(!p||String(p.slot)!==' + JSON.stringify(String(SLOT)) + '||p.url!==' + JSON.stringify(pu) + ')location.reload()}).catch(function(){})},60000)<\/script></body>'); document.close();
         return; }
+      // OUR OWN FEED (owner, 12 Dec 2026: "cover max leagues from espn or our feed"): a slot whose league is "sb<our league id>"
+      // (tools/live/sbfeed.js) shows scorebuzz.net's stream screen for that game, full screen. The screen itself follows the
+      // game from the countdown to full time. The frame page re-reads the settings every minute and reloads when the slot gets
+      // another game, is emptied, or settings.reload changes.
+      if (PIN && /^sb\d+$/.test(String(PIN.league)) && /^\d+$/.test(String(PIN.event))) { if (window.__toPlus) return; window.__toPlus = 1;
+        const pu = 'https://scorebuzz.net/demo/stream-plus/live/?g=' + PIN.event + '&stream=1' + (c.reload != null ? '&r=' + encodeURIComponent(c.reload) : ''), top = setTimeout(() => {}, 0); for (let i = 1; i <= top + 50; i++) { clearTimeout(i); clearInterval(i); }
+        document.open(); document.write('<!doctype html><meta charset="utf-8"><title>ScoreBuzz live</title><body style="margin:0;background:#0a1430;overflow:hidden"><iframe src="' + pu + '" style="position:fixed;inset:0;width:100vw;height:100vh;border:0" allow="autoplay"></iframe>' +
+          '<script>setInterval(function(){fetch("https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/settings.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(c){var s=' + (SLOT ? '(c.slots||{})[' + JSON.stringify(String(SLOT)) + ']' : 'c.pin') + ';if(!s||s.league!==' + JSON.stringify(String(PIN.league)) + '||String(s.event)!==' + JSON.stringify(String(PIN.event)) + '||(c.reload==null?null:c.reload)!==' + JSON.stringify(c.reload == null ? null : c.reload) + ')location.reload()}).catch(function(){})},60000)<\/script></body>'); document.close();
+        return; }
       // dark broadcast layout (docs/live/dark.html) for the leagues listed in settings "dark": hand the slot over to it
       // NBA broadcast layout (docs/live/nba.html, owner 9 Nov 2026): loaded fresh from raw GitHub like the cricket page,
       // because the stream host caches docs/live/*.html for hours. settings "nbaPage": false falls back to dark.html.

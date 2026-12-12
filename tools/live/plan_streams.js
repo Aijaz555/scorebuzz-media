@@ -51,6 +51,18 @@ if (cfg.until) cfg.leagues = cfg.leagues.filter((l) => !cfg.until[l] || now < Da
 // while its start is more than N minutes away; it is listed under "skipped" (reason "waiting for a main-channel place") and placed
 // by the next run, or by the re-plan that follows a stopped stream. Inside N minutes it takes Extra as usual, so it is never missed.
 const TN = cfg.tonight && cfg.tonight.until && now < Date.parse(cfg.tonight.until) ? cfg.tonight : null;
+// OUR OWN FEED (owner, 12 Dec 2026: "cover max leagues from espn or our feed doesnt matter but keep covering max leagues").
+// "streams": {"sbFeed": {"on": true, "top": ["<our league id>", ...], "skip": [...], "low": "<regex on the league name>", "minRatio": 0.6}}
+// adds the competitions of scorebuzz.net's own live list as free-slot leagues "sb<id>" (tools/live/sbfeed.js): the ones ESPN has no
+// current data for (Malaysia, Indonesia, J2, Saudi First Division, Romania Liga 2 ...). A league takes part once its games have
+// been seen with a live tracker (tools/live/sb_leagues.json, learned on every run); the leagues in `top` (the ones the owner
+// named) take part from the start, rank with the fillTop leagues, and drop out only if two of their games ran without a tracker.
+// `low` (youth, reserve and friendly competitions by default) come after every other free-slot league. A game that ESPN also
+// lists under one of our stream leagues is left to ESPN (same teams, kick-off within 2.5 h), and so is a league seen there twice.
+const sbfeed = feed.sbfeed;
+const SB = cfg.sbFeed && cfg.sbFeed.on ? cfg.sbFeed : null;
+const SBLOW = new Set(), SBTOP = new Set(), ESPN_LEAGUES = cfg.leagues.slice();
+const isSb = (lg) => /^sb\d+$/.test(String(lg));
 const iso = (t) => new Date(t).toISOString().replace(/\.\d+Z$/, 'Z');
 const favs = (settings.teams || []).map((t) => String(t).toUpperCase());
 
@@ -118,6 +130,7 @@ async function games(extra) {
   const ymd = (t) => new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/New_York' }).replace(/-/g, '');
   for (const lg of [...new Set([...cfg.leagues, ...extra])]) {
     if (!feed.LEAGUES[lg]) continue;
+    if (feed.LEAGUES[lg].sb) { try { for (const g of await feed.list(lg)) out.set(`${lg}:${g.id}`, g); } catch (e) { /* feed hiccup */ } continue; }
     for (const day of [ymd(now - 86400e3), ymd(now), ymd(now + 86400e3)]) {
       try { for (const g of await feed.list(lg, day)) out.set(`${lg}:${g.id}`, g); } catch (e) { /* no games / ESPN hiccup */ }
     }
@@ -139,8 +152,41 @@ async function games(extra) {
     .filter((p) => !((settings.streams || {}).manualSlots || []).map(String).includes(p.key));
 
   const slots = { ...(settings.slots || {}) };
+  let sbNews = [];
+  if (SB) {
+    try { const r = await sbfeed.learn({ write: process.argv.includes('--write') }); sbNews = r.news || []; } catch (e) { /* the feed is down: the leagues learned so far still count */ }
+    sbfeed.register(feed.LEAGUES);
+    const Ln = sbfeed.learned(), skip = new Set((SB.skip || []).map(String)), top = (SB.top || []).map(String);
+    const low = new RegExp(SB.low || 'U\\d\\d|Primavera|Reserve|Youth|Premier League 2|Premier League Cup|Friendly|Regionalliga|Tercera|Segunda Rfef|Serie D|3\\. Lig|Amateur|National Division 1', 'i');
+    const bad = (lid) => { const v = Object.values((Ln[lid] || {}).g || {}); return v.length >= 2 && !v.some(Boolean); };
+    const ok = (lid) => !skip.has(lid) && Ln[lid] && (sbfeed.eligible(lid, SB.minRatio) || (top.includes(lid) && !bad(lid)));
+    const keys = top.filter(ok).map((l) => 'sb' + l);
+    keys.forEach((k) => SBTOP.add(k));
+    const rest = Object.keys(Ln).filter((l) => ok(l) && !top.includes(l));
+    const isLow = (l) => low.test(`${Ln[l].c} ${Ln[l].n}`);
+    for (const l of rest.filter((l) => !isLow(l))) keys.push('sb' + l);
+    for (const l of rest.filter(isLow)) { keys.push('sb' + l); SBLOW.add('sb' + l); }
+    cfg.leagues = [...cfg.leagues, ...keys.filter((k) => !cfg.leagues.includes(k))];
+    cfg.fill = [...(cfg.fill || []), ...keys];
+    cfg.fillTop = [...(cfg.fillTop || []), ...SBTOP];
+  }
   // also look up leagues of games already on a project (e.g. a pinned Europa League match) so they can be stopped
   const all = await games([settings.pin, ...Object.values(slots)].filter(Boolean).map((a) => a.league));
+  if (SB) {
+    const espn = [...all.values()].filter((g) => !g.sb && feed.LEAGUES[g.league] && feed.LEAGUES[g.league].soccer && ESPN_LEAGUES.includes(g.league));
+    const Ln = sbfeed.learned(); let ch = false; const seenLg = new Set();
+    for (const g of all.values()) {
+      if (!g.sb) continue;
+      const hit = espn.find((e) => sbfeed.sameGame(g, e, !!feed.LEAGUES[e.league].women));
+      const e = Ln[g.sb.lid] || {};
+      if (hit) {
+        g.dupOf = `${hit.league}:${hit.id}`;
+        // remember the ESPN league these games are found under (counted once a run per league); twice = the whole league is ESPN's
+        if (!seenLg.has(g.sb.lid)) { seenLg.add(g.sb.lid); if (e.espn === hit.league) { if ((e.en || 0) < 9) { e.en = (e.en || 0) + 1; ch = true; } } else { e.espn = hit.league; e.en = 1; ch = true; } }
+      } else if (e.espn && (e.en || 0) >= 2 && ESPN_LEAGUES.includes(e.espn)) g.dupOf = e.espn;
+    }
+    if (ch && process.argv.includes('--write')) sbfeed.save();
+  }
   const getA = (k) => (k === 'main' ? settings.pin : slots[k]) || null;
   const setA = (k, v) => { if (k === 'main') settings.pin = v; else if (v) slots[k] = v; else delete slots[k]; };
 
@@ -205,6 +251,8 @@ async function games(extra) {
   const want = [...all.values()].filter((g) => {
     if (!cfg.leagues.includes(g.league) || busy.has(`${g.league}:${g.id}`) || OFF.test(g.status)) return false;
     if (g.league === 'ncaaf' && g.rank > cfg.ncaafTop) return false;
+    // our own feed: not a game ESPN streams, not one that is postponed / suspended, and once it is 10 minutes old only with a tracker
+    if (g.sb && (g.dupOf || g.sb.x || (g.state === 'in' && !g.sb.p && now - new Date(g.start).getTime() > 10 * MIN))) return false;
     // "streams": {"onlyEvents": {"<league>": [ESPN event ids]}} streams only those games of that league (e.g. top Brasileirão games)
     if (cfg.onlyEvents && cfg.onlyEvents[g.league] && !cfg.onlyEvents[g.league].map(String).includes(String(g.id))) return false;
     // "streams": {"skipEvents": {"<league>": [ESPN event ids]}} never streams those games (owner, 26 Nov 2026: a delayed game showing wrong data)
@@ -231,7 +279,7 @@ async function games(extra) {
       const fills = tail.filter((g) => fill(g) && !g.board).map((g, i) => ({ g, i, round: ff(g) ? 0 : (seen[g.league] = (seen[g.league] || 0) + 1) }));
       // owner, 1 Dec 2026: secondary leagues in two tiers (streams.fillTop first), each league's biggest game first (the sort
       // above already orders a league's games by the two teams' win %), spread so many leagues get a place
-      const tier = (g) => (ff(g) ? -1 : (cfg.fillTop || []).includes(g.league) ? 0 : 1);
+      const tier = (g) => (ff(g) ? -1 : (cfg.fillTop || []).includes(g.league) ? 0 : SBLOW.has(g.league) ? 2 : 1);
       fills.sort((a, b) => tier(a.g) - tier(b.g) || a.round - b.round || a.i - b.i);
       const rest = tail.filter((g) => !(fill(g) && !g.board));
       want.length = 0; want.push(...head, ...fills.map((x) => x.g), ...rest);
@@ -411,9 +459,11 @@ async function games(extra) {
     // 9 Dec 2026: the same for any game that has already kicked off or starts within 5 minutes (a competition added while its
     // games were in play: AFC Champions League Two): there is no time left to wait for Go Live
     const late = new Date(g.start).getTime() - now < (TN ? 30 : 5) * MIN;
-    let mi = free.findIndex((x) => toMain && !late ? MG.includes(x.key) : !MG.includes(x.key));
-    if (mi < 0) mi = 0;
-    const p = free.splice(mi, 1)[0];
+    // a game of our own feed never takes the "ScoreBuzz Main" project: its page has no slot number to frame our stream screen
+    const fits = (x) => !g.sb || x.key !== 'main';
+    let mi = free.findIndex((x) => fits(x) && (toMain && !late ? MG.includes(x.key) : !MG.includes(x.key)));
+    if (mi < 0) mi = free.findIndex(fits);
+    const p = mi < 0 ? null : free.splice(mi, 1)[0];
     if (!p) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'no free project' }); continue; }
     occupied++;
     placed.add(`${g.league}:${g.id}`);
@@ -447,7 +497,7 @@ async function games(extra) {
     // this game's own angle (tools/live/angle.js; owner 28 Nov 2026): the title and description lead with its story, the stream page
     // shows it on screen (slot.angle), the thumbnail carries its headline (slot.th) and the replay gets chapters + a report (the Ref line)
     let ang = null;
-    try { ang = await Promise.race([angle(g.league, g.id), new Promise((_, no) => setTimeout(() => no(new Error('slow')), 20000))]); } catch (e) { ang = null; }
+    if (!g.sb) try { ang = await Promise.race([angle(g.league, g.id), new Promise((_, no) => setTimeout(() => no(new Error('slow')), 20000))]); } catch (e) { ang = null; }
     const ref = `Ref: ${g.league}·${g.id}`;
     // owner, 8 Dec 2026 (after looking at Fry Irish, ~100k views a day): title test on football. Odd ESPN event id → the
     // capitals style "✅ LIVE | A VS B LIVE SCORE | LEAGUE LIVE SCOREBOARD" (same words as ours, so only the style differs);
@@ -457,7 +507,7 @@ async function games(extra) {
     const capsTitle = tt === 'caps' ? (() => { const sn = (x) => String(x).trim() + (L0.women && !/\(W\)$/.test(String(x).trim()) ? ' (W)' : '');
       const t = `✅ LIVE | ${sn(g.short[0])} VS ${sn(g.short[1])} LIVE SCORE | ${L0.name || L0.label} LIVE SCOREBOARD`.toUpperCase();
       return t.length <= 100 ? t : `✅ LIVE | ${sn(g.short[0])} VS ${sn(g.short[1])} | LIVE SCOREBOARD`.toUpperCase().slice(0, 100); })() : '';
-    setA(p.key, { league: g.league, event: g.id, note: `${g.matchup}, ${iso(kick)}`, ...(c ? { ch: c.id } : {}), ...(tt ? { tt } : {}), ...(ang && ang.stream && ang.stream.strap ? { angle: ang.stream, th: { tag: ang.angle.tag, headline: ang.angle.headline } } : {}) });
+    setA(p.key, { league: g.league, event: g.id, note: `${g.matchup}, ${iso(kick)}`, ...(c ? { ch: c.id } : {}), ...(tt ? { tt } : {}), ...(g.sb ? { sb: { hid: g.sb.hid, aid: g.sb.aid, fx: g.sb.fx, lg: (feed.LEAGUES[g.league] || {}).name || '' } } : {}), ...(ang && ang.stream && ang.stream.strap ? { angle: ang.stream, th: { tag: ang.angle.tag, headline: ang.angle.headline } } : {}) });
     const music = musicFor(g, p.key);
     const descr = ang ? [angleText(ang), ...musicCredit(music), '', ref].join('\n') : `${describe(g, music)}\n\n${ref}`;
     actions.push({ type: 'assign', ...dest, projectId: p.id, project: p.name, league: g.league, event: g.id, title: capsTitle || (ang ? ang.title : g.title), angle: ang ? ang.angle.type : '', description: descr, tags: ytTags(g), category: 'Sports', durationSec: Math.min(dur, 8 * 3600 - 120), at,
@@ -467,7 +517,7 @@ async function games(extra) {
   settings.slots = Object.fromEntries(Object.entries(slots).sort((a, b) => Number(a[0]) - Number(b[0])));
   if (process.argv.includes('--write')) { fs.writeFileSync(SETTINGS, JSON.stringify(settings, null, 1) + '\n'); endGrace.save(est); }
   console.log(JSON.stringify({
-    now: iso(now), actions, ending, skipped,
+    now: iso(now), actions, ending, skipped, ...(SB ? { ourFeed: { leagues: cfg.leagues.filter(isSb).length, news: sbNews } } : {}),
     pool: { projects: projects.length, free_after: free.length, occupied, maxLive: cfg.maxLive },
     note: skipped.some((x) => x.reason === 'no free project') ? `${skipped.filter((x) => x.reason === 'no free project').length} game(s) had no free project: add more "Slot N" projects in LiveReacting`
       : skipped.length ? `${skipped.length} game(s) skipped by the ${cfg.maxLive}-stream cap` : undefined,
