@@ -1,0 +1,359 @@
+[
+ {
+  "id": "01-hamburg-schalke",
+  "time": "2026-12-12T11:00:00",
+  "sport": "football",
+  "league": "bundesliga",
+  "kind": "score",
+  "label": "BUNDESLIGA · FRIDAY",
+  "home": "Hamburg",
+  "homeScore": 1,
+  "away": "Schalke",
+  "awayScore": 3,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+  "venue": "Volksparkstadion",
+  "headline": "Two goals in a minute for Schalke",
+  "sub": "Karaman 10', Sylla 11', Hwang Hee-chan 45+4'. Bornauw pulled one back for Hamburg on 83 minutes.",
+  "caption": "🔵⚪ Schalke won 3–1 at Hamburg on Friday night.\n\nKenan Karaman and Moussa Sylla scored on 10 and 11 minutes, and Hwang Hee-chan added a third in first-half stoppage time. It's only Schalke's second league win of the season.\n\nCan Schalke stay up? 👇\n\n#S04 #HSV #Bundesliga"
+ },
+ {
+  "id": "02-celtics-nba-cup",
+  "time": "2026-12-12T11:55:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA CUP FINAL · INDIANAPOLIS",
+  "home": "Celtics",
+  "homeScore": 94,
+  "away": "Spurs",
+  "awayScore": 84,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+  "venue": "Hinkle Fieldhouse",
+  "headline": "Boston win the NBA Cup",
+  "sub": "Paul George 22, Derrick White 19. Cup MVP Jayson Tatum: 14 points, 18 rebounds, 7 assists. Wembanyama 30 & 14.",
+  "caption": "🏆 The Boston Celtics are NBA Cup champions.\n\nThey held the Spurs to 84 points at Hinkle Fieldhouse. Paul George scored 22 and Jayson Tatum (14 points, 18 rebounds, 7 assists) was named tournament MVP. Victor Wembanyama had 30 and 14 in defeat.\n\nDoes the Cup set Boston up for a title run? 👇\n\n#Celtics #NBACup #NBA"
+ },
+ {
+  "id": "03-udinese-frosinone",
+  "time": "2026-12-12T13:45:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "score",
+  "label": "SERIE A · FRIDAY",
+  "home": "Udinese",
+  "homeScore": 2,
+  "away": "Frosinone",
+  "awayScore": 3,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+  "venue": "Stadio Friuli",
+  "headline": "Frosinone win it in the 93rd minute",
+  "sub": "Ghedjemis 3', Schmid 10' and a Monterisi header in stoppage time. Abankwah and Zaniolo scored for Udinese.",
+  "caption": "😱 Frosinone were 2–0 up after 10 minutes, were pegged back to 2–2… and won it in stoppage time.\n\nIlario Monterisi's header in the 93rd minute settled it 3–2 in Udine. Frosinone are sixth in Serie A on 27 points.\n\nHow far can Frosinone go this season? 👇\n\n#Frosinone #SerieA #Udinese"
+ },
+ {
+  "id": "04-liverpool-leeds",
+  "time": "2026-12-12T14:40:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · TODAY 15:00 GMT",
+  "home": "Liverpool",
+  "homeScore": "",
+  "away": "Leeds",
+  "awayScore": "",
+  "status": "10AM ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+  "venue": "Anfield",
+  "headline": "Third v fifth at Anfield",
+  "sub": "Liverpool 25 pts · Leeds 23 pts. Just two points between them before kick-off.",
+  "caption": "🔴 Third v fifth at Anfield this afternoon (15:00 GMT, 10am ET).\n\nLiverpool have 25 points, Leeds 23. A Leeds win would lift them above Liverpool into third.\n\nYour score prediction? 👇\n\n#LFC #LUFC #PremierLeague"
+ },
+ {
+  "id": "05-bundesliga-top4",
+  "time": "2026-12-12T16:30:00",
+  "sport": "football",
+  "league": "bundesliga",
+  "kind": "list",
+  "label": "BUNDESLIGA · BEFORE MATCHDAY 13",
+  "headline": "Four teams, three points",
+  "rows": [
+   [
+    "1",
+    "Dortmund",
+    "27"
+   ],
+   [
+    "2",
+    "Bayern (unbeaten)",
+    "26"
+   ],
+   [
+    "3",
+    "Leverkusen",
+    "25"
+   ],
+   [
+    "4",
+    "Freiburg",
+    "24"
+   ]
+  ],
+  "sub": "Dortmund v Augsburg today 14:30 GMT. Bayern go to Hoffenheim on Sunday.",
+  "caption": "🔥 The Bundesliga title race is wide open.\n\nDortmund lead on 27 points, one ahead of unbeaten Bayern, with Leverkusen on 25 and Freiburg on 24. Dortmund host Augsburg today (14:30 GMT); Bayern visit Hoffenheim on Sunday.\n\nWho's top at Christmas? 👇\n\n#Bundesliga #BVB #FCBayern"
+ },
+ {
+  "id": "06-no-draws",
+  "time": "2026-12-12T17:25:00",
+  "sport": "football",
+  "kind": "list",
+  "label": "EUROPE'S TOP 5 LEAGUES",
+  "headline": "The only teams without a draw",
+  "rows": [
+   [
+    "Barcelona",
+    "LaLiga",
+    "15W 1L"
+   ],
+   [
+    "Marseille",
+    "Ligue 1",
+    "8W 5L"
+   ],
+   [
+    "Coventry",
+    "Premier League",
+    "5W 9L"
+   ]
+  ],
+  "sub": "As of Saturday morning. Every other club in the big five leagues has drawn at least once.",
+  "caption": "🤯 Win or lose, never draw.\n\nGoing into the weekend, only three clubs in Europe's big five leagues haven't drawn a game: Barcelona (15 wins, 1 loss), Marseille (8–5) and Coventry City (5–9).\n\nWho draws first? 👇\n\n#Barca #OM #PUSB"
+ },
+ {
+  "id": "07-palace-united",
+  "time": "2026-12-12T19:15:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · SUNDAY 19:00 GMT",
+  "home": "Crystal Palace",
+  "homeScore": "",
+  "away": "Man United",
+  "awayScore": "",
+  "status": "2PM ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "venue": "Selhurst Park",
+  "headline": "20th v 19th on Sunday night",
+  "sub": "Palace have 8 points from 14 games, United 11. Both have won just twice.",
+  "caption": "😬 Bottom v second-bottom at Selhurst Park on Sunday (19:00 GMT, 2pm ET).\n\nCrystal Palace are 20th with 8 points; Manchester United are 19th with 11. Both have only two league wins all season.\n\nWho needs this more? 👇\n\n#CPFC #MUFC #PremierLeague"
+ },
+ {
+  "id": "08-napoli-milan",
+  "time": "2026-12-12T20:10:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "score",
+  "label": "SERIE A · SUNDAY 19:45 GMT",
+  "home": "Napoli",
+  "homeScore": "",
+  "away": "AC Milan",
+  "awayScore": "",
+  "status": "2:45PM ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+  "venue": "Stadio Diego Armando Maradona",
+  "headline": "Milan's test in Naples",
+  "sub": "Milan are level on 33 points with Roma and Inter, three behind leaders Lazio. Napoli are 9th on 19.",
+  "caption": "🔴⚫ Milan head to Naples on Sunday night (19:45 GMT, 2:45pm ET).\n\nThey go into the weekend level on 33 points with Roma and Inter, three behind unbeaten Lazio. Napoli are ninth on 19.\n\nNapoli or Milan? 👇\n\n#ACMilan #Napoli #SerieA"
+ },
+ {
+  "id": "09-flyers-flames",
+  "time": "2026-12-12T22:00:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · FRIDAY",
+  "home": "Flyers",
+  "homeScore": 4,
+  "away": "Flames",
+  "awayScore": 0,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/phi.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
+  "headline": "A natural hat trick for Tyson Foerster",
+  "sub": "Three straight goals for Foerster, 33 saves and a shutout for Joseph Woll. Philly's five-game losing streak is over.",
+  "caption": "🎩 Tyson Foerster scored three in a row for a natural hat trick as the Flyers beat Calgary 4–0.\n\nJoseph Woll made 33 saves for his first shutout of the season, and Philadelphia ended a five-game losing streak.\n\nIs this the start of a Flyers turnaround? 👇\n\n#Flyers #Foerster #NHL"
+ },
+ {
+  "id": "10-army-navy",
+  "time": "2026-12-12T22:55:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "score",
+  "label": "ARMY–NAVY · TODAY 3PM ET",
+  "home": "Army",
+  "homeScore": "",
+  "away": "Navy",
+  "awayScore": "",
+  "status": "GAME 127",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+  "venue": "MetLife Stadium",
+  "headline": "The 127th Army–Navy Game",
+  "sub": "Navy lead the series 64-55-7 and have won the last two. Army 6-5, Navy 5-6. 3pm ET on CBS.",
+  "caption": "🇺🇸 Army–Navy is today at MetLife Stadium (3pm ET, 20:00 GMT, CBS).\n\nIt's the 127th meeting. Navy lead the series 64–55–7 and won last year 17–16. Army come in 6–5, Navy 5–6.\n\nArmy or Navy? 👇\n\n#ArmyNavy #GoArmy #GoNavy"
+ },
+ {
+  "id": "11-heisman",
+  "time": "2026-12-13T00:45:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "list",
+  "label": "HEISMAN TROPHY · TONIGHT 7PM ET",
+  "headline": "Four finalists. One winner tonight",
+  "rows": [
+   [
+    "Devon Dampier",
+    "Utah QB",
+    "4,096 total yds"
+   ],
+   [
+    "Gio Lopez",
+    "Wake Forest QB",
+    "37 total TDs"
+   ],
+   [
+    "Darian Mensah",
+    "Miami QB",
+    "36 pass TDs"
+   ],
+   [
+    "Jeremiah Smith",
+    "Ohio State WR",
+    "20 TD catches"
+   ]
+  ],
+  "sub": "Winner announced at 7pm ET on ABC.",
+  "caption": "🏆 The Heisman Trophy is handed out tonight (7pm ET, ABC).\n\nThe finalists: Utah QB Devon Dampier, Wake Forest QB Gio Lopez, Miami QB Darian Mensah and Ohio State receiver Jeremiah Smith, whose 20 touchdown catches broke Desmond Howard's Big Ten record.\n\nWho wins it? 👇\n\n#Heisman #CollegeFootball #CFB"
+ },
+ {
+  "id": "12-nba-saturday",
+  "time": "2026-12-13T01:40:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "list",
+  "label": "NBA · SATURDAY (ET)",
+  "headline": "Saturday night's NBA slate",
+  "rows": [
+   [
+    "5:00pm",
+    "Bucks at Grizzlies",
+    ""
+   ],
+   [
+    "7:30pm",
+    "Magic at 76ers",
+    ""
+   ],
+   [
+    "8:00pm",
+    "Warriors at Cavaliers",
+    ""
+   ],
+   [
+    "8:30pm",
+    "Knicks at Heat",
+    ""
+   ],
+   [
+    "9:00pm",
+    "Timberwolves at Suns",
+    ""
+   ]
+  ],
+  "sub": "The 76ers (18-7) have the East's best record. The Heat are 15-8.",
+  "caption": "📺 Saturday in the NBA (ET).\n\nThe East-leading 76ers (18–7) host Orlando at 7:30pm, and the Knicks visit the Heat at 8:30pm, two nights after Miami beat Cleveland by 50.\n\nWhich game are you watching? 👇\n\n#NBA #Sixers #HEATCulture"
+ },
+ {
+  "id": "13-senators-oilers",
+  "time": "2026-12-13T03:30:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · TONIGHT 7PM ET",
+  "home": "Senators",
+  "homeScore": "",
+  "away": "Oilers",
+  "awayScore": "",
+  "status": "7PM ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/ott.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
+  "headline": "West leaders in Ottawa",
+  "sub": "Oilers 23-7-4 (50 pts), top of the West. Senators 22-9-3 (47 pts), third in the East.",
+  "caption": "🏒 The West-leading Oilers visit Ottawa tonight (7pm ET).\n\nEdmonton are 23–7–4 with 50 points and have won six straight. The Senators are 22–9–3, third in the East.\n\nOilers or Senators? 👇\n\n#LetsGoOilers #GoSensGo #NHL"
+ },
+ {
+  "id": "14-ufc-335",
+  "time": "2026-12-13T05:20:00",
+  "sport": "mma",
+  "league": "ufc",
+  "kind": "list",
+  "label": "UFC 335 · TONIGHT · LAS VEGAS",
+  "headline": "Main card tonight",
+  "rows": [
+   [
+    "Oliveira",
+    "v",
+    "Lopes"
+   ],
+   [
+    "Pereira",
+    "v",
+    "Pavlovich"
+   ],
+   [
+    "Moreno",
+    "v",
+    "Johnson"
+   ],
+   [
+    "Green",
+    "v",
+    "Gordon"
+   ],
+   [
+    "Ewert",
+    "v",
+    "Pinas"
+   ]
+  ],
+  "sub": "Charles Oliveira defends the BMF title. T-Mobile Arena.",
+  "caption": "🥊 UFC 335 is tonight at T-Mobile Arena in Las Vegas.\n\nCharles Oliveira defends the BMF belt against Diego Lopes, Alex Pereira meets Sergei Pavlovich at heavyweight and Brandon Moreno faces Charles Johnson.\n\nYour pick for the main event? 👇\n\n#UFC335 #Oliveira #UFC"
+ },
+ {
+  "id": "15-49ers-rams",
+  "time": "2026-12-13T07:40:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL WEEK 14 · SUNDAY 4:25PM ET",
+  "home": "49ers",
+  "homeScore": "",
+  "away": "Rams",
+  "awayScore": "",
+  "status": "4:25PM ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+  "venue": "Levi's Stadium",
+  "headline": "The NFL's best record v the Rams",
+  "sub": "San Francisco are 11-1, the best record in the NFL. The Rams are 7-5.",
+  "caption": "🏈 The 11–1 49ers host the Rams on Sunday (4:25pm ET).\n\nSan Francisco have the best record in the NFL. The Rams are 7–5, level with the Packers and Seahawks.\n\nCan the Rams pull off the upset? 👇\n\n#FTTB #RamsHouse #NFL"
+ }
+]
