@@ -235,7 +235,7 @@ async function matchdayHtml(t) {
     mlb: `<path d="M640 650 L330 340 L640 30 L950 340 Z" ${ln}/><path d="M150 380 A520 520 0 0 1 1130 380" ${ln}/><circle cx="640" cy="350" r="34" ${ln}/>`,
   }[t.sport] || '';
   const side = async (x, cls) => { const c = await assets.crest(x.logo), nm = x.short || x.name || x.abbr;
-    return `<div class="tm ${cls}"><div class="halo"></div>${c ? `<img class="cr" src="${c}">` : `<div class="ab">${esc(x.abbr)}</div>`}
+    return `<div class="tm ${cls}"><div class="halo"></div>${c ? `<img class="cr${x.small ? ' sm' : ''}" src="${c}">` : `<div class="ab">${esc(x.abbr)}</div>`}
       <div class="plate"><span style="font-size:${Math.round((nm.length > 14 ? 38 : nm.length > 11 ? 46 : nm.length > 8 ? 54 : 62) * FONT[2])}px">${esc(nm)}</div></div>`; };
   return `<!doctype html><html><head><meta charset="utf-8"><style>
   *{margin:0;padding:0;box-sizing:border-box}
@@ -254,6 +254,8 @@ async function matchdayHtml(t) {
   .halo{position:absolute;top:6px;width:410px;height:410px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.26),rgba(255,255,255,.08) 55%,transparent 70%)}
   .cr{position:relative;width:370px;height:370px;margin-top:26px;object-fit:contain;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 18px 26px rgba(0,0,0,.55))}
   .ab{position:relative;margin-top:70px;height:252px;font-size:150px;font-weight:900;color:#fff}
+  /* a small crest (80 px, games of our own feed): shown on a white badge at about twice its size instead of stretched to 370 px */
+  .cr.sm{width:270px;height:270px;margin:76px 0 50px;padding:46px;background:#fff;border-radius:50%;filter:drop-shadow(0 18px 26px rgba(0,0,0,.55));box-shadow:0 0 0 8px rgba(255,255,255,.28)}
   .plate{position:relative;margin-top:30px;min-width:330px;max-width:440px;background:#fff;color:#0a0f1c;border-radius:10px;padding:8px 22px 9px;text-align:center;border-bottom:7px solid ${A1};box-shadow:0 12px 26px rgba(0,0,0,.4);white-space:nowrap;overflow:hidden}
   .plate span{font-family:${FONT[0]};font-weight:${FONT[1]};text-transform:uppercase;letter-spacing:.5px;line-height:1.1}
   .vs{position:absolute;left:50%;top:254px;transform:translateX(-50%);width:132px;height:132px;border-radius:50%;background:${A1};color:${ink};display:flex;align-items:center;justify-content:center;font-family:${FONT[0]};font-weight:${FONT[1]};font-size:${Math.round(64 * FONT[2])}px;letter-spacing:1px;border:6px solid #fff;box-shadow:0 14px 30px rgba(0,0,0,.45)}

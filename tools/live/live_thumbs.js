@@ -41,7 +41,7 @@ const LEAGUES = {
     if (FL && FL.sb) {
       const [hn, an] = String(sl.note || '').replace(/,\s*\d{4}-\d\d-\d\dT.*$/, '').split(' vs ');
       if (!hn || !an) { console.error(`slot ${slot}: no team names`); continue; }
-      const sd = (n, id) => ({ name: n, short: n, nick: n, city: '', abbr: n.replace(/[^A-Za-z0-9 ]/g, '').split(' ').filter(Boolean).map((w) => w[0]).join('').slice(0, 3).toUpperCase() || n.slice(0, 3).toUpperCase(), logo: id ? `https://scorebuzz.net/img/t/${id}.png` : undefined });
+      const sd = (n, id) => ({ name: n, short: n, nick: n, city: '', abbr: n.replace(/[^A-Za-z0-9 ]/g, '').split(' ').filter(Boolean).map((w) => w[0]).join('').slice(0, 3).toUpperCase() || n.slice(0, 3).toUpperCase(), logo: id ? `https://scorebuzz.net/img/t/${id}.png` : undefined, small: true });
       const mainId = ((settings.streams || {}).channels || [])[0]?.id, mdS = sl.ch && sl.ch === mainId ? (settings.thumbStyleMain ?? 'matchday') : '';
       specs.push({ id: vid, sport: 'football', style: mdS || settings.thumbStyle || 'split', leagueKey: sl.league, league: (sl.sb && sl.sb.lg) || FL.name, home: sd(hn, sl.sb && sl.sb.hid), away: sd(an, sl.sb && sl.sb.aid) });
       todo.push(vid); continue;
