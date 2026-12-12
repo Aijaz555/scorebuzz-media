@@ -292,12 +292,53 @@
    "note": "NHL all games, Saturday, December 12",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "8": {
-   "league": "ecu",
-   "event": "401921356",
-   "note": "Delfín vs Técnico Universitario, 2026-12-12T21:30:00Z",
+  "9": {
+   "league": "nba",
+   "event": "401910093",
+   "note": "Cleveland Cavaliers vs Golden State Warriors, 2026-12-13T01:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain"
+   "angle": {
+    "tag": "NBA",
+    "strap": "Cavaliers 10-14, Warriors 13-10",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-14",
+       "a": "13-10"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLL",
+       "a": "LWLWW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "10-14 v 13-10"
+    ]
+   }
   },
   "10": {
    "league": "nhl",
@@ -394,6 +435,55 @@
     "headline": [
      "Meeting two",
      "PHI leads series 1-0"
+    ]
+   }
+  },
+  "12": {
+   "league": "nhl",
+   "event": "401892918",
+   "note": "Dallas Stars vs St. Louis Blues, 2026-12-13T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: STL leads series 2-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-9-2",
+       "a": "17-12-3"
+      },
+      {
+       "k": "West seed",
+       "h": "5th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3-0",
+       "a": "6-3-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWW",
+       "a": "LWWWL"
+      }
+     ],
+     "note": "Season series: STL leads series 2-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "STL leads series 2-0"
     ]
    }
   },
@@ -1383,6 +1473,7 @@
   "1072": "7464636:1 7464637:1 7464638:1 7464639:1 7464640:1",
   "1073": "7398352:0 7398353:1 7398354:1",
   "1082": "7373483:1 7373484:1",
+  "1084": "7464641:1",
   "1090": "7428736:1 7432095:1",
   "1093": "7373734:1 7396942:1",
   "1097": "7390092:1 7390093:1",
@@ -1566,7 +1657,7 @@
   "1425": "tur:9",
   "2556": "isl:9",
   "5229": "wsl:9",
-  "29982": "ven:3",
+  "29982": "ven:4",
   "37694": "ficup:9",
   "37792": "cafcc:9",
   "38239": "aleague:9"
