@@ -623,7 +623,7 @@
   "win": true,
   "fit": "fill"
  },
- "reload": 77,
+ "reload": 78,
  "music": {
   "note": "Motivational stadium music only (owner, 5 Nov 2026: no playful/kids-sounding tracks — no Happy Alley, Carefree, Wholesome, Itty Bitty 8 Bit, Daily Beetle etc.). Kevin MacLeod tracks (incompetech.com, CC BY 4.0, credited in descriptions) + our originals. Stadium crowd ambience (owner, 8 Nov 2026): soccer and cricket use 30-min crowd mixes built from Pixabay recordings (Pixabay Content License, no credit needed); old soccer music kept as soccer_music_old; NBA uses the 8 Envato arena crowd recordings the owner licensed (11 Nov 2026), unmixed, in a fixed order, old funk playlist kept as basketball. NHL uses 8 Envato hockey crowd recordings (owner, 11 Nov 2026) played in a fixed order, not shuffled (music.ordered), old music kept as hockey. Soccer (owner, 11 Nov 2026) loops the single Envato \"Football Crowd Cheer\" clip, uploaded unchanged (louder than the other crowd tracks, volume 4 per owner); the Pixabay mixes are kept as soccer.",
   "playlists": {
@@ -945,7 +945,8 @@
   "csl",
   "bra2",
   "arg3",
-  "ncaas"
+  "ncaas",
+  "ncaaws"
  ],
  "usLeagues": [
   "nhl",
@@ -1091,7 +1092,8 @@
    "csl",
    "bra2",
    "arg3",
-   "ncaas"
+   "ncaas",
+   "ncaaws"
   ],
   "until": {
    "unl": "2026-11-17T23:59:00Z"
@@ -1211,7 +1213,8 @@
    "csl",
    "bra2",
    "arg3",
-   "ncaas"
+   "ncaas",
+   "ncaaws"
   ],
   "endGraceMinutes": 3,
   "endGraceUnseenMinutes": 2,
@@ -1301,7 +1304,9 @@
    "ficup",
    "ccc",
    "leaguescup",
-   "recopa"
+   "recopa",
+   "ncaas",
+   "ncaaws"
   ],
   "skipEventsNote_3dec": "Owner, 3 Dec 2026: cover every football game today. Heat v Wizards and Trail Blazers v Jazz get no stream of their own tonight (both stay on the NBA all-games board) so Monterrey v Guadalajara (Liga MX, 08:00 PKT) fits the 16-stream cap. Safe to remove after 4 Dec.",
   "mainFirst": [
@@ -1362,7 +1367,8 @@
    ],
    "note2": "Owner, 11 Dec 01:43 PKT: NBA all-games scoreboard on MAIN ONLY ('put it on main only, as extra already covering that game'). Not on Extra."
   },
-  "moreLeaguesNote_11dec": "Owner, 11 Dec 2026 00:01 PKT: 'for now just try to increase streams on main channel'. 45 more ESPN competitions added as free-slot leagues (cups in fillTop). They take a main-channel place when one is free and no top-league game needs it, on Auto-start slots."
+  "moreLeaguesNote_11dec": "Owner, 11 Dec 2026 00:01 PKT: 'for now just try to increase streams on main channel'. 45 more ESPN competitions added as free-slot leagues (cups in fillTop). They take a main-channel place when one is free and no top-league game needs it, on Auto-start slots.",
+  "ncaaNote_12dec": "Owner, 12 Dec 2026: NCAA soccer games got good views. NCAA women's soccer added (key ncaaws) for its final, and both NCAA soccer leagues moved into fillTop so the two College Cup finals (women Mon 14 Dec 00:00 UTC, men Tue 15 Dec 00:00 UTC) rank ahead of the other free-slot leagues. NHL, NBA and the main leagues still come first."
  },
  "gsScores": true,
  "story": true,

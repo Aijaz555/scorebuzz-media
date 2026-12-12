@@ -117,6 +117,7 @@ const LEAGUES = {
   bra2: { path: 'soccer/bra.2', label: 'BRASILEIRÃO SÉRIE B', name: 'Brasileirão Série B', sport: 'football', periods: 2, soccer: true },
   arg3: { path: 'soccer/arg.3', label: 'PRIMERA B', name: 'Argentine Primera B', sport: 'football', periods: 2, soccer: true },
   ncaas: { path: 'soccer/usa.ncaa.m.1', label: 'NCAA MEN\'S SOCCER', name: 'NCAA Men\'s Soccer', sport: 'football', periods: 2, soccer: true },
+  ncaaws: { path: 'soccer/usa.ncaa.w.1', label: 'NCAA WOMEN\'S SOCCER', name: 'NCAA Women\'s Soccer', sport: 'football', periods: 2, soccer: true, women: true },
   pokal: { path: 'soccer/ger.dfb_pokal', label: 'DFB-POKAL', name: 'DFB-Pokal', sport: 'football', periods: 2, soccer: true },
   isl: { path: 'soccer/ind.1', label: 'ISL', name: 'Indian Super League', sport: 'football', periods: 2, soccer: true },
   rpl: { path: 'soccer/rus.1', label: 'PREMIER LEAGUE', name: 'Russian Premier League', sport: 'football', periods: 2, soccer: true },
