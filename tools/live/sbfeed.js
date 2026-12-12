@@ -17,7 +17,8 @@
 // A league gets streams from this feed only after its games have been SEEN with a tracker (see eligible()), because a stream
 // without one would only show a score.
 //
-//   node tools/live/sbfeed.js --learn        read the feed, update sb_leagues.json, print what changed
+//   node tools/live/sbfeed.js --learn        read the feed and print what it teaches (nothing is written)
+//   node tools/live/sbfeed.js --learn --repo the same, written to tools/live/sb_leagues.json (to refresh the catalogue by hand)
 //   node tools/live/sbfeed.js --list         today's games of the leagues that qualify, soonest first
 const fs = require('fs');
 const path = require('path');
@@ -27,8 +28,40 @@ const FILE = path.join(__dirname, 'sb_leagues.json');
 const KEEP = 10;                       // games remembered per league
 
 const clean = (s) => String(s == null ? '' : s).replace(/�/g, '').replace(/\s+/g, ' ').trim();
-const readLearned = () => { try { return JSON.parse(fs.readFileSync(FILE, 'utf8')); } catch (e) { return {}; } };
-let learned = readLearned();
+// WHERE THE LEARNING IS KEPT. tools/live/sb_leagues.json is the catalogue (names, a first set of games); it is rewritten only
+// by `--learn --repo`. What each planner run learns is kept in docs/live/settings.json, which the planner already writes and
+// the manager already commits every run: "sbSeen": {"<league id>": "<game id>:<1|0> ..."} and "sbEspn": {"<league id>":
+// "<ESPN league key>:<times seen>"}. Both are merged when this file is loaded, so no run leaves another changed file behind.
+const SETTINGS = process.env.LIVE_SETTINGS || path.join(__dirname, '..', '..', 'docs', 'live', 'settings.json');
+const readJ = (f) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return {}; } };
+function unpack(st) {
+  const out = {};
+  for (const [lid, str] of Object.entries((st && st.sbSeen) || {})) { const g = {}; for (const x of String(str).split(' ')) { const [id, f] = x.split(':'); if (id) g[id] = f === '1' ? 1 : 0; } out[lid] = { g }; }
+  for (const [lid, str] of Object.entries((st && st.sbEspn) || {})) { const [k, n] = String(str).split(':'); (out[lid] = out[lid] || { g: {} }).espn = k; out[lid].en = Number(n) || 1; }
+  return out;
+}
+function merge(a, b) {
+  const out = JSON.parse(JSON.stringify(a));
+  for (const [lid, v] of Object.entries(b)) {
+    const e = out[lid] || (out[lid] = { n: v.n || '', c: v.c || '', g: {} });
+    if (v.n) e.n = v.n; if (v.c) e.c = v.c; e.g = e.g || {};
+    for (const [id, f] of Object.entries(v.g || {})) if (e.g[id] !== 1) e.g[id] = f;
+    const ids = Object.keys(e.g).sort((x, y) => Number(x) - Number(y)); while (ids.length > KEEP) delete e.g[ids.shift()];
+    if (v.espn && (!e.espn || (v.en || 0) >= (e.en || 0))) { e.espn = v.espn; e.en = v.en; }
+  }
+  return out;
+}
+let learned = merge(readJ(FILE), unpack(readJ(SETTINGS)));
+// what a planner run stores in settings.json
+function pack() {
+  const sbSeen = {}, sbEspn = {};
+  for (const [lid, e] of Object.entries(learned)) {
+    const ids = Object.keys(e.g || {}); if (ids.length) sbSeen[lid] = ids.map((id) => `${id}:${e.g[id] ? 1 : 0}`).join(' ');
+    if (e.espn) sbEspn[lid] = `${e.espn}:${e.en || 1}`;
+  }
+  return { sbSeen, sbEspn };
+}
+const persist = () => { try { fs.writeFileSync(FILE, JSON.stringify(Object.fromEntries(Object.entries(learned).sort((a, b) => Number(a[0]) - Number(b[0]))), null, 0).replace(/\},"/g, '},\n"') + '\n'); } catch (e) { /* read-only checkout */ } };
 
 // "Malaysia Super League", "Japan J2 League", "Romania Liga 2"; a name that already says its country stays as it is
 // names the feed abbreviates, written out (by our league id)
@@ -121,7 +154,7 @@ function leagueEntry(lid) {
   const v = learned[lid] || {}, name = leagueName(v, lid);
   return { sb: String(lid), soccer: true, sport: 'football', periods: 2, name, label: name.toUpperCase(), country: clean(v.c), women: /women|femen|\(w\)/i.test(name) || undefined };
 }
-function register(LEAGUES) { for (const lid of Object.keys(learned)) if (!LEAGUES['sb' + lid]) LEAGUES['sb' + lid] = leagueEntry(lid); return LEAGUES; }
+function register(LEAGUES) { for (const lid of Object.keys(learned)) if (!LEAGUES['sb' + lid] || !LEAGUES['sb' + lid].name) LEAGUES['sb' + lid] = leagueEntry(lid); return LEAGUES; }
 
 // games of one "sb<id>" league (yesterday, today and tomorrow together: the planner's day argument is not needed)
 async function list(key) {
@@ -132,7 +165,7 @@ async function list(key) {
 // ---- learning ----
 // read the feed, remember every league's name, and for each game in play whether it has a tracker. A game is only written
 // down as "no tracker" once it is 10 minutes old (the in-play id arrives a little after kick-off).
-async function learn({ write = true } = {}) {
+async function learn({ repo = false } = {}) {
   const d = await load(0), news = [];
   if (!d || !d.ok) return { ok: false, news };
   let dirty = false;
@@ -150,11 +183,11 @@ async function learn({ write = true } = {}) {
     if (flag === null || was === flag || (was === 1 && flag === 0)) continue;
     const before = eligible(r.l);
     e.g[id] = flag;
-    const ids = Object.keys(e.g); while (ids.length > KEEP) delete e.g[ids.shift()];
+    const ids = Object.keys(e.g).sort((x, y) => Number(x) - Number(y)); while (ids.length > KEEP) delete e.g[ids.shift()];
     dirty = true;
     if (eligible(r.l) !== before) news.push(`${leagueName(e, r.l)} (sb${r.l}): ${eligible(r.l) ? 'now gets streams (tracker seen)' : 'no longer gets streams (games without a tracker)'}`);
   }
-  if (dirty && write) fs.writeFileSync(FILE, JSON.stringify(Object.fromEntries(Object.entries(learned).sort((a, b) => Number(a[0]) - Number(b[0]))), null, 0).replace(/\},"/g, '},\n"') + '\n');
+  if (dirty && repo) persist();
   return { ok: true, news, dirty };
 }
 
@@ -166,8 +199,6 @@ function eligible(lid, minRatio = 0.6) {
   const yes = v.filter(Boolean).length;
   return yes >= 1 && yes / v.length >= minRatio;
 }
-const setEspn = (lid, key) => { const e = learned[String(lid)]; if (e && e.espn !== key) { e.espn = key; return true; } return false; };
-const save = () => fs.writeFileSync(FILE, JSON.stringify(Object.fromEntries(Object.entries(learned).sort((a, b) => Number(a[0]) - Number(b[0]))), null, 0).replace(/\},"/g, '},\n"') + '\n');
 
 // ---- the same game on ESPN? ----
 const STOP = new Set(['fc', 'cf', 'sc', 'ac', 'afc', 'cd', 'ud', 'fk', 'sk', 'if', 'bk', 'sv', 'club', 'the', 'del', 'des', 'and', 'city', 'united', 'town', 'sporting', 'real', 'deportivo', 'atletico', 'athletic', 'club']);
@@ -195,11 +226,11 @@ function sameGame(g, e, women) {
   return r1 >= 0.5 && r2 >= 0.5;
 }
 
-module.exports = { load, list, learn, eligible, register, leagueEntry, leagueName, toGame, sameGame, setEspn, save, learned: () => learned, FILE, SITE };
+module.exports = { load, list, learn, eligible, register, leagueEntry, leagueName, toGame, sameGame, pack, learned: () => learned, FILE, SITE };
 
 if (require.main === module) (async () => {
   if (process.argv.includes('--learn')) {
-    const r = await learn();
+    const r = await learn({ repo: process.argv.includes('--repo') });
     const el = Object.keys(learned).filter((l) => eligible(l));
     console.log(JSON.stringify({ ok: r.ok, changed: !!r.dirty, news: r.news, leagues: Object.keys(learned).length, qualify: el.length }));
     return;

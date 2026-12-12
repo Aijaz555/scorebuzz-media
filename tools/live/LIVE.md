@@ -1480,3 +1480,50 @@ game would still wait: the "never miss an NHL game" rule stays above it. Test (m
 main was stopped and the final was scheduled on main 30 minutes before kick-off. Remove the two entries after 15 Dec.
 FOR THE HOURLY MANAGER: carry out the planner's "must game" stop like any other; nothing else to do.
 - 12 Dec 2026 08:42 UTC run: backup go-live not due. Planner had no actions. Streamcheck Slots 5, 7, 15 correct (custom thumbnails). Precheck Slot 7 Perth Glory-Melbourne C (W) ok (LIVE, no error; preview = custom thumbnail). End watch stopped Slot 15 Gamba Osaka-Tokyo Verdy 08:59 (~3 min after FT); re-plan: nothing new. Watch ended early at 09:00: Slots 5 and 7 cannot finish before ~10:25 and Slot 4 Erzurum-Kasimpasa starts 10:00 (next run). Live: Slots 5, 7 (main).
+
+## Our own feed as a second source of games (12 Dec 2026)
+Owner, 12 Dec 2026 14:28 PKT, after comparing with Fry Irish (he streams Malaysia, Indonesia, J2, Saudi First Division, Vietnam,
+Romania ... which ESPN does not carry): "yes do it, cover max leagues from espn or our feed doesnt matter but keep covering max
+leagues". His goal: 100k+ views a day.
+
+- **What it is.** scorebuzz.net's live football list (`/api/live/football.json`, about 600 games a day in 180 competitions) is a
+  second source of games for `plan_streams.js`. A competition of that feed is the stream league `sb<its id>` (Malaysia Super
+  League = `sb1302`). Code: `tools/live/sbfeed.js` (reads the feed, gives games in the ESPN shape through `feed.list('sb1302')`,
+  so the planner, `watch_ends.js`, `pre_checks.js`, `check_streams.js` and the thumbnails work unchanged).
+- **Switch.** `settings.streams.sbFeed = {"on": true, "top": [...], "skip": [...], "minRatio": 0.6, "low": "<regex>"}`.
+  `"on": false` turns the whole thing off (games already on a slot still finish and stop normally).
+- **Which leagues.** A league takes part only after its games have been SEEN with a live tracker: at least one game with it and
+  at least 60 % of the last 10 games seen. The leagues in `top` (the ones the owner named and the ones Fry Irish covers) take
+  part from the start, rank with the `fillTop` leagues, and drop out only when two of their games ran without a tracker.
+  Youth, reserve, regional and friendly competitions (`low`) come after every other free-slot league. `skip` = never.
+- **Where the learning is kept.** `settings.sbSeen` ({"<league id>": "<game id>:<1|0> ..."}) and `settings.sbEspn`, written by
+  every `plan_streams.js --write` and committed with settings.json as always. `tools/live/sb_leagues.json` is only the catalogue
+  of names (refresh by hand: `node tools/live/sbfeed.js --learn --repo`). `node tools/live/sbfeed.js --list` shows today's games
+  that qualify.
+- **Rank.** Free-slot ("fill") leagues: they never cost an NFL / NHL / NBA / top-league stream, the spread across leagues applies
+  (a league's 2nd game after every other league's 1st), main channel first while it has a place, then ScoreBuzz Extra, inside the
+  usual limits (16 in all, main 10, Extra 6).
+- **No doubles.** A game ESPN also lists under one of our stream leagues is left to ESPN (same teams, kick-off within 2.5 h);
+  a league found on ESPN twice is left to ESPN as a whole.
+- **Games with nothing to show.** A game still "not started" 30 minutes after its kick-off time (the feed has no live data for
+  it), or in play for 20 minutes without ever having a tracker, counts as finished: no stream is started for it, and a stream
+  that is on stops after the usual grace (reason `is over (STATUS_NO_LIVE_DATA)`). Postponed / cancelled / abandoned: stopped
+  like any other game. Suspended / interrupted: the stream stays until its planned end.
+- **The stream page.** `docs/live/app.html` frames `https://scorebuzz.net/demo/stream-plus/live/?g=<game id>&stream=1` for a slot
+  whose league is `sb<id>` (scorebuzz-site `tools/stream_plus_demo.py`): countdown panel before kick-off, the 2D tracker with the
+  attack arrow, pressure, live commentary and match stats from the tick feed, other scores of the league, "Live now", result
+  panel at full time. Current stream colours (navy + lime), SCOREBUZZ.NET, "Live score simulation from match data. No match
+  video." in the ticker. These games never take the "ScoreBuzz Main" project (its page has no slot number).
+- **Title, description, tags.** Same formats as every football stream (title test included); league name = country + the
+  feed's name ("Malaysia Super League", "Romania Liga 2"; `NAMES` in sbfeed.js writes out abbreviations); women's leagues get
+  "(W)". The description's last line is `Ref: sb<league id>·<game id>`. No story angle, no replay chapters (no ESPN report).
+- **Thumbnails.** `live_thumbs.js` builds the card from the slot itself (`slots[N].sb` = crest ids and league name, names from
+  the note); the feed's crests are 80 px, so they sit on a white badge instead of being stretched.
+- **First stream.** 12 Dec 2026 09:50 UTC, Slot 14, main channel: Chindia Targoviste v CSC Dumbravita (Romania Liga 2), started
+  by hand as the one-stream test; picture checked on YouTube (2-1 at half-time, screen fills the frame, poll posted, ads on).
+
+FOR THE HOURLY MANAGER: nothing changes in the steps. `sb<id>` leagues come out of `plan_streams.js` like any other league and
+their actions are carried out the same way (update project, music, schedule / start, thumbnail). Stream check: before kick-off
+the screen is a countdown panel with both team names and crests; "Kick-off soon" for up to 30 minutes after the kick-off time is
+normal (late start or no data yet), after that the planner stops the stream by itself. The planner's output has
+`ourFeed: {leagues, news}`: put any `news` line (a league that started or stopped qualifying) in the run log.

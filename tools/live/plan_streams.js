@@ -154,7 +154,7 @@ async function games(extra) {
   const slots = { ...(settings.slots || {}) };
   let sbNews = [];
   if (SB) {
-    try { const r = await sbfeed.learn({ write: process.argv.includes('--write') }); sbNews = r.news || []; } catch (e) { /* the feed is down: the leagues learned so far still count */ }
+    try { const r = await sbfeed.learn(); sbNews = r.news || []; } catch (e) { /* the feed is down: the leagues learned so far still count */ }
     sbfeed.register(feed.LEAGUES);
     const Ln = sbfeed.learned(), skip = new Set((SB.skip || []).map(String)), top = (SB.top || []).map(String);
     const low = new RegExp(SB.low || 'U\\d\\d|Primavera|Reserve|Youth|Premier League 2|Premier League Cup|Friendly|Regionalliga|Tercera|Segunda Rfef|Serie D|3\\. Lig|Amateur|National Division 1', 'i');
@@ -174,7 +174,7 @@ async function games(extra) {
   const all = await games([settings.pin, ...Object.values(slots)].filter(Boolean).map((a) => a.league));
   if (SB) {
     const espn = [...all.values()].filter((g) => !g.sb && feed.LEAGUES[g.league] && feed.LEAGUES[g.league].soccer && ESPN_LEAGUES.includes(g.league));
-    const Ln = sbfeed.learned(); let ch = false; const seenLg = new Set();
+    const Ln = sbfeed.learned(); const seenLg = new Set();
     for (const g of all.values()) {
       if (!g.sb) continue;
       const hit = espn.find((e) => sbfeed.sameGame(g, e, !!feed.LEAGUES[e.league].women));
@@ -182,10 +182,9 @@ async function games(extra) {
       if (hit) {
         g.dupOf = `${hit.league}:${hit.id}`;
         // remember the ESPN league these games are found under (counted once a run per league); twice = the whole league is ESPN's
-        if (!seenLg.has(g.sb.lid)) { seenLg.add(g.sb.lid); if (e.espn === hit.league) { if ((e.en || 0) < 9) { e.en = (e.en || 0) + 1; ch = true; } } else { e.espn = hit.league; e.en = 1; ch = true; } }
+        if (!seenLg.has(g.sb.lid)) { seenLg.add(g.sb.lid); if (e.espn === hit.league) { if ((e.en || 0) < 9) e.en = (e.en || 0) + 1; } else { e.espn = hit.league; e.en = 1; } }
       } else if (e.espn && (e.en || 0) >= 2 && ESPN_LEAGUES.includes(e.espn)) g.dupOf = e.espn;
     }
-    if (ch && process.argv.includes('--write')) sbfeed.save();
   }
   const getA = (k) => (k === 'main' ? settings.pin : slots[k]) || null;
   const setA = (k, v) => { if (k === 'main') settings.pin = v; else if (v) slots[k] = v; else delete slots[k]; };
@@ -515,6 +514,8 @@ async function games(extra) {
   }
 
   settings.slots = Object.fromEntries(Object.entries(slots).sort((a, b) => Number(a[0]) - Number(b[0])));
+  // what this run learned about our own feed's leagues travels in settings.json (see tools/live/sbfeed.js)
+  if (SB) { const pk = sbfeed.pack(); settings.sbSeen = pk.sbSeen; settings.sbEspn = pk.sbEspn; }
   if (process.argv.includes('--write')) { fs.writeFileSync(SETTINGS, JSON.stringify(settings, null, 1) + '\n'); endGrace.save(est); }
   console.log(JSON.stringify({
     now: iso(now), actions, ending, skipped, ...(SB ? { ourFeed: { leagues: cfg.leagues.filter(isSb).length, news: sbNews } } : {}),

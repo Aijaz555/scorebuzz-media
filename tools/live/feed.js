@@ -621,7 +621,7 @@ async function game(league, eventId) {
 async function list(league, date) {
   const L = LEAGUES[league];
   // a league of OUR OWN feed (key "sb<id>", tools/live/sbfeed.js): its games come from scorebuzz.net's live list, same shape
-  if (L && L.sb) return sbfeed.list(league);
+  if ((L && L.sb) || /^sb\d+$/.test(String(league))) return sbfeed.list(league);
   const sb = await scoreboard(league, date);
   return (sb.events || []).map((e) => {
     const c = e.competitions[0];
