@@ -12,34 +12,16 @@
   "country": "Spain"
  },
  {
+  "slug": "new-balance-arena",
+  "name": "New Balance Arena",
+  "city": "Bergamo",
+  "country": "Italy"
+ },
+ {
   "slug": "stade-raymond-kopa",
   "name": "Stade Raymond Kopa",
   "city": "Angers",
   "country": "France"
- },
- {
-  "slug": "lotto-park",
-  "name": "Lotto Park",
-  "city": "Brussels",
-  "country": "Belgium"
- },
- {
-  "slug": "stadion-z-dezele",
-  "name": "Stadion Z'dezele",
-  "city": "Celje",
-  "country": "Slovenia"
- },
- {
-  "slug": "gsp-stadium",
-  "name": "GSP Stadium",
-  "city": "Nicosia",
-  "country": "Cyprus"
- },
- {
-  "slug": "municipal-stadium-poznan",
-  "name": "Municipal Stadium-Poznan",
-  "city": "Poznan",
-  "country": "Poland"
  },
  {
   "slug": "huntington-bank-field",
@@ -72,15 +54,15 @@
   "country": ""
  },
  {
-  "slug": "benchmark-international-arena",
-  "name": "Benchmark International Arena",
-  "city": "Tampa",
-  "country": "USA"
- },
- {
   "slug": "lenovo-center",
   "name": "Lenovo Center",
   "city": "Raleigh",
+  "country": "USA"
+ },
+ {
+  "slug": "benchmark-international-arena",
+  "name": "Benchmark International Arena",
+  "city": "Tampa",
   "country": "USA"
  },
  {
