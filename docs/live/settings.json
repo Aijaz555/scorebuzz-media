@@ -26,54 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "nba",
-   "event": "401909456",
-   "note": "Boston Celtics vs San Antonio Spurs, 2026-12-12T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Celtics have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "16-8",
-       "a": "20-5"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "2nd",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W4",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWW",
-       "a": "WLWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Spurs stop it?"
-    ]
-   }
-  },
   "3": {
    "league": "nhl",
    "event": "401892908",
