@@ -1479,3 +1479,4 @@ NFL, NHL, the other main leagues, the boards and other must games never give way
 game would still wait: the "never miss an NHL game" rule stays above it. Test (main cap set to 3, NBA night): Nets v Celtics on
 main was stopped and the final was scheduled on main 30 minutes before kick-off. Remove the two entries after 15 Dec.
 FOR THE HOURLY MANAGER: carry out the planner's "must game" stop like any other; nothing else to do.
+- 12 Dec 2026 08:42 UTC run: backup go-live not due. Planner had no actions. Streamcheck Slots 5, 7, 15 correct (custom thumbnails). Precheck Slot 7 Perth Glory-Melbourne C (W) ok (LIVE, no error; preview = custom thumbnail). End watch stopped Slot 15 Gamba Osaka-Tokyo Verdy 08:59 (~3 min after FT); re-plan: nothing new. Watch ended early at 09:00: Slots 5 and 7 cannot finish before ~10:25 and Slot 4 Erzurum-Kasimpasa starts 10:00 (next run). Live: Slots 5, 7 (main).
