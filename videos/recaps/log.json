@@ -943,5 +943,20 @@
    "timePKT": "2026-12-13T02:01:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=2553408881446044810"
   }
+ },
+ "401876370": {
+  "title": "Paris Saint-Germain vs Paris FC 2-0 | PSG Take the Points | Ligue 1 Match Recap",
+  "league": "fra.1",
+  "day": "2026-12-12",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-13T00:52:00",
+  "scheduledUTC": "2026-12-12T19:52:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=2308156875339746595",
+  "afterFinalMin": 105,
+  "note": "title, fbTitle and tags: builder's short name 'Paris' corrected to 'Paris FC' by hand",
+  "fb": {
+   "timePKT": "2026-12-13T02:56:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=6063372903855378020"
+  }
  }
 }
