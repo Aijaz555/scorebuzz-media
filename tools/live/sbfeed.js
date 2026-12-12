@@ -43,6 +43,26 @@ function leagueName(L, lid) {
   return (c && c !== 'World' && !stage.toLowerCase().includes(c.toLowerCase()) ? c + ' ' : '') + stage;
 }
 
+// games seen with a live tracker (tools/live/status/sb_seen.json, not in the repository): a game that had one is never
+// written off as "no tracker" when the in-play id drops out of the feed for a minute
+const SEEN = path.join(__dirname, 'status', 'sb_seen.json');
+let seen = (() => { try { return JSON.parse(fs.readFileSync(SEEN, 'utf8')); } catch (e) { return {}; } })();
+function markSeen(rows) {
+  let ch = false; const now = Date.now();
+  for (const r of rows) if (r.p && !seen[r.i]) { seen[r.i] = now; ch = true; }
+  if (!ch) return;
+  for (const [k, t] of Object.entries(seen)) if (now - t > 2 * 864e5) delete seen[k];
+  try { fs.mkdirSync(path.dirname(SEEN), { recursive: true }); fs.writeFileSync(SEEN, JSON.stringify(seen)); } catch (e) { /* read-only checkout */ }
+}
+// A game with nothing to show: still "not started" 30 minutes after its kick-off time (the feed has no live data for it), or
+// in play for 20 minutes without ever having had a live tracker. The planner and the end watch treat it as finished, so no
+// stream is started for it and one that is running stops after the usual grace.
+function dead(r) {
+  const late = Date.now() - r.k * 1000;
+  if (r.s === 'pre' && late > 30 * 60000) return 'no live data';
+  if (r.s === 'in' && !r.p && late > 20 * 60000 && !seen[r.i] && ((learned[r.l] || {}).g || {})[r.i] !== 1) return 'no tracker';
+  return '';
+}
 let memo = null, memoT = 0;
 async function getJSON(url) {
   const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 20000);
@@ -58,6 +78,7 @@ async function load(ttl = 20000) {
   const rows = new Map(), leagues = {};
   for (const d of docs) { if (!d) continue; Object.assign(leagues, d.leagues || {}); for (const r of d.m || []) if (r && r.i && r.h && r.a) rows.set(String(r.i), r); }
   memo = { rows: [...rows.values()], leagues, ok: !!docs[2] }; memoT = Date.now();
+  markSeen(memo.rows);
   return memo;
 }
 
@@ -69,14 +90,15 @@ function toGame(r, L) {
   const h = bare(r.h), a = bare(r.a), W = women ? ' (W)' : '', nh = h + W, na = a + W;
   const off = r.s === 'x' ? (X.find(([re]) => re.test(r.t || '')) || [])[1] : null;
   // suspended / interrupted ("Susp.", "Int."): may resume, so a stream that is on stays on; no new stream is started for it
-  const state = r.s === 'in' ? 'in' : r.s === 'post' ? 'post' : r.s === 'x' && !off && r.k * 1000 < Date.now() ? 'in' : 'pre';
+  const gone = dead(r);
+  const state = gone ? 'post' : r.s === 'in' ? 'in' : r.s === 'post' ? 'post' : r.s === 'x' && !off && r.k * 1000 < Date.now() ? 'in' : 'pre';
   const title = `${nh} vs ${na} Live Score | ${name} Live Scoreboard`;
   return {
     league: key, id: String(r.i), start: new Date(r.k * 1000).toISOString().replace(/\.\d+Z$/, 'Z'), state,
-    status: off || (r.s === 'post' ? 'STATUS_FULL_TIME' : r.s === 'in' ? 'STATUS_IN_PROGRESS' : r.s === 'x' ? 'STATUS_DELAYED' : 'STATUS_SCHEDULED'),
+    status: off || (gone ? 'STATUS_NO_LIVE_DATA' : r.s === 'post' ? 'STATUS_FULL_TIME' : r.s === 'in' ? 'STATUS_IN_PROGRESS' : r.s === 'x' ? 'STATUS_DELAYED' : 'STATUS_SCHEDULED'),
     abbrs: [], rank: 99, winPct: 0.5, matchup: `${h} vs ${a}`, short: [nh, na],
     title: title.length > 100 ? `${nh} vs ${na} Live Score | ${name}`.slice(0, 100) : title,
-    sb: { lid: String(r.l), fx: r.fx ? String(r.fx) : '', hid: r.hid ? String(r.hid) : '', aid: r.aid ? String(r.aid) : '', p: r.p ? String(r.p) : '', u: r.u || '', x: r.s === 'x', t: r.t || '', hs: r.hs, as: r.as },
+    sb: { lid: String(r.l), fx: r.fx ? String(r.fx) : '', hid: r.hid ? String(r.hid) : '', aid: r.aid ? String(r.aid) : '', p: r.p ? String(r.p) : '', u: r.u || '', x: r.s === 'x', dead: gone, t: r.t || '', hs: r.hs, as: r.as },
     description: [
       `${nh} vs ${na} live score today (${name})`,
       `${name} Live Scoreboard`,
@@ -120,9 +142,11 @@ async function learn({ write = true } = {}) {
     else if (learned[lid].n !== n || learned[lid].c !== c) { learned[lid].n = n; learned[lid].c = c; dirty = true; }
   }
   for (const r of d.rows) {
-    if (r.s !== 'in' || !learned[r.l]) continue;
+    // also a "no": a game still shown as not started 15 minutes to 4 hours after its kick-off time (no live data for it at all)
+    const stuck = r.s === 'pre' && Date.now() - r.k * 1000 > 15 * 60000 && Date.now() - r.k * 1000 < 4 * 3600e3;
+    if ((r.s !== 'in' && !stuck) || !learned[r.l]) continue;
     const e = learned[r.l], id = String(r.i), was = e.g[id], min = parseInt(r.t, 10) || (/^ht$/i.test(r.t || '') ? 45 : 0);
-    const flag = r.p ? 1 : (min >= 10 ? 0 : null);
+    const flag = r.p ? 1 : (stuck || min >= 10 ? 0 : null);
     if (flag === null || was === flag || (was === 1 && flag === 0)) continue;
     const before = eligible(r.l);
     e.g[id] = flag;
