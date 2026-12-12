@@ -235,6 +235,19 @@
     ]
    }
   },
+  "5": {
+   "league": "sb1415",
+   "event": "7397656",
+   "note": "Lamphun Warrior vs Prachuap, 2026-12-12T11:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "31041",
+    "aid": "24248",
+    "fx": "4416646",
+    "lg": "Thai League 1"
+   }
+  },
   "6": {
    "league": "bundesliga2",
    "event": "401885029",
@@ -402,120 +415,6 @@
     "headline": [
      "1st v 13th",
      "23 points apart"
-    ]
-   }
-  },
-  "7": {
-   "league": "aleaguew",
-   "event": "401913222",
-   "note": "Perth Glory vs Melbourne City, 2026-12-12T09:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "angle": {
-    "tag": "A-League Women",
-    "strap": "1st v 6th in the A-League Women",
-    "mod": {
-     "type": "table",
-     "title": "A-League Women · as it stands",
-     "h": "20282",
-     "a": "20280",
-     "rows": [
-      {
-       "id": "20282",
-       "n": "Perth Glory",
-       "p": 6,
-       "gd": 3,
-       "gf": 4,
-       "pts": 11
-      },
-      {
-       "id": "21991",
-       "n": "CC Mariners",
-       "p": 5,
-       "gd": 7,
-       "gf": 12,
-       "pts": 10
-      },
-      {
-       "id": "21133",
-       "n": "Wellington",
-       "p": 6,
-       "gd": 3,
-       "gf": 9,
-       "pts": 10
-      },
-      {
-       "id": "20284",
-       "n": "Melbourne V",
-       "p": 6,
-       "gd": 0,
-       "gf": 4,
-       "pts": 9
-      },
-      {
-       "id": "20288",
-       "n": "Canberra Utd",
-       "p": 5,
-       "gd": -2,
-       "gf": 6,
-       "pts": 9
-      },
-      {
-       "id": "20280",
-       "n": "Melbourne C",
-       "p": 4,
-       "gd": 5,
-       "gf": 8,
-       "pts": 7
-      },
-      {
-       "id": "20285",
-       "n": "Sydney FC",
-       "p": 6,
-       "gd": -7,
-       "gf": 7,
-       "pts": 7
-      },
-      {
-       "id": "20283",
-       "n": "Western Sydney",
-       "p": 5,
-       "gd": 0,
-       "gf": 6,
-       "pts": 6
-      },
-      {
-       "id": "20281",
-       "n": "Brisbane",
-       "p": 6,
-       "gd": -3,
-       "gf": 6,
-       "pts": 6
-      },
-      {
-       "id": "20287",
-       "n": "Newcastle Jets ",
-       "p": 5,
-       "gd": -1,
-       "gf": 4,
-       "pts": 5
-      },
-      {
-       "id": "20286",
-       "n": "Adelaide Utd",
-       "p": 6,
-       "gd": -5,
-       "gf": 4,
-       "pts": 3
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "A-League Women",
-    "headline": [
-     "1st v 6th",
-     "4 points apart"
     ]
    }
   },
@@ -2374,7 +2273,7 @@
   "38456": "7397226:1"
  },
  "sbEspn": {
-  "1425": "tur:2",
-  "38239": "aleague:3"
+  "1425": "tur:3",
+  "38239": "aleague:4"
  }
 }
