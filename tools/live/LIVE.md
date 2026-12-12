@@ -1533,3 +1533,4 @@ normal (late start or no data yet), after that the planner stops the stream by i
   Gate-Polisi Tanzania, 10 Werder Bremen-Eintracht Frankfurt (Women's Bundesliga), all 11:00 kick-offs waiting for Go Live, and
   11 ASA Tg. Mures-Popesti Leordeni (Romania Liga 2, in play). 15 of 16 places taken, 23 games skipped (channels full: main keeps
   places for the afternoon's top-league games). Thumbnails set for Slots 1, 2, 3, 10, 11, 14.
+- 12 Dec 2026 09:42 UTC run: backup go-live not due. Planner assigned Slots 6 Hertha-Darmstadt, 8 Holstein Kiel-Hannover, 9 Braunschweig-Karlsruher (2. Bundesliga, Extra) scheduled 11:30. Streamcheck Slots 5, 7 correct (custom thumbnails). Slot 4 Erzurum-Kasimpasa live 10:00, thumbnail set 10:07 (~7 min; workflow done.json push conflicted, recorded by hand); precheck ok (LIVE, no error; preview = custom thumbnail). No game ended by 10:32. Live: main 3 (Slots 4, 5, 7), Extra 0; scheduled 3 (Extra).
