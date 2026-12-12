@@ -318,6 +318,176 @@
     ]
    }
   },
+  "6": {
+   "league": "bundesliga2",
+   "event": "401885029",
+   "note": "Hertha Berlin vs SV Darmstadt 98, 2026-12-12T12:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "angle": {
+    "tag": "2. Bundesliga",
+    "strap": "1st v 13th in the 2. Bundesliga",
+    "mod": {
+     "type": "table",
+     "title": "2. Bundesliga · as it stands",
+     "h": "129",
+     "a": "3812",
+     "rows": [
+      {
+       "id": "129",
+       "n": "Hertha",
+       "p": 14,
+       "gd": 24,
+       "gf": 36,
+       "pts": 38
+      },
+      {
+       "id": "10382",
+       "n": "Magdeburg",
+       "p": 15,
+       "gd": 16,
+       "gf": 33,
+       "pts": 30
+      },
+      {
+       "id": "130",
+       "n": "Kaiserslautern",
+       "p": 15,
+       "gd": 1,
+       "gf": 17,
+       "pts": 26
+      },
+      {
+       "id": "269",
+       "n": "1. FC Nürnberg",
+       "p": 15,
+       "gd": 8,
+       "gf": 30,
+       "pts": 25
+      },
+      {
+       "id": "138",
+       "n": "Wolfsburg",
+       "p": 14,
+       "gd": 10,
+       "gf": 30,
+       "pts": 23
+      },
+      {
+       "id": "2506",
+       "n": "Bielefeld",
+       "p": 15,
+       "gd": 1,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "121",
+       "n": "Bochum",
+       "p": 14,
+       "gd": 0,
+       "gf": 16,
+       "pts": 20
+      },
+      {
+       "id": "6418",
+       "n": "Heidenheim",
+       "p": 14,
+       "gd": -2,
+       "gf": 24,
+       "pts": 19
+      },
+      {
+       "id": "2428",
+       "n": "Hannover",
+       "p": 14,
+       "gd": -4,
+       "gf": 18,
+       "pts": 19
+      },
+      {
+       "id": "270",
+       "n": "St. Pauli",
+       "p": 14,
+       "gd": -1,
+       "gf": 18,
+       "pts": 18
+      },
+      {
+       "id": "7017",
+       "n": "D Dresden",
+       "p": 14,
+       "gd": -4,
+       "gf": 19,
+       "pts": 16
+      },
+      {
+       "id": "3067",
+       "n": "E Braunschweig",
+       "p": 14,
+       "gd": -2,
+       "gf": 19,
+       "pts": 15
+      },
+      {
+       "id": "3812",
+       "n": "Darmstadt",
+       "p": 14,
+       "gd": -11,
+       "gf": 13,
+       "pts": 15
+      },
+      {
+       "id": "7884",
+       "n": "Holstein Kiel",
+       "p": 14,
+       "gd": -2,
+       "gf": 15,
+       "pts": 14
+      },
+      {
+       "id": "123",
+       "n": "Cottbus",
+       "p": 14,
+       "gd": -6,
+       "gf": 21,
+       "pts": 14
+      },
+      {
+       "id": "3070",
+       "n": "Greuther Furth",
+       "p": 14,
+       "gd": -8,
+       "gf": 16,
+       "pts": 13
+      },
+      {
+       "id": "7013",
+       "n": "Osnabruck",
+       "p": 14,
+       "gd": -6,
+       "gf": 15,
+       "pts": 12
+      },
+      {
+       "id": "4471",
+       "n": "Karlsruher",
+       "p": 14,
+       "gd": -14,
+       "gf": 15,
+       "pts": 12
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "2. Bundesliga",
+    "headline": [
+     "1st v 13th",
+     "23 points apart"
+    ]
+   }
+  },
   "7": {
    "league": "aleaguew",
    "event": "401913222",
@@ -429,6 +599,346 @@
     "headline": [
      "1st v 6th",
      "4 points apart"
+    ]
+   }
+  },
+  "8": {
+   "league": "bundesliga2",
+   "event": "401885026",
+   "note": "Holstein Kiel vs Hannover 96, 2026-12-12T12:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "angle": {
+    "tag": "2. Bundesliga",
+    "strap": "14th v 9th in the 2. Bundesliga",
+    "mod": {
+     "type": "table",
+     "title": "2. Bundesliga · as it stands",
+     "h": "7884",
+     "a": "2428",
+     "rows": [
+      {
+       "id": "129",
+       "n": "Hertha",
+       "p": 14,
+       "gd": 24,
+       "gf": 36,
+       "pts": 38
+      },
+      {
+       "id": "10382",
+       "n": "Magdeburg",
+       "p": 15,
+       "gd": 16,
+       "gf": 33,
+       "pts": 30
+      },
+      {
+       "id": "130",
+       "n": "Kaiserslautern",
+       "p": 15,
+       "gd": 1,
+       "gf": 17,
+       "pts": 26
+      },
+      {
+       "id": "269",
+       "n": "1. FC Nürnberg",
+       "p": 15,
+       "gd": 8,
+       "gf": 30,
+       "pts": 25
+      },
+      {
+       "id": "138",
+       "n": "Wolfsburg",
+       "p": 14,
+       "gd": 10,
+       "gf": 30,
+       "pts": 23
+      },
+      {
+       "id": "2506",
+       "n": "Bielefeld",
+       "p": 15,
+       "gd": 1,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "121",
+       "n": "Bochum",
+       "p": 14,
+       "gd": 0,
+       "gf": 16,
+       "pts": 20
+      },
+      {
+       "id": "6418",
+       "n": "Heidenheim",
+       "p": 14,
+       "gd": -2,
+       "gf": 24,
+       "pts": 19
+      },
+      {
+       "id": "2428",
+       "n": "Hannover",
+       "p": 14,
+       "gd": -4,
+       "gf": 18,
+       "pts": 19
+      },
+      {
+       "id": "270",
+       "n": "St. Pauli",
+       "p": 14,
+       "gd": -1,
+       "gf": 18,
+       "pts": 18
+      },
+      {
+       "id": "7017",
+       "n": "D Dresden",
+       "p": 14,
+       "gd": -4,
+       "gf": 19,
+       "pts": 16
+      },
+      {
+       "id": "3067",
+       "n": "E Braunschweig",
+       "p": 14,
+       "gd": -2,
+       "gf": 19,
+       "pts": 15
+      },
+      {
+       "id": "3812",
+       "n": "Darmstadt",
+       "p": 14,
+       "gd": -11,
+       "gf": 13,
+       "pts": 15
+      },
+      {
+       "id": "7884",
+       "n": "Holstein Kiel",
+       "p": 14,
+       "gd": -2,
+       "gf": 15,
+       "pts": 14
+      },
+      {
+       "id": "123",
+       "n": "Cottbus",
+       "p": 14,
+       "gd": -6,
+       "gf": 21,
+       "pts": 14
+      },
+      {
+       "id": "3070",
+       "n": "Greuther Furth",
+       "p": 14,
+       "gd": -8,
+       "gf": 16,
+       "pts": 13
+      },
+      {
+       "id": "7013",
+       "n": "Osnabruck",
+       "p": 14,
+       "gd": -6,
+       "gf": 15,
+       "pts": 12
+      },
+      {
+       "id": "4471",
+       "n": "Karlsruher",
+       "p": 14,
+       "gd": -14,
+       "gf": 15,
+       "pts": 12
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "2. Bundesliga",
+    "headline": [
+     "14th v 9th",
+     "5 points apart"
+    ]
+   }
+  },
+  "9": {
+   "league": "bundesliga2",
+   "event": "401885023",
+   "note": "TSV Eintracht Braunschweig vs Karlsruher SC, 2026-12-12T12:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "Karlsruher can leave the bottom three with a win",
+    "mod": {
+     "type": "table",
+     "title": "2. Bundesliga · as it stands",
+     "h": "3067",
+     "a": "4471",
+     "rows": [
+      {
+       "id": "129",
+       "n": "Hertha",
+       "p": 14,
+       "gd": 24,
+       "gf": 36,
+       "pts": 38
+      },
+      {
+       "id": "10382",
+       "n": "Magdeburg",
+       "p": 15,
+       "gd": 16,
+       "gf": 33,
+       "pts": 30
+      },
+      {
+       "id": "130",
+       "n": "Kaiserslautern",
+       "p": 15,
+       "gd": 1,
+       "gf": 17,
+       "pts": 26
+      },
+      {
+       "id": "269",
+       "n": "1. FC Nürnberg",
+       "p": 15,
+       "gd": 8,
+       "gf": 30,
+       "pts": 25
+      },
+      {
+       "id": "138",
+       "n": "Wolfsburg",
+       "p": 14,
+       "gd": 10,
+       "gf": 30,
+       "pts": 23
+      },
+      {
+       "id": "2506",
+       "n": "Bielefeld",
+       "p": 15,
+       "gd": 1,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "121",
+       "n": "Bochum",
+       "p": 14,
+       "gd": 0,
+       "gf": 16,
+       "pts": 20
+      },
+      {
+       "id": "6418",
+       "n": "Heidenheim",
+       "p": 14,
+       "gd": -2,
+       "gf": 24,
+       "pts": 19
+      },
+      {
+       "id": "2428",
+       "n": "Hannover",
+       "p": 14,
+       "gd": -4,
+       "gf": 18,
+       "pts": 19
+      },
+      {
+       "id": "270",
+       "n": "St. Pauli",
+       "p": 14,
+       "gd": -1,
+       "gf": 18,
+       "pts": 18
+      },
+      {
+       "id": "7017",
+       "n": "D Dresden",
+       "p": 14,
+       "gd": -4,
+       "gf": 19,
+       "pts": 16
+      },
+      {
+       "id": "3067",
+       "n": "E Braunschweig",
+       "p": 14,
+       "gd": -2,
+       "gf": 19,
+       "pts": 15
+      },
+      {
+       "id": "3812",
+       "n": "Darmstadt",
+       "p": 14,
+       "gd": -11,
+       "gf": 13,
+       "pts": 15
+      },
+      {
+       "id": "7884",
+       "n": "Holstein Kiel",
+       "p": 14,
+       "gd": -2,
+       "gf": 15,
+       "pts": 14
+      },
+      {
+       "id": "123",
+       "n": "Cottbus",
+       "p": 14,
+       "gd": -6,
+       "gf": 21,
+       "pts": 14
+      },
+      {
+       "id": "3070",
+       "n": "Greuther Furth",
+       "p": 14,
+       "gd": -8,
+       "gf": 16,
+       "pts": 13
+      },
+      {
+       "id": "7013",
+       "n": "Osnabruck",
+       "p": 14,
+       "gd": -6,
+       "gf": 15,
+       "pts": 12
+      },
+      {
+       "id": "4471",
+       "n": "Karlsruher",
+       "p": 14,
+       "gd": -14,
+       "gf": 15,
+       "pts": 12
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Relegation fight",
+    "headline": [
+     "Can Karlsruher",
+     "climb out?"
     ]
    }
   }
