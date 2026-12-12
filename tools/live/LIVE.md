@@ -1468,3 +1468,14 @@ Only two games are left this season: the women's College Cup final Vanderbilt v 
 men's final Marshall v Oregon State (Tue 15 Dec 00:00 UTC = 05:00 PKT). NCAA women's soccer added as stream league `ncaaws`
 (feed.js, app.html LEAGUES + SB_LEAGUE, center.html FPATH + SITE, settings lists); `ncaas` and `ncaaws` are now in `fillTop`.
 Next college soccer season starts in August 2027.
+
+## "Must" games: the two NCAA soccer finals are guaranteed a main-channel place (owner, 12 Dec 2026 13:52 PKT: "yes do it")
+
+`settings.streams.must = [{league, event}]` (now: ncaaws 401932693 Vanderbilt v Duke, Mon 14 Dec 00:00 UTC; ncaas 401932625
+Marshall v Oregon State, Tue 15 Dec 00:00 UTC). In `plan_streams.js` a must game ranks with NFL / NHL, is never treated as a
+free-slot game, takes a place from a free-slot or single NBA stream at the 16 cap, and when the MAIN channel is full one lower
+stream on main gives way to it (free-slot game first, then the lowest-ranked single NBA game; not started before running).
+NFL, NHL, the other main leagues, the boards and other must games never give way, so on a night with 16 NFL/NHL streams a must
+game would still wait: the "never miss an NHL game" rule stays above it. Test (main cap set to 3, NBA night): Nets v Celtics on
+main was stopped and the final was scheduled on main 30 minutes before kick-off. Remove the two entries after 15 Dec.
+FOR THE HOURLY MANAGER: carry out the planner's "must game" stop like any other; nothing else to do.

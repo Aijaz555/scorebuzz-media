@@ -1368,7 +1368,22 @@
    "note2": "Owner, 11 Dec 01:43 PKT: NBA all-games scoreboard on MAIN ONLY ('put it on main only, as extra already covering that game'). Not on Extra."
   },
   "moreLeaguesNote_11dec": "Owner, 11 Dec 2026 00:01 PKT: 'for now just try to increase streams on main channel'. 45 more ESPN competitions added as free-slot leagues (cups in fillTop). They take a main-channel place when one is free and no top-league game needs it, on Auto-start slots.",
-  "ncaaNote_12dec": "Owner, 12 Dec 2026: NCAA soccer games got good views. NCAA women's soccer added (key ncaaws) for its final, and both NCAA soccer leagues moved into fillTop so the two College Cup finals (women Mon 14 Dec 00:00 UTC, men Tue 15 Dec 00:00 UTC) rank ahead of the other free-slot leagues. NHL, NBA and the main leagues still come first."
+  "ncaaNote_12dec": "Owner, 12 Dec 2026: NCAA soccer games got good views. NCAA women's soccer added (key ncaaws) for its final, and both NCAA soccer leagues moved into fillTop so the two College Cup finals (women Mon 14 Dec 00:00 UTC, men Tue 15 Dec 00:00 UTC) rank ahead of the other free-slot leagues. NHL, NBA and the main leagues still come first.",
+  "must": [
+   {
+    "league": "ncaaws",
+    "event": "401932693",
+    "game": "Vanderbilt vs Duke",
+    "start": "2026-12-14T00:00Z"
+   },
+   {
+    "league": "ncaas",
+    "event": "401932625",
+    "game": "Marshall vs Oregon State",
+    "start": "2026-12-15T00:00Z"
+   }
+  ],
+  "mustNote_12dec": "Owner, 12 Dec 2026 13:52 PKT ('yes do it'): the two NCAA soccer finals are guaranteed a main-channel place whatever else is on. Entries are harmless once the games are over; remove them after 15 Dec."
  },
  "gsScores": true,
  "story": true,

@@ -194,10 +194,14 @@ async function games(extra) {
   const favX = (g) => g.league !== 'nba' && fav(g);
   // NFL and NHL rank ahead of every other league even when those games are already in progress (24 Nov 2026: an
   // in-progress MLS game had pushed the 02:40 NHL Kraken-Ducks out at the cap; owner, 18 Nov: never miss an NHL game)
-  const top = (g) => (g.league === 'nfl' || g.league === 'nhl') ? 1 : 0;
+  // "streams": {"must": [{"league": "ncaaws", "event": "<ESPN id>"}]} (owner, 12 Dec 2026, the two NCAA soccer finals: "guaranteed a
+  // place on main whatever else is on"): that game ranks with NFL / NHL, is never a free-slot game, and when the main channel is
+  // full a lower stream on main gives way to it (a free-slot game first, then the lowest-ranked single NBA game).
+  const MUST = new Set((cfg.must || []).map((m) => `${m.league}:${m.event}`)), must = (g) => !g.board && MUST.has(`${g.league}:${g.id}`);
+  const top = (g) => (g.league === 'nfl' || g.league === 'nhl' || must(g)) ? 1 : 0;
   // "streams": {"fill": [leagues]} (owner, 27 Nov 2026: cover every football league we have full data for; small games get
   // more views than big ones): these take only the slots nothing else wants, after every other league including the NBA
-  const fill = (g) => (g.board ? (g.rank === 'last' ? 1 : 0) : (cfg.fill || []).includes(g.league) ? 1 : 0);
+  const fill = (g) => (g.board ? (g.rank === 'last' ? 1 : 0) : must(g) ? 0 : (cfg.fill || []).includes(g.league) ? 1 : 0);
   const want = [...all.values()].filter((g) => {
     if (!cfg.leagues.includes(g.league) || busy.has(`${g.league}:${g.id}`) || OFF.test(g.status)) return false;
     if (g.league === 'ncaaf' && g.rank > cfg.ncaafTop) return false;
@@ -300,10 +304,10 @@ async function games(extra) {
     // NBA or NHL games onto ScoreBuzz Extra.
     const topLg = (lg) => !Array.isArray(cfg.mainFirst) || cfg.mainFirst.includes(lg);
     const reserve = () => {
-      if (topLg(g.league)) return 0;
+      if (topLg(g.league) || must(g)) return 0;
       // a secondary game holds its slot until about 2 h after its kick-off, so count the top games that start before then (+1 h lead)
       const horizon = Math.max(now, new Date(g.start).getTime()) + (cfg.mainReserveMinutes || 200) * MIN;
-      return [...all.values()].filter((x) => topLg(x.league) && cfg.leagues.includes(x.league) && !placed.has(`${x.league}:${x.id}`) && !busy.has(`${x.league}:${x.id}`)
+      return [...all.values()].filter((x) => (topLg(x.league) || must(x)) && cfg.leagues.includes(x.league) && !placed.has(`${x.league}:${x.id}`) && !busy.has(`${x.league}:${x.id}`)
         && x.state === 'pre' && new Date(x.start).getTime() <= horizon && !(cfg.skipEvents?.[x.league] || []).map(String).includes(String(x.id))).length;
     };
     for (const c of order.filter(Boolean)) {
@@ -374,6 +378,21 @@ async function games(extra) {
         const wg = nbaG(q);
         const what = graceP(q) ? `finished game (${ending.find((e) => e.project === q.name).matchup}, grace period)` : `NBA game (${wg ? wg.matchup : was.note || was.event})`;
         actions.push({ type: live(q) ? 'stop' : 'cancel', projectId: q.id, project: q.name, reason: `${what} gives way to ${g.league.toUpperCase()} ${g.matchup}` });
+        const i = ending.findIndex((e) => e.project === q.name); if (i >= 0) ending.splice(i, 1);
+        setA(q.key, null); gone.add(q.id); occupied--;
+      }
+    }
+    // a "must" game and the main channel is full: one lower stream ON MAIN gives way, so the game gets a main place and the
+    // other game can be planned again on ScoreBuzz Extra. Free-slot games first, then single NBA games (lowest win % first);
+    // streams not started yet before running ones. NFL, NHL, the other main leagues, boards and other must games never give way.
+    if (must(g) && MAIN && MAIN.max && chUsed(MAIN) >= MAIN.max) {
+      const liveM = (q) => (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING') ? 1 : 0;
+      const kind = (q) => { const a = getA(q.key); if (!a || a.board || MUST.has(`${a.league}:${a.event}`)) return 9; return (cfg.fill || []).includes(a.league) ? 0 : a.league === 'nba' ? 1 : 9; };
+      const wp = (q) => { const a = getA(q.key), x = a && all.get(`${a.league}:${a.event}`); return x && x.winPct != null ? x.winPct : 0.5; };
+      const q = onCh(MAIN).filter((x) => kind(x) < 9).sort((x, y) => kind(x) - kind(y) || liveM(x) - liveM(y) || wp(x) - wp(y))[0];
+      if (q) {
+        const was = getA(q.key);
+        actions.push({ type: liveM(q) ? 'stop' : 'cancel', projectId: q.id, project: q.name, reason: `${was.note || was.league} gives its main-channel place to ${g.matchup} (must game)` });
         const i = ending.findIndex((e) => e.project === q.name); if (i >= 0) ending.splice(i, 1);
         setA(q.key, null); gone.add(q.id); occupied--;
       }
