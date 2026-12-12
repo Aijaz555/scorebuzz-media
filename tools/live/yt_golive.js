@@ -31,7 +31,8 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
     // titles use short names ("Rangers vs Devils Live Score | NHL ..."), notes full names ("New York Rangers vs New Jersey Devils")
     // titles may also shorten "United" to "Utd" and mark women's teams "(W)" ("ADELAIDE UTD (W) VS SYDNEY FC (W)", 11 Dec 2026)
     const sides = (s) => s.split(' vs ').map((x) => x.split(' ').filter((w) => w && w !== 'w').map((w) => (w === 'utd' ? 'united' : w)));
-    const sub = (a, b) => a.length > 0 && a.every((w) => b.includes(w));
+    // initials count too: "PSG vs Paris FC" is "Paris Saint-Germain vs Paris FC" (12 Dec 2026, Slot 1 was missed by the backup go-live)
+    const sub = (a, b) => a.length > 0 && (a.every((w) => b.includes(w)) || (a.length === 1 && a[0].length > 1 && a[0] === b.map((w) => w[0]).join('')));
     // the capitals title style starts "✅ LIVE | A VS B LIVE SCORE ...": drop that leading "live" before matching
     const same = (title) => { const t = norm(title).replace(/^live /, ''); if (t.startsWith(g.match)) return true;
       const h = sides(norm(String(title).split(/live score/i)[0]).replace(/^live /, '')), m = sides(g.match);
