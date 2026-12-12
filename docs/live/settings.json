@@ -836,50 +836,172 @@
    }
   },
   "9": {
-   "league": "nhl",
-   "event": "401892910",
-   "note": "Columbus Blue Jackets vs Montreal Canadiens, 2026-12-12T18:00:00Z",
+   "league": "por",
+   "event": "401885372",
+   "note": "Gil Vicente vs Sporting CP, 2026-12-12T20:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
    "angle": {
-    "tag": "Winning run",
-    "strap": "Blue Jackets have won five in a row",
+    "tag": "Liga Portugal",
+    "strap": "6th v 3rd in the Liga Portugal",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "Liga Portugal · as it stands",
+     "h": "3699",
+     "a": "2250",
      "rows": [
       {
-       "k": "Record",
-       "h": "14-14-1",
-       "a": "15-12-6"
+       "id": "437",
+       "n": "FC Porto",
+       "p": 13,
+       "gd": 24,
+       "gf": 31,
+       "pts": 37
       },
       {
-       "k": "East seed",
-       "h": "12th",
-       "a": "7th"
+       "id": "1929",
+       "n": "Benfica",
+       "p": 13,
+       "gd": 28,
+       "gf": 38,
+       "pts": 34
       },
       {
-       "k": "Streak",
-       "h": "W5",
-       "a": "L3"
+       "id": "2250",
+       "n": "Sporting",
+       "p": 13,
+       "gd": 12,
+       "gf": 27,
+       "pts": 27
       },
       {
-       "k": "Last 10",
-       "h": "7-2-1",
-       "a": "1-7-2"
+       "id": "12215",
+       "n": "Santa Clara",
+       "p": 14,
+       "gd": 8,
+       "gf": 20,
+       "pts": 25
       },
       {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LWLLL"
+       "id": "15784",
+       "n": "Arouca",
+       "p": 14,
+       "gd": 4,
+       "gf": 16,
+       "pts": 22
+      },
+      {
+       "id": "3699",
+       "n": "Gil Vicente",
+       "p": 13,
+       "gd": 4,
+       "gf": 14,
+       "pts": 21
+      },
+      {
+       "id": "21607",
+       "n": "Académico",
+       "p": 14,
+       "gd": -1,
+       "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "2994",
+       "n": "Braga",
+       "p": 13,
+       "gd": 3,
+       "gf": 17,
+       "pts": 21
+      },
+      {
+       "id": "21613",
+       "n": "Alverca",
+       "p": 13,
+       "gd": 2,
+       "gf": 20,
+       "pts": 18
+      },
+      {
+       "id": "12698",
+       "n": "FC Famalicao",
+       "p": 13,
+       "gd": -1,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "3696",
+       "n": "Moreirense",
+       "p": 13,
+       "gd": -9,
+       "gf": 15,
+       "pts": 14
+      },
+      {
+       "id": "21610",
+       "n": "Estrela",
+       "p": 13,
+       "gd": -4,
+       "gf": 19,
+       "pts": 14
+      },
+      {
+       "id": "3472",
+       "n": "Nacional",
+       "p": 13,
+       "gd": -11,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "3822",
+       "n": "Rio Ave",
+       "p": 14,
+       "gd": -14,
+       "gf": 13,
+       "pts": 12
+      },
+      {
+       "id": "5309",
+       "n": "Vitória ",
+       "p": 13,
+       "gd": -1,
+       "gf": 12,
+       "pts": 11
+      },
+      {
+       "id": "21581",
+       "n": "Casa Pia",
+       "p": 13,
+       "gd": -14,
+       "gf": 9,
+       "pts": 10
+      },
+      {
+       "id": "552",
+       "n": "Maritimo",
+       "p": 13,
+       "gd": -15,
+       "gf": 13,
+       "pts": 8
+      },
+      {
+       "id": "12216",
+       "n": "Estoril",
+       "p": 13,
+       "gd": -15,
+       "gf": 8,
+       "pts": 6
       }
      ]
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "Liga Portugal",
     "headline": [
-     "Five wins in a row",
-     "can the Canadiens stop it?"
+     "6th v 3rd",
+     "6 points apart"
     ]
    }
   },
@@ -2724,7 +2846,7 @@
   "1336": "7469740:1",
   "1344": "7431728:1 7431729:1 7432527:1",
   "1348": "7431730:1 7431731:1",
-  "1352": "7374101:1 7431391:1",
+  "1352": "7374101:1 7431391:1 7431392:1",
   "1353": "7431737:1 7432562:1 7432563:1",
   "1359": "7432669:1 7432670:0 7432671:1 7432672:1 7432673:1 7432674:0 7433638:1",
   "1361": "7398100:1 7406927:1 7406928:1",
@@ -2837,7 +2959,7 @@
   "1012": "fraw:9",
   "1093": "aut:9",
   "1102": "bel:9",
-  "1109": "bol:5",
+  "1109": "bol:6",
   "1197": "league2:9",
   "1204": "epl:9",
   "1205": "champ:9",
@@ -2860,7 +2982,7 @@
   "2556": "isl:9",
   "5229": "wsl:9",
   "37694": "ficup:9",
-  "37792": "cafcc:5",
+  "37792": "cafcc:6",
   "38239": "aleague:9"
  }
 }
