@@ -1175,54 +1175,6 @@
     ]
    }
   },
-  "12": {
-   "league": "nhl",
-   "event": "401892909",
-   "note": "Boston Bruins vs New Jersey Devils, 2026-12-12T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Devils have won nine in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-11-1",
-       "a": "24-8-0"
-      },
-      {
-       "k": "East seed",
-       "h": "6th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W9"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5-0",
-       "a": "9-1-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLW",
-       "a": "WWWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Nine wins in a row",
-     "can the Bruins stop it?"
-    ]
-   }
-  },
   "13": {
    "league": "ligue1",
    "event": "401876374",
@@ -2959,7 +2911,7 @@
   "1012": "fraw:9",
   "1093": "aut:9",
   "1102": "bel:9",
-  "1109": "bol:7",
+  "1109": "bol:8",
   "1197": "league2:9",
   "1204": "epl:9",
   "1205": "champ:9",
@@ -2982,7 +2934,7 @@
   "2556": "isl:9",
   "5229": "wsl:9",
   "37694": "ficup:9",
-  "37792": "cafcc:7",
+  "37792": "cafcc:8",
   "38239": "aleague:9"
  }
 }
