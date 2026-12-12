@@ -1527,3 +1527,9 @@ their actions are carried out the same way (update project, music, schedule / st
 the screen is a countdown panel with both team names and crests; "Kick-off soon" for up to 30 minutes after the kick-off time is
 normal (late start or no data yet), after that the planner stops the stream by itself. The planner's output has
 `ourFeed: {leagues, news}`: put any `news` line (a league that started or stopped qualifying) in the run log.
+- 12 Dec 2026 09:58 UTC run (by hand, the first with our own feed on): assigned Slots 15 Stoke-West Brom (Championship), 17
+  Stevenage-Stockport (League One), 20 Selangor-Negeri Sembilan (Malaysia Super League) on ScoreBuzz Extra for 12:00; started on
+  ScoreBuzz (main) Slots 1 Hai Phong-Bac Ninh (V.League 1), 2 Xuan Thien Phu Tho-Aurora Saigon (V.League 2), 3 Fountain
+  Gate-Polisi Tanzania, 10 Werder Bremen-Eintracht Frankfurt (Women's Bundesliga), all 11:00 kick-offs waiting for Go Live, and
+  11 ASA Tg. Mures-Popesti Leordeni (Romania Liga 2, in play). 15 of 16 places taken, 23 games skipped (channels full: main keeps
+  places for the afternoon's top-league games). Thumbnails set for Slots 1, 2, 3, 10, 11, 14.

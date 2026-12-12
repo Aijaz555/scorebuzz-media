@@ -236,7 +236,7 @@ async function matchdayHtml(t) {
   }[t.sport] || '';
   const side = async (x, cls) => { const c = await assets.crest(x.logo), nm = x.short || x.name || x.abbr;
     return `<div class="tm ${cls}"><div class="halo"></div>${c ? `<img class="cr${x.small ? ' sm' : ''}" src="${c}">` : `<div class="ab">${esc(x.abbr)}</div>`}
-      <div class="plate"><span style="font-size:${Math.round((nm.length > 14 ? 38 : nm.length > 11 ? 46 : nm.length > 8 ? 54 : 62) * FONT[2])}px">${esc(nm)}</div></div>`; };
+      <div class="plate"><span style="font-size:${Math.round((nm.length > 22 ? 25 : nm.length > 18 ? 30 : nm.length > 14 ? 38 : nm.length > 11 ? 46 : nm.length > 8 ? 54 : 62) * FONT[2])}px">${esc(nm)}</div></div>`; };
   return `<!doctype html><html><head><meta charset="utf-8"><style>
   *{margin:0;padding:0;box-sizing:border-box}
   body{width:1280px;height:720px;overflow:hidden;position:relative;font-family:'Inter Display',Inter,'Segoe UI',sans-serif;background:radial-gradient(ellipse 900px 520px at 50% 44%,${lift},${P} 55%,${deep})}

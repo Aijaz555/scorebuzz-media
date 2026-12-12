@@ -67,7 +67,7 @@ const persist = () => { try { fs.writeFileSync(FILE, JSON.stringify(Object.fromE
 // names the feed abbreviates, written out (by our league id)
 const NAMES = { 1098: 'Bangladesh Football League', 2556: 'Indian Super League', 1172: 'Croatian HNL', 1248: 'Hungarian NB I', 2014: 'Cambodian Premier League', 5229: "Women's Super League", 1656: 'Qatar Second Division',
   1431: 'UAE Pro League', 1982: 'UAE First Division', 1331: 'NIFL Premiership', 1329: 'NIFL Championship', 38080: 'TT Premier League', 18930: 'Antigua Premier League', 1367: 'Saudi First Division League', 1368: 'Saudi Pro League',
-  1274: 'J2 League', 3362: 'J3 League', 1271: 'J1 League', 19256: 'Indian Football League', 1111: 'Bosnian Premier League', 1300: 'Macedonian First League', 2479: 'Tanzanian Premier League', 1415: 'Thai League 1', 3415: 'Thai League 2' };
+  1014: "Women's Bundesliga", 1012: 'French Première Ligue Women', 1019: 'Serie A Women', 1033: 'Liga F', 1274: 'J2 League', 3362: 'J3 League', 1271: 'J1 League', 19256: 'Indian Football League', 1111: 'Bosnian Premier League', 1300: 'Macedonian First League', 2479: 'Tanzanian Premier League', 1415: 'Thai League 1', 3415: 'Thai League 2' };
 function leagueName(L, lid) {
   if (lid != null && NAMES[lid]) return NAMES[lid];
   const n = clean(L && L.n), c = clean(L && L.c);
