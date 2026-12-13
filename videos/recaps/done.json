@@ -663,5 +663,9 @@
   "day": "2026-12-13",
   "made": 1797182146,
   "skipped": "'How the match flowed' scene (0:26-0:37): the goal label '84' Mbamba 1-0' is drawn to the left of its marker near the right edge of the chart, so the marker dot covers the '1-' of the score and it cannot be read, and the 90' goal (Bernardeau 2-0) has no label at all by the end of the scene (same builder defect as 401874766, 401875514). Everything else checked out (score 2-0 official and completed, thumbnail, shot map 34/2 and 7/0 match ESPN)."
+ },
+ "401884706": {
+  "day": "2026-12-13",
+  "made": 1797182280
  }
 }
