@@ -1185,7 +1185,11 @@ const xOn = (g) => !!(X && X.key === league + ':' + g.id);
 function xTable(g) {
   if (!xOn(g) || !X.table.length) return '';
   const mine = [String(g.home.id), String(g.away.id)], grp = X.table.some((r) => r.grp);
-  const rows = X.table.slice(0, 10).map((r, i) => `<tr class="${mine.includes(r.id) ? 'me' : ''}"><td class="num">${i + 1}</td><td class="tm">${r.logo ? `<img src="${esc(r.logo)}" alt="">` : ''}${esc(r.full || r.name)}${grp ? `<small>${esc(r.grp)}</small>` : ''}</td><td class="num">${esc(r.gp)}</td><td class="num">${esc(r.w)}</td><td class="num">${esc(r.otw)}</td><td class="num">${esc(r.otl)}</td><td class="num">${esc(r.l)}</td><td class="num">${esc(r.gf)}-${esc(r.ga)}</td><td class="num pts">${esc(r.pts)}</td></tr>`).join('');
+  // ten rows, and both teams of this game always among them (a team lower down replaces the last rows, with its real position)
+  let pick = X.table.map((r, i) => ({ r, i })).slice(0, 10);
+  for (const id of mine) if (!pick.some((x) => x.r.id === id)) { const j = X.table.findIndex((r) => r.id === id); if (j < 0) continue; const k = pick.map((x) => mine.includes(x.r.id)).lastIndexOf(false); if (k >= 0) pick.splice(k, 1); pick.push({ r: X.table[j], i: j }); }
+  pick.sort((a, b) => a.i - b.i);
+  const rows = pick.map(({ r, i }) => `<tr class="${mine.includes(r.id) ? 'me' : ''}"><td class="num">${i + 1}</td><td class="tm">${r.logo ? `<img src="${esc(r.logo)}" alt="">` : ''}${esc(r.full || r.name)}${grp ? `<small>${esc(r.grp)}</small>` : ''}</td><td class="num">${esc(r.gp)}</td><td class="num">${esc(r.w)}</td><td class="num">${esc(r.otw)}</td><td class="num">${esc(r.otl)}</td><td class="num">${esc(r.l)}</td><td class="num">${esc(r.gf)}-${esc(r.ga)}</td><td class="num pts">${esc(r.pts)}</td></tr>`).join('');
   return `<div class="xt"><div class="xh">${esc(g.label)} STANDINGS</div><table><thead><tr><th></th><th></th><th>GP</th><th>W</th><th>OTW</th><th>OTL</th><th>L</th><th>GOALS</th><th>PTS</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 function xCards(t, g) {
