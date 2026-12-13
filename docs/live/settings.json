@@ -544,52 +544,16 @@
    }
   },
   "17": {
-   "league": "nhl",
-   "event": "401892916",
-   "note": "Detroit Red Wings vs Florida Panthers, 2026-12-13T00:00:00Z",
+   "league": "sb1274",
+   "event": "7433416",
+   "note": "Iwata vs Albirex Niigata, 2026-12-13T05:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Red Wings have lost six in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-17-4",
-       "a": "19-10-3"
-      },
-      {
-       "k": "East seed",
-       "h": "16th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L6",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-7-1",
-       "a": "7-3-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLL",
-       "a": "WWLWW"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Six defeats in a row",
-     "can the Red Wings end it?"
-    ]
+   "tt": "plain",
+   "sb": {
+    "hid": "12148",
+    "aid": "12128",
+    "fx": "4436467",
+    "lg": "J2 League"
    }
   },
   "19": {
@@ -1666,13 +1630,13 @@
   "5229": "wsl:9",
   "29982": "ven:6",
   "37694": "ficup:9",
-  "37701": "mls:7",
+  "37701": "mls:8",
   "37792": "cafcc:9",
-  "37899": "slv:6",
-  "37969": "hon:4",
-  "37980": "crc:2",
-  "37986": "mexw:4",
-  "38041": "gua:6",
+  "37899": "slv:7",
+  "37969": "hon:5",
+  "37980": "crc:3",
+  "37986": "mexw:5",
+  "38041": "gua:7",
   "38239": "aleague:9"
  }
 }
