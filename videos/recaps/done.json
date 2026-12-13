@@ -671,6 +671,7 @@
  },
  "401882774": {
   "day": "2026-12-13",
-  "made": 1797182809
+  "made": 1797182809,
+  "skipped": "'How the match flowed' scene (0:27-0:38): the goal label '85' Villares 1-1' is drawn to the left of its marker near the right edge of the chart, so the marker dot covers the '1-' of the score and it cannot be read (same builder defect as 401876372, 401874766, 401875514). Also the opening scene (0:00-0:08) shows 'Attendance 29', which cannot be right for Riazor. Everything else checked out (score 1-1 official and completed, thumbnail, shot map 4/1 and 25/0 match ESPN, the Athletic goal being an own goal)."
  }
 }
