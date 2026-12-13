@@ -212,50 +212,188 @@
  },
  "slots": {
   "1": {
-   "league": "nba",
-   "event": "401910097",
-   "note": "Portland Trail Blazers vs Atlanta Hawks, 2026-12-13T03:00:00Z",
+   "league": "jpn",
+   "event": "401877517",
+   "note": "Kyoto Sanga vs JEF United Ichihara-Chiba, 2026-12-13T05:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
    "angle": {
-    "tag": "NBA",
-    "strap": "Trail Blazers 15-9, Hawks 14-9",
+    "tag": "J1 League",
+    "strap": "11th v 15th in the J1 League",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "J1 League · as it stands",
+     "h": "21361",
+     "a": "7111",
      "rows": [
       {
-       "k": "Record",
-       "h": "15-9",
-       "a": "14-9"
+       "id": "3384",
+       "n": "Tokyo",
+       "p": 18,
+       "gd": 29,
+       "gf": 40,
+       "pts": 41
       },
       {
-       "k": "Conf. seed",
-       "h": "6th",
-       "a": "5th"
+       "id": "22167",
+       "n": "Machida Zelvia",
+       "p": 18,
+       "gd": 24,
+       "gf": 37,
+       "pts": 37
       },
       {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L1"
+       "id": "7476",
+       "n": "Kashiwa",
+       "p": 17,
+       "gd": 13,
+       "gf": 35,
+       "pts": 37
       },
       {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "7-3"
+       "id": "7477",
+       "n": "Vissel Kobe",
+       "p": 18,
+       "gd": 10,
+       "gf": 30,
+       "pts": 33
       },
       {
-       "k": "Last 5",
-       "h": "WLWLL",
-       "a": "WLLWL"
+       "id": "7114",
+       "n": "Sanfreece",
+       "p": 18,
+       "gd": 19,
+       "gf": 37,
+       "pts": 32
+      },
+      {
+       "id": "7116",
+       "n": "Yokohama FM",
+       "p": 18,
+       "gd": 7,
+       "gf": 26,
+       "pts": 28
+      },
+      {
+       "id": "7112",
+       "n": "Kawasaki",
+       "p": 18,
+       "gd": 4,
+       "gf": 32,
+       "pts": 28
+      },
+      {
+       "id": "7115",
+       "n": "Kashima",
+       "p": 17,
+       "gd": 4,
+       "gf": 33,
+       "pts": 25
+      },
+      {
+       "id": "22522",
+       "n": "Okayama",
+       "p": 18,
+       "gd": -3,
+       "gf": 21,
+       "pts": 25
+      },
+      {
+       "id": "3385",
+       "n": "Urawa Reds",
+       "p": 18,
+       "gd": -8,
+       "gf": 26,
+       "pts": 24
+      },
+      {
+       "id": "21361",
+       "n": "Kyoto Sanga",
+       "p": 17,
+       "gd": -1,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "7108",
+       "n": "Nagoya",
+       "p": 18,
+       "gd": -6,
+       "gf": 18,
+       "pts": 22
+      },
+      {
+       "id": "7104",
+       "n": "Shimizu",
+       "p": 19,
+       "gd": -13,
+       "gf": 17,
+       "pts": 22
+      },
+      {
+       "id": "7102",
+       "n": "Gamba Osaka",
+       "p": 18,
+       "gd": -7,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "7111",
+       "n": "JEF Utd Chiba",
+       "p": 18,
+       "gd": -9,
+       "gf": 22,
+       "pts": 19
+      },
+      {
+       "id": "131701",
+       "n": "Mito Hollyhock",
+       "p": 18,
+       "gd": -11,
+       "gf": 17,
+       "pts": 19
+      },
+      {
+       "id": "7109",
+       "n": "Cerezo Osaka",
+       "p": 19,
+       "gd": -16,
+       "gf": 21,
+       "pts": 19
+      },
+      {
+       "id": "3393",
+       "n": "Tokyo Verdy",
+       "p": 19,
+       "gd": -14,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "19001",
+       "n": "V-Varen",
+       "p": 18,
+       "gd": -7,
+       "gf": 20,
+       "pts": 15
+      },
+      {
+       "id": "7107",
+       "n": "A Fukuoka",
+       "p": 18,
+       "gd": -15,
+       "gf": 15,
+       "pts": 8
       }
-     ],
-     "note": "Season series: first meeting"
+     ]
     }
    },
    "th": {
-    "tag": "NBA",
+    "tag": "J1 League",
     "headline": [
-     "15-9 v 14-9"
+     "11th v 15th",
+     "3 points apart"
     ]
    }
   },
@@ -312,50 +450,188 @@
    }
   },
   "6": {
-   "league": "nhl",
-   "event": "401892921",
-   "note": "Seattle Kraken vs Nashville Predators, 2026-12-13T03:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "league": "jpn",
+   "event": "401877505",
+   "note": "Sanfrecce Hiroshima vs Kashima Antlers, 2026-12-13T05:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
    "angle": {
-    "tag": "NHL",
-    "strap": "Kraken 14-13-3, Predators 16-9-7",
+    "tag": "J1 League",
+    "strap": "5th v 8th in the J1 League",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "J1 League · as it stands",
+     "h": "7114",
+     "a": "7115",
      "rows": [
       {
-       "k": "Record",
-       "h": "14-13-3",
-       "a": "16-9-7"
+       "id": "3384",
+       "n": "Tokyo",
+       "p": 18,
+       "gd": 29,
+       "gf": 40,
+       "pts": 41
       },
       {
-       "k": "West seed",
-       "h": "12th",
-       "a": "6th"
+       "id": "22167",
+       "n": "Machida Zelvia",
+       "p": 18,
+       "gd": 24,
+       "gf": 37,
+       "pts": 37
       },
       {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W1"
+       "id": "7476",
+       "n": "Kashiwa",
+       "p": 17,
+       "gd": 13,
+       "gf": 35,
+       "pts": 37
       },
       {
-       "k": "Last 10",
-       "h": "4-4-2",
-       "a": "5-3-2"
+       "id": "7477",
+       "n": "Vissel Kobe",
+       "p": 18,
+       "gd": 10,
+       "gf": 30,
+       "pts": 33
       },
       {
-       "k": "Last 5",
-       "h": "WLWLL",
-       "a": "WLLLW"
+       "id": "7114",
+       "n": "Sanfreece",
+       "p": 18,
+       "gd": 19,
+       "gf": 37,
+       "pts": 32
+      },
+      {
+       "id": "7116",
+       "n": "Yokohama FM",
+       "p": 18,
+       "gd": 7,
+       "gf": 26,
+       "pts": 28
+      },
+      {
+       "id": "7112",
+       "n": "Kawasaki",
+       "p": 18,
+       "gd": 4,
+       "gf": 32,
+       "pts": 28
+      },
+      {
+       "id": "7115",
+       "n": "Kashima",
+       "p": 17,
+       "gd": 4,
+       "gf": 33,
+       "pts": 25
+      },
+      {
+       "id": "22522",
+       "n": "Okayama",
+       "p": 18,
+       "gd": -3,
+       "gf": 21,
+       "pts": 25
+      },
+      {
+       "id": "3385",
+       "n": "Urawa Reds",
+       "p": 18,
+       "gd": -8,
+       "gf": 26,
+       "pts": 24
+      },
+      {
+       "id": "21361",
+       "n": "Kyoto Sanga",
+       "p": 17,
+       "gd": -1,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "7108",
+       "n": "Nagoya",
+       "p": 18,
+       "gd": -6,
+       "gf": 18,
+       "pts": 22
+      },
+      {
+       "id": "7104",
+       "n": "Shimizu",
+       "p": 19,
+       "gd": -13,
+       "gf": 17,
+       "pts": 22
+      },
+      {
+       "id": "7102",
+       "n": "Gamba Osaka",
+       "p": 18,
+       "gd": -7,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "7111",
+       "n": "JEF Utd Chiba",
+       "p": 18,
+       "gd": -9,
+       "gf": 22,
+       "pts": 19
+      },
+      {
+       "id": "131701",
+       "n": "Mito Hollyhock",
+       "p": 18,
+       "gd": -11,
+       "gf": 17,
+       "pts": 19
+      },
+      {
+       "id": "7109",
+       "n": "Cerezo Osaka",
+       "p": 19,
+       "gd": -16,
+       "gf": 21,
+       "pts": 19
+      },
+      {
+       "id": "3393",
+       "n": "Tokyo Verdy",
+       "p": 19,
+       "gd": -14,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "19001",
+       "n": "V-Varen",
+       "p": 18,
+       "gd": -7,
+       "gf": 20,
+       "pts": 15
+      },
+      {
+       "id": "7107",
+       "n": "A Fukuoka",
+       "p": 18,
+       "gd": -15,
+       "gf": 15,
+       "pts": 8
       }
      ]
     }
    },
    "th": {
-    "tag": "NHL",
+    "tag": "J1 League",
     "headline": [
-     "14-13-3 v 16-9-7",
-     "12th v 6th in the West"
+     "5th v 8th",
+     "7 points apart"
     ]
    }
   },
@@ -578,6 +854,192 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps"
   },
+  "11": {
+   "league": "jpn",
+   "event": "401877508",
+   "note": "Urawa Red Diamonds vs Kawasaki Frontale, 2026-12-13T06:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "angle": {
+    "tag": "J1 League",
+    "strap": "10th v 7th in the J1 League",
+    "mod": {
+     "type": "table",
+     "title": "J1 League · as it stands",
+     "h": "3385",
+     "a": "7112",
+     "rows": [
+      {
+       "id": "3384",
+       "n": "Tokyo",
+       "p": 18,
+       "gd": 29,
+       "gf": 40,
+       "pts": 41
+      },
+      {
+       "id": "22167",
+       "n": "Machida Zelvia",
+       "p": 18,
+       "gd": 24,
+       "gf": 37,
+       "pts": 37
+      },
+      {
+       "id": "7476",
+       "n": "Kashiwa",
+       "p": 17,
+       "gd": 13,
+       "gf": 35,
+       "pts": 37
+      },
+      {
+       "id": "7477",
+       "n": "Vissel Kobe",
+       "p": 18,
+       "gd": 10,
+       "gf": 30,
+       "pts": 33
+      },
+      {
+       "id": "7114",
+       "n": "Sanfreece",
+       "p": 18,
+       "gd": 19,
+       "gf": 37,
+       "pts": 32
+      },
+      {
+       "id": "7116",
+       "n": "Yokohama FM",
+       "p": 18,
+       "gd": 7,
+       "gf": 26,
+       "pts": 28
+      },
+      {
+       "id": "7112",
+       "n": "Kawasaki",
+       "p": 18,
+       "gd": 4,
+       "gf": 32,
+       "pts": 28
+      },
+      {
+       "id": "7115",
+       "n": "Kashima",
+       "p": 17,
+       "gd": 4,
+       "gf": 33,
+       "pts": 25
+      },
+      {
+       "id": "22522",
+       "n": "Okayama",
+       "p": 18,
+       "gd": -3,
+       "gf": 21,
+       "pts": 25
+      },
+      {
+       "id": "3385",
+       "n": "Urawa Reds",
+       "p": 18,
+       "gd": -8,
+       "gf": 26,
+       "pts": 24
+      },
+      {
+       "id": "21361",
+       "n": "Kyoto Sanga",
+       "p": 17,
+       "gd": -1,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "7108",
+       "n": "Nagoya",
+       "p": 18,
+       "gd": -6,
+       "gf": 18,
+       "pts": 22
+      },
+      {
+       "id": "7104",
+       "n": "Shimizu",
+       "p": 19,
+       "gd": -13,
+       "gf": 17,
+       "pts": 22
+      },
+      {
+       "id": "7102",
+       "n": "Gamba Osaka",
+       "p": 18,
+       "gd": -7,
+       "gf": 19,
+       "pts": 19
+      },
+      {
+       "id": "7111",
+       "n": "JEF Utd Chiba",
+       "p": 18,
+       "gd": -9,
+       "gf": 22,
+       "pts": 19
+      },
+      {
+       "id": "131701",
+       "n": "Mito Hollyhock",
+       "p": 18,
+       "gd": -11,
+       "gf": 17,
+       "pts": 19
+      },
+      {
+       "id": "7109",
+       "n": "Cerezo Osaka",
+       "p": 19,
+       "gd": -16,
+       "gf": 21,
+       "pts": 19
+      },
+      {
+       "id": "3393",
+       "n": "Tokyo Verdy",
+       "p": 19,
+       "gd": -14,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "19001",
+       "n": "V-Varen",
+       "p": 18,
+       "gd": -7,
+       "gf": 20,
+       "pts": 15
+      },
+      {
+       "id": "7107",
+       "n": "A Fukuoka",
+       "p": 18,
+       "gd": -15,
+       "gf": 15,
+       "pts": 8
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "J1 League",
+    "headline": [
+     "10th v 7th",
+     "4 points apart"
+    ]
+   }
+  },
   "14": {
    "league": "aleague",
    "event": "401892123",
@@ -724,54 +1186,6 @@
     "aid": "12128",
     "fx": "4436467",
     "lg": "J2 League"
-   }
-  },
-  "19": {
-   "league": "nhl",
-   "event": "401892920",
-   "note": "Los Angeles Kings vs Vancouver Canucks, 2026-12-13T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Canucks have lost nine in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-14-2",
-       "a": "6-26-2"
-      },
-      {
-       "k": "West seed",
-       "h": "14th",
-       "a": "16th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L9"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3-0",
-       "a": "1-8-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWL",
-       "a": "LLLLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Nine defeats in a row",
-     "can the Canucks end it?"
-    ]
    }
   },
   "20": {
@@ -1804,7 +2218,7 @@
   "1232": "gre:9",
   "1265": "serieb:9",
   "1269": "seriea:9",
-  "1271": "jpn:5",
+  "1271": "jpn:6",
   "1322": "eredivisie:9",
   "1352": "por:9",
   "1368": "ksa:9",
