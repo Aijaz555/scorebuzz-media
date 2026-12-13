@@ -33,9 +33,10 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
     const sides = (s) => s.split(' vs ').map((x) => x.split(' ').filter((w) => w && w !== 'w').map((w) => (w === 'utd' ? 'united' : w)));
     // initials count too: "PSG vs Paris FC" is "Paris Saint-Germain vs Paris FC" (12 Dec 2026, Slot 1 was missed by the backup go-live)
         // short forms count too: "Man City vs Chelsea" is "Manchester City vs Chelsea" (12 Dec 2026, Slot 10 was not found at kick-off minus 15)
-    // a word may also be the initials of words in a row: "CC Mariners" is "Central Coast Mariners" (13 Dec 2026, Slot 10 not found)
+    // a word may also be the initials of words in a row: "CC Mariners" is "Central Coast Mariners" (13 Dec 2026, Slot 10 not found);
+    // and a plural short name: "Urawa Reds" is "Urawa Red Diamonds" (13 Dec 2026, Slot 11)
     const ini = (w, b) => w.length >= 2 && b.some((_, i) => b.slice(i, i + w.length).map((x) => x[0]).join('') === w);
-    const sub = (a, b) => a.length > 0 && (a.every((w) => b.includes(w) || (w.length >= 3 && b.some((x) => x.startsWith(w))) || ini(w, b)) || (a.length === 1 && a[0].length > 1 && a[0] === b.map((w) => w[0]).join('')));
+    const sub = (a, b) => a.length > 0 && (a.every((w) => b.includes(w) || (w.length >= 3 && b.some((x) => x.startsWith(w) || (x.length >= 3 && w === x + 's'))) || ini(w, b)) || (a.length === 1 && a[0].length > 1 && a[0] === b.map((w) => w[0]).join('')));
     // the capitals title style starts "✅ LIVE | A VS B LIVE SCORE ...": drop that leading "live" before matching
     const same = (title) => { const t = norm(title).replace(/^live /, ''); if (t.startsWith(g.match)) return true;
       const h = sides(norm(String(title).split(/live score/i)[0]).replace(/^live /, '')), m = sides(g.match);
