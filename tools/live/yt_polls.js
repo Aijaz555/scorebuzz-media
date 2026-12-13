@@ -25,7 +25,7 @@ function pollFor(title, ref) {
   if (!m) return null;
   const a = m[1].trim(), b = m[2].trim();
   if (!a || !b) return null;
-  const us = /^(nfl|nba|nhl|mlb|ncaaf|wnba)$/i.test(ref || '') || /\b(NFL|NBA|NHL|MLB|NCAA\w*|WNBA)\b/i.test(title);
+  const us = /^(nfl|nba|nhl|mlb|ncaaf|wnba|fcs|ncaad2|ncaab|pwhl)$/i.test(ref || '') || /\b(NFL|NBA|NHL|MLB|NCAA\w*|WNBA)\b/i.test(title);
   const opts = !us && (ref || SOCCER.test(title)) ? [a, 'Draw', b] : [a, b];
   return { questionText: cut(`Who wins? ${a} vs ${b}`, 100), options: opts.map((o) => ({ optionText: cut(o, 30) })) };
 }

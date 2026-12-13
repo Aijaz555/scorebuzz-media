@@ -11,7 +11,16 @@ const LEAGUES = {
   nba: { path: 'basketball/nba', label: 'NBA', sport: 'nba', periods: 4, otLabel: 'OT' },
   nfl: { path: 'football/nfl', label: 'NFL', sport: 'nfl', periods: 4, otLabel: 'OT' },
   nhl: { path: 'hockey/nhl', label: 'NHL', sport: 'nhl', periods: 3, otLabel: 'OT' },
-  ncaaf: { path: 'football/college-football', label: 'NCAAF', sport: 'nfl', periods: 4, otLabel: 'OT' },
+  ncaaf: { path: 'football/college-football', qs: 'groups=80', label: 'NCAAF', sport: 'nfl', periods: 4, otLabel: 'OT' },
+  // owner, 13 Dec 2026 ("like NCAA men's soccer find more US, CA sports where the competition is low and we get good views ...
+  // yes add all these 4 and cover with good streams, scorecard and whatever data we have"): the lower college football
+  // divisions (ESPN's group 81 = FCS, 57 = Division II/III), men's college basketball (group 50 = all of Division I) and the
+  // PWHL. `qs` is added to every scoreboard request of the league; `note: 1` puts the game's own name (bowl, play-off round)
+  // in the title's league tag when ESPN gives one.
+  fcs: { path: 'football/college-football', qs: 'groups=81', label: 'FCS', name: 'FCS Football', sport: 'nfl', periods: 4, otLabel: 'OT' },
+  ncaad2: { path: 'football/college-football', qs: 'groups=57', label: 'NCAA DIVISION II', name: 'Division II Football', sport: 'nfl', periods: 4, otLabel: 'OT' },
+  ncaab: { path: 'basketball/mens-college-basketball', qs: 'groups=50&limit=400', label: 'NCAAM', name: 'College Basketball', sport: 'nba', periods: 2, otLabel: 'OT' },
+  pwhl: { path: 'hockey/pwhl', label: 'PWHL', sport: 'nhl', periods: 3, otLabel: 'OT' },
   mlb: { path: 'baseball/mlb', label: 'MLB', sport: 'mlb', periods: 9, otLabel: 'X' },
   epl: { path: 'soccer/eng.1', label: 'PREMIER LEAGUE', name: 'Premier League', sport: 'football', periods: 2, soccer: true },
   ucl: { path: 'soccer/uefa.champions', label: 'CHAMPIONS LEAGUE', name: 'Champions League', sport: 'football', periods: 2, soccer: true },
@@ -148,7 +157,8 @@ async function scoreboard(league, date) {
   const L = LEAGUES[league];
   if (!L) throw new Error(`unknown league ${league}. Use one of: ${Object.keys(LEAGUES).join(', ')}`);
   if (MOCK) return mock(league).scoreboard;
-  return getJSON(`${BASE}/${L.path}/scoreboard${date ? `?dates=${date}` : ''}`);
+  const qs = [date ? `dates=${date}` : '', L.qs || ''].filter(Boolean).join('&');
+  return getJSON(`${BASE}/${L.path}/scoreboard${qs ? `?${qs}` : ''}`);
 }
 
 async function summary(league, eventId) {
@@ -617,6 +627,8 @@ async function game(league, eventId) {
   };
 }
 
+const COLLEGE = ['ncaaf', 'fcs', 'ncaad2', 'ncaab'];
+const slugify = (n) => String(n || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 // Today's games for a league, with a ready-made YouTube title and description.
 async function list(league, date) {
   const L = LEAGUES[league];
@@ -631,6 +643,9 @@ async function list(league, date) {
     // matching the scoreboard (home on the left).
     const [t1, t2] = [h, a];
     const week = e.week?.number || sb.week?.number;
+    // college football's bowls and play-off rounds: the game's own name is what people search ("gasparilla bowl live"), so it
+    // leads the description; the title keeps the short league tag
+    const note = String(c.notes?.[0]?.headline || '').replace(/\s+/g, ' ').trim();
     const tag = league === 'nfl' && week ? `NFL Week ${week}` : L.name || L.label;
     // Owner (22 Nov 2026), after vidIQ keyword research: people search "<team> vs <team> live" with the short names
     // ("madrid vs barcelona live"), and almost nobody searches "live scoreboard". So the short matchup + "Live Score" leads,
@@ -639,12 +654,16 @@ async function list(league, date) {
     // (24 Nov 2026, UCL night: owner asked for SEO-clean titles on every stream)
     // youth tournaments (owner, 8 Dec 2026: U-17 World Cup): people search "spain u17 vs senegal u17", so keep the "U17"
     const W = L.women ? ' (W)' : ''; // owner, 8 Dec 2026: women's leagues show "(W)" after each team, as viewers search
-    const nick = (t) => { if (league === 'u17wc') return String(t.displayName || t.name || t.shortDisplayName).trim(); const s = (t.shortDisplayName || t.name || t.displayName).trim(); return W ? (/^[A-Z]\.? \S/.test(s) ? (t.displayName || t.name || s) : s) + W : /^[A-Z]\.? \S/.test(s) ? (t.displayName || t.name || s) : s; };
+    const nick = (t) => { if (league === 'u17wc' || league === 'pwhl') return String(t.displayName || t.name || t.shortDisplayName).trim();      /* PWHL: "Ottawa Charge", the nickname alone is not searched yet */
+      if (COLLEGE.includes(league)) { const c = String(t.shortDisplayName || t.location || t.displayName).trim(); return /^[A-Z]\.? \S/.test(c) ? String(t.location || t.displayName).trim() : c; }      /* colleges: "S Dakota St" → "South Dakota State", never the mascot */
+      const s = (t.shortDisplayName || t.name || t.displayName).trim(); return W ? (/^[A-Z]\.? \S/.test(s) ? (t.displayName || t.name || s) : s) + W : /^[A-Z]\.? \S/.test(s) ? (t.displayName || t.name || s) : s; };
     const title = `${nick(t1)} vs ${nick(t2)} Live Score | ${tag} Live Scoreboard`;
     const v = c.venue || {};
     const place = [v.fullName, [v.address?.city, v.address?.state || v.address?.country].filter(Boolean).join(', ')].filter(Boolean).join(', ');
     return {
-      league, id: e.id, start: e.date, state: e.status?.type?.state, status: e.status?.type?.name || '',
+      league, id: e.id, start: e.date, state: e.status?.type?.state, status: e.status?.type?.name || '', note,
+      // the game's page on scorebuzz.net is "<home>-vs-<away>-<id>" from ESPN's short names (docs/live/app.html sbUrl)
+      site: `${slugify(h.shortDisplayName || h.name || h.displayName)}-vs-${slugify(a.shortDisplayName || a.name || a.displayName)}-${e.id}`,
       abbrs: [a.abbreviation, h.abbreviation].filter(Boolean),
       // best (lowest) top-25 ranking of the two teams, college only (99 = unranked)
       rank: Math.min(...c.competitors.map((x) => x.curatedRank?.current || 99).map((r) => (r > 0 && r < 26 ? r : 99))),
@@ -655,8 +674,8 @@ async function list(league, date) {
       title: title.length > 100 ? `${nick(t1)} vs ${nick(t2)} Live Score | ${tag}` : title,
       description: [
         // first line = the phrases people search for a game ("<a> vs <b> live", "... live score", "... today"); YouTube shows it under the title
-        `${nick(t1)} vs ${nick(t2)} live score today (${tag})`,
-        `${tag} Live Scoreboard`,
+        `${nick(t1)} vs ${nick(t2)} live score today (${note && L.sport !== 'football' && !L.soccer ? `${note}, ${tag}` : tag})`,
+        `${note && !L.soccer ? `${note} · ` : ''}${tag} Live Scoreboard`,
         L.soccer ? `${h.displayName} vs ${a.displayName} ${L.name || L.label} Live Scoreboard` : `${a.displayName} @ ${h.displayName} ${L.name || L.label} Live Scoreboard`,
         place,
         // (24 Nov 2026) no repeated "X vs Y live · X vs Y" when the short and full names are the same

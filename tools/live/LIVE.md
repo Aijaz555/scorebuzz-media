@@ -1557,3 +1557,37 @@ normal (late start or no data yet), after that the planner stops the stream by i
 - 13 Dec 2026 08:43 UTC run: backup go-live DUE at start (Slots 1, 2, 10, 12: already live); the same run put Slot 3 Yangon City-Dagon (Extra, manual) live 08:48 (owner had not clicked). Planner had no actions at first. Thumbnails Slots 4, 20 (live since 08:30, set ~08:46), 3 (08:46), 9 (08:05 → 09:05, ~5 min). Streamcheck Slots 1, 2, 4, 5, 6, 8, 10, 12, 14, 15, 17, 20 correct. Prechecks Slots 4, 20, 9 ok. End watch stopped Slot 5 Shatin-Southern District 08:56 (~3 min after FT), Slot 1 Donggala-Persipani 09:03 (no live data), Slot 6 Hang Yuen-Kaohsiung 09:11 (~3 min after FT); re-plans scheduled Slot 11 Lazio-AS Roma (Serie A, main, manual) 10:30 and Slot 5 PSV-Telstar (Eredivisie, Extra) 10:45.
 - 13 Dec 2026 09:42 UTC run: backup go-live DUE at start (Slots 2, 3, 10, 12): "no waiting broadcast" (all already live). Planner had no actions at first. Streamcheck Slots 2, 3, 4, 8, 9, 10, 12, 14, 15, 17, 20 correct (custom thumbnails, matchups right). Slot 7 Kocaelispor-Genclerbirligi live 10:00, thumbnail 10:02; precheck ok (LIVE, no error; preview = custom thumbnail). End watch stopped Slot 14 Western Sydney-Wellington 10:01, Slot 2 Taichung-Taipower 10:06, Slot 15 PSBS-Balikpapan 10:32, Slots 10 Ngada-Pasuruan, 12 Hong Kong FC-Kowloon City 10:33 (~3 min after FT each). Re-plans: started Slot 6 Thanh Hoa-Ho Chi Minh (V.League 1, main), Slot 14 Ho Chi Minh City-Long An (V.League 2, main), Slot 15 Spartak Varna-Dobrudzha (Bulgarian Cup, main), Slot 10 Eastern AA-Kitchee (HK, Extra, manual: backup go-live WENT LIVE 10:39); scheduled Slot 1 Senegal U17-France U17 (U-17 WC, main, manual) 11:30, Slot 2 Atlético-Valencia (LaLiga, main, manual) 12:00, ScoreBuzz Main Eibar-Gijón (LaLiga2, Extra) 12:30. Slot 11 Lazio-Roma (main, manual) waiting from 10:30: waitalert 10:31, thumbnail 10:31; its backup go-live (11:15) falls to the next run. Slot 6 thumbnail: live_thumbs run 10:04 set it (second login) but failed on the done.json push; recorded by hand. Feed news: sb38001, sb18885, sb37798, sb37890 now get streams.
 - 13 Dec 2026 10:42 UTC run: backup go-live DUE at start (Slots 3, 10): "no waiting broadcast" (already live); run 11:18 WENT LIVE Slot 11 Lazio-AS Roma (owner had not clicked). Planner had no actions at first (16/16). Streamcheck Slots 3, 4, 6, 7, 9, 10, 14, 15, 20 correct (custom thumbnails, matchups right). Precheck Slot 5 PSV-Telstar ok (LIVE, custom thumbnail). End watch: Slots 8 Java Utd-PSM, 17 Kirivong-Boeung Ket had already ended on their planned duration (10:45); stopped Slots 3 Yangon-Dagon, 4 Timisoara-Slatina, 20 Hantharwady-Ayeyawady 11:08, Slot 9 Hertha Wels-St. Polten 11:28 (~3 min after FT). Re-plans: Slot 8 Bochum-Heidenheim scheduled 12:00 (Extra) then gave way; Slot 4 Bangkok Utd-Chonburi (Thai L1, Extra) started 11:09; EPL Arsenal-Bournemouth (3), Sunderland-Forest (12), Brighton-Everton (13), Serie A Inter-Torino (16) scheduled 13:00 main (manual); Ligue 1 Lorient-Lille (9, Extra) 13:30. Thumbnails Slots 5 (~2 min after live), 4 (~3 min). Waiting alert sent 11:31 for Slot 1 Senegal U17-France U17.
+
+## US college football, FCS / Division II, men's college basketball and the PWHL (13 Dec 2026)
+Owner, 13 Dec 2026 17:44 PKT: "like NCAA men's soccer find more US, CA, sports where the competition is low and we get good
+views", then 17:51 PKT: "yes add all these 4 and cover with good streams. scorecard and whatever data we have".
+What other channels' score streams got that week (YouTube search, 13 Dec): Navy v Army 148,000 and 130,000, Georgia v Texas
+555,000, FCS play-off games 331-4,513, ranked college basketball games 2,600-16,600, PWHL 173-3,856 (one channel only).
+
+| key | ESPN | which games | rank in the planner | screen |
+|---|---|---|---|---|
+| `ncaaf` | football/college-football `groups=80` | every bowl and play-off game (`ncaafTop: 99`; set it back to 10 before the regular season) | normal league, right after `nba` | NFL screen, site tracker |
+| `fcs` | same, `groups=81` | FCS play-offs (semi-finals 19-20 Dec, final 11 Jan) and the Celebration Bowl | normal league, after `ncaaf` | NFL screen, site tracker |
+| `ncaad2` | same, `groups=57` | Division II (final 19 Dec) | normal league, after `fcs` | NFL screen, built-in field (no site page) |
+| `ncaab` | basketball/mens-college-basketball `groups=50&limit=400` | only games with a team ranked 25 or better (`rankTop: {"ncaab": 25}`) | free-slot league in `fillTop` | NBA screen with halves (H1 / H2); built-in court for now (`siteTrackerOff: ["ncaab"]`) |
+| `pwhl` | hockey/pwhl | every game | free-slot league in `fillTop` | NHL screen; see below |
+
+- **Code.** `tools/live/feed.js` (`qs` = the group added to every scoreboard request; `note` = the bowl / round name, shown in the
+  page's league chip and in the description; `site` = the game's page slug on scorebuzz.net), `docs/live/app.html` (same
+  leagues; `SB_LEAGUE` has `fcs` and `ncaab`), `plan_streams.js` (`rankTop`, no stream for "TBA vs TBA", HEAD request for the
+  site page before a college stream starts: no page = `sbtrk: 0` on the slot = built-in court / field), `angle.js` and
+  `live_thumbs.js` (colleges by school name, never the mascot; PWHL by full club name), `check_trackers.py` (fcs, ncaab),
+  `yt_tags.js`, `yt_polls.js`. Music and stream length follow the sport (ncaab 2.75 h, pwhl = nhl, fcs / ncaad2 = ncaaf).
+- **What ESPN has.** College football and college basketball: everything the NFL / NBA screens use (play-by-play, leaders, team
+  stats, win probability). PWHL: ONLY the score, period scores, records, the standings and each team's schedule: no
+  play-by-play, no players, no team stats. So a PWHL stream shows the league table in the centre, each team's last three
+  results and season line at the sides and both teams' next game at the bottom (`extra: 1` in app.html, `loadExtra`); the
+  countdown stays before the game.
+- **Titles.** "<School> vs <School> Live Score | NCAAF Live Scoreboard" (also "FCS Football", "Division II Football",
+  "College Basketball", "PWHL"). The bowl or round leads the description.
+- **Still to check on a live game:** the website's tracker for college basketball inside the stream page (then remove
+  `"siteTrackerOff": ["ncaab"]`), and whether our own hockey feed gives PWHL games a tracker.
+- **Slots.** These do not change the limits or the never-miss rules: on an NFL Sunday or a full NHL night the free-slot leagues
+  (ncaab, pwhl) get nothing, and college football comes after NFL, NHL and NBA.
+
+FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is correct for these leagues when the site has no page.

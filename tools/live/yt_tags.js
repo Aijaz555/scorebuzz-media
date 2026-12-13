@@ -9,6 +9,7 @@ const API = 'https://www.googleapis.com/youtube/v3';
 // [title pattern, league tag, short tag, football (soccer)?]
 const LEAGUES = [
   [/\bNBA\b/i, 'nba', 'nba', 0], [/\bNHL\b/i, 'nhl', 'nhl', 0], [/\bNFL\b(?:\s+Week\s+\d+)?/i, 'nfl', 'nfl', 0],
+  [/\bFCS\b/i, 'fcs football', 'fcs playoffs', 0], [/division ii football/i, 'division ii football', 'd2 football', 0], [/\bPWHL\b/i, 'pwhl', 'womens hockey', 0],
   [/\bNCAAF\b|college football/i, 'college football', 'ncaaf', 0], [/\bNCAAB\b|college basketball/i, 'college basketball', 'ncaab', 0],
   [/\bMLB\b/i, 'mlb', 'mlb', 0], [/\bMLS\b/i, 'mls', 'mls', 1], [/premier league|\bEPL\b/i, 'premier league', 'epl', 1],
   [/afc champions league/i, 'afc champions league', 'acl', 1], [/conference league/i, 'conference league', 'uecl', 1], [/liga mx/i, 'liga mx', 'liga mx', 1],

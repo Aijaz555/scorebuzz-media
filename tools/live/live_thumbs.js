@@ -21,6 +21,8 @@ const LEAGUES = {
   seriea: ['soccer/ita.1', 'Serie A', 'football'], bundesliga: ['soccer/ger.1', 'Bundesliga', 'football'],
   ligue1: ['soccer/fra.1', 'Ligue 1', 'football'], mls: ['soccer/usa.1', 'MLS', 'football'],
   nfl: ['football/nfl', 'NFL', 'nfl'], ncaaf: ['football/college-football', 'College Football', 'nfl'],
+  fcs: ['football/college-football', 'FCS Football', 'nfl'], ncaad2: ['football/college-football', 'Division II Football', 'nfl'],
+  ncaab: ['basketball/mens-college-basketball', 'College Basketball', 'nba'], pwhl: ['hockey/pwhl', 'PWHL', 'nhl'],
   nba: ['basketball/nba', 'NBA', 'nba'], nhl: ['hockey/nhl', 'NHL', 'nhl'], mlb: ['baseball/mlb', 'MLB', 'mlb'],
 };
 
@@ -60,7 +62,7 @@ const LEAGUES = {
     // logo for a team-colour background: ESPN's "primary_logo_on_primary_color" when there is one, else the dark variant
     const relLogo = (t, ...rels) => (t.logos || []).find((l) => rels.every((r) => (l.rel || []).includes(r)))?.href;
     const onColor = (t) => relLogo(t, 'primary_logo_on_primary_color') || relLogo(t, 'dark') || undefined;
-    const side = (t) => ({ logoOnColor: onColor(t), name: short(t), abbr: t.abbreviation, logo: (t.logos && t.logos[0] && t.logos[0].href) || t.logo, color: t.color, alternateColor: t.alternateColor, city: soccer ? '' : (t.location || ''), nick: soccer ? short(t) : (t.name || short(t)) });
+    const side = (t) => ({ logoOnColor: onColor(t), name: short(t), abbr: t.abbreviation, logo: (t.logos && t.logos[0] && t.logos[0].href) || t.logo, color: t.color, alternateColor: t.alternateColor, city: soccer ? '' : (t.location || ''), nick: soccer ? short(t) : ['ncaaf', 'fcs', 'ncaad2', 'ncaab'].includes(sl.league) ? (t.location || short(t)) : (t.name || short(t)) });      // colleges: the school ("Texas Tech"), not the mascot
     // soccer lists home first; US sports away first ("Away at Home"), the card shows them left to right
     const [L, R] = soccer ? [home, away] : [away, home];
     // a slot with an angle (tools/live/angle.js) gets the "story" card: this game's own headline in the league's colours

@@ -27,12 +27,15 @@ DRY = "--dry" in sys.argv
 ESPN = {"epl": "soccer/eng.1", "ucl": "soccer/uefa.champions", "uel": "soccer/uefa.europa", "unl": "soccer/uefa.nations", "bra": "soccer/bra.1", "laliga": "soccer/esp.1",
         "seriea": "soccer/ita.1", "bundesliga": "soccer/ger.1", "ligue1": "soccer/fra.1", "mls": "soccer/usa.1",
         "nba": "basketball/nba", "nfl": "football/nfl", "ncaaf": "football/college-football", "nhl": "hockey/nhl",
-        "mlb": "baseball/mlb"}
+        "mlb": "baseball/mlb",
+        # 13 Dec 2026: FCS play-offs and men's college basketball also show the website's tracker
+        "fcs": "football/college-football", "ncaab": "basketball/mens-college-basketball"}
+QS = {"ncaaf": "?groups=80&limit=100", "fcs": "?groups=81&limit=100", "ncaab": "?groups=50&limit=400"}
 # must match SB_LEAGUE in tools/live/overlay.html (leagues whose streams show the website's tracker)
 SITE = {"epl": "football/english-premier-league", "ucl": "football/champions-league", "uel": "football/europa-league", "unl": "football/uefa-nations-league", "bra": "football/brasileirao",
         "laliga": "football/la-liga", "seriea": "football/serie-a", "bundesliga": "football/bundesliga",
         "ligue1": "football/ligue-1", "mls": "football/mls", "nba": "basketball/nba", "nfl": "american-football/nfl",
-        "ncaaf": "american-football/college-football",
+        "ncaaf": "american-football/college-football", "fcs": "american-football/college-football", "ncaab": "basketball/ncaa-basketball",
         "nhl": "ice-hockey/nhl"}
 BAD_TEXT = re.compile(r"loading|unavailable|not available|no data|error", re.I)
 
@@ -57,7 +60,7 @@ def short_names(league):
     """team id -> ESPN shortDisplayName (the site's URL slug: "Pacers", "Ole Miss", "Philadelphia"); the summary lacks it"""
     if league not in SB:
         try:
-            j = get(f"https://site.api.espn.com/apis/site/v2/sports/{ESPN[league]}/scoreboard" + ("?groups=80&limit=100" if league == "ncaaf" else ""))
+            j = get(f"https://site.api.espn.com/apis/site/v2/sports/{ESPN[league]}/scoreboard" + QS.get(league, ""))
             SB[league] = {str(x["team"]["id"]): x["team"].get("shortDisplayName") for e in j.get("events", []) for x in e["competitions"][0]["competitors"]}
         except Exception:
             SB[league] = {}

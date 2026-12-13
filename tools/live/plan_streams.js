@@ -67,14 +67,14 @@ const iso = (t) => new Date(t).toISOString().replace(/\.\d+Z$/, 'Z');
 const favs = (settings.teams || []).map((t) => String(t).toUpperCase());
 
 function hoursFor(league) {
-  return cfg.hours[league] ?? (feed.LEAGUES[league]?.soccer ? cfg.hours.soccer : 3.5);
+  return cfg.hours[league] ?? (feed.LEAGUES[league]?.soccer ? cfg.hours.soccer : cfg.hours[{ fcs: 'ncaaf', ncaad2: 'ncaaf', pwhl: 'nhl' }[league]] ?? (league === 'ncaab' ? 2.75 : 3.5));
 }
 
 // per-sport music (playlists listed in music.ordered keep their order): a freshly shuffled copy of that sport's playlist for the project's Music layer
 function musicFor(g, key) {
   const M = settings.music || {};
   const sport = feed.LEAGUES[g.league]?.soccer ? 'soccer' : g.league;
-  const pl = (M.sports || {})[sport];
+  const pl = (M.sports || {})[sport] || (M.sports || {})[feed.LEAGUES[g.league]?.sport];      // a league without its own entry uses its sport's (ncaab → nba, pwhl → nhl)
   const list = Object.entries((M.playlists || {})[pl] || {});
   if (!(M.ordered || []).includes(pl)) for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
   const layerId = (M.layers || {})[key];
@@ -250,6 +250,10 @@ async function games(extra) {
   const want = [...all.values()].filter((g) => {
     if (!cfg.leagues.includes(g.league) || busy.has(`${g.league}:${g.id}`) || OFF.test(g.status)) return false;
     if (g.league === 'ncaaf' && g.rank > cfg.ncaafTop) return false;
+    // "rankTop": {"ncaab": 25} = only games with a team ranked that high or better (college basketball has 100 games a day)
+    if (cfg.rankTop && cfg.rankTop[g.league] && g.rank > cfg.rankTop[g.league]) return false;
+    // a game whose teams are not known yet ("TBA vs TBA", "TBD")
+    if (/\b(TBA|TBD)\b/.test(g.matchup)) return false;
     // our own feed: not a game ESPN streams, not one that is postponed / suspended, and once it is 10 minutes old only with a tracker
     if (g.sb && (g.dupOf || g.sb.x || (g.state === 'in' && !g.sb.p && now - new Date(g.start).getTime() > 10 * MIN))) return false;
     // "streams": {"onlyEvents": {"<league>": [ESPN event ids]}} streams only those games of that league (e.g. top Brasileirão games)
@@ -506,7 +510,15 @@ async function games(extra) {
     const capsTitle = tt === 'caps' ? (() => { const sn = (x) => String(x).trim() + (L0.women && !/\(W\)$/.test(String(x).trim()) ? ' (W)' : '');
       const t = `✅ LIVE | ${sn(g.short[0])} VS ${sn(g.short[1])} LIVE SCORE | ${L0.name || L0.label} LIVE SCOREBOARD`.toUpperCase();
       return t.length <= 100 ? t : `✅ LIVE | ${sn(g.short[0])} VS ${sn(g.short[1])} | LIVE SCOREBOARD`.toUpperCase().slice(0, 100); })() : '';
-    setA(p.key, { league: g.league, event: g.id, note: `${g.matchup}, ${iso(kick)}`, ...(c ? { ch: c.id } : {}), ...(tt ? { tt } : {}), ...(g.sb ? { sb: { hid: g.sb.hid, aid: g.sb.aid, fx: g.sb.fx, lg: (feed.LEAGUES[g.league] || {}).name || '' } } : {}), ...(ang && ang.stream && ang.stream.strap ? { angle: ang.stream, th: { tag: ang.angle.tag, headline: ang.angle.headline } } : {}) });
+    // college leagues whose stream shows the website's tracker (docs/live/app.html SB_LEAGUE): the site does not build a page
+    // for every game, so look before the stream starts; without the page the slot carries sbtrk: 0 = built-in court / field
+    const SITE_US = { ncaaf: 'american-football/college-football', fcs: 'american-football/college-football', ncaab: 'basketball/ncaa-basketball' };
+    // "siteTrackerOff": ["ncaab"] keeps a league on the built-in court / field until its site tracker has been checked on a live game
+    let noSite = (cfg.siteTrackerOff || []).includes(g.league);
+    if (!noSite && SITE_US[g.league] && g.site) {
+      try { const r = await fetch(`https://scorebuzz.net/${SITE_US[g.league]}/${g.site}/`, { method: 'HEAD', redirect: 'manual', signal: AbortSignal.timeout(10000) }); noSite = r.status !== 200; } catch (e) { noSite = true; }
+    }
+    setA(p.key, { league: g.league, event: g.id, note: `${g.matchup}, ${iso(kick)}`, ...(c ? { ch: c.id } : {}), ...(tt ? { tt } : {}), ...(noSite ? { sbtrk: 0 } : {}), ...(g.sb ? { sb: { hid: g.sb.hid, aid: g.sb.aid, fx: g.sb.fx, lg: (feed.LEAGUES[g.league] || {}).name || '' } } : {}), ...(ang && ang.stream && ang.stream.strap ? { angle: ang.stream, th: { tag: ang.angle.tag, headline: ang.angle.headline } } : {}) });
     const music = musicFor(g, p.key);
     const descr = ang ? [angleText(ang), ...musicCredit(music), '', ref].join('\n') : `${describe(g, music)}\n\n${ref}`;
     actions.push({ type: 'assign', ...dest, projectId: p.id, project: p.name, league: g.league, event: g.id, title: capsTitle || (ang ? ang.title : g.title), angle: ang ? ang.angle.type : '', description: descr, tags: ytTags(g), category: 'Sports', durationSec: Math.min(dur, 8 * 3600 - 120), at,

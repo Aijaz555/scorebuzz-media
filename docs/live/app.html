@@ -216,6 +216,11 @@ html:has(body.light){background:#f2f2f2}
 .light .ch circle[fill="#fff"]{stroke:rgba(0,0,0,.3);stroke-width:1.5}
 .light .legend svg circle[fill="#fff"]{fill:var(--ink)}
 .light .legend svg[stroke="#fff"]{stroke:var(--ink)}
+.xt{width:100%;height:100%;padding:12px 28px;box-sizing:border-box;display:flex;flex-direction:column}.xt .xh{font-size:19px;font-weight:800;letter-spacing:3px;color:var(--mute);margin-bottom:2px}
+.xt table{width:100%;border-collapse:collapse;font-size:22px;font-weight:700}.xt th{font-size:15px;letter-spacing:2px;color:var(--mute);text-align:center;padding:2px 8px;font-weight:800}.xt td{padding:4px 8px;text-align:center;border-top:1px solid rgba(128,140,180,.22)}
+.xt td.tm{text-align:left;display:flex;align-items:center;gap:14px;white-space:nowrap}.xt td.tm img{width:30px;height:30px;object-fit:contain}.xt td.tm small{font-size:15px;color:var(--mute);letter-spacing:1px;margin-left:6px}.xt td.pts{font-size:24px;font-weight:900}
+.xt tr.me td{background:rgba(190,255,60,.16)}.light .xt tr.me td{background:rgba(40,90,220,.10)}
+.ldr.xf .c{font-weight:900;width:34px;height:34px;line-height:34px;text-align:center;border-radius:8px;color:#fff;background:#C8323C}.ldr.xf .c.w{background:#1E9E57}
 </style></head>
 <body><script>(function(){
 // Fit the 1920x1080 design to whatever window it is shown in.
@@ -262,7 +267,12 @@ const LEAGUES = {
   nba: { path: 'basketball/nba', label: 'NBA', sport: 'nba', periods: 4, otLabel: 'OT' },
   nfl: { path: 'football/nfl', label: 'NFL', sport: 'nfl', periods: 4, otLabel: 'OT' },
   nhl: { path: 'hockey/nhl', label: 'NHL', sport: 'nhl', periods: 3, otLabel: 'OT' },
-  ncaaf: { path: 'football/college-football', label: 'NCAAF', sport: 'nfl', periods: 4, otLabel: 'OT' },
+  ncaaf: { path: 'football/college-football', qs: 'groups=80', label: 'NCAAF', sport: 'nfl', periods: 4, otLabel: 'OT' },
+  // owner, 13 Dec 2026: lower college football divisions, men's college basketball and the PWHL (see tools/live/feed.js)
+  fcs: { path: 'football/college-football', qs: 'groups=81', label: 'FCS', sport: 'nfl', periods: 4, otLabel: 'OT' },
+  ncaad2: { path: 'football/college-football', qs: 'groups=57', label: 'NCAA DIVISION II', sport: 'nfl', periods: 4, otLabel: 'OT' },
+  ncaab: { path: 'basketball/mens-college-basketball', qs: 'groups=50&limit=400', label: 'NCAA BASKETBALL', sport: 'nba', periods: 2, otLabel: 'OT' },
+  pwhl: { path: 'hockey/pwhl', label: 'PWHL', sport: 'nhl', periods: 3, otLabel: 'OT', extra: 1 },
   mlb: { path: 'baseball/mlb', label: 'MLB', sport: 'mlb', periods: 9, otLabel: 'X' },
   epl: { path: 'soccer/eng.1', label: 'PREMIER LEAGUE', name: 'Premier League', sport: 'football', periods: 2, soccer: true },
   ucl: { path: 'soccer/uefa.champions', label: 'CHAMPIONS LEAGUE', name: 'Champions League', sport: 'football', periods: 2, soccer: true },
@@ -396,7 +406,8 @@ async function scoreboard(league, date) {
   const L = LEAGUES[league];
   if (!L) throw new Error(`unknown league ${league}. Use one of: ${Object.keys(LEAGUES).join(', ')}`);
   if (MOCK) return mock(league).scoreboard;
-  return getJSON(`${BASE}/${L.path}/scoreboard${date ? `?dates=${date}` : ''}`);
+  const qs = [date ? `dates=${date}` : '', L.qs || ''].filter(Boolean).join('&');
+  return getJSON(`${BASE}/${L.path}/scoreboard${qs ? `?${qs}` : ''}`);
 }
 
 async function summary(league, eventId) {
@@ -434,7 +445,7 @@ function leaders(comp) {
     for (const cat of (c.leaders || []).slice(0, 3)) {
       const top = cat.leaders?.[0];
       if (!top) continue;
-      const k = cat.abbreviation || cat.shortDisplayName || cat.name || '';
+      const k0 = cat.abbreviation || cat.shortDisplayName || cat.name || '', k = { PYDS: 'PASS', RYDS: 'RUSH', RECYDS: 'REC' }[k0] || k0;      // college football's season leaders: short labels that fit the panel
       if (!by[k]) { by[k] = { cat: k }; order.push(k); }
       let value = top.displayValue || String(top.value ?? '');
       // football season leaders come as "188/233, 2425 YDS, 25 TD, 1 INT": keep the yards so it fits the panel
@@ -478,7 +489,7 @@ function periodLabel(n, L) {
   if (!n) return '';
   if (L.sport === 'mlb') return `INN ${n}`;
   if (n > L.periods) return n - L.periods > 1 ? `OT${n - L.periods}` : 'OT';
-  return `${L.sport === 'nhl' ? 'P' : 'Q'}${n}`;
+  return `${L.sport === 'nhl' ? 'P' : L.sport === 'nba' && L.periods === 2 ? 'H' : 'Q'}${n}`;
 }
 
 // Soccer live tracker: last actions with pitch coordinates from ESPN commentary.
@@ -812,6 +823,8 @@ async function game(league, eventId) {
   return {
     league,
     label: L.label,
+    // the game's own name when ESPN gives one ("Gasparilla Bowl", "FCS Championship - Semifinals")
+    note: String(comp.notes?.[0]?.headline || '').replace(/\s+/g, ' ').trim(),
     sport: L.sport,
     soccer: !!L.soccer,
     periods: L.periods,
@@ -942,7 +955,7 @@ function phase(g) {
 function side(t, opp, g, which) {
   const done = g.state === 'post', lose = done && Number(t.score) < Number(opp.score);
   const n = Math.max(g.periods, t.lines.length);
-  const labels = Array.from({ length: n }, (_, i) => g.soccer ? (i ? '2H' : '1H') : g.sport === 'mlb' ? i + 1 : i < g.periods ? (g.sport === 'nhl' ? 'P' : 'Q') + (i + 1) : 'OT');
+  const labels = Array.from({ length: n }, (_, i) => g.soccer ? (i ? '2H' : '1H') : g.sport === 'mlb' ? i + 1 : i < g.periods ? (g.sport === 'nhl' ? 'P' : g.sport === 'nba' && g.periods === 2 ? 'H' : 'Q') + (i + 1) : 'OT');
   const cur = g.state === 'in' ? Math.min(g.period, n) - 1 : -1;
   const ls = g.sport === 'mlb' ? '' : `<div class="ls">${labels.map((l, i) => `<div class="${i === cur ? 'cur' : ''}"><b>${l}</b><span class="num">${esc(t.lines[i] ?? '–')}</span></div>`).join('')}</div>`;
   const poss = g.field && g.field.poss === t.abbr ? '<div class="poss">🏈 BALL</div>' : '';
@@ -955,7 +968,7 @@ function side(t, opp, g, which) {
     <div class="score num ${lose ? 'lose' : ''} ${flash}">${g.state === 'pre' ? '0' : esc(t.score)}</div>
     ${ls}
   </div>
-  ${g.soccer ? soccerCards(t, g, which, ldr, st) : usCards(t, g, which)}`;
+  ${g.soccer ? soccerCards(t, g, which, ldr, st) : (xOn(g) && !(g.leaders || []).length && !(g.stats || []).length ? xCards(t, g) : usCards(t, g, which))}`;
 }
 
 // football: goals + team stats (unchanged)
@@ -1137,6 +1150,57 @@ function diamond(g) {
     </div></div><div class="h cap">At bat</div>`;
 }
 
+// ---- leagues ESPN gives only the score for (PWHL, flagged extra: 1): the league table and each team's last games ----
+// ESPN has no play-by-play, player or team numbers for these games, so the panels that would be empty show what there is:
+// the standings (centre), each team's recent results and season line (sides) and both teams' next games (bottom).
+let X = null, xKey = '', xAt = 0;
+async function loadExtra(g) {
+  const L0 = FEED.LEAGUES[league]; if (!L0 || !L0.extra || !g) return;
+  const key = league + ':' + g.id; if (key === xKey && Date.now() - xAt < 5 * 60000) return; xKey = key; xAt = Date.now();
+  const J = (u) => window.fetch(u, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const B = 'https://site.api.espn.com/apis/';
+  const [st, hs, as] = await Promise.all([J(`${B}v2/sports/${L0.path}/standings`), J(`${B}site/v2/sports/${L0.path}/teams/${g.home.id}/schedule`), J(`${B}site/v2/sports/${L0.path}/teams/${g.away.id}/schedule`)]);
+  const x = { table: [], form: {}, next: {}, key };
+  const groups = st ? (st.children && st.children.length ? st.children : [st]) : [];
+  for (const ch of groups) for (const e of ((ch.standings || {}).entries || [])) {
+    const v = {}; for (const z of e.stats || []) v[z.name] = z.displayValue;
+    x.table.push({ id: String(e.team.id), name: e.team.shortDisplayName || e.team.displayName, full: e.team.displayName, abbr: e.team.abbreviation, logo: (e.team.logos || [])[0]?.href || '', grp: groups.length > 1 ? (ch.abbreviation || ch.name || '') : '', gp: v.gamesPlayed || '0', w: v.wins || '0', otw: v.OTWins || '0', otl: v.OTLosses || '0', l: v.losses || '0', pts: v.points || '0', gf: v.pointsFor || '0', ga: v.pointsAgainst || '0', diff: v.pointDifferential || '', strk: v.streak || '' });
+  }
+  x.table.sort((a, b) => Number(b.pts) - Number(a.pts) || Number(a.gp) - Number(b.gp) || parseInt(b.diff, 10) - parseInt(a.diff, 10));
+  for (const [t, d] of [[g.home, hs], [g.away, as]]) {
+    const done = [], next = [];
+    for (const e of (d && d.events) || []) {
+      const c = (e.competitions || [])[0]; if (!c || String(e.id) === String(g.id)) continue;
+      const me = c.competitors.find((z) => String(z.team.id) === String(t.id)), op = c.competitors.find((z) => z !== me); if (!me || !op) continue;
+      const sc = (z) => (z.score && typeof z.score === 'object' ? z.score.displayValue : z.score);
+      const row = { at: me.homeAway === 'home' ? 'v' : '@', opp: op.team.shortDisplayName || op.team.displayName, abbr: op.team.abbreviation, date: e.date };
+      if (c.status?.type?.state === 'post') done.push({ ...row, res: me.winner ? 'W' : 'L', sc: `${sc(me)}-${sc(op)}`, ot: /OT|SO/i.test(c.status.type.shortDetail || '') ? ' ' + (c.status.type.shortDetail.match(/OT|SO/i) || [''])[0].toUpperCase() : '' });
+      else if (c.status?.type?.state === 'pre') next.push(row);
+    }
+    x.form[t.abbr] = done.slice(-5).reverse(); x.next[t.abbr] = next.slice(0, 2);
+  }
+  X = x; if (G) render(G);
+}
+const xOn = (g) => !!(X && X.key === league + ':' + g.id);
+function xTable(g) {
+  if (!xOn(g) || !X.table.length) return '';
+  const mine = [String(g.home.id), String(g.away.id)], grp = X.table.some((r) => r.grp);
+  const rows = X.table.slice(0, 10).map((r, i) => `<tr class="${mine.includes(r.id) ? 'me' : ''}"><td class="num">${i + 1}</td><td class="tm">${r.logo ? `<img src="${esc(r.logo)}" alt="">` : ''}${esc(r.full || r.name)}${grp ? `<small>${esc(r.grp)}</small>` : ''}</td><td class="num">${esc(r.gp)}</td><td class="num">${esc(r.w)}</td><td class="num">${esc(r.otw)}</td><td class="num">${esc(r.otl)}</td><td class="num">${esc(r.l)}</td><td class="num">${esc(r.gf)}-${esc(r.ga)}</td><td class="num pts">${esc(r.pts)}</td></tr>`).join('');
+  return `<div class="xt"><div class="xh">${esc(g.label)} STANDINGS</div><table><thead><tr><th></th><th></th><th>GP</th><th>W</th><th>OTW</th><th>OTL</th><th>L</th><th>GOALS</th><th>PTS</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+function xCards(t, g) {
+  const f = X.form[t.abbr] || [], row = X.table.find((r) => r.id === String(t.id)), pos = row ? X.table.indexOf(row) + 1 : 0;
+  const a = `<div class="panel card" style="--tc2:${vivid(t)}"><div class="h">Last games</div>${f.length ? f.slice(0, 3).map((x) => `<div class="ldr xf"><span class="c ${x.res === 'W' ? 'w' : 'l'}">${x.res}</span><span class="p">${x.at} ${esc(x.opp)}</span><span class="v num">${esc(x.sc)}${esc(x.ot)}</span></div>`).join('') : '<div class="ldr"><span></span><span class="p" style="color:var(--dim)">First game of the season</span></div>'}</div>`;
+  const st = row ? [['League position', pos + (['st', 'nd', 'rd'][pos - 1] || 'th')], ['Points', `${row.pts} in ${row.gp} games`], ['Goals for / against', `${row.gf} / ${row.ga}`]] : [];
+  const b = `<div class="panel card" style="flex:1;--tc2:${vivid(t)}"><div class="h">This season</div>${st.map((r) => `<div class="st"><span class="k">${esc(r[0])}</span><span class="v num">${esc(r[1])}</span></div>`).join('') || '<div class="st"><span class="k" style="color:var(--dim)">Season numbers appear here</span></div>'}</div>`;
+  return a + b;
+}
+function xPlays(g) {
+  const when = (d) => new Date(d).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'America/New_York' });
+  const rows = [g.away, g.home].map((t) => { const n = (X.next[t.abbr] || [])[0]; return n ? `<div class="pl" style="--pc:${vivid(t)}"><span class="bar"></span>${logo(t)}<span class="k num" style="font-size:20px">NEXT</span><span class="x">${esc(t.full)} ${n.at === 'v' ? 'host' : 'visit'} ${esc(n.opp)} · ${esc(when(n.date))}</span></div>` : ''; }).join('');
+  return `<div class="panel plays"><div class="h">Coming up</div>${rows || '<div class="pl" style="grid-template-columns:1fr;padding-left:18px"><span class="x" style="color:var(--dim)">Live score and period scores for this game. ESPN has no play-by-play for this league.</span></div>'}</div>`;
+}
+
 function compare(g) {
   const [L, R] = g.soccer ? [g.home, g.away] : [g.away, g.home];
   const lc = vivid(L), rc = vivid(R);
@@ -1306,6 +1370,7 @@ function usCentre(g, main, brk) {
 }
 
 function stage(g, ph) {
+  if (ph !== 'pre' && xOn(g) && !(g.stats || []).length && !(g.plays || []).length) { const t = xTable(g); if (t) return t; }      // before the game the countdown stays
   if (sbOn(g, ph) && (g.soccer || SB_US.includes(league))) return '<div id="sbHole" style="width:100%;height:100%"></div>';
   if (g.soccer && !TRK && g.centre) return matchCentre(g, ph);
   if (ph === 'pre') return preView(g);
@@ -1337,7 +1402,8 @@ function wpBar(g) {
 }
 
 function playsPanel(g, ph) {
-  if (ph === 'pre') return `<div class="panel plays"><div class="h">Before the game</div><div class="pl" style="grid-template-columns:1fr;padding-left:18px"><span class="x">${esc(g.away.full)} (${esc(g.away.record || '–')}) at ${esc(g.home.full)} (${esc(g.home.record || '–')})</span></div>${g.venue ? `<div class="pl" style="grid-template-columns:1fr;padding-left:18px"><span class="x">📍 ${esc(g.venue)}</span></div>` : ''}<div class="pl" style="grid-template-columns:1fr;padding-left:18px"><span class="x">Live score, play-by-play and stats start at tip-off · no game footage</span></div></div>`;
+  if (ph !== 'pre' && xOn(g) && !(g.plays || []).length) return xPlays(g);
+  if (ph === 'pre') return `<div class="panel plays"><div class="h">Before the game</div><div class="pl" style="grid-template-columns:1fr;padding-left:18px"><span class="x">${esc(g.away.full)} (${esc(g.away.record || '–')}) at ${esc(g.home.full)} (${esc(g.home.record || '–')})</span></div>${g.venue ? `<div class="pl" style="grid-template-columns:1fr;padding-left:18px"><span class="x">📍 ${esc(g.venue)}</span></div>` : ''}<div class="pl" style="grid-template-columns:1fr;padding-left:18px"><span class="x">${g.note ? esc(g.note) + ' · ' : ''}Live score, play-by-play and stats start at ${g.sport === 'nfl' ? 'kick-off' : g.sport === 'nhl' ? 'puck drop' : g.sport === 'mlb' ? 'first pitch' : 'tip-off'} · no game footage</span></div></div>`;
   const byAbbr = { [g.home.abbr]: g.home, [g.away.abbr]: g.away };
   return `<div class="panel plays"><div class="h">${g.soccer ? 'Key events' : 'Play-by-play'}</div>${g.plays.slice(0, 3).map((p) => {
     const t = byAbbr[p.team];
@@ -1397,7 +1463,7 @@ function render(g) {
   const live = $('live');
   live.className = 'pill' + (g.state === 'in' ? ' live' : '');
   live.querySelector('span').textContent = { pre: 'STARTING SOON', live: 'LIVE', break: 'LIVE', final: 'FINAL' }[ph];
-  $('lg').textContent = g.label; $('venue').textContent = g.venue || '—';
+  $('lg').textContent = g.note && g.note.length <= 44 ? g.note : g.label; $('venue').textContent = g.venue || '—'; $('venue').style.display = g.venue ? '' : 'none';
   const [L, R] = g.soccer ? [g.home, g.away] : [g.away, g.home];
   const [lw, rw] = g.soccer ? ['home', 'away'] : ['away', 'home'];
   $('app').innerHTML = `
@@ -1424,11 +1490,14 @@ function render(g) {
 // so the visible window starts just below it. ?sbtrk=0 turns it off (our own tracker is used instead).
 const SB_LEAGUE = { champ: 'football/championship', eredivisie: 'football/eredivisie', uecl: 'football/conference-league', ligamx: 'football/liga-mx', arg: 'football/argentina-primera-division', col: 'football/colombia-primera-a', chi: 'football/chile-primera-division', aleague: 'football/a-league', bel: 'football/belgian-pro-league', esp2: 'football/la-liga-2', por: 'football/primeira-liga', par: 'football/paraguay-primera-division', bol: 'football/bolivia-liga-profesional', ksa: 'football/saudi-pro-league', acle: 'football/afc-champions-league', libertadores: 'football/copa-libertadores', sudamericana: 'football/copa-sudamericana', epl: 'football/english-premier-league', ucl: 'football/champions-league', uel: 'football/europa-league', acl2: 'football/afc-champions-league-two', unl: 'football/uefa-nations-league', bra: 'football/brasileirao', laliga: 'football/la-liga', seriea: 'football/serie-a', bundesliga: 'football/bundesliga', ligue1: 'football/ligue-1', mls: 'football/mls',
   rsa: 'football/south-african-premiership', crc: 'football/costa-rica-primera-division', hon: 'football/honduras-liga-nacional', gua: 'football/guatemala-liga-nacional', slv: 'football/el-salvador-primera-division', uru: 'football/uruguay-primera-division', ven: 'football/venezuela-primera-division', mex2: 'football/liga-de-expansion-mx', mexw: 'football/liga-mx-femenil', ileague: 'football/indian-football-league', aleaguew: 'football/a-league-women', fraw: 'football/premiere-ligue', nedw: 'football/vrouwen-eredivisie', cdf: 'football/coupe-de-france', knvb: 'football/knvb-beker', scocup: 'football/scottish-cup', scochal: 'football/scottish-challenge-cup', copacol: 'football/copa-colombia', efltrophy: 'football/efl-trophy', uwcl: 'football/womens-champions-league', cafcc: 'football/caf-confederation-cup', ccc: 'football/concacaf-champions-cup', leaguescup: 'football/leagues-cup', usl: 'football/usl-championship', nwsl: 'football/nwsl', csl: 'football/chinese-super-league', bra2: 'football/brasileirao-serie-b', arg3: 'football/argentina-primera-b', ncaas: 'football/ncaa-mens-soccer', ncaaws: 'football/ncaa-womens-soccer',
-  nba: 'basketball/nba', nfl: 'american-football/nfl', ncaaf: 'american-football/college-football', nhl: 'ice-hockey/nhl' };
-const SB_US = ['nba', 'nfl', 'ncaaf', 'nhl'];
+  nba: 'basketball/nba', nfl: 'american-football/nfl', ncaaf: 'american-football/college-football', nhl: 'ice-hockey/nhl',
+  // 13 Dec 2026: the site builds FCS play-off pages in its college football folder and Division I basketball pages; a slot whose
+  // page is missing carries sbtrk: 0 (set by plan_streams.js) and shows the built-in scoreboard layout. No site pages: ncaad2, pwhl.
+  fcs: 'american-football/college-football', ncaab: 'basketball/ncaa-basketball' };
+const SB_US = ['nba', 'nfl', 'ncaaf', 'nhl', 'fcs', 'ncaab'];
 // crop of the site's tracker card (page opened at #trkSlot, 1000 px wide; measured 6 Nov 2026):
 // top = first visible pixel (the sticky header covers 0-64), vh = visible height
-const SB_BOX = { soccer: { top: 64, vh: 536 }, nba: { top: 64, vh: 512 }, nfl: { top: 100, vh: 456 }, ncaaf: { top: 100, vh: 456 }, nhl: { top: 74, vh: 582 } };
+const SB_BOX = { soccer: { top: 64, vh: 536 }, nba: { top: 64, vh: 512 }, nfl: { top: 100, vh: 456 }, ncaaf: { top: 100, vh: 456 }, fcs: { top: 100, vh: 456 }, ncaab: { top: 64, vh: 512 }, nhl: { top: 74, vh: 582 } };
 const SB_W = 1000, SB_X = 14, SB_VW = 972;
 const sbBox = () => SB_BOX[league] || SB_BOX.soccer;
 const sbOn = (g, ph) => ph === 'live' && !!sbUrl(g);
@@ -1684,7 +1753,7 @@ async function poll() {
     if (!event) return;
     const g = await FEED.game(league, event);
     if (g.error) throw new Error(g.error);
-    G = g; render(g);
+    G = g; render(g); loadExtra(g);
     window.__ready = true; window.__state = g.state;
   } catch (e) {
     if (!G) $('app').innerHTML = `<div class="err">Waiting for live data… (${esc(e.message)})</div>`;

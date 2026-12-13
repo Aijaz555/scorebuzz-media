@@ -2260,7 +2260,7 @@
   "win": true,
   "fit": "fill"
  },
- "reload": 79,
+ "reload": 80,
  "music": {
   "note": "Motivational stadium music only (owner, 5 Nov 2026: no playful/kids-sounding tracks — no Happy Alley, Carefree, Wholesome, Itty Bitty 8 Bit, Daily Beetle etc.). Kevin MacLeod tracks (incompetech.com, CC BY 4.0, credited in descriptions) + our originals. Stadium crowd ambience (owner, 8 Nov 2026): soccer and cricket use 30-min crowd mixes built from Pixabay recordings (Pixabay Content License, no credit needed); old soccer music kept as soccer_music_old; NBA uses the 8 Envato arena crowd recordings the owner licensed (11 Nov 2026), unmixed, in a fixed order, old funk playlist kept as basketball. NHL uses 8 Envato hockey crowd recordings (owner, 11 Nov 2026) played in a fixed order, not shuffled (music.ordered), old music kept as hockey. Soccer (owner, 11 Nov 2026) loops the single Envato \"Football Crowd Cheer\" clip, uploaded unchanged (louder than the other crowd tracks, volume 4 per owner); the Pixabay mixes are kept as soccer.",
   "playlists": {
@@ -2627,6 +2627,9 @@
    "nhl",
    "bra",
    "nba",
+   "ncaaf",
+   "fcs",
+   "ncaad2",
    "epl",
    "unl",
    "ucl",
@@ -2730,7 +2733,9 @@
    "bra2",
    "arg3",
    "ncaas",
-   "ncaaws"
+   "ncaaws",
+   "ncaab",
+   "pwhl"
   ],
   "until": {
    "unl": "2026-11-17T23:59:00Z"
@@ -2851,7 +2856,9 @@
    "bra2",
    "arg3",
    "ncaas",
-   "ncaaws"
+   "ncaaws",
+   "ncaab",
+   "pwhl"
   ],
   "endGraceMinutes": 3,
   "endGraceUnseenMinutes": 2,
@@ -2943,7 +2950,9 @@
    "leaguescup",
    "recopa",
    "ncaas",
-   "ncaaws"
+   "ncaaws",
+   "ncaab",
+   "pwhl"
   ],
   "skipEventsNote_3dec": "Owner, 3 Dec 2026: cover every football game today. Heat v Wizards and Trail Blazers v Jazz get no stream of their own tonight (both stay on the NBA all-games board) so Monterrey v Guadalajara (Liga MX, 08:00 PKT) fits the 16-stream cap. Safe to remove after 4 Dec.",
   "mainFirst": [
@@ -3055,7 +3064,15 @@
    "skip": [],
    "minRatio": 0.6
   },
-  "sbFeedNote_12dec": "Owner, 12 Dec 2026 14:28 PKT: 'yes do it, cover max leagues from espn or our feed doesnt matter but keep covering max leagues'. Competitions of scorebuzz.net's own live list are stream leagues 'sb<id>' (tools/live/sbfeed.js, learned list tools/live/sb_leagues.json). top = our league ids that take part before a tracker has been seen in them and rank with the fillTop leagues: Malaysia Super League 1302, Indonesia Super League 1252 + Championship 2612, Japan J2 1274 + J3 3362, Saudi Division 1 1367, Vietnam 1449/1448, Bangladesh 1098, Iraq 2024, Algeria 1068, Tanzania 2479, Azerbaijan 1094, Romania 1361/1359, Germany 3. Liga 1230, Bundesliga Women 1014, Austria 2. Liga 1090, Bulgarian Cup 37860/1795, K League relegation 37915, Australian Championship 19092, Thai League 1 1415, Morocco 1313, Tunisia 1420, UAE 1431, Hong Kong 1243 (the leagues Fry Irish streams that ESPN does not carry). on: false switches the whole thing off."
+  "sbFeedNote_12dec": "Owner, 12 Dec 2026 14:28 PKT: 'yes do it, cover max leagues from espn or our feed doesnt matter but keep covering max leagues'. Competitions of scorebuzz.net's own live list are stream leagues 'sb<id>' (tools/live/sbfeed.js, learned list tools/live/sb_leagues.json). top = our league ids that take part before a tracker has been seen in them and rank with the fillTop leagues: Malaysia Super League 1302, Indonesia Super League 1252 + Championship 2612, Japan J2 1274 + J3 3362, Saudi Division 1 1367, Vietnam 1449/1448, Bangladesh 1098, Iraq 2024, Algeria 1068, Tanzania 2479, Azerbaijan 1094, Romania 1361/1359, Germany 3. Liga 1230, Bundesliga Women 1014, Austria 2. Liga 1090, Bulgarian Cup 37860/1795, K League relegation 37915, Australian Championship 19092, Thai League 1 1415, Morocco 1313, Tunisia 1420, UAE 1431, Hong Kong 1243 (the leagues Fry Irish streams that ESPN does not carry). on: false switches the whole thing off.",
+  "ncaafTop": 99,
+  "rankTop": {
+   "ncaab": 25
+  },
+  "usCollegeNote_13dec": "Owner, 13 Dec 2026 17:51 PKT: 'yes add all these 4 and cover with good streams. scorecard and whatever data we have' (college football bowls + play-off, FCS + Division II, men's college basketball, PWHL; after his 'like NCAA men's soccer find more US, CA sports where the competition is low and we get good views'). ncaaf/fcs/ncaad2 = normal leagues right after nba (ncaafTop 99 = every bowl and play-off game; set it back to 10 before the regular season in August). ncaab + pwhl = free-slot leagues in fillTop; rankTop.ncaab 25 = only games with a ranked team.",
+  "siteTrackerOff": [
+   "ncaab"
+  ]
  },
  "gsScores": true,
  "story": true,

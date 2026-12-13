@@ -35,7 +35,9 @@ const derby = (a, b) => (DERBIES.find((d) => (d[0] === a && d[1] === b) || (d[0]
 
 // ESPN shortens some clubs to an initial ("S Bratislava"): nobody searches that, so those keep the full name (same rule as feed.js)
 // youth teams keep "U17" ("Spain U17"), like feed.js (owner, 8 Dec 2026: U-17 World Cup)
-const nick = (t) => { if (/\bU-?\d\d\b/i.test(t.displayName || '')) return String(t.displayName).trim(); const s = String(t.shortDisplayName || t.name || t.displayName).trim(); return /^[A-Z]\.? \S/.test(s) ? (t.displayName || t.name || s) : s; };
+// colleges are known by the school ("BYU", "Montana State"), never the mascot; the PWHL by the full club name (13 Dec 2026)
+let LG_NOW = '';
+const nick = (t) => { if (['ncaaf', 'fcs', 'ncaad2', 'ncaab'].includes(LG_NOW)) return String(t.location || t.shortDisplayName || t.displayName).trim(); if (LG_NOW === 'pwhl') return String(t.displayName || t.name).trim(); if (/\bU-?\d\d\b/i.test(t.displayName || '')) return String(t.displayName).trim(); const s = String(t.shortDisplayName || t.name || t.displayName).trim(); return /^[A-Z]\.? \S/.test(s) ? (t.displayName || t.name || s) : s; };
 const teamOf = (c) => { const t = c.team || {}; return { id: String(c.id || t.id), name: t.displayName, short: nick(t), abbr: t.abbreviation, color: t.color || '', alt: t.alternateColor || '', logo: (t.logos || [])[0]?.href || t.logo || '' }; };
 const stat = (e, k, disp) => { const s = (e.stats || []).find((x) => x.name === k); return s ? (disp ? s.displayValue : s.value) : undefined; };
 
@@ -154,6 +156,7 @@ async function american(L, key, id, sum, H, A, out) {
 }
 
 async function angle(key, id) {
+  LG_NOW = key;
   const L = feed.LEAGUES[key]; if (!L) throw new Error(`unknown league ${key}`);
   const sum = await J(`${SITE}/${L.path}/summary?event=${id}`), comp = sum.header.competitions[0];
   const H = teamOf(comp.competitors.find((c) => c.homeAway === 'home')), A = teamOf(comp.competitors.find((c) => c.homeAway === 'away'));
