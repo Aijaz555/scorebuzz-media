@@ -113,26 +113,26 @@
    }
   },
   "3": {
-   "league": "nfl",
-   "event": "401873119",
-   "note": "Cincinnati Bengals vs Kansas City Chiefs, 2026-12-13T18:00:00Z",
+   "league": "nba",
+   "event": "401910100",
+   "note": "Indiana Pacers vs Detroit Pistons, 2026-12-13T22:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "NFL",
-    "strap": "Bengals 8-4, Chiefs 9-3",
+    "tag": "NBA",
+    "strap": "Pacers 9-15, Pistons 15-8",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "8-4",
-       "a": "9-3"
+       "h": "9-15",
+       "a": "15-8"
       },
       {
-       "k": "American Football seed",
-       "h": "6th",
-       "a": "5th"
+       "k": "East seed",
+       "h": "11th",
+       "a": "4th"
       },
       {
        "k": "Streak",
@@ -140,18 +140,23 @@
        "a": "W1"
       },
       {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "6-4"
+      },
+      {
        "k": "Last 5",
-       "h": "WWLWL",
-       "a": "WWWLW"
+       "h": "LWWWL",
+       "a": "LWWLW"
       }
      ]
     }
    },
    "th": {
-    "tag": "NFL",
+    "tag": "NBA",
     "headline": [
-     "8-4 v 9-3",
-     "6th v 5th in the American Football"
+     "9-15 v 15-8",
+     "11th v 4th in the East"
     ]
    }
   },
@@ -299,45 +304,172 @@
    }
   },
   "8": {
-   "league": "nfl",
-   "event": "401873111",
-   "note": "Miami Dolphins vs Chicago Bears, 2026-12-13T18:00:00Z",
+   "league": "por",
+   "event": "401885369",
+   "note": "FC Porto vs Estrela, 2026-12-13T20:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
    "angle": {
-    "tag": "Winning run",
-    "strap": "Bears have won seven in a row",
+    "tag": "Liga Portugal",
+    "strap": "1st v 14th in the Liga Portugal",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "Liga Portugal · as it stands",
+     "h": "437",
+     "a": "21610",
      "rows": [
       {
-       "k": "Record",
-       "h": "1-11",
-       "a": "10-2"
+       "id": "437",
+       "n": "FC Porto",
+       "p": 13,
+       "gd": 24,
+       "gf": 31,
+       "pts": 37
       },
       {
-       "k": "Conf. seed",
-       "h": "16th",
-       "a": "2nd"
+       "id": "1929",
+       "n": "Benfica",
+       "p": 13,
+       "gd": 28,
+       "gf": 38,
+       "pts": 34
       },
       {
-       "k": "Streak",
-       "h": "L6",
-       "a": "W7"
+       "id": "2250",
+       "n": "Sporting",
+       "p": 14,
+       "gd": 16,
+       "gf": 31,
+       "pts": 30
       },
       {
-       "k": "Last 5",
-       "h": "LLLLL",
-       "a": "WWWWW"
+       "id": "12215",
+       "n": "Santa Clara",
+       "p": 14,
+       "gd": 8,
+       "gf": 20,
+       "pts": 25
+      },
+      {
+       "id": "15784",
+       "n": "Arouca",
+       "p": 14,
+       "gd": 4,
+       "gf": 16,
+       "pts": 22
+      },
+      {
+       "id": "3699",
+       "n": "Gil Vicente",
+       "p": 14,
+       "gd": 0,
+       "gf": 14,
+       "pts": 21
+      },
+      {
+       "id": "21607",
+       "n": "Académico",
+       "p": 14,
+       "gd": -1,
+       "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "2994",
+       "n": "Braga",
+       "p": 13,
+       "gd": 3,
+       "gf": 17,
+       "pts": 21
+      },
+      {
+       "id": "21613",
+       "n": "Alverca",
+       "p": 14,
+       "gd": 1,
+       "gf": 21,
+       "pts": 18
+      },
+      {
+       "id": "12698",
+       "n": "FC Famalicao",
+       "p": 14,
+       "gd": -1,
+       "gf": 20,
+       "pts": 17
+      },
+      {
+       "id": "3472",
+       "n": "Nacional",
+       "p": 14,
+       "gd": -10,
+       "gf": 14,
+       "pts": 16
+      },
+      {
+       "id": "3696",
+       "n": "Moreirense",
+       "p": 14,
+       "gd": -9,
+       "gf": 17,
+       "pts": 15
+      },
+      {
+       "id": "5309",
+       "n": "Vitória ",
+       "p": 14,
+       "gd": 0,
+       "gf": 14,
+       "pts": 14
+      },
+      {
+       "id": "21610",
+       "n": "Estrela",
+       "p": 13,
+       "gd": -4,
+       "gf": 19,
+       "pts": 14
+      },
+      {
+       "id": "3822",
+       "n": "Rio Ave",
+       "p": 14,
+       "gd": -14,
+       "gf": 13,
+       "pts": 12
+      },
+      {
+       "id": "21581",
+       "n": "Casa Pia",
+       "p": 14,
+       "gd": -15,
+       "gf": 9,
+       "pts": 10
+      },
+      {
+       "id": "552",
+       "n": "Maritimo",
+       "p": 13,
+       "gd": -15,
+       "gf": 13,
+       "pts": 8
+      },
+      {
+       "id": "12216",
+       "n": "Estoril",
+       "p": 13,
+       "gd": -15,
+       "gf": 8,
+       "pts": 6
       }
      ]
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "Liga Portugal",
     "headline": [
-     "Seven wins in a row",
-     "can the Dolphins stop it?"
+     "1st v 14th",
+     "23 points apart"
     ]
    }
   },
@@ -806,45 +938,41 @@
    }
   },
   "14": {
-   "league": "nfl",
-   "event": "401873115",
-   "note": "Carolina Panthers vs New Orleans Saints, 2026-12-13T18:00:00Z",
+   "league": "ncaab",
+   "event": "401921705",
+   "note": "Houston Cougars vs LSU Tigers, 2026-12-13T20:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
    "angle": {
-    "tag": "Losing run",
-    "strap": "Saints have lost four in a row",
+    "tag": "Winning run",
+    "strap": "Houston have won eleven in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "6-6",
-       "a": "3-9"
+       "h": "11-0",
+       "a": "10-0"
       },
       {
-       "k": "National Football seed",
-       "h": "4th",
-       "a": "16th"
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "3rd"
       },
       {
        "k": "Streak",
-       "h": "L1",
-       "a": "L4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "WLLLL"
+       "h": "W11",
+       "a": "W10"
       }
      ]
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "Winning run",
     "headline": [
-     "Four defeats in a row",
-     "can the Saints end it?"
+     "Eleven wins in a row",
+     "can the LSU stop it?"
     ]
    }
   },
@@ -892,47 +1020,14 @@
     ]
    }
   },
-  "18": {
-   "league": "nfl",
-   "event": "401873113",
-   "note": "Washington Commanders vs Houston Texans, 2026-12-13T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Commanders 5-6-1, Texans 5-7",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "5-6-1",
-       "a": "5-7"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "10th",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "WLWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "5-6-1 v 5-7"
-    ]
-   }
+  "17": {
+   "league": "nhl",
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Sunday, December 13",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "19": {
    "league": "nfl",
@@ -2041,7 +2136,7 @@
   "1093": "aut:9",
   "1102": "bel:9",
   "1109": "bol:9",
-  "1191": "ecu:8",
+  "1191": "ecu:9",
   "1197": "league2:9",
   "1204": "epl:9",
   "1205": "champ:9",
@@ -2075,9 +2170,9 @@
   "37980": "crc:9",
   "37984": "scolc:9",
   "37986": "mexw:9",
-  "38024": "arg3:6",
+  "38024": "arg3:7",
   "38041": "gua:9",
-  "38057": "copachi:1",
+  "38057": "copachi:2",
   "38239": "aleague:9"
  }
 }
