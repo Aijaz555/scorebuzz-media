@@ -169,49 +169,6 @@
    "note": "NBA all games, Sunday, December 13",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "5": {
-   "league": "nfl",
-   "event": "401873112",
-   "note": "New York Jets vs Denver Broncos, 2026-12-13T18:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Jets 4-8, Broncos 9-3",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "4-8",
-       "a": "9-3"
-      },
-      {
-       "k": "American Football seed",
-       "h": "11th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWW",
-       "a": "WWWLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "4-8 v 9-3",
-     "11th v 2nd in the American Football"
-    ]
-   }
-  },
   "6": {
    "league": "nhl",
    "event": "401892923",
@@ -523,45 +480,50 @@
    }
   },
   "10": {
-   "league": "nfl",
-   "event": "401873116",
-   "note": "Baltimore Ravens vs Tampa Bay Buccaneers, 2026-12-13T18:00:00Z",
+   "league": "nhl",
+   "event": "401892924",
+   "note": "Toronto Maple Leafs vs Anaheim Ducks, 2026-12-14T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Ravens have lost seven in a row",
+    "tag": "NHL",
+    "strap": "Maple Leafs 12-16-5, Ducks 15-16-3",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "4-8",
-       "a": "4-8"
+       "h": "12-16-5",
+       "a": "15-16-3"
       },
       {
        "k": "Conf. seed",
-       "h": "12th",
-       "a": "12th"
+       "h": "13th",
+       "a": "10th"
       },
       {
        "k": "Streak",
-       "h": "L7",
-       "a": "W1"
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-3-3",
+       "a": "4-4-2"
       },
       {
        "k": "Last 5",
-       "h": "LLLLL",
-       "a": "WLLLW"
+       "h": "WLLLW",
+       "a": "WWLWL"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "NHL",
     "headline": [
-     "Seven defeats in a row",
-     "can the Ravens end it?"
+     "12-16-5 v 15-16-3"
     ]
    }
   },
@@ -1069,6 +1031,55 @@
     "headline": [
      "5-7 v 1-11",
      "10th v 15th in the American Football"
+    ]
+   }
+  },
+  "20": {
+   "league": "nba",
+   "event": "401910102",
+   "note": "San Antonio Spurs vs LA Clippers, 2026-12-14T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: SA leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "20-5",
+       "a": "5-18"
+      },
+      {
+       "k": "West seed",
+       "h": "1st",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "8-2",
+       "a": "1-9"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWL",
+       "a": "LWLLL"
+      }
+     ],
+     "note": "Season series: SA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "SA leads series 1-0"
     ]
    }
   }
@@ -2170,9 +2181,9 @@
   "37980": "crc:9",
   "37984": "scolc:9",
   "37986": "mexw:9",
-  "38024": "arg3:7",
+  "38024": "arg3:8",
   "38041": "gua:9",
-  "38057": "copachi:2",
+  "38057": "copachi:3",
   "38239": "aleague:9"
  }
 }
