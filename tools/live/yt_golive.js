@@ -36,7 +36,11 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
     // a word may also be the initials of words in a row: "CC Mariners" is "Central Coast Mariners" (13 Dec 2026, Slot 10 not found);
     // and a plural short name: "Urawa Reds" is "Urawa Red Diamonds" (13 Dec 2026, Slot 11)
     const ini = (w, b) => w.length >= 2 && b.some((_, i) => b.slice(i, i + w.length).map((x) => x[0]).join('') === w);
-    const sub = (a, b) => a.length > 0 && (a.every((w) => b.includes(w) || (w.length >= 3 && b.some((x) => x.startsWith(w) || (x.length >= 3 && w === x + 's'))) || ini(w, b)) || (a.length === 1 && a[0].length > 1 && a[0] === b.map((w) => w[0]).join('')));
+    // and abbreviations by dropped letters: "Nottm Forest" is "Nottingham Forest" (13 Dec 2026, Slot 12 not found)
+    const abbr = (w, b) => w.length >= 4 && b.some((x) => x[0] === w[0] && x.length > w.length && [...w].reduce((i, c) => (i < 0 ? i : x.indexOf(c, i) < 0 ? -1 : x.indexOf(c, i) + 1), 0) > 0);
+    const sub1 = (a, b) => a.length > 0 && (a.every((w) => b.includes(w) || (w.length >= 3 && b.some((x) => x.startsWith(w) || (x.length >= 3 && w === x + 's'))) || ini(w, b) || abbr(w, b)) || (a.length === 1 && a[0].length > 1 && a[0] === b.map((w) => w[0]).join('')));
+    // a title name may add a word the note lacks when its first word matches a one-word note name: "Inter Milan" is "Internazionale" (13 Dec 2026, Slot 16)
+    const sub = (a, b) => sub1(a, b) || (a.length >= 2 && b.length === 1 && a[0].length >= 4 && sub1([a[0]], b));
     // the capitals title style starts "✅ LIVE | A VS B LIVE SCORE ...": drop that leading "live" before matching
     const same = (title) => { const t = norm(title).replace(/^live /, ''); if (t.startsWith(g.match)) return true;
       const h = sides(norm(String(title).split(/live score/i)[0]).replace(/^live /, '')), m = sides(g.match);
