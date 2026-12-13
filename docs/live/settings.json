@@ -74,6 +74,19 @@
     ]
    }
   },
+  "2": {
+   "league": "sb1274",
+   "event": "7433417",
+   "note": "Shonan Bellmare vs Imabari, 2026-12-13T05:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "12177",
+    "aid": "21494",
+    "fx": "4436468",
+    "lg": "J2 League"
+   }
+  },
   "4": {
    "league": "mls",
    "event": "401938810",
@@ -274,104 +287,6 @@
     "tag": "NBA",
     "headline": [
      "10-14 v 13-10"
-    ]
-   }
-  },
-  "10": {
-   "league": "nhl",
-   "event": "401892914",
-   "note": "Toronto Maple Leafs vs Vegas Golden Knights, 2026-12-13T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: VGK leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-16-5",
-       "a": "19-8-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "14th",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-4-3",
-       "a": "6-2-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LWWWL"
-      }
-     ],
-     "note": "Season series: VGK leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "VGK leads series 1-0"
-    ]
-   }
-  },
-  "11": {
-   "league": "nba",
-   "event": "401910092",
-   "note": "Philadelphia 76ers vs Orlando Magic, 2026-12-13T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: PHI leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-7",
-       "a": "11-11"
-      },
-      {
-       "k": "East seed",
-       "h": "1st",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLL",
-       "a": "WWWWL"
-      }
-     ],
-     "note": "Season series: PHI leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "PHI leads series 1-0"
     ]
    }
   },
@@ -602,6 +517,19 @@
      "Nine defeats in a row",
      "can the Canucks end it?"
     ]
+   }
+  },
+  "20": {
+   "league": "sb3362",
+   "event": "7433423",
+   "note": "Kagoshima Utd vs Yamaga, 2026-12-13T05:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "23034",
+    "aid": "12158",
+    "fx": "4374227",
+    "lg": "J3 League"
    }
   }
  },
@@ -1630,13 +1558,13 @@
   "5229": "wsl:9",
   "29982": "ven:6",
   "37694": "ficup:9",
-  "37701": "mls:8",
+  "37701": "mls:9",
   "37792": "cafcc:9",
-  "37899": "slv:7",
-  "37969": "hon:5",
-  "37980": "crc:3",
-  "37986": "mexw:5",
-  "38041": "gua:7",
+  "37899": "slv:8",
+  "37969": "hon:6",
+  "37980": "crc:4",
+  "37986": "mexw:6",
+  "38041": "gua:8",
   "38239": "aleague:9"
  }
 }
