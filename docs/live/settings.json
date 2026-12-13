@@ -87,6 +87,19 @@
     "lg": "J2 League"
    }
   },
+  "3": {
+   "league": "sb3362",
+   "event": "7433425",
+   "note": "Kochi United vs Renofa Yamaguchi, 2026-12-13T05:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "26352",
+    "aid": "18327",
+    "fx": "4374229",
+    "lg": "J3 League"
+   }
+  },
   "4": {
    "league": "mls",
    "event": "401938810",
@@ -253,55 +266,6 @@
     "aid": "12134",
     "fx": "4374228",
     "lg": "J3 League"
-   }
-  },
-  "12": {
-   "league": "nhl",
-   "event": "401892918",
-   "note": "Dallas Stars vs St. Louis Blues, 2026-12-13T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: STL leads series 2-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-9-2",
-       "a": "17-12-3"
-      },
-      {
-       "k": "West seed",
-       "h": "5th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3-0",
-       "a": "6-3-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "LWWWL"
-      }
-     ],
-     "note": "Season series: STL leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "STL leads series 2-0"
-    ]
    }
   },
   "13": {
@@ -1526,9 +1490,9 @@
   "37701": "mls:9",
   "37792": "cafcc:9",
   "37899": "slv:9",
-  "37969": "hon:8",
-  "37980": "crc:6",
-  "37986": "mexw:8",
+  "37969": "hon:9",
+  "37980": "crc:7",
+  "37986": "mexw:9",
   "38041": "gua:9",
   "38239": "aleague:9"
  }
