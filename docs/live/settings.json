@@ -299,46 +299,16 @@
    }
   },
   "5": {
-   "league": "nba",
-   "event": "401910095",
-   "note": "Phoenix Suns vs Minnesota Timberwolves, 2026-12-13T02:00:00Z",
+   "league": "sb1243",
+   "event": "7353689",
+   "note": "Shatin vs Southern District, 2026-12-13T07:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Suns 10-13, Timberwolves 18-7",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-13",
-       "a": "18-7"
-      },
-      {
-       "k": "West seed",
-       "h": "11th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "7-3"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "10-13 v 18-7",
-     "11th v 4th in the West"
-    ]
+   "tt": "caps",
+   "sb": {
+    "hid": "11050",
+    "aid": "11056",
+    "fx": "4429045",
+    "lg": "Hong Kong Premier League"
    }
   },
   "6": {
@@ -459,53 +429,12 @@
     "lg": "J3 League"
    }
   },
-  "13": {
-   "league": "nhl",
-   "event": "401892919",
-   "note": "Colorado Avalanche vs Washington Capitals, 2026-12-13T02:00:00Z",
+  "10": {
+   "league": "aleaguew",
+   "event": "401913221",
+   "note": "Central Coast Mariners vs Brisbane Roar, 2026-12-13T06:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Avalanche 20-8-3, Capitals 16-13-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "20-8-3",
-       "a": "16-13-0"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "4th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "8-2-0",
-       "a": "6-4-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "WLWWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "20-8-3 v 16-13-0"
-    ]
-   }
+   "tt": "caps"
   },
   "14": {
    "league": "nba",
@@ -1620,7 +1549,7 @@
   "1232": "gre:9",
   "1265": "serieb:9",
   "1269": "seriea:9",
-  "1271": "jpn:1",
+  "1271": "jpn:3",
   "1322": "eredivisie:9",
   "1352": "por:9",
   "1368": "ksa:9",
@@ -1637,7 +1566,7 @@
   "37792": "cafcc:9",
   "37899": "slv:9",
   "37969": "hon:9",
-  "37980": "crc:8",
+  "37980": "crc:9",
   "37986": "mexw:9",
   "38041": "gua:9",
   "38239": "aleague:9"
