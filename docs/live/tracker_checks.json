@@ -1,24 +1,4 @@
 {
- "401909297": {
-  "slot": "2",
-  "league": "nba",
-  "game": "Magic v Bucks",
-  "url": "https://scorebuzz.net/basketball/nba/magic-vs-bucks-401909297/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-14T02:28:16+00:00"
- },
- "401909298": {
-  "slot": "3",
-  "league": "nba",
-  "game": "Heat v Cavaliers",
-  "url": "https://scorebuzz.net/basketball/nba/heat-vs-cavaliers-401909298/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 66)",
-  "at": "2026-11-14T03:41:30+00:00"
- },
  "401909299": {
   "slot": "4",
   "league": "nba",
@@ -2998,5 +2978,25 @@
   "status": "ok",
   "reason": "ok (contrast 69)",
   "at": "2026-12-13T00:56:49+00:00"
+ },
+ "401910093": {
+  "slot": "9",
+  "league": "nba",
+  "game": "Cavaliers v Warriors",
+  "url": "https://scorebuzz.net/basketball/nba/cavaliers-vs-warriors-401910093/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 82)",
+  "at": "2026-12-13T01:14:30+00:00"
+ },
+ "401892918": {
+  "slot": "12",
+  "league": "nhl",
+  "game": "Stars v Blues",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/stars-vs-blues-401892918/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 84)",
+  "at": "2026-12-13T01:14:35+00:00"
  }
 }
