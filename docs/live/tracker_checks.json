@@ -2909,76 +2909,6 @@
   "reason": "ok (contrast 68)",
   "at": "2026-12-11T01:40:39+00:00"
  },
- "401892915": {
-  "slot": "2",
-  "league": "nhl",
-  "game": "Senators v Oilers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/senators-vs-oilers-401892915/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 69)",
-  "at": "2026-12-13T00:56:22+00:00"
- },
- "401910091": {
-  "slot": "3",
-  "league": "nba",
-  "game": "Wizards v Hornets",
-  "url": "https://scorebuzz.net/basketball/nba/wizards-vs-hornets-401910091/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 74)",
-  "at": "2026-12-13T00:56:27+00:00"
- },
- "401892914": {
-  "slot": "10",
-  "league": "nhl",
-  "game": "Maple Leafs v Golden Knights",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/maple-leafs-vs-golden-knights-401892914/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 70)",
-  "at": "2026-12-13T00:56:31+00:00"
- },
- "401910092": {
-  "slot": "11",
-  "league": "nba",
-  "game": "76ers v Magic",
-  "url": "https://scorebuzz.net/basketball/nba/76ers-vs-magic-401910092/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 76)",
-  "at": "2026-12-13T00:56:35+00:00"
- },
- "401892916": {
-  "slot": "17",
-  "league": "nhl",
-  "game": "Red Wings v Panthers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/red-wings-vs-panthers-401892916/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 70)",
-  "at": "2026-12-13T00:56:40+00:00"
- },
- "401892917": {
-  "slot": "20",
-  "league": "nhl",
-  "game": "Blackhawks v Mammoth",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/blackhawks-vs-mammoth-401892917/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 69)",
-  "at": "2026-12-13T00:56:44+00:00"
- },
- "401892913": {
-  "slot": "pin",
-  "league": "nhl",
-  "game": "Sabres v Ducks",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/sabres-vs-ducks-401892913/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 69)",
-  "at": "2026-12-13T00:56:49+00:00"
- },
  "401910093": {
   "slot": "9",
   "league": "nba",
@@ -2998,5 +2928,75 @@
   "status": "ok",
   "reason": "ok (contrast 84)",
   "at": "2026-12-13T01:14:35+00:00"
+ },
+ "401892915": {
+  "slot": "2",
+  "league": "nhl",
+  "game": "Senators v Oilers",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/senators-vs-oilers-401892915/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-13T01:32:16+00:00"
+ },
+ "401910091": {
+  "slot": "3",
+  "league": "nba",
+  "game": "Wizards v Hornets",
+  "url": "https://scorebuzz.net/basketball/nba/wizards-vs-hornets-401910091/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 80)",
+  "at": "2026-12-13T01:32:20+00:00"
+ },
+ "401892914": {
+  "slot": "10",
+  "league": "nhl",
+  "game": "Maple Leafs v Golden Knights",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/maple-leafs-vs-golden-knights-401892914/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-13T01:32:24+00:00"
+ },
+ "401910092": {
+  "slot": "11",
+  "league": "nba",
+  "game": "76ers v Magic",
+  "url": "https://scorebuzz.net/basketball/nba/76ers-vs-magic-401910092/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 82)",
+  "at": "2026-12-13T01:32:29+00:00"
+ },
+ "401892916": {
+  "slot": "17",
+  "league": "nhl",
+  "game": "Red Wings v Panthers",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/red-wings-vs-panthers-401892916/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-13T01:32:33+00:00"
+ },
+ "401892917": {
+  "slot": "20",
+  "league": "nhl",
+  "game": "Blackhawks v Mammoth",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/blackhawks-vs-mammoth-401892917/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-13T01:32:37+00:00"
+ },
+ "401892913": {
+  "slot": "pin",
+  "league": "nhl",
+  "game": "Sabres v Ducks",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/sabres-vs-ducks-401892913/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 84)",
+  "at": "2026-12-13T01:32:41+00:00"
  }
 }
