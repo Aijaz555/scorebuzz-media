@@ -155,6 +155,15 @@
     ]
    }
   },
+  "4": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Sunday, December 13",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
   "5": {
    "league": "nfl",
    "event": "401873112",
@@ -1016,48 +1025,6 @@
     "headline": [
      "Four defeats in a row",
      "can the Saints end it?"
-    ]
-   }
-  },
-  "16": {
-   "league": "nfl",
-   "event": "401873114",
-   "note": "Philadelphia Eagles vs Indianapolis Colts, 2026-12-13T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Eagles 4-8, Colts 3-9",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "4-8",
-       "a": "3-9"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "13th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWL",
-       "a": "LLWLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "4-8 v 3-9"
     ]
    }
   },
@@ -2208,7 +2175,7 @@
   "1093": "aut:9",
   "1102": "bel:9",
   "1109": "bol:9",
-  "1191": "ecu:5",
+  "1191": "ecu:6",
   "1197": "league2:9",
   "1204": "epl:9",
   "1205": "champ:9",
@@ -2242,7 +2209,7 @@
   "37980": "crc:9",
   "37984": "scolc:9",
   "37986": "mexw:9",
-  "38024": "arg3:3",
+  "38024": "arg3:4",
   "38041": "gua:9",
   "38239": "aleague:9"
  }
