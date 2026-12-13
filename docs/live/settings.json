@@ -500,41 +500,29 @@
    }
   },
   "14": {
-   "league": "ncaab",
-   "event": "401921705",
-   "note": "Houston Cougars vs LSU Tigers, 2026-12-13T20:30:00Z",
+   "league": "per",
+   "event": "401936453",
+   "note": "Alianza Lima vs Universitario, 2026-12-13T22:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
+   "tt": "caps",
    "angle": {
-    "tag": "Winning run",
-    "strap": "Houston have won eleven in a row",
+    "tag": "2nd Stage · 2nd leg",
+    "strap": "Alianza Lima lead 1–0 on aggregate",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-0",
-       "a": "10-0"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "W11",
-       "a": "W10"
-      }
+     "type": "agg",
+     "title": "2nd Stage · 2nd leg",
+     "first": "1st leg: Universitario 0–1 Alianza Lima",
+     "base": [
+      1,
+      0
      ]
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "2nd Stage · 2nd leg",
     "headline": [
-     "Eleven wins in a row",
-     "can the LSU stop it?"
+     "Alianza Lima lead 1–0",
+     "can Universitario turn it round?"
     ]
    }
   },
