@@ -75,11 +75,52 @@
  },
  "slots": {
   "1": {
-   "league": "mls",
-   "event": "401938766",
-   "note": "New England Revolution vs Charlotte FC, 2026-12-12T23:30:00Z",
+   "league": "nba",
+   "event": "401910097",
+   "note": "Portland Trail Blazers vs Atlanta Hawks, 2026-12-13T03:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
+   "angle": {
+    "tag": "NBA",
+    "strap": "Trail Blazers 15-9, Hawks 14-9",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-9",
+       "a": "14-9"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "6th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWLL",
+       "a": "WLLWL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "15-9 v 14-9"
+    ]
+   }
   },
   "2": {
    "league": "nhl",
@@ -1706,12 +1747,12 @@
   "5229": "wsl:9",
   "29982": "ven:6",
   "37694": "ficup:9",
-  "37701": "mls:4",
+  "37701": "mls:5",
   "37792": "cafcc:9",
-  "37899": "slv:3",
-  "37969": "hon:1",
-  "37986": "mexw:1",
-  "38041": "gua:3",
+  "37899": "slv:4",
+  "37969": "hon:2",
+  "37986": "mexw:2",
+  "38041": "gua:4",
   "38239": "aleague:9"
  }
 }
