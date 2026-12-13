@@ -1,0 +1,319 @@
+[
+ {
+  "id": "01-ipswich-newcastle",
+  "time": "2026-12-13T11:00:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · SATURDAY",
+  "home": "Ipswich",
+  "homeScore": 0,
+  "away": "Newcastle",
+  "awayScore": 3,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+  "venue": "Portman Road",
+  "headline": "Three goals in nine minutes",
+  "sub": "Fernández-Pardo 1', 7' and an O'Shea own goal on 9'. Ipswich are winless in nine and in the bottom three.",
+  "caption": "⚡ Newcastle were 3–0 up at Ipswich after nine minutes.\n\nDeadline-day signing Matias Fernández-Pardo scored after 57 seconds and again in the 7th minute, then Dara O'Shea turned the ball into his own net. Ipswich are now winless in nine and in the relegation zone.\n\nHow long does Gary O'Neil have left? 👇\n\n#NUFC #ITFC #PremierLeague"
+ },
+ {
+  "id": "02-heat-knicks",
+  "time": "2026-12-13T12:00:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · SATURDAY NIGHT",
+  "home": "Heat",
+  "homeScore": 104,
+  "away": "Knicks",
+  "awayScore": 98,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+  "venue": "Kaseya Center",
+  "headline": "The champs have lost 6 of 7",
+  "sub": "Giannis Antetokounmpo: 23 points, 15 rebounds, 7 assists, and the 3 that killed the Knicks rally with 2:01 left.",
+  "caption": "🔥 Giannis Antetokounmpo hit the dagger 3 with 2:01 left as the Heat beat the Knicks 104–98.\n\nHe finished with 23 points, 15 rebounds and 7 assists. The defending champion Knicks have now lost six of their last seven.\n\nWhat's gone wrong in New York? 👇\n\n#HEATCulture #Knicks #NBA"
+ },
+ {
+  "id": "04-bundesliga-sunday",
+  "time": "2026-12-13T14:00:00",
+  "sport": "football",
+  "league": "bundesliga",
+  "kind": "list",
+  "label": "BUNDESLIGA · BEFORE SUNDAY",
+  "headline": "Dortmund lead by four",
+  "rows": [
+   [
+    "1",
+    "Dortmund (13 played)",
+    "30"
+   ],
+   [
+    "2",
+    "Bayern (12)",
+    "26"
+   ],
+   [
+    "3",
+    "Leverkusen (12)",
+    "25"
+   ],
+   [
+    "4",
+    "Freiburg (12)",
+    "24"
+   ]
+  ],
+  "sub": "Today (GMT): Mainz v Freiburg 14:30 · Hoffenheim v Bayern 16:30 · Bremen v Leverkusen 18:30.",
+  "caption": "🟡⚫ Dortmund beat Augsburg 4–2 on Saturday and sit four points clear.\n\nBut Bayern (26), Leverkusen (25) and Freiburg (24) all have a game in hand, and all three play today. Bayern visit Hoffenheim at 16:30 GMT (11:30am ET).\n\nWho's top tonight? 👇\n\n#Bundesliga #BVB #FCBayern"
+ },
+ {
+  "id": "05-ufc335-lopes",
+  "time": "2026-12-13T15:00:00",
+  "sport": "mma",
+  "league": "ufc",
+  "kind": "headline",
+  "label": "UFC 335 · LAS VEGAS",
+  "headline": "Diego Lopes knocks out Charles Oliveira",
+  "sub": "Round 1, 4:04, at T-Mobile Arena. Lopes takes the BMF title. Earlier: Alex Pereira stopped Sergei Pavlovich in Round 2.",
+  "stat": [
+   "4:04",
+   "of Round 1"
+  ],
+  "caption": "🥊 Diego Lopes is the new BMF champion.\n\nHe stopped Charles Oliveira at 4:04 of the first round in the UFC 335 main event in Las Vegas. On the same card, Alex Pereira knocked out Sergei Pavlovich in Round 2.\n\nWho should Lopes fight next? 👇\n\n#UFC335 #DiegoLopes #UFC"
+ },
+ {
+  "id": "07-epl-table",
+  "time": "2026-12-13T16:45:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · AFTER SATURDAY",
+  "headline": "Brentford are in the top four",
+  "rows": [
+   [
+    "1",
+    "Arsenal (14 played)",
+    "31"
+   ],
+   [
+    "2",
+    "Man City",
+    "28"
+   ],
+   [
+    "3",
+    "Liverpool",
+    "26"
+   ],
+   [
+    "4",
+    "Brentford",
+    "25"
+   ],
+   [
+    "5",
+    "Brighton (14)",
+    "24"
+   ]
+  ],
+  "sub": "Brentford won 2–0 at Fulham. City drew 3–3 with Chelsea, Liverpool 0–0 with Leeds. Arsenal play Bournemouth today.",
+  "caption": "🐝 Brentford are fourth in the Premier League.\n\nGoals from Jaidon Anthony (5') and Keane Lewis-Potter (12') won it 2–0 at Fulham. Man City and Liverpool both drew, so Arsenal can go six clear with a win over Bournemouth today.\n\nCan Brentford stay in the top four? 👇\n\n#BrentfordFC #PremierLeague #Arsenal"
+ },
+ {
+  "id": "09-arsenal-bournemouth",
+  "time": "2026-12-13T18:30:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · TODAY 14:00 GMT",
+  "home": "Arsenal",
+  "homeScore": "",
+  "away": "Bournemouth",
+  "awayScore": "",
+  "status": "9AM ET",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+  "venue": "Emirates Stadium",
+  "headline": "A win puts Arsenal six clear",
+  "sub": "Arsenal 31 pts (1st) · Bournemouth 22 pts (8th). City and Liverpool both dropped points on Saturday.",
+  "caption": "🔴 Arsenal host Bournemouth at 14:00 GMT (9am ET).\n\nMan City drew 3–3 with Chelsea and Liverpool drew 0–0 with Leeds, so a win at the Emirates would put Arsenal six points clear at the top.\n\nYour score prediction? 👇\n\n#Arsenal #AFCB #PremierLeague"
+ },
+ {
+  "id": "10-sixers-magic",
+  "time": "2026-12-13T19:30:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · SATURDAY NIGHT",
+  "home": "76ers",
+  "homeScore": 100,
+  "away": "Magic",
+  "awayScore": 118,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+  "venue": "Xfinity Mobile Arena",
+  "headline": "Sixers booed after a third straight loss",
+  "sub": "Jalen Suggs 22, Franz Wagner 18 before a sprained ankle. LeBron James 16, Joel Embiid 14 & 11. Philly are still top of the East (18-8).",
+  "caption": "😬 Boos in Philadelphia.\n\nThe Magic led by 19 in the first half and won 118–100, the 76ers' third straight loss. Jalen Suggs scored 22; LeBron James had 16 and Joel Embiid 14 and 11. Philly are still first in the East at 18–8.\n\nPanic time or just a blip? 👇\n\n#Sixers #MagicTogether #NBA"
+ },
+ {
+  "id": "12-nfl-1pm-slate",
+  "time": "2026-12-13T21:50:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "list",
+  "label": "NFL WEEK 14 · 1PM ET (18:00 GMT)",
+  "headline": "The early games",
+  "rows": [
+   [
+    "Bears 10-2",
+    "at",
+    "Dolphins 1-11"
+   ],
+   [
+    "Chiefs 9-3",
+    "at",
+    "Bengals 8-4"
+   ],
+   [
+    "Broncos 9-3",
+    "at",
+    "Jets 4-8"
+   ],
+   [
+    "Buccaneers 4-8",
+    "at",
+    "Ravens 4-8"
+   ],
+   [
+    "Colts 3-9",
+    "at",
+    "Eagles 4-8"
+   ]
+  ],
+  "sub": "Also at 1pm ET: Falcons at Browns, Titans at Lions, Texans at Commanders, Saints at Panthers.",
+  "caption": "🏈 NFL Sunday kicks off at 1pm ET (18:00 GMT).\n\nThe 10–2 Bears visit the 1–11 Dolphins, the 9–3 Chiefs go to Cincinnati (8–4) and the 9–3 Broncos visit the Jets.\n\nWhich early game are you watching? 👇\n\n#NFL #DaBears #ChiefsKingdom"
+ },
+ {
+  "id": "14-warriors-cavs",
+  "time": "2026-12-13T23:40:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · SATURDAY NIGHT",
+  "home": "Cavaliers",
+  "homeScore": 106,
+  "away": "Warriors",
+  "awayScore": 116,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+  "venue": "Rocket Arena",
+  "headline": "Rookie Lendeborg outscores Curry",
+  "sub": "Yaxel Lendeborg 27, Stephen Curry 24 in his third game back. Golden State are 10-3 when Curry plays. Cleveland have lost 7 of 8.",
+  "caption": "👀 Rookie Yaxel Lendeborg scored 27 and Stephen Curry 24 as the Warriors won 116–106 in Cleveland.\n\nGolden State are 10–3 when Curry plays. The Cavs, two days after losing by 50 in Miami, have lost seven of eight despite 38 from Donovan Mitchell.\n\nAre the Warriors back? 👇\n\n#DubNation #Cavs #NBA"
+ },
+ {
+  "id": "16-mls-cup-final",
+  "time": "2026-12-14T01:20:00",
+  "sport": "football",
+  "league": "mls",
+  "kind": "list",
+  "label": "MLS CUP PLAYOFFS · CONFERENCE FINALS",
+  "headline": "MLS Cup: New England v Vancouver",
+  "rows": [
+   [
+    "East",
+    "New England 2–0 Charlotte",
+    "Yusuf, Miller"
+   ],
+   [
+    "West",
+    "Vancouver 2–0 St. Louis",
+    "Brian White x2"
+   ]
+  ],
+  "sub": "The final is on Friday. New England are in their sixth MLS Cup final and still chasing their first title.",
+  "caption": "🏆 The MLS Cup final is set: New England Revolution v Vancouver Whitecaps, on Friday.\n\nAlhassan Yusuf and Peyton Miller scored as the Revs beat Charlotte 2–0, and Brian White scored twice as Vancouver beat St. Louis 2–0. New England are in their sixth final and have never won it.\n\nWho lifts the Cup? 👇\n\n#MLSCup #NERevs #VWFC"
+ },
+ {
+  "id": "18-stars-blues",
+  "time": "2026-12-14T03:00:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · SATURDAY NIGHT",
+  "home": "Stars",
+  "homeScore": 8,
+  "away": "Blues",
+  "awayScore": 4,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/dal.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
+  "headline": "Eight for Dallas, a season high",
+  "sub": "Wyatt Johnston 2. Esa Lindell and Tyler Myers scored their first goals of the season. Mikko Rantanen: a goal and two assists.",
+  "caption": "🚨 The Stars scored eight for the first time this season, beating the Blues 8–4.\n\nWyatt Johnston scored twice, and defensemen Esa Lindell and Tyler Myers both got their first goals of the season. Mikko Rantanen had a goal and two assists.\n\nIs Dallas the team to beat in the West? 👇\n\n#TexasHockey #StLouisBlues #NHL"
+ },
+ {
+  "id": "20-nba-best-records",
+  "time": "2026-12-14T04:50:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "list",
+  "label": "NBA · BEST RECORDS BEFORE SUNDAY",
+  "headline": "Spurs on top",
+  "rows": [
+   [
+    "1",
+    "Spurs",
+    "20-5"
+   ],
+   [
+    "2",
+    "Rockets",
+    "19-5"
+   ],
+   [
+    "3",
+    "Lakers",
+    "18-6"
+   ],
+   [
+    "4",
+    "Timberwolves",
+    "19-7"
+   ],
+   [
+    "5",
+    "76ers",
+    "18-8"
+   ]
+  ],
+  "sub": "Spurs host the Clippers tonight, 7pm ET (00:00 GMT). The Rockets are at Chicago.",
+  "caption": "🏀 The best records in the NBA, going into Sunday.\n\nSan Antonio (20–5) lead the league, ahead of Houston (19–5) and the Lakers (18–6). The Spurs host the Clippers tonight at 7pm ET.\n\nWho finishes with the best record? 👇\n\n#PorVida #Rockets #NBA"
+ },
+ {
+  "id": "22-grizzlies-bucks",
+  "time": "2026-12-14T07:15:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · SATURDAY",
+  "home": "Grizzlies",
+  "homeScore": 136,
+  "away": "Bucks",
+  "awayScore": 103,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+  "venue": "FedExForum",
+  "headline": "25 each for Spencer and Coward",
+  "sub": "Cam Spencer: 10 of 16, five 3s, 8 assists. Cedric Coward: 11 rebounds, 7 assists. Milwaukee have lost 21 of 26.",
+  "caption": "🐻 Cam Spencer and Cedric Coward scored 25 each as Memphis crushed Milwaukee 136–103.\n\nSpencer hit five 3s and Coward added 11 rebounds and 7 assists. The Grizzlies are 17–9; the Bucks have lost 21 of 26.\n\nHow far can this Grizzlies team go? 👇\n\n#GrizzNation #Bucks #NBA"
+ }
+]
