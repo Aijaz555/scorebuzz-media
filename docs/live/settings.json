@@ -243,51 +243,16 @@
    }
   },
   "9": {
-   "league": "nba",
-   "event": "401910093",
-   "note": "Cleveland Cavaliers vs Golden State Warriors, 2026-12-13T01:00:00Z",
+   "league": "sb3362",
+   "event": "7433424",
+   "note": "Kamatamare vs Ehime, 2026-12-13T05:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Cavaliers 10-14, Warriors 13-10",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-14",
-       "a": "13-10"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "9th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLL",
-       "a": "LWLWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "10-14 v 13-10"
-    ]
+   "tt": "plain",
+   "sb": {
+    "hid": "18329",
+    "aid": "12134",
+    "fx": "4374228",
+    "lg": "J3 League"
    }
   },
   "12": {
@@ -1560,11 +1525,11 @@
   "37694": "ficup:9",
   "37701": "mls:9",
   "37792": "cafcc:9",
-  "37899": "slv:8",
-  "37969": "hon:6",
-  "37980": "crc:4",
-  "37986": "mexw:6",
-  "38041": "gua:8",
+  "37899": "slv:9",
+  "37969": "hon:7",
+  "37980": "crc:5",
+  "37986": "mexw:7",
+  "38041": "gua:9",
   "38239": "aleague:9"
  }
 }
