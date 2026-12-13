@@ -1,74 +1,4 @@
 {
- "401892702": {
-  "slot": "12",
-  "league": "nhl",
-  "game": "Blackhawks v Sabres",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/blackhawks-vs-sabres-401892702/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 80)",
-  "at": "2026-11-13T03:44:09+00:00"
- },
- "401909979": {
-  "slot": "13",
-  "league": "nba",
-  "game": "Suns v Hornets",
-  "url": "https://scorebuzz.net/basketball/nba/suns-vs-hornets-401909979/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-13T04:00:26+00:00"
- },
- "401873052": {
-  "slot": "11",
-  "league": "nfl",
-  "game": "Giants v Commanders",
-  "url": "https://scorebuzz.net/american-football/nfl/giants-vs-commanders-401873052/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 43)",
-  "at": "2026-11-13T04:16:33+00:00"
- },
- "401892704": {
-  "slot": "14",
-  "league": "nhl",
-  "game": "Mammoth v Blues",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/mammoth-vs-blues-401892704/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 82)",
-  "at": "2026-11-13T04:57:55+00:00"
- },
- "401892705": {
-  "slot": "15",
-  "league": "nhl",
-  "game": "Kings v Islanders",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/kings-vs-islanders-401892705/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 85)",
-  "at": "2026-11-13T05:22:05+00:00"
- },
- "401858526": {
-  "slot": "8",
-  "league": "ncaaf",
-  "game": "UCLA v Illinois",
-  "url": "https://scorebuzz.net/american-football/college-football/ucla-vs-illinois-401858526/",
-  "mode": "built-in (website tracker failed)",
-  "status": "switched",
-  "reason": "tracker card has no drawing",
-  "at": "2026-11-14T02:11:59+00:00"
- },
- "401909296": {
-  "slot": "1",
-  "league": "nba",
-  "game": "Pacers v Knicks",
-  "url": "https://scorebuzz.net/basketball/nba/pacers-vs-knicks-401909296/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 67)",
-  "at": "2026-11-14T02:28:13+00:00"
- },
  "401909297": {
   "slot": "2",
   "league": "nba",
@@ -2998,5 +2928,75 @@
   "status": "ok",
   "reason": "ok (contrast 68)",
   "at": "2026-12-11T01:40:39+00:00"
+ },
+ "401892915": {
+  "slot": "2",
+  "league": "nhl",
+  "game": "Senators v Oilers",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/senators-vs-oilers-401892915/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 69)",
+  "at": "2026-12-13T00:56:22+00:00"
+ },
+ "401910091": {
+  "slot": "3",
+  "league": "nba",
+  "game": "Wizards v Hornets",
+  "url": "https://scorebuzz.net/basketball/nba/wizards-vs-hornets-401910091/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 74)",
+  "at": "2026-12-13T00:56:27+00:00"
+ },
+ "401892914": {
+  "slot": "10",
+  "league": "nhl",
+  "game": "Maple Leafs v Golden Knights",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/maple-leafs-vs-golden-knights-401892914/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 70)",
+  "at": "2026-12-13T00:56:31+00:00"
+ },
+ "401910092": {
+  "slot": "11",
+  "league": "nba",
+  "game": "76ers v Magic",
+  "url": "https://scorebuzz.net/basketball/nba/76ers-vs-magic-401910092/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 76)",
+  "at": "2026-12-13T00:56:35+00:00"
+ },
+ "401892916": {
+  "slot": "17",
+  "league": "nhl",
+  "game": "Red Wings v Panthers",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/red-wings-vs-panthers-401892916/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 70)",
+  "at": "2026-12-13T00:56:40+00:00"
+ },
+ "401892917": {
+  "slot": "20",
+  "league": "nhl",
+  "game": "Blackhawks v Mammoth",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/blackhawks-vs-mammoth-401892917/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 69)",
+  "at": "2026-12-13T00:56:44+00:00"
+ },
+ "401892913": {
+  "slot": "pin",
+  "league": "nhl",
+  "game": "Sabres v Ducks",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/sabres-vs-ducks-401892913/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 69)",
+  "at": "2026-12-13T00:56:49+00:00"
  }
 }
