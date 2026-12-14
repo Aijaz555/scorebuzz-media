@@ -79,29 +79,186 @@
    }
   },
   "5": {
-   "league": "sb1094",
-   "event": "7397669",
-   "note": "Turan Tovuz vs Araz, 2026-12-14T13:00:00Z",
+   "league": "tur",
+   "event": "401888228",
+   "note": "Gaziantep FK vs Besiktas, 2026-12-14T17:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "6598",
-    "aid": "22853",
-    "fx": "4422965",
-    "lg": "Azerbaijan Premier League"
+   "tt": "plain",
+   "angle": {
+    "tag": "Turkish Süper Lig",
+    "strap": "17th v 4th in the Turkish Süper Lig",
+    "mod": {
+     "type": "table",
+     "title": "Turkish Süper Lig · as it stands",
+     "h": "20070",
+     "a": "1895",
+     "rows": [
+      {
+       "id": "432",
+       "n": "Galatasaray",
+       "p": 15,
+       "gd": 18,
+       "gf": 37,
+       "pts": 38
+      },
+      {
+       "id": "997",
+       "n": "Trabzonspor",
+       "p": 15,
+       "gd": 21,
+       "gf": 32,
+       "pts": 34
+      },
+      {
+       "id": "132335",
+       "n": "Amed SFK",
+       "p": 15,
+       "gd": 16,
+       "gf": 35,
+       "pts": 30
+      },
+      {
+       "id": "1895",
+       "n": "Besiktas",
+       "p": 14,
+       "gd": 17,
+       "gf": 34,
+       "pts": 29
+      },
+      {
+       "id": "436",
+       "n": "Fenerbahce",
+       "p": 15,
+       "gd": 24,
+       "gf": 39,
+       "pts": 27
+      },
+      {
+       "id": "6870",
+       "n": "Kasimpasa",
+       "p": 15,
+       "gd": 7,
+       "gf": 23,
+       "pts": 27
+      },
+      {
+       "id": "995",
+       "n": "Kocaelispor",
+       "p": 15,
+       "gd": 6,
+       "gf": 20,
+       "pts": 27
+      },
+      {
+       "id": "7914",
+       "n": "Istanbul BB",
+       "p": 15,
+       "gd": 6,
+       "gf": 30,
+       "pts": 24
+      },
+      {
+       "id": "7656",
+       "n": "Caykur Rizespor",
+       "p": 15,
+       "gd": 1,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "789",
+       "n": "Goztepe",
+       "p": 15,
+       "gd": 5,
+       "gf": 27,
+       "pts": 22
+      },
+      {
+       "id": "132334",
+       "n": "Çorum FK",
+       "p": 15,
+       "gd": -10,
+       "gf": 23,
+       "pts": 16
+      },
+      {
+       "id": "996",
+       "n": "Genclerbirli",
+       "p": 15,
+       "gd": -11,
+       "gf": 15,
+       "pts": 15
+      },
+      {
+       "id": "19267",
+       "n": "Erzurum",
+       "p": 15,
+       "gd": -12,
+       "gf": 12,
+       "pts": 15
+      },
+      {
+       "id": "7648",
+       "n": "Konyaspor",
+       "p": 15,
+       "gd": -9,
+       "gf": 13,
+       "pts": 14
+      },
+      {
+       "id": "9078",
+       "n": "Alanyaspor",
+       "p": 15,
+       "gd": -12,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "11429",
+       "n": "Samsunspor",
+       "p": 15,
+       "gd": -17,
+       "gf": 19,
+       "pts": 13
+      },
+      {
+       "id": "20070",
+       "n": "Gaziantep",
+       "p": 14,
+       "gd": -14,
+       "gf": 10,
+       "pts": 8
+      },
+      {
+       "id": "20729",
+       "n": "Eyupspor",
+       "p": 15,
+       "gd": -36,
+       "gf": 4,
+       "pts": 4
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Turkish Süper Lig",
+    "headline": [
+     "17th v 4th",
+     "21 points apart"
+    ]
    }
   },
   "6": {
-   "league": "sb2485",
-   "event": "7509507",
-   "note": "Police vs BUL, 2026-12-14T13:00:00Z",
+   "league": "sb1428",
+   "event": "7433640",
+   "note": "Karpaty Lviv vs Kryvbas, 2026-12-14T16:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "tt": "plain",
    "sb": {
-    "hid": "17130",
-    "aid": "25301",
-    "fx": "4453782",
-    "lg": "Football"
+    "hid": "17172",
+    "aid": "17168",
+    "fx": "4383779",
+    "lg": "Ukraine Premier League"
    }
   },
   "7": {
@@ -118,16 +275,16 @@
    }
   },
   "8": {
-   "league": "sb18758",
-   "event": "7433329",
-   "note": "Karditsa vs Chrisoupolis, 2026-12-14T13:00:00Z",
+   "league": "sb1284",
+   "event": "7373295",
+   "note": "Al Sahel vs Al Jahra, 2026-12-14T16:35:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
    "sb": {
-    "hid": "10832",
-    "aid": "22679",
-    "fx": "4455496",
-    "lg": "Greece Super League 2"
+    "hid": "12374",
+    "aid": "12370",
+    "fx": "4452890",
+    "lg": "Kuwait Premier League"
    }
   },
   "9": {
@@ -143,6 +300,192 @@
     "lg": "Football"
    }
   },
+  "10": {
+   "league": "seriea",
+   "event": "401875032",
+   "note": "Atalanta vs Genoa, 2026-12-14T17:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "angle": {
+    "tag": "Serie A",
+    "strap": "10th v 11th in the Serie A",
+    "mod": {
+     "type": "table",
+     "title": "Serie A · as it stands",
+     "h": "105",
+     "a": "3263",
+     "rows": [
+      {
+       "id": "112",
+       "n": "Lazio",
+       "p": 15,
+       "gd": 21,
+       "gf": 34,
+       "pts": 39
+      },
+      {
+       "id": "110",
+       "n": "Inter Milan",
+       "p": 15,
+       "gd": 19,
+       "gf": 43,
+       "pts": 34
+      },
+      {
+       "id": "103",
+       "n": "Milan",
+       "p": 15,
+       "gd": 16,
+       "gf": 31,
+       "pts": 34
+      },
+      {
+       "id": "104",
+       "n": "AS Roma",
+       "p": 15,
+       "gd": 27,
+       "gf": 41,
+       "pts": 33
+      },
+      {
+       "id": "2572",
+       "n": "Como",
+       "p": 15,
+       "gd": 12,
+       "gf": 25,
+       "pts": 32
+      },
+      {
+       "id": "4057",
+       "n": "Frosinone",
+       "p": 15,
+       "gd": 9,
+       "gf": 35,
+       "pts": 27
+      },
+      {
+       "id": "111",
+       "n": "Juventus",
+       "p": 14,
+       "gd": 8,
+       "gf": 23,
+       "pts": 24
+      },
+      {
+       "id": "107",
+       "n": "Bologna",
+       "p": 15,
+       "gd": 2,
+       "gf": 19,
+       "pts": 22
+      },
+      {
+       "id": "114",
+       "n": "Napoli",
+       "p": 15,
+       "gd": 4,
+       "gf": 20,
+       "pts": 20
+      },
+      {
+       "id": "105",
+       "n": "Atalanta",
+       "p": 14,
+       "gd": -2,
+       "gf": 25,
+       "pts": 19
+      },
+      {
+       "id": "3263",
+       "n": "Genoa",
+       "p": 14,
+       "gd": -7,
+       "gf": 15,
+       "pts": 17
+      },
+      {
+       "id": "2925",
+       "n": "Cagliari",
+       "p": 15,
+       "gd": -10,
+       "gf": 11,
+       "pts": 17
+      },
+      {
+       "id": "239",
+       "n": "Torino",
+       "p": 15,
+       "gd": -4,
+       "gf": 21,
+       "pts": 16
+      },
+      {
+       "id": "4007",
+       "n": "Monza",
+       "p": 14,
+       "gd": -7,
+       "gf": 22,
+       "pts": 13
+      },
+      {
+       "id": "113",
+       "n": "Lecce",
+       "p": 15,
+       "gd": -14,
+       "gf": 14,
+       "pts": 13
+      },
+      {
+       "id": "109",
+       "n": "Fiorentina",
+       "p": 15,
+       "gd": -11,
+       "gf": 20,
+       "pts": 12
+      },
+      {
+       "id": "3997",
+       "n": "Sassuolo",
+       "p": 15,
+       "gd": -15,
+       "gf": 18,
+       "pts": 12
+      },
+      {
+       "id": "115",
+       "n": "Parma",
+       "p": 15,
+       "gd": -15,
+       "gf": 11,
+       "pts": 11
+      },
+      {
+       "id": "17530",
+       "n": "Venezia",
+       "p": 15,
+       "gd": -16,
+       "gf": 10,
+       "pts": 11
+      },
+      {
+       "id": "118",
+       "n": "Udinese",
+       "p": 15,
+       "gd": -17,
+       "gf": 16,
+       "pts": 9
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Serie A",
+    "headline": [
+     "10th v 11th",
+     "2 points apart"
+    ]
+   }
+  },
   "11": {
    "league": "sb37860",
    "event": "7359569",
@@ -154,32 +497,6 @@
     "aid": "7713",
     "fx": "4466384",
     "lg": "Bulgarian Cup"
-   }
-  },
-  "13": {
-   "league": "sb1419",
-   "event": "7486838",
-   "note": "ES Beni-Khalled vs AS Agareb, 2026-12-14T13:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "16932",
-    "aid": "32393",
-    "fx": "4473941",
-    "lg": "Football"
-   }
-  },
-  "14": {
-   "league": "sb2485",
-   "event": "7509505",
-   "note": "Kampala City vs Entebbe UPPC, 2026-12-14T13:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "17129",
-    "aid": "42907",
-    "fx": "4453780",
-    "lg": "Football"
    }
   },
   "15": {
