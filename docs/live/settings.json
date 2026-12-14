@@ -25,21 +25,7 @@
  ],
  "top25": 15,
  "pin": null,
- "slots": {
-  "7": {
-   "league": "sb38456",
-   "event": "7397228",
-   "note": "CD Salgaocar vs Kickstart, 2026-12-14T03:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "45513",
-    "aid": "39452",
-    "fx": "4474735",
-    "lg": "India I-League 3"
-   }
-  }
- },
+ "slots": {},
  "fit": {
   "win": true,
   "fit": "fill"
@@ -1150,7 +1136,7 @@
   "37792": "cafcc:9",
   "37800": "arg2:5",
   "37899": "slv:9",
-  "37903": "ligamx:7",
+  "37903": "ligamx:8",
   "37969": "hon:9",
   "37980": "crc:9",
   "37984": "scolc:9",
