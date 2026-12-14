@@ -35,7 +35,7 @@ const LEAGUES = {
   const done = fs.existsSync(doneFile) ? JSON.parse(fs.readFileSync(doneFile, 'utf8')) : {};
   const specs = [], todo = [];
   for (const [vid, slot] of pairs) {
-    const sl = (settings.slots || {})[slot];
+    const sl = slot === 'main' ? settings.pin : (settings.slots || {})[slot];   // "main" = the ScoreBuzz Main project (settings.pin)
     if (!sl || !sl.event) { console.error(`slot ${slot}: no game`); continue; }
     if (done[vid]) continue;
     const FL = require('./feed').LEAGUES[sl.league];      // leagues added after this list (free-slot football) come from the planner's own table
