@@ -39,6 +39,32 @@
     "lg": "Armenia Premier League"
    }
   },
+  "2": {
+   "league": "sb1252",
+   "event": "7469287",
+   "note": "Persib Bandung vs PSS Sleman, 2026-12-14T12:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "11378",
+    "aid": "11438",
+    "fx": "4441654",
+    "lg": "Indonesia Super League"
+   }
+  },
+  "3": {
+   "league": "sb1252",
+   "event": "7469288",
+   "note": "Persik Kediri vs Persijap Jepara, 2026-12-14T12:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "11393",
+    "aid": "11391",
+    "fx": "4441655",
+    "lg": "Indonesia Super League"
+   }
+  },
   "4": {
    "league": "sb1252",
    "event": "7464470",
@@ -78,6 +104,19 @@
     "lg": "Myanmar M League"
    }
   },
+  "7": {
+   "league": "sb1367",
+   "event": "7433501",
+   "note": "Al Saqer vs Al Zulfi, 2026-12-14T12:15:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "44144",
+    "aid": "23306",
+    "fx": "4426409",
+    "lg": "Saudi First Division League"
+   }
+  },
   "8": {
    "league": "sb19255",
    "event": "7464748",
@@ -102,6 +141,45 @@
     "aid": "45510",
     "fx": "4474737",
     "lg": "India I-League 3"
+   }
+  },
+  "10": {
+   "league": "sb2440",
+   "event": "7471027",
+   "note": "Al Ansar vs Al Ghazieh, 2026-12-14T12:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "12480",
+    "aid": "12484",
+    "fx": "4460538",
+    "lg": "Lebanon Premier League"
+   }
+  },
+  "11": {
+   "league": "sb3415",
+   "event": "7433021",
+   "note": "Police Tero vs Chiangmai Utd, 2026-12-14T12:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "16850",
+    "aid": "27668",
+    "fx": "4424188",
+    "lg": "Thai League 2"
+   }
+  },
+  "12": {
+   "league": "sb2440",
+   "event": "7471026",
+   "note": "Tripoli vs Nejmeh SC, 2026-12-14T12:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "12494",
+    "aid": "12486",
+    "fx": "4460537",
+    "lg": "Lebanon Premier League"
    }
   },
   "14": {
@@ -1238,7 +1316,7 @@
   "19228": "7399241:1 7431766:0 7431767:1 7432736:1 7432737:1 7433394:0 7433395:0",
   "19231": "7215167:0",
   "19255": "7464747:1 7464748:1 7469577:1 7469578:1 7469579:1 7471028:1",
-  "19256": "7385605:1",
+  "19256": "7385605:1 7385891:1",
   "19262": "7464472:0 7464474:1 7464475:1 7464476:1 7469290:0 7469291:1 7469292:0 7469293:0 7469547:1 7469548:0",
   "19264": "7469529:0 7469530:0 7469531:0 7469532:0 7469533:0",
   "29982": "7433578:1",
