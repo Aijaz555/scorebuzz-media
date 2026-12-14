@@ -424,17 +424,109 @@
     "lg": "Liga Portugal 2"
    }
   },
-  "7": {
-   "league": "sb37660",
-   "event": "7432924",
-   "note": "Barletta vs Sorrento, 2026-12-14T19:30:00Z",
+  "5": {
+   "league": "ncaas",
+   "event": "401932625",
+   "note": "Marshall vs Oregon State, 2026-12-15T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
+  },
+  "6": {
+   "league": "nba",
+   "event": "401910105",
+   "note": "Detroit Pistons vs Brooklyn Nets, 2026-12-15T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "11817",
-    "aid": "12023",
-    "fx": "4431390",
-    "lg": "Italy Serie C - Group C"
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: DET leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-9",
+       "a": "8-16"
+      },
+      {
+       "k": "East seed",
+       "h": "5th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWL",
+       "a": "LWWWL"
+      }
+     ],
+     "note": "Season series: DET leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "DET leads series 1-0"
+    ]
+   }
+  },
+  "7": {
+   "league": "nba",
+   "event": "401910104",
+   "note": "Charlotte Hornets vs Toronto Raptors, 2026-12-15T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: TOR leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "6-17",
+       "a": "10-14"
+      },
+      {
+       "k": "East seed",
+       "h": "14th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-8",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLW",
+       "a": "LLWWL"
+      }
+     ],
+     "note": "Season series: TOR leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "TOR leads series 1-0"
+    ]
    }
   },
   "8": {
@@ -631,6 +723,54 @@
     "aid": "11929",
     "fx": "4431012",
     "lg": "Italy Serie C - Group B"
+   }
+  },
+  "11": {
+   "league": "nhl",
+   "event": "401892927",
+   "note": "Philadelphia Flyers vs Florida Panthers, 2026-12-15T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Flyers 11-17-6, Panthers 20-10-3",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-17-6",
+       "a": "20-10-3"
+      },
+      {
+       "k": "East seed",
+       "h": "15th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6-0",
+       "a": "8-2-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLW",
+       "a": "WLWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "11-17-6 v 20-10-3",
+     "15th v 4th in the East"
+    ]
    }
   },
   "12": {
@@ -868,205 +1008,52 @@
     ]
    }
   },
-  "14": {
-   "league": "esp2",
-   "event": "401882289",
-   "note": "Eldense vs FC Andorra, 2026-12-14T19:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
+  "16": {
+   "league": "nba",
+   "event": "401910106",
+   "note": "Orlando Magic vs Philadelphia 76ers, 2026-12-15T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "LaLiga2",
-    "strap": "15th v 18th in the LaLiga2",
+    "tag": "Season series",
+    "strap": "Season series: Series tied 1-1",
     "mod": {
-     "type": "table",
-     "title": "LaLiga2 · as it stands",
-     "h": "7320",
-     "a": "20179",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "4438",
-       "n": "Castellón",
-       "p": 18,
-       "gd": 28,
-       "gf": 34,
-       "pts": 43
+       "k": "Record",
+       "h": "12-11",
+       "a": "18-8"
       },
       {
-       "id": "6832",
-       "n": "Almería",
-       "p": 18,
-       "gd": 15,
-       "gf": 33,
-       "pts": 39
+       "k": "East seed",
+       "h": "6th",
+       "a": "1st"
       },
       {
-       "id": "3747",
-       "n": "Granada",
-       "p": 18,
-       "gd": 7,
-       "gf": 25,
-       "pts": 32
+       "k": "Streak",
+       "h": "W1",
+       "a": "L3"
       },
       {
-       "id": "9812",
-       "n": "Girona",
-       "p": 18,
-       "gd": 13,
-       "gf": 30,
-       "pts": 31
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "5-5"
       },
       {
-       "id": "84",
-       "n": "Mallorca",
-       "p": 18,
-       "gd": 9,
-       "gf": 20,
-       "pts": 31
-      },
-      {
-       "id": "12597",
-       "n": "Burgos",
-       "p": 18,
-       "gd": 1,
-       "gf": 25,
-       "pts": 30
-      },
-      {
-       "id": "3752",
-       "n": "Eibar",
-       "p": 18,
-       "gd": 7,
-       "gf": 26,
-       "pts": 29
-      },
-      {
-       "id": "8447",
-       "n": "Córdoba",
-       "p": 18,
-       "gd": 5,
-       "gf": 36,
-       "pts": 29
-      },
-      {
-       "id": "98",
-       "n": "Las Palmas",
-       "p": 18,
-       "gd": -1,
-       "gf": 27,
-       "pts": 27
-      },
-      {
-       "id": "95",
-       "n": "Valladolid",
-       "p": 18,
-       "gd": 2,
-       "gf": 28,
-       "pts": 25
-      },
-      {
-       "id": "92",
-       "n": "Real Oviedo",
-       "p": 18,
-       "gd": -1,
-       "gf": 24,
-       "pts": 25
-      },
-      {
-       "id": "3788",
-       "n": "Gijón",
-       "p": 18,
-       "gd": -4,
-       "gf": 16,
-       "pts": 25
-      },
-      {
-       "id": "245",
-       "n": "Tenerife",
-       "p": 18,
-       "gd": -3,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "11487",
-       "n": "CD Sabadell",
-       "p": 18,
-       "gd": -1,
-       "gf": 15,
-       "pts": 22
-      },
-      {
-       "id": "7320",
-       "n": "Eldense",
-       "p": 17,
-       "gd": -5,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "17534",
-       "n": "Leganés",
-       "p": 18,
-       "gd": -10,
-       "gf": 20,
-       "pts": 20
-      },
-      {
-       "id": "2737",
-       "n": "Albacete",
-       "p": 18,
-       "gd": -7,
-       "gf": 21,
-       "pts": 18
-      },
-      {
-       "id": "20179",
-       "n": "FC Andorra",
-       "p": 17,
-       "gd": -9,
-       "gf": 22,
-       "pts": 17
-      },
-      {
-       "id": "131858",
-       "n": "Celta Fortuna",
-       "p": 18,
-       "gd": -8,
-       "gf": 23,
-       "pts": 16
-      },
-      {
-       "id": "20983",
-       "n": "Real Sociedad II",
-       "p": 18,
-       "gd": -11,
-       "gf": 21,
-       "pts": 16
-      },
-      {
-       "id": "3842",
-       "n": "Cádiz",
-       "p": 18,
-       "gd": -2,
-       "gf": 26,
-       "pts": 15
-      },
-      {
-       "id": "5404",
-       "n": "Ceuta",
-       "p": 18,
-       "gd": -25,
-       "gf": 16,
-       "pts": 7
+       "k": "Last 5",
+       "h": "WWWLW",
+       "a": "WWLLL"
       }
-     ]
+     ],
+     "note": "Season series: Series tied 1-1"
     }
    },
    "th": {
-    "tag": "LaLiga2",
+    "tag": "Season series",
     "headline": [
-     "15th v 18th",
-     "4 points apart"
+     "Meeting three",
+     "tied 1-1"
     ]
    }
   },
@@ -2163,7 +2150,7 @@
   "1344": "7431728:1 7431729:1 7432527:1 7432528:1 7432529:1 7433292:1 7433293:1",
   "1348": "7431730:1 7431731:1 7432531:1 7432532:1 7432533:1 7433294:1",
   "1352": "7374101:1 7431391:1 7431392:1 7431770:1 7431818:1 7432464:1 7432780:1 7433346:1",
-  "1353": "7431737:1 7432562:1 7432563:1 7432564:1 7432565:1 7432566:1 7433347:1 7433348:1",
+  "1353": "7431737:1 7432562:1 7432563:1 7432564:1 7432565:1 7432566:1 7433347:1 7433348:1 7433623:1",
   "1359": "7432669:1 7432670:0 7432671:1 7432672:1 7432673:1 7432674:0 7433638:1 7433639:1 7467947:1",
   "1361": "7398100:1 7398848:1 7399238:1 7406927:1 7406928:1 7431738:1",
   "1365": "7433172:1 7433727:1 7433728:1 7441387:1",
