@@ -24,51 +24,51 @@
   "SUN"
  ],
  "top25": 15,
- "pin": null,
- "slots": {
-  "1": {
-   "league": "nfl",
-   "event": "401873120",
-   "note": "San Francisco 49ers vs Los Angeles Rams, 2026-12-13T21:25:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "49ers have won five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-1",
-       "a": "7-5"
-      },
-      {
-       "k": "National Football seed",
-       "h": "1st",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "W5",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "WWWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Rams stop it?"
+ "pin": {
+  "league": "ncaab",
+  "event": "401921890",
+  "note": "Washington Huskies vs UCLA Bruins, 2026-12-14T01:00:00Z",
+  "ch": "UC1sD0qi1KiGkClI11V7yKig",
+  "sbtrk": 0,
+  "angle": {
+   "tag": "College Basketball",
+   "strap": "Washington 7-4, UCLA 9-1",
+   "mod": {
+    "type": "duel",
+    "title": "Tale of the tape",
+    "rows": [
+     {
+      "k": "Record",
+      "h": "7-4",
+      "a": "9-1"
+     },
+     {
+      "k": "Big Ten seed",
+      "h": "14th",
+      "a": "5th"
+     },
+     {
+      "k": "Streak",
+      "h": "W1",
+      "a": "W3"
+     },
+     {
+      "k": "Last 5",
+      "h": "LWLLW",
+      "a": "WLWWW"
+     }
     ]
    }
   },
+  "th": {
+   "tag": "College Basketball",
+   "headline": [
+    "7-4 v 9-1",
+    "14th v 5th in the Big Ten"
+   ]
+  }
+ },
+ "slots": {
   "2": {
    "league": "nfl",
    "event": "401873121",
@@ -1680,10 +1680,10 @@
   "19256": "ileague:9",
   "29982": "ven:6",
   "37694": "ficup:9",
-  "37697": "col:2",
+  "37697": "col:3",
   "37701": "mls:9",
   "37792": "cafcc:9",
-  "37800": "arg2:3",
+  "37800": "arg2:4",
   "37899": "slv:9",
   "37969": "hon:9",
   "37980": "crc:9",
