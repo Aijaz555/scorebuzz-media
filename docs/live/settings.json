@@ -214,55 +214,6 @@
     ]
    }
   },
-  "9": {
-   "league": "nba",
-   "event": "401910101",
-   "note": "Chicago Bulls vs Houston Rockets, 2026-12-13T23:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Rockets have won seven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-14",
-       "a": "19-5"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "10th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W7"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLLW",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Seven wins in a row",
-     "can the Bulls stop it?"
-    ]
-   }
-  },
   "10": {
    "league": "nhl",
    "event": "401892924",
@@ -401,13 +352,6 @@
      "7-5 v 10-2"
     ]
    }
-  },
-  "14": {
-   "league": "col",
-   "event": "401940753",
-   "note": "Independiente Santa Fe vs Atlético Bucaramanga, 2026-12-13T23:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
   },
   "15": {
    "league": "nba",
@@ -1589,11 +1533,11 @@
  },
  "sbEspn": {
   "1012": "fraw:9",
-  "1078": "arg2:2",
+  "1078": "arg2:4",
   "1093": "aut:9",
   "1102": "bel:9",
   "1109": "bol:9",
-  "1167": "col:1",
+  "1167": "col:2",
   "1191": "ecu:9",
   "1197": "league2:9",
   "1204": "epl:9",
@@ -1621,7 +1565,7 @@
   "19256": "ileague:9",
   "29982": "ven:6",
   "37694": "ficup:9",
-  "37697": "col:5",
+  "37697": "col:6",
   "37701": "mls:9",
   "37792": "cafcc:9",
   "37800": "arg2:5",
