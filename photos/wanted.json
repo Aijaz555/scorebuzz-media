@@ -1,11 +1,5 @@
 [
  {
-  "slug": "estadio-de-la-ceramica",
-  "name": "Estadio de la Cerámica",
-  "city": "Villarreal",
-  "country": "Spain"
- },
- {
   "slug": "reale-arena",
   "name": "Reale Arena",
   "city": "San Sebastian",
@@ -18,28 +12,34 @@
   "country": "Italy"
  },
  {
-  "slug": "stade-raymond-kopa",
-  "name": "Stade Raymond Kopa",
-  "city": "Angers",
-  "country": "France"
- },
- {
   "slug": "huntington-bank-field",
   "name": "Huntington Bank Field",
   "city": "Cleveland",
   "country": "USA"
  },
  {
-  "slug": "xfinity-mobile-arena",
-  "name": "Xfinity Mobile Arena",
-  "city": "Philadelphia",
+  "slug": "independence-stadium",
+  "name": "Independence Stadium",
+  "city": "Shreveport",
   "country": "USA"
  },
  {
-  "slug": "mortgage-matchup-center",
-  "name": "Mortgage Matchup Center",
-  "city": "Phoenix",
-  "country": ""
+  "slug": "alamodome",
+  "name": "Alamodome",
+  "city": "San Antonio",
+  "country": "USA"
+ },
+ {
+  "slug": "sun-bowl",
+  "name": "Sun Bowl",
+  "city": "El Paso",
+  "country": "USA"
+ },
+ {
+  "slug": "camping-world-stadium",
+  "name": "Camping World Stadium",
+  "city": "Orlando",
+  "country": "USA"
  },
  {
   "slug": "gainbridge-fieldhouse",
@@ -54,21 +54,27 @@
   "country": ""
  },
  {
-  "slug": "benchmark-international-arena",
-  "name": "Benchmark International Arena",
-  "city": "Tampa",
+  "slug": "mortgage-matchup-center",
+  "name": "Mortgage Matchup Center",
+  "city": "Phoenix",
+  "country": ""
+ },
+ {
+  "slug": "lenovo-center",
+  "name": "Lenovo Center",
+  "city": "Raleigh",
+  "country": "USA"
+ },
+ {
+  "slug": "xfinity-mobile-arena",
+  "name": "Xfinity Mobile Arena",
+  "city": "Philadelphia",
   "country": "USA"
  },
  {
   "slug": "grand-casino-arena",
   "name": "Grand Casino Arena",
   "city": "Saint Paul",
-  "country": "USA"
- },
- {
-  "slug": "lenovo-center",
-  "name": "Lenovo Center",
-  "city": "Raleigh",
   "country": "USA"
  }
 ]
