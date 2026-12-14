@@ -118,54 +118,6 @@
     ]
    }
   },
-  "10": {
-   "league": "nhl",
-   "event": "401892924",
-   "note": "Toronto Maple Leafs vs Anaheim Ducks, 2026-12-14T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Maple Leafs 12-16-5, Ducks 15-16-3",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-16-5",
-       "a": "15-16-3"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "13th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-3-3",
-       "a": "4-4-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLW",
-       "a": "WWLWL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "12-16-5 v 15-16-3"
-    ]
-   }
-  },
   "11": {
    "league": "nhl",
    "event": "401892925",
@@ -1442,7 +1394,7 @@
   "1093": "aut:9",
   "1102": "bel:9",
   "1109": "bol:9",
-  "1167": "col:7",
+  "1167": "col:8",
   "1191": "ecu:9",
   "1197": "league2:9",
   "1204": "epl:9",
@@ -1475,7 +1427,7 @@
   "37792": "cafcc:9",
   "37800": "arg2:5",
   "37899": "slv:9",
-  "37903": "ligamx:1",
+  "37903": "ligamx:2",
   "37969": "hon:9",
   "37980": "crc:9",
   "37984": "scolc:9",
