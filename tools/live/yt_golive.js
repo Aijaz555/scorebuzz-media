@@ -40,7 +40,9 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
     const abbr = (w, b) => w.length >= 4 && b.some((x) => x[0] === w[0] && x.length > w.length && [...w].reduce((i, c) => (i < 0 ? i : x.indexOf(c, i) < 0 ? -1 : x.indexOf(c, i) + 1), 0) > 0);
     // and a shared stem: "Rennes" is "Stade Rennais" (13 Dec 2026, Slot 13 not found)
     const stem = (w, b) => w.length >= 5 && b.some((x) => x.length >= 5 && x.slice(0, 4) === w.slice(0, 4));
-    const sub1 = (a, b) => a.length > 0 && (a.every((w) => b.includes(w) || (w.length >= 3 && b.some((x) => x.startsWith(w) || (x.length >= 3 && w === x + 's'))) || ini(w, b) || abbr(w, b) || stem(w, b)) || (a.length === 1 && a[0].length > 1 && a[0] === b.map((w) => w[0]).join('')));
+    // and a nickname that is the end of a full-name word: "Spurs" is "Tottenham Hotspur" (14 Dec 2026, Slot 2 Hull-Spurs not found)
+    const tail = (w, b) => w.length >= 5 && b.some((x) => x.length > w.length - 1 && x.endsWith(w.replace(/s$/, '')));
+    const sub1 = (a, b) => a.length > 0 && (a.every((w) => b.includes(w) || (w.length >= 3 && b.some((x) => x.startsWith(w) || (x.length >= 3 && w === x + 's'))) || ini(w, b) || abbr(w, b) || stem(w, b) || tail(w, b)) || (a.length === 1 && a[0].length > 1 && a[0] === b.map((w) => w[0]).join('')));
     // a title name may add a word the note lacks when its first word matches a one-word note name: "Inter Milan" is "Internazionale" (13 Dec 2026, Slot 16)
     const sub = (a, b) => sub1(a, b) || (a.length >= 2 && b.length === 1 && a[0].length >= 4 && sub1([a[0]], b));
     // the capitals title style starts "✅ LIVE | A VS B LIVE SCORE ...": drop that leading "live" before matching
