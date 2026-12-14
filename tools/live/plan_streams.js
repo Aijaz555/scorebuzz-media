@@ -399,7 +399,7 @@ async function games(extra) {
     // at the cap, a game from the main leagues takes the place of a free-slot ("fill") stream: one that has not started yet
     // if there is one, else a running one (27 Nov 2026: fill games must never cost an NFL / NHL / NBA / top-league stream)
     if (occupied >= cfg.maxLive && !fill(g)) {
-      const cands = projects.filter((q) => !stopped.has(q.id) && !gone.has(q.id) && (((cfg.fill || []).includes(getA(q.key)?.league) && !getA(q.key)?.board) || getA(q.key)?.boardRank === 'last')
+      const cands = projects.filter((q) => !stopped.has(q.id) && !gone.has(q.id) && !MUST.has(`${getA(q.key)?.league}:${getA(q.key)?.event}`) && (((cfg.fill || []).includes(getA(q.key)?.league) && !getA(q.key)?.board) || getA(q.key)?.boardRank === 'last')
         && (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0));
       const live = (q) => (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING') ? 1 : 0;
       const q = cands.sort((x, y) => live(x) - live(y))[0];

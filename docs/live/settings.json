@@ -118,19 +118,6 @@
     ]
    }
   },
-  "3": {
-   "league": "sb18930",
-   "event": "7471022",
-   "note": "Greenbay Hoppers vs Potters, 2026-12-14T23:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "5877",
-    "aid": "5882",
-    "fx": "4468266",
-    "lg": "Antigua Premier League"
-   }
-  },
   "4": {
    "league": "nba",
    "event": "401910111",
@@ -292,19 +279,6 @@
    "boardRank": "nba",
    "note": "NBA all games, Monday, December 14",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "9": {
-   "league": "sb1084",
-   "event": "7471023",
-   "note": "Racing Club Aruba vs Bubali, 2026-12-15T00:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "6129",
-    "aid": "6121",
-    "fx": "4465455",
-    "lg": "Aruba Division Di Honor"
-   }
   },
   "10": {
    "league": "nba",
@@ -548,6 +522,55 @@
     ]
    }
   },
+  "15": {
+   "league": "nhl",
+   "event": "401892929",
+   "note": "Colorado Avalanche vs Utah Mammoth, 2026-12-15T02:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: UTA leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "20-9-3",
+       "a": "18-13-3"
+      },
+      {
+       "k": "West seed",
+       "h": "4th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "8-2-0",
+       "a": "6-4-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWLL",
+       "a": "WLLWW"
+      }
+     ],
+     "note": "Season series: UTA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "UTA leads series 1-0"
+    ]
+   }
+  },
   "16": {
    "league": "nba",
    "event": "401910106",
@@ -597,14 +620,102 @@
     ]
    }
   },
-  "17": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Monday, December 14",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  "18": {
+   "league": "nba",
+   "event": "401910112",
+   "note": "Phoenix Suns vs Atlanta Hawks, 2026-12-15T02:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Suns 10-14, Hawks 15-9",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-14",
+       "a": "15-9"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "11th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLLL",
+       "a": "LLWLW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "10-14 v 15-9"
+    ]
+   }
+  },
+  "20": {
+   "league": "nba",
+   "event": "401910113",
+   "note": "Utah Jazz vs Minnesota Timberwolves, 2026-12-15T02:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: MIN leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-19",
+       "a": "19-7"
+      },
+      {
+       "k": "West seed",
+       "h": "13th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "8-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWL",
+       "a": "WWWLW"
+      }
+     ],
+     "note": "Season series: MIN leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "MIN leads series 1-0"
+    ]
+   }
   }
  },
  "fit": {
@@ -1587,7 +1698,7 @@
   "18758": "7398929:1 7398930:1 7399231:1 7399232:1 7432469:1 7432470:1 7432471:1 7433329:1",
   "18860": "7432568:1 7433349:1 7433350:1 7433351:1 7433352:1 7433353:1 7433354:1 7433355:1 7433356:1",
   "18885": "7477339:1 7477340:0 7477341:1 7477342:0 7477343:0 7477344:1 7477345:1 7477346:1 7477347:1 7477348:1",
-  "18930": "7469526:1 7469527:1",
+  "18930": "7469526:1 7469527:1 7471022:1",
   "19035": "7368238:0 7368239:0 7372954:0 7372955:0",
   "19147": "7372643:1 7372645:1 7373899:1",
   "19200": "7469144:0 7469145:0 7469146:0 7469147:0 7471029:0 7471030:0 7471031:0 7471032:0",
@@ -1667,6 +1778,7 @@
   "37986": "7384826:1",
   "37991": "7432202:0",
   "37996": "7480098:1",
+  "37997": "7492376:1",
   "38001": "7363611:1",
   "38002": "7464742:0 7469566:1 7469571:1 7469572:1",
   "38006": "7476266:1",
