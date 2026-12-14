@@ -175,11 +175,17 @@
    }
   },
   "7": {
-   "league": "arg2",
-   "event": "401938870",
-   "note": "Colón (Santa Fe) vs Deportivo Madryn, 2026-12-13T23:00:00Z",
+   "league": "sb38456",
+   "event": "7397228",
+   "note": "CD Salgaocar vs Kickstart, 2026-12-14T03:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain"
+   "tt": "plain",
+   "sb": {
+    "hid": "45513",
+    "aid": "39452",
+    "fx": "4474735",
+    "lg": "India I-League 3"
+   }
   },
   "8": {
    "league": "ligamx",
@@ -1583,7 +1589,7 @@
  },
  "sbEspn": {
   "1012": "fraw:9",
-  "1078": "arg2:1",
+  "1078": "arg2:2",
   "1093": "aut:9",
   "1102": "bel:9",
   "1109": "bol:9",
@@ -1615,7 +1621,7 @@
   "19256": "ileague:9",
   "29982": "ven:6",
   "37694": "ficup:9",
-  "37697": "col:4",
+  "37697": "col:5",
   "37701": "mls:9",
   "37792": "cafcc:9",
   "37800": "arg2:5",
