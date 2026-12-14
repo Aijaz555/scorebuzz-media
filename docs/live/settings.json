@@ -25,7 +25,99 @@
  ],
  "top25": 15,
  "pin": null,
- "slots": {},
+ "slots": {
+  "4": {
+   "league": "sb1252",
+   "event": "7464470",
+   "note": "Persita vs FC Bhayangkara, 2026-12-14T08:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "11412",
+    "aid": "25640",
+    "fx": "4441652",
+    "lg": "Indonesia Super League"
+   }
+  },
+  "5": {
+   "league": "sb1252",
+   "event": "7464471",
+   "note": "PSIM Yogyakarta vs Arema FC, 2026-12-14T08:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "11429",
+    "aid": "21774",
+    "fx": "4441653",
+    "lg": "Indonesia Super League"
+   }
+  },
+  "6": {
+   "league": "sb19255",
+   "event": "7469579",
+   "note": "Myawady vs Ispe FC, 2026-12-14T09:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "36504",
+    "aid": "32398",
+    "fx": "",
+    "lg": "Myanmar M League"
+   }
+  },
+  "7": {
+   "league": "sb38456",
+   "event": "7397230",
+   "note": "Neroca FC vs Garhwal Heroes, 2026-12-14T08:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "28939",
+    "aid": "45511",
+    "fx": "4474736",
+    "lg": "India I-League 3"
+   }
+  },
+  "8": {
+   "league": "sb19255",
+   "event": "7464748",
+   "note": "Thitsar Arman vs Chinland, 2026-12-14T09:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "40465",
+    "aid": "27255",
+    "fx": "",
+    "lg": "Myanmar M League"
+   }
+  },
+  "9": {
+   "league": "sb38456",
+   "event": "7397231",
+   "note": "Nongkseh vs Godavari, 2026-12-14T08:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "45512",
+    "aid": "45510",
+    "fx": "4474737",
+    "lg": "India I-League 3"
+   }
+  },
+  "14": {
+   "league": "sb19255",
+   "event": "7471028",
+   "note": "Yangon Utd vs Shan Utd, 2026-12-14T09:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "20131",
+    "aid": "13147",
+    "fx": "",
+    "lg": "Myanmar M League"
+   }
+  }
+ },
  "fit": {
   "win": true,
   "fit": "fill"
@@ -1136,7 +1228,7 @@
   "37792": "cafcc:9",
   "37800": "arg2:5",
   "37899": "slv:9",
-  "37903": "ligamx:8",
+  "37903": "ligamx:9",
   "37969": "hon:9",
   "37980": "crc:9",
   "37984": "scolc:9",
