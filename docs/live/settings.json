@@ -343,19 +343,6 @@
     ]
    }
   },
-  "8": {
-   "league": "sb2491",
-   "event": "7499379",
-   "note": "Douane vs Pompiers, 2026-12-14T19:50:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "35512",
-    "aid": "38642",
-    "fx": "4475329",
-    "lg": "Football"
-   }
-  },
   "9": {
    "league": "sb19257",
    "event": "7487686",
@@ -600,55 +587,6 @@
     "headline": [
      "14th v 16th",
      "4 points apart"
-    ]
-   }
-  },
-  "13": {
-   "league": "nhl",
-   "event": "401892926",
-   "note": "Ottawa Senators vs Buffalo Sabres, 2026-12-14T19:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: OTT leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "22-9-4",
-       "a": "14-13-5"
-      },
-      {
-       "k": "East seed",
-       "h": "3rd",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "WWLLW"
-      }
-     ],
-     "note": "Season series: OTT leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "OTT leads series 1-0"
     ]
    }
   },
