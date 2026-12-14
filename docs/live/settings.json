@@ -69,95 +69,44 @@
   }
  },
  "slots": {
-  "2": {
-   "league": "nfl",
-   "event": "401873121",
-   "note": "Seattle Seahawks vs New York Giants, 2026-12-13T21:25:00Z",
+  "1": {
+   "league": "gua",
+   "event": "401938816",
+   "note": "Antigua GFC vs Xelajú MC, 2026-12-14T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
    "angle": {
-    "tag": "NFL",
-    "strap": "Seahawks 7-5, Giants 7-4-1",
+    "tag": "Semi-final · 2nd leg",
+    "strap": "Xelajú MC lead 3–0 on aggregate",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-5",
-       "a": "7-4-1"
-      },
-      {
-       "k": "National Football seed",
-       "h": "8th",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLW",
-       "a": "WLWWL"
-      }
+     "type": "agg",
+     "title": "Semi-final · 2nd leg",
+     "first": "1st leg: Xelajú MC 3–0 Antigua",
+     "base": [
+      0,
+      3
      ]
     }
    },
    "th": {
-    "tag": "NFL",
+    "tag": "Semi-final · 2nd leg",
     "headline": [
-     "7-5 v 7-4-1",
-     "8th v 3rd in the National Football"
+     "Xelajú MC lead 3–0",
+     "can Antigua turn it round?"
     ]
    }
   },
-  "3": {
-   "league": "nba",
-   "event": "401910100",
-   "note": "Indiana Pacers vs Detroit Pistons, 2026-12-13T22:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Pacers 9-15, Pistons 15-8",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-15",
-       "a": "15-8"
-      },
-      {
-       "k": "East seed",
-       "h": "11th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "LWWLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "9-15 v 15-8",
-     "11th v 4th in the East"
-    ]
+  "2": {
+   "league": "sb1084",
+   "event": "7469528",
+   "note": "Britannia vs Dakota, 2026-12-14T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "6120",
+    "aid": "6122",
+    "fx": "4465454",
+    "lg": "Aruba Division Di Honor"
    }
   },
   "4": {
@@ -448,31 +397,11 @@
    }
   },
   "14": {
-   "league": "per",
-   "event": "401936453",
-   "note": "Alianza Lima vs Universitario, 2026-12-13T22:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "angle": {
-    "tag": "2nd Stage · 2nd leg",
-    "strap": "Alianza Lima lead 1–0 on aggregate",
-    "mod": {
-     "type": "agg",
-     "title": "2nd Stage · 2nd leg",
-     "first": "1st leg: Universitario 0–1 Alianza Lima",
-     "base": [
-      1,
-      0
-     ]
-    }
-   },
-   "th": {
-    "tag": "2nd Stage · 2nd leg",
-    "headline": [
-     "Alianza Lima lead 1–0",
-     "can Universitario turn it round?"
-    ]
-   }
+   "league": "col",
+   "event": "401940753",
+   "note": "Independiente Santa Fe vs Atlético Bucaramanga, 2026-12-13T23:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
   },
   "15": {
    "league": "nba",
@@ -1428,6 +1357,7 @@
   "1070": "7468170:1 7468171:1 7468172:1 7469522:1 7469523:0 7469524:1 7469525:0",
   "1072": "7464636:1 7464637:1 7464638:1 7464639:1 7464640:1",
   "1073": "7398352:0 7398353:1 7398354:1 7412561:0 7412562:1 7432142:1",
+  "1078": "7471762:1",
   "1082": "7373483:1 7373484:1 7394231:1 7394232:1",
   "1084": "7464641:1 7464642:1 7469528:1",
   "1090": "7428736:1 7432095:1 7432096:1",
@@ -1440,7 +1370,9 @@
   "1109": "7457872:1 7457873:1 7457874:1 7457875:1 7457876:1",
   "1111": "7397637:1 7397638:1 7397639:1 7398571:1 7398572:1",
   "1155": "7385894:1",
+  "1160": "7480098:1",
   "1164": "7357924:1 7369484:1",
+  "1167": "7487507:1",
   "1171": "7487097:0 7487098:1 7487100:0 7487101:0 7487102:0 7487103:1",
   "1172": "7372622:1 7372623:1 7373542:1 7374508:1",
   "1177": "7397624:1 7398559:1 7398560:1 7432295:0 7432296:1 7432297:1",
@@ -1484,6 +1416,7 @@
   "1331": "7397679:1 7397680:1 7397681:1 7397682:1 7397683:1",
   "1335": "7397881:1 7397882:1 7398196:1 7398991:1 7431773:1 7432438:1 7432442:1 7432443:1",
   "1336": "7469740:1 7477224:1 7477225:1",
+  "1342": "7465224:0",
   "1344": "7431728:1 7431729:1 7432527:1 7432528:1 7432529:1 7433292:1",
   "1348": "7431730:1 7431731:1 7432531:1 7432532:1 7432533:1",
   "1352": "7374101:1 7431391:1 7431392:1 7431770:1 7431818:1 7432464:1 7432780:1",
@@ -1650,9 +1583,11 @@
  },
  "sbEspn": {
   "1012": "fraw:9",
+  "1078": "arg2:1",
   "1093": "aut:9",
   "1102": "bel:9",
   "1109": "bol:9",
+  "1167": "col:1",
   "1191": "ecu:9",
   "1197": "league2:9",
   "1204": "epl:9",
