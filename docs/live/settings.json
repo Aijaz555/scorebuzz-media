@@ -48,33 +48,6 @@
     "lg": "India I-League 3"
    }
   },
-  "8": {
-   "league": "ligamx",
-   "event": "401938872",
-   "note": "Guadalajara vs Cruz Azul, 2026-12-14T02:07:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "angle": {
-    "tag": "Finals · 2nd leg",
-    "strap": "Cruz Azul lead 2–1 on aggregate",
-    "mod": {
-     "type": "agg",
-     "title": "Finals · 2nd leg",
-     "first": "1st leg: Cruz Azul 2–1 Guadalajara",
-     "base": [
-      1,
-      2
-     ]
-    }
-   },
-   "th": {
-    "tag": "Finals · 2nd leg",
-    "headline": [
-     "Cruz Azul lead 2–1",
-     "can Guadalajara turn it round?"
-    ]
-   }
-  },
   "12": {
    "league": "nfl",
    "event": "401873122",
@@ -1244,7 +1217,7 @@
   "38446": "7464738:0 7464739:0 7464740:0 7464741:0 7469562:0 7469563:0 7469564:0 7469565:0",
   "38449": "7327980:0",
   "38454": "7493830:0",
-  "38456": "7397226:1 7397229:1",
+  "38456": "7397226:1 7397228:1 7397229:1",
   "Brazil: Sergipano 3 - Play Offs": "7487396:0"
  },
  "sbEspn": {
@@ -1286,7 +1259,7 @@
   "37792": "cafcc:9",
   "37800": "arg2:5",
   "37899": "slv:9",
-  "37903": "ligamx:3",
+  "37903": "ligamx:4",
   "37969": "hon:9",
   "37980": "crc:9",
   "37984": "scolc:9",
