@@ -24,55 +24,7 @@
   "SUN"
  ],
  "top25": 15,
- "pin": {
-  "league": "nhl",
-  "event": "401892930",
-  "note": "San Jose Sharks vs Vancouver Canucks, 2026-12-15T03:00:00Z",
-  "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-  "angle": {
-   "tag": "Season series",
-   "strap": "Season series: SJ leads series 1-0",
-   "mod": {
-    "type": "duel",
-    "title": "Tale of the tape",
-    "rows": [
-     {
-      "k": "Record",
-      "h": "15-18-3",
-      "a": "7-26-2"
-     },
-     {
-      "k": "West seed",
-      "h": "11th",
-      "a": "16th"
-     },
-     {
-      "k": "Streak",
-      "h": "W1",
-      "a": "W1"
-     },
-     {
-      "k": "Last 10",
-      "h": "4-5-1",
-      "a": "1-8-1"
-     },
-     {
-      "k": "Last 5",
-      "h": "WLWLW",
-      "a": "LLLLW"
-     }
-    ],
-    "note": "Season series: SJ leads series 1-0"
-   }
-  },
-  "th": {
-   "tag": "Season series",
-   "headline": [
-    "Meeting two",
-    "SJ leads series 1-0"
-   ]
-  }
- },
+ "pin": null,
  "slots": {
   "8": {
    "league": "nba",
