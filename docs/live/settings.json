@@ -131,55 +131,6 @@
      "LAL lead series 1-0"
     ]
    }
-  },
-  "15": {
-   "league": "nhl",
-   "event": "401892929",
-   "note": "Colorado Avalanche vs Utah Mammoth, 2026-12-15T02:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: UTA leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "20-9-3",
-       "a": "18-13-3"
-      },
-      {
-       "k": "West seed",
-       "h": "4th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "8-2-0",
-       "a": "6-4-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLL",
-       "a": "WLLWW"
-      }
-     ],
-     "note": "Season series: UTA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "UTA leads series 1-0"
-    ]
-   }
   }
  },
  "fit": {
