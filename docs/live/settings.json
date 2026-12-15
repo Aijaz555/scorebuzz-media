@@ -34,16 +34,46 @@
    "tt": "plain"
   },
   "2": {
-   "league": "sb37937",
-   "event": "7359585",
-   "note": "Tre Fiori vs Domagnano, 2026-12-15T19:45:00Z",
+   "league": "ncaab",
+   "event": "401920689",
+   "note": "UConn Huskies vs Delaware State Hornets, 2026-12-16T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "14983",
-    "aid": "14971",
-    "fx": "4466289",
-    "lg": "Football"
+   "sbtrk": 0,
+   "angle": {
+    "tag": "College Basketball",
+    "strap": "UConn 7-3, Delaware State 5-7",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-3",
+       "a": "5-7"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWW",
+       "a": "LWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "College Basketball",
+    "headline": [
+     "7-3 v 5-7"
+    ]
    }
   },
   "3": {
@@ -335,6 +365,55 @@
     ]
    }
   },
+  "9": {
+   "league": "nhl",
+   "event": "401892933",
+   "note": "Detroit Red Wings vs Los Angeles Kings, 2026-12-16T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Red Wings have lost seven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-17-5",
+       "a": "13-15-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "16th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "L7",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-6-2",
+       "a": "6-4-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "LWWLL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Seven defeats in a row",
+     "can the Red Wings end it?"
+    ]
+   }
+  },
   "10": {
    "league": "ncaab",
    "event": "401920754",
@@ -406,18 +485,13 @@
    "tt": "plain"
   },
   "14": {
-   "league": "eflcup",
-   "event": "401932185",
-   "note": "Manchester City vs Bradford City, 2026-12-15T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
-  },
-  "16": {
-   "league": "copadelrey",
-   "event": "401938080",
-   "note": "Real Zaragoza vs Barcelona, 2026-12-15T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
+   "league": "nhl",
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Tuesday, December 15",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "18": {
    "league": "pwhl",
@@ -1645,8 +1719,8 @@
   "37697": "col:6",
   "37701": "mls:9",
   "37710": "copadelrey:9",
-  "37711": "eflcup:6",
-  "37722": "coppa:6",
+  "37711": "eflcup:7",
+  "37722": "coppa:7",
   "37792": "cafcc:9",
   "37800": "arg2:5",
   "37899": "slv:9",
