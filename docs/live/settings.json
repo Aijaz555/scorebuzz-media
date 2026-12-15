@@ -602,6 +602,55 @@
      "can the Campbell stop it?"
     ]
    }
+  },
+  "20": {
+   "league": "nhl",
+   "event": "401892939",
+   "note": "Minnesota Wild vs Toronto Maple Leafs, 2026-12-16T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: MIN leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "22-7-6",
+       "a": "12-17-5"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "2nd",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-4-1",
+       "a": "4-4-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLW",
+       "a": "LLLWL"
+      }
+     ],
+     "note": "Season series: MIN leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "MIN leads series 1-0"
+    ]
+   }
   }
  },
  "fit": {
