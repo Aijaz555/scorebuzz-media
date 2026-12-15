@@ -82,55 +82,6 @@
    "boardRank": "nba",
    "note": "NBA all games, Monday, December 14",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "9": {
-   "league": "nba",
-   "event": "401910114",
-   "note": "Los Angeles Lakers vs New Orleans Pelicans, 2026-12-15T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: LAL lead series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-6",
-       "a": "8-18"
-      },
-      {
-       "k": "West seed",
-       "h": "3rd",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "3-7"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWL",
-       "a": "WLLLW"
-      }
-     ],
-     "note": "Season series: LAL lead series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "LAL lead series 1-0"
-    ]
-   }
   }
  },
  "fit": {
