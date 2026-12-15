@@ -33,19 +33,6 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain"
   },
-  "2": {
-   "league": "sb2485",
-   "event": "4453785",
-   "note": "Express vs URA SC, 2026-12-15T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "17128",
-    "aid": "19164",
-    "fx": "4453785",
-    "lg": "Football"
-   }
-  },
   "3": {
    "league": "ksa",
    "event": "401900854",
@@ -527,17 +514,229 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain"
   },
+  "14": {
+   "league": "eflcup",
+   "event": "401932185",
+   "note": "Manchester City vs Bradford City, 2026-12-15T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
+  },
   "15": {
-   "league": "sb2491",
-   "event": "7499375",
-   "note": "Nouadhibou vs Nzeidane, 2026-12-15T16:00:00Z",
+   "league": "league1",
+   "event": "401880825",
+   "note": "Barnsley vs Milton Keynes Dons, 2026-12-15T19:45:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
-   "sb": {
-    "hid": "12898",
-    "aid": "41123",
-    "fx": "4475330",
-    "lg": "Football"
+   "angle": {
+    "tag": "EFL League One",
+    "strap": "24th v 8th in the EFL League One",
+    "mod": {
+     "type": "table",
+     "title": "EFL League One · as it stands",
+     "h": "397",
+     "a": "390",
+     "rows": [
+      {
+       "id": "335",
+       "n": "Huddersfield",
+       "p": 18,
+       "gd": 18,
+       "gf": 33,
+       "pts": 38
+      },
+      {
+       "id": "311",
+       "n": "Oxford Utd",
+       "p": 18,
+       "gd": 15,
+       "gf": 34,
+       "pts": 37
+      },
+      {
+       "id": "400",
+       "n": "Stockport",
+       "p": 19,
+       "gd": 18,
+       "gf": 36,
+       "pts": 36
+      },
+      {
+       "id": "301",
+       "n": "Luton",
+       "p": 18,
+       "gd": 7,
+       "gf": 34,
+       "pts": 31
+      },
+      {
+       "id": "387",
+       "n": "Bradford",
+       "p": 18,
+       "gd": 6,
+       "gf": 20,
+       "pts": 31
+      },
+      {
+       "id": "375",
+       "n": "Leicester",
+       "p": 18,
+       "gd": 4,
+       "gf": 27,
+       "pts": 29
+      },
+      {
+       "id": "338",
+       "n": "Reading",
+       "p": 19,
+       "gd": 12,
+       "gf": 36,
+       "pts": 28
+      },
+      {
+       "id": "390",
+       "n": "MK Dons",
+       "p": 18,
+       "gd": 9,
+       "gf": 34,
+       "pts": 27
+      },
+      {
+       "id": "399",
+       "n": "Sheffield Wed",
+       "p": 19,
+       "gd": 6,
+       "gf": 29,
+       "pts": 27
+      },
+      {
+       "id": "351",
+       "n": "Cambridge",
+       "p": 18,
+       "gd": -2,
+       "gf": 27,
+       "pts": 27
+      },
+      {
+       "id": "309",
+       "n": "Leyton Orient",
+       "p": 17,
+       "gd": 9,
+       "gf": 27,
+       "pts": 26
+      },
+      {
+       "id": "307",
+       "n": "Plymouth",
+       "p": 19,
+       "gd": -4,
+       "gf": 24,
+       "pts": 25
+      },
+      {
+       "id": "344",
+       "n": "Wycombe",
+       "p": 18,
+       "gd": -2,
+       "gf": 30,
+       "pts": 24
+      },
+      {
+       "id": "285",
+       "n": "Stevenage",
+       "p": 17,
+       "gd": 4,
+       "gf": 19,
+       "pts": 22
+      },
+      {
+       "id": "350",
+       "n": "Wigan",
+       "p": 19,
+       "gd": -7,
+       "gf": 20,
+       "pts": 22
+      },
+      {
+       "id": "2567",
+       "n": "Burton Albion",
+       "p": 19,
+       "gd": -8,
+       "gf": 27,
+       "pts": 21
+      },
+      {
+       "id": "304",
+       "n": "Mansfield",
+       "p": 17,
+       "gd": -2,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "3802",
+       "n": "Wimbledon",
+       "p": 18,
+       "gd": -13,
+       "gf": 15,
+       "pts": 20
+      },
+      {
+       "id": "340",
+       "n": "Notts County",
+       "p": 16,
+       "gd": -1,
+       "gf": 15,
+       "pts": 19
+      },
+      {
+       "id": "279",
+       "n": "Doncaster",
+       "p": 17,
+       "gd": -8,
+       "gf": 21,
+       "pts": 17
+      },
+      {
+       "id": "342",
+       "n": "Peterborough",
+       "p": 18,
+       "gd": -12,
+       "gf": 16,
+       "pts": 15
+      },
+      {
+       "id": "3129",
+       "n": "Bromley",
+       "p": 18,
+       "gd": -22,
+       "gf": 18,
+       "pts": 15
+      },
+      {
+       "id": "346",
+       "n": "Blackpool",
+       "p": 18,
+       "gd": -10,
+       "gf": 20,
+       "pts": 14
+      },
+      {
+       "id": "397",
+       "n": "Barnsley",
+       "p": 18,
+       "gd": -17,
+       "gf": 16,
+       "pts": 11
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "EFL League One",
+    "headline": [
+     "24th v 8th",
+     "16 points apart"
+    ]
    }
   },
   "16": {
@@ -547,17 +746,158 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain"
   },
-  "20": {
-   "league": "sb37867",
-   "event": "7467991",
-   "note": "Ironi Nesher vs Hapoel Umm al-Fahm, 2026-12-15T16:00:00Z",
+  "17": {
+   "league": "rsa",
+   "event": "401901992",
+   "note": "Chippa United vs AmaZulu, 2026-12-15T17:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "24448",
-    "aid": "27147",
-    "fx": "4439490",
-    "lg": "Israel Liga Alef North"
+   "tt": "plain",
+   "angle": {
+    "tag": "South African Premiership",
+    "strap": "7th v 3rd in the South African Premiership",
+    "mod": {
+     "type": "table",
+     "title": "South African Premiership · as it stands",
+     "h": "11913",
+     "a": "7079",
+     "rows": [
+      {
+       "id": "7084",
+       "n": "M Sundowns",
+       "p": 12,
+       "gd": 25,
+       "gf": 35,
+       "pts": 32
+      },
+      {
+       "id": "7085",
+       "n": "O Pirates",
+       "p": 10,
+       "gd": 21,
+       "gf": 23,
+       "pts": 28
+      },
+      {
+       "id": "7079",
+       "n": "AmaZulu",
+       "p": 11,
+       "gd": 6,
+       "gf": 15,
+       "pts": 26
+      },
+      {
+       "id": "21990",
+       "n": "Milford",
+       "p": 12,
+       "gd": 2,
+       "gf": 12,
+       "pts": 18
+      },
+      {
+       "id": "7081",
+       "n": "Kaizer Chiefs",
+       "p": 11,
+       "gd": 4,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "20814",
+       "n": "Sekhukhune Utd",
+       "p": 11,
+       "gd": 0,
+       "gf": 10,
+       "pts": 16
+      },
+      {
+       "id": "11913",
+       "n": "Chippa Utd",
+       "p": 11,
+       "gd": -1,
+       "gf": 7,
+       "pts": 14
+      },
+      {
+       "id": "18615",
+       "n": "Stellenbosch",
+       "p": 10,
+       "gd": 0,
+       "gf": 10,
+       "pts": 13
+      },
+      {
+       "id": "7077",
+       "n": "Golden Arrows",
+       "p": 11,
+       "gd": -1,
+       "gf": 6,
+       "pts": 11
+      },
+      {
+       "id": "131361",
+       "n": "Siwelele",
+       "p": 11,
+       "gd": -5,
+       "gf": 11,
+       "pts": 10
+      },
+      {
+       "id": "22348",
+       "n": "Durban",
+       "p": 11,
+       "gd": -5,
+       "gf": 9,
+       "pts": 10
+      },
+      {
+       "id": "22350",
+       "n": "Kruger",
+       "p": 11,
+       "gd": -13,
+       "gf": 8,
+       "pts": 10
+      },
+      {
+       "id": "19298",
+       "n": "TS Galaxy",
+       "p": 11,
+       "gd": -6,
+       "gf": 8,
+       "pts": 8
+      },
+      {
+       "id": "13317",
+       "n": "Marumo",
+       "p": 11,
+       "gd": -8,
+       "gf": 10,
+       "pts": 8
+      },
+      {
+       "id": "7099",
+       "n": "Polokwane",
+       "p": 11,
+       "gd": -8,
+       "gf": 9,
+       "pts": 8
+      },
+      {
+       "id": "18825",
+       "n": "Richards Bay",
+       "p": 11,
+       "gd": -11,
+       "gf": 13,
+       "pts": 7
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "South African Premiership",
+    "headline": [
+     "7th v 3rd",
+     "12 points apart"
+    ]
    }
   }
  },
@@ -1679,7 +2019,7 @@
   "1368": "ksa:9",
   "1370": "spl:9",
   "1373": "sco2:9",
-  "1394": "rsa:1",
+  "1394": "rsa:2",
   "1398": "esp2:9",
   "1399": "laliga:9",
   "1425": "tur:9",
