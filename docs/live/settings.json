@@ -79,16 +79,117 @@
    }
   },
   "5": {
-   "league": "sb37720",
-   "event": "7362280",
-   "note": "Udon Banjan vs Phitsanulok, 2026-12-15T08:00:00Z",
+   "league": "ileague",
+   "event": "401930670",
+   "note": "Nagaland United SC vs Sreenidi Deccan FC, 2026-12-15T13:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
-   "sb": {
-    "hid": "45295",
-    "aid": "23023",
-    "fx": "4466432",
-    "lg": "Thailand Thai Fa Cup"
+   "angle": {
+    "tag": "Title race",
+    "strap": "Nagaland lead Sreenidi by 1 before kick-off",
+    "mod": {
+     "type": "table",
+     "title": "Indian Football League · as it stands",
+     "h": "134034",
+     "a": "21311",
+     "rows": [
+      {
+       "id": "134034",
+       "n": "Nagaland",
+       "p": 6,
+       "gd": 5,
+       "gf": 13,
+       "pts": 12
+      },
+      {
+       "id": "22473",
+       "n": "Dempo SC",
+       "p": 7,
+       "gd": 1,
+       "gf": 11,
+       "pts": 12
+      },
+      {
+       "id": "21311",
+       "n": "Sreenidi",
+       "p": 6,
+       "gd": 2,
+       "gf": 9,
+       "pts": 11
+      },
+      {
+       "id": "131707",
+       "n": "Chanmari",
+       "p": 5,
+       "gd": 4,
+       "gf": 11,
+       "pts": 10
+      },
+      {
+       "id": "18896",
+       "n": "Gokulam",
+       "p": 5,
+       "gd": 1,
+       "gf": 7,
+       "pts": 9
+      },
+      {
+       "id": "19341",
+       "n": "Real Kashmir",
+       "p": 6,
+       "gd": 0,
+       "gf": 9,
+       "pts": 8
+      },
+      {
+       "id": "134035",
+       "n": "Samaleswari SC",
+       "p": 7,
+       "gd": -2,
+       "gf": 10,
+       "pts": 7
+      },
+      {
+       "id": "21312",
+       "n": "Rajasthan Utd",
+       "p": 7,
+       "gd": -5,
+       "gf": 6,
+       "pts": 7
+      },
+      {
+       "id": "134033",
+       "n": "Bengal Utd",
+       "p": 6,
+       "gd": -1,
+       "gf": 8,
+       "pts": 6
+      },
+      {
+       "id": "18898",
+       "n": "Lajong",
+       "p": 7,
+       "gd": -5,
+       "gf": 6,
+       "pts": 5
+      },
+      {
+       "id": "20842",
+       "n": "Mohammedan",
+       "p": 0,
+       "gd": 0,
+       "gf": 0,
+       "pts": 0
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Title race",
+    "headline": [
+     "4 clear",
+     "or back to 0?"
+    ]
    }
   },
   "6": {
