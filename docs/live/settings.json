@@ -24,50 +24,51 @@
   "SUN"
  ],
  "top25": 15,
- "pin": {
-  "league": "nfl",
-  "event": "401873123",
-  "note": "Jacksonville Jaguars vs Pittsburgh Steelers, 2026-12-15T01:15:00Z",
-  "ch": "UC1sD0qi1KiGkClI11V7yKig",
-  "angle": {
-   "tag": "NFL",
-   "strap": "Jaguars 8-4, Steelers 8-4",
-   "mod": {
-    "type": "duel",
-    "title": "Tale of the tape",
-    "rows": [
-     {
-      "k": "Record",
-      "h": "8-4",
-      "a": "8-4"
-     },
-     {
-      "k": "American Football seed",
-      "h": "4th",
-      "a": "6th"
-     },
-     {
-      "k": "Streak",
-      "h": "L1",
-      "a": "W2"
-     },
-     {
-      "k": "Last 5",
-      "h": "WWLWL",
-      "a": "WLLWW"
-     }
+ "pin": null,
+ "slots": {
+  "2": {
+   "league": "nfl",
+   "event": "401873123",
+   "note": "Jacksonville Jaguars vs Pittsburgh Steelers, 2026-12-15T01:15:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Jaguars 8-4, Steelers 8-4",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-4",
+       "a": "8-4"
+      },
+      {
+       "k": "American Football seed",
+       "h": "4th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWL",
+       "a": "WLLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "8-4 v 8-4",
+     "4th v 6th in the American Football"
     ]
    }
   },
-  "th": {
-   "tag": "NFL",
-   "headline": [
-    "8-4 v 8-4",
-    "4th v 6th in the American Football"
-   ]
-  }
- },
- "slots": {
   "4": {
    "league": "nba",
    "event": "401910111",
