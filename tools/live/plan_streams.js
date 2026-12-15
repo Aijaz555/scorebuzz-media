@@ -464,7 +464,12 @@ async function games(extra) {
     const late = new Date(g.start).getTime() - now < (TN ? 30 : 5) * MIN;
     // a game of our own feed never takes the "ScoreBuzz Main" project: its page has no slot number to frame our stream screen
     const fits = (x) => !g.sb || x.key !== 'main';
-    let mi = free.findIndex((x) => fits(x) && (toMain && !late ? MG.includes(x.key) : !MG.includes(x.key)));
+    // streams.goLiveOut {"<channel id>": "<until, ISO>"} (15 Dec 2026): that channel's YouTube API quota is used up, so the backup
+    // go-live can't put a manualGoLive slot live there. Until then its games take an ordinary (Auto-start) slot, and games for
+    // the other channel take the manual ones (their backup go-live still works) so the ordinary slots last.
+    const isOut = (id) => now < (Date.parse((cfg.goLiveOut || {})[id]) || 0), anyOut = Object.keys(cfg.goLiveOut || {}).some(isOut);
+    const wantMG = c && isOut(c.id) ? false : anyOut && !g.board ? true : toMain && !late;
+    let mi = free.findIndex((x) => fits(x) && (wantMG ? MG.includes(x.key) : !MG.includes(x.key)));
     if (mi < 0) mi = free.findIndex(fits);
     const p = mi < 0 ? null : free.splice(mi, 1)[0];
     if (!p) { skipped.push({ league: g.league, event: g.id, matchup: g.matchup, start: g.start, reason: 'no free project' }); continue; }
