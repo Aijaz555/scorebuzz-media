@@ -217,99 +217,92 @@
   },
   "6": {
    "league": "nba",
-   "event": "401910105",
-   "note": "Detroit Pistons vs Brooklyn Nets, 2026-12-15T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "event": "401910112",
+   "note": "Phoenix Suns vs Atlanta Hawks, 2026-12-15T02:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: DET leads series 1-0",
+    "tag": "NBA",
+    "strap": "Suns 10-14, Hawks 15-9",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "15-9",
-       "a": "8-16"
+       "h": "10-14",
+       "a": "15-9"
       },
       {
-       "k": "East seed",
-       "h": "5th",
-       "a": "13th"
+       "k": "Conf. seed",
+       "h": "11th",
+       "a": "4th"
       },
       {
        "k": "Streak",
-       "h": "L1",
-       "a": "L1"
+       "h": "L3",
+       "a": "W1"
       },
       {
        "k": "Last 10",
-       "h": "5-5",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWL",
-       "a": "LWWWL"
+       "h": "3-7",
+       "a": "7-3"
       }
-     ],
-     "note": "Season series: DET leads series 1-0"
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "NBA",
     "headline": [
-     "Meeting two",
-     "DET leads series 1-0"
+     "10-14 v 15-9"
     ]
    }
   },
   "7": {
    "league": "nba",
-   "event": "401910104",
-   "note": "Charlotte Hornets vs Toronto Raptors, 2026-12-15T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "event": "401910110",
+   "note": "Memphis Grizzlies vs Golden State Warriors, 2026-12-15T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
     "tag": "Season series",
-    "strap": "Season series: TOR leads series 1-0",
+    "strap": "Season series: MEM leads series 2-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "6-17",
-       "a": "10-14"
+       "h": "17-9",
+       "a": "14-10"
       },
       {
-       "k": "East seed",
-       "h": "14th",
-       "a": "8th"
+       "k": "West seed",
+       "h": "5th",
+       "a": "7th"
       },
       {
        "k": "Streak",
        "h": "W1",
-       "a": "L1"
+       "a": "W3"
       },
       {
        "k": "Last 10",
-       "h": "2-8",
-       "a": "5-5"
+       "h": "5-5",
+       "a": "6-4"
       },
       {
        "k": "Last 5",
-       "h": "WLLLW",
-       "a": "LLWWL"
+       "h": "LLWLW",
+       "a": "WLWWW"
       }
      ],
-     "note": "Season series: TOR leads series 1-0"
+     "note": "Season series: MEM leads series 2-0"
     }
    },
    "th": {
     "tag": "Season series",
     "headline": [
-     "Meeting two",
-     "TOR leads series 1-0"
+     "Meeting three",
+     "MEM leads series 2-0"
     ]
    }
   },
@@ -411,55 +404,6 @@
     "headline": [
      "Five wins in a row",
      "can the Wizards stop it?"
-    ]
-   }
-  },
-  "12": {
-   "league": "nba",
-   "event": "401910110",
-   "note": "Memphis Grizzlies vs Golden State Warriors, 2026-12-15T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: MEM leads series 2-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "17-9",
-       "a": "14-10"
-      },
-      {
-       "k": "West seed",
-       "h": "5th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLW",
-       "a": "WLWWW"
-      }
-     ],
-     "note": "Season series: MEM leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "MEM leads series 2-0"
     ]
    }
   },
@@ -648,54 +592,6 @@
     "headline": [
      "Seven wins in a row",
      "can the Canadiens stop it?"
-    ]
-   }
-  },
-  "18": {
-   "league": "nba",
-   "event": "401910112",
-   "note": "Phoenix Suns vs Atlanta Hawks, 2026-12-15T02:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Suns 10-14, Hawks 15-9",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-14",
-       "a": "15-9"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "11th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LLWLW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "10-14 v 15-9"
     ]
    }
   },
