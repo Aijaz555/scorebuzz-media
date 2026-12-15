@@ -321,19 +321,6 @@
     ]
    }
   },
-  "6": {
-   "league": "sb1068",
-   "event": "7392779",
-   "note": "USM Alger vs ASO Chlef, 2026-12-15T19:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "5811",
-    "aid": "5751",
-    "fx": "4434293",
-    "lg": "Algeria Ligue 1"
-   }
-  },
   "7": {
    "league": "league1",
    "event": "401880818",
@@ -575,6 +562,19 @@
     "hid": "13677",
     "aid": "13637",
     "fx": "4471204",
+    "lg": "Football"
+   }
+  },
+  "11": {
+   "league": "sb5172",
+   "event": "7453454",
+   "note": "Sporting CP U23 vs Famalicao U23, 2026-12-15T20:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "30110",
+    "aid": "31392",
+    "fx": "4418814",
     "lg": "Football"
    }
   },
@@ -2288,8 +2288,8 @@
   "37697": "col:6",
   "37701": "mls:9",
   "37710": "copadelrey:9",
-  "37711": "eflcup:4",
-  "37722": "coppa:4",
+  "37711": "eflcup:5",
+  "37722": "coppa:5",
   "37792": "cafcc:9",
   "37800": "arg2:5",
   "37899": "slv:9",
