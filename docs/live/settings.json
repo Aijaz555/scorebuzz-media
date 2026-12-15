@@ -74,6 +74,55 @@
   }
  },
  "slots": {
+  "1": {
+   "league": "nba",
+   "event": "401910114",
+   "note": "Los Angeles Lakers vs New Orleans Pelicans, 2026-12-15T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: LAL lead series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "18-6",
+       "a": "8-18"
+      },
+      {
+       "k": "West seed",
+       "h": "3rd",
+       "a": "12th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "3-7"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWL",
+       "a": "WLLLW"
+      }
+     ],
+     "note": "Season series: LAL lead series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "LAL lead series 1-0"
+    ]
+   }
+  },
   "4": {
    "league": "nba",
    "event": "401910111",
@@ -556,55 +605,6 @@
     "headline": [
      "Meeting two",
      "UTA leads series 1-0"
-    ]
-   }
-  },
-  "16": {
-   "league": "nba",
-   "event": "401910106",
-   "note": "Orlando Magic vs Philadelphia 76ers, 2026-12-15T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: Series tied 1-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-11",
-       "a": "18-8"
-      },
-      {
-       "k": "East seed",
-       "h": "6th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLW",
-       "a": "WWLLL"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "tied 1-1"
     ]
    }
   },
