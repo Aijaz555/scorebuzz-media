@@ -74,54 +74,6 @@
   }
  },
  "slots": {
-  "4": {
-   "league": "nba",
-   "event": "401910111",
-   "note": "Houston Rockets vs New York Knicks, 2026-12-15T01:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Rockets 19-6, Knicks 13-12",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-6",
-       "a": "13-12"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "2nd",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "8-2",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "LLLWL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "19-6 v 13-12"
-    ]
-   }
-  },
   "5": {
    "league": "nba",
    "event": "401910113",
