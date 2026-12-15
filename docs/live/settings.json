@@ -208,55 +208,6 @@
     ]
    }
   },
-  "7": {
-   "league": "nba",
-   "event": "401910110",
-   "note": "Memphis Grizzlies vs Golden State Warriors, 2026-12-15T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: MEM leads series 2-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "17-9",
-       "a": "14-10"
-      },
-      {
-       "k": "West seed",
-       "h": "5th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLW",
-       "a": "WLWWW"
-      }
-     ],
-     "note": "Season series: MEM leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "MEM leads series 2-0"
-    ]
-   }
-  },
   "8": {
    "league": "nba",
    "event": null,
