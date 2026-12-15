@@ -26,50 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "ncaab",
-   "event": "401921137",
-   "note": "Texas Tech Red Raiders vs Incarnate Word Cardinals, 2026-12-16T00:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Incarnate Word have lost five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-2",
-       "a": "1-10"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "8th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L5"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "LLLLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Five defeats in a row",
-     "can the Incarnate Word end it?"
-    ]
-   }
-  },
   "2": {
    "league": "ncaab",
    "event": "401920689",
@@ -494,6 +450,55 @@
     ]
    }
   },
+  "11": {
+   "league": "nba",
+   "event": "401910115",
+   "note": "Cleveland Cavaliers vs San Antonio Spurs, 2026-12-16T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Spurs have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-15",
+       "a": "21-5"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "W4"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-8",
+       "a": "8-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLLL",
+       "a": "WWWLW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Cavaliers stop it?"
+    ]
+   }
+  },
   "14": {
    "league": "nhl",
    "event": null,
@@ -504,18 +509,102 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "15": {
-   "league": "copadelrey",
-   "event": "401938087",
-   "note": "Antequera CF vs Villarreal, 2026-12-15T20:00:00Z",
+   "league": "nhl",
+   "event": "401892938",
+   "note": "Nashville Predators vs Seattle Kraken, 2026-12-16T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: NSH leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-9-7",
+       "a": "14-13-4"
+      },
+      {
+       "k": "West seed",
+       "h": "6th",
+       "a": "12th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-3-2",
+       "a": "3-4-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWW",
+       "a": "LWLLL"
+      }
+     ],
+     "note": "Season series: NSH leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "NSH leads series 1-0"
+    ]
+   }
   },
   "17": {
-   "league": "copadelrey",
-   "event": "401938072",
-   "note": "FC Cartagena vs Sevilla, 2026-12-15T20:00:00Z",
+   "league": "nhl",
+   "event": "401892937",
+   "note": "St. Louis Blues vs Winnipeg Jets, 2026-12-16T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: STL leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-14-3",
+       "a": "16-14-5"
+      },
+      {
+       "k": "West seed",
+       "h": "8th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-5-1",
+       "a": "4-5-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLL",
+       "a": "LLWWL"
+      }
+     ],
+     "note": "Season series: STL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "STL leads series 1-0"
+    ]
+   }
   },
   "18": {
    "league": "pwhl",
@@ -1157,6 +1246,9 @@
    "nba": [
     "401910086",
     "401910089"
+   ],
+   "copadelrey": [
+    "401938072"
    ]
   },
   "fill": [
@@ -1793,7 +1885,7 @@
   "37701": "mls:9",
   "37710": "copadelrey:9",
   "37711": "eflcup:9",
-  "37722": "coppa:8",
+  "37722": "coppa:9",
   "37792": "cafcc:9",
   "37800": "arg2:5",
   "37899": "slv:9",
