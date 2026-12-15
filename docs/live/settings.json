@@ -74,49 +74,6 @@
   }
  },
  "slots": {
-  "2": {
-   "league": "nfl",
-   "event": "401873123",
-   "note": "Jacksonville Jaguars vs Pittsburgh Steelers, 2026-12-15T01:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Jaguars 8-4, Steelers 8-4",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-4",
-       "a": "8-4"
-      },
-      {
-       "k": "American Football seed",
-       "h": "4th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWL",
-       "a": "WLLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "8-4 v 8-4",
-     "4th v 6th in the American Football"
-    ]
-   }
-  },
   "4": {
    "league": "nba",
    "event": "401910111",
@@ -702,6 +659,49 @@
     "tag": "NBA",
     "headline": [
      "10-14 v 15-9"
+    ]
+   }
+  },
+  "20": {
+   "league": "nfl",
+   "event": "401873123",
+   "note": "Jacksonville Jaguars vs Pittsburgh Steelers, 2026-12-15T01:15:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Jaguars 8-4, Steelers 8-4",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-4",
+       "a": "8-4"
+      },
+      {
+       "k": "American Football seed",
+       "h": "4th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWL",
+       "a": "WLLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "8-4 v 8-4",
+     "4th v 6th in the American Football"
     ]
    }
   }
@@ -1763,7 +1763,7 @@
   "37969": "7472547:1 7472548:1",
   "37980": "7432409:1 7432410:1",
   "37984": "7368667:1",
-  "37986": "7384826:1",
+  "37986": "7384825:1 7384826:1",
   "37991": "7432202:0",
   "37996": "7480098:1",
   "37997": "7492376:1",
