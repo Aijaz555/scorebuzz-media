@@ -24,100 +24,50 @@
   "SUN"
  ],
  "top25": 15,
- "pin": null,
+ "pin": {
+  "league": "nfl",
+  "event": "401873123",
+  "note": "Jacksonville Jaguars vs Pittsburgh Steelers, 2026-12-15T01:15:00Z",
+  "ch": "UC1sD0qi1KiGkClI11V7yKig",
+  "angle": {
+   "tag": "NFL",
+   "strap": "Jaguars 8-4, Steelers 8-4",
+   "mod": {
+    "type": "duel",
+    "title": "Tale of the tape",
+    "rows": [
+     {
+      "k": "Record",
+      "h": "8-4",
+      "a": "8-4"
+     },
+     {
+      "k": "American Football seed",
+      "h": "4th",
+      "a": "6th"
+     },
+     {
+      "k": "Streak",
+      "h": "L1",
+      "a": "W2"
+     },
+     {
+      "k": "Last 5",
+      "h": "WWLWL",
+      "a": "WLLWW"
+     }
+    ]
+   }
+  },
+  "th": {
+   "tag": "NFL",
+   "headline": [
+    "8-4 v 8-4",
+    "4th v 6th in the American Football"
+   ]
+  }
+ },
  "slots": {
-  "1": {
-   "league": "nhl",
-   "event": "401892928",
-   "note": "Montreal Canadiens vs Edmonton Oilers, 2026-12-15T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Oilers have won seven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "16-12-6",
-       "a": "24-7-4"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "6th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W7"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-6-2",
-       "a": "7-2-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLW",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Seven wins in a row",
-     "can the Canadiens stop it?"
-    ]
-   }
-  },
-  "2": {
-   "league": "nfl",
-   "event": "401873123",
-   "note": "Jacksonville Jaguars vs Pittsburgh Steelers, 2026-12-15T01:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Jaguars 8-4, Steelers 8-4",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-4",
-       "a": "8-4"
-      },
-      {
-       "k": "American Football seed",
-       "h": "4th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWL",
-       "a": "WLLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "8-4 v 8-4",
-     "4th v 6th in the American Football"
-    ]
-   }
-  },
   "4": {
    "league": "nba",
    "event": "401910111",
@@ -280,6 +230,49 @@
    "note": "NBA all games, Monday, December 14",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "9": {
+   "league": "nhl",
+   "event": "401892927",
+   "note": "Philadelphia Flyers vs Florida Panthers, 2026-12-15T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Flyers 11-17-6, Panthers 20-10-3",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-17-6",
+       "a": "20-10-3"
+      },
+      {
+       "k": "East seed",
+       "h": "15th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6-0",
+       "a": "8-2-0"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "11-17-6 v 20-10-3",
+     "15th v 4th in the East"
+    ]
+   }
+  },
   "10": {
    "league": "nba",
    "event": "401910107",
@@ -326,54 +319,6 @@
     "headline": [
      "Five wins in a row",
      "can the Wizards stop it?"
-    ]
-   }
-  },
-  "11": {
-   "league": "nhl",
-   "event": "401892927",
-   "note": "Philadelphia Flyers vs Florida Panthers, 2026-12-15T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Flyers 11-17-6, Panthers 20-10-3",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-17-6",
-       "a": "20-10-3"
-      },
-      {
-       "k": "East seed",
-       "h": "15th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6-0",
-       "a": "8-2-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLW",
-       "a": "WLWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "11-17-6 v 20-10-3",
-     "15th v 4th in the East"
     ]
    }
   },
@@ -617,6 +562,49 @@
     "headline": [
      "Meeting three",
      "tied 1-1"
+    ]
+   }
+  },
+  "17": {
+   "league": "nhl",
+   "event": "401892928",
+   "note": "Montreal Canadiens vs Edmonton Oilers, 2026-12-15T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Oilers have won seven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "16-12-6",
+       "a": "24-7-4"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "6th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W7"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-6-2",
+       "a": "7-2-1"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Seven wins in a row",
+     "can the Canadiens stop it?"
     ]
    }
   },
@@ -1567,7 +1555,7 @@
   "1073": "7398352:0 7398353:1 7398354:1 7412561:0 7412562:1 7432142:1",
   "1078": "7471762:1",
   "1082": "7373483:1 7373484:1 7394231:1 7394232:1 7397666:1 7397667:1",
-  "1084": "7464641:1 7464642:1 7469528:1",
+  "1084": "7464641:1 7464642:1 7469528:1 7471023:1",
   "1090": "7428736:1 7432095:1 7432096:1",
   "1093": "7373734:1 7396942:1 7397246:1 7397509:1 7397862:1",
   "1094": "7394129:1 7394130:1 7397669:1 7397670:1",
