@@ -1,0 +1,314 @@
+[
+ {
+  "id": "01-hull-spurs",
+  "time": "2026-12-15T11:10:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "score",
+  "label": "PREMIER LEAGUE · MONDAY NIGHT",
+  "home": "Hull City",
+  "homeScore": 2,
+  "away": "Tottenham Hotspur",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+  "venue": "The MKM Stadium",
+  "headline": "Hull go sixth, still unbeaten at home",
+  "sub": "Kinsky own goal 10', McBurnie pen 21'. Micky van de Ven hit the bar late on for Spurs.",
+  "caption": "🐯 Hull City 2–0 Tottenham, and the Tigers are up to sixth.\n\nAntonín Kinsky pushed Matt Crooks' shot into his own net, then Mohammed Kudus handled at a corner and Oli McBurnie scored the penalty. Hull are still unbeaten at home in the Premier League.\n\nWhere do Hull finish this season? 👇\n\n#HullCity #COYS #PremierLeague"
+ },
+ {
+  "id": "02-juventus-monza",
+  "time": "2026-12-15T12:05:00",
+  "sport": "football",
+  "league": "seriea",
+  "kind": "score",
+  "label": "SERIE A · MONDAY",
+  "home": "Juventus",
+  "homeScore": 1,
+  "away": "Monza",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+  "headline": "Gatti own goal sinks Juve at home",
+  "sub": "Woltemade 35', Touré 77', Gatti own goal 87'. Monza had only five shots all night.",
+  "caption": "😬 Juventus led at home. Then Monza happened.\n\nNick Woltemade put Juve ahead, Idrissa Touré volleyed the equaliser in the 77th minute and Federico Gatti turned the ball into his own net ten minutes later. Monza won 2–1 with just five shots.\n\nJuve are 7th, nine points off the top four. What's gone wrong? 👇\n\n#Juventus #Monza #SerieA"
+ },
+ {
+  "id": "04-united-stadium-survey",
+  "time": "2026-12-15T13:55:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "MAN UNITED · SUPPORTERS' TRUST SURVEY",
+  "headline": "United fans turn on the new stadium plan",
+  "rows": [
+   [
+    "New stadium",
+    "June 2026",
+    "47%"
+   ],
+   [
+    "New stadium",
+    "Now",
+    "24%"
+   ],
+   [
+    "Upgrade Old Trafford",
+    "June 2026",
+    "45%"
+   ],
+   [
+    "Upgrade Old Trafford",
+    "Now",
+    "63%"
+   ]
+  ],
+  "sub": "MUST surveyed over 10,700 fans and wants the club to \"press reset\". United are 19th in the Premier League.",
+  "caption": "🏟️ Manchester United fans have turned against the new stadium plan.\n\nA Supporters' Trust survey of more than 10,700 fans found support for a new ground has dropped from 47% in June to 24%. Upgrading Old Trafford is now backed by 63%. The Trust wants the club to halt the plans and consult again.\n\nNew stadium or upgrade Old Trafford? 👇\n\n#MUFC #OldTrafford #PremierLeague"
+ },
+ {
+  "id": "05-carabao-quarters",
+  "time": "2026-12-15T14:50:00",
+  "sport": "football",
+  "kind": "list",
+  "label": "CARABAO CUP · QUARTER-FINALS",
+  "headline": "Four ties, two giant-killers",
+  "rows": [
+   [
+    "Tonight",
+    "Man City v Bradford",
+    "20:00"
+   ],
+   [
+    "Wed",
+    "Crystal Palace v Sunderland",
+    "19:30"
+   ],
+   [
+    "Wed",
+    "Liverpool v Bournemouth",
+    "20:00"
+   ],
+   [
+    "Thu",
+    "Fleetwood v Everton",
+    "20:00"
+   ]
+  ],
+  "sub": "All times GMT. Fleetwood (League Two) beat Arsenal on penalties; Bradford (League One) beat Burnley on penalties.",
+  "caption": "🏆 Carabao Cup quarter-final week.\n\nLeague One Bradford go to Man City tonight. Liverpool host Bournemouth and Palace face Sunderland on Wednesday, then League Two Fleetwood, who knocked out Arsenal on penalties, welcome Everton on Thursday.\n\nWho's lifting the trophy? 👇\n\n#CarabaoCup #MCFC #LFC #EFC"
+ },
+ {
+  "id": "07-kane-awards",
+  "time": "2026-12-15T16:40:00",
+  "sport": "football",
+  "kind": "headline",
+  "venue": "Allianz Arena",
+  "label": "HARRY KANE · 2026",
+  "headline": "Ballon d'Or. Now Sports Personality of the Year.",
+  "sub": "The England captain won the BBC public vote on Sunday night, ahead of sprinter Amy Hunt and skeleton champion Matt Weston.",
+  "caption": "👑 What a year for Harry Kane.\n\nThe England captain and Bayern Munich striker won the 2026 Ballon d'Or, and on Sunday night he was voted BBC Sports Personality of the Year, ahead of Amy Hunt and Matt Weston.\n\nWhere does Kane rank among England's greatest? 👇\n\n#HarryKane #England #SPOTY"
+ },
+ {
+  "id": "08-zaragoza-barca",
+  "time": "2026-12-15T17:35:00",
+  "sport": "football",
+  "league": "laliga",
+  "kind": "headline",
+  "label": "COPA DEL REY · LAST 32 · TONIGHT",
+  "headline": "Barcelona go to third-tier Zaragoza",
+  "sub": "Kick-off 20:00 GMT (3pm ET). Barça have won 10 in a row, but Zaragoza knocked them out of this cup in 2006, 5–4 on aggregate.",
+  "stat": [
+   "10",
+   "straight wins for Barcelona"
+  ],
+  "caption": "🔵🔴 Barcelona's Copa del Rey starts tonight at Real Zaragoza, 20:00 GMT (3pm ET).\n\nBarça have won 10 straight in all competitions and lead LaLiga by eight points. Zaragoza are in the third tier now, but they knocked Barcelona out of this cup in 2006, when Ronaldinho and Messi were in the squad.\n\nAny chance of a shock? 👇\n\n#Barcelona #RealZaragoza #CopaDelRey"
+ },
+ {
+  "id": "10-knicks-rockets",
+  "time": "2026-12-15T19:25:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · MONDAY",
+  "home": "Houston Rockets",
+  "homeScore": 107,
+  "away": "New York Knicks",
+  "awayScore": 113,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+  "venue": "Toyota Center (Houston)",
+  "headline": "Bridges drops 30 as the Knicks win in Houston",
+  "sub": "A season high with six 3-pointers. The Rockets shot 10 of 46 from deep.",
+  "caption": "🗽 The Knicks needed that one.\n\nMikal Bridges scored a season-high 30 with six threes as the defending champions won 113–107 in Houston, only their second win in eight games. The Rockets went 10 of 46 from three and lost coach Ime Udoka to an ejection in the second quarter.\n\nAre the Knicks back? 👇\n\n#Knicks #Rockets #NBA"
+ },
+ {
+  "id": "11-jaguars-steelers",
+  "time": "2026-12-15T20:20:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "score",
+  "label": "NFL · MONDAY NIGHT FOOTBALL",
+  "home": "Jacksonville Jaguars",
+  "homeScore": 27,
+  "away": "Pittsburgh Steelers",
+  "awayScore": 9,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+  "venue": "EverBank Stadium",
+  "headline": "Jags one win from the AFC South",
+  "sub": "Tuten, Dobbins and Meyers scored TDs. Jacksonville ran for 126 through Tuten and Dobbins on the NFL's No. 1 run defense.",
+  "caption": "🐆 Jaguars 27, Steelers 9 in the Monday night rain.\n\nJ.K. Dobbins scored on his Jacksonville debut, Bhayshul Tuten ran in another on his return, and Travis Hunter's diving fourth-quarter interception all but ended it. A win in Houston on Sunday clinches the AFC South for the Jags.\n\nHow far can Jacksonville go? 👇\n\n#DUUUVAL #HereWeGo #MNF"
+ },
+ {
+  "id": "13-nets-pistons",
+  "time": "2026-12-15T22:10:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · MONDAY",
+  "home": "Detroit Pistons",
+  "homeScore": 106,
+  "away": "Brooklyn Nets",
+  "awayScore": 108,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+  "venue": "Little Caesars Arena",
+  "headline": "Randle wins it at the buzzer",
+  "sub": "Daniss Jenkins tied it with a 3 with 1.8 seconds left. Julius Randle answered from 15 feet: 25 points, 11 rebounds.",
+  "caption": "🚨 Two big shots in the last two seconds in Detroit.\n\nDaniss Jenkins tied it with a three with 1.8 seconds left. Then Julius Randle caught the inbounds pass, turned and hit a 15-footer at the buzzer. Nets 108, Pistons 106, and Brooklyn have won four of five.\n\nBest buzzer-beater of the season so far? 👇\n\n#Nets #Pistons #NBA"
+ },
+ {
+  "id": "14-city-bradford",
+  "time": "2026-12-15T23:05:00",
+  "sport": "football",
+  "kind": "headline",
+  "venue": "Etihad Stadium",
+  "label": "CARABAO CUP · QUARTER-FINAL · TONIGHT",
+  "headline": "Man City v Bradford City",
+  "sub": "Kick-off 20:00 GMT (3pm ET). Bradford are fifth in League One and knocked out Burnley on penalties. City beat Brighton on penalties.",
+  "caption": "⚽ Man City v Bradford City tonight, 20:00 GMT (3pm ET), for a place in the Carabao Cup semi-finals.\n\nBradford are fifth in League One and beat Rochdale, Burnley, Leyton Orient and Peterborough to get here. City needed a shootout to get past Brighton in the last round.\n\nYour score prediction? 👇\n\n#MCFC #BCAFC #CarabaoCup"
+ },
+ {
+  "id": "16-ufc-japan",
+  "time": "2026-12-16T00:55:00",
+  "sport": "mma",
+  "league": "ufc",
+  "kind": "headline",
+  "label": "UFC · JUST ANNOUNCED",
+  "headline": "The UFC is going back to Japan",
+  "sub": "Fight Night at IG Arena in Nagoya on 28 March 2027, the first UFC card in Japan since 2017. Fights to be announced.",
+  "caption": "🇯🇵 The UFC is returning to Japan for the first time since 2017.\n\nIt's a Fight Night at the IG Arena in Nagoya on 28 March 2027, with a revamped Road to UFC card the night before. No fights have been announced yet.\n\nWho should headline? 👇\n\n#UFC #UFCJapan #MMA"
+ },
+ {
+  "id": "17-bowl-season",
+  "time": "2026-12-16T01:50:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "list",
+  "label": "COLLEGE FOOTBALL · BOWL SEASON",
+  "headline": "Two bowls tonight, then the Playoff",
+  "rows": [
+   [
+    "Tonight",
+    "Tulsa v Kennesaw St",
+    "5:30pm"
+   ],
+   [
+    "Tonight",
+    "North Texas v Buffalo",
+    "9:00pm"
+   ],
+   [
+    "Fri",
+    "Indiana at BYU",
+    "8:00pm"
+   ],
+   [
+    "Sat",
+    "Iowa at Tennessee",
+    "12:00pm"
+   ],
+   [
+    "Sat",
+    "Boise St at Texas",
+    "3:30pm"
+   ],
+   [
+    "Sat",
+    "Texas Tech at Miami",
+    "7:30pm"
+   ]
+  ],
+  "sub": "All times ET. Friday and Saturday are College Football Playoff first-round games.",
+  "caption": "🏈 Bowl season is here.\n\nTulsa face Kennesaw State in the Salute to Veterans Bowl at 5:30pm ET, then it's North Texas v Buffalo in Frisco at 9pm. The College Football Playoff starts on Friday with Indiana at BYU, and Texas, Tennessee and Miami host on Saturday.\n\nWho wins it all? 👇\n\n#CFB #CFP #BowlSeason"
+ },
+ {
+  "id": "19-devils-rangers",
+  "time": "2026-12-16T03:40:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "headline",
+  "venue": "Prudential Center",
+  "label": "NHL · TONIGHT · 7PM ET",
+  "headline": "Devils chase 11 straight v the Rangers",
+  "sub": "New Jersey are 25–8–0, have won 10 in a row by a combined 51–21, and beat the Rangers 9–2 last week. Club record: 13.",
+  "caption": "😈 The Devils haven't lost in more than three weeks.\n\nTen straight wins, 51 goals for and 21 against. The Rangers come to Newark tonight at 7pm ET (midnight GMT), eight days after losing 9–2 to New Jersey at Madison Square Garden. The club record is 13 in a row.\n\nDo the Devils make it 11? 👇\n\n#NJDevils #NYR #NHL"
+ },
+ {
+  "id": "21-canadiens-oilers",
+  "time": "2026-12-16T05:30:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · MONDAY",
+  "home": "Montréal Canadiens",
+  "homeScore": 4,
+  "away": "Edmonton Oilers",
+  "awayScore": 1,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+  "venue": "Bell Centre",
+  "headline": "The Oilers' streak ends at seven",
+  "sub": "Dylan Larkin had a goal and two assists. Connor McDavid got his 22nd for Edmonton.",
+  "caption": "🔵⚪🔴 Montréal ended the Oilers' seven-game winning streak.\n\nDylan Larkin had a goal and two assists in a 4–1 win, with Noah Dobson, Juraj Slafkovský and Oliver Kapanen also scoring. Connor McDavid got his 22nd of the season in Edmonton's first loss since 27 November.\n\nAre the Habs a playoff team? 👇\n\n#GoHabsGo #Oilers #NHL"
+ },
+ {
+  "id": "22-heat-bulls",
+  "time": "2026-12-16T06:25:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · MONDAY",
+  "home": "Chicago Bulls",
+  "homeScore": 120,
+  "away": "Miami Heat",
+  "awayScore": 125,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+  "venue": "United Center",
+  "headline": "Giannis triple-double, Adebayo 30",
+  "sub": "Giannis: 28 points, 14 rebounds, 10 assists. Miami started the season 0–4 and are now 17–8.",
+  "caption": "🔥 From 0–4 to 17–8.\n\nGiannis Antetokounmpo had 28 points, 14 rebounds and 10 assists, his third triple-double for Miami, and Bam Adebayo scored 30 as the Heat held off the Bulls 125–120. Only two other teams in NBA history have started 0–4 and reached at least 17–8.\n\nAre the Heat the team to beat in the East? 👇\n\n#HeatNation #Giannis #NBA"
+ },
+ {
+  "id": "24-bills-bears",
+  "time": "2026-12-16T08:15:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "headline",
+  "venue": "Highmark Stadium",
+  "label": "NFL · WEEK 15 · SATURDAY NIGHT",
+  "headline": "Bears at Bills: 11–2 meets 11–2",
+  "sub": "Saturday, 8:20pm ET in Buffalo. Chicago have won eight in a row; the Bills hold the AFC's top seed.",
+  "caption": "🏈 The game of the week is on Saturday.\n\nThe 11–2 Bears, winners of eight straight, go to the 11–2 Bills at 8:20pm ET. Buffalo are the AFC's top seed right now and Chicago are second in the NFC behind the 49ers.\n\nCaleb Williams or Josh Allen? 👇\n\n#BillsMafia #DaBears #NFL"
+ }
+]

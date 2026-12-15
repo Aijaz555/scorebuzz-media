@@ -1,0 +1,999 @@
+[
+ {
+  "id": "s01-hull-sixth",
+  "sport": "football",
+  "league": "epl",
+  "bed": "anthem",
+  "venue": "The MKM Stadium",
+  "fb": "2026-12-15T13:00:00",
+  "thumb": {
+   "kicker": "Premier League",
+   "big": "6th",
+   "hook": "Hull *stun* Spurs",
+   "sticker": "UPSET",
+   "emoji": "🐯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.4,
+    "kicker": "Monday night",
+    "title": "Hull City are in the top six",
+    "sub": "Hull v Tottenham"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "Full time",
+    "home": "Hull City",
+    "homeAbbr": "HUL",
+    "homeScore": 2,
+    "away": "Tottenham",
+    "awayAbbr": "TOT",
+    "awayScore": 0,
+    "status": "FULL TIME",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "note": "Kinsky own goal 10', McBurnie penalty 21'"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Home form",
+    "title": "Still unbeaten at home",
+    "sub": "It was Tottenham's first defeat in five games"
+   },
+   {
+    "type": "table",
+    "dur": 5,
+    "label": "Premier League after 15 games",
+    "cols": [
+     "GD",
+     "PTS"
+    ],
+    "rows": [
+     [
+      "4",
+      "Liverpool",
+      "+6",
+      "26"
+     ],
+     [
+      "5",
+      "Brentford",
+      "+15",
+      "25"
+     ],
+     [
+      "6",
+      "Hull City",
+      "+7",
+      "24"
+     ],
+     [
+      "7",
+      "Leeds United",
+      "+7",
+      "24"
+     ],
+     [
+      "8",
+      "Chelsea",
+      "+3",
+      "23"
+     ],
+     [
+      "12",
+      "Tottenham",
+      "+1",
+      "20"
+     ]
+    ],
+    "highlight": [
+     "6"
+    ],
+    "note": "Next: Man City away on Saturday"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Can Hull finish in Europe?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "🐯 Hull City are sixth in the Premier League.\n\nAn Antonín Kinsky own goal and an Oli McBurnie penalty beat Tottenham 2–0 on Monday night. Hull are level on points with Leeds, a point above Chelsea and still unbeaten at home.\n\nCan Hull finish in Europe? 👇\n\n#HullCity #Tottenham #PremierLeague #Reels"
+ },
+ {
+  "id": "s02-ev-bradford-2013",
+  "sport": "football",
+  "bed": "drama",
+  "evergreen": true,
+  "fb": "2026-12-15T15:45:00",
+  "yt": "2026-12-15T17:00:00",
+  "ytBrand": "8486098",
+  "title": "Bradford City 2013: 4th Tier to the League Cup Final 🏆 #shorts",
+  "description": "Bradford City's 2012-13 League Cup run is one of the great giant-killing stories. Playing in League Two, the fourth tier, they knocked out three Premier League clubs: Wigan Athletic on penalties, Arsenal on penalties and Aston Villa 4-3 on aggregate in the semi-final. They became the first fourth-tier side to reach the League Cup final since Rochdale in 1962, and lost 5-0 to Swansea City at Wembley on 24 February 2013. On 15 December 2026 Bradford City, now in League One, play Manchester City in the Carabao Cup quarter-finals.\n\nCarabao Cup scores and fixtures: https://scorebuzz.net\n\n#BradfordCity #CarabaoCup #Arsenal",
+  "tags": [
+   "bradford city",
+   "bradford city 2013",
+   "bradford vs arsenal",
+   "bradford city aston villa",
+   "league cup final 2013",
+   "carabao cup",
+   "man city vs bradford city",
+   "bradford city vs man city",
+   "giant killing",
+   "football history",
+   "football shorts",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "League Cup · 2012-13",
+   "big": "3",
+   "hook": "top-flight clubs *knocked out*",
+   "sticker": "GIANTKILLERS",
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "League Cup history",
+    "title": "A 4th-tier team knocked out Arsenal and Villa",
+    "sub": "Bradford City, 2012-13"
+   },
+   {
+    "type": "score",
+    "dur": 3.4,
+    "label": "Round 4 · 30 Oct 2012",
+    "home": "Wigan",
+    "homeAbbr": "WIG",
+    "homeScore": 0,
+    "away": "Bradford",
+    "awayAbbr": "BRA",
+    "awayScore": 0,
+    "status": "BRADFORD 4-2 PENS",
+    "note": "Wigan won the FA Cup later that season"
+   },
+   {
+    "type": "score",
+    "dur": 3.4,
+    "label": "Quarter-final · 11 Dec 2012",
+    "home": "Bradford",
+    "homeAbbr": "BRA",
+    "homeScore": 1,
+    "away": "Arsenal",
+    "awayAbbr": "ARS",
+    "awayScore": 1,
+    "status": "BRADFORD 3-2 PENS",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "Semi-final · aggregate",
+    "home": "Bradford",
+    "homeAbbr": "BRA",
+    "homeScore": 4,
+    "away": "Aston Villa",
+    "awayAbbr": "AVL",
+    "awayScore": 3,
+    "status": "AGGREGATE",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "note": "3-1 at home, then 1-2 at Villa Park"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Wembley · 24 Feb 2013",
+    "title": "They lost the final 5-0",
+    "sub": "To Swansea. Still, Bradford were the first fourth-tier finalists since Rochdale in 1962"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "15 December 2026",
+    "title": "Back in the quarter-finals",
+    "sub": "Now in League One, Bradford go to Man City"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Best cup run ever?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "🏆 In 2012–13, a League Two club knocked Wigan, Arsenal and Aston Villa out of the League Cup.\n\nBradford City won two shootouts, beat Villa 4–3 over two legs and became the first fourth-tier finalists since Rochdale in 1962. Swansea won the final 5–0. Tonight Bradford face Man City in the quarter-finals.\n\nGreatest cup run ever? 👇\n\n#BradfordCity #CarabaoCup #Arsenal #Reels"
+ },
+ {
+  "id": "s03-cup-predictions",
+  "sport": "football",
+  "bed": "hype",
+  "fb": "2026-12-15T18:30:00",
+  "thumb": {
+   "kicker": "Midweek cups",
+   "big": "7",
+   "hook": "ties to *predict*",
+   "sticker": "PREDICT",
+   "emoji": "🔮"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 15.4,
+    "first": 1,
+    "step": 1.8,
+    "kicker": "Cup week · 15-17 Dec",
+    "title": "Predict the scores",
+    "badge": "PREDICT",
+    "rows": [
+     {
+      "home": "Man City",
+      "homeAbbr": "MNC",
+      "hs": "?",
+      "away": "Bradford",
+      "awayAbbr": "BRA",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png"
+     },
+     {
+      "home": "Crystal Palace",
+      "homeAbbr": "CRY",
+      "hs": "?",
+      "away": "Sunderland",
+      "awayAbbr": "SUN",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+     },
+     {
+      "home": "Liverpool",
+      "homeAbbr": "LIV",
+      "hs": "?",
+      "away": "Bournemouth",
+      "awayAbbr": "BOU",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+     },
+     {
+      "home": "Fleetwood",
+      "homeAbbr": "FLE",
+      "hs": "?",
+      "away": "Everton",
+      "awayAbbr": "EVE",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+     },
+     {
+      "home": "Cartagena",
+      "homeAbbr": "CAR",
+      "hs": "?",
+      "away": "Sevilla",
+      "awayAbbr": "SEV",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+     },
+     {
+      "home": "Zaragoza",
+      "homeAbbr": "ZAR",
+      "hs": "?",
+      "away": "Barcelona",
+      "awayAbbr": "BAR",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+     },
+     {
+      "home": "Napoli",
+      "homeAbbr": "NAP",
+      "hs": "?",
+      "away": "Fiorentina",
+      "awayAbbr": "FIO",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Which giant goes out?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🔮 Cup week: drop your score predictions.\n\nMan City host Bradford tonight, Liverpool face Bournemouth on Wednesday and Fleetwood, who knocked out Arsenal, welcome Everton on Thursday. Barcelona, Sevilla and Napoli are in cup action too.\n\nWhich big club goes out? 👇\n\n#CarabaoCup #CopaDelRey #LFC #Reels"
+ },
+ {
+  "id": "s04-ev-ferrari-bosses",
+  "sport": "racing",
+  "league": "f1",
+  "bed": "drama",
+  "evergreen": true,
+  "fb": "2026-12-15T21:15:00",
+  "yt": "2026-12-15T21:40:00",
+  "ytBrand": "7677948",
+  "title": "Every Ferrari F1 Boss Since Todt: 5 Bosses, 1 Title 🏎️ #F1 #shorts",
+  "description": "Fred Vasseur has resigned as Ferrari F1 team principal. He is the fifth boss since Jean Todt left, and in that time Ferrari have won one title: the 2008 constructors' championship under Stefano Domenicali. Race wins by team principal: Domenicali 20, Marco Mattiacci 0, Maurizio Arrivabene 14, Mattia Binotto 7 and Fred Vasseur 8. Ferrari's last drivers' champion is Kimi Raikkonen in 2007. CEO Benedetto Vigna is in interim charge while Ferrari look for a successor before the 2027 season.\n\nF1 results and standings: https://scorebuzz.net\n\n#Ferrari #F1 #Vasseur",
+  "tags": [
+   "ferrari",
+   "ferrari f1",
+   "fred vasseur",
+   "vasseur ferrari",
+   "ferrari team principal",
+   "stefano domenicali",
+   "mattia binotto",
+   "maurizio arrivabene",
+   "jean todt",
+   "f1 news",
+   "f1 shorts",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "Ferrari · F1",
+   "big": "5",
+   "hook": "bosses, *one* title",
+   "sticker": "HISTORY",
+   "emoji": "🏎️"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Formula 1",
+    "title": "Ferrari just lost another boss",
+    "sub": "Fred Vasseur resigned on Monday"
+   },
+   {
+    "type": "list",
+    "dur": 6.4,
+    "label": "Ferrari team principals since Todt",
+    "title": "Race wins in charge",
+    "rows": [
+     [
+      "Domenicali",
+      "2008-14",
+      "20"
+     ],
+     [
+      "Mattiacci",
+      "2014",
+      "0"
+     ],
+     [
+      "Arrivabene",
+      "2015-18",
+      "14"
+     ],
+     [
+      "Binotto",
+      "2019-22",
+      "7"
+     ],
+     [
+      "Vasseur",
+      "2023-26",
+      "8"
+     ]
+    ],
+    "note": "Grand Prix wins, to the end of 2026"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Titles since Todt left",
+    "value": 1,
+    "unit": "title",
+    "text": "The 2008 constructors' championship"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Last Ferrari drivers' champion",
+    "title": "Kimi Räikkönen, 2007",
+    "sub": "Under Todt they won 6 drivers' and 7 constructors' titles"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "What happens now",
+    "title": "CEO takes interim charge",
+    "sub": "Benedetto Vigna leads the team until a new boss is named before 2027"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Who should run Ferrari?",
+    "sub": "Follow ScoreBuzz for F1"
+   }
+  ],
+  "fbtext": "🏎️ Fred Vasseur has quit Ferrari, and the numbers are brutal.\n\nFive team principals since Jean Todt, one title: the 2008 constructors' championship. Domenicali won 20 races, Arrivabene 14, Vasseur 8, Binotto 7 and Mattiacci none. The last Ferrari drivers' champion was Kimi Räikkönen in 2007.\n\nWho should run Ferrari next? 👇\n\n#Ferrari #F1 #Vasseur #Reels"
+ },
+ {
+  "id": "s05-nba-monday-board",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2026-12-16T00:00:00",
+  "thumb": {
+   "kicker": "NBA · Monday night",
+   "big": "44",
+   "hook": "Coward *outduels* Curry",
+   "sticker": "SCORES",
+   "emoji": "🏀"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 20.6,
+    "first": 1,
+    "step": 1.7,
+    "kicker": "NBA · Monday 14 Dec",
+    "title": "Every score",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Hornets",
+      "homeAbbr": "CHA",
+      "hs": "110",
+      "away": "Raptors",
+      "awayAbbr": "TOR",
+      "as": "99",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+     },
+     {
+      "home": "Pistons",
+      "homeAbbr": "DET",
+      "hs": "106",
+      "away": "Nets",
+      "awayAbbr": "BKN",
+      "as": "108",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+     },
+     {
+      "home": "Magic",
+      "homeAbbr": "ORL",
+      "hs": "133",
+      "away": "76ers",
+      "awayAbbr": "PHI",
+      "as": "101",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+     },
+     {
+      "home": "Celtics",
+      "homeAbbr": "BOS",
+      "hs": "134",
+      "away": "Wizards",
+      "awayAbbr": "WSH",
+      "as": "103",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+     },
+     {
+      "home": "Bulls",
+      "homeAbbr": "CHI",
+      "hs": "120",
+      "away": "Heat",
+      "awayAbbr": "MIA",
+      "as": "125",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+     },
+     {
+      "home": "Mavericks",
+      "homeAbbr": "DAL",
+      "hs": "119",
+      "away": "Bucks",
+      "awayAbbr": "MIL",
+      "as": "104",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+     },
+     {
+      "home": "Grizzlies",
+      "homeAbbr": "MEM",
+      "hs": "135",
+      "away": "Warriors",
+      "awayAbbr": "GS",
+      "as": "129",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+     },
+     {
+      "home": "Rockets",
+      "homeAbbr": "HOU",
+      "hs": "107",
+      "away": "Knicks",
+      "awayAbbr": "NY",
+      "as": "113",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+     },
+     {
+      "home": "Suns",
+      "homeAbbr": "PHX",
+      "hs": "124",
+      "away": "Hawks",
+      "awayAbbr": "ATL",
+      "as": "106",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+     },
+     {
+      "home": "Jazz",
+      "homeAbbr": "UTAH",
+      "hs": "115",
+      "away": "Wolves",
+      "awayAbbr": "MIN",
+      "as": "119",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+     },
+     {
+      "home": "Lakers",
+      "homeAbbr": "LAL",
+      "hs": "111",
+      "away": "Pelicans",
+      "awayAbbr": "NO",
+      "as": "103",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Performance of the night?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🏀 Eleven games, one board: every NBA score from Monday.\n\nCooper Flagg had 35 and 11 assists for Dallas, Cedric Coward scored 44 for Memphis, Orlando beat LeBron's 76ers by 32 and Julius Randle won it at the buzzer in Detroit.\n\nWho had the best night? 👇\n\n#NBA #CooperFlagg #Knicks #Reels"
+ },
+ {
+  "id": "s06-nhl-tuesday-predict",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "hype",
+  "fb": "2026-12-16T02:45:00",
+  "thumb": {
+   "kicker": "NHL · Tuesday night",
+   "big": "11",
+   "hook": "games. *Pick* them",
+   "sticker": "TONIGHT",
+   "emoji": "🏒"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.2,
+    "kicker": "NHL tonight",
+    "title": "Can anyone stop the Devils?",
+    "sub": "10 straight wins. Rangers next"
+   },
+   {
+    "type": "board",
+    "dur": 20.6,
+    "first": 1,
+    "step": 1.7,
+    "kicker": "NHL · Tuesday 15 Dec",
+    "title": "Pick your winners",
+    "badge": "PREDICT",
+    "rows": [
+     {
+      "home": "Bruins",
+      "homeAbbr": "BOS",
+      "hs": "?",
+      "away": "Panthers",
+      "awayAbbr": "FLA",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+     },
+     {
+      "home": "Sabres",
+      "homeAbbr": "BUF",
+      "hs": "?",
+      "away": "Flames",
+      "awayAbbr": "CGY",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+     },
+     {
+      "home": "Devils",
+      "homeAbbr": "NJ",
+      "hs": "?",
+      "away": "Rangers",
+      "awayAbbr": "NYR",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+     },
+     {
+      "home": "Penguins",
+      "homeAbbr": "PIT",
+      "hs": "?",
+      "away": "Lightning",
+      "awayAbbr": "TB",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+     },
+     {
+      "home": "Blue Jackets",
+      "homeAbbr": "CBJ",
+      "hs": "?",
+      "away": "Hurricanes",
+      "awayAbbr": "CAR",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+     },
+     {
+      "home": "Red Wings",
+      "homeAbbr": "DET",
+      "hs": "?",
+      "away": "Kings",
+      "awayAbbr": "LA",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+     },
+     {
+      "home": "Blues",
+      "homeAbbr": "STL",
+      "hs": "?",
+      "away": "Jets",
+      "awayAbbr": "WPG",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+     },
+     {
+      "home": "Predators",
+      "homeAbbr": "NSH",
+      "hs": "?",
+      "away": "Kraken",
+      "awayAbbr": "SEA",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+     },
+     {
+      "home": "Wild",
+      "homeAbbr": "MIN",
+      "hs": "?",
+      "away": "Leafs",
+      "awayAbbr": "TOR",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+     },
+     {
+      "home": "Mammoth",
+      "homeAbbr": "UTA",
+      "hs": "?",
+      "away": "Islanders",
+      "awayAbbr": "NYI",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+     },
+     {
+      "home": "Stars",
+      "homeAbbr": "DAL",
+      "hs": "?",
+      "away": "Capitals",
+      "awayAbbr": "WSH",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Devils or Rangers?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🏒 Eleven NHL games tonight, from 7pm ET (midnight GMT).\n\nThe Devils go for an 11th straight win against the Rangers, Carolina are in Columbus, Minnesota host Toronto and Washington visit Dallas.\n\nGive us your upset pick 👇\n\n#NHL #NJDevils #NYR #Reels"
+ },
+ {
+  "id": "s07-ev-curry-hakeem",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "anthem",
+  "evergreen": true,
+  "venue": "Chase Center",
+  "fb": "2026-12-16T04:35:00",
+  "yt": "2026-12-16T03:10:00",
+  "ytBrand": "7677948",
+  "title": "Stephen Curry Is 6 Points Behind Hakeem Olajuwon 🏀 #NBA #shorts",
+  "description": "Stephen Curry scored 40 points for the Golden State Warriors in Memphis on 14 December 2026 and passed DeMar DeRozan for 16th on the NBA all-time scoring list. Curry has 26,940 career points, six behind Hakeem Olajuwon in 15th (26,946). After Olajuwon come Russell Westbrook (27,176), Elvin Hayes (27,313) and Moses Malone (27,409), then Carmelo Anthony (28,289) and Shaquille O'Neal in the top 10 (28,596). The Warriors play at the Indiana Pacers on Wednesday.\n\nWarriors scores and NBA standings: https://scorebuzz.net\n\n#StephenCurry #Warriors #NBA",
+  "tags": [
+   "stephen curry",
+   "steph curry",
+   "nba all time scoring list",
+   "hakeem olajuwon",
+   "curry career points",
+   "golden state warriors",
+   "warriors vs grizzlies",
+   "demar derozan",
+   "russell westbrook",
+   "nba records",
+   "nba shorts",
+   "scorebuzz"
+  ],
+  "thumb": {
+   "kicker": "NBA scoring list",
+   "big": "6",
+   "hook": "points behind *Hakeem*",
+   "sticker": "CHASE",
+   "emoji": "👀"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA all-time scoring",
+    "title": "Curry is 6 points off Hakeem",
+    "sub": "And the next few are close too"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Stephen Curry, career points",
+    "value": 26940,
+    "unit": "",
+    "text": "16th all time, after 40 in Memphis on Monday"
+   },
+   {
+    "type": "list",
+    "dur": 6.6,
+    "label": "NBA career points",
+    "title": "Who's next for Steph?",
+    "rows": [
+     [
+      "12",
+      "Moses Malone",
+      "27,409"
+     ],
+     [
+      "13",
+      "Elvin Hayes",
+      "27,313"
+     ],
+     [
+      "14",
+      "Russell Westbrook",
+      "27,176"
+     ],
+     [
+      "15",
+      "Hakeem Olajuwon",
+      "26,946"
+     ],
+     [
+      "16",
+      "Stephen Curry",
+      "26,940"
+     ],
+     [
+      "17",
+      "DeMar DeRozan",
+      "26,923"
+     ]
+    ],
+    "note": "Regular season, as of 14 Dec 2026"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Points to the top 12",
+    "value": 469,
+    "unit": "points",
+    "text": "What Curry needs to draw level with Moses Malone"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Then the big names",
+    "title": "Melo 28,289. Shaq 28,596",
+    "sub": "Curry is 1,656 points from Shaq and 10th place"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Does Steph crack the top 10?",
+    "sub": "Next: Warriors at Pacers, Wednesday"
+   }
+  ],
+  "fbtext": "👀 Steph Curry is six points behind Hakeem Olajuwon.\n\nHis 40 in Memphis took him to 26,940, past DeMar DeRozan and up to 16th on the NBA's all-time scoring list. Next in line: Hakeem (26,946), Westbrook (27,176), Elvin Hayes (27,313) and Moses Malone (27,409).\n\nDoes Curry finish in the top 10? 👇\n\n#StephenCurry #DubNation #NBA #Reels"
+ },
+ {
+  "id": "s08-jags-hunter",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "venue": "EverBank Stadium",
+  "fb": "2026-12-16T07:20:00",
+  "thumb": {
+   "kicker": "Monday Night Football",
+   "big": "27-9",
+   "hook": "Hunter *seals it*",
+   "sticker": "FINAL",
+   "emoji": "🐆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.4,
+    "kicker": "Monday Night Football",
+    "title": "The Steelers got no touchdowns",
+    "sub": "In the Jacksonville rain"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "Final",
+    "home": "Jaguars",
+    "homeAbbr": "JAX",
+    "homeScore": 27,
+    "away": "Steelers",
+    "awayAbbr": "PIT",
+    "awayScore": 9,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+    "note": "Pittsburgh stopped three times on fourth down"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "The play of the game",
+    "title": "Travis Hunter's diving interception",
+    "sub": "Trevor Lawrence hit Jakobi Meyers for a TD soon after"
+   },
+   {
+    "type": "table",
+    "dur": 5.8,
+    "label": "AFC seeds after Week 14",
+    "cols": [
+     "W-L"
+    ],
+    "rows": [
+     [
+      "1",
+      "Bills",
+      "11-2"
+     ],
+     [
+      "2",
+      "Broncos",
+      "10-3"
+     ],
+     [
+      "3",
+      "Jaguars",
+      "9-4"
+     ],
+     [
+      "4",
+      "Bengals",
+      "9-4"
+     ],
+     [
+      "5",
+      "Chiefs",
+      "9-4"
+     ],
+     [
+      "6",
+      "Browns",
+      "8-5"
+     ],
+     [
+      "7",
+      "Steelers",
+      "8-5"
+     ]
+    ],
+    "highlight": [
+     "3"
+    ],
+    "danger": [
+     "7"
+    ],
+    "note": "The Jags can clinch the AFC South on Sunday"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Are the Jaguars for real?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "🌧️ No touchdowns for the Steelers on Monday night.\n\nTravis Hunter's diving pick set up the score that finished them off in a 27–9 Jaguars win. Jacksonville are up to the AFC's 3 seed, while Pittsburgh drop to the last playoff spot.\n\nAre the Jags for real? 👇\n\n#Jaguars #TravisHunter #Steelers #Reels"
+ },
+ {
+  "id": "s09-coward-curry-duel",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "drama",
+  "venue": "FedExForum",
+  "fb": "2026-12-16T09:10:00",
+  "thumb": {
+   "kicker": "Grizzlies v Warriors",
+   "big": "44-40",
+   "hook": "Coward *beats* Curry",
+   "sticker": "DUEL",
+   "emoji": "😤"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.4,
+    "kicker": "NBA · Monday",
+    "title": "Curry scored 40 and still lost",
+    "sub": "Because of a second-year player"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Stephen Curry",
+    "value": 40,
+    "unit": "points",
+    "text": "13 of 23 shooting, 8 of 14 from three"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Cedric Coward",
+    "value": 44,
+    "unit": "points",
+    "text": "A career high: 16 of 26 from the floor"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "Final",
+    "home": "Grizzlies",
+    "homeAbbr": "MEM",
+    "homeScore": 135,
+    "away": "Warriors",
+    "awayAbbr": "GS",
+    "awayScore": 129,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+    "note": "Memphis are 18-9"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Curry since his injury",
+    "title": "33.5 points a game",
+    "sub": "It was the Warriors' first loss in four games since he returned"
+   },
+   {
+    "type": "outro",
+    "dur": 2.8,
+    "title": "Is Coward a future All-Star?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "😤 Steph Curry: 40 points. Cedric Coward: 44.\n\nThe second-year Grizzly hit a career high to beat Curry and the Warriors 135–129 in Memphis. Golden State had won all three games since Curry came back from injury.\n\nFuture All-Star? 👇\n\n#CedricCoward #Grizzlies #StephCurry #Reels"
+ }
+]
