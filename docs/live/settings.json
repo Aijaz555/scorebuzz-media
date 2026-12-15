@@ -195,6 +195,19 @@
   }
  },
  "slots": {
+  "1": {
+   "league": "sb1193",
+   "event": "7399440",
+   "note": "El Gouna vs Abu Qir Semad, 2026-12-15T15:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "8902",
+    "aid": "8881",
+    "fx": "4434859",
+    "lg": "Football"
+   }
+  },
   "2": {
    "league": "sb2485",
    "event": "7510520",
@@ -385,19 +398,6 @@
     "aid": "37487",
     "fx": "4466421",
     "lg": "Football"
-   }
-  },
-  "10": {
-   "league": "sb1367",
-   "event": "7433502",
-   "note": "Al Bukiryah vs Jeddah, 2026-12-15T12:20:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "30595",
-    "aid": "15015",
-    "fx": "4426405",
-    "lg": "Saudi First Division League"
    }
   },
   "11": {
