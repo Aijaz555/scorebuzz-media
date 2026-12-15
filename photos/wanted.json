@@ -1,57 +1,9 @@
 [
  {
-  "slug": "reale-arena",
-  "name": "Reale Arena",
-  "city": "San Sebastian",
-  "country": "Spain"
- },
- {
   "slug": "new-balance-arena",
   "name": "New Balance Arena",
   "city": "Bergamo",
   "country": "Italy"
- },
- {
-  "slug": "huntington-bank-field",
-  "name": "Huntington Bank Field",
-  "city": "Cleveland",
-  "country": "USA"
- },
- {
-  "slug": "independence-stadium",
-  "name": "Independence Stadium",
-  "city": "Shreveport",
-  "country": "USA"
- },
- {
-  "slug": "alamodome",
-  "name": "Alamodome",
-  "city": "San Antonio",
-  "country": "USA"
- },
- {
-  "slug": "sun-bowl",
-  "name": "Sun Bowl",
-  "city": "El Paso",
-  "country": "USA"
- },
- {
-  "slug": "camping-world-stadium",
-  "name": "Camping World Stadium",
-  "city": "Orlando",
-  "country": "USA"
- },
- {
-  "slug": "gainbridge-fieldhouse",
-  "name": "Gainbridge Fieldhouse",
-  "city": "Indianapolis",
-  "country": ""
- },
- {
-  "slug": "frost-bank-center",
-  "name": "Frost Bank Center",
-  "city": "San Antonio",
-  "country": ""
  },
  {
   "slug": "mortgage-matchup-center",
@@ -60,10 +12,10 @@
   "country": ""
  },
  {
-  "slug": "lenovo-center",
-  "name": "Lenovo Center",
-  "city": "Raleigh",
-  "country": "USA"
+  "slug": "gainbridge-fieldhouse",
+  "name": "Gainbridge Fieldhouse",
+  "city": "Indianapolis",
+  "country": ""
  },
  {
   "slug": "xfinity-mobile-arena",
@@ -75,6 +27,12 @@
   "slug": "grand-casino-arena",
   "name": "Grand Casino Arena",
   "city": "Saint Paul",
+  "country": "USA"
+ },
+ {
+  "slug": "benchmark-international-arena",
+  "name": "Benchmark International Arena",
+  "city": "Tampa",
   "country": "USA"
  }
 ]
