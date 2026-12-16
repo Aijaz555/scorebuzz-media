@@ -881,7 +881,7 @@
   ],
   "manualLeadMinutes": 60,
   "goLiveOut": {
-   "UC1sD0qi1KiGkClI11V7yKig": "2026-12-16T08:00:00Z"
+   "UC1sD0qi1KiGkClI11V7yKig": "2026-12-17T08:00:00Z"
   },
   "manualGoLiveNote_7dec": "Owner, 7 Dec 2026: slots listed in manualGoLive have YouTube Auto-start off in LiveReacting. They start 60 min before kick-off and wait on YouTube; the owner sets Vertical canvas > Fit to phone width and clicks Go Live. yt_golive.yml puts any still waiting live 15 min before kick-off. Add a slot only after its Auto-start is off in LiveReacting.",
   "titleTest": {
