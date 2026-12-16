@@ -631,6 +631,19 @@
     "lg": "Kenya Premier League"
    }
   },
+  "11": {
+   "league": "sb19245",
+   "event": "7371405",
+   "note": "Tai Po U22 vs Southern District U22, 2026-12-16T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "45437",
+    "aid": "45434",
+    "fx": "4468630",
+    "lg": "Football"
+   }
+  },
   "14": {
    "league": "sb1449",
    "event": "7432127",
@@ -645,29 +658,29 @@
    }
   },
   "15": {
-   "league": "sb19262",
-   "event": "7487056",
-   "note": "Pesinga Ngawi vs Persiba Bantul, 2026-12-16T08:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "27611",
-    "aid": "11380",
-    "fx": "4468880",
-    "lg": "Indonesia Liga Nusantara"
-   }
-  },
-  "17": {
-   "league": "sb19262",
-   "event": "7487057",
-   "note": "Purbalingga vs Gresik, 2026-12-16T08:00:00Z",
+   "league": "sb1367",
+   "event": "7433679",
+   "note": "Al Jandal vs Al Orubah, 2026-12-16T12:25:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
    "sb": {
-    "hid": "23236",
-    "aid": "11360",
-    "fx": "4468881",
-    "lg": "Indonesia Liga Nusantara"
+    "hid": "30605",
+    "aid": "15011",
+    "fx": "4426402",
+    "lg": "Saudi First Division League"
+   }
+  },
+  "17": {
+   "league": "sb18885",
+   "event": "7469724",
+   "note": "Naivas FC vs Nairobi City, 2026-12-16T12:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "36647",
+    "aid": "12290",
+    "fx": "4472847",
+    "lg": "Kenya Super League"
    }
   },
   "20": {
@@ -1583,7 +1596,7 @@
   "1271": "7432640:1 7432641:1 7433404:1 7433405:1 7433406:1 7433407:1 7433408:1",
   "1274": "7433415:1 7433416:1 7433417:1",
   "1275": "7373997:1 7373998:1 7373999:1",
-  "1279": "7432787:1 7464733:1 7464734:1 7469553:1 7469554:1 7470329:1",
+  "1279": "7432787:1 7464733:1 7464734:1 7469553:1 7469554:1 7470329:1 7470330:1",
   "1284": "7370390:1 7370786:1 7372080:1 7372081:1 7373294:1 7373295:1",
   "1300": "7394226:1 7397644:1 7397645:1 7399072:1",
   "1302": "7365514:1 7369425:1 7369426:1",
