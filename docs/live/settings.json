@@ -34,53 +34,307 @@
    "tt": "caps"
   },
   "2": {
-   "league": "copadelrey",
-   "event": "401938081",
-   "note": "Arosa vs Atlético Madrid, 2026-12-16T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
+   "league": "nba",
+   "event": "401910118",
+   "note": "Charlotte Hornets vs LA Clippers, 2026-12-17T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Clippers have lost four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-17",
+       "a": "5-19"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "14th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L4"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "1-9"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWW",
+       "a": "WLLLL"
+      }
+     ],
+     "note": "Season series: LAC lead series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Four defeats in a row",
+     "can the Clippers end it?"
+    ]
+   }
   },
   "3": {
-   "league": "copadelrey",
-   "event": "401938084",
-   "note": "Mirandés vs Deportivo, 2026-12-16T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
+   "league": "pwhl",
+   "event": "401935419",
+   "note": "Boston Fleet vs Montréal Victoire, 2026-12-17T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Top of the East",
+    "strap": "0th v 0th in the East",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "",
+       "a": ""
+      },
+      {
+       "k": "East seed",
+       "h": "0th",
+       "a": "0th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWW",
+       "a": "WWWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top of the East",
+    "headline": [
+     "0th v 0th",
+     "in the East"
+    ]
+   }
   },
   "4": {
-   "league": "uwcl",
-   "event": "401916972",
-   "note": "Bayern Munich vs Barcelona, 2026-12-16T20:00:00Z",
+   "league": "nhl",
+   "event": "401892942",
+   "note": "Philadelphia Flyers vs New York Rangers, 2026-12-17T00:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: NYR lead series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-17-6",
+       "a": "18-14-2"
+      },
+      {
+       "k": "East seed",
+       "h": "14th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6-0",
+       "a": "5-4-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWW",
+       "a": "LLWWW"
+      }
+     ],
+     "note": "Season series: NYR lead series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "NYR lead series 1-0"
+    ]
+   }
   },
   "5": {
-   "league": "eflcup",
-   "event": "401932163",
-   "note": "Crystal Palace vs Sunderland, 2026-12-16T19:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps"
+   "league": "ncaaf",
+   "event": "401932016",
+   "note": "Fresno State Bulldogs vs South Alabama Jaguars, 2026-12-17T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0
+  },
+  "6": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Wednesday, December 16",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "7": {
-   "league": "uwcl",
-   "event": "401916971",
-   "note": "Internazionale vs Arsenal, 2026-12-16T20:00:00Z",
+   "league": "nba",
+   "event": "401910117",
+   "note": "Boston Celtics vs Washington Wizards, 2026-12-17T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Celtics have won six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "18-8",
+       "a": "9-17"
+      },
+      {
+       "k": "East seed",
+       "h": "1st",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "W6",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LWWLL"
+      }
+     ],
+     "note": "Season series: BOS leads series 2-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Six wins in a row",
+     "can the Wizards stop it?"
+    ]
+   }
   },
   "8": {
-   "league": "eflcup",
-   "event": "401932187",
-   "note": "Liverpool vs AFC Bournemouth, 2026-12-16T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps"
+   "league": "nba",
+   "event": "401910120",
+   "note": "Indiana Pacers vs Golden State Warriors, 2026-12-17T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Pacers 10-15, Warriors 14-11",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-15",
+       "a": "14-11"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "10th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWLW",
+       "a": "LWWWL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "10-15 v 14-11"
+    ]
+   }
   },
   "9": {
-   "league": "uwcl",
-   "event": "401916969",
-   "note": "Manchester City vs Austria Vienna, 2026-12-16T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps"
+   "league": "nba",
+   "event": "401910122",
+   "note": "Brooklyn Nets vs Dallas Mavericks, 2026-12-17T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: DAL leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "9-16",
+       "a": "14-10"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "12th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWLW",
+       "a": "LLLWW"
+      }
+     ],
+     "note": "Season series: DAL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "DAL leads series 1-0"
+    ]
+   }
   },
   "10": {
    "league": "tacapt",
@@ -90,53 +344,265 @@
    "tt": "caps"
   },
   "11": {
-   "league": "uwcl",
-   "event": "401916970",
-   "note": "HB Køge vs Benfica, 2026-12-16T20:00:00Z",
+   "league": "ncaab",
+   "event": "401921770",
+   "note": "West Virginia Mountaineers vs Northern Arizona Lumberjacks, 2026-12-17T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain"
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "West Virginia have won five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "9-2",
+       "a": "5-6"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "8th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "W5",
+       "a": "W3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "WLWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Five wins in a row",
+     "can the Northern Arizona stop it?"
+    ]
+   }
+  },
+  "12": {
+   "league": "ncaab",
+   "event": "401921725",
+   "note": "Miami Hurricanes vs Alcorn State Braves, 2026-12-17T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Alcorn State have lost eleven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "9-3",
+       "a": "0-11"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "10th",
+       "a": "11th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L11"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "LLLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Eleven defeats in a row",
+     "can the Alcorn State end it?"
+    ]
+   }
+  },
+  "13": {
+   "league": "col",
+   "event": "401940757",
+   "note": "Atlético Bucaramanga vs Independiente Santa Fe, 2026-12-17T00:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "angle": {
+    "tag": "Finals · 2nd leg",
+    "strap": "Bucaramanga lead 2–0 on aggregate",
+    "mod": {
+     "type": "agg",
+     "title": "Finals · 2nd leg",
+     "first": "1st leg: Santa Fe 0–2 Bucaramanga",
+     "base": [
+      2,
+      0
+     ]
+    }
+   },
+   "th": {
+    "tag": "Finals · 2nd leg",
+    "headline": [
+     "Bucaramanga lead 2–0",
+     "can Santa Fe turn it round?"
+    ]
+   }
   },
   "14": {
-   "league": "uwcl",
-   "event": "401916967",
-   "note": "OL Lyonnes vs BK Häcken, 2026-12-16T20:00:00Z",
+   "league": "nba",
+   "event": "401910123",
+   "note": "Toronto Raptors vs San Antonio Spurs, 2026-12-17T00:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Spurs have won five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-15",
+       "a": "22-5"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "8th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "W5"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "8-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLL",
+       "a": "WWLWW"
+      }
+     ],
+     "note": "Season series: SA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Five wins in a row",
+     "can the Raptors stop it?"
+    ]
+   }
   },
   "15": {
-   "league": "knvb",
-   "event": "401932557",
-   "note": "PSV Eindhoven vs Vitesse, 2026-12-16T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps"
+   "league": "nba",
+   "event": "401910119",
+   "note": "Detroit Pistons vs Phoenix Suns, 2026-12-17T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Pistons 15-10, Suns 11-14",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-10",
+       "a": "11-14"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "11th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "3-7"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWLL",
+       "a": "WLLLW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "15-10 v 11-14"
+    ]
+   }
   },
   "17": {
-   "league": "uwcl",
-   "event": "401916966",
-   "note": "Paris Saint-Germain vs Juventus, 2026-12-16T20:00:00Z",
+   "league": "nba",
+   "event": "401910121",
+   "note": "Orlando Magic vs Cleveland Cavaliers, 2026-12-17T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
-  },
-  "18": {
-   "league": "copadelrey",
-   "event": "401938067",
-   "note": "Rayo Majadahonda vs Osasuna, 2026-12-16T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
-  },
-  "19": {
-   "league": "copadelrey",
-   "event": "401938069",
-   "note": "Sant Andreu vs Valencia, 2026-12-16T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
-  },
-  "20": {
-   "league": "uwcl",
-   "event": "401916973",
-   "note": "Roma vs Real Madrid, 2026-12-16T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Cavaliers have lost four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-11",
+       "a": "10-16"
+      },
+      {
+       "k": "East seed",
+       "h": "6th",
+       "a": "11th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L4"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "2-8"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWW",
+       "a": "WLLLL"
+      }
+     ],
+     "note": "Season series: ORL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Four defeats in a row",
+     "can the Cavaliers end it?"
+    ]
+   }
   }
  },
  "fit": {
@@ -1311,8 +1777,8 @@
   "5229": "wsl:9",
   "19256": "ileague:9",
   "29982": "ven:6",
-  "37675": "knvb:5",
-  "37677": "uwcl:2",
+  "37675": "knvb:6",
+  "37677": "uwcl:3",
   "37684": "tacapt:9",
   "37694": "ficup:9",
   "37697": "col:9",
