@@ -26,55 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "4": {
-   "league": "nba",
-   "event": "401910116",
-   "note": "Portland Trail Blazers vs Denver Nuggets, 2026-12-16T04:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: POR leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-10",
-       "a": "13-10"
-      },
-      {
-       "k": "West seed",
-       "h": "6th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LLWLW"
-      }
-     ],
-     "note": "Season series: POR leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "POR leads series 1-0"
-    ]
-   }
-  },
   "5": {
    "league": "sb1252",
    "event": "7469289",

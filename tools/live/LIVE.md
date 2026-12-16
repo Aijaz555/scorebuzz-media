@@ -1759,3 +1759,6 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Main-channel thumbnail not tried (Slot 4; quota out until 08:00 UTC, owner told 20:28): thumbfail.
   06:30 re-plan: Slot 5 Persija Jakarta-Madura United (Indonesia Super League, free-slot league, main, Auto-start) scheduled 08:00, KO 08:30: new on air, look at it with care (precheck ~08:15, thumbnail after 08:00).
   FOR THE 06:42 RUN: live = only Slot 4 Trail Blazers-Nuggets (main; 5:20 left in the 4th at 06:30, planned duration ends ~07:15): stop it ~3 min after the end. Main thumbnails work again from 08:00 UTC.
+- 16 Dec 2026 06:42 UTC run: backup go-live not due. Streamcheck Slot 4 Trail Blazers-Nuggets (in play, 3D tracker) seen right. End watch stopped it 06:58 (NBA, main, ~3 min after FT was seen); re-plan had nothing to assign. No pre-game checks due, no restarts, bumps or waiting alerts. Nothing left to watch, so the run ended at ~07:00.
+  Main-channel thumbnail not tried (Slot 4; quota out until 08:00 UTC, owner told 20:28): thumbfail.
+  FOR THE 07:42 RUN: nothing live. Slot 5 Persija Jakarta-Madura United (Indonesia Super League, main, Auto-start) goes live 08:00, KO 08:30: new league on air, look at it with care (precheck ~08:15); set its thumbnail after 08:00, when the main quota is back.
