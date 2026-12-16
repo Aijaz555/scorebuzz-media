@@ -161,55 +161,6 @@
     ]
    }
   },
-  "3": {
-   "league": "nhl",
-   "event": "401892932",
-   "note": "Buffalo Sabres vs Calgary Flames, 2026-12-16T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: BUF leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-13-5",
-       "a": "14-18-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "10th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "4-6-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLWW",
-       "a": "LLWWL"
-      }
-     ],
-     "note": "Season series: BUF leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "BUF leads series 1-0"
-    ]
-   }
-  },
   "4": {
    "league": "nba",
    "event": "401910116",
@@ -259,55 +210,6 @@
     ]
    }
   },
-  "5": {
-   "league": "nhl",
-   "event": "401892931",
-   "note": "Boston Bruins vs Florida Panthers, 2026-12-16T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: Series tied 1-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-13-1",
-       "a": "20-10-4"
-      },
-      {
-       "k": "East seed",
-       "h": "7th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6-0",
-       "a": "7-2-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLL",
-       "a": "LWWWL"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "tied 1-1"
-    ]
-   }
-  },
   "6": {
    "league": "nhl",
    "event": null,
@@ -316,55 +218,6 @@
    "boardRank": "last",
    "note": "NHL all games, Tuesday, December 15",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "8": {
-   "league": "nhl",
-   "event": "401892935",
-   "note": "Pittsburgh Penguins vs Tampa Bay Lightning, 2026-12-16T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: PIT leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-18-2",
-       "a": "18-10-4"
-      },
-      {
-       "k": "East seed",
-       "h": "15th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4-0",
-       "a": "3-5-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLW",
-       "a": "LLLLW"
-      }
-     ],
-     "note": "Season series: PIT leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "PIT leads series 1-0"
-    ]
-   }
   },
   "9": {
    "league": "nhl",
@@ -1800,7 +1653,7 @@
   "37710": "copadelrey:9",
   "37711": "eflcup:9",
   "37722": "coppa:9",
-  "37767": "copacol:6",
+  "37767": "copacol:8",
   "37792": "cafcc:9",
   "37800": "arg2:5",
   "37899": "slv:9",
