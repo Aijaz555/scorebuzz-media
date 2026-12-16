@@ -219,55 +219,6 @@
    "note": "NHL all games, Tuesday, December 15",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "9": {
-   "league": "nhl",
-   "event": "401892933",
-   "note": "Detroit Red Wings vs Los Angeles Kings, 2026-12-16T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Red Wings have lost seven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-17-5",
-       "a": "13-15-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "16th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "L7",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-6-2",
-       "a": "6-4-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLL",
-       "a": "LWWLL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Seven defeats in a row",
-     "can the Red Wings end it?"
-    ]
-   }
-  },
   "11": {
    "league": "nba",
    "event": "401910115",
@@ -1653,7 +1604,7 @@
   "37710": "copadelrey:9",
   "37711": "eflcup:9",
   "37722": "coppa:9",
-  "37767": "copacol:8",
+  "37767": "copacol:9",
   "37792": "cafcc:9",
   "37800": "arg2:5",
   "37899": "slv:9",
