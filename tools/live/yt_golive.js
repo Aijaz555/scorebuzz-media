@@ -14,7 +14,7 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
   // the games on those slots: "<Home> vs <Away>, <kick-off ISO>"
   // YT_CH (set per channel job by yt_golive.yml): only the slots whose stream goes to that channel
   const games = manual.map((k) => ({ k, sl: (settings.slots || {})[k] })).filter((x) => x.sl && x.sl.note && (!process.env.YT_CH || !x.sl.ch || x.sl.ch === process.env.YT_CH))
-    .map(({ k, sl }) => { const m = sl.note.match(/^(.*), (\d{4}-\d\d-\d\dT[\d:]+Z)$/); if (m) return { k, match: norm(m[1]), kick: Date.parse(m[2]) };
+    .map(({ k, sl }) => { const m = sl.note.match(/^(.*), (\d{4}-\d\d-\d\dT[\d:]+Z)$/); if (m) return { k, match: norm(m[1]), kick: Date.parse(m[2]), ref: sl.event ? `Ref: ${sl.league}·${sl.event}` : null };
       // an all-games board on a manual slot ("NHL all games, Thursday, December 10"): no kick-off, so it is due at once (11 Dec 2026)
       const b = sl.note.match(/^(\w+) all games, /); return b ? { k, match: norm(b[1]) + ' live scores', kick: Date.now(), board: true } : null; }).filter(Boolean);
   const due = games.filter((g) => g.kick - Date.now() <= GOLIVE_MIN * 60e3 && Date.now() - g.kick < 120 * 60e3); // up to 2 h after kick-off: a broadcast still waiting then is put live late rather than never
@@ -51,7 +51,10 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
       return h.length === 2 && m.length === 2 && ((sub(h[0], m[0]) && sub(h[1], m[1])) || (sub(h[0], m[1]) && sub(h[1], m[0]))); };
     // every waiting broadcast of this game, newest first: a failed LiveReacting restart can leave an older one waiting with no
     // video ("Stream is inactive"), so try each until one goes live (12 Dec 2026, Slot 1 PSG-Paris FC)
-    const cands = up.filter((x) => same(x.snippet.title) && ['ready', 'testing', 'testStarting'].includes(x.status.lifeCycleStatus))
+    // first of all the game's own reference, the last line of every description ("Ref: copadelrey·401938082"): exact whatever the names
+    // (16 Dec 2026, Slot 16: the title's "Reus FCR" was not found for the note's "Reus FC Reddis")
+    const byRef = (x) => !!g.ref && String(x.snippet.description || '').split('\n').some((l) => l.trim() === g.ref);
+    const cands = up.filter((x) => (byRef(x) || same(x.snippet.title)) && ['ready', 'testing', 'testStarting'].includes(x.status.lifeCycleStatus))
       .sort((a, b) => String(b.snippet.publishedAt || '').localeCompare(String(a.snippet.publishedAt || '')));
     if (!cands.length) { console.log(`slot ${g.k} ${g.match}: no waiting broadcast (already live, or not started yet)`); continue; }
     for (const b of cands) {
