@@ -310,101 +310,12 @@
   },
   "6": {
    "league": "nhl",
-   "event": "401892934",
-   "note": "New Jersey Devils vs New York Rangers, 2026-12-16T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Devils have won ten in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "25-8-0",
-       "a": "17-14-2"
-      },
-      {
-       "k": "East seed",
-       "h": "2nd",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "W10",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "10-0-0",
-       "a": "4-5-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LLLWW"
-      }
-     ],
-     "note": "Season series: NJ leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Ten wins in a row",
-     "can the Rangers stop it?"
-    ]
-   }
-  },
-  "7": {
-   "league": "nhl",
-   "event": "401892936",
-   "note": "Columbus Blue Jackets vs Carolina Hurricanes, 2026-12-16T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Hurricanes have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-16-1",
-       "a": "25-4-3"
-      },
-      {
-       "k": "East seed",
-       "h": "13th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W4"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-4-1",
-       "a": "9-1-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLL",
-       "a": "LWWWW"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Blue Jackets stop it?"
-    ]
-   }
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Tuesday, December 15",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "8": {
    "league": "nhl",
@@ -1902,7 +1813,7 @@
   "37710": "copadelrey:9",
   "37711": "eflcup:9",
   "37722": "coppa:9",
-  "37767": "copacol:4",
+  "37767": "copacol:5",
   "37792": "cafcc:9",
   "37800": "arg2:5",
   "37899": "slv:9",
