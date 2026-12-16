@@ -89,6 +89,13 @@
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps"
   },
+  "10": {
+   "league": "tacapt",
+   "event": "401931839",
+   "note": "Sporting CP vs Atlético CP, 2026-12-16T20:45:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps"
+  },
   "12": {
    "league": "copadelrey",
    "event": "401938088",
@@ -102,13 +109,6 @@
    "note": "Girona vs Alavés, 2026-12-16T18:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps"
-  },
-  "14": {
-   "league": "knvb",
-   "event": "401932626",
-   "note": "GVVV vs Feyenoord Rotterdam, 2026-12-16T17:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain"
   },
   "15": {
    "league": "knvb",
@@ -144,7 +144,25 @@
   "fit": "fill"
  },
  "reload": 81,
- "sitePreview": ["1","4","5","6","7","8","9","10","11","12","13","14","15","16","17","20","main"],
+ "sitePreview": [
+  "1",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "20",
+  "main"
+ ],
  "sitePreviewNote_16dec": "Hourly manager, 16 Dec 2026 19:10 UTC: slots 2, 3, 18, 19 left out (built-in pitch before kick-off) because scorebuzz.net now shows a two-column page when embedded, so the cropped preview slides sat off-centre with a match list beside them. Delete both keys once CROP_PRE in center.html fits the new page.",
  "music": {
   "note": "Motivational stadium music only (owner, 5 Nov 2026: no playful/kids-sounding tracks — no Happy Alley, Carefree, Wholesome, Itty Bitty 8 Bit, Daily Beetle etc.). Kevin MacLeod tracks (incompetech.com, CC BY 4.0, credited in descriptions) + our originals. Stadium crowd ambience (owner, 8 Nov 2026): soccer and cricket use 30-min crowd mixes built from Pixabay recordings (Pixabay Content License, no credit needed); old soccer music kept as soccer_music_old; NBA uses the 8 Envato arena crowd recordings the owner licensed (11 Nov 2026), unmixed, in a fixed order, old funk playlist kept as basketball. NHL uses 8 Envato hockey crowd recordings (owner, 11 Nov 2026) played in a fixed order, not shuffled (music.ordered), old music kept as hockey. Soccer (owner, 11 Nov 2026) loops the single Envato \"Football Crowd Cheer\" clip, uploaded unchanged (louder than the other crowd tracks, volume 4 per owner); the Pixabay mixes are kept as soccer.",
@@ -1165,8 +1183,8 @@
   "37702": "7433190:1",
   "37708": "7375019:1",
   "37710": "7460669:1 7460672:1 7460673:1 7460674:1 7460675:1 7460680:1 7460682:1 7460683:1",
-  "37711": "7359368:1",
-  "37715": "7419658:1 7419661:1",
+  "37711": "7359366:1 7359368:1",
+  "37715": "7419658:1 7419659:1 7419660:1 7419661:1",
   "37718": "7421448:1 7428789:1",
   "37720": "7362269:1 7362271:1 7362276:1 7362279:1 7362280:1",
   "37722": "7214847:1",
