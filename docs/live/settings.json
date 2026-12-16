@@ -75,14 +75,18 @@
     ]
    }
   },
-  "6": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Tuesday, December 15",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  "5": {
+   "league": "sb1252",
+   "event": "7469289",
+   "note": "Persija Jakarta vs Madura United, 2026-12-16T08:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "21773",
+    "aid": "25613",
+    "fx": "4441656",
+    "lg": "Indonesia Super League"
+   }
   }
  },
  "fit": {
