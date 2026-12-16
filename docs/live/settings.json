@@ -24,7 +24,55 @@
   "SUN"
  ],
  "top25": 15,
- "pin": null,
+ "pin": {
+  "league": "nhl",
+  "event": "401892941",
+  "note": "Dallas Stars vs Washington Capitals, 2026-12-16T02:30:00Z",
+  "ch": "UC1sD0qi1KiGkClI11V7yKig",
+  "angle": {
+   "tag": "Winning run",
+   "strap": "Capitals have won four in a row",
+   "mod": {
+    "type": "duel",
+    "title": "Tale of the tape",
+    "rows": [
+     {
+      "k": "Record",
+      "h": "20-9-2",
+      "a": "17-13-0"
+     },
+     {
+      "k": "Conf. seed",
+      "h": "5th",
+      "a": "11th"
+     },
+     {
+      "k": "Streak",
+      "h": "W3",
+      "a": "W4"
+     },
+     {
+      "k": "Last 10",
+      "h": "7-3-0",
+      "a": "7-3-0"
+     },
+     {
+      "k": "Last 5",
+      "h": "WLWWW",
+      "a": "LWWWW"
+     }
+    ],
+    "note": "Season series: DAL leads series 1-0"
+   }
+  },
+  "th": {
+   "tag": "Winning run",
+   "headline": [
+    "Four wins in a row",
+    "can the Stars stop it?"
+   ]
+  }
+ },
  "slots": {
   "1": {
    "league": "nhl",
@@ -504,15 +552,6 @@
      "8-5 v 9-4"
     ]
    }
-  },
-  "14": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Tuesday, December 15",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "15": {
    "league": "nhl",
@@ -1748,6 +1787,7 @@
   "37762": "7374121:1 7374122:1 7374123:1 7374124:1 7374125:1 7374126:1 7432579:1",
   "37763": "7374128:1 7374129:1 7374130:1 7374131:1 7374132:1 7374133:1 7385016:1",
   "37764": "7397886:1",
+  "37767": "7487714:1",
   "37768": "7464676:1 7464677:1 7464678:1 7464679:1 7464680:1 7464681:1 7464682:1 7464683:1 7464684:1 7464685:1",
   "37783": "7373504:1 7373505:1 7373985:1 7374348:1 7428784:1 7428785:1 7428786:1 7428787:1 7432216:1 7433161:1",
   "37788": "7487531:1",
@@ -1858,11 +1898,12 @@
   "19256": "ileague:9",
   "29982": "ven:6",
   "37694": "ficup:9",
-  "37697": "col:6",
+  "37697": "col:7",
   "37701": "mls:9",
   "37710": "copadelrey:9",
   "37711": "eflcup:9",
   "37722": "coppa:9",
+  "37767": "copacol:1",
   "37792": "cafcc:9",
   "37800": "arg2:5",
   "37899": "slv:9",
