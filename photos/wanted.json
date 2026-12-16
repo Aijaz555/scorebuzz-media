@@ -1,17 +1,5 @@
 [
  {
-  "slug": "new-balance-arena",
-  "name": "New Balance Arena",
-  "city": "Bergamo",
-  "country": "Italy"
- },
- {
-  "slug": "mortgage-matchup-center",
-  "name": "Mortgage Matchup Center",
-  "city": "Phoenix",
-  "country": ""
- },
- {
   "slug": "gainbridge-fieldhouse",
   "name": "Gainbridge Fieldhouse",
   "city": "Indianapolis",
@@ -24,6 +12,12 @@
   "country": "USA"
  },
  {
+  "slug": "frost-bank-center",
+  "name": "Frost Bank Center",
+  "city": "San Antonio",
+  "country": ""
+ },
+ {
   "slug": "grand-casino-arena",
   "name": "Grand Casino Arena",
   "city": "Saint Paul",
@@ -34,5 +28,11 @@
   "name": "Benchmark International Arena",
   "city": "Tampa",
   "country": "USA"
+ },
+ {
+  "slug": "psd-bank-dome",
+  "name": "PSD Bank Dome",
+  "city": "Düsseldorf",
+  "country": "Germany"
  }
 ]
