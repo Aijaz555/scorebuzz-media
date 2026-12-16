@@ -1,0 +1,289 @@
+[
+ {
+  "id": "01-city-bradford",
+  "time": "2026-12-16T11:20:00",
+  "sport": "football",
+  "league": "eflcup",
+  "kind": "score",
+  "label": "CARABAO CUP · QUARTER-FINAL",
+  "home": "Manchester City",
+  "homeScore": 5,
+  "away": "Bradford City",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "headline": "Cherki runs the show as City cruise",
+  "sub": "One goal and three assists for Rayan Cherki. Bradford played from the 7th minute with ten men.",
+  "caption": "🩵 Rayan Cherki: one goal, three assists, 5–0.\n\nManchester City are in the Carabao Cup semi-finals. Nico O'Reilly scored after three minutes, Bradford had Matthew Pennington sent off after seven, and Rico Lewis, Rayan Aït-Nouri and Cherki added more before an own goal made it five.\n\nShould Cherki start every week? 👇\n\n#MCFC #Cherki #CarabaoCup",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+  "venue": "Etihad Stadium"
+ },
+ {
+  "id": "02-zaragoza-barca",
+  "time": "2026-12-16T12:15:00",
+  "sport": "football",
+  "league": "copadelrey",
+  "kind": "score",
+  "label": "COPA DEL REY · LAST 32",
+  "home": "Real Zaragoza",
+  "homeScore": 0,
+  "away": "Barcelona",
+  "awayScore": 3,
+  "status": "FULL TIME",
+  "headline": "Cancelo: three assists, then a red card",
+  "sub": "Gabriel Jesus headed two and Karim Adeyemi one, all from João Cancelo crosses. Cancelo was sent off on 66 minutes.",
+  "caption": "🟥 João Cancelo had quite a night.\n\nHe set up all three Barcelona goals in a 3–0 win at Real Zaragoza, two for Gabriel Jesus and one for Karim Adeyemi. Then he was shown a straight red in the 66th minute after appearing to say something to the referee. Barça are into the last 16.\n\nHarsh, or asking for it? 👇\n\n#Barcelona #Cancelo #CopaDelRey",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+ },
+ {
+  "id": "04-antequera-villarreal",
+  "time": "2026-12-16T14:00:00",
+  "sport": "football",
+  "league": "copadelrey",
+  "kind": "score",
+  "label": "COPA DEL REY · LAST 32",
+  "home": "Antequera",
+  "homeScore": 1,
+  "away": "Villarreal",
+  "awayScore": 1,
+  "status": "4–2 ON PENS",
+  "headline": "Third-tier Antequera knock out Villarreal",
+  "sub": "Gerard Moreno 20', Adrià Gené 61'. Fer Pérez saved from Alberto Moleiro in the shootout.",
+  "caption": "😱 Villarreal are out of the Copa del Rey, beaten by a third-tier club.\n\nAdrià Gené's volley cancelled out Gerard Moreno's opener and Antequera won the shootout 4–2. Villarreal had won six in a row before this, and missed a penalty at 1–0 up.\n\nAntequera had already beaten Levante in the last round. How far can they go? 👇\n\n#Antequera #Villarreal #CopaDelRey",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+  "homeAbbr": "ANT"
+ },
+ {
+  "id": "05-palace-sunderland",
+  "time": "2026-12-16T14:55:00",
+  "sport": "football",
+  "league": "eflcup",
+  "kind": "headline",
+  "label": "CARABAO CUP · QUARTER-FINAL · TONIGHT",
+  "headline": "Palace v Sunderland: a semi-final on the line",
+  "sub": "Selhurst Park, 19:30 GMT (2:30pm ET). Palace are bottom of the Premier League, Sunderland 17th. One of them reaches the last four.",
+  "caption": "🦅 Crystal Palace are bottom of the Premier League. Sunderland are 17th. Tonight one of them reaches a cup semi-final.\n\nKick-off at Selhurst Park is 19:30 GMT (2:30pm ET). Level after 90 minutes? It goes straight to penalties.\n\nWould you take a cup run over a few league points right now? 👇\n\n#CPFC #SAFC #CarabaoCup",
+  "venue": "Selhurst Park"
+ },
+ {
+  "id": "07-pl-weekend",
+  "time": "2026-12-16T16:40:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · THIS WEEKEND",
+  "headline": "Six games to circle",
+  "rows": [
+   [
+    "Sat",
+    "Brentford v Newcastle",
+    "12:30"
+   ],
+   [
+    "Sat",
+    "Man City v Hull",
+    "15:00"
+   ],
+   [
+    "Sat",
+    "Liverpool v Spurs",
+    "17:30"
+   ],
+   [
+    "Sun",
+    "Forest v Everton",
+    "14:00"
+   ],
+   [
+    "Sun",
+    "Arsenal v Man United",
+    "16:30"
+   ],
+   [
+    "Mon",
+    "Chelsea v Aston Villa",
+    "20:00"
+   ]
+  ],
+  "sub": "All times GMT. Arsenal (34 points) lead Man City (28) by six after 15 games.",
+  "caption": "📅 The Premier League is back on Saturday.\n\nLeaders Arsenal host a Manchester United side sitting 19th, Man City face sixth-placed Hull, Liverpool take on Spurs and Chelsea meet Aston Villa on Monday night.\n\nWhich big side drops points? 👇\n\n#PremierLeague #AFC #MUFC #LFC"
+ },
+ {
+  "id": "08-messi-mvp",
+  "time": "2026-12-16T17:30:00",
+  "sport": "football",
+  "league": "mls",
+  "kind": "headline",
+  "label": "MLS · 2026 MOST VALUABLE PLAYER",
+  "headline": "Messi is the first three-time MLS MVP",
+  "sub": "26 goals and 17 assists for Inter Miami in 2026. He won 79.1% of the vote; Nashville's Hany Mukhtar was next on 10.9%.",
+  "caption": "🐐 Three seasons, three MVPs.\n\nLionel Messi has been named MLS Most Valuable Player again, and he's the first player to win it three times. He had 26 goals and 17 assists for Inter Miami this year and took 79.1% of the vote.\n\nWill anyone else in MLS ever match it? 👇\n\n#Messi #InterMiamiCF #MLS",
+  "stat": [
+   "43",
+   "goals + assists this season"
+  ]
+ },
+ {
+  "id": "10-psg-sundowns",
+  "time": "2026-12-16T19:15:00",
+  "sport": "football",
+  "kind": "headline",
+  "label": "INTERCONTINENTAL CUP FINAL · TODAY",
+  "headline": "PSG v Mamelodi Sundowns: Europe against Africa",
+  "sub": "In Al Rayyan, Qatar. PSG are the holders. Sundowns beat Palmeiras on penalties to get here.",
+  "caption": "🌍 European champions v African champions, today at 16:00 GMT (11am ET).\n\nPSG are defending the Intercontinental Cup they won on penalties against Flamengo last year. Mamelodi Sundowns knocked out Palmeiras in a shootout, with Ronwen Williams saving two spot-kicks.\n\nUpset on the cards? 👇\n\n#PSG #Sundowns #IntercontinentalCup",
+  "stat": [
+   "16:00",
+   "GMT kick-off (11am ET)"
+  ]
+ },
+ {
+  "id": "11-devils-rangers",
+  "time": "2026-12-16T20:05:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · TUESDAY",
+  "home": "New Jersey Devils",
+  "homeScore": 2,
+  "away": "New York Rangers",
+  "awayScore": 3,
+  "status": "FINAL",
+  "headline": "Zibanejad ends the Devils' streak with 12.5 seconds left",
+  "sub": "New Jersey led 2–0 going into the third and were 20–0 this season when leading after two periods.",
+  "caption": "🗽 The Devils' 10-game winning streak is over, and the Rangers took it in the last 13 seconds.\n\nAlexis Lafrenière and Tye Kartye tied it in the third, then Mika Zibanejad poked home the winner with 12.5 seconds left. New Jersey had been 20–0 when leading after two periods.\n\nBest Rangers win of the season? 👇\n\n#NYR #NJDevils #NHL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+  "venue": "Prudential Center"
+ },
+ {
+  "id": "13-jackets-canes",
+  "time": "2026-12-16T21:45:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · TUESDAY",
+  "home": "Columbus Blue Jackets",
+  "homeScore": 2,
+  "away": "Carolina Hurricanes",
+  "awayScore": 8,
+  "status": "FINAL",
+  "headline": "The Hurricanes just keep rolling: 26–4–3",
+  "sub": "Four points each for Jackson Blake and Logan Stankoven. Carolina lead the NHL with 55 points.",
+  "caption": "🌀 Eight goals, seven different scorers.\n\nCarolina won 8–2 in Columbus for their fifth straight victory. Jackson Blake had two goals and two assists, Logan Stankoven a goal and three assists, and the Canes are 26–4–3 with the most points in the NHL.\n\nWho stops them? 👇\n\n#Canes #CBJ #NHL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+  "venue": "Nationwide Arena"
+ },
+ {
+  "id": "14-lambiase-mclaren",
+  "time": "2026-12-16T22:35:00",
+  "sport": "racing",
+  "league": "f1",
+  "kind": "headline",
+  "label": "F1 · OFFICIAL",
+  "headline": "Verstappen's engineer has a McLaren start date",
+  "sub": "Gianpiero Lambiase joins McLaren as chief racing officer on 1 July 2027. Tom Hart becomes Max Verstappen's race engineer at Red Bull in January.",
+  "caption": "🎧 No more \"GP\" on Max Verstappen's radio.\n\nGianpiero Lambiase has left Red Bull after more than a decade as Verstappen's race engineer and starts at McLaren as chief racing officer on 1 July 2027. Tom Hart takes over on Max's radio from January.\n\nHow much will Max miss him? 👇\n\n#Verstappen #McLaren #RedBull #F1"
+ },
+ {
+  "id": "16-liverpool-bournemouth",
+  "time": "2026-12-17T00:05:00",
+  "sport": "football",
+  "league": "eflcup",
+  "kind": "headline",
+  "label": "CARABAO CUP · QUARTER-FINAL · TONIGHT",
+  "headline": "Iraola faces his old club at Anfield",
+  "sub": "Liverpool v Bournemouth, 20:00 GMT (3pm ET). Liverpool are without a win in three and Virgil van Dijk is out.",
+  "caption": "🔴 Andoni Iraola v the club he used to manage.\n\nLiverpool host Bournemouth in the Carabao Cup quarter-finals at 20:00 GMT (3pm ET). Van Dijk and Gravenberch are out, Mac Allister and Barcola are back from suspension, and Liverpool haven't won in three games.\n\nScore prediction? 👇\n\n#LFC #AFCB #CarabaoCup",
+  "venue": "Anfield"
+ },
+ {
+  "id": "17-niners-chargers",
+  "time": "2026-12-17T00:55:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "headline",
+  "label": "NFL · WEEK 15 · THURSDAY NIGHT",
+  "headline": "The 12–1 49ers go to the 2–11 Chargers",
+  "sub": "Thursday, 8:15pm ET at SoFi Stadium. San Francisco have won six in a row and are the only team to have clinched a playoff spot.",
+  "caption": "🏈 Best record in the NFL against a team with two wins.\n\nThe 49ers are 12–1 and already NFC West champions. The Chargers are 2–11, but they're coming off a win over the Raiders in which Justin Herbert threw three touchdowns. Thursday, 8:15pm ET.\n\nTrap game or blowout? 👇\n\n#FTTB #Chargers #TNF",
+  "venue": "SoFi Stadium"
+ },
+ {
+  "id": "19-tulsa-kennesaw",
+  "time": "2026-12-17T02:35:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "score",
+  "label": "COLLEGE FOOTBALL · VETERANS BOWL",
+  "home": "Tulsa",
+  "homeScore": 29,
+  "away": "Kennesaw State",
+  "awayScore": 23,
+  "status": "FINAL",
+  "headline": "A 31-yard TD with 14 seconds left wins it",
+  "sub": "Dexter Williams II found Oran Singleton. Williams started four games for Kennesaw State last season.",
+  "caption": "🎯 Bowl season, night one, and we already have a classic finish.\n\nTulsa were down two when Dexter Williams II threw a 31-yard touchdown to Oran Singleton with 14 seconds left to beat Kennesaw State 29–23. Last year Williams was a Kennesaw State quarterback.\n\nBest bowl ending you remember? 👇\n\n#Tulsa #VeteransBowl #CFB",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png"
+ },
+ {
+  "id": "20-ufc-336",
+  "time": "2026-12-17T03:20:00",
+  "sport": "mma",
+  "league": "ufc",
+  "kind": "headline",
+  "label": "UFC 336 · 30 JANUARY · TORONTO",
+  "headline": "Two title fights in Toronto",
+  "sub": "Joshua Van defends the flyweight belt against Manel Kape. Carlos Prates meets unbeaten Michael Morales for the interim welterweight title.",
+  "caption": "🥊 UFC 336 has two belts on the line.\n\nJoshua Van v Manel Kape for the flyweight title, and Carlos Prates v Michael Morales for the interim welterweight belt, at Scotiabank Arena on 30 January. It's the UFC's first Toronto card since January 2024.\n\nWho leaves with the gold? 👇\n\n#UFC336 #JoshuaVan #UFC",
+  "venue": "Scotiabank Arena"
+ },
+ {
+  "id": "22-lakers-wolves",
+  "time": "2026-12-17T05:10:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "headline",
+  "label": "NBA · TONIGHT · 9:30PM ET",
+  "headline": "Lakers at Timberwolves: second v third in the West",
+  "sub": "Lakers 19–6, Wolves 20–7. Anthony Edwards is out; Luka Dončić (calf) is a game-time decision.",
+  "caption": "🌲 The best game on tonight's NBA slate is the last one to tip.\n\nThe 19–6 Lakers visit the 20–7 Timberwolves at 9:30pm ET. Anthony Edwards is out with a knee problem, Luka Dončić is a game-time decision with a bruised calf, and LaMelo Ball had 29 on his return for Minnesota on Monday.\n\nWho you got? 👇\n\n#Lakers #Timberwolves #NBA",
+  "venue": "Target Center"
+ },
+ {
+  "id": "24-mlb-lockout",
+  "time": "2026-12-17T07:40:00",
+  "sport": "mlb",
+  "league": "mlb",
+  "kind": "list",
+  "label": "MLB · LOCKOUT",
+  "headline": "Owners and players meet again on Thursday",
+  "rows": [
+   [
+    "2 Dec",
+    "Lockout begins",
+    ""
+   ],
+   [
+    "10 Dec",
+    "First talks since it began",
+    ""
+   ],
+   [
+    "10 Dec",
+    "154-game season plan",
+    "Rejected"
+   ],
+   [
+    "17 Dec",
+    "Next meeting",
+    ""
+   ]
+  ],
+  "sub": "MLB proposed cutting the season from 162 to 154 games and a best-of-seven Division Series. The salary cap is the big fight.",
+  "caption": "⚾ Two weeks into the MLB lockout, the two sides sit down again on Thursday.\n\nThe league's idea of a 154-game season with a best-of-seven Division Series was rejected by the players last week. The salary cap is still the main dispute.\n\nWould you take eight fewer games for longer playoff series? 👇\n\n#MLB #MLBPA #Baseball"
+ }
+]
