@@ -26,6 +26,54 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "nba",
+   "event": "401910126",
+   "note": "New Orleans Pelicans vs New York Knicks, 2026-12-17T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Pelicans 8-19, Knicks 14-12",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-19",
+       "a": "14-12"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "12th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWL",
+       "a": "LLWLW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "8-19 v 14-12"
+    ]
+   }
+  },
   "2": {
    "league": "nba",
    "event": "401910118",
@@ -299,121 +347,6 @@
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps"
   },
-  "11": {
-   "league": "ncaab",
-   "event": "401921770",
-   "note": "West Virginia Mountaineers vs Northern Arizona Lumberjacks, 2026-12-17T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "West Virginia have won five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-2",
-       "a": "5-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "8th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "W5",
-       "a": "W3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "WLWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Northern Arizona stop it?"
-    ]
-   }
-  },
-  "12": {
-   "league": "ncaab",
-   "event": "401921725",
-   "note": "Miami Hurricanes vs Alcorn State Braves, 2026-12-17T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Alcorn State have lost eleven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-3",
-       "a": "0-11"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "10th",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L11"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "LLLLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Eleven defeats in a row",
-     "can the Alcorn State end it?"
-    ]
-   }
-  },
-  "13": {
-   "league": "col",
-   "event": "401940757",
-   "note": "Atlético Bucaramanga vs Independiente Santa Fe, 2026-12-17T00:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "angle": {
-    "tag": "Finals · 2nd leg",
-    "strap": "Bucaramanga lead 2–0 on aggregate",
-    "mod": {
-     "type": "agg",
-     "title": "Finals · 2nd leg",
-     "first": "1st leg: Santa Fe 0–2 Bucaramanga",
-     "base": [
-      2,
-      0
-     ]
-    }
-   },
-   "th": {
-    "tag": "Finals · 2nd leg",
-    "headline": [
-     "Bucaramanga lead 2–0",
-     "can Santa Fe turn it round?"
-    ]
-   }
-  },
   "14": {
    "league": "nba",
    "event": "401910123",
@@ -511,6 +444,54 @@
     ]
    }
   },
+  "16": {
+   "league": "nba",
+   "event": "401910124",
+   "note": "Chicago Bulls vs Utah Jazz, 2026-12-17T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Bulls 10-15, Jazz 7-20",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-15",
+       "a": "7-20"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWL",
+       "a": "LWWLL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "10-15 v 7-20"
+    ]
+   }
+  },
   "17": {
    "league": "nba",
    "event": "401910121",
@@ -557,6 +538,103 @@
     "headline": [
      "Four defeats in a row",
      "can the Cavaliers end it?"
+    ]
+   }
+  },
+  "18": {
+   "league": "nba",
+   "event": "401910127",
+   "note": "Oklahoma City Thunder vs Sacramento Kings, 2026-12-17T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: OKC leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-12",
+       "a": "3-21"
+      },
+      {
+       "k": "West seed",
+       "h": "10th",
+       "a": "15th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "2-8"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWW",
+       "a": "LLLWL"
+      }
+     ],
+     "note": "Season series: OKC leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "OKC leads series 1-0"
+    ]
+   }
+  },
+  "20": {
+   "league": "nba",
+   "event": "401910125",
+   "note": "Memphis Grizzlies vs Miami Heat, 2026-12-17T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Grizzlies 18-9, Heat 17-8",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "18-9",
+       "a": "17-8"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "8-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWW",
+       "a": "WLWWW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "18-9 v 17-8"
     ]
    }
   }
@@ -1640,7 +1718,7 @@
   "37819": "7428729:1 7431989:1 7431991:1 7431992:1 7431993:1 7431994:1 7431995:1 7432792:1 7432793:1",
   "37820": "7431997:1 7431998:1 7431999:1 7432001:1 7432795:1 7432796:1",
   "37829": "7469597:1 7510521:0",
-  "37838": "7388617:1 7466767:1 7487142:0 7487143:0",
+  "37838": "7388617:1 7466767:1 7487142:0 7487143:0 7510831:0",
   "37860": "7359564:1 7359565:1 7359566:1 7359567:1 7359568:1 7359569:1 7359570:1",
   "37867": "7432654:1 7462737:1 7467989:1 7467990:1 7467991:1 7467992:1",
   "37868": "7431697:1 7439185:1 7462739:1 7462740:1 7467993:1 7467994:1 7467995:1 7467996:1 7467997:1",
@@ -1733,8 +1811,8 @@
   "5229": "wsl:9",
   "19256": "ileague:9",
   "29982": "ven:6",
-  "37675": "knvb:6",
-  "37677": "uwcl:3",
+  "37675": "knvb:7",
+  "37677": "uwcl:4",
   "37684": "tacapt:9",
   "37694": "ficup:9",
   "37697": "col:9",
