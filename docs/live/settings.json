@@ -32,6 +32,27 @@
   "tt": "plain"
  },
  "slots": {
+  "1": {
+   "league": "coppa",
+   "event": "401912251",
+   "note": "Napoli vs Fiorentina, 2026-12-16T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
+  },
+  "2": {
+   "league": "copadelrey",
+   "event": "401938081",
+   "note": "Arosa vs Atlético Madrid, 2026-12-16T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
+  },
+  "3": {
+   "league": "copadelrey",
+   "event": "401938084",
+   "note": "Mirandés vs Deportivo, 2026-12-16T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
+  },
   "4": {
    "league": "sb1379",
    "event": "7385308",
@@ -423,6 +444,20 @@
    "note": "Reus FC Reddis vs Real Sociedad, 2026-12-16T18:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain"
+  },
+  "18": {
+   "league": "copadelrey",
+   "event": "401938067",
+   "note": "Rayo Majadahonda vs Osasuna, 2026-12-16T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
+  },
+  "19": {
+   "league": "copadelrey",
+   "event": "401938069",
+   "note": "Sant Andreu vs Valencia, 2026-12-16T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
   }
  },
  "fit": {
