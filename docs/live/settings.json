@@ -155,19 +155,6 @@
   }
  },
  "slots": {
-  "1": {
-   "league": "sb1096",
-   "event": "7371066",
-   "note": "Sahdag Qusar vs Shimal, 2026-12-16T10:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "6565",
-    "aid": "41499",
-    "fx": "4449005",
-    "lg": "Azerbaijan I Liqa"
-   }
-  },
   "2": {
    "league": "sb19245",
    "event": "7355323",
@@ -378,16 +365,16 @@
    }
   },
   "6": {
-   "league": "sb1279",
-   "event": "7470330",
-   "note": "Mathare Utd. vs Mombasa United, 2026-12-16T10:00:00Z",
+   "league": "sb1367",
+   "event": "7433681",
+   "note": "Al Adalah vs Hajer, 2026-12-16T14:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
+   "tt": "caps",
    "sb": {
-    "hid": "12289",
-    "aid": "36651",
-    "fx": "4447921",
-    "lg": "Kenya Premier League"
+    "hid": "14989",
+    "aid": "15024",
+    "fx": "4426408",
+    "lg": "Saudi First Division League"
    }
   },
   "7": {
@@ -404,188 +391,156 @@
    }
   },
   "8": {
-   "league": "jpn",
-   "event": "401877526",
-   "note": "Gamba Osaka vs Kashiwa Reysol, 2026-12-16T10:00:00Z",
+   "league": "rsa",
+   "event": "401901986",
+   "note": "Richards Bay FC vs Orlando Pirates, 2026-12-16T13:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
    "angle": {
-    "tag": "J1 League",
-    "strap": "16th v 2nd in the J1 League",
+    "tag": "Relegation fight",
+    "strap": "Richards Bay can leave the bottom three with a win",
     "mod": {
      "type": "table",
-     "title": "J1 League · as it stands",
-     "h": "7102",
-     "a": "7476",
+     "title": "South African Premiership · as it stands",
+     "h": "18825",
+     "a": "7085",
      "rows": [
       {
-       "id": "3384",
-       "n": "Tokyo",
-       "p": 19,
-       "gd": 31,
-       "gf": 43,
-       "pts": 44
-      },
-      {
-       "id": "7476",
-       "n": "Kashiwa",
-       "p": 18,
-       "gd": 13,
+       "id": "7084",
+       "n": "M Sundowns",
+       "p": 12,
+       "gd": 25,
        "gf": 35,
-       "pts": 38
+       "pts": 32
       },
       {
-       "id": "22167",
-       "n": "Machida Zelvia",
-       "p": 18,
-       "gd": 24,
-       "gf": 37,
-       "pts": 37
-      },
-      {
-       "id": "7114",
-       "n": "Sanfreece",
-       "p": 19,
-       "gd": 21,
-       "gf": 40,
-       "pts": 35
-      },
-      {
-       "id": "7477",
-       "n": "Vissel Kobe",
-       "p": 18,
-       "gd": 10,
-       "gf": 30,
-       "pts": 33
-      },
-      {
-       "id": "7116",
-       "n": "Yokohama FM",
-       "p": 19,
-       "gd": 8,
-       "gf": 27,
-       "pts": 31
-      },
-      {
-       "id": "7112",
-       "n": "Kawasaki",
-       "p": 19,
+       "id": "7079",
+       "n": "AmaZulu",
+       "p": 12,
        "gd": 7,
-       "gf": 35,
-       "pts": 31
+       "gf": 16,
+       "pts": 29
       },
       {
-       "id": "22522",
-       "n": "Okayama",
-       "p": 19,
-       "gd": -3,
-       "gf": 21,
-       "pts": 26
+       "id": "7085",
+       "n": "O Pirates",
+       "p": 10,
+       "gd": 21,
+       "gf": 23,
+       "pts": 28
       },
       {
-       "id": "7115",
-       "n": "Kashima",
-       "p": 18,
+       "id": "21990",
+       "n": "Milford",
+       "p": 13,
        "gd": 2,
-       "gf": 34,
-       "pts": 25
+       "gf": 12,
+       "pts": 19
       },
       {
-       "id": "3385",
-       "n": "Urawa Reds",
-       "p": 19,
-       "gd": -11,
-       "gf": 26,
-       "pts": 24
-      },
-      {
-       "id": "7108",
-       "n": "Nagoya",
-       "p": 19,
-       "gd": -6,
-       "gf": 19,
-       "pts": 23
-      },
-      {
-       "id": "21361",
-       "n": "Kyoto Sanga",
-       "p": 18,
-       "gd": -3,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "7111",
-       "n": "JEF Utd Chiba",
-       "p": 19,
-       "gd": -7,
-       "gf": 25,
-       "pts": 22
-      },
-      {
-       "id": "7104",
-       "n": "Shimizu",
-       "p": 19,
-       "gd": -13,
+       "id": "7081",
+       "n": "Kaizer Chiefs",
+       "p": 12,
+       "gd": 4,
        "gf": 17,
-       "pts": 22
-      },
-      {
-       "id": "131701",
-       "n": "Mito Hollyhock",
-       "p": 19,
-       "gd": -11,
-       "gf": 18,
-       "pts": 20
-      },
-      {
-       "id": "7102",
-       "n": "Gamba Osaka",
-       "p": 18,
-       "gd": -7,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "7109",
-       "n": "Cerezo Osaka",
-       "p": 19,
-       "gd": -16,
-       "gf": 21,
-       "pts": 19
-      },
-      {
-       "id": "3393",
-       "n": "Tokyo Verdy",
-       "p": 19,
-       "gd": -14,
-       "gf": 14,
        "pts": 18
       },
       {
-       "id": "19001",
-       "n": "V-Varen",
-       "p": 19,
-       "gd": -8,
-       "gf": 20,
-       "pts": 15
+       "id": "20814",
+       "n": "Sekhukhune Utd",
+       "p": 11,
+       "gd": 0,
+       "gf": 10,
+       "pts": 16
       },
       {
-       "id": "7107",
-       "n": "A Fukuoka",
-       "p": 19,
-       "gd": -17,
-       "gf": 16,
+       "id": "18615",
+       "n": "Stellenbosch",
+       "p": 11,
+       "gd": 0,
+       "gf": 10,
+       "pts": 14
+      },
+      {
+       "id": "11913",
+       "n": "Chippa Utd",
+       "p": 12,
+       "gd": -2,
+       "gf": 7,
+       "pts": 14
+      },
+      {
+       "id": "7077",
+       "n": "Golden Arrows",
+       "p": 11,
+       "gd": -1,
+       "gf": 6,
+       "pts": 11
+      },
+      {
+       "id": "131361",
+       "n": "Siwelele",
+       "p": 12,
+       "gd": -5,
+       "gf": 12,
+       "pts": 11
+      },
+      {
+       "id": "13317",
+       "n": "Marumo",
+       "p": 12,
+       "gd": -6,
+       "gf": 12,
+       "pts": 11
+      },
+      {
+       "id": "22350",
+       "n": "Kruger",
+       "p": 12,
+       "gd": -13,
+       "gf": 9,
+       "pts": 11
+      },
+      {
+       "id": "22348",
+       "n": "Durban",
+       "p": 12,
+       "gd": -7,
+       "gf": 9,
+       "pts": 10
+      },
+      {
+       "id": "19298",
+       "n": "TS Galaxy",
+       "p": 12,
+       "gd": -6,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "7099",
+       "n": "Polokwane",
+       "p": 11,
+       "gd": -8,
+       "gf": 9,
        "pts": 8
+      },
+      {
+       "id": "18825",
+       "n": "Richards Bay",
+       "p": 11,
+       "gd": -11,
+       "gf": 13,
+       "pts": 7
       }
      ]
     }
    },
    "th": {
-    "tag": "J1 League",
+    "tag": "Relegation fight",
     "headline": [
-     "16th v 2nd",
-     "19 points apart"
+     "Can Richards Bay",
+     "climb out?"
     ]
    }
   },
@@ -673,6 +628,19 @@
    "note": "Vianense vs Mafra, 2026-12-16T14:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain"
+  },
+  "20": {
+   "league": "sb1096",
+   "event": "7371258",
+   "note": "Sabail vs Baku Sporting, 2026-12-16T14:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "26345",
+    "aid": "39328",
+    "fx": "4449004",
+    "lg": "Football"
+   }
   }
  },
  "fit": {
@@ -1768,7 +1736,7 @@
   "38052": "7461016:1",
   "38057": "7488016:1",
   "38080": "7487505:0",
-  "38112": "6993856:1 7233701:1",
+  "38112": "6992411:1 6993856:1 7233701:1",
   "38239": "7074185:1 7371871:1 7371888:1",
   "38401": "7373630:0 7373631:1 7374774:0 7374775:0 7397310:0 7397311:1 7397312:0",
   "38402": "7372371:0 7372372:0 7372373:0 7372374:0 7394161:0 7397316:0",
