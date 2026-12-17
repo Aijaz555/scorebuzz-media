@@ -1,0 +1,854 @@
+[
+ {
+  "id": "s01-liverpool-kids",
+  "sport": "football",
+  "league": "eflcup",
+  "bed": "anthem",
+  "fb": "2026-12-17T13:05:00",
+  "thumb": {
+   "kicker": "Carabao Cup",
+   "big": "4–2",
+   "hook": "Liverpool's *kids* win it",
+   "sticker": "SEMI-FINALS",
+   "emoji": "🔴"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Carabao Cup",
+    "title": "Seven players rested. Four goals.",
+    "sub": "Liverpool v Bournemouth"
+   },
+   {
+    "type": "score",
+    "dur": 4,
+    "label": "Quarter-final",
+    "home": "Liverpool",
+    "homeScore": 4,
+    "away": "Bournemouth",
+    "awayScore": 2,
+    "status": "FULL TIME",
+    "note": "Isak, Wirtz and Szoboszlai were on the bench",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+   },
+   {
+    "type": "list",
+    "dur": 5.4,
+    "label": "Four goals in 22 minutes",
+    "title": "How they did it",
+    "rows": [
+     [
+      "36'",
+      "James McConnell",
+      "1st for club"
+     ],
+     [
+      "40'",
+      "Víctor Muñoz",
+      "2–0"
+     ],
+     [
+      "50'",
+      "Víctor Muñoz",
+      "1st double"
+     ],
+     [
+      "58'",
+      "Trey Nyoni",
+      "Aged 19"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Next",
+    "title": "The semi-final draw is tonight",
+    "sub": "Man City, Palace, Liverpool and the winner of Fleetwood v Everton"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Who do you want in the semis?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "🔴 Four goals in 22 minutes, and not one from the big names.\n\nJames McConnell scored his first for Liverpool, Víctor Muñoz got two and Trey Nyoni, 19, made it four before Bournemouth pulled two back. The Carabao Cup semi-final draw is tonight.\n\nCity, Palace, or Fleetwood/Everton: who do you want? 👇\n\n#LFC #CarabaoCup #Nyoni #Reels",
+  "venue": "Anfield",
+  "title": "🔴 Four goals in 22 minutes, and not one from the big names."
+ },
+ {
+  "id": "s02-ev-arsenal-united",
+  "sport": "football",
+  "league": "epl",
+  "bed": "drama",
+  "fb": "2026-12-17T15:45:00",
+  "thumb": {
+   "kicker": "Arsenal v Man United",
+   "big": "8–2",
+   "hook": "five games, one *rivalry*",
+   "sticker": "HISTORY",
+   "emoji": "⚔️"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Arsenal v Man United",
+    "title": "Five games that made this rivalry",
+    "sub": "How many do you remember?"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "April 1999 · FA Cup semi-final",
+    "title": "Giggs wins it in extra time",
+    "sub": "Ten-man United beat Arsenal 2–1"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "May 2002 · Old Trafford",
+    "title": "Arsenal win the title on United's pitch",
+    "sub": "Sylvain Wiltord scores the only goal"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "October 2004 · Old Trafford",
+    "value": 49,
+    "unit": "games",
+    "text": "Arsenal's unbeaten run ends. United win 2–0"
+   },
+   {
+    "type": "score",
+    "dur": 3.8,
+    "label": "28 August 2011",
+    "home": "Man United",
+    "homeScore": 8,
+    "away": "Arsenal",
+    "awayScore": 2,
+    "status": "FULL TIME",
+    "note": "Wayne Rooney hat-trick",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "25 January 2026",
+    "home": "Arsenal",
+    "homeScore": 2,
+    "away": "Man United",
+    "awayScore": 3,
+    "status": "FULL TIME",
+    "note": "United win at the Emirates",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Sunday, 16:30 GMT",
+    "title": "Now it is 1st against 19th",
+    "sub": "Arsenal have 34 points. United have 11"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Which one was the best?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "⚔️ Giggs in 1999. Wiltord in 2002. The end of 49 unbeaten in 2004. And the 8–2.\n\nArsenal and Man United meet again on Sunday, and it's first against 19th in the Premier League. United did win at the Emirates in January, though.\n\nWhich game do you still think about? 👇\n\n#Arsenal #ManUtd #PremierLeague #Reels",
+  "venue": "Emirates Stadium",
+  "evergreen": true,
+  "yt": "2026-12-17T16:30:00",
+  "ytBrand": "8486098",
+  "title": "Arsenal vs Man United: 5 Games That Made the Rivalry ⚔️ #shorts",
+  "description": "Arsenal vs Manchester United is one of the Premier League's great rivalries, and these five games show why. Ryan Giggs won the 1999 FA Cup semi-final for ten-man United in extra time. Sylvain Wiltord's goal at Old Trafford in May 2002 won Arsenal the title. United ended Arsenal's 49-game unbeaten run in October 2004, won 8-2 in August 2011 with a Wayne Rooney hat-trick, and won 3-2 at the Emirates in January 2026. They meet again on Sunday 20 December 2026, with Arsenal top and Manchester United 19th.\n\nArsenal vs Man United score and Premier League table: https://scorebuzz.net\n\n#Arsenal #ManUtd #PremierLeague",
+  "tags": [
+   "arsenal vs man united",
+   "man united vs arsenal",
+   "arsenal vs manchester united",
+   "arsenal",
+   "manchester united",
+   "man utd",
+   "wayne rooney",
+   "ryan giggs",
+   "premier league history",
+   "football rivalries",
+   "premier league",
+   "scorebuzz"
+  ]
+ },
+ {
+  "id": "s03-mls-cup-final",
+  "sport": "football",
+  "league": "mls",
+  "bed": "anthem",
+  "fb": "2026-12-17T18:20:00",
+  "thumb": {
+   "kicker": "MLS Cup final",
+   "big": "0",
+   "hook": "titles *between* them",
+   "sticker": "FRIDAY",
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "MLS Cup 2026",
+    "title": "One of these clubs wins it for the first time",
+    "sub": "Friday, 9pm ET"
+   },
+   {
+    "type": "list",
+    "dur": 5.2,
+    "label": "Vancouver Whitecaps",
+    "title": "At home, in form",
+    "rows": [
+     [
+      "🔥",
+      "Wins in a row",
+      "7"
+     ],
+     [
+      "⚽",
+      "Goals scored",
+      "74"
+     ],
+     [
+      "🧱",
+      "Goals conceded",
+      "34"
+     ]
+    ],
+    "note": "Club records for the streak and fewest conceded"
+   },
+   {
+    "type": "list",
+    "dur": 5.2,
+    "label": "New England Revolution",
+    "title": "Sixth final, no titles",
+    "rows": [
+     [
+      "🧤",
+      "Turner, playoff saves",
+      "23"
+     ],
+     [
+      "🎯",
+      "Gil, goals",
+      "13"
+     ],
+     [
+      "🅰️",
+      "Gil, assists",
+      "13"
+     ]
+    ],
+    "note": "Gil: regular season"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "The big name",
+    "title": "Thomas Müller is chasing a first MLS Cup",
+    "sub": "Vancouver lost last year's final 3–1 to Inter Miami"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Whitecaps or Revs?",
+    "sub": "Tell us the score"
+   }
+  ],
+  "fbtext": "🏆 A brand-new MLS champion is guaranteed on Friday.\n\nThomas Müller's Vancouver have won seven in a row and play the final at home at BC Place. New England have Carles Gil, Matt Turner and five lost finals to put right. 9pm ET.\n\nWho's your pick? 👇\n\n#MLSCup #Whitecaps #NERevs #Reels",
+  "venue": "BC Place",
+  "title": "🏆 A brand-new MLS champion is guaranteed on Friday."
+ },
+ {
+  "id": "s04-ev-biggest-quarters",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2026-12-17T20:55:00",
+  "thumb": {
+   "kicker": "NBA history",
+   "big": "37",
+   "hook": "points in *one* quarter",
+   "sticker": "RECORD",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA history",
+    "title": "31 points in a quarter. Not even the record.",
+    "sub": "Luka just did it. Who did more?"
+   },
+   {
+    "type": "stat",
+    "dur": 3.8,
+    "label": "Luka Dončić · 16 December 2026",
+    "value": 31,
+    "unit": "points",
+    "text": "In the first quarter. The most by a Laker in any quarter, passing Kobe's 30"
+   },
+   {
+    "type": "list",
+    "dur": 6.4,
+    "label": "Most points in a quarter",
+    "title": "The four biggest ever",
+    "rows": [
+     [
+      "3=",
+      "George Gervin, 1978",
+      "33"
+     ],
+     [
+      "3=",
+      "Carmelo Anthony, 2008",
+      "33"
+     ],
+     [
+      "2",
+      "Kevin Love, 2016",
+      "34"
+     ],
+     [
+      "1",
+      "Klay Thompson, 2015",
+      "37"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Klay Thompson · 23 January 2015",
+    "title": "13 shots. 13 makes.",
+    "sub": "Nine of them were threes, the record for a quarter"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Will anyone ever score 38?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "🔥 Luka's 31-point first quarter is a Lakers record. It's still six short of the NBA record.\n\nOn 23 January 2015 Klay Thompson scored 37 in the third quarter against the Kings. He took 13 shots and made all 13, nine of them threes.\n\nWill anyone ever break it? 👇\n\n#KlayThompson #Luka #NBA #Reels",
+  "evergreen": true,
+  "yt": "2026-12-17T22:00:00",
+  "ytBrand": "7677948",
+  "venue": "Target Center",
+  "title": "Most Points in a Quarter: Luka 31, Klay 37 🔥 #NBA #shorts",
+  "description": "The most points in a quarter in NBA history is 37, by Klay Thompson for the Golden State Warriors against the Sacramento Kings on January 23, 2015. He made all 13 of his shots, including nine threes. Kevin Love scored 34 in a first quarter for the Cavaliers in 2016, and George Gervin (1978) and Carmelo Anthony (2008) each had 33. On December 16, 2026, Luka Doncic scored 31 in the first quarter for the Los Angeles Lakers at the Minnesota Timberwolves, a Lakers record for any quarter that passed Kobe Bryant's 30.\n\nLakers vs Timberwolves score and NBA scores: https://scorebuzz.net\n\n#LukaDoncic #KlayThompson #NBA",
+  "tags": [
+   "luka doncic",
+   "luka doncic 31 points",
+   "klay thompson",
+   "klay thompson 37 point quarter",
+   "most points in a quarter",
+   "nba records",
+   "lakers",
+   "lakers vs timberwolves",
+   "kevin love",
+   "carmelo anthony",
+   "nba history",
+   "scorebuzz"
+  ]
+ },
+ {
+  "id": "s05-nba-results-board",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2026-12-17T23:25:00",
+  "thumb": {
+   "kicker": "NBA Wednesday",
+   "big": "114–113",
+   "hook": "Brunson *again*",
+   "sticker": "RESULTS",
+   "emoji": "🗽"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 17.2,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "NBA · Wed 16 Dec",
+    "title": "Last night in the NBA",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Bulls",
+      "homeAbbr": "CHI",
+      "hs": 131,
+      "away": "Jazz",
+      "awayAbbr": "UTAH",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "as": 96
+     },
+     {
+      "home": "Pacers",
+      "homeAbbr": "IND",
+      "hs": 129,
+      "away": "Warriors",
+      "awayAbbr": "GS",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "as": 106
+     },
+     {
+      "home": "Magic",
+      "homeAbbr": "ORL",
+      "hs": 112,
+      "away": "Cavaliers",
+      "awayAbbr": "CLE",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "as": 130
+     },
+     {
+      "home": "Raptors",
+      "homeAbbr": "TOR",
+      "hs": 93,
+      "away": "Spurs",
+      "awayAbbr": "SA",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "as": 106
+     },
+     {
+      "home": "Grizzlies",
+      "homeAbbr": "MEM",
+      "hs": 113,
+      "away": "Heat",
+      "awayAbbr": "MIA",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "as": 106
+     },
+     {
+      "home": "Celtics",
+      "homeAbbr": "BOS",
+      "hs": 119,
+      "away": "Wizards",
+      "awayAbbr": "WSH",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "as": 114
+     },
+     {
+      "home": "Pelicans",
+      "homeAbbr": "NO",
+      "hs": 113,
+      "away": "Knicks",
+      "awayAbbr": "NY",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "as": 114
+     },
+     {
+      "home": "Wolves",
+      "homeAbbr": "MIN",
+      "hs": 118,
+      "away": "Lakers",
+      "awayAbbr": "LAL",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "as": 121
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Biggest result of the night?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🏀 One point in New Orleans. Thirty-five in Chicago.\n\nJalen Brunson scored the winner with 29 seconds left as the Knicks edged the Pelicans 114–113. The Bulls had their biggest win since February 2023, the Pacers thrashed the Warriors, and Cedric Coward scored 17 in the fourth to beat the Heat.\n\nWhich result surprised you? 👇\n\n#NBA #Knicks #Bulls #Reels",
+  "title": "🏀 One point in New Orleans. Thirty-five in Chicago."
+ },
+ {
+  "id": "s09-nhl-goal-race",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "drama",
+  "fb": "2026-12-18T01:50:00",
+  "thumb": {
+   "kicker": "NHL goal race",
+   "big": "29",
+   "hook": "*Level* at the top",
+   "sticker": "TIED",
+   "emoji": "🏒"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NHL goal race",
+    "title": "Two players. 29 goals each.",
+    "sub": "And one of them plays tonight"
+   },
+   {
+    "type": "table",
+    "dur": 6,
+    "label": "Goals · through 16 December",
+    "cols": [
+     "TEAM",
+     "G"
+    ],
+    "rows": [
+     [
+      "1=",
+      "Cutter Gauthier",
+      "ANA",
+      "29"
+     ],
+     [
+      "1=",
+      "Leon Draisaitl",
+      "EDM",
+      "29"
+     ],
+     [
+      "3",
+      "Kyle Connor",
+      "WPG",
+      "25"
+     ],
+     [
+      "4",
+      "Connor McDavid",
+      "EDM",
+      "22"
+     ]
+    ],
+    "highlight": [
+     "1="
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.6,
+    "label": "Cutter Gauthier in November",
+    "value": 20,
+    "unit": "goals",
+    "text": "He has five more in December, scoring in four straight games"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Tonight · 8pm ET",
+    "title": "Draisaitl can go back in front",
+    "sub": "The Oilers host the Stars in Edmonton"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Who wins the goal race?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "🏒 Cutter Gauthier has caught Leon Draisaitl. Both have 29 goals.\n\nThe Ducks forward scored 20 in November alone, then got the go-ahead goal against Vancouver on Wednesday. Draisaitl can answer tonight when the Oilers host the Stars at 8pm ET.\n\nWho finishes with more? 👇\n\n#NHL #Gauthier #Draisaitl #Reels",
+  "venue": "Honda Center",
+  "title": "🏒 Cutter Gauthier has caught Leon Draisaitl. Both have 29 goals."
+ },
+ {
+  "id": "s08-tnf-preview",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "fb": "2026-12-18T03:30:00",
+  "thumb": {
+   "kicker": "Thursday Night Football",
+   "big": "12–1",
+   "hook": "v the *2–11* Chargers",
+   "sticker": "TONIGHT",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Thursday Night Football",
+    "title": "The NFL's best record v a 2–11 team",
+    "sub": "Tonight, 8:15pm ET"
+   },
+   {
+    "type": "list",
+    "dur": 5.2,
+    "label": "San Francisco 49ers",
+    "title": "Almost perfect",
+    "rows": [
+     [
+      "🏆",
+      "Record",
+      "12–1"
+     ],
+     [
+      "📈",
+      "Point difference",
+      "+138"
+     ],
+     [
+      "🔥",
+      "Win streak",
+      "6"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 5.2,
+    "label": "Los Angeles Chargers",
+    "title": "But watch this",
+    "rows": [
+     [
+      "🏠",
+      "At home",
+      "0–6"
+     ],
+     [
+      "💥",
+      "Last week",
+      "Won 41–18"
+     ],
+     [
+      "🎯",
+      "Herbert last week",
+      "3 TDs"
+     ]
+    ],
+    "note": "It was their first game with Shane Day calling the plays"
+   },
+   {
+    "type": "cta",
+    "dur": 2.8,
+    "title": "Upset or blowout?",
+    "sub": "Drop your score prediction"
+   }
+  ],
+  "fbtext": "🏈 On paper this is a mismatch. The 49ers are 12–1 and the Chargers haven't won a home game all season.\n\nBut LA changed play-caller last week and put 41 on the Raiders, with three touchdown passes from Justin Herbert. Kick-off is 8:15pm ET at SoFi.\n\nScore prediction? 👇\n\n#TNF #49ers #Chargers #Reels",
+  "venue": "SoFi Stadium",
+  "title": "🏈 On paper this is a mismatch. The 49ers are 12–1 and the Chargers haven't won a home game all season."
+ },
+ {
+  "id": "s07-ev-super-bowl-29",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "anthem",
+  "fb": "2026-12-18T05:05:00",
+  "thumb": {
+   "kicker": "Super Bowl XXIX",
+   "big": "6",
+   "hook": "TD passes, *one* game",
+   "sticker": "RECORD",
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "49ers v Chargers",
+    "title": "They once met in a Super Bowl",
+    "sub": "It got out of hand fast"
+   },
+   {
+    "type": "score",
+    "dur": 4,
+    "label": "Super Bowl XXIX · 29 January 1995",
+    "home": "San Francisco",
+    "homeAbbr": "SF",
+    "homeScore": 49,
+    "away": "San Diego",
+    "awayAbbr": "SD",
+    "awayScore": 26,
+    "status": "FINAL",
+    "note": "First touchdown: 44 yards to Jerry Rice, 84 seconds in"
+   },
+   {
+    "type": "stat",
+    "dur": 3.6,
+    "label": "Steve Young",
+    "value": 6,
+    "unit": "TD passes",
+    "text": "A Super Bowl record, beating Joe Montana's five"
+   },
+   {
+    "type": "list",
+    "dur": 5,
+    "label": "The other numbers",
+    "title": "A day of records",
+    "rows": [
+     [
+      "WR",
+      "Jerry Rice",
+      "3 TDs"
+     ],
+     [
+      "RB",
+      "Ricky Watters",
+      "3 TDs"
+     ],
+     [
+      "🏈",
+      "Both teams",
+      "75 points"
+     ]
+    ],
+    "note": "75 is still the most points in a Super Bowl"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Since then",
+    "title": "The Chargers have never been back",
+    "sub": "It is the only Super Bowl they have played in"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Best QB game in a Super Bowl?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "🏆 49ers v Chargers was once a Super Bowl, and it was over almost before it started.\n\nOn 29 January 1995 Steve Young found Jerry Rice from 44 yards just 84 seconds in. He finished with six touchdown passes, a Super Bowl record. The Chargers haven't been back since.\n\nGreatest Super Bowl performance by a quarterback? 👇\n\n#49ers #SteveYoung #SuperBowl #Reels",
+  "evergreen": true,
+  "yt": "2026-12-18T03:30:00",
+  "ytBrand": "7677948",
+  "title": "49ers vs Chargers: Steve Young Threw SIX TDs 🏆 #SuperBowl #shorts",
+  "description": "49ers vs Chargers was a Super Bowl once. On January 29, 1995, the San Francisco 49ers beat the San Diego Chargers 49-26 in Super Bowl XXIX in Miami. Steve Young threw six touchdown passes, a Super Bowl record that passed Joe Montana's five, and Jerry Rice and Ricky Watters scored three touchdowns each. The 75 combined points are still the most in a Super Bowl, and the Chargers have not been back since. The teams meet again on Thursday Night Football in Week 15 of the 2026 NFL season.\n\n49ers vs Chargers score and NFL scores: https://scorebuzz.net\n\n#49ers #SteveYoung #SuperBowl",
+  "tags": [
+   "49ers vs chargers",
+   "chargers vs 49ers",
+   "steve young",
+   "steve young 6 touchdowns",
+   "super bowl xxix",
+   "san francisco 49ers",
+   "los angeles chargers",
+   "jerry rice",
+   "super bowl records",
+   "thursday night football",
+   "nfl shorts",
+   "scorebuzz"
+  ]
+ },
+ {
+  "id": "s06-cfp-first-round",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "hype",
+  "fb": "2026-12-18T07:45:00",
+  "thumb": {
+   "kicker": "CFP first round",
+   "big": "4",
+   "hook": "games. *Pick* them all",
+   "sticker": "PREDICT",
+   "emoji": "🔮"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 10.4,
+    "first": 1.0,
+    "step": 2.0,
+    "kicker": "College Football Playoff",
+    "title": "Who goes through?",
+    "badge": "PREDICT",
+    "rows": [
+     {
+      "home": "BYU",
+      "homeAbbr": "BYU",
+      "hs": "?",
+      "away": "Indiana",
+      "awayAbbr": "IU",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+      "as": "?",
+      "note": "Fri 8pm ET"
+     },
+     {
+      "home": "Tennessee",
+      "homeAbbr": "TENN",
+      "hs": "?",
+      "away": "Iowa",
+      "awayAbbr": "IOWA",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+      "as": "?",
+      "note": "Sat 12pm ET"
+     },
+     {
+      "home": "Texas",
+      "homeAbbr": "TEX",
+      "hs": "?",
+      "away": "Boise State",
+      "awayAbbr": "BOIS",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+      "as": "?",
+      "note": "Sat 3:30pm ET"
+     },
+     {
+      "home": "Miami",
+      "homeAbbr": "MIA",
+      "hs": "?",
+      "away": "Texas Tech",
+      "awayAbbr": "TTU",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+      "as": "?",
+      "note": "Sat 7:30pm ET"
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 5.6,
+    "label": "Waiting in the quarter-finals",
+    "title": "The prize",
+    "rows": [
+     [
+      "No. 1",
+      "Georgia",
+      "BYU / Indiana"
+     ],
+     [
+      "No. 2",
+      "Utah",
+      "Miami / Tech"
+     ],
+     [
+      "No. 3",
+      "Notre Dame",
+      "Tenn / Iowa"
+     ],
+     [
+      "No. 4",
+      "Wake Forest",
+      "Texas / Boise"
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Give us your four winners",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🔮 Four College Football Playoff games in two days. Pick all four.\n\nFriday: Indiana at BYU. Saturday: Iowa at Tennessee, Boise State at Texas, Texas Tech at Miami. Georgia, unbeaten Utah, Notre Dame and Wake Forest are waiting in the quarter-finals.\n\nYour four winners? 👇\n\n#CFP #CollegeFootball #CFBPlayoff #Reels",
+  "title": "🔮 Four College Football Playoff games in two days. Pick all four."
+ }
+]

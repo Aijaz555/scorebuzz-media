@@ -1,0 +1,335 @@
+[
+ {
+  "id": "01-liverpool-bournemouth",
+  "time": "2026-12-17T11:15:00",
+  "sport": "football",
+  "league": "eflcup",
+  "kind": "score",
+  "label": "CARABAO CUP · QUARTER-FINAL",
+  "headline": "Liverpool's kids do the job",
+  "sub": "First Liverpool goal for James McConnell, a first senior double for Víctor Muñoz, and a solo goal from 19-year-old Trey Nyoni.",
+  "caption": "🔴 Isak, Wirtz and Szoboszlai sat on the bench. Liverpool still scored four.\n\nJames McConnell got his first goal for the club, Víctor Muñoz scored the first senior double of his career and 19-year-old Trey Nyoni finished it off. Liverpool 4–2 Bournemouth, and they're into the Carabao Cup semi-finals.\n\nWho's earned a league start? 👇\n\n#LFC #Liverpool #CarabaoCup",
+  "home": "Liverpool",
+  "homeScore": 4,
+  "away": "Bournemouth",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+  "venue": "Anfield"
+ },
+ {
+  "id": "02-palace-sunderland",
+  "time": "2026-12-17T12:10:00",
+  "sport": "football",
+  "league": "eflcup",
+  "kind": "score",
+  "label": "CARABAO CUP · QUARTER-FINAL",
+  "headline": "A 30-yard skidder sends Palace through",
+  "sub": "Quinten Timber's 42nd-minute strike puts the Premier League's bottom club into the last four.",
+  "caption": "🦅 Bottom of the Premier League. In the semi-finals of the Carabao Cup.\n\nQuinten Timber hit one from 30 yards that skidded off the wet Selhurst Park turf and in, and Crystal Palace beat Sunderland 1–0.\n\nPalace fans: cup final or survival, if you could only pick one? 👇\n\n#CPFC #CrystalPalace #CarabaoCup",
+  "home": "Crystal Palace",
+  "homeScore": 1,
+  "away": "Sunderland",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "venue": "Selhurst Park"
+ },
+ {
+  "id": "04-newcastle-stadium",
+  "time": "2026-12-17T14:00:00",
+  "sport": "football",
+  "league": "epl",
+  "kind": "headline",
+  "label": "PREMIER LEAGUE · NEWCASTLE UNITED",
+  "headline": "Newcastle plan a new home",
+  "sub": "The club wants to replace St James' Park with a £1.3bn stadium right next door. Fan consultation starts early next year.",
+  "caption": "🏟️ Newcastle United plan to build a new stadium and leave St James' Park.\n\nThe club says it would hold at least 66,000, cost about £1.3bn and sit right beside the current ground in the city centre. There's no opening date yet, and the project still needs approvals and public support.\n\nGeordies: new home, or stay put? 👇\n\n#NUFC #Newcastle #StJamesPark",
+  "stat": [
+   "66,000+",
+   "planned capacity"
+  ],
+  "venue": "St. James' Park"
+ },
+ {
+  "id": "05-napoli-fiorentina",
+  "time": "2026-12-17T14:55:00",
+  "sport": "football",
+  "league": "coppa",
+  "kind": "score",
+  "label": "COPPA ITALIA · ROUND OF 16",
+  "headline": "Fiorentina knock Napoli out on penalties",
+  "sub": "Won 5–4 in the shootout. Scott McTominay and Viery were both sent off in the 96th minute.",
+  "caption": "🟣 Napoli are out of the Coppa Italia, at home, on penalties.\n\nAlieu Njie put Fiorentina ahead, Costantino Favasuli levelled, and then Scott McTominay and Viery both saw red for violent conduct in the 96th minute. Marco Brescianini scored the winning penalty in a 5–4 shootout.\n\nHow big a blow is this for Napoli? 👇\n\n#Napoli #Fiorentina #CoppaItalia",
+  "home": "Napoli",
+  "homeScore": 1,
+  "away": "Fiorentina",
+  "awayScore": 1,
+  "status": "5–4 PENS",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+  "venue": "Stadio Diego Armando Maradona"
+ },
+ {
+  "id": "07-carabao-semis",
+  "time": "2026-12-17T16:40:00",
+  "sport": "football",
+  "league": "eflcup",
+  "kind": "list",
+  "label": "CARABAO CUP · TONIGHT",
+  "headline": "Three in. One place left.",
+  "sub": "Fleetwood v Everton kicks off at 20:00 GMT (3pm ET). The semi-final draw follows the game.",
+  "caption": "🎱 Man City, Liverpool and Crystal Palace are waiting. Who joins them?\n\nLeague Two Fleetwood Town, who knocked Arsenal out on penalties, host Everton tonight at 20:00 GMT (3pm ET). The semi-final draw comes straight after the game.\n\nWhich semi-final do you want to see? 👇\n\n#CarabaoCup #EFC #Fleetwood #LFC",
+  "rows": [
+   [
+    "IN",
+    "Man City",
+    "5–0 v Bradford"
+   ],
+   [
+    "IN",
+    "Liverpool",
+    "4–2 v Bournemouth"
+   ],
+   [
+    "IN",
+    "Crystal Palace",
+    "1–0 v Sunderland"
+   ],
+   [
+    "?",
+    "Fleetwood v Everton",
+    "Tonight"
+   ]
+  ]
+ },
+ {
+  "id": "08-psg-intercontinental",
+  "time": "2026-12-17T17:30:00",
+  "sport": "football",
+  "kind": "score",
+  "label": "INTERCONTINENTAL CUP · FINAL",
+  "headline": "PSG keep the Intercontinental Cup",
+  "sub": "Ferran Torres and Quentin Ndjantou scored in Qatar. Real Madrid won it when it returned in 2024; PSG have won both since.",
+  "caption": "🏆 Another final, another trophy for PSG.\n\nFerran Torres scored just before half-time, substitute Quentin Ndjantou added a late second, and Paris beat South Africa's Mamelodi Sundowns 2–0 to keep the Intercontinental Cup. They're also the back-to-back Champions League holders.\n\nBest club side in the world right now? 👇\n\n#PSG #IntercontinentalCup #Sundowns",
+  "home": "Paris Saint-Germain",
+  "homeScore": 2,
+  "away": "Mamelodi Sundowns",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png"
+ },
+ {
+  "id": "10-conference-league",
+  "time": "2026-12-17T19:15:00",
+  "sport": "football",
+  "league": "uecl",
+  "kind": "list",
+  "label": "CONFERENCE LEAGUE · FINAL MATCHDAY",
+  "headline": "Brighton need to stay in the top eight",
+  "sub": "Top eight go straight to the last 16. Positions before tonight; 18 games kick off together at 20:00 GMT.",
+  "caption": "🌙 Eighteen games, one kick-off time. The Conference League league phase ends tonight at 20:00 GMT (3pm ET).\n\nBrighton are fifth and go to Panathinaikos, needing to hold on to a top-eight place to skip the play-off round. Hearts are 28th and need a result at Pafos to have a chance of the top 24.\n\nWhere will Brighton finish? 👇\n\n#BHAFC #Hearts #UECL",
+  "rows": [
+   [
+    "1",
+    "Monaco",
+    "13 pts"
+   ],
+   [
+    "2",
+    "Sint-Truiden",
+    "13 pts"
+   ],
+   [
+    "3",
+    "Trabzonspor",
+    "12 pts"
+   ],
+   [
+    "4",
+    "Freiburg",
+    "12 pts"
+   ],
+   [
+    "5",
+    "Brighton",
+    "11 pts"
+   ]
+  ]
+ },
+ {
+  "id": "11-luka-lakers",
+  "time": "2026-12-17T20:05:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · WEDNESDAY NIGHT",
+  "headline": "Luka scores 31 in the first quarter",
+  "sub": "The most points any Laker has scored in a quarter, passing Kobe Bryant's 30 in 2005. He made seven threes in it.",
+  "caption": "🤯 Two games out injured. Then 31 points in one quarter.\n\nLuka Dončić outscored the whole Timberwolves team 31–30 in the first quarter and went 7-for-10 from three. No Laker has ever had a bigger quarter: Kobe Bryant's 30 against Dallas in 2005 was the old mark.\n\nHe finished with 42 and the Lakers won it 121–118. Best quarter you've ever seen? 👇\n\n#Luka #LukaDoncic #Lakers #NBA",
+  "home": "Timberwolves",
+  "homeScore": 118,
+  "away": "Lakers",
+  "awayScore": 121,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+  "venue": "Target Center"
+ },
+ {
+  "id": "13-spurs-raptors",
+  "time": "2026-12-17T21:45:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · WEDNESDAY NIGHT",
+  "headline": "Wemby: 26 points, 16 boards, 8 blocks",
+  "sub": "In 27 minutes, a night after scoring 39 in Cleveland. The Spurs are 23–5, the best record in the NBA.",
+  "caption": "👽 39 points on Tuesday. Then 26 points, 16 rebounds and 8 blocks on Wednesday, in 27 minutes.\n\nVictor Wembanyama had five of those blocks in the second quarter as the Spurs won 106–93 in Toronto. That's six straight wins and a 23–5 record.\n\nCan anyone in the West catch them? 👇\n\n#Wembanyama #Spurs #NBA",
+  "home": "Raptors",
+  "homeScore": 93,
+  "away": "Spurs",
+  "awayScore": 106,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+  "venue": "Scotiabank Arena"
+ },
+ {
+  "id": "14-purdy-mvp",
+  "time": "2026-12-17T22:35:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "kind": "headline",
+  "label": "NFL · THURSDAY NIGHT FOOTBALL",
+  "headline": "Purdy is playing like an MVP",
+  "sub": "He leads the NFL in passer rating (120.3). 49ers at Chargers, 8:15pm ET.",
+  "caption": "🏈 29 touchdowns. 5 interceptions. 12–1.\n\nBrock Purdy leads the NFL in completion percentage (71.3), yards per attempt (8.9), touchdown-interception ratio and passer rating (120.3). The only player ever to finish a season leading all four is Tom Brady in 2007.\n\nThe 49ers visit the Chargers tonight at 8:15pm ET. Is Purdy your MVP? 👇\n\n#BrockPurdy #49ers #TNF #NFL",
+  "stat": [
+   "29–5",
+   "touchdowns to interceptions"
+  ],
+  "venue": "SoFi Stadium"
+ },
+ {
+  "id": "16-ufc-london",
+  "time": "2026-12-18T00:15:00",
+  "sport": "mma",
+  "league": "ufc",
+  "kind": "headline",
+  "label": "UFC · FIGHT NIGHT",
+  "headline": "The UFC is back in London on 20 March",
+  "sub": "The O2 hosts a Fight Night in 2027. Tickets go on general sale on 29 January.",
+  "caption": "🇬🇧 UFC London is on. Saturday 20 March 2027, at The O2.\n\nIt's a Fight Night, and the UFC says it will be its 18th event in the city. No fights have been announced yet. General sale opens on 29 January.\n\nWho should headline? 👇\n\n#UFCLondon #UFC #MMA",
+  "stat": [
+   "18th",
+   "UFC event in London"
+  ]
+ },
+ {
+  "id": "17-ferrari-horner",
+  "time": "2026-12-18T01:05:00",
+  "sport": "racing",
+  "league": "f1",
+  "kind": "headline",
+  "label": "FORMULA 1 · FERRARI",
+  "headline": "“We don't need big names”",
+  "sub": "Ferrari CEO Benedetto Vigna on replacing Fred Vasseur. He wouldn't comment on Christian Horner.",
+  "caption": "🏎️ Who runs Ferrari next?\n\nFred Vasseur resigned on Monday after four years as team principal. Asked about Christian Horner, CEO Benedetto Vigna said he wouldn't comment on any names, but added: \"We don't need big names; we need leadership.\"\n\nWould you hire Horner? 👇\n\n#Ferrari #F1 #Horner"
+ },
+ {
+  "id": "19-byu-indiana",
+  "time": "2026-12-18T02:40:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "kind": "headline",
+  "label": "COLLEGE FOOTBALL PLAYOFF · FRIDAY",
+  "headline": "The champions open on the road",
+  "sub": "No. 9 Indiana (11–2) at No. 8 BYU (10–2), Friday, 8pm ET. The winner gets No. 1 Georgia in the Peach Bowl.",
+  "caption": "🏈 The College Football Playoff starts Friday, and the reigning national champions have to go to Provo.\n\nCurt Cignetti made it clear he thought Indiana should be at home. Instead it's No. 9 Indiana at No. 8 BYU, 8pm ET, with No. 1 Georgia waiting in the Peach Bowl.\n\nBYU or the Hoosiers? 👇\n\n#CFP #BYU #Indiana #CFBPlayoff",
+  "stat": [
+   "8 v 9",
+   "for a shot at No. 1 Georgia"
+  ],
+  "venue": "LaVell Edwards Stadium"
+ },
+ {
+  "id": "21-nhl-tonight",
+  "time": "2026-12-18T04:15:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "list",
+  "label": "NHL · TONIGHT",
+  "headline": "Eight games. Start with these five.",
+  "sub": "All times ET, Thursday.",
+  "caption": "🏒 Big night in the NHL, starting at 7pm ET.\n\nThe Capitals go for a sixth straight win, the 25–9 Devils try to bounce back against Toronto, the Oilers host the Stars, and the league-leading Hurricanes finish the night in Utah.\n\nWhich one are you watching? 👇\n\n#NHL #Oilers #NJDevils #Canes",
+  "rows": [
+   [
+    "7:00",
+    "Red Wings at Capitals",
+    "WSH on W5"
+   ],
+   [
+    "7:00",
+    "Blues at Bruins",
+    "STL on L4"
+   ],
+   [
+    "7:30",
+    "Maple Leafs at Devils",
+    "NJ 25–9–0"
+   ],
+   [
+    "8:00",
+    "Stars at Oilers",
+    "EDM 24–8–4"
+   ],
+   [
+    "9:00",
+    "Hurricanes at Mammoth",
+    "CAR 26–4–3"
+   ]
+  ]
+ },
+ {
+  "id": "23-celtics-wizards",
+  "time": "2026-12-18T06:30:00",
+  "sport": "nba",
+  "league": "nba",
+  "kind": "score",
+  "label": "NBA · WEDNESDAY NIGHT",
+  "headline": "Tatum wins it late. Eight in a row.",
+  "sub": "His three with 22.7 seconds left put Boston ahead for good. He finished with 36.",
+  "caption": "☘️ The Celtics had George, White and Pritchard out, and trailed by two with 52 seconds left.\n\nThen Jayson Tatum missed a three, got the ball back and hit the next one. Boston scored the last seven points to beat Washington 119–114 for an eighth straight win. Anthony Davis had 31 and 19 in defeat.\n\nBest team in the East? 👇\n\n#Celtics #JaysonTatum #NBA",
+  "home": "Celtics",
+  "homeScore": 119,
+  "away": "Wizards",
+  "awayScore": 114,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+  "venue": "TD Garden"
+ },
+ {
+  "id": "25-avs-islanders",
+  "time": "2026-12-18T08:50:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "kind": "score",
+  "label": "NHL · WEDNESDAY NIGHT",
+  "headline": "Three tip-ins, one Nicolas Roy hat trick",
+  "sub": "He came into the game with four goals all season. Cale Makar added three assists.",
+  "caption": "🎩 Four goals all season. Then three in one night, every one of them a tip-in.\n\nNicolas Roy's hat trick carried the Avalanche past the Islanders 5–3 on Wednesday, with Cale Makar setting up three Colorado goals.\n\nMost unexpected hat trick of the season? 👇\n\n#GoAvsGo #Avalanche #NHL",
+  "home": "Avalanche",
+  "homeScore": 5,
+  "away": "Islanders",
+  "awayScore": 3,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+  "venue": "Ball Arena"
+ }
+]
