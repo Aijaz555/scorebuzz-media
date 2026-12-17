@@ -345,54 +345,6 @@
     ]
    }
   },
-  "16": {
-   "league": "nba",
-   "event": "401910124",
-   "note": "Chicago Bulls vs Utah Jazz, 2026-12-17T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Bulls 10-15, Jazz 7-20",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-15",
-       "a": "7-20"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "9th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWL",
-       "a": "LWWLL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "10-15 v 7-20"
-    ]
-   }
-  },
   "17": {
    "league": "ncaab",
    "event": "401906873",
@@ -429,55 +381,6 @@
     "headline": [
      "Eleven wins in a row",
      "can the Memphis stop it?"
-    ]
-   }
-  },
-  "18": {
-   "league": "nba",
-   "event": "401910127",
-   "note": "Oklahoma City Thunder vs Sacramento Kings, 2026-12-17T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: OKC leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-12",
-       "a": "3-21"
-      },
-      {
-       "k": "West seed",
-       "h": "10th",
-       "a": "15th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "2-8"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLWW",
-       "a": "LLLWL"
-      }
-     ],
-     "note": "Season series: OKC leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "OKC leads series 1-0"
     ]
    }
   },
