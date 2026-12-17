@@ -189,51 +189,40 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "7": {
-   "league": "nba",
-   "event": "401910117",
-   "note": "Boston Celtics vs Washington Wizards, 2026-12-17T00:00:00Z",
+   "league": "ncaab",
+   "event": "401906857",
+   "note": "Tennessee Volunteers vs Morehead State Eagles, 2026-12-17T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
    "angle": {
-    "tag": "Winning run",
-    "strap": "Celtics have won six in a row",
+    "tag": "College Basketball",
+    "strap": "Tennessee 8-3, Morehead State 5-7",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "18-8",
-       "a": "9-17"
+       "h": "8-3",
+       "a": "5-7"
       },
       {
-       "k": "East seed",
-       "h": "1st",
-       "a": "13th"
+       "k": "Conf. seed",
+       "h": "12th",
+       "a": "5th"
       },
       {
        "k": "Streak",
-       "h": "W6",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LWWLL"
+       "h": "L2",
+       "a": "W2"
       }
-     ],
-     "note": "Season series: BOS leads series 2-0"
+     ]
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "College Basketball",
     "headline": [
-     "Six wins in a row",
-     "can the Wizards stop it?"
+     "8-3 v 5-7"
     ]
    }
   },
