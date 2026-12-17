@@ -239,55 +239,6 @@
     ]
    }
   },
-  "9": {
-   "league": "nba",
-   "event": "401910122",
-   "note": "Brooklyn Nets vs Dallas Mavericks, 2026-12-17T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: DAL leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-16",
-       "a": "14-10"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "12th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLW",
-       "a": "LLLWW"
-      }
-     ],
-     "note": "Season series: DAL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "DAL leads series 1-0"
-    ]
-   }
-  },
   "10": {
    "league": "nhl",
    "event": "401892943",
