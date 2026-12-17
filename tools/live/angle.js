@@ -140,7 +140,7 @@ async function american(L, key, id, sum, H, A, out) {
   const big = rh.n >= ra.n ? [H, rh, A, ra] : [A, ra, H, rh];
   if (dName) {
     const two = rh.n >= 3 && ra.n >= 3 && rh.k !== ra.k;
-    cands.push({ type: 'derby', score: 90, tag: dName, headline: two ? [`${word(Math.max(rh.n, ra.n))} wins in a row`.replace(/^./, (c) => c.toUpperCase()), `v ${word(rh.k === 'W' ? ra.n : rh.n)} defeats`] : [dName, h && a ? `${ord(h.seed)} v ${ord(a.seed)} in the ${h.conf}` : ''],
+    cands.push({ type: 'derby', score: 90, tag: dName, headline: two ? [`${word(Math.max(rh.n, ra.n))} wins in a row`.replace(/^./, (c) => c.toUpperCase()), `v ${word(rh.k === 'W' ? ra.n : rh.n)} defeats`] : [dName, h && a ? `${ord(a.seed)} v ${ord(h.seed)} in the ${h.conf}` : ''],
       strap: two ? `${(rh.k === 'W' ? H : A).short} on ${word(rh.k === 'W' ? rh.n : ra.n)} straight wins, ${(rh.k === 'W' ? A : H).short} on ${word(rh.k === 'W' ? ra.n : rh.n)} defeats` : `${dName}: ${H.short} v ${A.short}`,
       title: `${H.short} vs ${A.short} – ${dName}${two ? `: ${rh.k === 'W' ? rh.n : ra.n} Wins in a Row v ${rh.k === 'W' ? ra.n : rh.n} Defeats` : h && a ? `: ${ord(h.seed)} v ${ord(a.seed)} in the ${h.conf}` : ''}`,
       lead: `The ${dName}${h && a && h.conf === a.conf ? `, and ${ord(h.seed)} against ${ord(a.seed)} in the ${h.conf}` : ''}.`, module: mod });
@@ -151,7 +151,7 @@ async function american(L, key, id, sum, H, A, out) {
   }
   if (h && a && h.conf === a.conf && h.seed <= 3 && a.seed <= 3) cands.push({ type: 'top', score: 74, tag: `Top of the ${h.conf}`, headline: [`${ord(Math.min(h.seed, a.seed))} v ${ord(Math.max(h.seed, a.seed))}`, `in the ${h.conf}`], strap: `${ord(h.seed)} v ${ord(a.seed)} in the ${h.conf}`, title: `${H.short} vs ${A.short} – ${ord(Math.min(h.seed, a.seed))} v ${ord(Math.max(h.seed, a.seed))} in the ${h.conf}`, lead: `Two of the top three in the ${h.conf} meet.`, module: mod });
   if (played >= 1 && ss?.summary) cands.push({ type: 'series', score: 40, tag: 'Season series', headline: [`Meeting ${word(played + 1)}`, ss.summary.replace(/^Series /, '')], strap: `Season series: ${ss.summary}`, title: `${H.short} vs ${A.short} – Meeting ${cap(word(played + 1))} of the Season (${ss.summary})`, lead: `The ${ord(played + 1)} meeting of the season.`, module: mod });
-  if (h && a) cands.push({ type: 'table', score: 10, tag: L.name || L.label, headline: [`${h.rec} v ${a.rec}`, h.conf === a.conf ? `${ord(h.seed)} v ${ord(a.seed)} in the ${h.conf}` : ''], strap: `${H.short} ${h.rec}, ${A.short} ${a.rec}`, title: `${H.short} vs ${A.short} – ${h.rec} Against ${a.rec}`, lead: `${H.short} (${h.rec}) host ${A.short} (${a.rec}).`, module: mod });
+  if (h && a) cands.push({ type: 'table', score: 10, tag: L.name || L.label, headline: [`${a.rec} v ${h.rec}`, h.conf === a.conf ? `${ord(a.seed)} v ${ord(h.seed)} in the ${h.conf}` : ''], strap: `${H.short} ${h.rec}, ${A.short} ${a.rec}`, title: `${H.short} vs ${A.short} – ${h.rec} Against ${a.rec}`, lead: `${H.short} (${h.rec}) host ${A.short} (${a.rec}).`, module: mod });
   return cands;
 }
 
