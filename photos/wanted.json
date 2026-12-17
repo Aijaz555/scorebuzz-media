@@ -1,5 +1,11 @@
 [
  {
+  "slug": "mapei-stadium",
+  "name": "Mapei Stadium",
+  "city": "Reggio Emilia",
+  "country": "Italy"
+ },
+ {
   "slug": "gainbridge-fieldhouse",
   "name": "Gainbridge Fieldhouse",
   "city": "Indianapolis",
@@ -18,12 +24,6 @@
   "country": ""
  },
  {
-  "slug": "grand-casino-arena",
-  "name": "Grand Casino Arena",
-  "city": "Saint Paul",
-  "country": "USA"
- },
- {
   "slug": "benchmark-international-arena",
   "name": "Benchmark International Arena",
   "city": "Tampa",
@@ -34,5 +34,11 @@
   "name": "PSD Bank Dome",
   "city": "Düsseldorf",
   "country": "Germany"
+ },
+ {
+  "slug": "grand-casino-arena",
+  "name": "Grand Casino Arena",
+  "city": "Saint Paul",
+  "country": "USA"
  }
 ]
