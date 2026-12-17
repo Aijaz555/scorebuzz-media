@@ -90,9 +90,15 @@ function markSeen(rows) {
 // A game with nothing to show: still "not started" 30 minutes after its kick-off time (the feed has no live data for it), or
 // in play for 20 minutes without ever having had a live tracker. The planner and the end watch treat it as finished, so no
 // stream is started for it and one that is running stops after the usual grace.
+// A game the feed has already shown in play with a live tracker (this run saw it, or settings list it with 1) that drops back to
+// "not started" is the feed going wrong for a while (17 Dec 2026: Slots 2, 3, 9, 14 were stopped mid-game that way): it
+// counts as in play until 2.5 hours after kick-off. A game never seen in play gets 45 minutes past kick-off (was 30) before
+// it is written off, for late kick-offs (17 Dec: Gor Mahia-Ulinzi Stars).
+function wasIn(r) { return !!seen[r.i] || (((learned[r.l] || {}).g || {})[String(r.i)] === 1); }
 function dead(r) {
   const late = Date.now() - r.k * 1000;
-  if (r.s === 'pre' && late > 30 * 60000) return 'no live data';
+  if (r.s === 'pre' && wasIn(r)) return late > 150 * 60000 ? 'no live data' : '';
+  if (r.s === 'pre' && late > 45 * 60000) return 'no live data';
   if (r.s === 'in' && !r.p && late > 20 * 60000 && !seen[r.i] && ((learned[r.l] || {}).g || {})[r.i] !== 1) return 'no tracker';
   return '';
 }
@@ -124,11 +130,11 @@ function toGame(r, L) {
   const off = r.s === 'x' ? (X.find(([re]) => re.test(r.t || '')) || [])[1] : null;
   // suspended / interrupted ("Susp.", "Int."): may resume, so a stream that is on stays on; no new stream is started for it
   const gone = dead(r);
-  const state = gone ? 'post' : r.s === 'in' ? 'in' : r.s === 'post' ? 'post' : r.s === 'x' && !off && r.k * 1000 < Date.now() ? 'in' : 'pre';
+  const state = gone ? 'post' : r.s === 'in' || (r.s === 'pre' && wasIn(r)) ? 'in' : r.s === 'post' ? 'post' : r.s === 'x' && !off && r.k * 1000 < Date.now() ? 'in' : 'pre';
   const title = `${nh} vs ${na} Live Score | ${name} Live Scoreboard`;
   return {
     league: key, id: String(r.i), start: new Date(r.k * 1000).toISOString().replace(/\.\d+Z$/, 'Z'), state,
-    status: off || (gone ? 'STATUS_NO_LIVE_DATA' : r.s === 'post' ? 'STATUS_FULL_TIME' : r.s === 'in' ? 'STATUS_IN_PROGRESS' : r.s === 'x' ? 'STATUS_DELAYED' : 'STATUS_SCHEDULED'),
+    status: off || (gone ? 'STATUS_NO_LIVE_DATA' : r.s === 'post' ? 'STATUS_FULL_TIME' : r.s === 'in' || (r.s === 'pre' && wasIn(r)) ? 'STATUS_IN_PROGRESS' : r.s === 'x' ? 'STATUS_DELAYED' : 'STATUS_SCHEDULED'),
     abbrs: [], rank: 99, winPct: 0.5, matchup: `${h} vs ${a}`, short: [nh, na],
     title: title.length > 100 ? `${nh} vs ${na} Live Score | ${name}`.slice(0, 100) : title,
     sb: { lid: String(r.l), fx: r.fx ? String(r.fx) : '', hid: r.hid ? String(r.hid) : '', aid: r.aid ? String(r.aid) : '', p: r.p ? String(r.p) : '', u: r.u || '', x: r.s === 'x', dead: gone, t: r.t || '', hs: r.hs, as: r.as },
