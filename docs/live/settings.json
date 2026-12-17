@@ -75,51 +75,51 @@
    }
   },
   "2": {
-   "league": "nba",
-   "event": "401910118",
-   "note": "Charlotte Hornets vs LA Clippers, 2026-12-17T00:00:00Z",
+   "league": "nhl",
+   "event": "401892945",
+   "note": "Vegas Golden Knights vs San Jose Sharks, 2026-12-17T03:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Clippers have lost four in a row",
+    "tag": "Season series",
+    "strap": "Season series: SJ leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "7-17",
-       "a": "5-19"
+       "h": "19-8-7",
+       "a": "16-18-3"
       },
       {
-       "k": "Conf. seed",
-       "h": "14th",
-       "a": "14th"
+       "k": "West seed",
+       "h": "3rd",
+       "a": "11th"
       },
       {
        "k": "Streak",
-       "h": "W2",
-       "a": "L4"
+       "h": "L2",
+       "a": "W2"
       },
       {
        "k": "Last 10",
-       "h": "3-7",
-       "a": "1-9"
+       "h": "6-2-2",
+       "a": "5-4-1"
       },
       {
        "k": "Last 5",
-       "h": "LLLWW",
-       "a": "WLLLL"
+       "h": "WWWLL",
+       "a": "LWLWW"
       }
      ],
-     "note": "Season series: LAC lead series 1-0"
+     "note": "Season series: SJ leads series 1-0"
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "Season series",
     "headline": [
-     "Four defeats in a row",
-     "can the Clippers end it?"
+     "Meeting two",
+     "SJ leads series 1-0"
     ]
    }
   },
@@ -1822,6 +1822,7 @@
   "37923": "7464666:0",
   "37924": "7432210:0",
   "37927": "7374349:1 7374606:1 7374846:1 7384923:1 7385338:1 7385339:1 7385340:1",
+  "37929": "7469418:0",
   "37937": "7359585:1",
   "37939": "7398892:1 7399260:1 7432727:1 7432728:1 7433379:1",
   "37940": "7247203:1 7260347:1",
@@ -1896,7 +1897,7 @@
   "5229": "wsl:9",
   "19256": "ileague:9",
   "29982": "ven:6",
-  "37675": "knvb:8",
+  "37675": "knvb:9",
   "37677": "uwcl:5",
   "37684": "tacapt:9",
   "37694": "ficup:9",
