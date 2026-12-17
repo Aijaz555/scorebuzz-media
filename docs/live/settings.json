@@ -79,16 +79,173 @@
    }
   },
   "5": {
-   "league": "sb1252",
-   "event": "7470271",
-   "note": "Dewa United vs Isenmulang Kalteng, 2026-12-17T12:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "35457",
-    "aid": "41269",
-    "fx": "4441658",
-    "lg": "Indonesia Super League"
+   "league": "ksa",
+   "event": "401900850",
+   "note": "Al Hilal vs Abha, 2026-12-17T16:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "angle": {
+    "tag": "Top spot",
+    "strap": "Al Hilal go top with a win",
+    "mod": {
+     "type": "table",
+     "title": "Saudi Pro League · as it stands",
+     "h": "929",
+     "a": "21833",
+     "rows": [
+      {
+       "id": "817",
+       "n": "Al Nassr",
+       "p": 16,
+       "gd": 20,
+       "gf": 37,
+       "pts": 40
+      },
+      {
+       "id": "929",
+       "n": "Al Hilal",
+       "p": 14,
+       "gd": 28,
+       "gf": 40,
+       "pts": 37
+      },
+      {
+       "id": "22022",
+       "n": "Al Qadsiah",
+       "p": 16,
+       "gd": 27,
+       "gf": 42,
+       "pts": 37
+      },
+      {
+       "id": "8346",
+       "n": "Al Ahli",
+       "p": 16,
+       "gd": 16,
+       "gf": 40,
+       "pts": 34
+      },
+      {
+       "id": "2276",
+       "n": "Al Ittihad",
+       "p": 14,
+       "gd": 11,
+       "gf": 25,
+       "pts": 29
+      },
+      {
+       "id": "793",
+       "n": "Al Shabab",
+       "p": 15,
+       "gd": 8,
+       "gf": 27,
+       "pts": 23
+      },
+      {
+       "id": "130899",
+       "n": "Neom SC",
+       "p": 16,
+       "gd": 3,
+       "gf": 21,
+       "pts": 23
+      },
+      {
+       "id": "22028",
+       "n": "Al Kholood",
+       "p": 16,
+       "gd": -5,
+       "gf": 27,
+       "pts": 23
+      },
+      {
+       "id": "8363",
+       "n": "Al Ettifaq",
+       "p": 16,
+       "gd": -3,
+       "gf": 22,
+       "pts": 22
+      },
+      {
+       "id": "131746",
+       "n": "Al Diriyah",
+       "p": 15,
+       "gd": -6,
+       "gf": 13,
+       "pts": 17
+      },
+      {
+       "id": "21829",
+       "n": "Al Khaleej",
+       "p": 15,
+       "gd": -8,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "21827",
+       "n": "Al Fayha",
+       "p": 16,
+       "gd": -6,
+       "gf": 22,
+       "pts": 15
+      },
+      {
+       "id": "21446",
+       "n": "Al Faisaly",
+       "p": 15,
+       "gd": -10,
+       "gf": 19,
+       "pts": 14
+      },
+      {
+       "id": "21964",
+       "n": "Al Hazem",
+       "p": 16,
+       "gd": -9,
+       "gf": 22,
+       "pts": 13
+      },
+      {
+       "id": "21965",
+       "n": "Al Riyadh",
+       "p": 14,
+       "gd": -19,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "18459",
+       "n": "Al Taawoun",
+       "p": 15,
+       "gd": -15,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "13033",
+       "n": "Al Fateh",
+       "p": 16,
+       "gd": -18,
+       "gf": 14,
+       "pts": 9
+      },
+      {
+       "id": "21833",
+       "n": "Abha",
+       "p": 15,
+       "gd": -14,
+       "gf": 9,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top spot",
+    "headline": [
+     "Can Al Hilal",
+     "go top?"
+    ]
    }
   },
   "6": {
@@ -236,14 +393,14 @@
   },
   "8": {
    "league": "sb1279",
-   "event": "7487482",
-   "note": "APS Bomet vs Tusker, 2026-12-17T12:00:00Z",
+   "event": "7487481",
+   "note": "3K FC vs Shabana, 2026-12-17T13:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
+   "tt": "caps",
    "sb": {
-    "hid": "36649",
-    "aid": "12296",
-    "fx": "4447910",
+    "hid": "41015",
+    "aid": "36656",
+    "fx": "4447916",
     "lg": "Kenya Premier League"
    }
   },
@@ -284,19 +441,6 @@
     "aid": "17733",
     "fx": "4448683",
     "lg": "Zambia Super League"
-   }
-  },
-  "12": {
-   "league": "sb18885",
-   "event": "7469724",
-   "note": "Naivas FC vs Nairobi City, 2026-12-17T12:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "36647",
-    "aid": "12290",
-    "fx": "4472847",
-    "lg": "Kenya Super League"
    }
   },
   "14": {
