@@ -26,55 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "2": {
-   "league": "nhl",
-   "event": "401892945",
-   "note": "Vegas Golden Knights vs San Jose Sharks, 2026-12-17T03:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: SJ leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-8-7",
-       "a": "16-18-3"
-      },
-      {
-       "k": "West seed",
-       "h": "3rd",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-2-2",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLL",
-       "a": "LWLWW"
-      }
-     ],
-     "note": "Season series: SJ leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "SJ leads series 1-0"
-    ]
-   }
-  },
   "4": {
    "league": "sb37720",
    "event": "7362272",
@@ -100,15 +51,6 @@
     "fx": "4466434",
     "lg": "Football"
    }
-  },
-  "6": {
-   "league": "nba",
-   "event": null,
-   "multi": "nba",
-   "board": "nba",
-   "boardRank": "nba",
-   "note": "NBA all games, Wednesday, December 16",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "14": {
    "league": "nhl",
