@@ -383,54 +383,6 @@
      "can the Memphis stop it?"
     ]
    }
-  },
-  "20": {
-   "league": "nba",
-   "event": "401910125",
-   "note": "Memphis Grizzlies vs Miami Heat, 2026-12-17T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Grizzlies 18-9, Heat 17-8",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-9",
-       "a": "17-8"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "5th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWW",
-       "a": "WLWWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "18-9 v 17-8"
-    ]
-   }
   }
  },
  "fit": {
