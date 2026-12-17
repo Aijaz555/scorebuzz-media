@@ -26,6 +26,45 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "sb1449",
+   "event": "7432128",
+   "note": "Thanh Hoa vs Hanoi FC, 2026-12-17T10:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "17598",
+    "aid": "17570",
+    "fx": "4452787",
+    "lg": "Vietnam V.League 1"
+   }
+  },
+  "2": {
+   "league": "sb1096",
+   "event": "7371257",
+   "note": "MOIK Baku vs Khankendi, 2026-12-17T10:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "6583",
+    "aid": "43689",
+    "fx": "4449003",
+    "lg": "Football"
+   }
+  },
+  "3": {
+   "league": "sb1096",
+   "event": "7371259",
+   "note": "Zaqatala vs Karvan, 2026-12-17T10:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "25027",
+    "aid": "6576",
+    "fx": "4449006",
+    "lg": "Football"
+   }
+  },
   "4": {
    "league": "sb37720",
    "event": "7362272",
