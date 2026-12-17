@@ -26,6 +26,27 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "uecl",
+   "event": "401915625",
+   "note": "FC Lugano vs Sint-Truidense, 2026-12-17T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
+  },
+  "2": {
+   "league": "uecl",
+   "event": "401915616",
+   "note": "Panathinaikos vs Brighton & Hove Albion, 2026-12-17T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
+  },
+  "3": {
+   "league": "copadelrey",
+   "event": "401938070",
+   "note": "Granada vs Athletic Club, 2026-12-17T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
+  },
   "4": {
    "league": "sb38191",
    "event": "7412772",
@@ -209,19 +230,6 @@
     ]
    }
   },
-  "6": {
-   "league": "sb37950",
-   "event": "7475310",
-   "note": "Al Seeb vs Oman Club, 2026-12-17T15:10:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "13812",
-    "aid": "13822",
-    "fx": "4472897",
-    "lg": "Football"
-   }
-  },
   "7": {
    "league": "knvb",
    "event": "401932627",
@@ -276,6 +284,13 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps"
   },
+  "13": {
+   "league": "uecl",
+   "event": "401915622",
+   "note": "Red Star Belgrade vs Trabzonspor, 2026-12-17T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain"
+  },
   "14": {
    "league": "sb37815",
    "event": "7432881",
@@ -289,6 +304,13 @@
     "lg": "Spain Tercera Rfef - Group 15"
    }
   },
+  "16": {
+   "league": "copadelrey",
+   "event": "401938083",
+   "note": "Real Ávila vs Real Madrid, 2026-12-17T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
+  },
   "17": {
    "league": "sb38102",
    "event": "7385685",
@@ -301,6 +323,13 @@
     "fx": "4469376",
     "lg": "Asia Super Cup Uae / Qatar"
    }
+  },
+  "18": {
+   "league": "uecl",
+   "event": "401915627",
+   "note": "AS Monaco vs Lincoln Red Imps, 2026-12-17T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps"
   }
  },
  "fit": {
@@ -1424,6 +1453,7 @@
   "38010": "7487750:0",
   "38024": "7470000:1",
   "38039": "7487230:1",
+  "38040": "7508469:1",
   "38041": "7469986:1 7469987:1",
   "38052": "7461016:1 7461017:0",
   "38053": "7461059:0",
