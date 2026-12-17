@@ -83,6 +83,50 @@
    "note": "Minnesota Frost vs Vancouver Goldeneyes, 2026-12-18T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
+  "3": {
+   "league": "ncaab",
+   "event": "401909691",
+   "note": "Duke Blue Devils vs Grambling Tigers, 2026-12-18T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Duke have won six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "9-2",
+       "a": "6-5"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "W6",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "WLLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Six wins in a row",
+     "can the Grambling stop it?"
+    ]
+   }
+  },
   "4": {
    "league": "nhl",
    "event": "401892946",
@@ -180,13 +224,6 @@
      "NJ leads series 1-0"
     ]
    }
-  },
-  "6": {
-   "league": "tacapt",
-   "event": "401931837",
-   "note": "Benfica vs Tondela, 2026-12-17T20:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps"
   },
   "7": {
    "league": "nhl",
@@ -1760,7 +1797,7 @@
   "5229": "wsl:9",
   "19256": "ileague:9",
   "29982": "ven:6",
-  "37672": "uecl:6",
+  "37672": "uecl:7",
   "37675": "knvb:9",
   "37677": "uwcl:5",
   "37684": "tacapt:9",
