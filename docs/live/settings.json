@@ -26,54 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "nba",
-   "event": "401910126",
-   "note": "New Orleans Pelicans vs New York Knicks, 2026-12-17T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Pelicans 8-19, Knicks 14-12",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-19",
-       "a": "14-12"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "12th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWL",
-       "a": "LLWLW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "8-19 v 14-12"
-    ]
-   }
-  },
   "2": {
    "league": "nhl",
    "event": "401892945",
