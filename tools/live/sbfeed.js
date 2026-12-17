@@ -92,13 +92,13 @@ function markSeen(rows) {
 // stream is started for it and one that is running stops after the usual grace.
 // A game the feed has already shown in play with a live tracker (this run saw it, or settings list it with 1) that drops back to
 // "not started" is the feed going wrong for a while (17 Dec 2026: Slots 2, 3, 9, 14 were stopped mid-game that way): it
-// counts as in play until 2.5 hours after kick-off. A game never seen in play gets 45 minutes past kick-off (was 30) before
+// counts as in play until 2.5 hours after kick-off. A game never seen in play gets 90 minutes past kick-off (was 30) before
 // it is written off, for late kick-offs (17 Dec: Gor Mahia-Ulinzi Stars).
 function wasIn(r) { return !!seen[r.i] || (((learned[r.l] || {}).g || {})[String(r.i)] === 1); }
 function dead(r) {
   const late = Date.now() - r.k * 1000;
   if (r.s === 'pre' && wasIn(r)) return late > 150 * 60000 ? 'no live data' : '';
-  if (r.s === 'pre' && late > 45 * 60000) return 'no live data';
+  if (r.s === 'pre' && late > 90 * 60000) return 'no live data';
   if (r.s === 'in' && !r.p && late > 20 * 60000 && !seen[r.i] && ((learned[r.l] || {}).g || {})[r.i] !== 1) return 'no tracker';
   return '';
 }
