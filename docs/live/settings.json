@@ -580,21 +580,13 @@
  "reload": 81,
  "sitePreview": [
   "1",
-  "4",
-  "5",
   "6",
-  "7",
-  "8",
-  "9",
   "10",
   "11",
   "12",
   "13",
-  "14",
   "15",
   "16",
-  "17",
-  "20",
   "main"
  ],
  "sitePreviewNote_16dec": "Hourly manager, 16 Dec 2026 19:10 UTC: slots 2, 3, 18, 19 left out (built-in pitch before kick-off) because scorebuzz.net now shows a two-column page when embedded, so the cropped preview slides sat off-centre with a match list beside them. Delete both keys once CROP_PRE in center.html fits the new page.",
@@ -1777,5 +1769,6 @@
   "38041": "gua:9",
   "38057": "copachi:9",
   "38239": "aleague:9"
- }
+ },
+ "sitePreviewNote_17dec": "17 Dec 2026: slots 4, 5, 7, 8, 9, 14, 17, 20 left out too: the same off-centre preview slides showed on NHL pages."
 }
