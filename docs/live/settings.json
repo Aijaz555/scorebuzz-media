@@ -92,42 +92,159 @@
    }
   },
   "6": {
-   "league": "sb1252",
-   "event": "7470270",
-   "note": "PSM Makassar vs Garudayaksa, 2026-12-17T08:30:00Z",
+   "league": "sb1449",
+   "event": "7433023",
+   "note": "Cong An Ha Noi vs Hai Phong, 2026-12-17T12:15:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
+   "tt": "caps",
    "sb": {
-    "hid": "11434",
-    "aid": "42789",
-    "fx": "4441657",
-    "lg": "Indonesia Super League"
+    "hid": "24202",
+    "aid": "17579",
+    "fx": "4452789",
+    "lg": "Vietnam V.League 1"
    }
   },
   "7": {
-   "league": "sb19262",
-   "event": "7487479",
-   "note": "Ngada vs Persekabpas P., 2026-12-17T08:30:00Z",
+   "league": "isl",
+   "event": "401925385",
+   "note": "Mumbai City FC vs Mohun Bagan Super Giant, 2026-12-17T11:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
-   "sb": {
-    "hid": "45446",
-    "aid": "45447",
-    "fx": "4468882",
-    "lg": "Indonesia Liga Nusantara"
+   "angle": {
+    "tag": "Top spot",
+    "strap": "Mohun Bagan go top with a win",
+    "mod": {
+     "type": "table",
+     "title": "Indian Super League · as it stands",
+     "h": "18002",
+     "a": "20774",
+     "rows": [
+      {
+       "id": "18851",
+       "n": "Bengaluru",
+       "p": 7,
+       "gd": 8,
+       "gf": 13,
+       "pts": 19
+      },
+      {
+       "id": "20774",
+       "n": "Mohun Bagan",
+       "p": 9,
+       "gd": 4,
+       "gf": 13,
+       "pts": 19
+      },
+      {
+       "id": "18004",
+       "n": "NorthEast",
+       "p": 10,
+       "gd": 10,
+       "gf": 17,
+       "pts": 18
+      },
+      {
+       "id": "18000",
+       "n": "Chennaiyin",
+       "p": 10,
+       "gd": 9,
+       "gf": 18,
+       "pts": 18
+      },
+      {
+       "id": "18003",
+       "n": "GOA",
+       "p": 9,
+       "gd": 4,
+       "gf": 17,
+       "pts": 15
+      },
+      {
+       "id": "131703",
+       "n": "SC Delhi",
+       "p": 9,
+       "gd": 3,
+       "gf": 15,
+       "pts": 13
+      },
+      {
+       "id": "17997",
+       "n": "Kerala",
+       "p": 8,
+       "gd": 3,
+       "gf": 11,
+       "pts": 13
+      },
+      {
+       "id": "18894",
+       "n": "Punjab FC",
+       "p": 8,
+       "gd": -1,
+       "gf": 9,
+       "pts": 12
+      },
+      {
+       "id": "8897",
+       "n": "East Bengal",
+       "p": 7,
+       "gd": 6,
+       "gf": 16,
+       "pts": 10
+      },
+      {
+       "id": "8896",
+       "n": "Churchill",
+       "p": 9,
+       "gd": -13,
+       "gf": 9,
+       "pts": 7
+      },
+      {
+       "id": "17998",
+       "n": "Odisha",
+       "p": 7,
+       "gd": -6,
+       "gf": 8,
+       "pts": 2
+      },
+      {
+       "id": "18002",
+       "n": "Mumbai City ",
+       "p": 8,
+       "gd": -10,
+       "gf": 4,
+       "pts": 2
+      },
+      {
+       "id": "22069",
+       "n": "Inter Kashi",
+       "p": 9,
+       "gd": -17,
+       "gf": 5,
+       "pts": 2
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top spot",
+    "headline": [
+     "Can Mohun Bagan",
+     "go top?"
+    ]
    }
   },
   "8": {
-   "league": "sb19262",
-   "event": "7487453",
-   "note": "Pasuruan United vs Persikutim, 2026-12-17T08:30:00Z",
+   "league": "sb1279",
+   "event": "7487482",
+   "note": "APS Bomet vs Tusker, 2026-12-17T12:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "tt": "plain",
    "sb": {
-    "hid": "45450",
-    "aid": "45451",
-    "fx": "4468883",
-    "lg": "Indonesia Liga Nusantara"
+    "hid": "36649",
+    "aid": "12296",
+    "fx": "4447910",
+    "lg": "Kenya Premier League"
    }
   },
   "9": {
@@ -170,42 +287,42 @@
    }
   },
   "12": {
-   "league": "sb19262",
-   "event": "7487059",
-   "note": "Pesik vs Persikota Tangerang, 2026-12-17T08:30:00Z",
+   "league": "sb18885",
+   "event": "7469724",
+   "note": "Naivas FC vs Nairobi City, 2026-12-17T12:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
+   "tt": "plain",
    "sb": {
-    "hid": "11419",
-    "aid": "11398",
-    "fx": "4468888",
-    "lg": "Indonesia Liga Nusantara"
+    "hid": "36647",
+    "aid": "12290",
+    "fx": "4472847",
+    "lg": "Kenya Super League"
    }
   },
   "14": {
-   "league": "sb19262",
-   "event": "7487455",
-   "note": "Persibo Bojonegoro vs Putra Sang Fajar, 2026-12-17T08:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "11382",
-    "aid": "45444",
-    "fx": "4468885",
-    "lg": "Indonesia Liga Nusantara"
-   }
-  },
-  "15": {
-   "league": "sb19262",
-   "event": "7487456",
-   "note": "Persinab Nabire vs Persipani Paniai, 2026-12-17T08:30:00Z",
+   "league": "sb2485",
+   "event": "7511130",
+   "note": "BUL vs Maroons, 2026-12-17T13:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
    "sb": {
-    "hid": "45448",
-    "aid": "45445",
-    "fx": "4468886",
-    "lg": "Indonesia Liga Nusantara"
+    "hid": "25301",
+    "aid": "25318",
+    "fx": "4453787",
+    "lg": "Football"
+   }
+  },
+  "15": {
+   "league": "sb18869",
+   "event": "7456480",
+   "note": "El Daklyeh vs La Viena, 2026-12-17T12:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "8899",
+    "aid": "34497",
+    "fx": "4415402",
+    "lg": "Egypt Division 2 A"
    }
   },
   "17": {
