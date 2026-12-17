@@ -26,45 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "sb1279",
-   "event": "7487484",
-   "note": "Gor Mahia vs Ulinzi Stars, 2026-12-17T16:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "12287",
-    "aid": "12297",
-    "fx": "4447919",
-    "lg": "Kenya Premier League"
-   }
-  },
-  "2": {
-   "league": "sb1094",
-   "event": "7136131",
-   "note": "Qarabag vs Kapaz, 2026-12-17T14:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "6573",
-    "aid": "6561",
-    "fx": "4422884",
-    "lg": "Azerbaijan Premier League"
-   }
-  },
-  "3": {
-   "league": "sb2461",
-   "event": "7511134",
-   "note": "Borough vs Golden Dream, 2026-12-17T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "43595",
-    "aid": "45316",
-    "fx": "4476820",
-    "lg": "Football"
-   }
-  },
   "4": {
    "league": "sb38191",
    "event": "7412772",
@@ -268,17 +229,24 @@
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps"
   },
+  "8": {
+   "league": "tacapt",
+   "event": "401931828",
+   "note": "Uniao Leiria vs FC Porto, 2026-12-17T19:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain"
+  },
   "9": {
-   "league": "sb1155",
-   "event": "7433157",
-   "note": "Canon Yaounde vs Union SA, 2026-12-17T14:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "sb1344",
+   "event": "7196977",
+   "note": "Wisla Plock vs Lech Poznan, 2026-12-17T19:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps",
    "sb": {
-    "hid": "7872",
-    "aid": "41630",
-    "fx": "4464169",
-    "lg": "Cameroon Elite One"
+    "hid": "14211",
+    "aid": "14065",
+    "fx": "4371207",
+    "lg": "Poland Ekstraklasa"
    }
   },
   "10": {
@@ -307,19 +275,6 @@
    "note": "FC Andorra vs Tenerife, 2026-12-17T18:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps"
-  },
-  "14": {
-   "league": "sb2461",
-   "event": "7511133",
-   "note": "Black Man Warrior vs Watanga, 2026-12-17T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "41418",
-    "aid": "22944",
-    "fx": "4476819",
-    "lg": "Football"
-   }
   },
   "17": {
    "league": "sb38102",
