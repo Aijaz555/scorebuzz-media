@@ -1,14 +1,4 @@
 {
- "401892713": {
-  "slot": "9",
-  "league": "nhl",
-  "game": "Penguins v Senators",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/penguins-vs-senators-401892713/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 80)",
-  "at": "2026-11-15T02:41:02+00:00"
- },
  "401909983": {
   "slot": "13",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 83)",
   "at": "2026-12-18T02:31:35+00:00"
+ },
+ "401891810": {
+  "slot": "13",
+  "league": "nhl",
+  "game": "Senators v Blackhawks",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/senators-vs-blackhawks-401891810/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-18T19:31:13+00:00"
  }
 }
