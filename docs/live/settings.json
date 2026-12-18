@@ -84,54 +84,6 @@
     ]
    }
   },
-  "12": {
-   "league": "nhl",
-   "event": "401892952",
-   "note": "Edmonton Oilers vs Dallas Stars, 2026-12-18T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Oilers 24-8-4, Stars 20-10-2",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "24-8-4",
-       "a": "20-10-2"
-      },
-      {
-       "k": "West seed",
-       "h": "2nd",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3-0",
-       "a": "6-4-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "LWWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "20-10-2 v 24-8-4",
-     "5th v 2nd in the West"
-    ]
-   }
-  },
   "13": {
    "league": "nfl",
    "event": "401873124",
