@@ -942,55 +942,6 @@
     ]
    }
   },
-  "13": {
-   "league": "nhl",
-   "event": "401891810",
-   "note": "Ottawa Senators vs Chicago Blackhawks, 2026-12-18T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Blackhawks have lost six in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "22-9-5",
-       "a": "12-20-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "15th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L6"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-2-2",
-       "a": "4-6-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLL",
-       "a": "LLLLL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Six defeats in a row",
-     "can the Blackhawks end it?"
-    ]
-   }
-  },
   "14": {
    "league": "cdf",
    "event": "401937569",
