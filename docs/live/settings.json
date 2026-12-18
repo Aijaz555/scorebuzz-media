@@ -28,44 +28,40 @@
  "slots": {
   "1": {
    "league": "ncaab",
-   "event": "401920927",
-   "note": "Nebraska Cornhuskers vs Mount St. Mary's Mountaineers, 2026-12-18T00:00:00Z",
+   "event": "401909691",
+   "note": "Duke Blue Devils vs Grambling Tigers, 2026-12-18T01:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "sbtrk": 0,
    "angle": {
-    "tag": "College Basketball",
-    "strap": "Nebraska 10-1, Mount St. Mary's 3-8",
+    "tag": "Winning run",
+    "strap": "Duke have won six in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "10-1",
-       "a": "3-8"
+       "h": "9-2",
+       "a": "6-5"
       },
       {
        "k": "Conf. seed",
-       "h": "11th",
-       "a": "8th"
+       "h": "5th",
+       "a": "2nd"
       },
       {
        "k": "Streak",
-       "h": "W3",
-       "a": "L2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "LLWLL"
+       "h": "W6",
+       "a": "W2"
       }
      ]
     }
    },
    "th": {
-    "tag": "College Basketball",
+    "tag": "Winning run",
     "headline": [
-     "10-1 v 3-8"
+     "Six wins in a row",
+     "can Grambling stop it?"
     ]
    }
   },
