@@ -1195,172 +1195,46 @@
    "tt": "caps"
   },
   "15": {
-   "league": "bundesliga2",
-   "event": "401885015",
-   "note": "1. FC Nürnberg vs VfL Osnabruck, 2026-12-18T17:30:00Z",
+   "league": "ncaab",
+   "event": "401921828",
+   "note": "Vanderbilt Commodores vs Southern Indiana Screaming Eagles, 2026-12-18T22:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
+   "sbtrk": 0,
    "angle": {
-    "tag": "Relegation fight",
-    "strap": "Osnabruck can leave the bottom three with a win",
+    "tag": "Winning run",
+    "strap": "Vanderbilt have won eleven in a row",
     "mod": {
-     "type": "table",
-     "title": "2. Bundesliga · as it stands",
-     "h": "269",
-     "a": "7013",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "129",
-       "n": "Hertha",
-       "p": 15,
-       "gd": 24,
-       "gf": 37,
-       "pts": 39
+       "k": "Record",
+       "h": "11-0",
+       "a": "4-8"
       },
       {
-       "id": "10382",
-       "n": "Magdeburg",
-       "p": 15,
-       "gd": 16,
-       "gf": 33,
-       "pts": 30
+       "k": "Conf. seed",
+       "h": "2nd",
+       "a": "7th"
       },
       {
-       "id": "138",
-       "n": "Wolfsburg",
-       "p": 15,
-       "gd": 12,
-       "gf": 32,
-       "pts": 26
+       "k": "Streak",
+       "h": "W11",
+       "a": "W2"
       },
       {
-       "id": "130",
-       "n": "Kaiserslautern",
-       "p": 15,
-       "gd": 1,
-       "gf": 17,
-       "pts": 26
-      },
-      {
-       "id": "269",
-       "n": "1. FC Nürnberg",
-       "p": 15,
-       "gd": 8,
-       "gf": 30,
-       "pts": 25
-      },
-      {
-       "id": "121",
-       "n": "Bochum",
-       "p": 15,
-       "gd": 2,
-       "gf": 20,
-       "pts": 23
-      },
-      {
-       "id": "2506",
-       "n": "Bielefeld",
-       "p": 15,
-       "gd": 1,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "7017",
-       "n": "D Dresden",
-       "p": 15,
-       "gd": -1,
-       "gf": 22,
-       "pts": 19
-      },
-      {
-       "id": "270",
-       "n": "St. Pauli",
-       "p": 15,
-       "gd": -1,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "6418",
-       "n": "Heidenheim",
-       "p": 15,
-       "gd": -4,
-       "gf": 26,
-       "pts": 19
-      },
-      {
-       "id": "2428",
-       "n": "Hannover",
-       "p": 15,
-       "gd": -8,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "3067",
-       "n": "E Braunschweig",
-       "p": 15,
-       "gd": 0,
-       "gf": 23,
-       "pts": 18
-      },
-      {
-       "id": "7884",
-       "n": "Holstein Kiel",
-       "p": 15,
-       "gd": 2,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "3812",
-       "n": "Darmstadt",
-       "p": 15,
-       "gd": -11,
-       "gf": 14,
-       "pts": 16
-      },
-      {
-       "id": "123",
-       "n": "Cottbus",
-       "p": 15,
-       "gd": -9,
-       "gf": 21,
-       "pts": 14
-      },
-      {
-       "id": "7013",
-       "n": "Osnabruck",
-       "p": 15,
-       "gd": -6,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "3070",
-       "n": "Greuther Furth",
-       "p": 15,
-       "gd": -10,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "4471",
-       "n": "Karlsruher",
-       "p": 15,
-       "gd": -16,
-       "gf": 17,
-       "pts": 12
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LLLWW"
       }
      ]
     }
    },
    "th": {
-    "tag": "Relegation fight",
+    "tag": "Winning run",
     "headline": [
-     "Can Osnabruck",
-     "climb out?"
+     "Eleven wins in a row",
+     "can the Southern Indiana stop it?"
     ]
    }
   },
