@@ -30,7 +30,7 @@
    "league": "nba",
    "event": "401910144",
    "note": "San Antonio Spurs vs Chicago Bulls, 2026-12-19T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
     "tag": "Winning run",
     "strap": "Spurs have won six in a row",
@@ -76,6 +76,54 @@
    }
   },
   "3": {
+   "league": "nba",
+   "event": "401910138",
+   "note": "Detroit Pistons vs Cleveland Cavaliers, 2026-12-19T00:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Pistons 15-11, Cavaliers 11-16",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-11",
+       "a": "11-16"
+      },
+      {
+       "k": "East seed",
+       "h": "5th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "2-8"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLLL",
+       "a": "LLLLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "11-16 v 15-11",
+     "9th v 5th in the East"
+    ]
+   }
+  },
+  "4": {
    "league": "nhl",
    "event": "401892954",
    "note": "Buffalo Sabres vs Montreal Canadiens, 2026-12-19T00:30:00Z",
@@ -279,6 +327,49 @@
     ]
    }
   },
+  "9": {
+   "league": "ncaaf",
+   "event": "401874295",
+   "note": "BYU Cougars vs Indiana Hoosiers, 2026-12-19T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "NCAAF",
+    "strap": "BYU 10-2, Indiana 11-2",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-2",
+       "a": "11-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWW",
+       "a": "WWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NCAAF",
+    "headline": [
+     "11-2 v 10-2"
+    ]
+   }
+  },
   "10": {
    "league": "nhl",
    "event": "401892956",
@@ -376,6 +467,55 @@
     ]
    }
   },
+  "12": {
+   "league": "nba",
+   "event": "401910137",
+   "note": "Brooklyn Nets vs Orlando Magic, 2026-12-19T00:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: ORL leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "9-17",
+       "a": "13-12"
+      },
+      {
+       "k": "East seed",
+       "h": "12th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWL",
+       "a": "WLWWL"
+      }
+     ],
+     "note": "Season series: ORL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "ORL leads series 1-0"
+    ]
+   }
+  },
   "13": {
    "league": "nhl",
    "event": "401892957",
@@ -426,149 +566,9 @@
   },
   "14": {
    "league": "nba",
-   "event": "401910137",
-   "note": "Brooklyn Nets vs Orlando Magic, 2026-12-19T00:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: ORL leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-17",
-       "a": "13-12"
-      },
-      {
-       "k": "East seed",
-       "h": "12th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWL",
-       "a": "WLWWL"
-      }
-     ],
-     "note": "Season series: ORL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "ORL leads series 1-0"
-    ]
-   }
-  },
-  "15": {
-   "league": "ncaaf",
-   "event": "401874295",
-   "note": "BYU Cougars vs Indiana Hoosiers, 2026-12-19T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "BYU 10-2, Indiana 11-2",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-2",
-       "a": "11-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "WWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "11-2 v 10-2"
-    ]
-   }
-  },
-  "16": {
-   "league": "nba",
-   "event": "401910133",
-   "note": "Charlotte Hornets vs Oklahoma City Thunder, 2026-12-19T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Hornets 8-17, Thunder 14-12",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-17",
-       "a": "14-12"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "14th",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWW",
-       "a": "LLWWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "14-12 v 8-17"
-    ]
-   }
-  },
-  "17": {
-   "league": "nba",
    "event": "401910142",
    "note": "Minnesota Timberwolves vs Los Angeles Lakers, 2026-12-19T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
     "tag": "Season series",
     "strap": "Season series: LAL lead series 1-0",
@@ -613,7 +613,7 @@
     ]
    }
   },
-  "18": {
+  "15": {
    "league": "nba",
    "event": "401910136",
    "note": "Boston Celtics vs Utah Jazz, 2026-12-19T00:30:00Z",
@@ -662,51 +662,51 @@
     ]
    }
   },
-  "19": {
+  "16": {
    "league": "nba",
-   "event": "401910138",
-   "note": "Detroit Pistons vs Cleveland Cavaliers, 2026-12-19T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "event": "401910133",
+   "note": "Charlotte Hornets vs Oklahoma City Thunder, 2026-12-19T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
     "tag": "NBA",
-    "strap": "Pistons 15-11, Cavaliers 11-16",
+    "strap": "Hornets 8-17, Thunder 14-12",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "15-11",
-       "a": "11-16"
+       "h": "8-17",
+       "a": "14-12"
       },
       {
-       "k": "East seed",
-       "h": "5th",
+       "k": "Conf. seed",
+       "h": "14th",
        "a": "9th"
       },
       {
        "k": "Streak",
-       "h": "L3",
-       "a": "W1"
+       "h": "W3",
+       "a": "W3"
       },
       {
        "k": "Last 10",
-       "h": "5-5",
-       "a": "2-8"
+       "h": "4-6",
+       "a": "4-6"
       },
       {
        "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LLLLW"
+       "h": "LLWWW",
+       "a": "LLWWW"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
     "tag": "NBA",
     "headline": [
-     "11-16 v 15-11",
-     "9th v 5th in the East"
+     "14-12 v 8-17"
     ]
    }
   },
@@ -1510,7 +1510,7 @@
   ],
   "manualLeadMinutes": 60,
   "goLiveOut": {
-   "UC1sD0qi1KiGkClI11V7yKig": "2026-12-18T08:00:00Z"
+   "UC1sD0qi1KiGkClI11V7yKig": "2026-12-19T08:00:00Z"
   },
   "manualGoLiveNote_7dec": "Owner, 7 Dec 2026: slots listed in manualGoLive have YouTube Auto-start off in LiveReacting. They start 60 min before kick-off and wait on YouTube; the owner sets Vertical canvas > Fit to phone width and clicks Go Live. yt_golive.yml puts any still waiting live 15 min before kick-off. Add a slot only after its Auto-start is off in LiveReacting.",
   "titleTest": {
