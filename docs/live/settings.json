@@ -222,16 +222,189 @@
    }
   },
   "3": {
-   "league": "sb1260",
-   "event": "7433618",
-   "note": "H. Akko vs MS Kafr Qasim, 2026-12-18T13:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "league": "seriea",
+   "event": "401875016",
+   "note": "Frosinone vs Lazio, 2026-12-18T17:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
-   "sb": {
-    "hid": "11645",
-    "aid": "22950",
-    "fx": "4373120",
-    "lg": "Israel Leumit League"
+   "angle": {
+    "tag": "Serie A",
+    "strap": "6th v 1st in the Serie A",
+    "mod": {
+     "type": "table",
+     "title": "Serie A · as it stands",
+     "h": "4057",
+     "a": "112",
+     "rows": [
+      {
+       "id": "112",
+       "n": "Lazio",
+       "p": 15,
+       "gd": 21,
+       "gf": 34,
+       "pts": 39
+      },
+      {
+       "id": "110",
+       "n": "Inter Milan",
+       "p": 15,
+       "gd": 19,
+       "gf": 43,
+       "pts": 34
+      },
+      {
+       "id": "103",
+       "n": "Milan",
+       "p": 15,
+       "gd": 16,
+       "gf": 31,
+       "pts": 34
+      },
+      {
+       "id": "104",
+       "n": "AS Roma",
+       "p": 15,
+       "gd": 27,
+       "gf": 41,
+       "pts": 33
+      },
+      {
+       "id": "2572",
+       "n": "Como",
+       "p": 15,
+       "gd": 12,
+       "gf": 25,
+       "pts": 32
+      },
+      {
+       "id": "4057",
+       "n": "Frosinone",
+       "p": 15,
+       "gd": 9,
+       "gf": 35,
+       "pts": 27
+      },
+      {
+       "id": "111",
+       "n": "Juventus",
+       "p": 15,
+       "gd": 7,
+       "gf": 24,
+       "pts": 24
+      },
+      {
+       "id": "107",
+       "n": "Bologna",
+       "p": 15,
+       "gd": 2,
+       "gf": 19,
+       "pts": 22
+      },
+      {
+       "id": "105",
+       "n": "Atalanta",
+       "p": 15,
+       "gd": 1,
+       "gf": 28,
+       "pts": 22
+      },
+      {
+       "id": "114",
+       "n": "Napoli",
+       "p": 15,
+       "gd": 4,
+       "gf": 20,
+       "pts": 20
+      },
+      {
+       "id": "3263",
+       "n": "Genoa",
+       "p": 15,
+       "gd": -10,
+       "gf": 15,
+       "pts": 17
+      },
+      {
+       "id": "2925",
+       "n": "Cagliari",
+       "p": 15,
+       "gd": -10,
+       "gf": 11,
+       "pts": 17
+      },
+      {
+       "id": "239",
+       "n": "Torino",
+       "p": 15,
+       "gd": -4,
+       "gf": 21,
+       "pts": 16
+      },
+      {
+       "id": "4007",
+       "n": "Monza",
+       "p": 15,
+       "gd": -6,
+       "gf": 24,
+       "pts": 16
+      },
+      {
+       "id": "113",
+       "n": "Lecce",
+       "p": 15,
+       "gd": -14,
+       "gf": 14,
+       "pts": 13
+      },
+      {
+       "id": "109",
+       "n": "Fiorentina",
+       "p": 15,
+       "gd": -11,
+       "gf": 20,
+       "pts": 12
+      },
+      {
+       "id": "3997",
+       "n": "Sassuolo",
+       "p": 15,
+       "gd": -15,
+       "gf": 18,
+       "pts": 12
+      },
+      {
+       "id": "115",
+       "n": "Parma",
+       "p": 15,
+       "gd": -15,
+       "gf": 11,
+       "pts": 11
+      },
+      {
+       "id": "17530",
+       "n": "Venezia",
+       "p": 15,
+       "gd": -16,
+       "gf": 10,
+       "pts": 11
+      },
+      {
+       "id": "118",
+       "n": "Udinese",
+       "p": 15,
+       "gd": -17,
+       "gf": 16,
+       "pts": 9
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Serie A",
+    "headline": [
+     "6th v 1st",
+     "12 points apart"
+    ]
    }
   },
   "4": {
@@ -261,172 +434,172 @@
    }
   },
   "6": {
-   "league": "ksa",
-   "event": "401900849",
-   "note": "Al Khaleej vs Al Diriyah, 2026-12-18T13:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "tur",
+   "event": "401888363",
+   "note": "Amed SFK vs Goztepe, 2026-12-18T17:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps",
    "angle": {
-    "tag": "Saudi Pro League",
-    "strap": "11th v 10th in the Saudi Pro League",
+    "tag": "Turkish Süper Lig",
+    "strap": "4th v 10th in the Turkish Süper Lig",
     "mod": {
      "type": "table",
-     "title": "Saudi Pro League · as it stands",
-     "h": "21829",
-     "a": "131746",
+     "title": "Turkish Süper Lig · as it stands",
+     "h": "132335",
+     "a": "789",
      "rows": [
       {
-       "id": "929",
-       "n": "Al Hilal",
+       "id": "432",
+       "n": "Galatasaray",
        "p": 15,
-       "gd": 29,
-       "gf": 41,
-       "pts": 40
-      },
-      {
-       "id": "817",
-       "n": "Al Nassr",
-       "p": 16,
-       "gd": 20,
+       "gd": 18,
        "gf": 37,
-       "pts": 40
+       "pts": 38
       },
       {
-       "id": "22022",
-       "n": "Al Qadsiah",
-       "p": 16,
-       "gd": 27,
-       "gf": 42,
-       "pts": 37
-      },
-      {
-       "id": "8346",
-       "n": "Al Ahli",
-       "p": 16,
-       "gd": 16,
-       "gf": 40,
+       "id": "997",
+       "n": "Trabzonspor",
+       "p": 15,
+       "gd": 21,
+       "gf": 32,
        "pts": 34
       },
       {
-       "id": "2276",
-       "n": "Al Ittihad",
+       "id": "1895",
+       "n": "Besiktas",
        "p": 15,
-       "gd": 13,
-       "gf": 27,
+       "gd": 19,
+       "gf": 37,
        "pts": 32
       },
       {
-       "id": "793",
-       "n": "Al Shabab",
+       "id": "132335",
+       "n": "Amed SFK",
        "p": 15,
-       "gd": 8,
-       "gf": 27,
-       "pts": 23
+       "gd": 16,
+       "gf": 35,
+       "pts": 30
       },
       {
-       "id": "130899",
-       "n": "Neom SC",
-       "p": 16,
-       "gd": 3,
-       "gf": 21,
-       "pts": 23
+       "id": "436",
+       "n": "Fenerbahce",
+       "p": 15,
+       "gd": 24,
+       "gf": 39,
+       "pts": 27
       },
       {
-       "id": "22028",
-       "n": "Al Kholood",
-       "p": 16,
-       "gd": -5,
-       "gf": 27,
-       "pts": 23
+       "id": "6870",
+       "n": "Kasimpasa",
+       "p": 15,
+       "gd": 7,
+       "gf": 23,
+       "pts": 27
       },
       {
-       "id": "8363",
-       "n": "Al Ettifaq",
-       "p": 16,
-       "gd": -3,
+       "id": "995",
+       "n": "Kocaelispor",
+       "p": 15,
+       "gd": 6,
+       "gf": 20,
+       "pts": 27
+      },
+      {
+       "id": "7914",
+       "n": "Istanbul BB",
+       "p": 15,
+       "gd": 6,
+       "gf": 30,
+       "pts": 24
+      },
+      {
+       "id": "7656",
+       "n": "Caykur Rizespor",
+       "p": 15,
+       "gd": 1,
        "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "789",
+       "n": "Goztepe",
+       "p": 15,
+       "gd": 5,
+       "gf": 27,
        "pts": 22
       },
       {
-       "id": "131746",
-       "n": "Al Diriyah",
+       "id": "132334",
+       "n": "Çorum FK",
        "p": 15,
-       "gd": -6,
-       "gf": 13,
-       "pts": 17
-      },
-      {
-       "id": "21829",
-       "n": "Al Khaleej",
-       "p": 15,
-       "gd": -8,
-       "gf": 18,
+       "gd": -10,
+       "gf": 23,
        "pts": 16
       },
       {
-       "id": "21827",
-       "n": "Al Fayha",
-       "p": 16,
-       "gd": -6,
-       "gf": 22,
+       "id": "996",
+       "n": "Genclerbirli",
+       "p": 15,
+       "gd": -11,
+       "gf": 15,
        "pts": 15
       },
       {
-       "id": "21446",
-       "n": "Al Faisaly",
+       "id": "19267",
+       "n": "Erzurum",
        "p": 15,
-       "gd": -10,
-       "gf": 19,
+       "gd": -12,
+       "gf": 12,
+       "pts": 15
+      },
+      {
+       "id": "7648",
+       "n": "Konyaspor",
+       "p": 15,
+       "gd": -9,
+       "gf": 13,
        "pts": 14
       },
       {
-       "id": "21964",
-       "n": "Al Hazem",
-       "p": 16,
-       "gd": -9,
-       "gf": 22,
-       "pts": 13
-      },
-      {
-       "id": "21965",
-       "n": "Al Riyadh",
+       "id": "9078",
+       "n": "Alanyaspor",
        "p": 15,
-       "gd": -21,
+       "gd": -12,
        "gf": 13,
        "pts": 13
       },
       {
-       "id": "18459",
-       "n": "Al Taawoun",
+       "id": "11429",
+       "n": "Samsunspor",
        "p": 15,
-       "gd": -15,
-       "gf": 9,
-       "pts": 9
+       "gd": -17,
+       "gf": 19,
+       "pts": 13
       },
       {
-       "id": "13033",
-       "n": "Al Fateh",
-       "p": 16,
-       "gd": -18,
-       "gf": 14,
-       "pts": 9
+       "id": "20070",
+       "n": "Gaziantep",
+       "p": 15,
+       "gd": -16,
+       "gf": 11,
+       "pts": 8
       },
       {
-       "id": "21833",
-       "n": "Abha",
-       "p": 16,
-       "gd": -15,
-       "gf": 9,
-       "pts": 5
+       "id": "20729",
+       "n": "Eyupspor",
+       "p": 15,
+       "gd": -36,
+       "gf": 4,
+       "pts": 4
       }
      ]
     }
    },
    "th": {
-    "tag": "Saudi Pro League",
+    "tag": "Turkish Süper Lig",
     "headline": [
-     "11th v 10th",
-     "1 point apart"
+     "4th v 10th",
+     "8 points apart"
     ]
    }
   },
@@ -552,15 +725,15 @@
    }
   },
   "15": {
-   "league": "sb2485",
-   "event": "7511387",
-   "note": "Kataka vs Kigezi HomeBoyz, 2026-12-18T13:00:00Z",
+   "league": "sb37927",
+   "event": "7374605",
+   "note": "Bristol City U21 vs Cardiff U21, 2026-12-18T14:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
    "sb": {
-    "hid": "45087",
-    "aid": "45086",
-    "fx": "4453790",
+    "hid": "37169",
+    "aid": "37105",
+    "fx": "4438434",
     "lg": "Football"
    }
   }
@@ -1501,7 +1674,7 @@
   "1361": "7398100:1 7398848:1 7399238:1 7406927:1 7406928:1 7431738:1",
   "1365": "7433172:1 7433727:1 7433728:1 7441387:1",
   "1367": "7433175:1 7433501:1 7433502:1 7433503:1 7433678:1 7433679:1 7433680:1 7433681:1 7470319:1",
-  "1368": "7371274:1 7372386:1 7372387:1 7372388:1 7431898:0 7456477:0 7456478:1 7464342:1 7464343:1 7464344:1",
+  "1368": "7372386:1 7372387:1 7372388:1 7431898:0 7456477:0 7456478:1 7464342:1 7464343:1 7464344:1 7469143:1",
   "1370": "7409957:1 7409958:1 7432599:1 7432600:1",
   "1373": "7357469:1 7373116:1 7373117:1 7373118:1 7384147:1",
   "1375": "7373124:1 7373125:1 7373126:1 7373127:1",
