@@ -1931,3 +1931,6 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
 - 18 Dec 2026 04:42 UTC run: nothing DUE. End watch stopped Extra Slot 11 Mammoth-Hurricanes (NHL) 04:47 (~3 min after the final was seen); the planner had nothing to assign, before or after. Streamcheck Slots 6, 15 ok (real frames); Slot 11 showed its custom thumbnail, matchup right. No alerts, prechecks, refusals, restarts or bumps.
   Main thumbnails not tried (API quota out until 18 Dec 08:00 UTC).
   FOR THE 05:42 RUN: still on at 04:48: main boards 6 (NHL) and 15 (NBA), all games final, both end on their planned duration ~05:15. Nothing else assigned.
+- 18 Dec 2026 05:42 UTC run: nothing DUE, nothing live. Boards 6 (NHL) and 15 (NBA) had ended on their planned duration; the planner cleared both slots and had nothing to assign or skip. End watch idle, no prechecks, alerts, thumbnails, refusals, restarts or bumps.
+  Main thumbnails not tried (API quota out until 18 Dec 08:00 UTC).
+  FOR THE 06:42 RUN: all 21 slots free, nothing assigned.
