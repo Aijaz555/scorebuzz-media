@@ -131,7 +131,7 @@ tr.off td{color:#ffffff88}tr.off td.R{color:#ffffff99}
 <body>
 <div class="bgfx"></div><div class="grid"></div>
 <header>
-  <div class="logo">Score<b>Buzz</b></div>
+  <div class="logo">SCORE<b>BUZZ</b>.NET</div>
   <div class="pill" id="pill"><i></i><span id="pillt">LIVE</span></div>
   <div class="hc"><div class="chip acc" id="series">CRICKET</div><div class="chip" id="match"></div><div class="chip num" id="clock"></div></div>
 </header>
@@ -292,9 +292,12 @@ function teamCard(el, c, i, battingId, state) {
   const ls = (c.linescores || []).filter(l => l.score || l.runs || l.wickets);
   const cur = ls.find(l => l.isCurrent) || ls[ls.length - 1];
   const parts = ls.map(l => String(l.runs) + (l.wickets < 10 && l.description !== 'all out' ? '/' + l.wickets : '') + (l.declared ? 'd' : ''));
-  const big = parts.length ? parts.join(' & ') : (state === 'pre' ? '' : 'Yet to bat');
-  const isBat = String(t.id) === String(battingId) && state === 'in';
-  const overs = cur && cur.overs ? `(${cur.overs}${cur.isCurrent ? '' : ''} ov)` : '';
+  // demo 18 Dec 2026: early in an innings ESPN's linescores can be empty or 0/0 while the competitor score already reads "1/0 (0.1/20 ov)"
+  const scoreTxt = String(c.score || '').replace(/\s*\(.*\)\s*$/, '');
+  const big = parts.length ? parts.join(' & ') : scoreTxt ? scoreTxt : (state === 'pre' ? '' : 'Yet to bat');
+  const isBat = state === 'in' && (String(t.id) === String(battingId) || String(c.id) === String(battingId) || !!(c.linescores || []).find(l => l.isCurrent && l.isBatting));
+  const ovm = String(c.score || '').match(/\(([\d.]+)(?:\/\d+)? ov\)/);
+  const overs = cur && cur.overs ? `(${cur.overs} ov)` : ovm ? `(${ovm[1]} ov)` : '';
   const logo = t.logos?.[0]?.href || t.logo || '';
   const sub = cur?.description && cur.description !== '' ? cur.description : (cur?.target ? `Target ${cur.target}` : '');
   const key = big;
