@@ -41,49 +41,6 @@
    "note": "NHL all games, Friday, December 18",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "3": {
-   "league": "ncaab",
-   "event": "401911353",
-   "note": "Florida Gators vs Grand Canyon Lopes, 2026-12-18T23:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "College Basketball",
-    "strap": "Florida 9-2, Grand Canyon 10-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-2",
-       "a": "10-1"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "6th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "WLWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "College Basketball",
-    "headline": [
-     "10-1 v 9-2"
-    ]
-   }
-  },
   "4": {
    "league": "seriea",
    "event": "401874996",
@@ -489,188 +446,99 @@
    }
   },
   "6": {
-   "league": "serieb",
-   "event": "401899484",
-   "note": "Hellas Verona vs Cremonese, 2026-12-18T19:30:00Z",
+   "league": "nba",
+   "event": "401910139",
+   "note": "Toronto Raptors vs Golden State Warriors, 2026-12-19T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
    "angle": {
-    "tag": "Serie B",
-    "strap": "12th v 13th in the Serie B",
+    "tag": "NBA",
+    "strap": "Raptors 10-16, Warriors 14-12",
     "mod": {
-     "type": "table",
-     "title": "Serie B · as it stands",
-     "h": "119",
-     "a": "4050",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "2923",
-       "n": "Palermo",
-       "p": 17,
-       "gd": 17,
-       "gf": 38,
-       "pts": 38
+       "k": "Record",
+       "h": "10-16",
+       "a": "14-12"
       },
       {
-       "id": "2573",
-       "n": "Modena",
-       "p": 17,
-       "gd": 18,
-       "gf": 30,
-       "pts": 36
+       "k": "Conf. seed",
+       "h": "11th",
+       "a": "10th"
       },
       {
-       "id": "3991",
-       "n": "Mantova",
-       "p": 17,
-       "gd": 9,
-       "gf": 28,
-       "pts": 30
+       "k": "Streak",
+       "h": "L3",
+       "a": "L2"
       },
       {
-       "id": "3346",
-       "n": "Ascoli",
-       "p": 17,
-       "gd": 8,
-       "gf": 28,
-       "pts": 27
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "6-4"
       },
       {
-       "id": "4055",
-       "n": "Avellino",
-       "p": 17,
-       "gd": 8,
-       "gf": 27,
-       "pts": 26
-      },
-      {
-       "id": "3988",
-       "n": "Carrarese",
-       "p": 17,
-       "gd": 3,
-       "gf": 20,
-       "pts": 26
-      },
-      {
-       "id": "11139",
-       "n": "Sudtirol",
-       "p": 17,
-       "gd": 0,
-       "gf": 19,
-       "pts": 25
-      },
-      {
-       "id": "3956",
-       "n": "Pisa",
-       "p": 17,
-       "gd": 3,
-       "gf": 25,
-       "pts": 24
-      },
-      {
-       "id": "4059",
-       "n": "Benevento",
-       "p": 17,
-       "gd": 5,
-       "gf": 26,
-       "pts": 23
-      },
-      {
-       "id": "2734",
-       "n": "Sampdoria",
-       "p": 17,
-       "gd": -5,
-       "gf": 20,
-       "pts": 23
-      },
-      {
-       "id": "3337",
-       "n": "Cesena",
-       "p": 17,
-       "gd": 0,
-       "gf": 21,
-       "pts": 22
-      },
-      {
-       "id": "119",
-       "n": "Verona",
-       "p": 17,
-       "gd": 3,
-       "gf": 25,
-       "pts": 21
-      },
-      {
-       "id": "4050",
-       "n": "Cremonese",
-       "p": 17,
-       "gd": 1,
-       "gf": 21,
-       "pts": 21
-      },
-      {
-       "id": "3345",
-       "n": "Arezzo",
-       "p": 17,
-       "gd": -14,
-       "gf": 14,
-       "pts": 21
-      },
-      {
-       "id": "3975",
-       "n": "Juve Stabia",
-       "p": 17,
-       "gd": -3,
-       "gf": 21,
-       "pts": 19
-      },
-      {
-       "id": "3257",
-       "n": "Catanzaro",
-       "p": 17,
-       "gd": -6,
-       "gf": 23,
-       "pts": 19
-      },
-      {
-       "id": "3952",
-       "n": "Padova",
-       "p": 17,
-       "gd": -8,
-       "gf": 17,
-       "pts": 17
-      },
-      {
-       "id": "11137",
-       "n": "Virtus Entella",
-       "p": 17,
-       "gd": -8,
-       "gf": 15,
-       "pts": 14
-      },
-      {
-       "id": "120",
-       "n": "Vicenza",
-       "p": 17,
-       "gd": -15,
-       "gf": 20,
-       "pts": 12
-      },
-      {
-       "id": "2574",
-       "n": "Empoli",
-       "p": 17,
-       "gd": -16,
-       "gf": 18,
-       "pts": 11
+       "k": "Last 5",
+       "h": "WWLLL",
+       "a": "WWWLL"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "Serie B",
+    "tag": "NBA",
     "headline": [
-     "12th v 13th",
-     "level on points"
+     "14-12 v 10-16"
+    ]
+   }
+  },
+  "7": {
+   "league": "nba",
+   "event": "401910135",
+   "note": "Washington Wizards vs New York Knicks, 2026-12-19T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: WSH leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "9-18",
+       "a": "15-12"
+      },
+      {
+       "k": "East seed",
+       "h": "13th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLL",
+       "a": "LWLWW"
+      }
+     ],
+     "note": "Season series: WSH leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "WSH leads series 1-0"
     ]
    }
   },
@@ -899,6 +767,103 @@
     ]
    }
   },
+  "10": {
+   "league": "nhl",
+   "event": "401892956",
+   "note": "Philadelphia Flyers vs Detroit Red Wings, 2026-12-19T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: DET leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-17-6",
+       "a": "12-17-5"
+      },
+      {
+       "k": "East seed",
+       "h": "12th",
+       "a": "16th"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6-0",
+       "a": "3-5-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWW",
+       "a": "LLLWW"
+      }
+     ],
+     "note": "Season series: DET leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "DET leads series 1-0"
+    ]
+   }
+  },
+  "11": {
+   "league": "nhl",
+   "event": "401892955",
+   "note": "New York Rangers vs Nashville Predators, 2026-12-19T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Rangers 18-15-2, Predators 17-10-7",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "18-15-2",
+       "a": "17-10-7"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "8th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-4-1",
+       "a": "4-4-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWL",
+       "a": "LLWWL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "17-10-7 v 18-15-2"
+    ]
+   }
+  },
   "12": {
    "league": "ncaaf",
    "event": "401874406",
@@ -942,6 +907,54 @@
     ]
    }
   },
+  "13": {
+   "league": "nhl",
+   "event": "401892957",
+   "note": "Pittsburgh Penguins vs Seattle Kraken, 2026-12-19T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Penguins 14-18-3, Kraken 15-13-5",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "14-18-3",
+       "a": "15-13-5"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "14th",
+       "a": "12th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-3-1",
+       "a": "3-3-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWL",
+       "a": "LLLWL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "15-13-5 v 14-18-3"
+    ]
+   }
+  },
   "14": {
    "league": "cdf",
    "event": "401937569",
@@ -949,217 +962,51 @@
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps"
   },
-  "15": {
-   "league": "ncaab",
-   "event": "401921828",
-   "note": "Vanderbilt Commodores vs Southern Indiana Screaming Eagles, 2026-12-18T22:00:00Z",
+  "16": {
+   "league": "nba",
+   "event": "401910133",
+   "note": "Charlotte Hornets vs Oklahoma City Thunder, 2026-12-19T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
    "angle": {
-    "tag": "Winning run",
-    "strap": "Vanderbilt have won eleven in a row",
+    "tag": "NBA",
+    "strap": "Hornets 8-17, Thunder 14-12",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "11-0",
-       "a": "4-8"
+       "h": "8-17",
+       "a": "14-12"
       },
       {
        "k": "Conf. seed",
-       "h": "2nd",
-       "a": "7th"
+       "h": "14th",
+       "a": "9th"
       },
       {
        "k": "Streak",
-       "h": "W11",
-       "a": "W2"
+       "h": "W3",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "4-6"
       },
       {
        "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LLLWW"
+       "h": "LLWWW",
+       "a": "LLWWW"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "NBA",
     "headline": [
-     "Eleven wins in a row",
-     "can the Southern Indiana stop it?"
-    ]
-   }
-  },
-  "16": {
-   "league": "bundesliga",
-   "event": "401884700",
-   "note": "Bayern Munich vs Werder Bremen, 2026-12-18T19:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "angle": {
-    "tag": "Bundesliga",
-    "strap": "4th v 7th in the Bundesliga",
-    "mod": {
-     "type": "table",
-     "title": "Bundesliga · as it stands",
-     "h": "132",
-     "a": "137",
-     "rows": [
-      {
-       "id": "124",
-       "n": "Dortmund",
-       "p": 13,
-       "gd": 12,
-       "gf": 23,
-       "pts": 30
-      },
-      {
-       "id": "131",
-       "n": "Leverkusen",
-       "p": 13,
-       "gd": 13,
-       "gf": 32,
-       "pts": 28
-      },
-      {
-       "id": "126",
-       "n": "Freiburg",
-       "p": 13,
-       "gd": 14,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "132",
-       "n": "Bayern",
-       "p": 13,
-       "gd": 19,
-       "gf": 32,
-       "pts": 26
-      },
-      {
-       "id": "11420",
-       "n": "RB Leipzig",
-       "p": 13,
-       "gd": 13,
-       "gf": 36,
-       "pts": 22
-      },
-      {
-       "id": "125",
-       "n": "Frankfurt",
-       "p": 13,
-       "gd": -3,
-       "gf": 22,
-       "pts": 20
-      },
-      {
-       "id": "137",
-       "n": "Bremen",
-       "p": 13,
-       "gd": 2,
-       "gf": 25,
-       "pts": 19
-      },
-      {
-       "id": "10388",
-       "n": "Elversberg",
-       "p": 13,
-       "gd": -1,
-       "gf": 26,
-       "pts": 19
-      },
-      {
-       "id": "3841",
-       "n": "Augsburg",
-       "p": 13,
-       "gd": 6,
-       "gf": 31,
-       "pts": 18
-      },
-      {
-       "id": "134",
-       "n": "Stuttgart",
-       "p": 13,
-       "gd": -2,
-       "gf": 21,
-       "pts": 17
-      },
-      {
-       "id": "122",
-       "n": "Cologne",
-       "p": 13,
-       "gd": 2,
-       "gf": 20,
-       "pts": 16
-      },
-      {
-       "id": "2950",
-       "n": "Mainz",
-       "p": 13,
-       "gd": -3,
-       "gf": 25,
-       "pts": 16
-      },
-      {
-       "id": "7911",
-       "n": "Hoffenheim",
-       "p": 13,
-       "gd": -4,
-       "gf": 20,
-       "pts": 16
-      },
-      {
-       "id": "127",
-       "n": "Hamburg",
-       "p": 13,
-       "gd": -15,
-       "gf": 13,
-       "pts": 16
-      },
-      {
-       "id": "3307",
-       "n": "Paderborn",
-       "p": 13,
-       "gd": -4,
-       "gf": 17,
-       "pts": 13
-      },
-      {
-       "id": "133",
-       "n": "Schalke",
-       "p": 13,
-       "gd": -12,
-       "gf": 9,
-       "pts": 10
-      },
-      {
-       "id": "598",
-       "n": "Union Berlin",
-       "p": 13,
-       "gd": -21,
-       "gf": 11,
-       "pts": 7
-      },
-      {
-       "id": "268",
-       "n": "Gladbach",
-       "p": 13,
-       "gd": -16,
-       "gf": 18,
-       "pts": 6
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Bundesliga",
-    "headline": [
-     "4th v 7th",
-     "7 points apart"
+     "14-12 v 8-17"
     ]
    }
   },
