@@ -346,9 +346,10 @@
     "13": {
       "league": "cricket:8044",
       "event": "1545502",
-      "note": "Melbourne Stars vs Adelaide Strikers (BBL), 2026-12-18T08:15:00Z, owner 18 Dec 14:49 PKT: 'put this game live on extra' (7th Extra stream OK'd once). Manual slot: remove '13' from streams.manualSlots after the game.",
+      "note": "Melbourne Stars vs Adelaide Strikers, 2026-12-18T08:15:00Z",
       "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-      "tt": "plain"
+      "tt": "plain",
+      "why": "Melbourne Stars vs Adelaide Strikers (BBL), 2026-12-18T08:15:00Z, owner 18 Dec 14:49 PKT: 'put this game live on extra' (7th Extra stream OK'd once). Manual slot: remove '13' from streams.manualSlots after the game."
     }
   },
   "fit": {
