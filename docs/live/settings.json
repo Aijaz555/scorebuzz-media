@@ -26,15 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "2": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Friday, December 18",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "3": {
    "league": "nhl",
    "event": "401892954",
@@ -81,49 +72,6 @@
     "headline": [
      "Meeting three",
      "MTL leads series 2-0"
-    ]
-   }
-  },
-  "4": {
-   "league": "ncaab",
-   "event": "401911353",
-   "note": "Florida Gators vs Grand Canyon Lopes, 2026-12-18T23:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "College Basketball",
-    "strap": "Florida 9-2, Grand Canyon 10-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-2",
-       "a": "10-1"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "6th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "WLWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "College Basketball",
-    "headline": [
-     "10-1 v 9-2"
     ]
    }
   },
@@ -233,47 +181,52 @@
     ]
    }
   },
-  "9": {
-   "league": "ncaab",
-   "event": "401921828",
-   "note": "Vanderbilt Commodores vs Southern Indiana Screaming Eagles, 2026-12-18T22:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
+  "8": {
+   "league": "nhl",
+   "event": "401892958",
+   "note": "Minnesota Wild vs Anaheim Ducks, 2026-12-19T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Winning run",
-    "strap": "Vanderbilt have won eleven in a row",
+    "tag": "Season series",
+    "strap": "Season series: MIN leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "11-0",
-       "a": "4-8"
+       "h": "23-7-6",
+       "a": "17-16-3"
       },
       {
-       "k": "Conf. seed",
+       "k": "West seed",
        "h": "2nd",
-       "a": "7th"
+       "a": "10th"
       },
       {
        "k": "Streak",
-       "h": "W11",
+       "h": "W2",
        "a": "W2"
       },
       {
+       "k": "Last 10",
+       "h": "5-4-1",
+       "a": "5-3-2"
+      },
+      {
        "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LLLWW"
+       "h": "WLLWW",
+       "a": "LWLWW"
       }
-     ]
+     ],
+     "note": "Season series: MIN leads series 1-0"
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "Season series",
     "headline": [
-     "Eleven wins in a row",
-     "can the Southern Indiana stop it?"
+     "Meeting two",
+     "MIN leads series 1-0"
     ]
    }
   },
@@ -514,6 +467,49 @@
     ]
    }
   },
+  "15": {
+   "league": "ncaaf",
+   "event": "401874295",
+   "note": "BYU Cougars vs Indiana Hoosiers, 2026-12-19T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "NCAAF",
+    "strap": "BYU 10-2, Indiana 11-2",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-2",
+       "a": "11-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWW",
+       "a": "WWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NCAAF",
+    "headline": [
+     "11-2 v 10-2"
+    ]
+   }
+  },
   "16": {
    "league": "nba",
    "event": "401910133",
@@ -559,6 +555,55 @@
     "tag": "NBA",
     "headline": [
      "14-12 v 8-17"
+    ]
+   }
+  },
+  "17": {
+   "league": "nba",
+   "event": "401910142",
+   "note": "Minnesota Timberwolves vs Los Angeles Lakers, 2026-12-19T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: LAL lead series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "20-8",
+       "a": "20-6"
+      },
+      {
+       "k": "West seed",
+       "h": "4th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWL",
+       "a": "WWLWW"
+      }
+     ],
+     "note": "Season series: LAL lead series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "LAL lead series 1-0"
     ]
    }
   },
@@ -656,6 +701,54 @@
     "headline": [
      "11-16 v 15-11",
      "9th v 5th in the East"
+    ]
+   }
+  },
+  "20": {
+   "league": "nba",
+   "event": "401910140",
+   "note": "Memphis Grizzlies vs Houston Rockets, 2026-12-19T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Grizzlies 19-9, Rockets 20-7",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-9",
+       "a": "20-7"
+      },
+      {
+       "k": "West seed",
+       "h": "5th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "8-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWW",
+       "a": "WWLLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "20-7 v 19-9",
+     "3rd v 5th in the West"
     ]
    }
   }
