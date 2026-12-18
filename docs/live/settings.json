@@ -26,45 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "ncaab",
-   "event": "401909691",
-   "note": "Duke Blue Devils vs Grambling Tigers, 2026-12-18T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Duke have won six in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-2",
-       "a": "6-5"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "5th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W6",
-       "a": "W2"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Six wins in a row",
-     "can Grambling stop it?"
-    ]
-   }
-  },
   "6": {
    "league": "nhl",
    "event": null,
