@@ -761,6 +761,7 @@
  },
  "401875503": {
   "day": "2026-12-18",
-  "made": 1797628340
+  "made": 1797628340,
+  "skipped": "Two scenes wrong, not published. 'Every shot' scene (1:24-1:35): the voice and the on-screen caption say 'Willem II had 15, 4 on target, and scored with 2 of them', but Willem II scored 0 (Telstar won 2-0: Rui Mendes 20', Peersman 23'; the panel beside it correctly shows Telstar 10 shots/2 goals, Willem II 15 shots/0 goals, matching ESPN totalShots 10 and 15). Same builder defect as 401879205: the losing side's shot line is given the winner's goals. 'How the match flowed' scene (0:26-0:37): the two goal labels '20' Mendes 1-0' and '23' Peersman 2-0' are drawn on top of each other above the chart and cannot be read (goals three minutes apart; same label defect as 401875016). Everything else checked out (official score 2-0, full time, thumbnail, title, line-ups, goal scenes, stats, table, next fixtures)."
  }
 }
