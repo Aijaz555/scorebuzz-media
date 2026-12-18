@@ -348,29 +348,29 @@
    "why": "Melbourne Stars vs Adelaide Strikers (BBL), 2026-12-18T08:15:00Z, owner 18 Dec 14:49 PKT: 'put this game live on extra' (7th Extra stream OK'd once). Manual slot: remove '13' from streams.manualSlots after the game."
   },
   "14": {
-   "league": "sb1098",
-   "event": "7356587",
-   "note": "Chattogram vs Rahmatgonj MFS, 2026-12-18T08:30:00Z",
+   "league": "sb1260",
+   "event": "7433618",
+   "note": "H. Akko vs MS Kafr Qasim, 2026-12-18T13:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "tt": "plain",
    "sb": {
-    "hid": "45203",
-    "aid": "6646",
-    "fx": "4458393",
-    "lg": "Bangladesh Football League"
+    "hid": "11645",
+    "aid": "22950",
+    "fx": "4373120",
+    "lg": "Israel Leumit League"
    }
   },
   "15": {
-   "league": "sb1098",
-   "event": "7399129",
-   "note": "Fortis vs PWD Sports Club, 2026-12-18T08:30:00Z",
+   "league": "sb1261",
+   "event": "7439182",
+   "note": "Hapoel Jerusalem vs Hapoel Petah Tikva, 2026-12-18T12:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "tt": "plain",
    "sb": {
-    "hid": "37742",
-    "aid": "43458",
-    "fx": "4458394",
-    "lg": "Bangladesh Football League"
+    "hid": "11659",
+    "aid": "11668",
+    "fx": "4373822",
+    "lg": "Israel Ligat Ha'Al"
    }
   },
   "17": {
