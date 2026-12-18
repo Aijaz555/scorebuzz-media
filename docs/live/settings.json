@@ -26,6 +26,45 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "sb1448",
+   "event": "7433689",
+   "note": "Aurora Saigon United vs PVF-CAND, 2026-12-18T10:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "17578",
+    "aid": "31361",
+    "fx": "4453480",
+    "lg": "Vietnam V.League 2"
+   }
+  },
+  "2": {
+   "league": "sb37867",
+   "event": "7469825",
+   "note": "Nahariya vs MS Tira, 2026-12-18T10:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "30266",
+    "aid": "27232",
+    "fx": "4439500",
+    "lg": "Israel Liga Alef North"
+   }
+  },
+  "3": {
+   "league": "sb37868",
+   "event": "7469826",
+   "note": "Jerusalem FC vs Holon Yermiyahu, 2026-12-18T10:10:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "35538",
+    "aid": "24163",
+    "fx": "4439807",
+    "lg": "Football"
+   }
+  },
   "4": {
    "league": "sb1252",
    "event": "7487052",
@@ -102,6 +141,45 @@
     "aid": "30664",
     "fx": "4458392",
     "lg": "Bangladesh Football League"
+   }
+  },
+  "10": {
+   "league": "sb37868",
+   "event": "7488278",
+   "note": "Hapoel Sderot vs M. Ironi Ashdod, 2026-12-18T10:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "30400",
+    "aid": "30262",
+    "fx": "4439803",
+    "lg": "Football"
+   }
+  },
+  "11": {
+   "league": "sb37868",
+   "event": "7496745",
+   "note": "Ironi Beit Shemesh vs Hapoel Hadera, 2026-12-18T10:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "39378",
+    "aid": "11655",
+    "fx": "4447651",
+    "lg": "Football"
+   }
+  },
+  "12": {
+   "league": "sb19228",
+   "event": "7433628",
+   "note": "Amedspor U19 vs Goztepe U19, 2026-12-18T10:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "45005",
+    "aid": "45010",
+    "fx": "4446593",
+    "lg": "Turkey U19 League"
    }
   },
   "14": {
@@ -250,6 +328,19 @@
      "4th v 9th",
      "5 points apart"
     ]
+   }
+  },
+  "20": {
+   "league": "sb1302",
+   "event": "7398598",
+   "note": "Johor DT vs Sabah, 2026-12-18T09:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "12780",
+    "aid": "12810",
+    "fx": "4422409",
+    "lg": "Malaysia Super League"
    }
   }
  },
