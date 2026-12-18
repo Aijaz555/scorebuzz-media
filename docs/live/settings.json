@@ -123,54 +123,6 @@
    "note": "NHL all games, Thursday, December 17",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "7": {
-   "league": "nhl",
-   "event": "401892947",
-   "note": "Tampa Bay Lightning vs Calgary Flames, 2026-12-18T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Lightning 18-11-4, Flames 14-18-3",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-11-4",
-       "a": "14-18-3"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "5th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-5-2",
-       "a": "4-5-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWL",
-       "a": "LWWLL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "18-11-4 v 14-18-3"
-    ]
-   }
-  },
   "11": {
    "league": "nhl",
    "event": "401892953",
@@ -308,55 +260,6 @@
     "headline": [
      "Six wins in a row",
      "can the Chargers stop it?"
-    ]
-   }
-  },
-  "14": {
-   "league": "nhl",
-   "event": "401892949",
-   "note": "Pittsburgh Penguins vs Los Angeles Kings, 2026-12-18T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: PIT leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-18-2",
-       "a": "13-16-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "13th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3-0",
-       "a": "6-4-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "WWLLL"
-      }
-     ],
-     "note": "Season series: PIT leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "PIT leads series 1-0"
     ]
    }
   },
