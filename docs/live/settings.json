@@ -65,55 +65,6 @@
     ]
    }
   },
-  "5": {
-   "league": "nhl",
-   "event": "401892948",
-   "note": "New Jersey Devils vs Toronto Maple Leafs, 2026-12-18T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: NJ leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "25-9-0",
-       "a": "12-17-6"
-      },
-      {
-       "k": "East seed",
-       "h": "2nd",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "9-1-0",
-       "a": "4-3-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "LLWLL"
-      }
-     ],
-     "note": "Season series: NJ leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "NJ leads series 1-0"
-    ]
-   }
-  },
   "6": {
    "league": "nhl",
    "event": null,
