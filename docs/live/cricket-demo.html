@@ -286,7 +286,7 @@ const sr = (r, b) => b ? (r * 100 / b).toFixed(1) : '0.0';
 const short = n => { const p = String(n || '').trim().split(/\s+/); return p.length > 2 ? p[0][0] + ' ' + p.slice(-2).join(' ') : n; };
 
 // ---------- render ----------
-function teamCard(el, c, i, battingId, state) {
+function teamCard(el, c, i, battingId, state, lastBall) {
   const t = c.team || {}, color = teamColor(t.abbreviation, i);
   document.documentElement.style.setProperty(i ? '--t2' : '--t1', color);
   const ls = (c.linescores || []).filter(l => l.score || l.runs || l.wickets);
@@ -294,12 +294,20 @@ function teamCard(el, c, i, battingId, state) {
   const parts = ls.map(l => String(l.runs) + (l.wickets < 10 && l.description !== 'all out' ? '/' + l.wickets : '') + (l.declared ? 'd' : ''));
   // demo 18 Dec 2026: early in an innings ESPN's linescores can be empty or 0/0 while the competitor score already reads "1/0 (0.1/20 ov)"
   const scoreTxt = String(c.score || '').replace(/\s*\(.*\)\s*$/, '');
-  const big = parts.length ? parts.join(' & ') : scoreTxt ? scoreTxt : (state === 'pre' ? '' : 'Yet to bat');
-  const isBat = state === 'in' && (String(t.id) === String(battingId) || String(c.id) === String(battingId) || !!(c.linescores || []).find(l => l.isCurrent && l.isBatting));
+  let big = parts.length ? parts.join(' & ') : scoreTxt ? scoreTxt : (state === 'pre' ? '' : 'Yet to bat');
+  let isBat = state === 'in' && (String(t.id) === String(battingId) || String(c.id) === String(battingId) || !!(c.linescores || []).find(l => l.isCurrent && l.isBatting));
   const ovm = String(c.score || '').match(/\(([\d.]+)(?:\/\d+)? ov\)/);
-  const overs = cur && cur.overs ? `(${cur.overs} ov)` : ovm ? `(${ovm[1]} ov)` : '';
+  let overs = cur && cur.overs ? `(${cur.overs} ov)` : ovm ? `(${ovm[1]} ov)` : '';
   const logo = t.logos?.[0]?.href || t.logo || '';
-  const sub = cur?.description && cur.description !== '' ? cur.description : (cur?.target ? `Target ${cur.target}` : '');
+  let sub = cur?.description && cur.description !== '' ? cur.description : (cur?.target ? `Target ${cur.target}` : '');
+  const lb = state === 'in' && lastBall && lastBall.innings && lastBall.team ? lastBall : null;
+  if (lb) isBat = String(lb.team.id) === String(t.id) || String(lb.team.id) === String(c.id);
+  if (lb && isBat) {   // this innings from the latest ball: earlier innings from ESPN's linescores, the current one live
+    const done = ls.filter(l => !l.isCurrent && l.period !== lb.period).map(l => String(l.runs) + (l.wickets < 10 && l.description !== 'all out' ? '/' + l.wickets : ''));
+    big = done.concat([`${lb.innings.runs}/${lb.innings.wickets}`]).join(' & ');
+    const ov = lb.over || {}; overs = `(${ov.ball >= 6 && ov.number ? ov.number : ov.number ? (ov.number - 1) + '.' + ov.ball : (ov.overs ?? '')} ov)`;
+    if (lb.innings.target) sub = `Target ${lb.innings.target} · need ${Math.max(0, lb.innings.target - lb.innings.runs)} off ${lb.innings.remainingBalls}`;
+  }
   const key = big;
   const flash = el.dataset.k && el.dataset.k !== key ? ' flash' : ''; el.dataset.k = key;
   el.innerHTML = `<div class="trow"><div class="lg" style="--tc:${color}"><span>${esc(t.abbreviation)}</span>${logo ? `<img src="${esc(logo)}" onload="this.parentNode.classList.add('ok')" onerror="this.remove()">` : ''}</div>
@@ -322,10 +330,10 @@ function render(sum, all) {
   $('pillt').textContent = state === 'in' ? 'LIVE' : state === 'post' ? 'RESULT' : 'UPCOMING';
   document.title = `${cs.map(c => c.team?.abbreviation).join(' v ')} LIVE | ScoreBuzz Cricket`;
 
-  teamCard($('T1'), cs[0] || {}, 0, st.battingTeamId, state);
-  teamCard($('T2'), cs[1] || {}, 1, st.battingTeamId, state);
-
   const inns = analyse(all), I = inns[inns.length - 1], last = I?.balls[I.balls.length - 1];
+  // the team cards follow the latest ball (ESPN's header score lags the ball-by-ball by minutes; owner, 18 Dec 2026)
+  teamCard($('T1'), cs[0] || {}, 0, st.battingTeamId, state, last);
+  teamCard($('T2'), cs[1] || {}, 1, st.battingTeamId, state, last);
   const inn = last?.innings || {};
 
   // equation
