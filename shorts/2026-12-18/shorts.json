@@ -1,0 +1,968 @@
+[
+ {
+  "id": "s01-uecl-board",
+  "sport": "football",
+  "league": "uecl",
+  "bed": "anthem",
+  "fb": "2026-12-18T13:20:00",
+  "thumb": {
+   "kicker": "Conference League",
+   "big": "24th",
+   "hook": "Hearts *just* make it",
+   "sticker": "RESULTS",
+   "emoji": "😮"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 17.2,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "Conference League",
+    "title": "The final night",
+    "badge": "FULL TIME",
+    "rows": [
+     {
+      "home": "Monaco",
+      "homeAbbr": "MON",
+      "hs": 6,
+      "away": "Lincoln",
+      "awayAbbr": "LRI",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png"
+     },
+     {
+      "home": "Borac",
+      "homeAbbr": "BBL",
+      "hs": 0,
+      "away": "Riga",
+      "awayAbbr": "RIG",
+      "as": 6,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png"
+     },
+     {
+      "home": "Atalanta",
+      "homeAbbr": "ATA",
+      "hs": 4,
+      "away": "Mjällby",
+      "awayAbbr": "MJA",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png"
+     },
+     {
+      "home": "Ajax",
+      "homeAbbr": "AJA",
+      "hs": 1,
+      "away": "Getafe",
+      "awayAbbr": "GET",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+     },
+     {
+      "home": "Red Star",
+      "homeAbbr": "RSB",
+      "hs": 2,
+      "away": "Trabzon",
+      "awayAbbr": "TRA",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png"
+     },
+     {
+      "home": "Nordsjælland",
+      "homeAbbr": "FCN",
+      "hs": 5,
+      "away": "KuPS",
+      "awayAbbr": "KUP",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png"
+     },
+     {
+      "home": "Panath'kos",
+      "homeAbbr": "PAO",
+      "hs": 1,
+      "away": "Brighton",
+      "awayAbbr": "BHA",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+     },
+     {
+      "home": "Pafos",
+      "homeAbbr": "PAF",
+      "hs": 0,
+      "away": "Hearts",
+      "awayAbbr": "HOM",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png"
+     }
+    ]
+   },
+   {
+    "type": "table",
+    "dur": 5.4,
+    "label": "The last play-off place",
+    "cols": [
+     "PTS",
+     "GD",
+     "GF"
+    ],
+    "rows": [
+     [
+      "23",
+      "Getafe",
+      "7",
+      "-1",
+      "9"
+     ],
+     [
+      "24",
+      "Hearts",
+      "7",
+      "-2",
+      "7"
+     ],
+     [
+      "25",
+      "Mjällby",
+      "7",
+      "-2",
+      "5"
+     ]
+    ],
+    "highlight": [
+     "24"
+    ],
+    "danger": [
+     "25"
+    ],
+    "note": "Top 24 stay in. Two goals scored was the difference"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who wins this competition?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "😮 Same points. Same goal difference. Two more goals scored. That's how Hearts stayed in Europe.\n\nCláudio Braga's early penalty and Rogers Mato's 86th-minute goal beat Pafos 2–0, and Hearts took 24th, the last play-off place, ahead of Mjällby. Brighton finished sixth and go straight to the last 16.\n\nHow far can Hearts go? 👇\n\n#Hearts #BHAFC #UECL #Reels",
+  "title": "😮 Same points. Same goal difference. Two more goals scored. That's how Hearts stayed in Europe."
+ },
+ {
+  "id": "s02-serie-a-race",
+  "sport": "football",
+  "league": "seriea",
+  "bed": "drama",
+  "fb": "2026-12-18T16:00:00",
+  "venue": "Stadio Benito Stirpe",
+  "thumb": {
+   "kicker": "Serie A tonight",
+   "big": "0",
+   "hook": "defeats. *Lazio* go again",
+   "sticker": "TONIGHT",
+   "emoji": "🦅"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Serie A",
+    "title": "15 games. Lazio still haven't lost.",
+    "sub": "They play tonight, 17:30 GMT"
+   },
+   {
+    "type": "table",
+    "dur": 6.2,
+    "label": "Serie A · before tonight",
+    "cols": [
+     "W",
+     "D",
+     "L",
+     "PTS"
+    ],
+    "rows": [
+     [
+      "1",
+      "Lazio",
+      "12",
+      "3",
+      "0",
+      "39"
+     ],
+     [
+      "2",
+      "Inter",
+      "10",
+      "4",
+      "1",
+      "34"
+     ],
+     [
+      "3",
+      "Milan",
+      "10",
+      "4",
+      "1",
+      "34"
+     ],
+     [
+      "4",
+      "Roma",
+      "10",
+      "3",
+      "2",
+      "33"
+     ],
+     [
+      "5",
+      "Como",
+      "10",
+      "2",
+      "3",
+      "32"
+     ]
+    ],
+    "highlight": [
+     "1"
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 5.2,
+    "label": "But look who's next",
+    "title": "Frosinone, newly promoted",
+    "rows": [
+     [
+      "📊",
+      "League position",
+      "6th"
+     ],
+     [
+      "🏠",
+      "Home games",
+      "8"
+     ],
+     [
+      "⚽",
+      "Goals in them",
+      "23"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Then, 19:45 GMT",
+    "title": "Inter go to Lecce",
+    "sub": "On Saturday: Milan v Como and Roma v Juventus"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Can anyone catch Lazio?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "🦅 Lazio have played 15 Serie A games and lost none of them. Tonight's trip is tougher than it looks.\n\nFrosinone came up last summer and they're sixth, with 23 goals in eight home games. Kick-off is 17:30 GMT (12:30pm ET), and second-placed Inter go to Lecce straight after, five points behind.\n\nWill Lazio win the league? 👇\n\n#Lazio #SerieA #Inter #Reels",
+  "title": "🦅 Lazio have played 15 Serie A games and lost none of them. Tonight's trip is tougher than it looks."
+ },
+ {
+  "id": "s03-pl-predictions",
+  "sport": "football",
+  "league": "epl",
+  "bed": "hype",
+  "fb": "2026-12-18T18:50:00",
+  "thumb": {
+   "kicker": "Premier League",
+   "big": "10",
+   "hook": "games. *Your* scores?",
+   "sticker": "PREDICT",
+   "emoji": "🔮"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 15.4,
+    "first": 1.0,
+    "step": 1.3,
+    "kicker": "Premier League · Sat to Mon",
+    "title": "Predict the scores",
+    "badge": "PREDICT",
+    "rows": [
+     {
+      "home": "Brentford",
+      "homeAbbr": "BRE",
+      "hs": "?",
+      "away": "Newcastle",
+      "awayAbbr": "NEW",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+     },
+     {
+      "home": "Bournemouth",
+      "homeAbbr": "BOU",
+      "hs": "?",
+      "away": "Coventry",
+      "awayAbbr": "COV",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+     },
+     {
+      "home": "Leeds",
+      "homeAbbr": "LEE",
+      "hs": "?",
+      "away": "Fulham",
+      "awayAbbr": "FUL",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
+     },
+     {
+      "home": "Man City",
+      "homeAbbr": "MNC",
+      "hs": "?",
+      "away": "Hull",
+      "awayAbbr": "HUL",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+     },
+     {
+      "home": "Liverpool",
+      "homeAbbr": "LIV",
+      "hs": "?",
+      "away": "Spurs",
+      "awayAbbr": "TOT",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+     },
+     {
+      "home": "Brighton",
+      "homeAbbr": "BHA",
+      "hs": "?",
+      "away": "Ipswich",
+      "awayAbbr": "IPS",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+     },
+     {
+      "home": "Nott'm Forest",
+      "homeAbbr": "NFO",
+      "hs": "?",
+      "away": "Everton",
+      "awayAbbr": "EVE",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+     },
+     {
+      "home": "Sunderland",
+      "homeAbbr": "SUN",
+      "hs": "?",
+      "away": "Palace",
+      "awayAbbr": "CRY",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+     },
+     {
+      "home": "Arsenal",
+      "homeAbbr": "ARS",
+      "hs": "?",
+      "away": "Man United",
+      "awayAbbr": "MAN",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+     },
+     {
+      "home": "Chelsea",
+      "homeAbbr": "CHE",
+      "hs": "?",
+      "away": "Aston Villa",
+      "awayAbbr": "AVL",
+      "as": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Watch this one",
+    "title": "Second v sixth: Man City host Hull",
+    "sub": "City have drawn four of their last five in the league"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Which one is the upset?",
+    "sub": "Drop your scores below"
+   }
+  ],
+  "fbtext": "🔮 Ten Premier League games between Saturday and Monday. Give us your scores.\n\nMan City have drawn four of their last five and host sixth-placed Hull. Liverpool play Spurs on Saturday evening, leaders Arsenal face Man United on Sunday, and Chelsea v Aston Villa finishes it on Monday night.\n\nWhere's the upset? 👇\n\n#PremierLeague #MCFC #LFC #Arsenal #Reels",
+  "title": "🔮 Ten Premier League games between Saturday and Monday. Give us your scores."
+ },
+ {
+  "id": "s04-ev-world-cup-final-2022",
+  "sport": "football",
+  "bed": "drama",
+  "fb": "2026-12-18T20:35:00",
+  "evergreen": true,
+  "yt": "2026-12-18T16:30:00",
+  "ytBrand": "8486098",
+  "thumb": {
+   "kicker": "On this day · 2022",
+   "big": "3–3",
+   "hook": "the *greatest* final?",
+   "sticker": "4 YEARS AGO",
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "On this day · 18 December 2022",
+    "title": "France were two down with ten minutes left",
+    "sub": "Then this happened"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "First half",
+    "title": "Argentina in control",
+    "sub": "Messi from the spot, then Di María. 2–0"
+   },
+   {
+    "type": "stat",
+    "dur": 3.6,
+    "label": "Kylian Mbappé",
+    "value": 2,
+    "unit": "goals",
+    "text": "A penalty and a volley, about a minute apart. 2–2"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Extra time · 108 minutes",
+    "title": "Messi scores again. 3–2",
+    "sub": "Argentina are minutes from the trophy"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "118 minutes",
+    "title": "Mbappé completes his hat-trick. 3–3",
+    "sub": "Only Geoff Hurst, in 1966, had done it in a men's final"
+   },
+   {
+    "type": "score",
+    "dur": 4.2,
+    "label": "World Cup final · Lusail",
+    "home": "Argentina",
+    "homeAbbr": "ARG",
+    "homeScore": 3,
+    "away": "France",
+    "awayAbbr": "FRA",
+    "awayScore": 3,
+    "status": "4–2 PENS",
+    "note": "Argentina's third World Cup, and Messi's first"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Best final ever?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "title": "Argentina vs France 2022: The Greatest World Cup Final? 🏆 #shorts",
+  "description": "Argentina vs France in the 2022 World Cup final was played on this day, December 18, 2022, at Lusail Stadium in Qatar. Lionel Messi and Angel Di Maria put Argentina 2-0 up before Kylian Mbappe scored twice in about a minute to make it 2-2. Messi scored again in extra time, Mbappe completed his hat-trick from the penalty spot for 3-3, and Argentina won 4-2 on penalties for their third World Cup. Mbappe was only the second man to score a hat-trick in a World Cup final, after England's Geoff Hurst in 1966.\n\nFootball scores and fixtures: https://scorebuzz.net\n\n#Argentina #Messi #WorldCup",
+  "tags": [
+   "argentina vs france",
+   "france vs argentina",
+   "world cup final 2022",
+   "argentina vs france 2022",
+   "lionel messi",
+   "kylian mbappe",
+   "mbappe hat trick",
+   "world cup final",
+   "world cup history",
+   "angel di maria",
+   "on this day football",
+   "scorebuzz"
+  ],
+  "fbtext": "🏆 Four years ago today, France were 2–0 down in a World Cup final with ten minutes left.\n\nKylian Mbappé scored twice in about a minute. Lionel Messi put Argentina back in front in extra time. Mbappé got his third from the spot, only the second hat-trick in a men's World Cup final after Geoff Hurst's. Then Argentina won it 4–2 on penalties.\n\nIs it the best final you've ever seen? 👇\n\n#WorldCup #Messi #Mbappe #Reels"
+ },
+ {
+  "id": "s05-ev-teen-triple-doubles",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2026-12-18T23:15:00",
+  "evergreen": true,
+  "yt": "2026-12-18T22:00:00",
+  "ytBrand": "7677948",
+  "thumb": {
+   "kicker": "NBA history",
+   "big": "6",
+   "hook": "teenagers *ever*",
+   "sticker": "RARE CLUB",
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA history",
+    "title": "Only SIX teenagers have done this",
+    "sub": "And LeBron isn't one of them"
+   },
+   {
+    "type": "list",
+    "dur": 4.4,
+    "label": "Cooper Flagg · 17 December 2026",
+    "title": "His first triple-double",
+    "rows": [
+     [
+      "🏀",
+      "Points",
+      "19"
+     ],
+     [
+      "💪",
+      "Rebounds",
+      "13"
+     ],
+     [
+      "🎯",
+      "Assists",
+      "13"
+     ]
+    ],
+    "note": "Four days before he turns 20"
+   },
+   {
+    "type": "list",
+    "dur": 6.8,
+    "label": "Triple-double before turning 20",
+    "title": "The full list",
+    "rows": [
+     [
+      "1",
+      "Markelle Fultz",
+      "19y 317d"
+     ],
+     [
+      "2",
+      "Luka Dončić",
+      "19y 327d"
+     ],
+     [
+      "3",
+      "LaMelo Ball",
+      "19y 140d"
+     ],
+     [
+      "4",
+      "Josh Giddey",
+      "19y 84d"
+     ],
+     [
+      "5",
+      "Cameron Boozer",
+      "2026–27"
+     ],
+     [
+      "6",
+      "Cooper Flagg",
+      "2026–27"
+     ]
+    ],
+    "note": "Age at their first. Giddey is the youngest ever"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "LeBron James",
+    "title": "He was 20 years and 20 days old",
+    "sub": "On Thursday he was on the other team, and won"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "One more record in reach",
+    "title": "Flagg has 19 teenage 30-point games",
+    "sub": "LeBron has the record: 20. Flagg has one game left, Saturday v Chicago"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Does Flagg get there?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "title": "Cooper Flagg Joins a Club of SIX NBA Teenagers 🤯 #NBA #shorts",
+  "description": "Cooper Flagg recorded his first career triple-double on December 17, 2026, with 19 points, 13 rebounds and 13 assists for the Dallas Mavericks at the Philadelphia 76ers. He is only the sixth teenager in NBA history with a triple-double, after Markelle Fultz, Luka Doncic, LaMelo Ball, Josh Giddey and Cameron Boozer. Giddey is still the youngest at 19 years and 84 days, while LeBron James was 20 years and 20 days old when he got his first. Flagg also has 19 games of 30 points as a teenager, one short of LeBron's record of 20, with one game left before he turns 20.\n\nMavericks vs 76ers score and NBA scores: https://scorebuzz.net\n\n#CooperFlagg #Mavericks #NBA",
+  "tags": [
+   "cooper flagg",
+   "cooper flagg triple double",
+   "cooper flagg vs lebron",
+   "lebron james",
+   "mavericks vs 76ers",
+   "76ers vs mavericks",
+   "luka doncic",
+   "josh giddey",
+   "youngest triple double",
+   "nba records",
+   "nba history",
+   "scorebuzz"
+  ],
+  "fbtext": "🤯 LeBron never did this as a teenager. Cooper Flagg just did.\n\n19 points, 13 rebounds and 13 assists, four days before his 20th birthday. Only six teenagers have ever had an NBA triple-double: Fultz, Dončić, LaMelo, Giddey, Boozer and now Flagg.\n\nHe needs one more 30-point game to tie LeBron's teenage record of 20, and has one game left to get it. Will he? 👇\n\n#CooperFlagg #LeBron #Mavs #Reels"
+ },
+ {
+  "id": "s06-nhl-results-board",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "hype",
+  "fb": "2026-12-19T02:00:00",
+  "thumb": {
+   "kicker": "NHL Thursday",
+   "big": "31",
+   "hook": "goals for *Draisaitl*",
+   "sticker": "RESULTS",
+   "emoji": "🏒"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 17.2,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "NHL · Thu 17 Dec",
+    "title": "Last night in hockey",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Capitals",
+      "homeAbbr": "WSH",
+      "hs": 1,
+      "away": "Red Wings",
+      "awayAbbr": "DET",
+      "as": 4,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+     },
+     {
+      "home": "Bruins",
+      "homeAbbr": "BOS",
+      "hs": 3,
+      "away": "Blues",
+      "awayAbbr": "STL",
+      "as": 5,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+     },
+     {
+      "home": "Devils",
+      "homeAbbr": "NJ",
+      "hs": 2,
+      "away": "Maple Leafs",
+      "awayAbbr": "TOR",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+     },
+     {
+      "home": "Lightning",
+      "homeAbbr": "TB",
+      "hs": 4,
+      "away": "Flames",
+      "awayAbbr": "CGY",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+      "note": "OT"
+     },
+     {
+      "home": "Penguins",
+      "homeAbbr": "PIT",
+      "hs": 2,
+      "away": "Kings",
+      "awayAbbr": "LA",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+      "note": "OT"
+     },
+     {
+      "home": "Blue Jackets",
+      "homeAbbr": "CBJ",
+      "hs": 4,
+      "away": "Kraken",
+      "awayAbbr": "SEA",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+      "note": "OT"
+     },
+     {
+      "home": "Oilers",
+      "homeAbbr": "EDM",
+      "hs": 5,
+      "away": "Stars",
+      "awayAbbr": "DAL",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+     },
+     {
+      "home": "Mammoth",
+      "homeAbbr": "UTA",
+      "hs": 1,
+      "away": "Hurricanes",
+      "awayAbbr": "CAR",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Oilers 5–1 Stars",
+    "title": "Two goals each for McDavid and Draisaitl",
+    "sub": "Draisaitl leads the NHL with 31. McDavid has 78 points"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best team in the league?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🏒 Three overtime winners, one shutout and a McDavid–Draisaitl takeover.\n\nLeon Draisaitl scored twice to move to 31 goals, most in the NHL, and Connor McDavid had two of his own as the Oilers beat the Stars 5–1. Tampa Bay came from two down in the third to beat Calgary, and Utah shut out the league-leading Hurricanes.\n\nWhich result surprised you? 👇\n\n#NHL #Oilers #McDavid #Draisaitl #Reels",
+  "title": "🏒 Three overtime winners, one shutout and a McDavid–Draisaitl takeover."
+ },
+ {
+  "id": "s07-bills-bears",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "anthem",
+  "fb": "2026-12-19T04:35:00",
+  "venue": "Highmark Stadium",
+  "thumb": {
+   "kicker": "Saturday Night",
+   "big": "11–2",
+   "hook": "against *11–2*",
+   "sticker": "SATURDAY",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL Week 15",
+    "title": "11–2 v 11–2. In Buffalo. On a Saturday night.",
+    "sub": "8:20pm ET"
+   },
+   {
+    "type": "table",
+    "dur": 6,
+    "label": "Tale of the tape",
+    "cols": [
+     "BUF",
+     "CHI"
+    ],
+    "rows": [
+     [
+      "",
+      "Record",
+      "11–2",
+      "11–2"
+     ],
+     [
+      "",
+      "Points for",
+      "390",
+      "357"
+     ],
+     [
+      "",
+      "Points against",
+      "281",
+      "264"
+     ],
+     [
+      "",
+      "Win streak",
+      "1",
+      "8"
+     ],
+     [
+      "",
+      "One-score games",
+      "6–2",
+      "5–2"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 5.2,
+    "label": "What a win does",
+    "title": "Both can clinch",
+    "rows": [
+     [
+      "BUF",
+      "AFC East title",
+      "Win or tie"
+     ],
+     [
+      "CHI",
+      "Playoff place",
+      "Win or tie"
+     ]
+    ],
+    "note": "Either could also clinch with help elsewhere"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Remember last week",
+    "title": "Buffalo came from 17 down to beat Green Bay",
+    "sub": "Josh Allen had five touchdowns in a 40–37 win"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Bills or Bears?",
+    "sub": "Drop your score prediction"
+   }
+  ],
+  "fbtext": "🏈 The Bills are 11–2. The Bears are 11–2. They meet on Saturday night in Buffalo, 8:20pm ET.\n\nA win gives Buffalo the AFC East. A win puts Chicago in the playoffs in back-to-back seasons for the first time since 2005–06. The Bears have won eight straight; the Bills just came from 17 down to beat Green Bay.\n\nWho you got? 👇\n\n#BillsMafia #DaBears #NFL #Reels",
+  "title": "🏈 The Bills are 11–2. The Bears are 11–2. They meet on Saturday night in Buffalo, 8:20pm ET."
+ },
+ {
+  "id": "s08-ev-niners-13-1",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "drama",
+  "fb": "2026-12-19T06:20:00",
+  "evergreen": true,
+  "yt": "2026-12-19T03:30:00",
+  "ytBrand": "7677948",
+  "venue": "Levi's Stadium",
+  "thumb": {
+   "kicker": "49ers history",
+   "big": "13–1",
+   "hook": "one ring, one *heartbreak*",
+   "sticker": "3RD TIME",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "San Francisco 49ers",
+    "title": "They've been 13–1 twice before",
+    "sub": "One ended in a ring. One ended in agony."
+   },
+   {
+    "type": "score",
+    "dur": 4.2,
+    "label": "1984 · Super Bowl XIX",
+    "home": "49ers",
+    "homeAbbr": "SF",
+    "homeScore": 38,
+    "away": "Dolphins",
+    "awayAbbr": "MIA",
+    "awayScore": 16,
+    "status": "CHAMPIONS",
+    "note": "15–1 in the regular season. Joe Montana was MVP",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+   },
+   {
+    "type": "score",
+    "dur": 4.2,
+    "label": "1990 · NFC Championship Game",
+    "home": "49ers",
+    "homeAbbr": "SF",
+    "homeScore": 13,
+    "away": "Giants",
+    "awayAbbr": "NYG",
+    "awayScore": 15,
+    "status": "FINAL",
+    "note": "Matt Bahr's 42-yard kick, as time expired",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "What it cost them",
+    "title": "No third straight Super Bowl",
+    "sub": "They had won the last two"
+   },
+   {
+    "type": "list",
+    "dur": 5,
+    "label": "2026",
+    "title": "Now, 13–1 again",
+    "rows": [
+     [
+      "🔥",
+      "Win streak",
+      "7"
+     ],
+     [
+      "🎯",
+      "Purdy TD passes",
+      "32"
+     ],
+     [
+      "📈",
+      "Point difference",
+      "+148"
+     ]
+    ],
+    "note": "Steve Young's team record is 36 TD passes, set in 1998"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Ring or heartbreak?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "title": "49ers 13-1 Start: Only the 3rd in Team History 🏈 #49ers #shorts",
+  "description": "The San Francisco 49ers are 13-1 after beating the Los Angeles Chargers 31-21 on Thursday Night Football, only the third 13-1 start in franchise history. The 1984 49ers finished 15-1 and beat the Miami Dolphins 38-16 in Super Bowl XIX, with Joe Montana as MVP. The 1990 49ers finished 14-2 and lost the NFC Championship Game 15-13 to the New York Giants on Matt Bahr's 42-yard field goal as time expired. In 2026, Brock Purdy has 32 touchdown passes, four short of Steve Young's 49ers season record of 36.\n\n49ers vs Chargers score and NFL scores: https://scorebuzz.net\n\n#49ers #BrockPurdy #NFL",
+  "tags": [
+   "49ers",
+   "san francisco 49ers",
+   "49ers 13-1",
+   "brock purdy",
+   "49ers vs chargers",
+   "chargers vs 49ers",
+   "joe montana",
+   "steve young",
+   "super bowl xix",
+   "49ers history",
+   "nfl shorts",
+   "scorebuzz"
+  ],
+  "fbtext": "🏈 The 49ers have been 13–1 twice before. They know exactly how good and how bad this can get.\n\n1984: 15–1, then 38–16 over the Dolphins in the Super Bowl. 1990: 14–2, then a 15–13 loss to the Giants on a field goal as time ran out, one game short of a shot at three straight titles.\n\nSo which way does 2026 go? 👇\n\n#49ers #NFL #BrockPurdy #Reels"
+ }
+]
