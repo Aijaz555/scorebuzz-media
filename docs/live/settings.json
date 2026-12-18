@@ -36,188 +36,45 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "4": {
-   "league": "seriea",
-   "event": "401874996",
-   "note": "Lecce vs Internazionale, 2026-12-18T19:45:00Z",
+   "league": "ncaab",
+   "event": "401911353",
+   "note": "Florida Gators vs Grand Canyon Lopes, 2026-12-18T23:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
+   "sbtrk": 0,
    "angle": {
-    "tag": "Serie A",
-    "strap": "15th v 2nd in the Serie A",
+    "tag": "College Basketball",
+    "strap": "Florida 9-2, Grand Canyon 10-1",
     "mod": {
-     "type": "table",
-     "title": "Serie A · as it stands",
-     "h": "113",
-     "a": "110",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "112",
-       "n": "Lazio",
-       "p": 15,
-       "gd": 21,
-       "gf": 34,
-       "pts": 39
+       "k": "Record",
+       "h": "9-2",
+       "a": "10-1"
       },
       {
-       "id": "110",
-       "n": "Inter Milan",
-       "p": 15,
-       "gd": 19,
-       "gf": 43,
-       "pts": 34
+       "k": "Conf. seed",
+       "h": "6th",
+       "a": "1st"
       },
       {
-       "id": "103",
-       "n": "Milan",
-       "p": 15,
-       "gd": 16,
-       "gf": 31,
-       "pts": 34
+       "k": "Streak",
+       "h": "W2",
+       "a": "W3"
       },
       {
-       "id": "104",
-       "n": "AS Roma",
-       "p": 15,
-       "gd": 27,
-       "gf": 41,
-       "pts": 33
-      },
-      {
-       "id": "2572",
-       "n": "Como",
-       "p": 15,
-       "gd": 12,
-       "gf": 25,
-       "pts": 32
-      },
-      {
-       "id": "4057",
-       "n": "Frosinone",
-       "p": 15,
-       "gd": 9,
-       "gf": 35,
-       "pts": 27
-      },
-      {
-       "id": "111",
-       "n": "Juventus",
-       "p": 15,
-       "gd": 7,
-       "gf": 24,
-       "pts": 24
-      },
-      {
-       "id": "107",
-       "n": "Bologna",
-       "p": 15,
-       "gd": 2,
-       "gf": 19,
-       "pts": 22
-      },
-      {
-       "id": "105",
-       "n": "Atalanta",
-       "p": 15,
-       "gd": 1,
-       "gf": 28,
-       "pts": 22
-      },
-      {
-       "id": "114",
-       "n": "Napoli",
-       "p": 15,
-       "gd": 4,
-       "gf": 20,
-       "pts": 20
-      },
-      {
-       "id": "3263",
-       "n": "Genoa",
-       "p": 15,
-       "gd": -10,
-       "gf": 15,
-       "pts": 17
-      },
-      {
-       "id": "2925",
-       "n": "Cagliari",
-       "p": 15,
-       "gd": -10,
-       "gf": 11,
-       "pts": 17
-      },
-      {
-       "id": "239",
-       "n": "Torino",
-       "p": 15,
-       "gd": -4,
-       "gf": 21,
-       "pts": 16
-      },
-      {
-       "id": "4007",
-       "n": "Monza",
-       "p": 15,
-       "gd": -6,
-       "gf": 24,
-       "pts": 16
-      },
-      {
-       "id": "113",
-       "n": "Lecce",
-       "p": 15,
-       "gd": -14,
-       "gf": 14,
-       "pts": 13
-      },
-      {
-       "id": "109",
-       "n": "Fiorentina",
-       "p": 15,
-       "gd": -11,
-       "gf": 20,
-       "pts": 12
-      },
-      {
-       "id": "3997",
-       "n": "Sassuolo",
-       "p": 15,
-       "gd": -15,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "115",
-       "n": "Parma",
-       "p": 15,
-       "gd": -15,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "17530",
-       "n": "Venezia",
-       "p": 15,
-       "gd": -16,
-       "gf": 10,
-       "pts": 11
-      },
-      {
-       "id": "118",
-       "n": "Udinese",
-       "p": 15,
-       "gd": -17,
-       "gf": 16,
-       "pts": 9
+       "k": "Last 5",
+       "h": "WWLWW",
+       "a": "WLWWW"
       }
      ]
     }
    },
    "th": {
-    "tag": "Serie A",
+    "tag": "College Basketball",
     "headline": [
-     "15th v 2nd",
-     "21 points apart"
+     "10-1 v 9-2"
     ]
    }
   },
@@ -537,227 +394,90 @@
    }
   },
   "8": {
-   "league": "cdf",
-   "event": "401937593",
-   "note": "Versailles 78 vs Nantes, 2026-12-18T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps"
-  },
-  "9": {
-   "league": "league1",
-   "event": "401880057",
-   "note": "Cambridge United vs Stevenage, 2026-12-18T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "league": "ncaab",
+   "event": "401916294",
+   "note": "Indiana Hoosiers vs Missouri Tigers, 2026-12-18T22:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
    "angle": {
-    "tag": "EFL League One",
-    "strap": "10th v 14th in the EFL League One",
+    "tag": "Winning run",
+    "strap": "Indiana have won twelve in a row",
     "mod": {
-     "type": "table",
-     "title": "EFL League One · as it stands",
-     "h": "351",
-     "a": "285",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "335",
-       "n": "Huddersfield",
-       "p": 18,
-       "gd": 18,
-       "gf": 33,
-       "pts": 38
+       "k": "Record",
+       "h": "12-0",
+       "a": "7-4"
       },
       {
-       "id": "311",
-       "n": "Oxford Utd",
-       "p": 19,
-       "gd": 14,
-       "gf": 34,
-       "pts": 37
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "16th"
       },
       {
-       "id": "400",
-       "n": "Stockport",
-       "p": 19,
-       "gd": 18,
-       "gf": 36,
-       "pts": 36
+       "k": "Streak",
+       "h": "W12",
+       "a": "L3"
       },
       {
-       "id": "301",
-       "n": "Luton",
-       "p": 18,
-       "gd": 7,
-       "gf": 34,
-       "pts": 31
-      },
-      {
-       "id": "387",
-       "n": "Bradford",
-       "p": 18,
-       "gd": 6,
-       "gf": 20,
-       "pts": 31
-      },
-      {
-       "id": "375",
-       "n": "Leicester",
-       "p": 18,
-       "gd": 4,
-       "gf": 27,
-       "pts": 29
-      },
-      {
-       "id": "338",
-       "n": "Reading",
-       "p": 19,
-       "gd": 12,
-       "gf": 36,
-       "pts": 28
-      },
-      {
-       "id": "390",
-       "n": "MK Dons",
-       "p": 19,
-       "gd": 9,
-       "gf": 35,
-       "pts": 28
-      },
-      {
-       "id": "399",
-       "n": "Sheffield Wed",
-       "p": 19,
-       "gd": 6,
-       "gf": 29,
-       "pts": 27
-      },
-      {
-       "id": "351",
-       "n": "Cambridge",
-       "p": 18,
-       "gd": -2,
-       "gf": 27,
-       "pts": 27
-      },
-      {
-       "id": "309",
-       "n": "Leyton Orient",
-       "p": 17,
-       "gd": 9,
-       "gf": 27,
-       "pts": 26
-      },
-      {
-       "id": "307",
-       "n": "Plymouth",
-       "p": 19,
-       "gd": -4,
-       "gf": 24,
-       "pts": 25
-      },
-      {
-       "id": "344",
-       "n": "Wycombe",
-       "p": 18,
-       "gd": -2,
-       "gf": 30,
-       "pts": 24
-      },
-      {
-       "id": "285",
-       "n": "Stevenage",
-       "p": 17,
-       "gd": 4,
-       "gf": 19,
-       "pts": 22
-      },
-      {
-       "id": "340",
-       "n": "Notts County",
-       "p": 17,
-       "gd": 2,
-       "gf": 19,
-       "pts": 22
-      },
-      {
-       "id": "350",
-       "n": "Wigan",
-       "p": 19,
-       "gd": -7,
-       "gf": 20,
-       "pts": 22
-      },
-      {
-       "id": "2567",
-       "n": "Burton Albion",
-       "p": 19,
-       "gd": -8,
-       "gf": 27,
-       "pts": 21
-      },
-      {
-       "id": "304",
-       "n": "Mansfield",
-       "p": 17,
-       "gd": -2,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "279",
-       "n": "Doncaster",
-       "p": 18,
-       "gd": -7,
-       "gf": 22,
-       "pts": 20
-      },
-      {
-       "id": "3802",
-       "n": "Wimbledon",
-       "p": 18,
-       "gd": -13,
-       "gf": 15,
-       "pts": 20
-      },
-      {
-       "id": "342",
-       "n": "Peterborough",
-       "p": 19,
-       "gd": -15,
-       "gf": 17,
-       "pts": 15
-      },
-      {
-       "id": "3129",
-       "n": "Bromley",
-       "p": 18,
-       "gd": -22,
-       "gf": 18,
-       "pts": 15
-      },
-      {
-       "id": "346",
-       "n": "Blackpool",
-       "p": 18,
-       "gd": -10,
-       "gf": 20,
-       "pts": 14
-      },
-      {
-       "id": "397",
-       "n": "Barnsley",
-       "p": 19,
-       "gd": -17,
-       "gf": 17,
-       "pts": 12
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "WWLLL"
       }
      ]
     }
    },
    "th": {
-    "tag": "EFL League One",
+    "tag": "Winning run",
     "headline": [
-     "10th v 14th",
-     "5 points apart"
+     "Twelve wins in a row",
+     "can the Missouri stop it?"
+    ]
+   }
+  },
+  "9": {
+   "league": "ncaab",
+   "event": "401921828",
+   "note": "Vanderbilt Commodores vs Southern Indiana Screaming Eagles, 2026-12-18T22:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Vanderbilt have won eleven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-0",
+       "a": "4-8"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "2nd",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "W11",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LLLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Eleven wins in a row",
+     "can the Southern Indiana stop it?"
     ]
    }
   },
@@ -949,13 +669,6 @@
     ]
    }
   },
-  "14": {
-   "league": "cdf",
-   "event": "401937569",
-   "note": "Bayonne vs Angers, 2026-12-18T19:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps"
-  },
   "16": {
    "league": "nba",
    "event": "401910133",
@@ -1016,13 +729,6 @@
     "fx": "4475823",
     "lg": "Morocco Botola Pro"
    }
-  },
-  "20": {
-   "league": "cdf",
-   "event": "401937571",
-   "note": "Clermont Foot vs Red Star FC 93, 2026-12-18T19:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps"
   }
  },
  "fit": {
