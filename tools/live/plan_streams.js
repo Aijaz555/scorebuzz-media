@@ -64,6 +64,9 @@ const SB = cfg.sbFeed && cfg.sbFeed.on ? cfg.sbFeed : null;
 const SBLOW = new Set(), SBTOP = new Set(), ESPN_LEAGUES = cfg.leagues.slice();
 const isSb = (lg) => /^sb\d+$/.test(String(lg));
 const iso = (t) => new Date(t).toISOString().replace(/\.\d+Z$/, 'Z');
+// Staggered starts (18 Dec 2026): 9 main streams scheduled for the same second hit YouTube's PLATFORM_RATE_LIMITED and
+// one broadcast stayed empty. Each slot starts (slot number mod 12) x 20 s after the round time, the same on every run.
+const stag = (name) => ((parseInt(String(name).replace(/\D/g, ''), 10) || 0) % 12) * 20e3;
 const favs = (settings.teams || []).map((t) => String(t).toUpperCase());
 
 function hoursFor(league) {
@@ -480,7 +483,7 @@ async function games(extra) {
     const dest = c && c.id ? { destinationIds: [c.id], channel: c.name } : {};
     if (g.board) {
       const L = feed.LEAGUES[g.league], name = L.name || L.label, startAt = new Date(g.start).getTime() - cfg.leadMinutes * MIN;
-      const endAt = g.lastStart + hoursFor(g.league) * 3600e3, at = startAt - now > 4 * MIN ? iso(startAt) : 'now';
+      const endAt = g.lastStart + hoursFor(g.league) * 3600e3, at = startAt - now > 4 * MIN ? iso(startAt + stag(p.name)) : 'now';
       const day = new Date(g.lastStart).toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'long', month: 'long', day: 'numeric' });
       setA(p.key, { league: g.league, event: null, multi: g.league, board: g.league, boardRank: g.rank, note: `${name} all games, ${day}`, ...(c ? { ch: c.id } : {}) });
       const music = musicFor(g, p.key);
@@ -500,7 +503,7 @@ async function games(extra) {
     const manual = (cfg.manualGoLive || []).map(String).includes(p.key);
     const startAt = kick - (manual ? cfg.manualLeadMinutes || 60 : cfg.leadMinutes) * MIN;
     const endAt = kick + hoursFor(g.league) * 3600e3;
-    const at = startAt - now > 4 * MIN ? iso(startAt) : 'now';
+    const at = startAt - now > 4 * MIN ? iso(startAt + stag(p.name)) : 'now';
     // a game still in play past its usual length (extra time, pens) gets at least an hour, like a restart; the end watch stops it at the final
     const dur = Math.max(g.state === 'in' ? 3600 : 60, Math.round((endAt - Math.max(now, startAt)) / 1000));
     // this game's own angle (tools/live/angle.js; owner 28 Nov 2026): the title and description lead with its story, the stream page
