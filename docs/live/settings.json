@@ -27,189 +27,16 @@
  "pin": null,
  "slots": {
   "2": {
-   "league": "jpn",
-   "event": "401877503",
-   "note": "Kashima Antlers vs Tokyo Verdy 1969, 2026-12-19T06:00:00Z",
+   "league": "sb1094",
+   "event": "7428672",
+   "note": "Araz vs Shamakhi, 2026-12-19T10:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "Tokyo Verdy can leave the bottom three with a win",
-    "mod": {
-     "type": "table",
-     "title": "J1 League · as it stands",
-     "h": "7115",
-     "a": "3393",
-     "rows": [
-      {
-       "id": "3384",
-       "n": "Tokyo",
-       "p": 19,
-       "gd": 31,
-       "gf": 43,
-       "pts": 44
-      },
-      {
-       "id": "7476",
-       "n": "Kashiwa",
-       "p": 19,
-       "gd": 12,
-       "gf": 35,
-       "pts": 38
-      },
-      {
-       "id": "22167",
-       "n": "Machida Zelvia",
-       "p": 19,
-       "gd": 23,
-       "gf": 37,
-       "pts": 37
-      },
-      {
-       "id": "7114",
-       "n": "Sanfreece",
-       "p": 19,
-       "gd": 21,
-       "gf": 40,
-       "pts": 35
-      },
-      {
-       "id": "7477",
-       "n": "Vissel Kobe",
-       "p": 18,
-       "gd": 10,
-       "gf": 30,
-       "pts": 33
-      },
-      {
-       "id": "7116",
-       "n": "Yokohama FM",
-       "p": 19,
-       "gd": 8,
-       "gf": 27,
-       "pts": 31
-      },
-      {
-       "id": "7112",
-       "n": "Kawasaki",
-       "p": 19,
-       "gd": 7,
-       "gf": 35,
-       "pts": 31
-      },
-      {
-       "id": "7115",
-       "n": "Kashima",
-       "p": 19,
-       "gd": 3,
-       "gf": 35,
-       "pts": 28
-      },
-      {
-       "id": "22522",
-       "n": "Okayama",
-       "p": 19,
-       "gd": -3,
-       "gf": 21,
-       "pts": 26
-      },
-      {
-       "id": "3385",
-       "n": "Urawa Reds",
-       "p": 19,
-       "gd": -11,
-       "gf": 26,
-       "pts": 24
-      },
-      {
-       "id": "7108",
-       "n": "Nagoya",
-       "p": 19,
-       "gd": -6,
-       "gf": 19,
-       "pts": 23
-      },
-      {
-       "id": "21361",
-       "n": "Kyoto Sanga",
-       "p": 18,
-       "gd": -3,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "7102",
-       "n": "Gamba Osaka",
-       "p": 19,
-       "gd": -6,
-       "gf": 20,
-       "pts": 22
-      },
-      {
-       "id": "7111",
-       "n": "JEF Utd Chiba",
-       "p": 19,
-       "gd": -7,
-       "gf": 25,
-       "pts": 22
-      },
-      {
-       "id": "7104",
-       "n": "Shimizu",
-       "p": 19,
-       "gd": -13,
-       "gf": 17,
-       "pts": 22
-      },
-      {
-       "id": "131701",
-       "n": "Mito Hollyhock",
-       "p": 19,
-       "gd": -11,
-       "gf": 18,
-       "pts": 20
-      },
-      {
-       "id": "7109",
-       "n": "Cerezo Osaka",
-       "p": 19,
-       "gd": -16,
-       "gf": 21,
-       "pts": 19
-      },
-      {
-       "id": "3393",
-       "n": "Tokyo Verdy",
-       "p": 19,
-       "gd": -14,
-       "gf": 14,
-       "pts": 18
-      },
-      {
-       "id": "19001",
-       "n": "V-Varen",
-       "p": 19,
-       "gd": -8,
-       "gf": 20,
-       "pts": 15
-      },
-      {
-       "id": "7107",
-       "n": "A Fukuoka",
-       "p": 19,
-       "gd": -17,
-       "gf": 16,
-       "pts": 8
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "Can Tokyo Verdy",
-     "climb out?"
-    ]
+   "tt": "plain",
+   "sb": {
+    "hid": "22853",
+    "aid": "6570",
+    "fx": "4422966",
+    "lg": "Azerbaijan Premier League"
    }
   },
   "3": {
@@ -226,11 +53,174 @@
    }
   },
   "4": {
-   "league": "aleaguew",
-   "event": "401913220",
-   "note": "Melbourne City vs Melbourne Victory , 2026-12-19T05:55:00Z",
+   "league": "tur",
+   "event": "401888217",
+   "note": "Konyaspor vs Eyupspor, 2026-12-19T10:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
+   "tt": "caps",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "14th v 18th: both in the bottom six",
+    "mod": {
+     "type": "table",
+     "title": "Turkish Süper Lig · as it stands",
+     "h": "7648",
+     "a": "20729",
+     "rows": [
+      {
+       "id": "432",
+       "n": "Galatasaray",
+       "p": 15,
+       "gd": 18,
+       "gf": 37,
+       "pts": 38
+      },
+      {
+       "id": "997",
+       "n": "Trabzonspor",
+       "p": 15,
+       "gd": 21,
+       "gf": 32,
+       "pts": 34
+      },
+      {
+       "id": "132335",
+       "n": "Amed SFK",
+       "p": 16,
+       "gd": 19,
+       "gf": 38,
+       "pts": 33
+      },
+      {
+       "id": "1895",
+       "n": "Besiktas",
+       "p": 15,
+       "gd": 19,
+       "gf": 37,
+       "pts": 32
+      },
+      {
+       "id": "436",
+       "n": "Fenerbahce",
+       "p": 16,
+       "gd": 24,
+       "gf": 39,
+       "pts": 28
+      },
+      {
+       "id": "6870",
+       "n": "Kasimpasa",
+       "p": 16,
+       "gd": 7,
+       "gf": 23,
+       "pts": 28
+      },
+      {
+       "id": "995",
+       "n": "Kocaelispor",
+       "p": 15,
+       "gd": 6,
+       "gf": 20,
+       "pts": 27
+      },
+      {
+       "id": "7914",
+       "n": "Istanbul BB",
+       "p": 15,
+       "gd": 6,
+       "gf": 30,
+       "pts": 24
+      },
+      {
+       "id": "7656",
+       "n": "Caykur Rizespor",
+       "p": 15,
+       "gd": 1,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "789",
+       "n": "Goztepe",
+       "p": 16,
+       "gd": 2,
+       "gf": 27,
+       "pts": 22
+      },
+      {
+       "id": "132334",
+       "n": "Çorum FK",
+       "p": 15,
+       "gd": -10,
+       "gf": 23,
+       "pts": 16
+      },
+      {
+       "id": "996",
+       "n": "Genclerbirli",
+       "p": 15,
+       "gd": -11,
+       "gf": 15,
+       "pts": 15
+      },
+      {
+       "id": "19267",
+       "n": "Erzurum",
+       "p": 15,
+       "gd": -12,
+       "gf": 12,
+       "pts": 15
+      },
+      {
+       "id": "7648",
+       "n": "Konyaspor",
+       "p": 15,
+       "gd": -9,
+       "gf": 13,
+       "pts": 14
+      },
+      {
+       "id": "9078",
+       "n": "Alanyaspor",
+       "p": 15,
+       "gd": -12,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "11429",
+       "n": "Samsunspor",
+       "p": 15,
+       "gd": -17,
+       "gf": 19,
+       "pts": 13
+      },
+      {
+       "id": "20070",
+       "n": "Gaziantep",
+       "p": 15,
+       "gd": -16,
+       "gf": 11,
+       "pts": 8
+      },
+      {
+       "id": "20729",
+       "n": "Eyupspor",
+       "p": 15,
+       "gd": -36,
+       "gf": 4,
+       "pts": 4
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Relegation fight",
+    "headline": [
+     "14th v 18th",
+     "at the bottom"
+    ]
+   }
   },
   "5": {
    "league": "sb19255",
@@ -692,239 +682,29 @@
    }
   },
   "14": {
-   "league": "aleaguew",
-   "event": "401913219",
-   "note": "Canberra United  vs Newcastle Jets , 2026-12-19T06:00:00Z",
+   "league": "sb19255",
+   "event": "7499484",
+   "note": "Myawady vs Dagon, 2026-12-19T09:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "angle": {
-    "tag": "Top spot",
-    "strap": "Canberra Utd (W) go top with a win",
-    "mod": {
-     "type": "table",
-     "title": "A-League Women · as it stands",
-     "h": "20288",
-     "a": "20287",
-     "rows": [
-      {
-       "id": "20282",
-       "n": "Perth Glory",
-       "p": 7,
-       "gd": 3,
-       "gf": 4,
-       "pts": 12
-      },
-      {
-       "id": "20288",
-       "n": "Canberra Utd",
-       "p": 6,
-       "gd": -1,
-       "gf": 7,
-       "pts": 12
-      },
-      {
-       "id": "21991",
-       "n": "CC Mariners",
-       "p": 6,
-       "gd": 6,
-       "gf": 14,
-       "pts": 10
-      },
-      {
-       "id": "21133",
-       "n": "Wellington",
-       "p": 7,
-       "gd": 2,
-       "gf": 9,
-       "pts": 10
-      },
-      {
-       "id": "20284",
-       "n": "Melbourne V",
-       "p": 6,
-       "gd": 0,
-       "gf": 4,
-       "pts": 9
-      },
-      {
-       "id": "20281",
-       "n": "Brisbane",
-       "p": 7,
-       "gd": -2,
-       "gf": 9,
-       "pts": 9
-      },
-      {
-       "id": "20280",
-       "n": "Melbourne C",
-       "p": 5,
-       "gd": 5,
-       "gf": 8,
-       "pts": 8
-      },
-      {
-       "id": "20285",
-       "n": "Sydney FC",
-       "p": 6,
-       "gd": -7,
-       "gf": 7,
-       "pts": 7
-      },
-      {
-       "id": "20283",
-       "n": "Western Sydney",
-       "p": 5,
-       "gd": 0,
-       "gf": 6,
-       "pts": 6
-      },
-      {
-       "id": "20287",
-       "n": "Newcastle Jets ",
-       "p": 5,
-       "gd": -1,
-       "gf": 4,
-       "pts": 5
-      },
-      {
-       "id": "20286",
-       "n": "Adelaide Utd",
-       "p": 6,
-       "gd": -5,
-       "gf": 4,
-       "pts": 3
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Top spot",
-    "headline": [
-     "Can Canberra Utd (W)",
-     "go top?"
-    ]
+   "tt": "plain",
+   "sb": {
+    "hid": "36504",
+    "aid": "30647",
+    "fx": "",
+    "lg": "Myanmar M League"
    }
   },
   "15": {
-   "league": "aleague",
-   "event": "401892120",
-   "note": "Brisbane Roar FC vs Western Sydney Wanderers FC, 2026-12-19T06:00:00Z",
+   "league": "sb19255",
+   "event": "7499485",
+   "note": "Thitsar Arman vs Yangon City, 2026-12-19T09:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "angle": {
-    "tag": "Top spot",
-    "strap": "Brisbane go top with a win",
-    "mod": {
-     "type": "table",
-     "title": "A-League · as it stands",
-     "h": "5326",
-     "a": "13696",
-     "rows": [
-      {
-       "id": "8352",
-       "n": "Wellington",
-       "p": 7,
-       "gd": 11,
-       "gf": 16,
-       "pts": 16
-      },
-      {
-       "id": "5327",
-       "n": "Sydney FC",
-       "p": 8,
-       "gd": 5,
-       "gf": 12,
-       "pts": 15
-      },
-      {
-       "id": "19340",
-       "n": "Macarthur",
-       "p": 7,
-       "gd": 4,
-       "gf": 9,
-       "pts": 14
-      },
-      {
-       "id": "5326",
-       "n": "Brisbane",
-       "p": 6,
-       "gd": 4,
-       "gf": 7,
-       "pts": 14
-      },
-      {
-       "id": "13696",
-       "n": "Western Sydney",
-       "p": 7,
-       "gd": 0,
-       "gf": 12,
-       "pts": 11
-      },
-      {
-       "id": "11143",
-       "n": "Melbourne C",
-       "p": 6,
-       "gd": -1,
-       "gf": 7,
-       "pts": 10
-      },
-      {
-       "id": "22344",
-       "n": "Auckland",
-       "p": 7,
-       "gd": -1,
-       "gf": 10,
-       "pts": 9
-      },
-      {
-       "id": "5328",
-       "n": "Melbourne V",
-       "p": 7,
-       "gd": 0,
-       "gf": 10,
-       "pts": 8
-      },
-      {
-       "id": "5322",
-       "n": "Perth Glory",
-       "p": 8,
-       "gd": 0,
-       "gf": 9,
-       "pts": 7
-      },
-      {
-       "id": "5325",
-       "n": "CC Mariners",
-       "p": 7,
-       "gd": -7,
-       "gf": 6,
-       "pts": 3
-      },
-      {
-       "id": "5323",
-       "n": "Newcastle Jets",
-       "p": 5,
-       "gd": -5,
-       "gf": 5,
-       "pts": 2
-      },
-      {
-       "id": "5321",
-       "n": "Adelaide Utd",
-       "p": 7,
-       "gd": -10,
-       "gf": 6,
-       "pts": 1
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Top spot",
-    "headline": [
-     "Can Brisbane",
-     "go top?"
-    ]
+   "tt": "caps",
+   "sb": {
+    "hid": "40465",
+    "aid": "45104",
+    "fx": "",
+    "lg": "Myanmar M League"
    }
   },
   "17": {
