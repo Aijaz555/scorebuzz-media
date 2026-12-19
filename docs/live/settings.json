@@ -33,51 +33,188 @@
  },
  "slots": {
   "2": {
-   "league": "nba",
-   "event": "401910144",
-   "note": "San Antonio Spurs vs Chicago Bulls, 2026-12-19T01:00:00Z",
+   "league": "jpn",
+   "event": "401877503",
+   "note": "Kashima Antlers vs Tokyo Verdy 1969, 2026-12-19T06:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
    "angle": {
-    "tag": "Winning run",
-    "strap": "Spurs have won six in a row",
+    "tag": "Relegation fight",
+    "strap": "Tokyo Verdy can leave the bottom three with a win",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "J1 League · as it stands",
+     "h": "7115",
+     "a": "3393",
      "rows": [
       {
-       "k": "Record",
-       "h": "23-5",
-       "a": "11-15"
+       "id": "3384",
+       "n": "Tokyo",
+       "p": 19,
+       "gd": 31,
+       "gf": 43,
+       "pts": 44
       },
       {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "8th"
+       "id": "7476",
+       "n": "Kashiwa",
+       "p": 19,
+       "gd": 12,
+       "gf": 35,
+       "pts": 38
       },
       {
-       "k": "Streak",
-       "h": "W6",
-       "a": "W1"
+       "id": "22167",
+       "n": "Machida Zelvia",
+       "p": 19,
+       "gd": 23,
+       "gf": 37,
+       "pts": 37
       },
       {
-       "k": "Last 10",
-       "h": "8-2",
-       "a": "7-3"
+       "id": "7114",
+       "n": "Sanfreece",
+       "p": 19,
+       "gd": 21,
+       "gf": 40,
+       "pts": 35
       },
       {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "LWWLW"
+       "id": "7477",
+       "n": "Vissel Kobe",
+       "p": 18,
+       "gd": 10,
+       "gf": 30,
+       "pts": 33
+      },
+      {
+       "id": "7116",
+       "n": "Yokohama FM",
+       "p": 19,
+       "gd": 8,
+       "gf": 27,
+       "pts": 31
+      },
+      {
+       "id": "7112",
+       "n": "Kawasaki",
+       "p": 19,
+       "gd": 7,
+       "gf": 35,
+       "pts": 31
+      },
+      {
+       "id": "7115",
+       "n": "Kashima",
+       "p": 19,
+       "gd": 3,
+       "gf": 35,
+       "pts": 28
+      },
+      {
+       "id": "22522",
+       "n": "Okayama",
+       "p": 19,
+       "gd": -3,
+       "gf": 21,
+       "pts": 26
+      },
+      {
+       "id": "3385",
+       "n": "Urawa Reds",
+       "p": 19,
+       "gd": -11,
+       "gf": 26,
+       "pts": 24
+      },
+      {
+       "id": "7108",
+       "n": "Nagoya",
+       "p": 19,
+       "gd": -6,
+       "gf": 19,
+       "pts": 23
+      },
+      {
+       "id": "21361",
+       "n": "Kyoto Sanga",
+       "p": 18,
+       "gd": -3,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "7102",
+       "n": "Gamba Osaka",
+       "p": 19,
+       "gd": -6,
+       "gf": 20,
+       "pts": 22
+      },
+      {
+       "id": "7111",
+       "n": "JEF Utd Chiba",
+       "p": 19,
+       "gd": -7,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "7104",
+       "n": "Shimizu",
+       "p": 19,
+       "gd": -13,
+       "gf": 17,
+       "pts": 22
+      },
+      {
+       "id": "131701",
+       "n": "Mito Hollyhock",
+       "p": 19,
+       "gd": -11,
+       "gf": 18,
+       "pts": 20
+      },
+      {
+       "id": "7109",
+       "n": "Cerezo Osaka",
+       "p": 19,
+       "gd": -16,
+       "gf": 21,
+       "pts": 19
+      },
+      {
+       "id": "3393",
+       "n": "Tokyo Verdy",
+       "p": 19,
+       "gd": -14,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "19001",
+       "n": "V-Varen",
+       "p": 19,
+       "gd": -8,
+       "gf": 20,
+       "pts": 15
+      },
+      {
+       "id": "7107",
+       "n": "A Fukuoka",
+       "p": 19,
+       "gd": -17,
+       "gf": 16,
+       "pts": 8
       }
-     ],
-     "note": "Season series: SA leads series 1-0"
+     ]
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "Relegation fight",
     "headline": [
-     "Six wins in a row",
-     "can the Bulls stop it?"
+     "Can Tokyo Verdy",
+     "climb out?"
     ]
    }
   },
