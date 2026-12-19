@@ -777,51 +777,188 @@
    }
   },
   "12": {
-   "league": "nba",
-   "event": "401910137",
-   "note": "Brooklyn Nets vs Orlando Magic, 2026-12-19T00:30:00Z",
+   "league": "jpn",
+   "event": "401877498",
+   "note": "Kyoto Sanga vs Fagiano Okayama, 2026-12-19T04:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: ORL leads series 1-0",
+    "tag": "J1 League",
+    "strap": "12th v 9th in the J1 League",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "J1 League · as it stands",
+     "h": "21361",
+     "a": "22522",
      "rows": [
       {
-       "k": "Record",
-       "h": "9-17",
-       "a": "13-12"
+       "id": "3384",
+       "n": "Tokyo",
+       "p": 19,
+       "gd": 31,
+       "gf": 43,
+       "pts": 44
       },
       {
-       "k": "East seed",
-       "h": "12th",
-       "a": "7th"
+       "id": "7476",
+       "n": "Kashiwa",
+       "p": 19,
+       "gd": 12,
+       "gf": 35,
+       "pts": 38
       },
       {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
+       "id": "22167",
+       "n": "Machida Zelvia",
+       "p": 19,
+       "gd": 23,
+       "gf": 37,
+       "pts": 37
       },
       {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "6-4"
+       "id": "7114",
+       "n": "Sanfreece",
+       "p": 19,
+       "gd": 21,
+       "gf": 40,
+       "pts": 35
       },
       {
-       "k": "Last 5",
-       "h": "WWLWL",
-       "a": "WLWWL"
+       "id": "7477",
+       "n": "Vissel Kobe",
+       "p": 18,
+       "gd": 10,
+       "gf": 30,
+       "pts": 33
+      },
+      {
+       "id": "7116",
+       "n": "Yokohama FM",
+       "p": 19,
+       "gd": 8,
+       "gf": 27,
+       "pts": 31
+      },
+      {
+       "id": "7112",
+       "n": "Kawasaki",
+       "p": 19,
+       "gd": 7,
+       "gf": 35,
+       "pts": 31
+      },
+      {
+       "id": "7115",
+       "n": "Kashima",
+       "p": 19,
+       "gd": 3,
+       "gf": 35,
+       "pts": 28
+      },
+      {
+       "id": "22522",
+       "n": "Okayama",
+       "p": 19,
+       "gd": -3,
+       "gf": 21,
+       "pts": 26
+      },
+      {
+       "id": "3385",
+       "n": "Urawa Reds",
+       "p": 19,
+       "gd": -11,
+       "gf": 26,
+       "pts": 24
+      },
+      {
+       "id": "7108",
+       "n": "Nagoya",
+       "p": 19,
+       "gd": -6,
+       "gf": 19,
+       "pts": 23
+      },
+      {
+       "id": "21361",
+       "n": "Kyoto Sanga",
+       "p": 18,
+       "gd": -3,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "7102",
+       "n": "Gamba Osaka",
+       "p": 19,
+       "gd": -6,
+       "gf": 20,
+       "pts": 22
+      },
+      {
+       "id": "7111",
+       "n": "JEF Utd Chiba",
+       "p": 19,
+       "gd": -7,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "7104",
+       "n": "Shimizu",
+       "p": 19,
+       "gd": -13,
+       "gf": 17,
+       "pts": 22
+      },
+      {
+       "id": "131701",
+       "n": "Mito Hollyhock",
+       "p": 19,
+       "gd": -11,
+       "gf": 18,
+       "pts": 20
+      },
+      {
+       "id": "7109",
+       "n": "Cerezo Osaka",
+       "p": 19,
+       "gd": -16,
+       "gf": 21,
+       "pts": 19
+      },
+      {
+       "id": "3393",
+       "n": "Tokyo Verdy",
+       "p": 19,
+       "gd": -14,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "19001",
+       "n": "V-Varen",
+       "p": 19,
+       "gd": -8,
+       "gf": 20,
+       "pts": 15
+      },
+      {
+       "id": "7107",
+       "n": "A Fukuoka",
+       "p": 19,
+       "gd": -17,
+       "gf": 16,
+       "pts": 8
       }
-     ],
-     "note": "Season series: ORL leads series 1-0"
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "J1 League",
     "headline": [
-     "Meeting two",
-     "ORL leads series 1-0"
+     "12th v 9th",
+     "4 points apart"
     ]
    }
   },
