@@ -1,0 +1,278 @@
+[
+ {
+  "id": "01-mls-cup",
+  "time": "2026-12-19T11:00:00",
+  "sport": "football",
+  "kind": "score",
+  "label": "MLS CUP FINAL",
+  "headline": "Vancouver are champions at last",
+  "sub": "Laborda came on as a sub and won it on 62 minutes. New England have now lost all six MLS Cup finals they’ve played.",
+  "home": "Vancouver Whitecaps",
+  "homeScore": 1,
+  "away": "New England Revolution",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
+  "venue": "BC Place",
+  "caption": "🏆 Vancouver Whitecaps are MLS champions for the first time.\n\nMathías Laborda only came on because Édier Ocampo took an elbow to the head. Twenty-one minutes later he'd scored the goal that beat New England Revolution 1–0, in front of 54,620 at BC Place.\n\nMatt Turner made nine saves for the Revs and still lost. That's six finals and six defeats for New England.\n\nBest unlikely hero in a final? 👇\n\n#MLSCup #VWFC #Whitecaps",
+  "league": "mls"
+ },
+ {
+  "id": "02-lazio-six",
+  "time": "2026-12-19T11:55:00",
+  "sport": "football",
+  "kind": "score",
+  "label": "SERIE A",
+  "headline": "Lazio hit six and stay unbeaten",
+  "sub": "Rovella scored twice. Lazio go into the winter break with 13 wins, three draws and no defeats.",
+  "home": "Frosinone",
+  "homeScore": 2,
+  "away": "Lazio",
+  "awayScore": 6,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+  "venue": "Stadio Benito Stirpe",
+  "caption": "🦅 Sixteen league games, no defeats, and now six goals away from home.\n\nLazio won 6–2 at Frosinone through Dele-Bashiru, Isaksen, Rovella (2), Zaccagni and Frattesi. They're the only unbeaten team left in Europe's top five leagues, and they're five points clear of Inter, who won 5–1 at Lecce.\n\nGennaro Gattuso says talk of the Scudetto is \"just pub talk\". Is he right? 👇\n\n#Lazio #SerieA #Inter",
+  "league": "seriea"
+ },
+ {
+  "id": "04-pl-saturday",
+  "time": "2026-12-19T13:45:00",
+  "sport": "football",
+  "kind": "list",
+  "label": "PREMIER LEAGUE · SATURDAY",
+  "headline": "Five games. One big one to finish.",
+  "sub": "All times GMT. Arsenal v Man United is on Sunday.",
+  "rows": [
+   [
+    "12:30",
+    "Brentford v Newcastle",
+    ""
+   ],
+   [
+    "15:00",
+    "Bournemouth v Coventry",
+    ""
+   ],
+   [
+    "15:00",
+    "Leeds v Fulham",
+    ""
+   ],
+   [
+    "15:00",
+    "Man City v Hull",
+    ""
+   ],
+   [
+    "17:30",
+    "Liverpool v Tottenham",
+    ""
+   ]
+  ],
+  "caption": "⚽ Your Premier League Saturday, in order:\n\nBrentford v Newcastle at 12:30, three games at 3pm, then Liverpool v Tottenham at 5:30pm. Man City can cut Arsenal's lead to three points before the leaders play on Sunday.\n\nPredictions, please 👇\n\n#PremierLeague #LFC #THFC #MCFC",
+  "league": "epl"
+ },
+ {
+  "id": "05-bayern-100",
+  "time": "2026-12-19T14:45:00",
+  "sport": "football",
+  "kind": "headline",
+  "label": "BUNDESLIGA · RECORD",
+  "headline": "100 league goals. Two years running.",
+  "sub": "Luis Díaz’s opener against Werder Bremen was Bayern’s 100th Bundesliga goal of 2026. They scored 107 in 2025.",
+  "venue": "Allianz Arena",
+  "caption": "🔴 No Bundesliga team had ever scored 100 league goals in back-to-back calendar years. Bayern Munich just did.\n\nLuis Díaz got number 100 on Friday against Werder Bremen, cutting inside two defenders and finishing at the near post. Dayot Upamecano headed in the second in a 2–0 win. And Harry Kane has been out since ankle surgery in November.\n\nBest attack in Europe? 👇\n\n#FCBayern #Bundesliga #LuisDiaz",
+  "league": "bundesliga"
+ },
+ {
+  "id": "07-city-hull",
+  "time": "2026-12-19T16:40:00",
+  "sport": "football",
+  "kind": "headline",
+  "label": "PREMIER LEAGUE · 15:00 GMT",
+  "headline": "Nobody beats Hull by two",
+  "sub": "Hull have gone 26 games without losing by more than one goal. Today they’re sixth, and they go to Man City.",
+  "venue": "Etihad Stadium",
+  "caption": "🐯 Hull City came up through the play-offs. They're sixth in the Premier League, and nobody has beaten them by two goals in their last 26 games.\n\nBrighton, Arsenal, Aston Villa and Chelsea have all had a go. Today it's Man City at the Etihad, 3pm GMT. City are second, with 28 points to Hull's 24.\n\nDoes the run survive? 👇\n\n#HullCity #MCFC #PremierLeague",
+  "league": "epl"
+ },
+ {
+  "id": "08-ferrari-names",
+  "time": "2026-12-19T17:35:00",
+  "sport": "racing",
+  "kind": "list",
+  "label": "FORMULA 1",
+  "headline": "Who runs Ferrari next?",
+  "sub": "Fred Vasseur has resigned. These are the contenders ESPN has assessed. Ferrari haven’t had a drivers’ champion since 2007.",
+  "rows": [
+   [
+    "1",
+    "Massimo Rivola",
+    "Aprilia MotoGP"
+   ],
+   [
+    "2",
+    "Christian Horner",
+    "ex-Red Bull"
+   ],
+   [
+    "3",
+    "Antonello Coletta",
+    "Ferrari WEC"
+   ],
+   [
+    "4",
+    "Jérôme d’Ambrosio",
+    "Ferrari deputy"
+   ]
+  ],
+  "caption": "🏎️ Ferrari need a new team principal for 2027, and the list of names is fascinating.\n\nMassimo Rivola used to run Ferrari's driver academy and now runs Aprilia in MotoGP; ESPN makes him the favourite. Christian Horner won eight drivers' titles with Red Bull. Antonello Coletta has three Le Mans wins with Ferrari. Nothing has been announced.\n\nWho would you pick? 👇\n\n#Ferrari #F1 #Horner #Hamilton",
+  "league": "f1"
+ },
+ {
+  "id": "11-cfp-today",
+  "time": "2026-12-19T20:20:00",
+  "sport": "nfl",
+  "kind": "list",
+  "label": "COLLEGE FOOTBALL PLAYOFF",
+  "headline": "Three games today. Win or go home.",
+  "sub": "First round, all times ET. BYU are already through after beating Indiana.",
+  "rows": [
+   [
+    "12:00",
+    "Iowa at Tennessee",
+    ""
+   ],
+   [
+    "3:30",
+    "Boise State at Texas",
+    ""
+   ],
+   [
+    "7:30",
+    "Texas Tech at Miami",
+    ""
+   ]
+  ],
+  "caption": "🏈 Three Playoff games, one Saturday.\n\nNoon ET: Iowa at Tennessee, the two defenses that gave up the fewest offensive touchdowns in the country. 3:30pm: Boise State at Arch Manning's Texas. 7:30pm: Texas Tech at Miami, with unbeaten Utah waiting for the winner.\n\nWhich home team is in trouble? 👇\n\n#CFP #Vols #HookEm #Miami",
+  "league": "ncaaf"
+ },
+ {
+  "id": "13-dortmund-leipzig",
+  "time": "2026-12-19T21:55:00",
+  "sport": "football",
+  "kind": "headline",
+  "label": "BUNDESLIGA · 17:30 GMT",
+  "headline": "Win, and Dortmund are top at Christmas",
+  "sub": "They’re at RB Leipzig tonight. Three points would put them four clear of Bayern for the winter break.",
+  "stat": [
+   "1",
+   "defeat in 13 league games"
+  ],
+  "caption": "🟡 Ninety minutes from going into Christmas top of the Bundesliga.\n\nBorussia Dortmund have lost once in 13 league games, and a win at RB Leipzig takes them four points clear of Bayern Munich. Leipzig have scored 36 goals in 13 games, though, against Dortmund's 23. Kick-off is 17:30 GMT (12:30pm ET).\n\nCan Dortmund actually win the league this year? 👇\n\n#BVB #RBLeipzig #Bundesliga",
+  "league": "bundesliga"
+ },
+ {
+  "id": "15-barca-16-1",
+  "time": "2026-12-19T23:35:00",
+  "sport": "football",
+  "kind": "headline",
+  "label": "LALIGA · 20:00 GMT",
+  "headline": "Played 17. Won 16.",
+  "sub": "Barcelona have scored 68 league goals, exactly four a game. Raphinha has 22 of them. Real Sociedad visit tonight.",
+  "stat": [
+   "68",
+   "goals in 17 league games"
+  ],
+  "caption": "🔵🔴 Barcelona's league season so far: 16 wins, no draws, one defeat, 68 goals.\n\nRaphinha has 22 goals in 16 league games, and Lamine Yamal has 12 goals and 11 assists. Beat Real Sociedad at the Spotify Camp Nou tonight and they're 11 points clear of Real Madrid, who play on Sunday. Kick-off is 20:00 GMT (3pm ET).\n\nIs the LaLiga title race already over? 👇\n\n#Barcelona #LaLiga #Raphinha #LamineYamal",
+  "league": "laliga"
+ },
+ {
+  "id": "16-mcdavid-78",
+  "time": "2026-12-20T00:30:00",
+  "sport": "nhl",
+  "kind": "headline",
+  "label": "NHL · 3:30PM ET",
+  "headline": "McDavid has 78 points before Christmas",
+  "sub": "24 goals and 54 assists. His best season ever is 153. Only Wayne Gretzky has ever reached 200.",
+  "venue": "Rogers Place",
+  "caption": "🏒 Connor McDavid: 24 goals, 54 assists, 78 points. It's December 19.\n\nOnly Wayne Gretzky has had a 200-point NHL season, and he did it four times. McDavid needs 122 more with 47 Oilers games to play, starting with the Utah Mammoth at 3:30pm ET today.\n\nWhere does he finish? Give us a number 👇\n\n#McDavid #Oilers #NHL #LetsGoOilers",
+  "league": "nhl"
+ },
+ {
+  "id": "18-seahawks-eagles",
+  "time": "2026-12-20T02:20:00",
+  "sport": "nfl",
+  "kind": "headline",
+  "label": "NFL · 5PM ET TONIGHT",
+  "headline": "Last two champions. Very different Decembers.",
+  "sub": "The 8–5 Seahawks are chasing a wild card. The 4–9 Eagles are out of the playoffs if they lose.",
+  "venue": "Lincoln Financial Field",
+  "caption": "🦅 This looked like a huge game when the schedule came out.\n\nThe Eagles and Seahawks won the last two Super Bowls. Tonight in Philadelphia (5pm ET, FOX), Seattle are 8–5 and fighting for a wild card, while a loss officially knocks the 4–9 Eagles out of the playoff race. Sam Darnold threw five touchdowns and had a perfect passer rating last week.\n\nUpset or blowout? 👇\n\n#FlyEaglesFly #Seahawks #NFL",
+  "league": "nfl"
+ },
+ {
+  "id": "19-suggs-45",
+  "time": "2026-12-20T03:15:00",
+  "sport": "nba",
+  "kind": "score",
+  "label": "NBA · FRIDAY",
+  "headline": "Jalen Suggs, 45 points",
+  "sub": "A career high, with the go-ahead basket 50 seconds from the end. Banchero, Wagner and Carter Jr. were all out injured.",
+  "home": "Brooklyn Nets",
+  "homeScore": 97,
+  "away": "Orlando Magic",
+  "awayScore": 101,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+  "venue": "Barclays Center",
+  "caption": "🔥 No Paolo Banchero. No Franz Wagner. No Wendell Carter Jr. So Jalen Suggs scored 45.\n\nIt's a career high: 17-of-28 shooting, seven rebounds, seven assists, the go-ahead jumper with 50 seconds left and four free throws to close it out. Orlando won 101–97 in Brooklyn, their sixth road win in a row, and they're in Atlanta tonight.\n\nMost underrated guard in the East? 👇\n\n#JalenSuggs #OrlandoMagic #NBA",
+  "league": "nba"
+ },
+ {
+  "id": "21-bears-bills",
+  "time": "2026-12-20T05:05:00",
+  "sport": "nfl",
+  "kind": "headline",
+  "label": "NFL · 8:20PM ET TONIGHT",
+  "headline": "Two 11–2 teams. One Saturday night.",
+  "sub": "Only the third time two nonconference teams with records this good have met so late in an NFL season.",
+  "venue": "Highmark Stadium",
+  "caption": "🏈 Games like this almost never happen.\n\nBears at Bills, 8:20pm ET on CBS, both 11–2. It's only the third time two nonconference teams at least nine games over .500 have met in Week 15 or later.\n\nChicago are 8–0 since Caleb Williams came back from his hamstring injury. Josh Allen had five touchdowns last week.\n\nFinal score? Closest guess wins bragging rights 👇\n\n#BillsMafia #DaBears #JoshAllen #CalebWilliams",
+  "league": "nfl"
+ },
+ {
+  "id": "23-ewers-jaguars",
+  "time": "2026-12-20T06:55:00",
+  "sport": "nfl",
+  "kind": "headline",
+  "label": "NFL · SUNDAY, 1PM ET",
+  "headline": "Jaguars’ title shot rests on Quinn Ewers",
+  "sub": "Trevor Lawrence is out with a concussion. A win or tie in Houston gives Jacksonville the AFC South.",
+  "caption": "🐆 The Jaguars can win the AFC South on Sunday, and they'll have to do it without Trevor Lawrence.\n\nHe's still in the concussion protocol, so Quinn Ewers starts in Houston (1pm ET, CBS). Jacksonville got Ewers from the Dolphins in August for a sixth-round pick. Beat or tie the Texans and it's back-to-back division titles for the first time since 1998 and 1999.\n\nDo you trust him? 👇\n\n#Jaguars #DUUUVAL #QuinnEwers #NFL",
+  "league": "nfl"
+ },
+ {
+  "id": "24-wizards-knicks",
+  "time": "2026-12-20T07:50:00",
+  "sport": "nba",
+  "kind": "score",
+  "label": "NBA · FRIDAY",
+  "headline": "Wizards beat the champions again",
+  "sub": "Brunson missed two free throws with 9.5 seconds left. Washington have beaten the Knicks twice this month.",
+  "home": "Washington Wizards",
+  "homeScore": 108,
+  "away": "New York Knicks",
+  "awayScore": 105,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+  "venue": "Capital One Arena",
+  "caption": "😳 The Wizards are 10–18. They've beaten the defending champions twice in December.\n\nThis time Washington did it without Anthony Davis and never trailed. Jalen Brunson had 28 points but missed two free throws with 9.5 seconds left, and Kyshawn George blocked his last shot. George, AJ Dybantsa and Alex Sarr all scored 18.\n\nKnicks fans, worried yet? 👇\n\n#Wizards #Knicks #NBA #AJDybantsa",
+  "league": "nba"
+ }
+]
