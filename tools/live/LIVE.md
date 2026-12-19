@@ -2205,3 +2205,13 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   precheck: Slot 17 ok by stream status (preview = thumbnail). pre_checks.js never lists the ScoreBuzz Main project (its game is in settings "pin", not in slots): check it by hand.
   Streamcheck: 2, 5, 6, 7, 8, 9, 14, 15 right by thumbnail only, scoreboards and trackers not seen; Slot 4 NHL board right on a real frame. The pictures of 8 Utrecht, 5 Almeria and 6 Arouca were not seen.
   THUMBNAIL BUG: for ncaad2 and fcs games live_thumbs.js prints each team name twice (Slots 16, ScoreBuzz Main). Not fixed here.
+
+- 19 Dec 2026 20:42 UTC run: the go-live of Slot 16 Ferris State-Harding (20:45:26) was sent by the run before. The first minutes overlapped that run (it stopped Slots 6, 14 and started 6 Arouca-Casa Pia); nothing was done twice.
+  End watch stopped ~3 min after each final was seen: 15 RSB Berkane-Simba 20:58, 9 Bochum-Magdeburg 21:30.
+  The planner stopped four secondary games IN PLAY at 21:31 to make room for midnight games that only start streaming at 23:00-23:33: Slots 5 Almeria-Valladolid, 6 Arouca-Casa Pia (on air only 45 min), 7 Detroit-Vancouver, 8 Utrecht-Heerenveen.
+  Scheduled on main: 14 NBA all-games board 22:30:40; manual, KO 00:00: 13 Jets-Stars 23:00:20, 18 Wild-Canadiens 23:02:00, 19 Maple Leafs-Lightning 23:02:20 (all NHL). On Extra, Auto-start, KO 00:00: 15 Blue Jackets-Kings (NHL) 23:31:00, 20 Hawks-Magic (NBA) 23:32:40, 9 Capitals-Blues (NHL) 23:33:00. From before: 12 Hornets-Trail Blazers (NBA, main, manual, KO 23:00) 22:00. Nothing else started. No refusals, bumps or restarts.
+  Waiting alert sent 21:02: Slot 3 Eagles-Seahawks (NFL, main, KO 22:00, g_tnuOrrVZU). Thumbnails: 3 (in done.json, sent about 1 min after the broadcast appeared), 5 set; 6 visible on YouTube though its workflow failed on a git conflict.
+  precheck: ScoreBuzz Main South Dakota State-South Dakota ok by stream status (preview = thumbnail).
+  Streamcheck: 2, 5, 7, 8, 9, 10, 11, 15, 16, 17, ScoreBuzz Main right by thumbnail only, scoreboards and trackers not seen; Slot 4 NHL board right on a real frame. Slot 6's only real frame (20:48) still showed the Tennessee-Iowa final card (settings cache); its Arouca picture was never seen.
+  Skipped: 13 secondary games at cap 16.
+  FOR THE 21:42 RUN, FIRST: go-live Slot 3 Eagles-Seahawks (NFL) AT ONCE: dispatch on arrival, a spare at 21:45 on the minute. Slots 2 ends ~21:40, 11 ~21:55, 10 ~23:00, 16, 17, ScoreBuzz Main ~00:00. 22:02: Slot 12 waiting alert + thumbnail; go-live Slot 12 (NBA) dispatches at 22:41:30 and 22:45. Keep Slot 1 out of the planner's input.
