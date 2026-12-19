@@ -268,53 +268,11 @@
    }
   },
   "4": {
-   "league": "nhl",
-   "event": "401892954",
-   "note": "Buffalo Sabres vs Montreal Canadiens, 2026-12-19T00:30:00Z",
+   "league": "aleaguew",
+   "event": "401913220",
+   "note": "Melbourne City vs Melbourne Victory , 2026-12-19T05:55:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: MTL leads series 2-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "16-13-5",
-       "a": "17-12-6"
-      },
-      {
-       "k": "East seed",
-       "h": "9th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "3-5-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWW",
-       "a": "LLLWW"
-      }
-     ],
-     "note": "Season series: MTL leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "MTL leads series 2-0"
-    ]
-   }
+   "tt": "plain"
   },
   "5": {
    "league": "nba",
