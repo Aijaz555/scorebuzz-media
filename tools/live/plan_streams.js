@@ -405,7 +405,10 @@ async function games(extra) {
       const cands = projects.filter((q) => !stopped.has(q.id) && !gone.has(q.id) && !MUST.has(`${getA(q.key)?.league}:${getA(q.key)?.event}`) && (((cfg.fill || []).includes(getA(q.key)?.league) && !getA(q.key)?.board) || getA(q.key)?.boardRank === 'last')
         && (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0));
       const live = (q) => (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING') ? 1 : 0;
-      const q = cands.sort((x, y) => live(x) - live(y))[0];
+      // 19 Dec 2026: only a stream whose place this game can really use gives way (the NHL board on main was stopped for an FCS
+      // game that may not take a main place, so the game stayed "channels full" and the board was started again)
+      const helps = (q) => { if (!CH) return true; gone.add(q.id); const ok = !!pickCh(g); gone.delete(q.id); return ok; };
+      const q = cands.sort((x, y) => live(x) - live(y)).find(helps);
       if (q) {
         const was = getA(q.key);
         actions.push({ type: live(q) ? 'stop' : 'cancel', projectId: q.id, project: q.name, reason: `free-slot game (${was.note || was.league}) gives way to ${g.matchup}` });
