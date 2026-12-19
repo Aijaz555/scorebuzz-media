@@ -886,5 +886,9 @@
   "day": "2026-12-19",
   "made": 1797704171,
   "skipped": "Two faults. (1) Opening scene 'The result' (0:00-0:08): the caption splitter treats the full stop in 'St. Mary's Stadium' as the end of a sentence, so the screen shows a caption ending 'at St.' and then 'Mary's Stadium.' on its own (same builder defect as West Ham-Birmingham). (2) Goal scene (1:27-1:41, Todd Cantwell 63'): the 'Assist: Moussa Baradji' line is cut off behind the SOU 2-2 BLK score box because the three tags (Right foot / Centre of the area / Through ball) wrap onto two rows (same layout fault as Valencia-Espanyol)."
+ },
+ "401875511": {
+  "day": "2026-12-19",
+  "made": 1797704777
  }
 }
