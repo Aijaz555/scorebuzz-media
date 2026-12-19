@@ -1,5 +1,11 @@
 [
  {
+  "slug": "san-mames",
+  "name": "San Mamés",
+  "city": "Bilbao",
+  "country": "Spain"
+ },
+ {
   "slug": "mapei-stadium",
   "name": "Mapei Stadium",
   "city": "Reggio Emilia",
@@ -12,40 +18,22 @@
   "country": "Italy"
  },
  {
-  "slug": "acrisure-stadium",
-  "name": "Acrisure Stadium",
-  "city": "Pittsburgh",
-  "country": "USA"
- },
- {
-  "slug": "gainbridge-fieldhouse",
-  "name": "Gainbridge Fieldhouse",
-  "city": "Indianapolis",
-  "country": ""
- },
- {
-  "slug": "xfinity-mobile-arena",
-  "name": "Xfinity Mobile Arena",
-  "city": "Philadelphia",
-  "country": "USA"
- },
- {
   "slug": "frost-bank-center",
   "name": "Frost Bank Center",
   "city": "San Antonio",
   "country": ""
  },
  {
-  "slug": "benchmark-international-arena",
-  "name": "Benchmark International Arena",
-  "city": "Tampa",
-  "country": "USA"
- },
- {
   "slug": "psd-bank-dome",
   "name": "PSD Bank Dome",
   "city": "Düsseldorf",
   "country": "Germany"
+ },
+ {
+  "slug": "xfinity-mobile-arena",
+  "name": "Xfinity Mobile Arena",
+  "city": "Philadelphia",
+  "country": "USA"
  },
  {
   "slug": "grand-casino-arena",
