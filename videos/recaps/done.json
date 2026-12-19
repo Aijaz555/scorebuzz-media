@@ -785,11 +785,13 @@
  },
  "401880083": {
   "day": "2026-12-19",
-  "made": 1797691084
+  "made": 1797691084,
+  "skipped": "'Every shot' scene (1:27-1:38): the shot map panel ends on Millwall 29 SHOTS while ESPN's boxscore has totalShots 30, and the voice/caption in the same scene and 'The numbers' scene both say 30 (one Millwall shot missing from the map, same fault as 401879216). Charlton 4 shots, 1 goal each, score 1-1 FT, thumbnail (red card: Bindon 68') and the other scenes were right. Not published anywhere (Millwall 1-1 Charlton Athletic, run of 19 Dec 14:04 UTC)."
  },
  "401880079": {
   "day": "2026-12-19",
-  "made": 1797691168
+  "made": 1797691168,
+  "skipped": "narration wrong in the 'Every shot' scene (2:10-2:22): voice and caption say 'Bolton Wanderers had 15, 4 on target, and scored with 3 of them' but Bolton scored 2 (Watford 3-2 Bolton Wanderers; the 3 goals were Watford's; the panel in the same scene correctly shows Watford 12 shots/3 goals, Bolton 15/2). Same builder fault as 401879217, 401915287, 401880104: build_recap.js line 119 attaches the winner's 'scored with N of them' to the away team's sentence when the home side wins with fewer shots. Score 3-2 FT official. Not published anywhere (run of 19 Dec 14:04 UTC)."
  },
  "401880087": {
   "day": "2026-12-19",
