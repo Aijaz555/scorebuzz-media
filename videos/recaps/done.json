@@ -879,10 +879,12 @@
  },
  "401880082": {
   "day": "2026-12-19",
-  "made": 1797704123
+  "made": 1797704123,
+  "skipped": "'How the match flowed' scene (0:29-0:41): the 78' Kvistgaarden 3-1 goal label is drawn to the left of its marker and the marker dot sits on top of the score, so it reads 'Kvistgaarden (dot)-1' and the 3-1 cannot be read; the 39' Brooks 1-1 label runs into the 51' Wright marker; the legend 'WOLVERHAMPTON WANDERERS' is cut off at the right edge of the frame (same builder defects as the other 19 Dec skips)."
  },
  "401880081": {
   "day": "2026-12-19",
-  "made": 1797704171
+  "made": 1797704171,
+  "skipped": "Two faults. (1) Opening scene 'The result' (0:00-0:08): the caption splitter treats the full stop in 'St. Mary's Stadium' as the end of a sentence, so the screen shows a caption ending 'at St.' and then 'Mary's Stadium.' on its own (same builder defect as West Ham-Birmingham). (2) Goal scene (1:27-1:41, Todd Cantwell 63'): the 'Assist: Moussa Baradji' line is cut off behind the SOU 2-2 BLK score box because the three tags (Right foot / Centre of the area / Through ball) wrap onto two rows (same layout fault as Valencia-Espanyol)."
  }
 }
