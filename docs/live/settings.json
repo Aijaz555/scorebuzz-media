@@ -1272,12 +1272,14 @@
     ]
    }
   },
-  "15": {
-   "league": "cafcl",
-   "event": "401932150",
-   "note": "RSB Berkane vs Simba SC, 2026-12-19T19:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain"
+  "14": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Saturday, December 19",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "16": {
    "league": "ncaad2",
