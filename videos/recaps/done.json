@@ -850,14 +850,17 @@
  },
  "401880086": {
   "day": "2026-12-19",
-  "made": 1797700528
+  "made": 1797700528,
+  "skipped": "'How the match flowed' scene (0:27-0:38): three pairs of goal labels are unreadable: 50' Johansson og 1-2 and 58' Pires 2-2 above the chart are drawn on top of each other, 23' Wilmot 0-1 and 32' Lawal 0-2 below the chart are drawn on top of each other, and the 83' Ramazani 3-3 label has its marker dot on top of the score (same builder defect as 401884696, 401884695: recap.html does not stagger close goal labels). Score 3-3 official and completed on ESPN. Not published anywhere."
  },
  "401879199": {
   "day": "2026-12-19",
-  "made": 1797700538
+  "made": 1797700538,
+  "skipped": "'How the match flowed' scene (0:27-0:38): the 76' Haaland 2-0 label above the chart and the 86' Ansah 2-1 label below it are drawn to the left of their markers with the marker dot on top of the score, so they read 'Haaland (dot)0' and 'Ansah (dot)1' and neither score can be read (same builder defect as 401878740, 401882758, 401874973: recap.html puts late-goal labels under their marker). Score 2-1 official and completed on ESPN. Not published anywhere."
  },
  "401879201": {
   "day": "2026-12-19",
-  "made": 1797700566
+  "made": 1797700566,
+  "skipped": "'How the match flowed' scene (0:27-0:38): the 78' Calvert-Lewin 1-0 and 86' James 2-0 goal labels above the chart are drawn on top of each other with the marker dots on the text ('Calvert-Lewin (dot)6' James (dot)0'), so neither score can be read, and the 90' Calvert-Lewin 3-0 goal has no label (same builder defect as 401884698, 401884695: recap.html does not stagger close goal labels and draws late labels under their marker). Score 3-0 official and completed on ESPN. Not published anywhere."
  }
 }
