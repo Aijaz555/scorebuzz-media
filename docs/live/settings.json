@@ -569,46 +569,188 @@
    }
   },
   "10": {
-   "league": "nba",
-   "event": "401910134",
-   "note": "Miami Heat vs LA Clippers, 2026-12-19T01:00:00Z",
+   "league": "jpn",
+   "event": "401877493",
+   "note": "Vissel Kobe vs Yokohama F. Marinos, 2026-12-19T06:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Clippers have lost five in a row",
+    "tag": "Race for the top places",
+    "strap": "5th v 6th, 2 points apart",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "J1 League · as it stands",
+     "h": "7477",
+     "a": "7116",
      "rows": [
       {
-       "k": "Record",
-       "h": "17-9",
-       "a": "5-20"
+       "id": "3384",
+       "n": "Tokyo",
+       "p": 19,
+       "gd": 31,
+       "gf": 43,
+       "pts": 44
       },
       {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "14th"
+       "id": "7476",
+       "n": "Kashiwa",
+       "p": 19,
+       "gd": 12,
+       "gf": 35,
+       "pts": 38
       },
       {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L5"
+       "id": "22167",
+       "n": "Machida Zelvia",
+       "p": 19,
+       "gd": 23,
+       "gf": 37,
+       "pts": 37
       },
       {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "1-9"
+       "id": "7114",
+       "n": "Sanfreece",
+       "p": 19,
+       "gd": 21,
+       "gf": 40,
+       "pts": 35
+      },
+      {
+       "id": "7477",
+       "n": "Vissel Kobe",
+       "p": 18,
+       "gd": 10,
+       "gf": 30,
+       "pts": 33
+      },
+      {
+       "id": "7116",
+       "n": "Yokohama FM",
+       "p": 19,
+       "gd": 8,
+       "gf": 27,
+       "pts": 31
+      },
+      {
+       "id": "7112",
+       "n": "Kawasaki",
+       "p": 19,
+       "gd": 7,
+       "gf": 35,
+       "pts": 31
+      },
+      {
+       "id": "7115",
+       "n": "Kashima",
+       "p": 19,
+       "gd": 3,
+       "gf": 35,
+       "pts": 28
+      },
+      {
+       "id": "22522",
+       "n": "Okayama",
+       "p": 19,
+       "gd": -3,
+       "gf": 21,
+       "pts": 26
+      },
+      {
+       "id": "3385",
+       "n": "Urawa Reds",
+       "p": 19,
+       "gd": -11,
+       "gf": 26,
+       "pts": 24
+      },
+      {
+       "id": "7108",
+       "n": "Nagoya",
+       "p": 19,
+       "gd": -6,
+       "gf": 19,
+       "pts": 23
+      },
+      {
+       "id": "21361",
+       "n": "Kyoto Sanga",
+       "p": 18,
+       "gd": -3,
+       "gf": 26,
+       "pts": 22
+      },
+      {
+       "id": "7102",
+       "n": "Gamba Osaka",
+       "p": 19,
+       "gd": -6,
+       "gf": 20,
+       "pts": 22
+      },
+      {
+       "id": "7111",
+       "n": "JEF Utd Chiba",
+       "p": 19,
+       "gd": -7,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "7104",
+       "n": "Shimizu",
+       "p": 19,
+       "gd": -13,
+       "gf": 17,
+       "pts": 22
+      },
+      {
+       "id": "131701",
+       "n": "Mito Hollyhock",
+       "p": 19,
+       "gd": -11,
+       "gf": 18,
+       "pts": 20
+      },
+      {
+       "id": "7109",
+       "n": "Cerezo Osaka",
+       "p": 19,
+       "gd": -16,
+       "gf": 21,
+       "pts": 19
+      },
+      {
+       "id": "3393",
+       "n": "Tokyo Verdy",
+       "p": 19,
+       "gd": -14,
+       "gf": 14,
+       "pts": 18
+      },
+      {
+       "id": "19001",
+       "n": "V-Varen",
+       "p": 19,
+       "gd": -8,
+       "gf": 20,
+       "pts": 15
+      },
+      {
+       "id": "7107",
+       "n": "A Fukuoka",
+       "p": 19,
+       "gd": -17,
+       "gf": 16,
+       "pts": 8
       }
-     ],
-     "note": "Season series: MIA leads series 1-0"
+     ]
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "Race for the top places",
     "headline": [
-     "Five defeats in a row",
-     "can the Clippers end it?"
+     "5th v 6th",
+     "2 points apart"
     ]
    }
   },
@@ -921,51 +1063,116 @@
    }
   },
   "14": {
-   "league": "nba",
-   "event": "401910142",
-   "note": "Minnesota Timberwolves vs Los Angeles Lakers, 2026-12-19T01:00:00Z",
+   "league": "aleaguew",
+   "event": "401913219",
+   "note": "Canberra United  vs Newcastle Jets , 2026-12-19T06:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: LAL lead series 1-0",
+    "tag": "Top spot",
+    "strap": "Canberra Utd (W) go top with a win",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "A-League Women · as it stands",
+     "h": "20288",
+     "a": "20287",
      "rows": [
       {
-       "k": "Record",
-       "h": "20-8",
-       "a": "20-6"
+       "id": "20282",
+       "n": "Perth Glory",
+       "p": 7,
+       "gd": 3,
+       "gf": 4,
+       "pts": 12
       },
       {
-       "k": "West seed",
-       "h": "4th",
-       "a": "2nd"
+       "id": "20288",
+       "n": "Canberra Utd",
+       "p": 6,
+       "gd": -1,
+       "gf": 7,
+       "pts": 12
       },
       {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
+       "id": "21991",
+       "n": "CC Mariners",
+       "p": 6,
+       "gd": 6,
+       "gf": 14,
+       "pts": 10
       },
       {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "7-3"
+       "id": "21133",
+       "n": "Wellington",
+       "p": 7,
+       "gd": 2,
+       "gf": 9,
+       "pts": 10
       },
       {
-       "k": "Last 5",
-       "h": "WLWWL",
-       "a": "WWLWW"
+       "id": "20284",
+       "n": "Melbourne V",
+       "p": 6,
+       "gd": 0,
+       "gf": 4,
+       "pts": 9
+      },
+      {
+       "id": "20281",
+       "n": "Brisbane",
+       "p": 7,
+       "gd": -2,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "20280",
+       "n": "Melbourne C",
+       "p": 5,
+       "gd": 5,
+       "gf": 8,
+       "pts": 8
+      },
+      {
+       "id": "20285",
+       "n": "Sydney FC",
+       "p": 6,
+       "gd": -7,
+       "gf": 7,
+       "pts": 7
+      },
+      {
+       "id": "20283",
+       "n": "Western Sydney",
+       "p": 5,
+       "gd": 0,
+       "gf": 6,
+       "pts": 6
+      },
+      {
+       "id": "20287",
+       "n": "Newcastle Jets ",
+       "p": 5,
+       "gd": -1,
+       "gf": 4,
+       "pts": 5
+      },
+      {
+       "id": "20286",
+       "n": "Adelaide Utd",
+       "p": 6,
+       "gd": -5,
+       "gf": 4,
+       "pts": 3
       }
-     ],
-     "note": "Season series: LAL lead series 1-0"
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "Top spot",
     "headline": [
-     "Meeting two",
-     "LAL lead series 1-0"
+     "Can Canberra Utd (W)",
+     "go top?"
     ]
    }
   },
