@@ -969,6 +969,128 @@
     ]
    }
   },
+  "15": {
+   "league": "aleague",
+   "event": "401892120",
+   "note": "Brisbane Roar FC vs Western Sydney Wanderers FC, 2026-12-19T06:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "angle": {
+    "tag": "Top spot",
+    "strap": "Brisbane go top with a win",
+    "mod": {
+     "type": "table",
+     "title": "A-League · as it stands",
+     "h": "5326",
+     "a": "13696",
+     "rows": [
+      {
+       "id": "8352",
+       "n": "Wellington",
+       "p": 7,
+       "gd": 11,
+       "gf": 16,
+       "pts": 16
+      },
+      {
+       "id": "5327",
+       "n": "Sydney FC",
+       "p": 8,
+       "gd": 5,
+       "gf": 12,
+       "pts": 15
+      },
+      {
+       "id": "19340",
+       "n": "Macarthur",
+       "p": 7,
+       "gd": 4,
+       "gf": 9,
+       "pts": 14
+      },
+      {
+       "id": "5326",
+       "n": "Brisbane",
+       "p": 6,
+       "gd": 4,
+       "gf": 7,
+       "pts": 14
+      },
+      {
+       "id": "13696",
+       "n": "Western Sydney",
+       "p": 7,
+       "gd": 0,
+       "gf": 12,
+       "pts": 11
+      },
+      {
+       "id": "11143",
+       "n": "Melbourne C",
+       "p": 6,
+       "gd": -1,
+       "gf": 7,
+       "pts": 10
+      },
+      {
+       "id": "22344",
+       "n": "Auckland",
+       "p": 7,
+       "gd": -1,
+       "gf": 10,
+       "pts": 9
+      },
+      {
+       "id": "5328",
+       "n": "Melbourne V",
+       "p": 7,
+       "gd": 0,
+       "gf": 10,
+       "pts": 8
+      },
+      {
+       "id": "5322",
+       "n": "Perth Glory",
+       "p": 8,
+       "gd": 0,
+       "gf": 9,
+       "pts": 7
+      },
+      {
+       "id": "5325",
+       "n": "CC Mariners",
+       "p": 7,
+       "gd": -7,
+       "gf": 6,
+       "pts": 3
+      },
+      {
+       "id": "5323",
+       "n": "Newcastle Jets",
+       "p": 5,
+       "gd": -5,
+       "gf": 5,
+       "pts": 2
+      },
+      {
+       "id": "5321",
+       "n": "Adelaide Utd",
+       "p": 7,
+       "gd": -10,
+       "gf": 6,
+       "pts": 1
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top spot",
+    "headline": [
+     "Can Brisbane",
+     "go top?"
+    ]
+   }
+  },
   "17": {
    "league": "nhl",
    "event": "401892959",
@@ -1062,54 +1184,6 @@
     "tag": "NHL",
     "headline": [
      "15-12-7 v 19-8-8"
-    ]
-   }
-  },
-  "20": {
-   "league": "nba",
-   "event": "401910140",
-   "note": "Memphis Grizzlies vs Houston Rockets, 2026-12-19T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Grizzlies 19-9, Rockets 20-7",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-9",
-       "a": "20-7"
-      },
-      {
-       "k": "West seed",
-       "h": "5th",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "WWLLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "20-7 v 19-9",
-     "3rd v 5th in the West"
     ]
    }
   }
