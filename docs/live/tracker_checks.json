@@ -1,14 +1,4 @@
 {
- "401861177": {
-  "slot": "13",
-  "league": "unl",
-  "game": "France v T\u00fcrkiye",
-  "url": "https://scorebuzz.net/football/uefa-nations-league/france-vs-t-rkiye-401861177/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 36)",
-  "at": "2026-11-15T21:03:40+00:00"
- },
  "401861178": {
   "slot": "3",
   "league": "unl",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 69)",
   "at": "2026-12-19T21:39:27+00:00"
+ },
+ "401873125": {
+  "slot": "3",
+  "league": "nfl",
+  "game": "Eagles v Seahawks",
+  "url": "https://scorebuzz.net/american-football/nfl/eagles-vs-seahawks-401873125/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 59)",
+  "at": "2026-12-19T22:04:26+00:00"
  }
 }
