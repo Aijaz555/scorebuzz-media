@@ -1,0 +1,910 @@
+[
+ {
+  "id": "s01-europe-leaders",
+  "sport": "football",
+  "bed": "anthem",
+  "fb": "2026-12-19T12:50:00",
+  "thumb": {
+   "kicker": "Europe’s top 5 leagues",
+   "big": "5",
+   "hook": "leaders, one *unbeaten*",
+   "sticker": "CHRISTMAS",
+   "emoji": "🎄"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Title races",
+    "title": "Who’s top in Europe this Christmas?",
+    "sub": "Five leagues, five leaders"
+   },
+   {
+    "type": "table",
+    "dur": 7,
+    "label": "Before Saturday’s games",
+    "cols": [
+     "W",
+     "D",
+     "L"
+    ],
+    "rows": [
+     [
+      "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "Arsenal",
+      "10",
+      "4",
+      "1"
+     ],
+     [
+      "🇪🇸",
+      "Barcelona",
+      "16",
+      "0",
+      "1"
+     ],
+     [
+      "🇮🇹",
+      "Lazio",
+      "13",
+      "3",
+      "0"
+     ],
+     [
+      "🇩🇪",
+      "Dortmund",
+      "9",
+      "3",
+      "1"
+     ],
+     [
+      "🇫🇷",
+      "PSG",
+      "11",
+      "2",
+      "1"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 6,
+    "label": "Who’s chasing?",
+    "title": "Gap to second place",
+    "rows": [
+     [
+      "1 pt",
+      "Dortmund from Bayern",
+      ""
+     ],
+     [
+      "5 pts",
+      "Lazio from Inter",
+      ""
+     ],
+     [
+      "6 pts",
+      "Arsenal from Man City",
+      ""
+     ],
+     [
+      "8 pts",
+      "Barcelona from Real Madrid",
+      ""
+     ]
+    ],
+    "note": "Before Saturday’s games"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "The only unbeaten team left",
+    "title": "Lazio: 16 games, no defeats",
+    "sub": "They won 6–2 at Frosinone on Friday"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Which leader slips up first?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🎄 Five leagues, five leaders, and only one of them hasn't lost.\n\nArsenal, Barcelona, Lazio, Dortmund and PSG go into Saturday on top. Dortmund have Bayern one point behind them; Barcelona are eight clear of Real Madrid.\n\nWho gets caught? 👇\n\n#Arsenal #Barcelona #Lazio #Reels",
+  "title": "🎄 Five leagues, five leaders, and only one of them hasn't lost."
+ },
+ {
+  "id": "s02-united-christmas",
+  "sport": "football",
+  "bed": "drama",
+  "fb": "2026-12-19T15:40:00",
+  "thumb": {
+   "kicker": "Man United",
+   "big": "19th",
+   "hook": "and it could get *worse*",
+   "sticker": "RELEGATION?",
+   "emoji": "😬"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Premier League",
+    "title": "Man United could be bottom at Christmas",
+    "sub": "They go to leaders Arsenal on Sunday"
+   },
+   {
+    "type": "list",
+    "dur": 6,
+    "label": "Man United after 15 games",
+    "title": "How did it get here?",
+    "rows": [
+     [
+      "11",
+      "Points",
+      ""
+     ],
+     [
+      "2",
+      "Wins",
+      ""
+     ],
+     [
+      "0",
+      "Away wins",
+      ""
+     ],
+     [
+      "32",
+      "Goals conceded",
+      ""
+     ]
+    ],
+    "note": "Fewest points after 15 games since 1930–31 (three points for a win)"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "How it happens on Sunday",
+    "title": "United lose, and Palace avoid defeat",
+    "sub": "Crystal Palace are at Sunderland at 14:00 GMT. Arsenal v United is 16:30"
+   },
+   {
+    "type": "stat",
+    "dur": 4,
+    "label": "Bottom at Christmas in the Premier League",
+    "value": "30",
+    "unit": "of 34",
+    "text": "were relegated that season"
+   },
+   {
+    "type": "list",
+    "dur": 5.6,
+    "label": "The great escapes",
+    "title": "Only four survived",
+    "rows": [
+     [
+      "1",
+      "West Brom",
+      "2004–05"
+     ],
+     [
+      "2",
+      "Sunderland",
+      "2013–14"
+     ],
+     [
+      "3",
+      "Leicester",
+      "2014–15"
+     ],
+     [
+      "4",
+      "Wolves",
+      "2022–23"
+     ]
+    ]
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Will United stay up?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "😬 Manchester United are 19th. By Sunday night they could be bottom at Christmas.\n\nIt happens if they lose at Arsenal and Crystal Palace avoid defeat at Sunderland. Of the 34 teams that have been bottom of the Premier League at Christmas, 30 went down.\n\nMikel Arteta was asked if United will go down. His answer: \"No.\" What's yours? 👇\n\n#MUFC #ManUnited #PremierLeague #Reels",
+  "league": "epl",
+  "venue": "Old Trafford",
+  "title": "😬 Manchester United are 19th. By Sunday night they could be bottom at Christmas."
+ },
+ {
+  "id": "s03-liverpool-spurs-goals",
+  "sport": "football",
+  "bed": "hype",
+  "fb": "2026-12-19T18:30:00",
+  "thumb": {
+   "kicker": "Liverpool v Spurs",
+   "big": "211",
+   "hook": "goals. The *most* ever",
+   "sticker": "TODAY",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Premier League history",
+    "title": "Which fixture has the most goals ever?",
+    "sub": "They play it again today"
+   },
+   {
+    "type": "stat",
+    "dur": 4.2,
+    "label": "Liverpool v Tottenham",
+    "value": "211",
+    "unit": "goals",
+    "text": "More than any other Premier League fixture"
+   },
+   {
+    "type": "list",
+    "dur": 5.2,
+    "label": "Who scored them?",
+    "title": "3.1 goals a game",
+    "rows": [
+     [
+      "🔴",
+      "Liverpool",
+      "128"
+     ],
+     [
+      "⚪",
+      "Tottenham",
+      "83"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Spurs fans, look away",
+    "title": "One win in the last 17",
+    "sub": "That’s Tottenham’s Premier League record against Liverpool"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Today at Anfield",
+    "title": "Kick-off 17:30 GMT",
+    "sub": "That’s 12:30pm ET"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Score prediction?",
+    "sub": "Drop it in the comments"
+   }
+  ],
+  "fbtext": "🔥 No Premier League fixture has produced more goals than Liverpool v Tottenham: 211 of them, about three a game.\n\nThey meet again at Anfield today at 5:30pm GMT (12:30pm ET). Spurs have won just one of the last 17 league meetings.\n\nHow many goals today? 👇\n\n#LFC #THFC #LIVTOT #Reels",
+  "league": "epl",
+  "venue": "Anfield",
+  "title": "🔥 No Premier League fixture has produced more goals than Liverpool v Tottenham: 211 of them, about three a game."
+ },
+ {
+  "id": "s04-nba-board",
+  "sport": "nba",
+  "bed": "hype",
+  "fb": "2026-12-19T19:25:00",
+  "thumb": {
+   "kicker": "NBA Friday",
+   "big": "45",
+   "hook": "from Jalen *Suggs*",
+   "sticker": "RESULTS",
+   "emoji": "🏀"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 19.2,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "NBA · Fri 18 Dec",
+    "title": "Last night in the NBA",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Celtics",
+      "homeAbbr": "BOS",
+      "hs": 144,
+      "away": "Jazz",
+      "awayAbbr": "UTAH",
+      "as": 129,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+     },
+     {
+      "home": "Hornets",
+      "homeAbbr": "CHA",
+      "hs": 121,
+      "away": "Thunder",
+      "awayAbbr": "OKC",
+      "as": 109,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+     },
+     {
+      "home": "Grizzlies",
+      "homeAbbr": "MEM",
+      "hs": 104,
+      "away": "Rockets",
+      "awayAbbr": "HOU",
+      "as": 131,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+     },
+     {
+      "home": "Raptors",
+      "homeAbbr": "TOR",
+      "hs": 115,
+      "away": "Warriors",
+      "awayAbbr": "GS",
+      "as": 112,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+     },
+     {
+      "home": "Heat",
+      "homeAbbr": "MIA",
+      "hs": 117,
+      "away": "Clippers",
+      "awayAbbr": "LAC",
+      "as": 106,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+     },
+     {
+      "home": "Wolves",
+      "homeAbbr": "MIN",
+      "hs": 116,
+      "away": "Lakers",
+      "awayAbbr": "LAL",
+      "as": 131,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+     },
+     {
+      "home": "Spurs",
+      "homeAbbr": "SA",
+      "hs": 107,
+      "away": "Bulls",
+      "awayAbbr": "CHI",
+      "as": 111,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+     },
+     {
+      "home": "Wizards",
+      "homeAbbr": "WSH",
+      "hs": 108,
+      "away": "Knicks",
+      "awayAbbr": "NY",
+      "as": 105,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+     },
+     {
+      "home": "Nets",
+      "homeAbbr": "BKN",
+      "hs": 97,
+      "away": "Magic",
+      "awayAbbr": "ORL",
+      "as": 101,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "The surprise",
+    "title": "Chicago end San Antonio’s six-game streak",
+    "sub": "The Bulls started 1–9. They’ve won eight of their last 11"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Result of the night?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🏀 The Spurs' winning streak is over, and the Knicks lost to the Wizards again.\n\nNorman Powell scored Chicago's last six points in a 111–107 win in San Antonio. Jayson Tatum had 35 as Boston made it eight in a row, and Jalen Suggs put up a career-high 45 for Orlando.\n\nWhich result surprised you most? 👇\n\n#NBA #Spurs #Celtics #Bulls #Reels",
+  "league": "nba",
+  "title": "🏀 The Spurs' winning streak is over, and the Knicks lost to the Wizards again."
+ },
+ {
+  "id": "s05-byu-indiana",
+  "sport": "nfl",
+  "bed": "hype",
+  "fb": "2026-12-19T21:10:00",
+  "thumb": {
+   "kicker": "CFP first round",
+   "big": "100",
+   "hook": "yards. *Pick-six*",
+   "sticker": "FINAL",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "College Football Playoff",
+    "title": "The champions are out",
+    "sub": "BYU knocked out Indiana on Friday night"
+   },
+   {
+    "type": "score",
+    "dur": 4.4,
+    "label": "CFP first round · Provo",
+    "home": "BYU",
+    "homeAbbr": "BYU",
+    "homeScore": 31,
+    "away": "Indiana",
+    "awayAbbr": "IU",
+    "awayScore": 21,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+    "note": "BYU led 28–14 at half-time"
+   },
+   {
+    "type": "stat",
+    "dur": 4.2,
+    "label": "Faletau Satuala",
+    "value": "100",
+    "unit": "yards",
+    "text": "The longest interception return in CFP history"
+   },
+   {
+    "type": "list",
+    "dur": 5,
+    "label": "Bear Bachmeier",
+    "title": "The quarterback did the rest",
+    "rows": [
+     [
+      "🎯",
+      "Touchdown passes",
+      "3"
+     ],
+     [
+      "🏈",
+      "Passing yards",
+      "169"
+     ],
+     [
+      "💨",
+      "Rushing yards",
+      "73"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Next: Peach Bowl, 1 January",
+    "title": "BYU v top-ranked Georgia",
+    "sub": "It’s the Cougars’ first time in the Playoff"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Can BYU beat Georgia?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "🏈 Indiana won the national title last season. This season they're out in the first round.\n\nFaletau Satuala ran an interception back 100 yards, the longest in Playoff history, and Bear Bachmeier threw three touchdowns as BYU won 31–21 in Provo. Next up: Georgia in the Peach Bowl on January 1.\n\nCan the Cougars do it again? 👇\n\n#BYU #Indiana #CFP #Reels",
+  "league": "ncaaf",
+  "venue": "LaVell Edwards Stadium",
+  "title": "🏈 Indiana won the national title last season. This season they're out in the first round."
+ },
+ {
+  "id": "s06-sabres-ot",
+  "sport": "nhl",
+  "bed": "drama",
+  "fb": "2026-12-19T22:45:00",
+  "thumb": {
+   "kicker": "Buffalo Sabres",
+   "big": "4",
+   "hook": "straight wins, all in *OT*",
+   "sticker": "NHL FIRST",
+   "emoji": "🚨"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NHL history",
+    "title": "No team had ever done this",
+    "sub": "Until Buffalo on Friday night"
+   },
+   {
+    "type": "list",
+    "dur": 6.6,
+    "label": "Buffalo Sabres",
+    "title": "Four wins, all in overtime",
+    "rows": [
+     [
+      "12 Dec",
+      "v Ducks",
+      "3–2"
+     ],
+     [
+      "14 Dec",
+      "at Senators",
+      "4–3"
+     ],
+     [
+      "15 Dec",
+      "v Flames",
+      "4–3"
+     ],
+     [
+      "18 Dec",
+      "v Canadiens",
+      "4–3"
+     ]
+    ],
+    "note": "First NHL team to win four in a row that all went past 60 minutes"
+   },
+   {
+    "type": "stat",
+    "dur": 4,
+    "label": "Zach Benson’s winner v Montreal",
+    "value": "13",
+    "unit": "seconds",
+    "text": "into overtime. Buffalo’s first shot of the extra period"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "It nearly didn’t happen",
+    "title": "Tage Thompson tied it with a minute left",
+    "sub": "His 21st goal of the season"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Lucky or clutch?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "fbtext": "🚨 The Buffalo Sabres have won four games in a row, and every one of them went to overtime. No NHL team had ever done that.\n\nOn Friday Tage Thompson tied Montreal with a minute to go, then Zach Benson won it 13 seconds into OT.\n\nLucky or clutch? 👇\n\n#Sabres #LetsGoBuffalo #NHL #Reels",
+  "league": "nhl",
+  "venue": "KeyBank Center",
+  "title": "🚨 The Buffalo Sabres have won four games in a row, and every one of them went to overtime. No NHL team had ever done that."
+ },
+ {
+  "id": "s07-nfl-clinch",
+  "sport": "nfl",
+  "bed": "anthem",
+  "fb": "2026-12-20T01:25:00",
+  "thumb": {
+   "kicker": "NFL Week 15",
+   "big": "7",
+   "hook": "teams can *clinch*",
+   "sticker": "THIS WEEKEND",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL playoff picture",
+    "title": "Seven teams can clinch this weekend",
+    "sub": "Is yours one of them?"
+   },
+   {
+    "type": "list",
+    "dur": 6.6,
+    "label": "Simple version",
+    "title": "Win and you’re in",
+    "rows": [
+     [
+      "BUF",
+      "AFC East title",
+      "v Bears"
+     ],
+     [
+      "JAX",
+      "AFC South title",
+      "at Texans"
+     ],
+     [
+      "CHI",
+      "Playoff place",
+      "at Bills"
+     ],
+     [
+      "MIN",
+      "Playoff place",
+      "v Lions"
+     ]
+    ],
+    "note": "A tie is enough for Buffalo, Jacksonville and Chicago"
+   },
+   {
+    "type": "list",
+    "dur": 6.6,
+    "label": "Win, plus some help",
+    "title": "They need a result elsewhere",
+    "rows": [
+     [
+      "CAR",
+      "NFC South title",
+      "+ Bucs lose"
+     ],
+     [
+      "DEN",
+      "Playoff place",
+      "+ Pats don’t win"
+     ],
+     [
+      "DET",
+      "Playoff place",
+      "+ Packers don’t win"
+     ]
+    ],
+    "note": "Some teams have other routes too"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Already there",
+    "title": "The 49ers have won the NFC West",
+    "sub": "They’re 13–1 and the only team to clinch so far"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who clinches first?",
+    "sub": "Comment your team"
+   }
+  ],
+  "fbtext": "🏈 Seven NFL teams can lock something up this weekend.\n\nWin and in: Bills (AFC East), Jaguars (AFC South), Bears and Vikings (playoff places). Win and get help: Panthers, Broncos and Lions. It starts tonight with Bears at Bills, 8:20pm ET.\n\nWho's clinching? 👇\n\n#NFL #BillsMafia #DaBears #Skol #Reels",
+  "league": "nfl",
+  "title": "NFL Playoff Picture: 7 Teams Can Clinch in Week 15 🏈 #NFL #shorts",
+  "yt": "2026-12-19T21:30:00",
+  "ytBrand": "7677948",
+  "description": "NFL playoff picture for Week 15 of the 2026 season: seven teams can clinch this weekend. The Buffalo Bills win the AFC East with a win or tie against the Chicago Bears, and the Jacksonville Jaguars win the AFC South with a win or tie against the Houston Texans. The Bears clinch a playoff berth with a win or tie, and the Minnesota Vikings do it with a win over the Detroit Lions. The Carolina Panthers, Denver Broncos and Lions need a win plus help. The San Francisco 49ers have already won the NFC West.\n\nNFL scores and standings: https://scorebuzz.net\n\n#NFL #NFLPlayoffs #BillsMafia",
+  "tags": [
+   "nfl playoff picture",
+   "nfl week 15",
+   "nfl clinching scenarios",
+   "bears vs bills",
+   "bills vs bears",
+   "buffalo bills",
+   "chicago bears",
+   "minnesota vikings",
+   "jacksonville jaguars",
+   "lions vs vikings",
+   "nfl shorts",
+   "scorebuzz"
+  ]
+ },
+ {
+  "id": "s08-luka-reaves-again",
+  "sport": "nba",
+  "bed": "hype",
+  "fb": "2026-12-20T04:10:00",
+  "thumb": {
+   "kicker": "Lakers",
+   "big": "42+35",
+   "hook": "two games *running*",
+   "sticker": "AGAIN",
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Lakers at Timberwolves",
+    "title": "Same two players. Same exact points. Twice.",
+    "sub": "Two days apart"
+   },
+   {
+    "type": "score",
+    "dur": 4,
+    "label": "Wednesday · Minneapolis",
+    "home": "Timberwolves",
+    "homeAbbr": "MIN",
+    "homeScore": 118,
+    "away": "Lakers",
+    "awayAbbr": "LAL",
+    "awayScore": 121,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "note": "Dončić 42 · Reaves 35"
+   },
+   {
+    "type": "score",
+    "dur": 4,
+    "label": "Friday · Minneapolis",
+    "home": "Timberwolves",
+    "homeAbbr": "MIN",
+    "homeScore": 116,
+    "away": "Lakers",
+    "awayAbbr": "LAL",
+    "awayScore": 131,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "note": "Dončić 42 · Reaves 35. Again."
+   },
+   {
+    "type": "stat",
+    "dur": 4,
+    "label": "Dončić + Reaves, two games",
+    "value": "154",
+    "unit": "points",
+    "text": "77 on Wednesday, 77 on Friday"
+   },
+   {
+    "type": "text",
+    "dur": 4.2,
+    "label": "Last Lakers pair with 35+ each, two games in a row",
+    "title": "Jerry West and Elgin Baylor, 1965",
+    "sub": "61 years ago"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Best duo in the NBA?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "🤯 Wednesday: Luka Dončić 42, Austin Reaves 35. Friday: Luka Dončić 42, Austin Reaves 35.\n\nSame opponent, same building, two Lakers wins. The last Lakers pair to each score 35 or more in back-to-back games was Jerry West and Elgin Baylor in 1965. They're in Denver tonight, 9pm ET.\n\nBest duo in the league? 👇\n\n#LukaDoncic #AustinReaves #Lakers #Reels",
+  "league": "nba",
+  "venue": "Target Center",
+  "title": "Luka Doncic 42, Austin Reaves 35. AGAIN 🤯 #Lakers #shorts",
+  "yt": "2026-12-20T02:30:00",
+  "ytBrand": "7677948",
+  "description": "Luka Doncic scored 42 points and Austin Reaves scored 35 as the Los Angeles Lakers beat the Minnesota Timberwolves 131-116 on December 18, 2026. Two days earlier in the same arena they had exactly the same totals, 42 and 35, in a 121-118 win. Doncic and Reaves are the first Lakers duo to each score 35 or more in consecutive games since Jerry West and Elgin Baylor in 1965.\n\nLakers vs Timberwolves final score and NBA scores: https://scorebuzz.net\n\n#LukaDoncic #Lakers #NBA",
+  "tags": [
+   "luka doncic",
+   "austin reaves",
+   "luka doncic 42 points",
+   "lakers vs timberwolves",
+   "timberwolves vs lakers",
+   "los angeles lakers",
+   "jerry west elgin baylor",
+   "lakers duo",
+   "nba scores today",
+   "nba records",
+   "scorebuzz"
+  ]
+ },
+ {
+  "id": "s09-f1-wind-tunnel",
+  "sport": "racing",
+  "bed": "drama",
+  "fb": "2026-12-20T06:00:00",
+  "thumb": {
+   "kicker": "F1 2027",
+   "big": "70%",
+   "hook": "for the *champions*",
+   "sticker": "THE CATCH",
+   "emoji": "🏎️"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Formula 1",
+    "title": "Win in F1 and you get punished",
+    "sub": "Here’s who it hurts in 2027"
+   },
+   {
+    "type": "text",
+    "dur": 4,
+    "label": "The rule",
+    "title": "The better you finish, the less you can test",
+    "sub": "Wind tunnel time is handed out in reverse championship order"
+   },
+   {
+    "type": "table",
+    "dur": 8.6,
+    "label": "Wind tunnel allowance, first half of 2027",
+    "cols": [
+     "%",
+     "RUNS"
+    ],
+    "rows": [
+     [
+      "1",
+      "Mercedes",
+      "70",
+      "224"
+     ],
+     [
+      "2",
+      "Ferrari",
+      "75",
+      "240"
+     ],
+     [
+      "3",
+      "Red Bull",
+      "80",
+      "256"
+     ],
+     [
+      "4",
+      "McLaren",
+      "85",
+      "272"
+     ],
+     [
+      "5",
+      "Racing Bulls",
+      "90",
+      "288"
+     ],
+     [
+      "6",
+      "Alpine",
+      "95",
+      "304"
+     ],
+     [
+      "7",
+      "Haas",
+      "100",
+      "320"
+     ],
+     [
+      "8",
+      "Audi",
+      "105",
+      "336"
+     ],
+     [
+      "9",
+      "Williams",
+      "108.5",
+      "348"
+     ],
+     [
+      "10",
+      "Aston Martin",
+      "115",
+      "368"
+     ],
+     [
+      "11",
+      "Cadillac",
+      "115",
+      "368"
+     ]
+    ],
+    "highlight": [
+     "1"
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Williams lost 1.5%",
+    "title": "The price of breaking the 2025 cost cap",
+    "sub": "They would have had 110%"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Fair rule, or not?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🏎️ Mercedes won. So in 2027 they get the least wind tunnel time on the grid.\n\nThe champions are allowed 224 runs per testing period. Aston Martin and Cadillac get 368. Williams would have had a bit more, but lost 1.5% for breaking the 2025 cost cap.\n\nFair, or should winners be left alone? 👇\n\n#F1 #Mercedes #Formula1 #Reels",
+  "league": "f1",
+  "title": "🏎️ Mercedes won. So in 2027 they get the least wind tunnel time on the grid."
+ }
+]
