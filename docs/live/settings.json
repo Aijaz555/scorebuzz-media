@@ -32,6 +32,49 @@
   "sbtrk": 0
  },
  "slots": {
+  "2": {
+   "league": "ncaaf",
+   "event": "401874298",
+   "note": "Miami Hurricanes vs Texas Tech Red Raiders, 2026-12-20T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "NCAAF",
+    "strap": "Miami 11-2, Texas Tech 11-2",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-2",
+       "a": "11-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWL",
+       "a": "WWWWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NCAAF",
+    "headline": [
+     "11-2 v 11-2"
+    ]
+   }
+  },
   "3": {
    "league": "nfl",
    "event": "401873125",
@@ -179,192 +222,6 @@
     "headline": [
      "Meeting three",
      "tied 1-1"
-    ]
-   }
-  },
-  "11": {
-   "league": "laliga",
-   "event": "401882762",
-   "note": "Barcelona vs Real Sociedad, 2026-12-19T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "angle": {
-    "tag": "LaLiga",
-    "strap": "1st v 6th in the LaLiga",
-    "mod": {
-     "type": "table",
-     "title": "LaLiga · as it stands",
-     "h": "83",
-     "a": "89",
-     "rows": [
-      {
-       "id": "83",
-       "n": "Barcelona",
-       "p": 17,
-       "gd": 50,
-       "gf": 68,
-       "pts": 48
-      },
-      {
-       "id": "86",
-       "n": "Real Madrid",
-       "p": 17,
-       "gd": 30,
-       "gf": 44,
-       "pts": 40
-      },
-      {
-       "id": "1068",
-       "n": "Atlético",
-       "p": 17,
-       "gd": 15,
-       "gf": 37,
-       "pts": 35
-      },
-      {
-       "id": "244",
-       "n": "Betis",
-       "p": 16,
-       "gd": 5,
-       "gf": 28,
-       "pts": 31
-      },
-      {
-       "id": "243",
-       "n": "Sevilla",
-       "p": 17,
-       "gd": 9,
-       "gf": 32,
-       "pts": 29
-      },
-      {
-       "id": "89",
-       "n": "Real Sociedad",
-       "p": 17,
-       "gd": -6,
-       "gf": 28,
-       "pts": 25
-      },
-      {
-       "id": "93",
-       "n": "Athletic",
-       "p": 16,
-       "gd": 9,
-       "gf": 26,
-       "pts": 24
-      },
-      {
-       "id": "102",
-       "n": "Villarreal",
-       "p": 16,
-       "gd": 6,
-       "gf": 26,
-       "pts": 24
-      },
-      {
-       "id": "88",
-       "n": "Espanyol",
-       "p": 17,
-       "gd": 2,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "96",
-       "n": "Alavés",
-       "p": 16,
-       "gd": 1,
-       "gf": 25,
-       "pts": 21
-      },
-      {
-       "id": "87",
-       "n": "Racing",
-       "p": 17,
-       "gd": -15,
-       "gf": 25,
-       "pts": 21
-      },
-      {
-       "id": "90",
-       "n": "Deportivo",
-       "p": 16,
-       "gd": -4,
-       "gf": 20,
-       "pts": 19
-      },
-      {
-       "id": "97",
-       "n": "Osasuna",
-       "p": 16,
-       "gd": -13,
-       "gf": 16,
-       "pts": 19
-      },
-      {
-       "id": "101",
-       "n": "Rayo",
-       "p": 16,
-       "gd": -12,
-       "gf": 18,
-       "pts": 18
-      },
-      {
-       "id": "94",
-       "n": "Valencia",
-       "p": 17,
-       "gd": -10,
-       "gf": 15,
-       "pts": 17
-      },
-      {
-       "id": "85",
-       "n": "Celta Vigo",
-       "p": 16,
-       "gd": -5,
-       "gf": 14,
-       "pts": 14
-      },
-      {
-       "id": "1538",
-       "n": "Levante",
-       "p": 16,
-       "gd": -8,
-       "gf": 22,
-       "pts": 13
-      },
-      {
-       "id": "2922",
-       "n": "Getafe",
-       "p": 16,
-       "gd": -18,
-       "gf": 8,
-       "pts": 13
-      },
-      {
-       "id": "3751",
-       "n": "Elche",
-       "p": 16,
-       "gd": -9,
-       "gf": 17,
-       "pts": 12
-      },
-      {
-       "id": "99",
-       "n": "Málaga",
-       "p": 16,
-       "gd": -27,
-       "gf": 13,
-       "pts": 5
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "LaLiga",
-    "headline": [
-     "1st v 6th",
-     "23 points apart"
     ]
    }
   },
