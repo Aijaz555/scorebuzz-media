@@ -777,5 +777,9 @@
   "day": "2026-12-18",
   "made": 1797632050,
   "skipped": "'How the match flowed' scene (0:27-0:38): the legend top right runs off the right edge of the frame, the last letter of 'SHEFFIELD UNITED' is clipped and it reads 'SHEFFIELD UNITE' (same builder defect as 401884705, 401938810, 401938766: recap.html does not fit the legend to the frame when both club names are long). Everything else checked correct: title score 2-0 is ESPN's official FT, thumbnail, result scene, goal scene (Whitwell 6'), goal labels on the flow chart, shot map (17 / 3 shots, 2 / 0 goals = ESPN totalShots), stats and table. Not published anywhere (West Bromwich Albion 2-0 Sheffield United)."
+ },
+ "401938809": {
+  "day": "2026-12-19",
+  "made": 1797654512
  }
 }
