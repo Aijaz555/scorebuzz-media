@@ -805,6 +805,7 @@
  },
  "401880080": {
   "day": "2026-12-19",
-  "made": 1797691732
+  "made": 1797691732,
+  "skipped": "Caption broken in the opening scene 'The result' (0:00-0:09): the caption splitter treats the full stop in 'Swansea.com Stadium' as the end of a sentence, so the screen shows 'Swansea City and Preston North End shared the points at Swansea.' and then 'com Stadium.' on its own (same splitter fault as the 'St.' cases 401933735 and 401915485; needs a guard for '.com' in venue names, so every Swansea home match will hit it). Score 1-1 FT official, thumbnail, flow chart, both goal scenes and shot map (Swansea 13 shots/1 goal, Preston 5/1, matches ESPN) were right. Not published anywhere (Swansea City 1-1 Preston North End, run of 19 Dec 14:04 UTC)."
  }
 }
