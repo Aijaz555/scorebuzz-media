@@ -32,54 +32,6 @@
   "sbtrk": 0
  },
  "slots": {
-  "1": {
-   "league": "nba",
-   "event": "401910147",
-   "note": "Dallas Mavericks vs Chicago Bulls, 2026-12-20T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Mavericks 15-11, Bulls 12-15",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-11",
-       "a": "12-15"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "7th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "WWLWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "12-15 v 15-11"
-    ]
-   }
-  },
   "2": {
    "league": "ncaaf",
    "event": "401874298",
@@ -270,6 +222,54 @@
     "headline": [
      "Meeting three",
      "tied 1-1"
+    ]
+   }
+  },
+  "11": {
+   "league": "nba",
+   "event": "401910147",
+   "note": "Dallas Mavericks vs Chicago Bulls, 2026-12-20T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Mavericks 15-11, Bulls 12-15",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-11",
+       "a": "12-15"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "7th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWL",
+       "a": "WWLWW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "12-15 v 15-11"
     ]
    }
   },
