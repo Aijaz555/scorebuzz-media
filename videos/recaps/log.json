@@ -1167,5 +1167,20 @@
    "timePKT": "2026-12-19T03:15:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=7244065306975357631"
   }
+ },
+ "401880085": {
+  "title": "Derby County vs Lincoln City 1-1 | Points Shared | League Championship Match Recap",
+  "league": "eng.2",
+  "day": "2026-12-19",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-19T23:23:00",
+  "scheduledUTC": "2026-12-19T18:23:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=6519223106913125963",
+  "afterFinalMin": 91,
+  "note": "match was already 73 min past the final whistle when this run first saw it; video ready 10 min after the build started. 'How the match flowed' has no label for the 90' goal (Salvesen 1-1): known builder gap, nothing unreadable. Facebook: 23:35 PKT daily post is within 20 min of 23:23, so 23:55 PKT was the first free slot",
+  "fb": {
+   "timePKT": "2026-12-19T23:55:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-3422225508980994441"
+  }
  }
 }
