@@ -863,19 +863,6 @@
     "lg": "Vietnam V.League 2"
    }
   },
-  "11": {
-   "league": "sb1302",
-   "event": "7394144",
-   "note": "Penang vs Negeri Sembilan, 2026-12-19T08:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "12809",
-    "aid": "12798",
-    "fx": "4422405",
-    "lg": "Malaysia Super League"
-   }
-  },
   "12": {
    "league": "sb1422",
    "event": "7486928",
@@ -1121,6 +1108,224 @@
    "why": "3rd ODI, Ahmedabad. Owner 19 Dec 13:40 PKT: 'start India vs Sri lanka cricket match on extra'. Manual slot: remove '18' from streams.manualSlots after the match.",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain"
+  },
+  "20": {
+   "league": "league1",
+   "event": "401880053",
+   "note": "Sheffield Wednesday vs Luton Town, 2026-12-19T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "angle": {
+    "tag": "EFL League One",
+    "strap": "10th v 4th in the EFL League One",
+    "mod": {
+     "type": "table",
+     "title": "EFL League One · as it stands",
+     "h": "399",
+     "a": "301",
+     "rows": [
+      {
+       "id": "335",
+       "n": "Huddersfield",
+       "p": 18,
+       "gd": 18,
+       "gf": 33,
+       "pts": 38
+      },
+      {
+       "id": "311",
+       "n": "Oxford Utd",
+       "p": 19,
+       "gd": 14,
+       "gf": 34,
+       "pts": 37
+      },
+      {
+       "id": "400",
+       "n": "Stockport",
+       "p": 19,
+       "gd": 18,
+       "gf": 36,
+       "pts": 36
+      },
+      {
+       "id": "301",
+       "n": "Luton",
+       "p": 18,
+       "gd": 7,
+       "gf": 34,
+       "pts": 31
+      },
+      {
+       "id": "387",
+       "n": "Bradford",
+       "p": 18,
+       "gd": 6,
+       "gf": 20,
+       "pts": 31
+      },
+      {
+       "id": "351",
+       "n": "Cambridge",
+       "p": 19,
+       "gd": -1,
+       "gf": 28,
+       "pts": 30
+      },
+      {
+       "id": "375",
+       "n": "Leicester",
+       "p": 18,
+       "gd": 4,
+       "gf": 27,
+       "pts": 29
+      },
+      {
+       "id": "338",
+       "n": "Reading",
+       "p": 19,
+       "gd": 12,
+       "gf": 36,
+       "pts": 28
+      },
+      {
+       "id": "390",
+       "n": "MK Dons",
+       "p": 19,
+       "gd": 9,
+       "gf": 35,
+       "pts": 28
+      },
+      {
+       "id": "399",
+       "n": "Sheffield Wed",
+       "p": 19,
+       "gd": 6,
+       "gf": 29,
+       "pts": 27
+      },
+      {
+       "id": "309",
+       "n": "Leyton Orient",
+       "p": 17,
+       "gd": 9,
+       "gf": 27,
+       "pts": 26
+      },
+      {
+       "id": "307",
+       "n": "Plymouth",
+       "p": 19,
+       "gd": -4,
+       "gf": 24,
+       "pts": 25
+      },
+      {
+       "id": "344",
+       "n": "Wycombe",
+       "p": 18,
+       "gd": -2,
+       "gf": 30,
+       "pts": 24
+      },
+      {
+       "id": "285",
+       "n": "Stevenage",
+       "p": 18,
+       "gd": 3,
+       "gf": 19,
+       "pts": 22
+      },
+      {
+       "id": "340",
+       "n": "Notts County",
+       "p": 17,
+       "gd": 2,
+       "gf": 19,
+       "pts": 22
+      },
+      {
+       "id": "350",
+       "n": "Wigan",
+       "p": 19,
+       "gd": -7,
+       "gf": 20,
+       "pts": 22
+      },
+      {
+       "id": "2567",
+       "n": "Burton Albion",
+       "p": 19,
+       "gd": -8,
+       "gf": 27,
+       "pts": 21
+      },
+      {
+       "id": "304",
+       "n": "Mansfield",
+       "p": 17,
+       "gd": -2,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "279",
+       "n": "Doncaster",
+       "p": 18,
+       "gd": -7,
+       "gf": 22,
+       "pts": 20
+      },
+      {
+       "id": "3802",
+       "n": "Wimbledon",
+       "p": 18,
+       "gd": -13,
+       "gf": 15,
+       "pts": 20
+      },
+      {
+       "id": "342",
+       "n": "Peterborough",
+       "p": 19,
+       "gd": -15,
+       "gf": 17,
+       "pts": 15
+      },
+      {
+       "id": "3129",
+       "n": "Bromley",
+       "p": 18,
+       "gd": -22,
+       "gf": 18,
+       "pts": 15
+      },
+      {
+       "id": "346",
+       "n": "Blackpool",
+       "p": 18,
+       "gd": -10,
+       "gf": 20,
+       "pts": 14
+      },
+      {
+       "id": "397",
+       "n": "Barnsley",
+       "p": 19,
+       "gd": -17,
+       "gf": 17,
+       "pts": 12
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "EFL League One",
+    "headline": [
+     "10th v 4th",
+     "4 points apart"
+    ]
+   }
   }
  },
  "fit": {
