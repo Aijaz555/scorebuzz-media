@@ -1121,128 +1121,6 @@
    "why": "3rd ODI, Ahmedabad. Owner 19 Dec 13:40 PKT: 'start India vs Sri lanka cricket match on extra'. Manual slot: remove '18' from streams.manualSlots after the match.",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain"
-  },
-  "20": {
-   "league": "aleague",
-   "event": "401892119",
-   "note": "Melbourne City FC vs Melbourne Victory, 2026-12-19T08:40:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "angle": {
-    "tag": "Race for the top places",
-    "strap": "7th v 8th, 2 points apart",
-    "mod": {
-     "type": "table",
-     "title": "A-League · as it stands",
-     "h": "11143",
-     "a": "5328",
-     "rows": [
-      {
-       "id": "8352",
-       "n": "Wellington",
-       "p": 8,
-       "gd": 9,
-       "gf": 17,
-       "pts": 16
-      },
-      {
-       "id": "5327",
-       "n": "Sydney FC",
-       "p": 8,
-       "gd": 5,
-       "gf": 12,
-       "pts": 15
-      },
-      {
-       "id": "19340",
-       "n": "Macarthur",
-       "p": 7,
-       "gd": 4,
-       "gf": 9,
-       "pts": 14
-      },
-      {
-       "id": "5326",
-       "n": "Brisbane",
-       "p": 6,
-       "gd": 4,
-       "gf": 7,
-       "pts": 14
-      },
-      {
-       "id": "22344",
-       "n": "Auckland",
-       "p": 8,
-       "gd": 1,
-       "gf": 13,
-       "pts": 12
-      },
-      {
-       "id": "13696",
-       "n": "Western Sydney",
-       "p": 7,
-       "gd": 0,
-       "gf": 12,
-       "pts": 11
-      },
-      {
-       "id": "11143",
-       "n": "Melbourne C",
-       "p": 6,
-       "gd": -1,
-       "gf": 7,
-       "pts": 10
-      },
-      {
-       "id": "5328",
-       "n": "Melbourne V",
-       "p": 7,
-       "gd": 0,
-       "gf": 10,
-       "pts": 8
-      },
-      {
-       "id": "5322",
-       "n": "Perth Glory",
-       "p": 8,
-       "gd": 0,
-       "gf": 9,
-       "pts": 7
-      },
-      {
-       "id": "5325",
-       "n": "CC Mariners",
-       "p": 7,
-       "gd": -7,
-       "gf": 6,
-       "pts": 3
-      },
-      {
-       "id": "5323",
-       "n": "Newcastle Jets",
-       "p": 5,
-       "gd": -5,
-       "gf": 5,
-       "pts": 2
-      },
-      {
-       "id": "5321",
-       "n": "Adelaide Utd",
-       "p": 7,
-       "gd": -10,
-       "gf": 6,
-       "pts": 1
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Race for the top places",
-    "headline": [
-     "7th v 8th",
-     "2 points apart"
-    ]
-   }
   }
  },
  "fit": {
@@ -2317,6 +2195,7 @@
   "37803": "7398438:0 7432028:0 7432825:0 7468891:0",
   "37804": "7398441:0",
   "37805": "7398449:0 7432036:0 7432834:0",
+  "37806": "7468904:0",
   "37809": "7464354:0 7468921:0 7468923:0",
   "37810": "7468926:0",
   "37811": "7398484:0",
