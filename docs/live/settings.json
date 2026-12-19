@@ -270,721 +270,52 @@
    "note": "NHL all games, Saturday, December 19",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "5": {
-   "league": "esp2",
-   "event": "401883086",
-   "note": "Almería vs Real Valladolid, 2026-12-19T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "angle": {
-    "tag": "LaLiga2",
-    "strap": "2nd v 10th in the LaLiga2",
-    "mod": {
-     "type": "table",
-     "title": "LaLiga2 · as it stands",
-     "h": "6832",
-     "a": "95",
-     "rows": [
-      {
-       "id": "4438",
-       "n": "Castellón",
-       "p": 18,
-       "gd": 28,
-       "gf": 34,
-       "pts": 43
-      },
-      {
-       "id": "6832",
-       "n": "Almería",
-       "p": 18,
-       "gd": 15,
-       "gf": 33,
-       "pts": 39
-      },
-      {
-       "id": "12597",
-       "n": "Burgos",
-       "p": 19,
-       "gd": 3,
-       "gf": 28,
-       "pts": 33
-      },
-      {
-       "id": "3752",
-       "n": "Eibar",
-       "p": 19,
-       "gd": 9,
-       "gf": 28,
-       "pts": 32
-      },
-      {
-       "id": "3747",
-       "n": "Granada",
-       "p": 18,
-       "gd": 7,
-       "gf": 25,
-       "pts": 32
-      },
-      {
-       "id": "9812",
-       "n": "Girona",
-       "p": 19,
-       "gd": 11,
-       "gf": 31,
-       "pts": 31
-      },
-      {
-       "id": "84",
-       "n": "Mallorca",
-       "p": 18,
-       "gd": 9,
-       "gf": 20,
-       "pts": 31
-      },
-      {
-       "id": "8447",
-       "n": "Córdoba",
-       "p": 19,
-       "gd": 5,
-       "gf": 38,
-       "pts": 30
-      },
-      {
-       "id": "98",
-       "n": "Las Palmas",
-       "p": 19,
-       "gd": -2,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "95",
-       "n": "Valladolid",
-       "p": 18,
-       "gd": 2,
-       "gf": 28,
-       "pts": 25
-      },
-      {
-       "id": "11487",
-       "n": "CD Sabadell",
-       "p": 19,
-       "gd": 0,
-       "gf": 17,
-       "pts": 25
-      },
-      {
-       "id": "92",
-       "n": "Real Oviedo",
-       "p": 18,
-       "gd": -1,
-       "gf": 24,
-       "pts": 25
-      },
-      {
-       "id": "3788",
-       "n": "Gijón",
-       "p": 18,
-       "gd": -4,
-       "gf": 16,
-       "pts": 25
-      },
-      {
-       "id": "245",
-       "n": "Tenerife",
-       "p": 18,
-       "gd": -3,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "7320",
-       "n": "Eldense",
-       "p": 18,
-       "gd": -6,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "20179",
-       "n": "FC Andorra",
-       "p": 18,
-       "gd": -8,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "17534",
-       "n": "Leganés",
-       "p": 18,
-       "gd": -10,
-       "gf": 20,
-       "pts": 20
-      },
-      {
-       "id": "2737",
-       "n": "Albacete",
-       "p": 18,
-       "gd": -7,
-       "gf": 21,
-       "pts": 18
-      },
-      {
-       "id": "20983",
-       "n": "Real Sociedad II",
-       "p": 19,
-       "gd": -11,
-       "gf": 23,
-       "pts": 17
-      },
-      {
-       "id": "131858",
-       "n": "Celta Fortuna",
-       "p": 18,
-       "gd": -8,
-       "gf": 23,
-       "pts": 16
-      },
-      {
-       "id": "3842",
-       "n": "Cádiz",
-       "p": 18,
-       "gd": -2,
-       "gf": 26,
-       "pts": 15
-      },
-      {
-       "id": "5404",
-       "n": "Ceuta",
-       "p": 19,
-       "gd": -27,
-       "gf": 16,
-       "pts": 7
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "LaLiga2",
-    "headline": [
-     "2nd v 10th",
-     "14 points apart"
-    ]
-   }
-  },
-  "6": {
-   "league": "por",
-   "event": "401885364",
-   "note": "Arouca vs Casa Pia, 2026-12-19T20:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "Casa Pia can leave the bottom three with a win",
-    "mod": {
-     "type": "table",
-     "title": "Liga Portugal · as it stands",
-     "h": "15784",
-     "a": "21581",
-     "rows": [
-      {
-       "id": "437",
-       "n": "FC Porto",
-       "p": 14,
-       "gd": 25,
-       "gf": 34,
-       "pts": 40
-      },
-      {
-       "id": "1929",
-       "n": "Benfica",
-       "p": 14,
-       "gd": 29,
-       "gf": 41,
-       "pts": 37
-      },
-      {
-       "id": "2250",
-       "n": "Sporting",
-       "p": 14,
-       "gd": 16,
-       "gf": 31,
-       "pts": 30
-      },
-      {
-       "id": "12215",
-       "n": "Santa Clara",
-       "p": 14,
-       "gd": 8,
-       "gf": 20,
-       "pts": 25
-      },
-      {
-       "id": "3699",
-       "n": "Gil Vicente",
-       "p": 15,
-       "gd": 1,
-       "gf": 15,
-       "pts": 24
-      },
-      {
-       "id": "15784",
-       "n": "Arouca",
-       "p": 14,
-       "gd": 4,
-       "gf": 16,
-       "pts": 22
-      },
-      {
-       "id": "2994",
-       "n": "Braga",
-       "p": 14,
-       "gd": 2,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "21607",
-       "n": "Académico",
-       "p": 14,
-       "gd": -1,
-       "gf": 18,
-       "pts": 21
-      },
-      {
-       "id": "21613",
-       "n": "Alverca",
-       "p": 15,
-       "gd": 0,
-       "gf": 21,
-       "pts": 18
-      },
-      {
-       "id": "12698",
-       "n": "FC Famalicao",
-       "p": 14,
-       "gd": -1,
-       "gf": 20,
-       "pts": 17
-      },
-      {
-       "id": "3472",
-       "n": "Nacional",
-       "p": 14,
-       "gd": -10,
-       "gf": 14,
-       "pts": 16
-      },
-      {
-       "id": "3696",
-       "n": "Moreirense",
-       "p": 14,
-       "gd": -9,
-       "gf": 17,
-       "pts": 15
-      },
-      {
-       "id": "5309",
-       "n": "Vitória ",
-       "p": 14,
-       "gd": 0,
-       "gf": 14,
-       "pts": 14
-      },
-      {
-       "id": "21610",
-       "n": "Estrela",
-       "p": 14,
-       "gd": -5,
-       "gf": 21,
-       "pts": 14
-      },
-      {
-       "id": "3822",
-       "n": "Rio Ave",
-       "p": 14,
-       "gd": -14,
-       "gf": 13,
-       "pts": 12
-      },
-      {
-       "id": "21581",
-       "n": "Casa Pia",
-       "p": 14,
-       "gd": -15,
-       "gf": 9,
-       "pts": 10
-      },
-      {
-       "id": "552",
-       "n": "Maritimo",
-       "p": 13,
-       "gd": -15,
-       "gf": 13,
-       "pts": 8
-      },
-      {
-       "id": "12216",
-       "n": "Estoril",
-       "p": 13,
-       "gd": -15,
-       "gf": 8,
-       "pts": 6
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "Can Casa Pia",
-     "climb out?"
-    ]
-   }
-  },
-  "7": {
-   "league": "pwhl",
-   "event": "401935453",
-   "note": "Detroit Clutch vs Vancouver Goldeneyes, 2026-12-19T19:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "8": {
-   "league": "eredivisie",
-   "event": "401875510",
-   "note": "FC Utrecht vs Heerenveen, 2026-12-19T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "angle": {
-    "tag": "Eredivisie",
-    "strap": "13th v 3rd in the Eredivisie",
-    "mod": {
-     "type": "table",
-     "title": "Eredivisie · as it stands",
-     "h": "153",
-     "a": "146",
-     "rows": [
-      {
-       "id": "148",
-       "n": "PSV",
-       "p": 16,
-       "gd": 36,
-       "gf": 54,
-       "pts": 38
-      },
-      {
-       "id": "139",
-       "n": "Ajax",
-       "p": 16,
-       "gd": 25,
-       "gf": 42,
-       "pts": 35
-      },
-      {
-       "id": "146",
-       "n": "Heerenveen",
-       "p": 16,
-       "gd": 15,
-       "gf": 34,
-       "pts": 33
-      },
-      {
-       "id": "152",
-       "n": "FC Twente",
-       "p": 15,
-       "gd": 19,
-       "gf": 35,
-       "pts": 30
-      },
-      {
-       "id": "140",
-       "n": "AZ Alkmaar",
-       "p": 17,
-       "gd": 12,
-       "gf": 34,
-       "pts": 30
-      },
-      {
-       "id": "142",
-       "n": "Feyenoord",
-       "p": 16,
-       "gd": 16,
-       "gf": 44,
-       "pts": 26
-      },
-      {
-       "id": "143",
-       "n": "Fortuna",
-       "p": 17,
-       "gd": -2,
-       "gf": 23,
-       "pts": 24
-      },
-      {
-       "id": "145",
-       "n": "FC Groningen",
-       "p": 16,
-       "gd": 0,
-       "gf": 38,
-       "pts": 20
-      },
-      {
-       "id": "147",
-       "n": "NEC",
-       "p": 16,
-       "gd": -1,
-       "gf": 25,
-       "pts": 20
-      },
-      {
-       "id": "3706",
-       "n": "Go Ahead Eagles",
-       "p": 16,
-       "gd": -10,
-       "gf": 27,
-       "pts": 20
-      },
-      {
-       "id": "2566",
-       "n": "Excelsior",
-       "p": 16,
-       "gd": -11,
-       "gf": 23,
-       "pts": 20
-      },
-      {
-       "id": "3736",
-       "n": "Cambuur",
-       "p": 16,
-       "gd": -3,
-       "gf": 32,
-       "pts": 19
-      },
-      {
-       "id": "153",
-       "n": "FC Utrecht",
-       "p": 16,
-       "gd": -16,
-       "gf": 28,
-       "pts": 18
-      },
-      {
-       "id": "2565",
-       "n": "PEC Zwolle",
-       "p": 16,
-       "gd": -11,
-       "gf": 17,
-       "pts": 17
-      },
-      {
-       "id": "151",
-       "n": "Sparta",
-       "p": 16,
-       "gd": -14,
-       "gf": 26,
-       "pts": 16
-      },
-      {
-       "id": "3735",
-       "n": "Telstar",
-       "p": 17,
-       "gd": -11,
-       "gf": 23,
-       "pts": 14
-      },
-      {
-       "id": "2726",
-       "n": "ADO Den Haag",
-       "p": 15,
-       "gd": -13,
-       "gf": 19,
-       "pts": 10
-      },
-      {
-       "id": "156",
-       "n": "Willem II",
-       "p": 17,
-       "gd": -31,
-       "gf": 14,
-       "pts": 8
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Eredivisie",
-    "headline": [
-     "13th v 3rd",
-     "15 points apart"
-    ]
-   }
-  },
   "9": {
-   "league": "bundesliga2",
-   "event": "401885014",
-   "note": "VfL Bochum vs 1. FC Magdeburg, 2026-12-19T19:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
+   "league": "nhl",
+   "event": "401892965",
+   "note": "Washington Capitals vs St. Louis Blues, 2026-12-20T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "2. Bundesliga",
-    "strap": "6th v 2nd in the 2. Bundesliga",
+    "tag": "Season series",
+    "strap": "Season series: WSH leads series 1-0",
     "mod": {
-     "type": "table",
-     "title": "2. Bundesliga · as it stands",
-     "h": "121",
-     "a": "10382",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "129",
-       "n": "Hertha",
-       "p": 16,
-       "gd": 27,
-       "gf": 41,
-       "pts": 42
+       "k": "Record",
+       "h": "18-14-0",
+       "a": "18-14-4"
       },
       {
-       "id": "10382",
-       "n": "Magdeburg",
-       "p": 15,
-       "gd": 16,
-       "gf": 33,
-       "pts": 30
+       "k": "Conf. seed",
+       "h": "11th",
+       "a": "8th"
       },
       {
-       "id": "138",
-       "n": "Wolfsburg",
-       "p": 16,
-       "gd": 12,
-       "gf": 33,
-       "pts": 27
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
       },
       {
-       "id": "269",
-       "n": "1. FC Nürnberg",
-       "p": 16,
-       "gd": 8,
-       "gf": 32,
-       "pts": 26
+       "k": "Last 10",
+       "h": "7-3-0",
+       "a": "4-5-1"
       },
       {
-       "id": "130",
-       "n": "Kaiserslautern",
-       "p": 15,
-       "gd": 1,
-       "gf": 17,
-       "pts": 26
-      },
-      {
-       "id": "121",
-       "n": "Bochum",
-       "p": 15,
-       "gd": 2,
-       "gf": 20,
-       "pts": 23
-      },
-      {
-       "id": "7017",
-       "n": "D Dresden",
-       "p": 16,
-       "gd": 0,
-       "gf": 26,
-       "pts": 22
-      },
-      {
-       "id": "2506",
-       "n": "Bielefeld",
-       "p": 16,
-       "gd": 1,
-       "gf": 22,
-       "pts": 21
-      },
-      {
-       "id": "6418",
-       "n": "Heidenheim",
-       "p": 15,
-       "gd": -4,
-       "gf": 26,
-       "pts": 19
-      },
-      {
-       "id": "270",
-       "n": "St. Pauli",
-       "p": 16,
-       "gd": -4,
-       "gf": 19,
-       "pts": 19
-      },
-      {
-       "id": "2428",
-       "n": "Hannover",
-       "p": 15,
-       "gd": -8,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "3067",
-       "n": "E Braunschweig",
-       "p": 15,
-       "gd": 0,
-       "gf": 23,
-       "pts": 18
-      },
-      {
-       "id": "7884",
-       "n": "Holstein Kiel",
-       "p": 16,
-       "gd": 1,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "123",
-       "n": "Cottbus",
-       "p": 16,
-       "gd": -8,
-       "gf": 22,
-       "pts": 17
-      },
-      {
-       "id": "3812",
-       "n": "Darmstadt",
-       "p": 15,
-       "gd": -11,
-       "gf": 14,
-       "pts": 16
-      },
-      {
-       "id": "7013",
-       "n": "Osnabruck",
-       "p": 16,
-       "gd": -6,
-       "gf": 17,
-       "pts": 14
-      },
-      {
-       "id": "3070",
-       "n": "Greuther Furth",
-       "p": 15,
-       "gd": -10,
-       "gf": 16,
-       "pts": 13
-      },
-      {
-       "id": "4471",
-       "n": "Karlsruher",
-       "p": 16,
-       "gd": -17,
-       "gf": 20,
-       "pts": 12
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "LLLLW"
       }
-     ]
+     ],
+     "note": "Season series: WSH leads series 1-0"
     }
    },
    "th": {
-    "tag": "2. Bundesliga",
+    "tag": "Season series",
     "headline": [
-     "6th v 2nd",
-     "7 points apart"
+     "Meeting two",
+     "WSH leads series 1-0"
     ]
    }
   },
@@ -1272,6 +603,55 @@
     ]
    }
   },
+  "13": {
+   "league": "nhl",
+   "event": "401892968",
+   "note": "Winnipeg Jets vs Dallas Stars, 2026-12-20T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: Series tied 1-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-14-5",
+       "a": "20-11-2"
+      },
+      {
+       "k": "West seed",
+       "h": "9th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-5-1",
+       "a": "5-5-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLW",
+       "a": "WWWLL"
+      }
+     ],
+     "note": "Season series: Series tied 1-1"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "tied 1-1"
+    ]
+   }
+  },
   "14": {
    "league": "nba",
    "event": null,
@@ -1280,6 +660,54 @@
    "boardRank": "nba",
    "note": "NBA all games, Saturday, December 19",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "15": {
+   "league": "nhl",
+   "event": "401892966",
+   "note": "Columbus Blue Jackets vs Los Angeles Kings, 2026-12-20T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Blue Jackets 15-17-1, Kings 14-16-2",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-17-1",
+       "a": "14-16-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "14th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4-0",
+       "a": "6-4-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLW",
+       "a": "WLLLW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "14-16-2 v 15-17-1"
+    ]
+   }
   },
   "16": {
    "league": "ncaad2",
@@ -1327,6 +755,152 @@
     "tag": "NCAAF",
     "headline": [
      "11-2 v 10-3"
+    ]
+   }
+  },
+  "18": {
+   "league": "nhl",
+   "event": "401892967",
+   "note": "Minnesota Wild vs Montreal Canadiens, 2026-12-20T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: MIN leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "24-7-6",
+       "a": "17-12-7"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-3-1",
+       "a": "3-4-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWW",
+       "a": "LLWWL"
+      }
+     ],
+     "note": "Season series: MIN leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "MIN leads series 1-0"
+    ]
+   }
+  },
+  "19": {
+   "league": "nhl",
+   "event": "401892964",
+   "note": "Toronto Maple Leafs vs Tampa Bay Lightning, 2026-12-20T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Maple Leafs 12-18-6, Lightning 19-11-4",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-18-6",
+       "a": "19-11-4"
+      },
+      {
+       "k": "East seed",
+       "h": "15th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-4-3",
+       "a": "4-4-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLLL",
+       "a": "LLWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "19-11-4 v 12-18-6",
+     "5th v 15th in the East"
+    ]
+   }
+  },
+  "20": {
+   "league": "nba",
+   "event": "401910146",
+   "note": "Atlanta Hawks vs Orlando Magic, 2026-12-20T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: ATL leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "16-10",
+       "a": "14-12"
+      },
+      {
+       "k": "East seed",
+       "h": "4th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWLW",
+       "a": "LWWLW"
+      }
+     ],
+     "note": "Season series: ATL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "ATL leads series 1-0"
     ]
    }
   }
@@ -2342,7 +1916,7 @@
   "18860": "7433352:1 7433353:1 7433354:1 7433355:1 7433356:1 7467946:1 7469829:1 7469830:1 7469831:1 7469832:1",
   "18869": "7456480:1 7456481:1 7456482:1 7456483:1 7464346:1 7464347:0 7464348:1 7464349:1 7464350:1 7464351:1",
   "18885": "7477341:1 7477342:0 7477343:0 7477344:1 7477345:1 7477346:1 7477347:1 7477348:1 7487411:1 7487892:1",
-  "18930": "7469526:1 7469527:1 7471022:1",
+  "18930": "7469526:1 7469527:1 7471022:1 7499380:1",
   "19035": "7339921:1 7368238:0 7368239:0 7372954:0 7372955:0",
   "19147": "7372643:1 7372645:1 7373899:1",
   "19200": "7486544:0 7486545:0 7486546:0 7487840:0 7487841:0 7487842:0 7487843:0 7499496:0 7499497:0 7499498:0",
