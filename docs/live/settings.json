@@ -972,49 +972,6 @@
     ]
    }
   },
-  "9": {
-   "league": "ncaaf",
-   "event": "401874295",
-   "note": "BYU Cougars vs Indiana Hoosiers, 2026-12-19T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "BYU 10-2, Indiana 11-2",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-2",
-       "a": "11-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "WWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "11-2 v 10-2"
-    ]
-   }
-  },
   "10": {
    "league": "jpn",
    "event": "401877493",
