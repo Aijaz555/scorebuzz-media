@@ -74,6 +74,55 @@
   }
  },
  "slots": {
+  "1": {
+   "league": "nba",
+   "event": "401910154",
+   "note": "Atlanta Hawks vs Oklahoma City Thunder, 2026-12-21T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: ATL leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-10",
+       "a": "14-13"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "4th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWW",
+       "a": "LWWWL"
+      }
+     ],
+     "note": "Season series: ATL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "ATL leads series 1-0"
+    ]
+   }
+  },
   "2": {
    "league": "nhl",
    "event": "401892976",
@@ -496,46 +545,52 @@
     ]
    }
   },
-  "13": {
-   "league": "nfl",
-   "event": "401873128",
-   "note": "Pittsburgh Steelers vs Baltimore Ravens, 2026-12-20T18:00:00Z",
+  "10": {
+   "league": "nba",
+   "event": "401910155",
+   "note": "New Orleans Pelicans vs San Antonio Spurs, 2026-12-21T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Ravens have lost eight in a row",
+    "tag": "Season series",
+    "strap": "Season series: SA leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "8-5",
-       "a": "4-9"
+       "h": "8-21",
+       "a": "23-6"
       },
       {
-       "k": "American Football seed",
-       "h": "7th",
-       "a": "12th"
+       "k": "West seed",
+       "h": "12th",
+       "a": "1st"
       },
       {
        "k": "Streak",
-       "h": "L1",
-       "a": "L8"
+       "h": "L3",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "8-2"
       },
       {
        "k": "Last 5",
-       "h": "LLWWL",
-       "a": "LLLLL"
+       "h": "LWLLL",
+       "a": "LWWWL"
       }
-     ]
+     ],
+     "note": "Season series: SA leads series 1-0"
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "Season series",
     "headline": [
-     "Eight defeats in a row",
-     "can the Ravens end it?"
+     "Meeting two",
+     "SA leads series 1-0"
     ]
    }
   },
@@ -762,192 +817,6 @@
     "headline": [
      "5-8 v 7-6",
      "12th v 8th in the National Football"
-    ]
-   }
-  },
-  "19": {
-   "league": "seriea",
-   "event": "401874777",
-   "note": "Atalanta vs Napoli, 2026-12-20T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "angle": {
-    "tag": "Serie A",
-    "strap": "9th v 10th in the Serie A",
-    "mod": {
-     "type": "table",
-     "title": "Serie A · as it stands",
-     "h": "105",
-     "a": "114",
-     "rows": [
-      {
-       "id": "112",
-       "n": "Lazio",
-       "p": 16,
-       "gd": 25,
-       "gf": 40,
-       "pts": 42
-      },
-      {
-       "id": "110",
-       "n": "Inter Milan",
-       "p": 16,
-       "gd": 23,
-       "gf": 48,
-       "pts": 37
-      },
-      {
-       "id": "103",
-       "n": "Milan",
-       "p": 16,
-       "gd": 16,
-       "gf": 32,
-       "pts": 35
-      },
-      {
-       "id": "104",
-       "n": "AS Roma",
-       "p": 16,
-       "gd": 24,
-       "gf": 41,
-       "pts": 33
-      },
-      {
-       "id": "2572",
-       "n": "Como",
-       "p": 16,
-       "gd": 12,
-       "gf": 26,
-       "pts": 33
-      },
-      {
-       "id": "111",
-       "n": "Juventus",
-       "p": 16,
-       "gd": 10,
-       "gf": 27,
-       "pts": 27
-      },
-      {
-       "id": "4057",
-       "n": "Frosinone",
-       "p": 16,
-       "gd": 5,
-       "gf": 37,
-       "pts": 27
-      },
-      {
-       "id": "107",
-       "n": "Bologna",
-       "p": 16,
-       "gd": 4,
-       "gf": 22,
-       "pts": 25
-      },
-      {
-       "id": "105",
-       "n": "Atalanta",
-       "p": 15,
-       "gd": 1,
-       "gf": 28,
-       "pts": 22
-      },
-      {
-       "id": "114",
-       "n": "Napoli",
-       "p": 15,
-       "gd": 4,
-       "gf": 20,
-       "pts": 20
-      },
-      {
-       "id": "239",
-       "n": "Torino",
-       "p": 16,
-       "gd": -3,
-       "gf": 22,
-       "pts": 19
-      },
-      {
-       "id": "4007",
-       "n": "Monza",
-       "p": 16,
-       "gd": -5,
-       "gf": 26,
-       "pts": 19
-      },
-      {
-       "id": "3263",
-       "n": "Genoa",
-       "p": 15,
-       "gd": -10,
-       "gf": 15,
-       "pts": 17
-      },
-      {
-       "id": "2925",
-       "n": "Cagliari",
-       "p": 16,
-       "gd": -11,
-       "gf": 11,
-       "pts": 17
-      },
-      {
-       "id": "3997",
-       "n": "Sassuolo",
-       "p": 16,
-       "gd": -12,
-       "gf": 22,
-       "pts": 15
-      },
-      {
-       "id": "113",
-       "n": "Lecce",
-       "p": 16,
-       "gd": -18,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "109",
-       "n": "Fiorentina",
-       "p": 16,
-       "gd": -13,
-       "gf": 21,
-       "pts": 12
-      },
-      {
-       "id": "17530",
-       "n": "Venezia",
-       "p": 16,
-       "gd": -17,
-       "gf": 11,
-       "pts": 11
-      },
-      {
-       "id": "115",
-       "n": "Parma",
-       "p": 16,
-       "gd": -18,
-       "gf": 12,
-       "pts": 11
-      },
-      {
-       "id": "118",
-       "n": "Udinese",
-       "p": 15,
-       "gd": -17,
-       "gf": 16,
-       "pts": 9
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Serie A",
-    "headline": [
-     "9th v 10th",
-     "2 points apart"
     ]
    }
   },
