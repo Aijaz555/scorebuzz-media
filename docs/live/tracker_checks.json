@@ -1,14 +1,4 @@
 {
- "401861180": {
-  "slot": "1",
-  "league": "unl",
-  "game": "Faroe Islands v Moldova",
-  "url": "https://scorebuzz.net/football/uefa-nations-league/faroe-islands-vs-moldova-401861180/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 37)",
-  "at": "2026-11-16T16:32:52+00:00"
- },
  "401861181": {
   "slot": "2",
   "league": "unl",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 60)",
   "at": "2026-12-20T20:57:38+00:00"
+ },
+ "401873135": {
+  "slot": "16",
+  "league": "nfl",
+  "game": "Cardinals v Jets",
+  "url": "https://scorebuzz.net/american-football/nfl/cardinals-vs-jets-401873135/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 60)",
+  "at": "2026-12-20T21:06:34+00:00"
  }
 }
