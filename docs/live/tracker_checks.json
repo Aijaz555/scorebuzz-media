@@ -1,14 +1,4 @@
 {
- "401892725": {
-  "slot": "6",
-  "league": "nhl",
-  "game": "Sharks v Predators",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/sharks-vs-predators-401892725/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 81)",
-  "at": "2026-11-16T04:30:29+00:00"
- },
  "401861180": {
   "slot": "1",
   "league": "unl",
@@ -2909,16 +2899,6 @@
   "reason": "ok (contrast 85)",
   "at": "2026-12-20T20:20:59+00:00"
  },
- "401873129": {
-  "slot": "2",
-  "league": "nfl",
-  "game": "Panthers v Bengals",
-  "url": "https://scorebuzz.net/american-football/nfl/panthers-vs-bengals-401873129/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 60)",
-  "at": "2026-12-20T20:21:05+00:00"
- },
  "401910149": {
   "slot": "6",
   "league": "nba",
@@ -2928,16 +2908,6 @@
   "status": "ok",
   "reason": "ok (contrast 76)",
   "at": "2026-12-20T20:21:09+00:00"
- },
- "401873127": {
-  "slot": "7",
-  "league": "nfl",
-  "game": "Commanders v Falcons",
-  "url": "https://scorebuzz.net/american-football/nfl/commanders-vs-falcons-401873127/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 61)",
-  "at": "2026-12-20T20:21:14+00:00"
  },
  "401873133": {
   "slot": "8",
@@ -2949,6 +2919,36 @@
   "reason": "ok (contrast 60)",
   "at": "2026-12-20T20:21:20+00:00"
  },
+ "401873129": {
+  "slot": "2",
+  "league": "nfl",
+  "game": "Panthers v Bengals",
+  "url": "https://scorebuzz.net/american-football/nfl/panthers-vs-bengals-401873129/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 60)",
+  "at": "2026-12-20T20:57:01+00:00"
+ },
+ "401910150": {
+  "slot": "4",
+  "league": "nba",
+  "game": "Raptors v Rockets",
+  "url": "https://scorebuzz.net/basketball/nba/raptors-vs-rockets-401910150/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 81)",
+  "at": "2026-12-20T20:57:05+00:00"
+ },
+ "401873127": {
+  "slot": "7",
+  "league": "nfl",
+  "game": "Commanders v Falcons",
+  "url": "https://scorebuzz.net/american-football/nfl/commanders-vs-falcons-401873127/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 61)",
+  "at": "2026-12-20T20:57:11+00:00"
+ },
  "401873134": {
   "slot": "9",
   "league": "nfl",
@@ -2956,8 +2956,8 @@
   "url": "https://scorebuzz.net/american-football/nfl/buccaneers-vs-saints-401873134/",
   "mode": "website",
   "status": "ok",
-  "reason": "ok (contrast 60)",
-  "at": "2026-12-20T20:21:25+00:00"
+  "reason": "ok (contrast 61)",
+  "at": "2026-12-20T20:57:16+00:00"
  },
  "401873130": {
   "slot": "10",
@@ -2967,7 +2967,7 @@
   "mode": "website",
   "status": "ok",
   "reason": "ok (contrast 61)",
-  "at": "2026-12-20T20:21:30+00:00"
+  "at": "2026-12-20T20:57:21+00:00"
  },
  "401873132": {
   "slot": "12",
@@ -2977,7 +2977,7 @@
   "mode": "website",
   "status": "ok",
   "reason": "ok (contrast 60)",
-  "at": "2026-12-20T20:21:36+00:00"
+  "at": "2026-12-20T20:57:27+00:00"
  },
  "401873128": {
   "slot": "13",
@@ -2987,7 +2987,7 @@
   "mode": "website",
   "status": "ok",
   "reason": "ok (contrast 61)",
-  "at": "2026-12-20T20:21:41+00:00"
+  "at": "2026-12-20T20:57:32+00:00"
  },
  "401873131": {
   "slot": "14",
@@ -2996,7 +2996,7 @@
   "url": "https://scorebuzz.net/american-football/nfl/titans-vs-colts-401873131/",
   "mode": "website",
   "status": "ok",
-  "reason": "ok (contrast 59)",
-  "at": "2026-12-20T20:21:46+00:00"
+  "reason": "ok (contrast 60)",
+  "at": "2026-12-20T20:57:38+00:00"
  }
 }
