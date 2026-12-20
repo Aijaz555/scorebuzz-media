@@ -2282,3 +2282,11 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Streamcheck: 5 (3D tracker seen), 7 and 14 boards, 8, 17 right on real frames; 2, 3, 4, 6, 10, 12, 16 right by thumbnail only, scoreboards and trackers not seen.
   Main's YouTube quota still refused at 03:53 (goLiveOut main until 08:00): no main thumbnails. Skipped: none.
   10 Bills-Bears stopped 04:38; that re-plan had nothing to start. FOR THE 04:42 RUN, FIRST: Slot 2 Miami-Texas Tech (17-20, 0:26 left at 04:30, no final seen by 04:38) has a planned length that ends 05:00: restart if it runs out in overtime. 5 ends ~04:45, 3 ~05:10, 6 ~05:45 (its length ends 06:17); boards 14 and 7 end after the last NBA / NHL game. 05:33: Slot 9 goes live, precheck from 05:40; 06:31: Slot 4. Keep Slot 1 out of the planner's input.
+
+- 20 Dec 2026 04:42 UTC run: End watch stopped ~3 min after each final was seen: 5 Nuggets-Lakers 04:44, 8 Miami-Texas Tech 05:13, 3 San Diego State-BYU 05:24. Slot 14 NBA board ended by itself ~05:16.
+  Miami-Texas Tech went to 2OT and Slot 2's planned length ended at 05:00. Slot 2 is a manual slot on main and main's API quota is out until 08:00, so a restart there could not have been put live. The game was moved to Slot 8 (main, Auto-start on): started 04:57:54, LIVE 04:58:12, Slot 2 stopped ~04:59:40. The picture on Slot 8 was right (real frame 05:04).
+  The go-live sent 04:42 for Slot 3 was not needed (already live). No refusals, bumps or skips. No waiting alert or precheck was due.
+  Streamcheck: 7 and 14 boards right on real frames; 2, 3, 6 right by thumbnail only, scoreboards and trackers not seen. 5 not checked (ending).
+  Slot 9 Sydney FC-CC Mariners (aleaguew, main, KO 06:00) LIVE 05:33:06, no error. At 05:35 its preview was still the channel's placeholder picture (Slot 8 did the same for its first minutes), so its screen was not seen.
+  No thumbnails were sent: 8 and 9 are on main (quota until 08:00).
+  FOR THE 05:42 RUN, FIRST: precheck Slot 9 (Mrbb73WpP48) at once. Slot 6 Canucks-Sharks (8:16 left in the 3rd at 05:34) ends ~05:55, its length ends 06:17: if overtime runs past that, restart it. Slot 7 NHL board's length ends ~05:54. 06:31: Slot 4 goes live, precheck from 06:40. Keep Slot 1 out of the planner's input.
