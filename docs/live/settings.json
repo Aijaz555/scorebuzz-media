@@ -24,57 +24,56 @@
   "SUN"
  ],
  "top25": 15,
- "pin": null,
- "slots": {
-  "1": {
-   "league": "nhl",
-   "event": "401892970",
-   "note": "Boston Bruins vs Philadelphia Flyers, 2026-12-20T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Flyers have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-15-1",
-       "a": "14-17-6"
-      },
-      {
-       "k": "East seed",
-       "h": "7th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W4"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6-0",
-       "a": "5-5-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLL",
-       "a": "LWWWW"
-      }
-     ],
-     "note": "Season series: BOS leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Bruins stop it?"
-    ]
+ "pin": {
+  "league": "nhl",
+  "event": "401892972",
+  "note": "Buffalo Sabres vs Los Angeles Kings, 2026-12-20T23:00:00Z",
+  "ch": "UC1sD0qi1KiGkClI11V7yKig",
+  "angle": {
+   "tag": "Winning run",
+   "strap": "Sabres have won four in a row",
+   "mod": {
+    "type": "duel",
+    "title": "Tale of the tape",
+    "rows": [
+     {
+      "k": "Record",
+      "h": "17-13-5",
+      "a": "14-16-3"
+     },
+     {
+      "k": "Conf. seed",
+      "h": "7th",
+      "a": "14th"
+     },
+     {
+      "k": "Streak",
+      "h": "W4",
+      "a": "L1"
+     },
+     {
+      "k": "Last 10",
+      "h": "6-3-1",
+      "a": "5-4-1"
+     },
+     {
+      "k": "Last 5",
+      "h": "LWWWW",
+      "a": "LLLWL"
+     }
+    ],
+    "note": "Season series: BUF leads series 1-0"
    }
   },
+  "th": {
+   "tag": "Winning run",
+   "headline": [
+    "Four wins in a row",
+    "can the Kings stop it?"
+   ]
+  }
+ },
+ "slots": {
   "2": {
    "league": "nfl",
    "event": "401873129",
@@ -303,112 +302,6 @@
     ]
    }
   },
-  "4": {
-   "league": "nba",
-   "event": "401910150",
-   "note": "Toronto Raptors vs Houston Rockets, 2026-12-20T20:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: HOU leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-16",
-       "a": "21-7"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "9th",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLW",
-       "a": "WLLWW"
-      }
-     ],
-     "note": "Season series: HOU leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "HOU leads series 1-0"
-    ]
-   }
-  },
-  "5": {
-   "league": "nba",
-   "event": null,
-   "multi": "nba",
-   "board": "nba",
-   "boardRank": "nba",
-   "note": "NBA all games, Sunday, December 20",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "6": {
-   "league": "nba",
-   "event": "401910149",
-   "note": "Brooklyn Nets vs Washington Wizards, 2026-12-20T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Nets 9-18, Wizards 10-18",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-18",
-       "a": "10-18"
-      },
-      {
-       "k": "East seed",
-       "h": "13th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "3-7"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLL",
-       "a": "WLLLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "10-18 v 9-18",
-     "12th v 13th in the East"
-    ]
-   }
-  },
   "7": {
    "league": "nfl",
    "event": "401873127",
@@ -580,54 +473,6 @@
     ]
    }
   },
-  "11": {
-   "league": "nba",
-   "event": "401910151",
-   "note": "Memphis Grizzlies vs Phoenix Suns, 2026-12-20T21:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Grizzlies 19-10, Suns 13-14",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-10",
-       "a": "13-14"
-      },
-      {
-       "k": "West seed",
-       "h": "5th",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "LLWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "13-14 v 19-10",
-     "11th v 5th in the West"
-    ]
-   }
-  },
   "12": {
    "league": "nfl",
    "event": "401873132",
@@ -757,6 +602,55 @@
     ]
    }
   },
+  "15": {
+   "league": "nhl",
+   "event": "401892973",
+   "note": "Winnipeg Jets vs Dallas Stars, 2026-12-20T22:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: WPG leads series 2-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "18-14-5",
+       "a": "20-12-2"
+      },
+      {
+       "k": "West seed",
+       "h": "9th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-5-1",
+       "a": "5-5-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWW",
+       "a": "WWLLL"
+      }
+     ],
+     "note": "Season series: WPG leads series 2-1"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting four",
+     "WPG leads series 2-1"
+    ]
+   }
+  },
   "16": {
    "league": "nfl",
    "event": "401873135",
@@ -796,6 +690,92 @@
     "tag": "NFL",
     "headline": [
      "4-9 v 4-9"
+    ]
+   }
+  },
+  "17": {
+   "league": "nfl",
+   "event": "401873137",
+   "note": "Las Vegas Raiders vs Denver Broncos, 2026-12-20T21:25:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Raiders 5-8, Broncos 10-3",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "5-8",
+       "a": "10-3"
+      },
+      {
+       "k": "American Football seed",
+       "h": "10th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWL",
+       "a": "WWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "10-3 v 5-8",
+     "2nd v 10th in the American Football"
+    ]
+   }
+  },
+  "18": {
+   "league": "nfl",
+   "event": "401873136",
+   "note": "Los Angeles Rams vs Dallas Cowboys, 2026-12-20T21:25:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Rams 7-6, Cowboys 5-8",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-6",
+       "a": "5-8"
+      },
+      {
+       "k": "National Football seed",
+       "h": "8th",
+       "a": "12th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "L2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWLL",
+       "a": "WLWLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "5-8 v 7-6",
+     "12th v 8th in the National Football"
     ]
    }
   },
@@ -982,6 +962,55 @@
     "headline": [
      "9th v 10th",
      "2 points apart"
+    ]
+   }
+  },
+  "20": {
+   "league": "nhl",
+   "event": "401892971",
+   "note": "Detroit Red Wings vs Tampa Bay Lightning, 2026-12-20T22:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: Series tied 1-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-18-5",
+       "a": "20-11-4"
+      },
+      {
+       "k": "East seed",
+       "h": "16th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-6-2",
+       "a": "5-3-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWL",
+       "a": "LWLWW"
+      }
+     ],
+     "note": "Season series: Series tied 1-1"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "tied 1-1"
     ]
    }
   }
@@ -1919,7 +1948,7 @@
   "1342": "7465224:0",
   "1344": "7193275:1 7196977:1 7431728:1 7431729:1 7432527:1 7432528:1 7432529:1 7433292:1 7433293:1",
   "1348": "7431730:1 7431731:1 7432531:1 7432532:1 7432533:1 7433294:1",
-  "1352": "7431392:1 7431770:1 7431818:1 7432464:1 7432780:1 7433346:1 7433443:1 7433622:1 7467452:1 7467818:1",
+  "1352": "7431770:1 7431818:1 7432464:1 7432780:1 7433346:1 7433443:1 7433622:1 7467452:1 7467818:1 7468268:1",
   "1353": "7432565:1 7432566:1 7433347:1 7433348:1 7433623:1 7453451:1 7453452:1 7467945:1 7469827:1 7469828:1",
   "1359": "7432669:1 7432670:0 7432671:1 7432672:1 7432673:1 7432674:0 7433638:1 7433639:1 7467947:1 7469916:1",
   "1361": "7399238:1 7406927:1 7406928:1 7431738:1 7432667:1 7433305:1 7433637:1 7435470:1 7435471:1 7469915:1",
