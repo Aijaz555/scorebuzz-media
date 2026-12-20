@@ -2431,3 +2431,10 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Thumbnails: 4, 17 (~2-3 min after live), 6, 7, 18 (at go-live), 15, 20 (~2-3 min). None for the board. The 21:13 live_thumbs job (18) was still queued at 21:35: re-sent with 15 and 20.
   precheck: Slot 17 Raiders-Broncos ok by status (preview = thumbnail). Streamcheck: 2, 3, 7, 8, 9, 10, 12, 13, 14, 19 matchups right (all previews = custom thumbnails). No bumps, no restarts.
   FOR THE 21:41 RUN: BACKUP GO-LIVE none due before 23:45 (Slot 2 Oilers-Ducks, KO 00:00): Slot 2 waiting alert at ~23:02. Sabres-Kings (ScoreBuzz Main) starts 22:30 → thumbnail ~22:33; prechecks 15, 20 (KO 22:00) from 21:40.
+
+- 20 Dec 2026 21:42 UTC run: 1b DUE list (16, 18, 19, 3) was all already live: yt_golive job 21:42 "no waiting broadcast" for each.
+  Stopped ~2-3 min after the final: 13 Steelers-Ravens and 19 Atalanta-Napoli 21:44, 3 Deportivo-Real Madrid 21:56.
+  Assigned: 1 HAWKS-THUNDER (NBA, main, MANUAL, sched 23:00:20, KO 00:00), 10 PELICANS-SPURS (NBA, main, MANUAL, sched 23:03:20, KO 00:00); 3 HEAT-KINGS (NBA, main, MANUAL, started 21:57, hR0D0WXKO9w, KO 23:00): waiting alert sent 21:58, thumbnail job ok.
+  ScoreBuzz Main SABRES-KINGS went live 22:30 (Oqp3RIpeHac): thumbnail sent ~22:33. precheck: 15 Jets-Stars, 20 Red Wings-Lightning ok by status (previews = thumbnails).
+  Streamcheck: 3, 4, 6, 7, 15, 16, 17, 18, 20 matchups right (thumbnails), NBA board on 5 right on a real frame. No bumps, no restarts. Skipped (cap 16): NBA Cavaliers-Jazz (KO 23:00), the NHL board, 2 PWHL, 3 NCAAB, 6 secondary.
+  FOR THE 22:41 RUN, FIRST: BACKUP GO-LIVE FOR 3 HEAT-KINGS AT 22:45 (send at the start and again ~22:45:30). Waiting alerts: 1 Hawks-Thunder ~23:02, 10 Pelicans-Spurs ~23:05, 2 Oilers-Ducks ~23:02; thumbnails for them and for 14/9 (Extra, 23:30); backup go-live for 1, 10, 2 at 23:45.
