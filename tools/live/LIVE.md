@@ -2290,3 +2290,11 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Slot 9 Sydney FC-CC Mariners (aleaguew, main, KO 06:00) LIVE 05:33:06, no error. At 05:35 its preview was still the channel's placeholder picture (Slot 8 did the same for its first minutes), so its screen was not seen.
   No thumbnails were sent: 8 and 9 are on main (quota until 08:00).
   FOR THE 05:42 RUN, FIRST: precheck Slot 9 (Mrbb73WpP48) at once. Slot 6 Canucks-Sharks (8:16 left in the 3rd at 05:34) ends ~05:55, its length ends 06:17: if overtime runs past that, restart it. Slot 7 NHL board's length ends ~05:54. 06:31: Slot 4 goes live, precheck from 06:40. Keep Slot 1 out of the planner's input.
+
+- 20 Dec 2026 05:42 UTC run: End watch stopped Slot 6 Canucks-Sharks 05:52 (~3 min after the final). Slot 7 NHL board ended by itself ~05:54 (its last game was final). Re-plan had nothing to start.
+  Scheduled on main, Auto-start: 5 Adelaide Utd-Newcastle Jets (aleague, KO 08:00) 07:31:40 and 8 Pesinga Ngawi-Persipa Pati (sb19262, KO 08:00) 07:32:40. Slot 4 Hong Kong Rangers-Tai Po LIVE 06:31:36, no error, screen not looked at yet.
+  precheck: Slot 9 Sydney FC-CC Mariners ok (real frame 05:43). notracker: Slot 9 Sydney FC-CC Mariners: play-by-play in the centre box at 5' and 26', everything else right.
+  Streamcheck: 7 right on a real frame; 6 right by thumbnail only, scoreboard not seen. No refusals, bumps, go-lives, waiting alerts or skips.
+  No thumbnails were sent: 4 and 9 are on main (quota until 08:00).
+  The status tool can lag: at ~06:33 it still said SCHEDULED for Slot 4, which had been live since 06:31:36. Ask again after a minute before starting it by hand.
+  FOR THE 06:42 RUN, FIRST: precheck Slot 4 (4igz7cibmZM, KO 07:00) at once and look at the real picture. Slot 9 ends ~07:55. 07:31-07:33: Slots 5 and 8 go live, precheck from 07:40; main thumbnails from 08:00. Keep Slot 1 out of the planner's input.
