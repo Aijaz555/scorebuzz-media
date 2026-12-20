@@ -39,6 +39,128 @@
     "lg": "Hong Kong Premier League"
    }
   },
+  "5": {
+   "league": "aleague",
+   "event": "401892118",
+   "note": "Adelaide United FC vs Newcastle Jets, 2026-12-20T08:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "angle": {
+    "tag": "A-League",
+    "strap": "12th v 11th in the A-League",
+    "mod": {
+     "type": "table",
+     "title": "A-League · as it stands",
+     "h": "5321",
+     "a": "5323",
+     "rows": [
+      {
+       "id": "8352",
+       "n": "Wellington",
+       "p": 8,
+       "gd": 9,
+       "gf": 17,
+       "pts": 16
+      },
+      {
+       "id": "5327",
+       "n": "Sydney FC",
+       "p": 8,
+       "gd": 5,
+       "gf": 12,
+       "pts": 15
+      },
+      {
+       "id": "19340",
+       "n": "Macarthur",
+       "p": 7,
+       "gd": 4,
+       "gf": 9,
+       "pts": 14
+      },
+      {
+       "id": "13696",
+       "n": "Western Sydney",
+       "p": 8,
+       "gd": 3,
+       "gf": 15,
+       "pts": 14
+      },
+      {
+       "id": "5326",
+       "n": "Brisbane",
+       "p": 7,
+       "gd": 1,
+       "gf": 7,
+       "pts": 14
+      },
+      {
+       "id": "22344",
+       "n": "Auckland",
+       "p": 8,
+       "gd": 1,
+       "gf": 13,
+       "pts": 12
+      },
+      {
+       "id": "11143",
+       "n": "Melbourne C",
+       "p": 7,
+       "gd": -1,
+       "gf": 7,
+       "pts": 11
+      },
+      {
+       "id": "5328",
+       "n": "Melbourne V",
+       "p": 8,
+       "gd": 0,
+       "gf": 10,
+       "pts": 9
+      },
+      {
+       "id": "5322",
+       "n": "Perth Glory",
+       "p": 8,
+       "gd": 0,
+       "gf": 9,
+       "pts": 7
+      },
+      {
+       "id": "5325",
+       "n": "CC Mariners",
+       "p": 7,
+       "gd": -7,
+       "gf": 6,
+       "pts": 3
+      },
+      {
+       "id": "5323",
+       "n": "Newcastle Jets",
+       "p": 5,
+       "gd": -5,
+       "gf": 5,
+       "pts": 2
+      },
+      {
+       "id": "5321",
+       "n": "Adelaide Utd",
+       "p": 7,
+       "gd": -10,
+       "gf": 6,
+       "pts": 1
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "A-League",
+    "headline": [
+     "12th v 11th",
+     "1 point apart"
+    ]
+   }
+  },
   "6": {
    "league": "nhl",
    "event": "401892969",
@@ -96,6 +218,19 @@
    "boardRank": "last",
    "note": "NHL all games, Saturday, December 19",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "8": {
+   "league": "sb19262",
+   "event": "7504288",
+   "note": "Pesinga Ngawi vs Persipa Pati, 2026-12-20T08:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "27611",
+    "aid": "37161",
+    "fx": "4468893",
+    "lg": "Indonesia Liga Nusantara"
+   }
   },
   "9": {
    "league": "aleaguew",
