@@ -302,6 +302,50 @@
     ]
    }
   },
+  "4": {
+   "league": "nba",
+   "event": "401910150",
+   "note": "Toronto Raptors vs Houston Rockets, 2026-12-20T20:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: HOU leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-16",
+       "a": "21-7"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "8-2"
+      }
+     ],
+     "note": "Season series: HOU leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "HOU leads series 1-0"
+    ]
+   }
+  },
   "7": {
    "league": "nfl",
    "event": "401873127",
@@ -342,49 +386,6 @@
     "headline": [
      "Six defeats in a row",
      "can the Falcons end it?"
-    ]
-   }
-  },
-  "8": {
-   "league": "nfl",
-   "event": "401873133",
-   "note": "Green Bay Packers vs Miami Dolphins, 2026-12-20T18:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Dolphins have lost seven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-6",
-       "a": "1-12"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "9th",
-       "a": "16th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L7"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLWL",
-       "a": "LLLLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Seven defeats in a row",
-     "can the Dolphins end it?"
     ]
    }
   },
