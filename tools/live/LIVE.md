@@ -2264,3 +2264,14 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   set_thumbs.js takes ids separated by COMMAS only; live_thumbs.yml keeps only one waiting run, so a new one must carry the ids of the one still queued.
   FOR THE 02:42 RUN, FIRST: go-live Slot 3 (Extra, KO 03:00) AT ONCE, with a spare at 02:45 (the main job will be red on quota, read the Extra job). Precheck Slot 6 (NHL, KO 03:00) at once. Look for poP3YjqV6A0 and 3OsYqPn7f4w in done.json. Slots 9, 13, 15, 18, 19, 20 end ~02:35-02:50. Keep Slot 1 out of the planner's input.
   After that log: 20 Hawks-Magic stopped 02:36 (~3 min after the final was seen); 12 CD FAS-Inter Santa Tecla (slv, Extra, MANUAL, in play since 01:30) started 02:37:55, its go-live dispatched 02:38, NOT CONFIRMED: check it with Slot 3's. Its picture was not seen. Slot 9 Capitals-Blues final seen: stop it at 02:39:47, then re-plan (1Rxc1SYx_uc is Slot 12's thumbnail id, sent 02:38).
+
+- 20 Dec 2026 02:42 UTC run: BACKUP GO-LIVE WENT LIVE (Extra) Slots 12 CD FAS-Inter Santa Tecla 02:43:21 (in play since 01:30), 3 San Diego State-BYU (NCAAB, KO 03:00) ~02:46, 16 Wellington Phoenix-Brisbane Roar ~02:49. Main's job is still refused on quota (goLiveOut main until 08:00).
+  The go-live jobs' checkout step took 3-5 minutes tonight and the jobs are cut at 5 minutes (the 02:38 one was cancelled seconds after Slot 12 went live): send a go-live early, with a spare.
+  End watch stopped ~3 min after each final was seen: 9 Capitals-Blues 02:44, 13 Jets-Stars 02:50, 18 Wild-Canadiens 02:51, 19 Maple Leafs-Lightning 02:53, 15 Blue Jackets-Kings 03:09, 11 Mavericks-Bulls 03:28.
+  Re-plans: started 16 Wellington Phoenix-Brisbane Roar (aleaguew, Extra, manual, in play) 02:45 and 7 NHL all-games board (main) 02:52, planned to ~05:54; scheduled 9 Sydney FC-CC Mariners (aleaguew, main, Auto-start, KO 06:00) 05:33. No refusals, bumps or restarts. No waiting alert was due.
+  The planner again dated the NHL board "Sunday, December 20" with tomorrow's games: title, text, length and slot note corrected by hand. The board showed "next game coming up" for its first minutes (raw GitHub's copy of settings.json is up to 5 minutes old) and then put itself right: look twice before restarting a stream started straight after a push.
+  Thumbnails set: 6, 12, 3, 16 (Extra). Main's 5, 8, 17 have none (quota).
+  precheck: Slot 6 Canucks-Sharks ok by stream status (preview = thumbnail).
+  Streamcheck: 5 (3D tracker seen), 7 and 14 boards, 8, 17 right on real frames; 2, 3, 4, 6, 10, 11, 12, 13, 15, 16, 18, 19 right by thumbnail only, scoreboards and trackers not seen.
+  Skipped at the end: none.
+  FOR THE 03:42 RUN, FIRST: Slot 12 ends by itself ~03:46. --check keeps naming 3 and 16 as DUE: both are already live. 17, 8, 16, 2, 4, 10, 5 end ~03:45-04:45. 05:33: Slot 9 (its main thumbnail will be refused until 08:00), precheck from 05:40. Keep Slot 1 out of the planner's input.
