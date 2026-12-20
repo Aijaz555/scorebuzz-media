@@ -206,6 +206,12 @@
     ]
    }
   },
+  "7": {
+   "league": "pwhl",
+   "event": "401935472",
+   "note": "New York Sirens vs Ottawa Charge, 2026-12-20T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
+  },
   "9": {
    "league": "nhl",
    "event": "401892965",
@@ -498,49 +504,6 @@
     "tag": "NHL",
     "headline": [
      "14-16-2 v 15-17-1"
-    ]
-   }
-  },
-  "17": {
-   "league": "ncaaf",
-   "event": "401874297",
-   "note": "Texas Longhorns vs Boise State Broncos, 2026-12-19T20:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "Texas 10-3, Boise State 11-2",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-3",
-       "a": "11-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "2nd",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "WWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "11-2 v 10-3"
     ]
    }
   },
