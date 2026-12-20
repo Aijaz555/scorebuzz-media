@@ -346,46 +346,55 @@
     ]
    }
   },
-  "7": {
-   "league": "nfl",
-   "event": "401873127",
-   "note": "Washington Commanders vs Atlanta Falcons, 2026-12-20T18:00:00Z",
+  "5": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Sunday, December 20",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "6": {
+   "league": "nba",
+   "event": "401910149",
+   "note": "Brooklyn Nets vs Washington Wizards, 2026-12-20T20:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Falcons have lost six in a row",
+    "tag": "NBA",
+    "strap": "Nets 9-18, Wizards 10-18",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "6-6-1",
-       "a": "3-10"
+       "h": "9-18",
+       "a": "10-18"
       },
       {
-       "k": "National Football seed",
-       "h": "10th",
-       "a": "15th"
+       "k": "East seed",
+       "h": "13th",
+       "a": "12th"
       },
       {
        "k": "Streak",
-       "h": "W1",
-       "a": "L6"
+       "h": "L2",
+       "a": "W1"
       },
       {
-       "k": "Last 5",
-       "h": "WWWLW",
-       "a": "LLLLL"
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "3-7"
       }
      ]
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "NBA",
     "headline": [
-     "Six defeats in a row",
-     "can the Falcons end it?"
+     "10-18 v 9-18",
+     "12th v 13th in the East"
     ]
    }
   },
@@ -429,48 +438,6 @@
     "headline": [
      "Five defeats in a row",
      "can the Saints end it?"
-    ]
-   }
-  },
-  "10": {
-   "league": "nfl",
-   "event": "401873130",
-   "note": "New York Giants vs Cleveland Browns, 2026-12-20T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Giants 7-5-1, Browns 8-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-5-1",
-       "a": "8-5"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLL",
-       "a": "LWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "8-5 v 7-5-1"
     ]
    }
   },
@@ -2029,7 +1996,7 @@
   "18860": "7467946:1 7469829:1 7469830:1 7469831:1 7469832:1 7483099:1 7483100:1 7483101:1 7483102:1 7483103:1",
   "18869": "7456480:1 7456481:1 7456482:1 7456483:1 7464346:1 7464347:0 7464348:1 7464349:1 7464350:1 7464351:1",
   "18885": "7477347:1 7477348:1 7487411:1 7487412:0 7487892:1 7487893:1 7487894:1 7487895:1 7504581:1 7504582:0",
-  "18930": "7469526:1 7469527:1 7471022:1 7499380:1 7499381:1",
+  "18930": "7469526:1 7469527:1 7471022:1 7499380:1 7499381:1 7504554:1",
   "19035": "7339921:1 7368238:0 7368239:0 7372954:0 7372955:0",
   "19082": "7357929:0",
   "19147": "7372643:1 7372645:1 7373899:1",
