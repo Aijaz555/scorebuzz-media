@@ -18,10 +18,34 @@
   "country": "Italy"
  },
  {
+  "slug": "red-bull-arena",
+  "name": "Red Bull Arena",
+  "city": "Leipzig",
+  "country": "Germany"
+ },
+ {
+  "slug": "reliant-stadium",
+  "name": "Reliant Stadium",
+  "city": "Houston",
+  "country": "USA"
+ },
+ {
+  "slug": "independence-stadium",
+  "name": "Independence Stadium",
+  "city": "Shreveport",
+  "country": "USA"
+ },
+ {
   "slug": "frost-bank-center",
   "name": "Frost Bank Center",
   "city": "San Antonio",
   "country": ""
+ },
+ {
+  "slug": "grand-casino-arena",
+  "name": "Grand Casino Arena",
+  "city": "Saint Paul",
+  "country": "USA"
  },
  {
   "slug": "psd-bank-dome",
@@ -36,9 +60,9 @@
   "country": "USA"
  },
  {
-  "slug": "grand-casino-arena",
-  "name": "Grand Casino Arena",
-  "city": "Saint Paul",
+  "slug": "benchmark-international-arena",
+  "name": "Benchmark International Arena",
+  "city": "Tampa",
   "country": "USA"
  }
 ]
