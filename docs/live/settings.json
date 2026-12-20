@@ -69,6 +69,49 @@
     ]
    }
   },
+  "3": {
+   "league": "ncaab",
+   "event": "401921677",
+   "note": "San Diego State Aztecs vs BYU Cougars, 2026-12-20T03:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "College Basketball",
+    "strap": "San Diego State 8-2, BYU 10-2",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-2",
+       "a": "10-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "4th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWW",
+       "a": "WWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "College Basketball",
+    "headline": [
+     "10-2 v 8-2"
+    ]
+   }
+  },
   "4": {
    "league": "fcs",
    "event": "401935635",
@@ -172,12 +215,6 @@
      "SJ leads series 2-0"
     ]
    }
-  },
-  "7": {
-   "league": "pwhl",
-   "event": "401935472",
-   "note": "New York Sirens vs Ottawa Charge, 2026-12-20T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
   "8": {
    "league": "ncaab",
