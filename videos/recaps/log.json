@@ -1242,5 +1242,20 @@
    "timePKT": "2026-12-20T23:15:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=5132581673312732983"
   }
+ },
+ "401884697": {
+  "title": "Freiburg vs VfB Stuttgart 2-1 | Late Winner for Freiburg | Bundesliga Match Recap",
+  "league": "ger.1",
+  "day": "2026-12-20",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-20T22:50:00",
+  "scheduledUTC": "2026-12-20T17:50:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=3245934778154372656",
+  "afterFinalMin": 88,
+  "note": "match was 43 min past the final whistle when first picked; video ready 11 min after the build started, 22:50 PKT is the first slot 30 min after the Torino-Cagliari recap (22:20). 'How the match flowed' has no label for the 90'+4' goal (Goto 2-1): known builder gap, nothing unreadable. Facebook: 22:55 reel, 23:15 recap and 23:50 post are each within 20 min, so 00:10 PKT",
+  "fb": {
+   "timePKT": "2026-12-21T00:10:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-841913888301167380"
+  }
  }
 }
