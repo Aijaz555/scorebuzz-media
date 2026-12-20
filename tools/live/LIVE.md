@@ -2244,3 +2244,11 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Streamcheck: 2, 3, 6, 7, 9, 12, 13, 15, 16, 17, 18, 19, 20, ScoreBuzz Main right by thumbnail only, scoreboards and trackers not seen; Slot 14 NBA board right on real frames.
   Skipped: 11 at cap 16 in the last plan (10 secondary games and the NHL board).
   FOR THE 00:42 RUN, FIRST: confirm the go-live of Slot 11 (NBA, KO 01:00; dispatched 00:41), send a spare. Go-live Slot 10 (NFL, KO 01:20) dispatches at 01:01:30 and 01:05. 01:33: thumbnail Slot 5; precheck Slot 5 from 01:40. Slot 3 ends ~01:10, 12 ~01:25. 02:33: thumbnail Slot 6. Keep Slot 1 out of the planner's input.
+
+- 20 Dec 2026 00:42 UTC run: BACKUP GO-LIVE WENT LIVE Slots 11 Mavericks-Bulls (NBA, KO 01:00) 00:45:43, 10 Bills-Bears (NFL, KO 01:20) 01:08:50. The 01:01:31 dispatch ran at 01:05:04, a moment too early ("nothing due"); the 01:05:03 spare did it.
+  End watch stopped Slot 3 Eagles-Seahawks 00:58 (~3 min after the final was seen). Re-plan started Slot 8 Ole Miss-NC State (NCAAB, main, in play) 01:00. As scheduled: 5 Nuggets-Lakers (NBA, main, KO 02:00) 01:31:50. From before: 6 Canucks-Sharks (NHL, Extra, KO 03:00) 02:32. No refusals, bumps or restarts. No waiting alert was due.
+  Thumbnails: 8 refused 01:05 ("exceeded your quota"), set by a second try 01:19:46: the main quota is NOT out, the refusal was passing. 5 sent 01:32, not confirmed yet.
+  precheck: Slot 4 ok by stream status (preview = thumbnail).
+  Streamcheck: 2, 3, 4, 7, 9, 10, 11, 12, 13, 15, 18, 19, 20 right by thumbnail only, scoreboards and trackers not seen; 8 Ole Miss-NC State and 14 NBA board right on real frames.
+  Skipped: 10 at cap 16 (9 secondary games and the NHL board).
+  FOR THE 01:42 RUN, FIRST: Slot 12 Hornets-Trail Blazers was in overtime at 01:33: stop ~3 min after the final, re-plan. Precheck Slot 5 (KO 02:00) at once; look for its id Arut0hVjK2k in done.json. Slot 8 ends ~02:10, 9, 13, 15, 18, 19, 20 ~02:30. 02:33: thumbnail Slot 6; precheck Slot 6 from 02:40. Keep Slot 1 out of the planner's input.
