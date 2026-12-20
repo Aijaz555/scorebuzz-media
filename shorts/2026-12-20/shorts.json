@@ -409,7 +409,7 @@
   "scenes": [
    {
     "type": "board",
-    "dur": 17.2,
+    "dur": 19.0,
     "first": 1.0,
     "step": 1.8,
     "kicker": "NHL · Sat 19 Dec",
@@ -495,6 +495,16 @@
       "as": 2,
       "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
       "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+     },
+     {
+      "home": "Canucks",
+      "homeAbbr": "VAN",
+      "hs": 1,
+      "away": "Sharks",
+      "awayAbbr": "SJ",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
      }
     ]
    },
