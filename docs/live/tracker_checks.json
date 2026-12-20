@@ -1,14 +1,4 @@
 {
- "401873063": {
-  "slot": "1",
-  "league": "nfl",
-  "game": "Cowboys v 49ers",
-  "url": "https://scorebuzz.net/american-football/nfl/cowboys-vs-49ers-401873063/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 42)",
-  "at": "2026-11-16T00:18:12+00:00"
- },
  "401909989": {
   "slot": "5",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 80)",
   "at": "2026-12-20T01:11:13+00:00"
+ },
+ "401892969": {
+  "slot": "6",
+  "league": "nhl",
+  "game": "Canucks v Sharks",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/canucks-vs-sharks-401892969/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 49)",
+  "at": "2026-12-20T05:32:43+00:00"
  }
 }
