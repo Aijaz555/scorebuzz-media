@@ -571,54 +571,6 @@
      "6th v 4th in the Big East"
     ]
    }
-  },
-  "19": {
-   "league": "nhl",
-   "event": "401892964",
-   "note": "Toronto Maple Leafs vs Tampa Bay Lightning, 2026-12-20T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Maple Leafs 12-18-6, Lightning 19-11-4",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-18-6",
-       "a": "19-11-4"
-      },
-      {
-       "k": "East seed",
-       "h": "15th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-4-3",
-       "a": "4-4-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LLWLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "19-11-4 v 12-18-6",
-     "5th v 15th in the East"
-    ]
-   }
   }
  },
  "fit": {
