@@ -371,54 +371,6 @@
    "note": "NBA all games, Saturday, December 19",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "15": {
-   "league": "nhl",
-   "event": "401892966",
-   "note": "Columbus Blue Jackets vs Los Angeles Kings, 2026-12-20T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Blue Jackets 15-17-1, Kings 14-16-2",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-17-1",
-       "a": "14-16-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "14th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4-0",
-       "a": "6-4-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLW",
-       "a": "WLLLW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "14-16-2 v 15-17-1"
-    ]
-   }
-  },
   "16": {
    "league": "aleaguew",
    "event": "401913217",
