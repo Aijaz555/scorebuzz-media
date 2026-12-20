@@ -358,55 +358,6 @@
     ]
    }
   },
-  "12": {
-   "league": "nba",
-   "event": "401910145",
-   "note": "Charlotte Hornets vs Portland Trail Blazers, 2026-12-19T23:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Hornets have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-17",
-       "a": "16-11"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "13th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W4",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWW",
-       "a": "LLLLW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Trail Blazers stop it?"
-    ]
-   }
-  },
   "13": {
    "league": "nhl",
    "event": "401892968",
@@ -510,6 +461,45 @@
     "tag": "NHL",
     "headline": [
      "14-16-2 v 15-17-1"
+    ]
+   }
+  },
+  "17": {
+   "league": "ncaab",
+   "event": "401920466",
+   "note": "St. John's Red Storm vs DePaul Blue Demons, 2026-12-20T01:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "College Basketball",
+    "strap": "St. John's 10-2, DePaul 8-3",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-2",
+       "a": "8-3"
+      },
+      {
+       "k": "Big East seed",
+       "h": "4th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "College Basketball",
+    "headline": [
+     "8-3 v 10-2",
+     "6th v 4th in the Big East"
     ]
    }
   },
