@@ -23,7 +23,7 @@ body{width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;position:re
 .th .tx{min-width:0}
 .th .ct{font:700 22px 'Barlow Condensed',sans-serif;letter-spacing:2px;text-transform:uppercase;color:#ffffffd0;white-space:nowrap}
 .th .nm{font:800 54px 'Barlow Condensed',sans-serif;line-height:.95;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap}
-.th .nm.m{font-size:46px}.th .nm.l{font-size:38px}
+.th .nm.m{font-size:46px}.th .nm.l{font-size:38px}.th .nm.xl{font-size:33px}
 .th .rc{font:600 23px 'Barlow Condensed',sans-serif;color:#ffffffd0;white-space:nowrap;margin-top:2px}
 .scr{height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;flex:none}
 .scr .big{font:800 168px 'Barlow Condensed',Inter,sans-serif;line-height:1;letter-spacing:-2px}
@@ -242,13 +242,102 @@ const CROP = { top: 65, vh: 517, x: 15, vw: 970 }; // scorebuzz.net 'live action
 // where the live tracker appears at kick-off (#trkSlot, 972x330 at 1000 px; its top 65 px are under the site's sticky header).
 // Settings "sitePreview": false (or a list of slots) turns it off; default on.
 const CROP_PRE = { top: 65, vh: 261, x: 120, vw: 760, band: 128 };
-const NHL = () => league === 'nhl', NFL = () => league === 'nfl', FOOT = () => !!FPATH[league];
+const SBL = () => /^sb\d+$/.test(String(league || ''));      // a game from scorebuzz.net's own feed (see SB below)
+const NHL = () => league === 'nhl', NFL = () => league === 'nfl', FOOT = () => !!FPATH[league] || SBL();
 const TZ = () => (league === 'mls' ? ['America/New_York', 'ET'] : ['Europe/London', 'UK']); // football kick-off times: UK (ET for MLS)
 let PHOTOS = {}; // scorebuzz.net line-up photos (docs/live/player_photos.json, filled by tools/live/check_trackers.py)
 const ORD = (n) => n + (['th', 'st', 'nd', 'rd'][(n % 100 >> 3 ^ 1 && n % 10) || 0] || 'th');
 const perName = (p) => (NHL() ? (p <= 3 ? ORD(p) : p === 4 ? 'OT' : 'SO') : p <= 4 ? ORD(p) : p === 5 ? 'OT' : `${p - 4}OT`);
 const perLong = (p) => (NHL() ? (p <= 3 ? `${ORD(p)} period` : p === 4 ? 'Overtime' : 'Shootout') : p <= 4 ? `${ORD(p)} quarter` : p === 5 ? 'Overtime' : `${p - 4}OT`);
 const API = () => `https://site.api.espn.com/apis/site/v2/sports/${SPORT[league]}`;
+
+// ---- OUR OWN FEED in this layout (owner, 20 Dec 2026: "use the template of the 3D tracker, just replace the tracker, rest everything
+// should be same"). A slot whose league is "sb<id>" (tools/live/sbfeed.js) used to show /demo/stream-plus/ full screen. It now gets this
+// page: the same sides, clock, strip, cards and bottom bar, with the site's 2D TV tracker (scorebuzz.net/trk?g=<row id>&trk=tv) in the
+// box. Only a scorebuzz.net page can read the site's feeds, so that frame sends everything else here (row, match file, colours, ticks),
+// and SB builds an ESPN-shaped summary from it for render(). The frame stays loaded (hidden) before kick-off so the data keeps coming.
+const SB = { row: null, lg: {}, others: [], md: null, col: null, t: null, stats: null, tAt: 0, lines: [], seen: {}, h1: null, last1: null, ev: '' };
+const sbReset = (ev) => { if (SB.ev === ev) return; Object.assign(SB, { row: null, lg: {}, others: [], md: null, col: null, t: null, stats: null, tAt: 0, lines: [], seen: {}, h1: null, last1: null, ev }); };
+const sbUrl = () => `https://scorebuzz.net/trk?g=${encodeURIComponent(event)}&trk=tv${q.get('zoom') ? '&zoom=' + encodeURIComponent(q.get('zoom')) : ''}`;
+const SBTX = { goal: ['goal', 'Goal!'], shot_on: ['shot-on-target', 'Shot on target'], shot: ['shot-off-target', 'Shot off target'], corner: ['corner-awarded', 'Corner'],
+  yellow: ['yellow-card', 'Yellow card'], red: ['red-card', 'Red card'], penalty: ['penalty', 'Penalty'], offside: ['offside', 'Offside'], dangerous_attack: ['attack', 'Dangerous attack'] };
+function sbAb(n) { const w = String(n || '').replace(/[^A-Za-z\u00C0-\u024F0-9 ]/g, ' ').trim().split(/\s+/), k = w.filter((x) => x.length > 2 && !/^(a?fc|cf|sc|fk|ac|as|cd|ud|sd|al|el|de|la|le|club|united|city|u\d\d|ii|iii|\d+)$/i.test(x)); return ((k.length ? k : w).slice(-1)[0] || 'TM').slice(0, 3).toUpperCase(); }
+function sbMin(t) { const m = parseInt(String(t?.minute ?? '').replace(/\D/g, ''), 10); return Number.isFinite(m) ? m : null; }
+function sbTick(t, stats) {
+  SB.t = t; SB.tAt = Date.now(); if (stats) SB.stats = stats;
+  const R = SB.row, sc = t.score || {}, per2 = /2nd|second/i.test(t.period || ''), ht = /half ?time|^ht$/i.test(t.period || '');
+  if (!per2 && !ht) SB.last1 = [+sc.home || 0, +sc.away || 0]; else if (!SB.h1) SB.h1 = SB.last1 || [+sc.home || 0, +sc.away || 0];
+  const tx = SBTX[t.state]; if (!R || !tx || !t.changed) return;
+  const min = sbMin(t), key = t.state + '|' + t.side + '|' + (sc.home || 0) + '-' + (sc.away || 0) + '|' + (t.state === 'goal' ? '' : min);
+  if (SB.seen[key]) return; SB.seen[key] = 1;
+  const T = t.side === 'away' ? R.a : t.side === 'home' ? R.h : '', who = t.player ? `${t.player} (${T})` : T;
+  const text = t.state === 'goal' ? `Goal! ${R.h} ${sc.home || 0}, ${R.a} ${sc.away || 0}. ${who}.` : `${tx[1]}${who ? ', ' + who : ''}.`;
+  SB.lines.push({ text, time: { displayValue: (min != null ? min : '') + "'" }, play: { type: { type: tx[0] }, team: { displayName: T } }, _goal: t.state === 'goal', _side: t.side });
+  if (SB.lines.length > 40) SB.lines.shift();
+}
+addEventListener('message', (e) => { try { if (!/(^|\.)scorebuzz\.net$/.test(new URL(e.origin).hostname)) return; } catch { return; }
+  const d = e.data; if (!d || !d.sbg || !SBL()) return;
+  if (d.sbg === 'row' && d.row && String(d.row.i) === String(event)) { SB.row = d.row; SB.lg = d.lg || {}; SB.others = d.others || []; }
+  else if (d.sbg === 'md' && d.md) SB.md = d.md;
+  else if (d.sbg === 'col') SB.col = d;
+  else if (d.sbg === 'tick' && d.t) sbTick(d.t, d.stats);
+});
+function sbFrame() {      // the scorebuzz.net frame, created at once (before the first render) and kept loaded
+  if (!trkF) { const L = document.createElement('div'); L.id = 'trkL'; trkF = document.createElement('iframe'); L.appendChild(trkF); const sl = document.createElement('div'); sl.id = 'simL'; sl.textContent = 'SIMULATION · drawn from live data · not match footage'; L.appendChild(sl); document.body.appendChild(L); L.style.display = 'none'; }
+  const u = sbUrl(); if (trkSrc !== u) { trkSrc = u; trkF.src = u; trkAt = Date.now(); }
+}
+// the summary / scoreboard render() reads, built from what the frame sent
+function sbData() {
+  const R = SB.row; if (!R) return null;
+  const t = SB.tAt && Date.now() - SB.tAt < 90000 ? SB.t : null, md = SB.md && String(SB.md.id || '') ? SB.md : SB.md;
+  const fin = R.s === 'post' || R.s === 'ft' || !!(t && t.finished) || /^(FT|AET|Pen)/i.test(String(R.t || ''));
+  const st = fin ? 'post' : R.s === 'in' || t ? 'in' : 'pre';
+  const off = R.s === 'x' && !t;
+  const hs = Math.max(+R.hs || 0, t ? +t.score?.home || 0 : 0), as = Math.max(+R.as || 0, t ? +t.score?.away || 0 : 0);
+  const ht = st === 'in' && (/half ?time|^ht$/i.test(t?.period || '') || /^HT$/i.test(String(R.t || '').trim()));
+  const min = t ? sbMin(t) : parseInt(String(R.t || '').replace(/\D/g, ''), 10);
+  const per = /2nd|second/i.test(t?.period || '') || (Number.isFinite(min) && min > 45 && !ht) ? 2 : 1;
+  let a1 = SB.h1; if (!a1 && md && md.h && md.h.ht !== '' && md.h.ht != null) a1 = [+md.h.ht || 0, +md.a?.ht || 0];
+  const lines = (side) => { const v = side === 'h' ? hs : as, i = side === 'h' ? 0 : 1; return st === 'pre' ? [] : (per >= 2 || fin) && a1 ? [String(a1[i]), String(v - a1[i])] : [String(v)]; };
+  let [ha, aa] = [sbAb(R.h), sbAb(R.a)]; if (ha === aa) { ha = String(R.h).slice(0, 3).toUpperCase(); aa = String(R.a).slice(0, 3).toUpperCase(); if (ha === aa) aa = aa.slice(0, 2) + '.'; }
+  const C = SB.col || {}, crest = (u) => (u ? 'https://scorebuzz.net' + u : '');
+  const team = (side) => { const H = side === 'h', id = String((H ? R.hid : R.aid) || side), nm = H ? R.h : R.a;
+    return { homeAway: H ? 'home' : 'away', score: String(H ? hs : as), linescores: lines(side).map((v) => ({ displayValue: v })), records: [],
+      team: { id, abbreviation: H ? ha : aa, shortDisplayName: nm, name: nm, displayName: nm, logo: crest(H ? C.hl : C.al), logos: (H ? C.hl : C.al) ? [{ href: crest(H ? C.hl : C.al) }] : [],
+        color: String((H ? C.h : C.a) || (H ? '#1c31ce' : '#c8102e')).replace('#', ''), alternateColor: 'ffffff' } }; };
+  const comps = [team('h'), team('a')], clockTxt = st === 'pre' ? '' : fin ? 'FT' : ht ? 'HT' : Number.isFinite(min) ? `${min}'` : String(R.t || '');
+  const status = { period: per, displayClock: clockTxt, type: { state: st, name: fin ? 'STATUS_FULL_TIME' : ht ? 'STATUS_HALFTIME' : st === 'in' ? 'STATUS_IN_PROGRESS' : 'STATUS_SCHEDULED', completed: fin, shortDetail: off ? String(R.t || 'Postponed') : fin ? 'FT' : clockTxt, detail: off ? String(R.t || 'Postponed') : fin ? 'FT' : clockTxt } };
+  // team stats for the strip (cards, corners, possession): the tracker's numbers, else the match file's
+  const S = SB.stats, stv = (k, i) => (S && Array.isArray(S[k]) ? S[k][i] : null), mds = (re, i) => { const r = (md?.st || []).find((x) => re.test(x[0])); return r ? String(r[i + 1]).replace('%', '') : null; };
+  const tstats = (i) => [['possessionPct', stv('possession', i) ?? mds(/^possession/i, i)], ['wonCorners', stv('corners', i) ?? mds(/^corners/i, i)], ['yellowCards', stv('yellow', i) ?? mds(/^yellow/i, i)], ['redCards', stv('red', i) ?? mds(/^red/i, i)]]
+    .filter((x) => x[1] != null).map(([name, v]) => ({ name, displayValue: String(v) }));
+  const teams = st === 'pre' ? [] : comps.map((c, i) => ({ team: { id: c.team.id }, statistics: tstats(i) }));
+  // line-ups and photos from the match file
+  const rosters = [];
+  if (md && md.h && (md.h.xi || []).length >= 11) for (const [side, c] of [['h', comps[0]], ['a', comps[1]]]) { const x = md[side] || {};
+    rosters.push({ team: { id: c.team.id }, formation: x.form || '', roster: (x.xi || []).map((p, i) => ({ starter: true, jersey: String(p.number || ''), formationPlace: String(i + 1),
+      athlete: { shortName: p.name || '', displayName: p.name || '' }, position: { abbreviation: p.pos === 'G' ? 'G' : (p.pos || ''), displayName: { G: 'Goalkeeper', D: 'Defender', M: 'Midfielder', F: 'Forward' }[p.pos] || '' } })) });
+    const ps = {}; for (const p of [...(x.xi || []), ...(x.bench || [])]) { const n = String(p.number || '').trim(), id = String(p.id || '').trim(); if (n && /^\d+$/.test(id) && !ps[n]) ps[n] = { id, name: p.name || '', img: '' }; }
+    PHOTOS[String(R.i)] = PHOTOS[String(R.i)] || { teams: {} }; PHOTOS[String(R.i)].teams[c.team.displayName] = ps; }
+  // commentary: the match file's goals and cards (they carry the scorer), then what the tracker saw since this page opened
+  const cm = []; let gh = 0, ga = 0;
+  for (const e of (md?.ev || [])) { const T = e.s === 'a' ? R.a : R.h;
+    if (e.t === 'goal') { if (e.s === 'a') ga++; else gh++; cm.push({ m: +e.m || 0, text: `Goal! ${R.h} ${gh}, ${R.a} ${ga}. ${e.p || ''}${e.pen ? ' (penalty)' : e.og ? ' (own goal)' : ''} (${T})${e.as ? ', assisted by ' + e.as : ''}.`, time: { displayValue: e.m + "'" }, play: { type: { type: e.og ? 'own-goal' : 'goal' }, team: { displayName: T } }, _goal: true, _side: e.s === 'a' ? 'away' : 'home', _who: e.p || '' }); }
+    else if (e.t === 'yellow' || e.t === 'red') cm.push({ m: +e.m || 0, text: `${e.p || ''} (${T}) is shown the ${e.t} card.`, time: { displayValue: e.m + "'" }, play: { type: { type: e.t === 'red' ? 'red-card' : 'yellow-card' }, team: { displayName: T } } }); }
+  const fromMd = cm.length > 0, liveLines = SB.lines.filter((l) => !(fromMd && (l._goal || /card/.test(l.play.type.type))));
+  const commentary = [...cm, ...liveLines.map((l) => ({ ...l, m: parseInt(l.time.displayValue, 10) || 0 }))].sort((x, y) => x.m - y.m);
+  const keyEvents = commentary.filter((l) => l._goal).map((l) => ({ scoringPlay: true, type: { type: 'goal' }, team: { id: l._side === 'away' ? comps[1].team.id : comps[0].team.id }, clock: { displayValue: l.time.displayValue }, participants: l._who ? [{ athlete: { displayName: l._who } }] : [] }));
+  const date = new Date((+R.k || Date.now() / 1000) * 1000).toISOString();
+  const s = { header: { competitions: [{ id: String(R.i), date, status, competitors: comps, broadcasts: [] }], season: { name: String(SB.lg.n || '') }, leagues: [{ name: String(SB.lg.n || '') }] },
+    boxscore: { teams }, rosters, commentary, keyEvents, plays: [], lastFiveGames: [], gameInfo: { venue: { fullName: String(md?.info?.stadium || [SB.lg.c && SB.lg.c !== 'World' ? SB.lg.c : '', SB.lg.n].filter(Boolean).join(' · ')) } } };
+  // bottom bar: this game and the league's other games (feed rows)
+  const ev = (x) => { const pre = x.s === 'pre', post = x.s === 'post' || /^(FT|AET|Pen)/i.test(String(x.t || ''));
+    return { id: String(x.i), date: new Date((+x.k || 0) * 1000).toISOString(), status: { displayClock: String(x.t || ''), type: { state: pre ? 'pre' : post ? 'post' : 'in', completed: post, shortDetail: post ? 'FT' : String(x.t || '') } },
+      competitions: [{ competitors: [{ homeAway: 'home', score: String(x.hs ?? ''), team: { abbreviation: sbAb(x.h), logo: x.hid ? `https://scorebuzz.net/img/t/${x.hid}.png` : '' } }, { homeAway: 'away', score: String(x.as ?? ''), team: { abbreviation: sbAb(x.a), logo: x.aid ? `https://scorebuzz.net/img/t/${x.aid}.png` : '' } }] }] }; };
+  const me = ev(R); me.competitions[0].competitors = comps.map((c) => ({ homeAway: c.homeAway, score: c.score, team: { abbreviation: c.team.abbreviation, logo: c.team.logo } })); me.status = { ...me.status, type: { ...me.status.type, state: st, completed: fin, shortDetail: fin ? 'FT' : clockTxt || me.status.type.shortDetail }, displayClock: clockTxt };
+  const sb = { leagues: [{ uid: '' }], events: [me, ...SB.others.map(ev)] };
+  return { s, sb, live: st === 'in' && !ht && !!R.p };
+}
 
 function team(x) {
   const t = x.team, rec = (k) => (x.record || []).find((r) => r.type === k)?.summary;
@@ -393,6 +482,7 @@ function ownTracker(s, H, A, overlay) {
 // ---- football side cards: 4 outfield players + goalkeeper during/after the game (goals, assists, shots), line-up or last-5 form before ----
 const fsv = (p, k) => +((p.stats || []).find((x) => x.name === k)?.value || 0);
 function footTitle(s, T, pre) { const L = (s.rosters || []).find((r) => String(r.team?.id) === T.id)?.roster || [];
+  if (SBL() && !L.length) return pre ? 'MATCH DAY' : 'MATCH STATS';
   return !L.length ? 'LAST 5 GAMES' : pre ? `LINE-UP ${(s.rosters || []).find((r) => String(r.team?.id) === T.id)?.formation || ''}` : 'GAME LEADERS'; }
 function footCards(s, c, T, pre) {
   const pc = (img, n, j, s1, d) => `<div class="pc">${img}<div class="t"><div class="n">${esc(n)}${j ? `<i>#${esc(j)}</i>` : ''}</div><div class="s">${esc(s1)}</div><div class="d">${esc(d)}</div></div></div>`;
@@ -407,6 +497,13 @@ function footCards(s, c, T, pre) {
     if (own && !BADIMG[own]) return `<img src="${own}" onerror="BADIMG[this.src]=1;${es ? `this.onerror=function(){${fb}};this.src='${esc(es)}'` : fb}">`;
     return es ? `<img src="${esc(es)}" onerror="${fb}">` : shirt(j); };
   const L = (s.rosters || []).find((r) => String(r.team?.id) === T.id)?.roster || [];
+  if (SBL() && !L.length) { // our own feed, no line-up: the tracker's live numbers for this side (20 Dec 2026)
+    const S = SB.stats || {}, i = T.id === String(SB.row?.hid || 'h') ? 0 : 1, O = i ? 0 : 1;
+    const rows = [['ATTACKS', 'attacks', ''], ['DANGEROUS', 'dangerousAttacks', ''], ['SHOTS', 'shots', ''], ['CORNERS', 'corners', ''], ['POSSESSION', 'possession', '%']].filter((r) => Array.isArray(S[r[1]]));
+    if (!rows.length) return pc(shirt(''), pre ? 'Kick-off' : 'Live stats', '', pre ? 'Coming up' : 'Appear once the match data starts', 'ScoreBuzz live tracker');
+    const oth = SB.row ? sbAb(i ? SB.row.h : SB.row.a) : '';
+    return rows.map(([k, f, u]) => `<div class="pc"><div class="shirt" style="--tc:${T.color}"><div>${esc(S[f][i])}</div></div><div class="t"><div class="n">${k}</div><div class="s">${esc(S[f][i])}${u} · ${esc(oth)} ${esc(S[f][O])}${u}</div><div class="d">${S[f][i] > S[f][O] ? 'Ahead' : S[f][i] < S[f][O] ? 'Behind' : 'Level'} · live tracker</div></div></div>`).join('');
+  }
   if (!L.length) { // no line-up yet: last five results
     const F = (s.lastFiveGames || []).find((g) => String(g.team?.id) === T.id)?.events || [];
     return [...F].reverse().slice(0, 5).map((e) => `<div class="pc"><div class="fr ${esc(e.gameResult)}">${esc(e.gameResult)}</div><div class="t"><div class="n">${e.atVs === '@' ? 'at' : 'vs'} ${esc(e.opponent?.abbreviation || '')}</div><div class="s">${esc(e.score || '')}</div><div class="d">${esc(new Date(e.gameDate).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }))} · ${esc(e.leagueAbbreviation || e.leagueName || '')}</div></div></div>`).join('');
@@ -542,7 +639,7 @@ function render(s, sb) {
     return [...(G.all || [])].sort((a, b) => b.n('PTS') - a.n('PTS') || b.n('MIN') - a.n('MIN')).slice(0, 5)
       .map((p) => pc({ ...p, s: `${p.n('PTS')} PTS · ${p.n('REB')} REB · ${p.n('AST')} AST`, d: `${String(p.st('FG')).replace('-', '/')} FG · ${String(p.st('3PT')).replace('-', '/')} 3PT · ${p.st('MIN')} MIN` })).join('');
   };
-  const nmCls = (T) => (T.nick.length > (FOOT() ? 8 : 12) ? 'l' : T.nick.length > (FOOT() ? 7 : 9) ? 'm' : '');
+  const nmCls = (T) => (T.nick.length > (SBL() ? 12 : 14) ? 'xl' : T.nick.length > (FOOT() ? 8 : 12) ? 'l' : T.nick.length > (FOOT() ? 7 : 9) ? 'm' : '');
   const tag = (T, O) => (pre ? '' : T.score > O.score ? `<b>${fin ? 'WIN' : 'LEAD'}</b>+${T.score - O.score}` : '');
   const side = (T, O, k) => `<div class="side ${k}">
     <div class="th">${k === 'h' && T.logoD ? `<img src="${T.logoD}" onerror="this.remove()">` : ''}<div class="tx" style="${k === 'a' ? 'margin-left:auto;text-align:right' : ''}"><div class="ct">${esc(T.city)}</div><div class="nm ${nmCls(T)}">${esc(T.nick)}</div><div class="rc">${esc(T.rec)}</div></div>${k === 'a' && T.logoD ? `<img src="${T.logoD}" onerror="this.remove()">` : ''}</div>
@@ -581,7 +678,7 @@ function render(s, sb) {
   const gsId = ((SITEFIX[c.id]?.p || '').match(/-(\d{7,})\/?$/) || [])[1];
   // 3 Dec 2026, later (Atl. Paso v Sevilla had a tracker on the site but showed play-by-play here): the tracker index misses games,
   // so the test is the site's live feed: the game's row (its id is the end of the match page's address) carries an in-play id "p"
-  if (FOOT() && live && !OWN && !noSite && Date.now() - TRKIDX.t > 60e3) { TRKIDX.t = Date.now(); const k = gsId ? gsId.slice(-7) : '';
+  if (FOOT() && !SBL() && live && !OWN && !noSite && Date.now() - TRKIDX.t > 60e3) { TRKIDX.t = Date.now(); const k = gsId ? gsId.slice(-7) : '';
     // 4 Dec 2026 (Juventus v Sassuolo: tracker data, but no match page on the site): the game's feed row is also found by the two
     // team names, and when it has an in-play id but no usable match page the stream opens the site's tracker-only page (/trk)
     const nz = (x) => String(x || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/['’`]/g, '')      /* 10 Dec 2026: Hapoel Be'er Sheva = H. Beer Sheva (the apostrophe split the name and the tracker was not found) */.replace(/\b(fc|afc|cf|sc|ac|cd|ud|sd|ca|rcd|club|de|real)\b/g, '').replace(/[^a-z ]/g, ' ').trim().replace(/\s+/g, ' ');
@@ -601,9 +698,9 @@ function render(s, sb) {
   // 5 Dec 2026 (Man Utd v Coventry: the site's match page said "Postponed" and showed its header, not the tracker, on air):
   // whenever the site's live feed has the game's tracker data, the stream shows the tracker-only page; the match page is
   // only the fallback
-  const trkUrl = live && !notInIdx ? trkOnly || siteUrl : '';
+  const trkUrl = SBL() ? (live && !/HALFTIME/.test(n) && SB.row?.p ? sbUrl() : '') : live && !notInIdx ? trkOnly || siteUrl : '';
   // owner, 27 Nov 2026: a game with no tracker shows live play-by-play in the tracker's place (never an empty or error box)
-  const noTrk = NOTRK || (FP ? false : wantSite ? SITEFIX[c.id]?.p === '' || notInIdx : !OWN && !noSite && !SITE[league]);
+  const noTrk = NOTRK || (SBL() ? live && !SB.row?.p : FP ? false : wantSite ? SITEFIX[c.id]?.p === '' || notInIdx : !OWN && !noSite && !SITE[league]);
   const feedOn = live && !trkUrl && noTrk && PALL.length > 0;
   const scorers = (id) => { const m = new Map(); for (const k of s.keyEvents || []) { const t = k.type?.type || ''; if (!(k.scoringPlay || /goal|penalty---scored/.test(t)) || /miss|saved/.test(t) || String(k.team?.id || '') !== id) continue;
       const who = (k.participants?.[0]?.athlete?.displayName || '').split(' ').slice(-1)[0] || '?'; m.set(who, [...(m.get(who) || []), k.clock?.displayValue + (/penalty/.test(t) ? ' P' : t === 'own-goal' ? ' OG' : '')]); }
@@ -634,7 +731,7 @@ function render(s, sb) {
   </div>
   ${side(R, L, 'a')}
   <div class="bot">${evs.map((e) => gameCell(e, e.id === c.id)).join('')}<div class="sub"><div class="bz">Score<b>Buzz</b><span>scorebuzz.net</span></div><div class="btn">SUBSCRIBE</div></div></div>`;
-  placeTracker(ST?.trk ? '' : trkUrl || trkUrlPre, !trkUrl && !!trkUrlPre);      // a report covers the tracker box: the site layer hides (its page stays loaded)
+  if (SBL() && !trkUrl) { sbFrame(); if (trkF) trkF.parentNode.style.display = 'none'; } else placeTracker(ST?.trk ? '' : trkUrl || trkUrlPre, !trkUrl && !!trkUrlPre);      // a report covers the tracker box: the site layer hides (its page stays loaded)
   trackerChip(trkUrl && !trkOnly && FOOT() && !ST?.trk ? { H, A, clk } : null);
   if (VOICE && !FOOT()) commentary(all, H, A, per, pre, fin);
 }
@@ -832,6 +929,7 @@ async function tick() {
   busy = true;
   try {
     if (REPLAY && rpS) { render(replayStep(rpS), null); busy = false; return; }
+    if (SBL()) { sbReset(String(event)); sbFrame(); const D = sbData(); if (D) { render(D.s, D.sb); last = Date.now(); } busy = false; return; }
     let [s, sb, gv] = await Promise.all([J(`${API()}/summary?event=${event}`), J(`${API()}/scoreboard`).catch(() => null), gsScore()]);
     // 3 Dec 2026 (San Jose v Houston, MLS play-offs): ESPN's plain scoreboard can list only the next round, so the game itself was missing
     // (no tracker, a "TBD Home" bottom bar); then the scoreboard for the game's own day is used
@@ -855,7 +953,8 @@ async function slotTick() {
     if (sl && (sl.multi || sl.page === 'f1') && !sl.event) { location.reload(); return; }   // all-games board: back through app.html, which hands it to multi.html
     if (!sl || !sl.event) { $('app').innerHTML = '<div class="err">ScoreBuzz live scoreboard · next game coming up</div>'; event = null; return; }
     // this layout is on air for the leagues in settings "centerLeagues" ("centerPage": false = off): anything else goes back through app.html
-    if (!SPORT[sl.league] || c.centerPage === false || !(c.centerLeagues || []).includes(sl.league)) { location.reload(); return; }
+    const sbl = /^sb\d+$/.test(String(sl.league)) && c.sbCenter !== false;      // our own feed's games (see SB)
+    if (!sbl && (!SPORT[sl.league] || c.centerPage === false || !(c.centerLeagues || []).includes(sl.league))) { location.reload(); return; }
     noSite = sl.sbtrk === 0;
     ANGLE = sl.angle || null; SIML = c.simLabel === true || (Array.isArray(c.simLabel) && c.simLabel.map(String).includes(String(SLOT)));
     TRK3D = c.trk3d === true || (Array.isArray(c.trk3d) && c.trk3d.map(String).includes(String(SLOT)));
@@ -869,7 +968,7 @@ async function slotTick() {
     if (String(sl.event) !== String(event) || sl.league !== league) { league = sl.league; event = String(sl.event); tick(); }
   } catch (e) { /* keep current */ }
 }
-if (!SPORT[league]) league = 'nba';
+if (!SPORT[league] && !SBL()) league = 'nba';
 // Player photos for the game on screen, straight from the site's own line-up feed (22 Nov 2026): the list above is only filled
 // every few hours by the tracker check, so most games had no photos. football.json maps the match page (…-<ESPN event>/) to the
 // feed's fixture id; md-<id>.json has both line-ups with the site's photo ids.

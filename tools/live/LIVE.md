@@ -2305,3 +2305,11 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   precheck: Slot 4 Hong Kong Rangers-Tai Po ok (real frame; Rangers have a plain blue disc for a crest). In play it shows the drawn pitch tracker. notracker: Slot 9 Sydney FC-CC Mariners, as before. Both right on real frames.
   No main thumbnails were sent (quota until 08:00). Skipped: Samsunspor U19-Gaziantep U19 ("channels full").
   FOR THE 07:42 RUN, FIRST: Slots 5 (lH2gBFlgSxI) and 8 (NMtiaUXMwdc), KO 08:00, were looked at 25 min before kick-off: one quick precheck. Slot 9 ends ~08:00, 4 ~08:55. 08:01-08:04: waiting alerts and thumbnails for 3 and 10. After 08:00: main thumbnails for 4, 5, 8, 9 and the new main streams. Backup go-live 12, 13, 2, 11 on the minute at 08:15 and 3, 10 at 08:45, each with a spare. Keep Slot 1 out of the planner's input.
+- 20 Dec 2026 (owner: "use the template of the 3D tracker, just replace the tracker, rest everything should be same"): feed-game slots
+  (league sb<id>) now go from app.html to center.html, the 3D streams' layout, instead of the full-screen /demo/stream-plus/ page.
+  The box shows scorebuzz.net/trk?g=<row id>&trk=tv (the 2D TV tracker, closer camera `camBase` 1.22, `&zoom=` to change). That
+  frame also posts the feed row, match file, crest colours and every tracker tick to center.html (only scorebuzz.net can read the
+  site's feeds), and center.html's SB module turns them into an ESPN-shaped summary: sides with score and halves, strip (cards,
+  corners, possession), MATCH STATS cards (attacks, dangerous, shots, corners, possession) or line-ups when the match file has them,
+  key-event cards from the match file and the tracker, bottom bar with the league's other games. Settings "sbCenter": false brings
+  back the stream-plus screen.

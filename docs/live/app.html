@@ -1646,6 +1646,15 @@ async function loadSettings() {
       // (tools/live/sbfeed.js) shows scorebuzz.net's stream screen for that game, full screen. The screen itself follows the
       // game from the countdown to full time. The frame page re-reads the settings every minute and reloads when the slot gets
       // another game, is emptied, or settings.reload changes.
+      // 20 Dec 2026 (owner: "use the template of the 3D tracker, just replace the tracker"): our own feed's games go to center.html
+      // (the 3D streams' layout) with the 2D TV tracker in the box. "sbCenter": false brings back the full-screen stream-plus page below.
+      if (PIN && /^sb\d+$/.test(String(PIN.league)) && /^\d+$/.test(String(PIN.event)) && c.sbCenter !== false) { if (window.__toCen) return; window.__toCen = 1;
+        window.fetch('https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/center.html?t=' + Date.now(), { cache: 'no-store' })
+          .then((r) => { if (!r.ok) throw 0; return r.text(); })
+          .then((html) => { const top = setTimeout(() => {}, 0); for (let i = 1; i <= top + 50; i++) { clearTimeout(i); clearInterval(i); }
+            document.open(); document.write(html); document.close(); })
+          .catch(() => { window.__toCen = 0; });
+        return; }
       if (PIN && /^sb\d+$/.test(String(PIN.league)) && /^\d+$/.test(String(PIN.event))) { if (window.__toPlus) return; window.__toPlus = 1;
         const pu = 'https://scorebuzz.net/demo/stream-plus/live/?g=' + PIN.event + '&stream=1' + (c.reload != null ? '&r=' + encodeURIComponent(c.reload) : ''), top = setTimeout(() => {}, 0); for (let i = 1; i <= top + 50; i++) { clearTimeout(i); clearInterval(i); }
         document.open(); document.write('<!doctype html><meta charset="utf-8"><title>ScoreBuzz live</title><body style="margin:0;background:#0a1430;overflow:hidden"><iframe src="' + pu + '" style="position:fixed;inset:0;width:100vw;height:100vh;border:0" allow="autoplay"></iframe>' +
