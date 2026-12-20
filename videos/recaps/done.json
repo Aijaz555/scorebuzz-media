@@ -1022,6 +1022,7 @@
  },
  "401884693": {
   "day": "2026-12-20",
-  "made": 1797799340
+  "made": 1797799340,
+  "skipped": "Two faults. (1) 'Every shot' scene (1:32-1:45): the voice and caption say 'Borussia M\u00f6nchengladbach had 22, 6 on target, and scored with 2 of them' but Gladbach scored 1 (Schalke scored 2): the build_recap.js 'shots' line hangs the winner's 'scored with N of them' on the away team when the home side wins with fewer shots (same fault as 401879204). (2) 'How the match flowed' scene (0:28-0:39): the 90'+4 Ayhan 2-1 winner has no marker or label on the chart (only 30' Hee-Chan 1-0 and 50' Kleindienst 1-1 are shown), and the legend 'BORUSSIA M\u00d6NCHENGLADBACH' is cut off at the right edge of the frame. Score, thumbnail and shot counts (12 / 22) were right. Not published anywhere."
  }
 }
