@@ -69,49 +69,6 @@
     ]
    }
   },
-  "3": {
-   "league": "nfl",
-   "event": "401873125",
-   "note": "Philadelphia Eagles vs Seattle Seahawks, 2026-12-19T22:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Eagles 4-9, Seahawks 8-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "4-9",
-       "a": "8-5"
-      },
-      {
-       "k": "National Football seed",
-       "h": "14th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLL",
-       "a": "WWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "8-5 v 4-9",
-     "7th v 14th in the National Football"
-    ]
-   }
-  },
   "4": {
    "league": "fcs",
    "event": "401935635",
@@ -221,6 +178,45 @@
    "event": "401935472",
    "note": "New York Sirens vs Ottawa Charge, 2026-12-20T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
+  },
+  "8": {
+   "league": "ncaab",
+   "event": "401918964",
+   "note": "Ole Miss Rebels vs NC State Wolfpack, 2026-12-20T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Ole Miss have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-1",
+       "a": "9-3"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "W4",
+       "a": "L1"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can NC State stop it?"
+    ]
+   }
   },
   "9": {
    "league": "nhl",
@@ -1766,7 +1762,7 @@
   "37903": "7475176:1",
   "37907": "7433255:1",
   "37909": "7469700:1",
-  "37910": "7486732:1",
+  "37910": "7486732:1 7487136:1",
   "37923": "7464666:0",
   "37924": "7432210:0",
   "37927": "7374349:1 7374605:1 7374606:1 7374846:1 7384923:1 7385338:1 7385339:1 7385340:1",
