@@ -74,52 +74,52 @@
   }
  },
  "slots": {
-  "1": {
-   "league": "nba",
-   "event": "401910152",
-   "note": "Cleveland Cavaliers vs Utah Jazz, 2026-12-20T23:00:00Z",
+  "2": {
+   "league": "nhl",
+   "event": "401892976",
+   "note": "Edmonton Oilers vs Anaheim Ducks, 2026-12-21T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Jazz have lost four in a row",
+    "tag": "Season series",
+    "strap": "Season series: Series tied 1-1",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "11-17",
-       "a": "7-22"
+       "h": "26-8-4",
+       "a": "17-17-3"
       },
       {
-       "k": "Conf. seed",
-       "h": "11th",
-       "a": "13th"
+       "k": "West seed",
+       "h": "1st",
+       "a": "11th"
       },
       {
        "k": "Streak",
-       "h": "L1",
-       "a": "L4"
+       "h": "W2",
+       "a": "L1"
       },
       {
        "k": "Last 10",
-       "h": "2-8",
-       "a": "4-6"
+       "h": "9-1-0",
+       "a": "5-3-2"
       },
       {
        "k": "Last 5",
-       "h": "LLLWL",
-       "a": "WLLLL"
+       "h": "WWLWW",
+       "a": "WLWWL"
       }
      ],
-     "note": "Season series: first meeting"
+     "note": "Season series: Series tied 1-1"
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "Season series",
     "headline": [
-     "Four defeats in a row",
-     "can the Jazz end it?"
+     "Meeting three",
+     "tied 1-1"
     ]
    }
   },
@@ -448,95 +448,51 @@
     ]
    }
   },
-  "8": {
-   "league": "nba",
-   "event": "401910153",
-   "note": "Miami Heat vs Sacramento Kings, 2026-12-20T23:00:00Z",
+  "9": {
+   "league": "nhl",
+   "event": "401892974",
+   "note": "New Jersey Devils vs Nashville Predators, 2026-12-21T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: MIA leads series 1-0",
+    "tag": "NHL",
+    "strap": "Devils 27-9-0, Predators 18-10-7",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "18-9",
-       "a": "4-22"
+       "h": "27-9-0",
+       "a": "18-10-7"
       },
       {
        "k": "Conf. seed",
-       "h": "3rd",
-       "a": "15th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "8-2",
-       "a": "2-8"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLW",
-       "a": "LWLLW"
-      }
-     ],
-     "note": "Season series: MIA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "MIA leads series 1-0"
-    ]
-   }
-  },
-  "9": {
-   "league": "nfl",
-   "event": "401873134",
-   "note": "Tampa Bay Buccaneers vs New Orleans Saints, 2026-12-20T18:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Saints have lost five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "5-8",
-       "a": "3-10"
-      },
-      {
-       "k": "National Football seed",
-       "h": "11th",
-       "a": "16th"
+       "h": "2nd",
+       "a": "6th"
       },
       {
        "k": "Streak",
        "h": "W2",
-       "a": "L5"
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "9-1-0",
+       "a": "5-4-1"
       },
       {
        "k": "Last 5",
-       "h": "LLLWW",
-       "a": "LLLLL"
+       "h": "WWLWW",
+       "a": "LWWLW"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "NHL",
     "headline": [
-     "Five defeats in a row",
-     "can the Saints end it?"
+     "18-10-7 v 27-9-0"
     ]
    }
   },
@@ -580,6 +536,55 @@
     "headline": [
      "Eight defeats in a row",
      "can the Ravens end it?"
+    ]
+   }
+  },
+  "14": {
+   "league": "nhl",
+   "event": "401892975",
+   "note": "New York Islanders vs New York Rangers, 2026-12-21T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Battle of New York",
+    "strap": "Battle of New York: Islanders v Rangers",
+    "mod": {
+     "type": "duel",
+     "title": "Battle of New York",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "16-12-7",
+       "a": "18-16-2"
+      },
+      {
+       "k": "East seed",
+       "h": "8th",
+       "a": "10th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-4-2",
+       "a": "4-5-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLW",
+       "a": "WWWLL"
+      }
+     ],
+     "note": "Season series: NYR lead series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Battle of New York",
+    "headline": [
+     "Battle of New York",
+     "10th v 8th in the East"
     ]
    }
   },
