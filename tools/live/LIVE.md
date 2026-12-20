@@ -2252,3 +2252,14 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Streamcheck: 2, 3, 4, 7, 9, 10, 11, 12, 13, 15, 18, 19, 20 right by thumbnail only, scoreboards and trackers not seen; 8 Ole Miss-NC State and 14 NBA board right on real frames.
   Skipped: 10 at cap 16 (9 secondary games and the NHL board).
   FOR THE 01:42 RUN, FIRST: Slot 12 Hornets-Trail Blazers was in overtime at 01:33: stop ~3 min after the final, re-plan. Precheck Slot 5 (KO 02:00) at once; look for its id Arut0hVjK2k in done.json. Slot 8 ends ~02:10, 9, 13, 15, 18, 19, 20 ~02:30. 02:33: thumbnail Slot 6; precheck Slot 6 from 02:40. Keep Slot 1 out of the planner's input.
+
+- 20 Dec 2026 01:42 UTC run: every main stream in the DUE list (2, 10, 11, 13, 18, 19) was already live on YouTube; the go-live sent on arrival was refused on main.
+  MAIN YOUTUBE API QUOTA USED UP (thumbfail; "exceeded your quota" on thumbnails since 01:35 and on the go-live job 01:45): streams.goLiveOut main until 20 Dec 08:00 UTC, owner told ~01:51. No main thumbnails until then: 5 Nuggets-Lakers, 17 St. John's-DePaul, 8 Tulsa-Utah State have none (three tries, last 02:28). Extra's login still works.
+  End watch stopped ~3 min after each final was seen: 12 Hornets-Trail Blazers 01:44, 8 Ole Miss-NC State 02:18, 7 Sirens-Charge 02:32.
+  Re-plans started, all NCAAB: 17 St. John's-DePaul (main, in play) 01:46, 8 Tulsa-Utah State (main, in play) 02:20, 3 San Diego State-BYU (Extra, MANUAL, KO 03:00) 02:33. As scheduled: 6 Canucks-Sharks (NHL, Extra, KO 03:00) 02:32. No refusals, bumps or restarts.
+  waitalert: Slot 3 San Diego State Aztecs vs BYU Cougars sent 02:34. Thumbnails of 6 and 3 (Extra) sent 02:33, not confirmed yet.
+  precheck: Slot 5 Nuggets-Lakers ok on a real frame.
+  Streamcheck: 5, 8, 14, 17 right on real frames (3D tracker seen on 5); 2, 4, 7, 9, 10, 11, 13, 15, 18, 19, 20 right by thumbnail only, scoreboards and trackers not seen.
+  Skipped at cap 16: 2 secondary football games and the NHL board.
+  set_thumbs.js takes ids separated by COMMAS only; live_thumbs.yml keeps only one waiting run, so a new one must carry the ids of the one still queued.
+  FOR THE 02:42 RUN, FIRST: go-live Slot 3 (Extra, KO 03:00) AT ONCE, with a spare at 02:45 (the main job will be red on quota, read the Extra job). Precheck Slot 6 (NHL, KO 03:00) at once. Look for poP3YjqV6A0 and 3OsYqPn7f4w in done.json. Slots 9, 13, 15, 18, 19, 20 end ~02:35-02:50. Keep Slot 1 out of the planner's input.
