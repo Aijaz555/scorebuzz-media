@@ -2438,3 +2438,11 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   ScoreBuzz Main SABRES-KINGS went live 22:30 (Oqp3RIpeHac): thumbnail sent ~22:33. precheck: 15 Jets-Stars, 20 Red Wings-Lightning ok by status (previews = thumbnails).
   Streamcheck: 3, 4, 6, 7, 15, 16, 17, 18, 20 matchups right (thumbnails), NBA board on 5 right on a real frame. No bumps, no restarts. Skipped (cap 16): NBA Cavaliers-Jazz (KO 23:00), the NHL board, 2 PWHL, 3 NCAAB, 6 secondary.
   FOR THE 22:41 RUN, FIRST: BACKUP GO-LIVE FOR 3 HEAT-KINGS AT 22:45 (send at the start and again ~22:45:30). Waiting alerts: 1 Hawks-Thunder ~23:02, 10 Pelicans-Spurs ~23:05, 2 Oilers-Ducks ~23:02; thumbnails for them and for 14/9 (Extra, 23:30); backup go-live for 1, 10, 2 at 23:45.
+
+- 20 Dec 2026 22:41 UTC run: golive: slot 3 HEAT-KINGS WENT LIVE (22:42 dispatch, ran after 22:45); 16 and 18 "no waiting broadcast" (already live).
+  Stopped ~3 min after the final: 6 Nets-Wizards 22:43 (planner), 4 Raptors-Rockets 23:13, 7 Grizzlies-Suns 23:26.
+  Assigned: 8 AVALANCHE-KRAKEN (NHL, Extra, sched 00:32:40, KO 01:00), 4 VIKINGS-LIONS (NFL, Extra, sched 00:51:20, KO 01:20), 6 CAVALIERS-JAZZ (NBA, main, started 23:27, xEYwbFKv0ag).
+  waitalert sent 23:04 (one message): 2 Oilers-Ducks (3fhyAvUM0PU), 1 Hawks-Thunder (Y3icBtMqzjM), 10 Pelicans-Spurs (Yi85VLFWu8c), KO 00:00.
+  Thumbnails: 2, 1, 10 (~1-4 min after start, job ok); 6, 14 (mwRBIy3-b_s), 9 (WeSHIRFMNdI) sent 23:33 (~0-6 min after live).
+  Streamcheck: 3, 4, 5 (board, real frame), 7, 15, 16, 17, 18, 20, main matchups right (thumbnails). No pre-checks due, no bumps, no restarts. Skipped (cap 16): NBA Celtics-Pistons, Bucks-Warriors (KO 01:00), NHL board, NCAAB, PWHL, 4 secondary.
+  FOR THE 23:41 RUN, FIRST: BACKUP GO-LIVE FOR 1 HAWKS-THUNDER, 10 PELICANS-SPURS (NBA) and 2 OILERS-DUCKS (NHL) AT 23:45 (KO 00:00). Prechecks 14, 9 (KO 00:00). Thumbnails 8 (~00:35), 4 (~00:54).
