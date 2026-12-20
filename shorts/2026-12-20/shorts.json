@@ -1,0 +1,875 @@
+[
+ {
+  "id": "s01-europe-board",
+  "sport": "football",
+  "bed": "hype",
+  "fb": "2026-12-20T12:50:00",
+  "thumb": {
+   "kicker": "Europe’s Saturday",
+   "big": "10",
+   "hook": "results in *25* seconds",
+   "sticker": "FULL TIME",
+   "emoji": "⚽"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 20.4,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "Sat 19 Dec",
+    "title": "Saturday’s big results",
+    "badge": "FULL TIME",
+    "rows": [
+     {
+      "home": "Brentford",
+      "homeAbbr": "BRE",
+      "hs": 1,
+      "away": "Newcastle",
+      "awayAbbr": "NEW",
+      "as": 4,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+     },
+     {
+      "home": "Leeds",
+      "homeAbbr": "LEE",
+      "hs": 3,
+      "away": "Fulham",
+      "awayAbbr": "FUL",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
+     },
+     {
+      "home": "Man City",
+      "homeAbbr": "MCI",
+      "hs": 2,
+      "away": "Hull",
+      "awayAbbr": "HUL",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+     },
+     {
+      "home": "Bournemouth",
+      "homeAbbr": "BOU",
+      "hs": 1,
+      "away": "Coventry",
+      "awayAbbr": "COV",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+     },
+     {
+      "home": "Leverkusen",
+      "homeAbbr": "B04",
+      "hs": 4,
+      "away": "Frankfurt",
+      "awayAbbr": "SGE",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
+     },
+     {
+      "home": "Liverpool",
+      "homeAbbr": "LIV",
+      "hs": 2,
+      "away": "Tottenham",
+      "awayAbbr": "TOT",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+     },
+     {
+      "home": "Leipzig",
+      "homeAbbr": "RBL",
+      "hs": 2,
+      "away": "Dortmund",
+      "awayAbbr": "BVB",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
+     },
+     {
+      "home": "AC Milan",
+      "homeAbbr": "MIL",
+      "hs": 1,
+      "away": "Como",
+      "awayAbbr": "COM",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+     },
+     {
+      "home": "Roma",
+      "homeAbbr": "ROM",
+      "hs": 0,
+      "away": "Juventus",
+      "awayAbbr": "JUV",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+     },
+     {
+      "home": "Barcelona",
+      "homeAbbr": "BAR",
+      "hs": 3,
+      "away": "Sociedad",
+      "awayAbbr": "RSO",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Biggest change",
+    "title": "New leaders in Germany",
+    "sub": "Leverkusen are top. Dortmund lost with nine men"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Which result surprised you?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "⚽ Ten results from Saturday, and the biggest one was in Leipzig.\n\nDortmund finished with nine men, lost 2–0 and handed top spot to Bayer Leverkusen. Cody Gakpo scored both as Liverpool beat Spurs 2–1, Newcastle put four past Brentford and Juventus won 3–0 at Roma.\n\nWhich result surprised you? 👇\n\n#PremierLeague #Liverpool #Juventus #Reels",
+  "title": "⚽ Ten results from Saturday, and the biggest one was in Leipzig."
+ },
+ {
+  "id": "s02-raphinha-50",
+  "sport": "football",
+  "bed": "anthem",
+  "fb": "2026-12-20T15:35:00",
+  "thumb": {
+   "kicker": "Raphinha",
+   "big": "24",
+   "hook": "goals in *17* games",
+   "sticker": "ON PACE",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "LaLiga",
+    "title": "Can anyone catch Messi’s 50?",
+    "sub": "Raphinha is having a go"
+   },
+   {
+    "type": "stat",
+    "dur": 4.4,
+    "label": "Raphinha in LaLiga this season",
+    "value": "24",
+    "unit": "goals",
+    "text": "in 17 games. His first on Saturday took 34 seconds"
+   },
+   {
+    "type": "list",
+    "dur": 5.6,
+    "label": "Top scorers, Europe’s big five leagues",
+    "title": "Nobody else is close",
+    "rows": [
+     [
+      "1",
+      "Raphinha",
+      "24"
+     ],
+     [
+      "2=",
+      "Kylian Mbappé",
+      "15"
+     ],
+     [
+      "2=",
+      "Erling Haaland",
+      "15"
+     ]
+    ],
+    "note": "Goals after Saturday’s games"
+   },
+   {
+    "type": "text",
+    "dur": 4.2,
+    "label": "The record",
+    "title": "Messi: 50 league goals",
+    "sub": "For Barcelona in 2011–12. Nobody in Spain has beaten it"
+   },
+   {
+    "type": "text",
+    "dur": 4,
+    "label": "Barcelona after 18 games",
+    "title": "Won 17. Lost one.",
+    "sub": "They go into the break 11 points clear of Madrid, who play today"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Will he get to 50?",
+    "sub": "Yes or no in the comments"
+   }
+  ],
+  "fbtext": "🔥 Raphinha needed 34 seconds to score against Real Sociedad. Five minutes in, he had two.\n\nThat's 24 goals in 17 LaLiga games. Mbappé and Haaland are next in Europe's big leagues with 15 each. Lionel Messi's record is 50 in a season.\n\nWill he get there? 👇\n\n#Raphinha #Barcelona #LaLiga #Reels",
+  "title": "🔥 Raphinha needed 34 seconds to score against Real Sociedad. Five minutes in, he had two.",
+  "league": "laliga",
+  "venue": "Spotify Camp Nou"
+ },
+ {
+  "id": "s03-arteta-seven",
+  "sport": "football",
+  "bed": "drama",
+  "fb": "2026-12-20T18:20:00",
+  "thumb": {
+   "kicker": "Arsenal v Man United",
+   "big": "7",
+   "hook": "years of *Arteta*",
+   "sticker": "TODAY",
+   "emoji": "🔴"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Arsenal v Man United",
+    "title": "Arsenal were 10th when he took over",
+    "sub": "That was seven years ago this month"
+   },
+   {
+    "type": "list",
+    "dur": 6.6,
+    "label": "Mikel Arteta at Arsenal",
+    "title": "How it’s gone",
+    "rows": [
+     [
+      "2019",
+      "Takes over",
+      "10th"
+     ],
+     [
+      "2020",
+      "Wins the FA Cup",
+      ""
+     ],
+     [
+      "2026",
+      "Wins the league",
+      "1st in 22 yrs"
+     ],
+     [
+      "Now",
+      "Top again",
+      "34 pts"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 4.4,
+    "label": "Today’s visitors",
+    "title": "Manchester United are 19th",
+    "sub": "Two league wins, 32 goals conceded, and Mauricio Pochettino trying to fix it"
+   },
+   {
+    "type": "text",
+    "dur": 4.2,
+    "label": "But don’t laugh yet",
+    "title": "United won here last season",
+    "sub": "3–2 at the Emirates. Matheus Cunha got the winner on 87 minutes"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Emirates Stadium",
+    "title": "Kick-off 16:30 GMT",
+    "sub": "That’s 11:30am ET"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Score prediction?",
+    "sub": "Drop it in the comments"
+   }
+  ],
+  "fbtext": "🔴 Arsenal were 10th when Mikel Arteta took over in December 2019. Seven years later they're champions, and top again.\n\nToday they host a Manchester United side who are 19th under Mauricio Pochettino. And United won this fixture 3–2 last season.\n\nWould you have given Arteta seven years? 👇\n\n#Arsenal #Arteta #MUFC #Reels",
+  "title": "🔴 Arsenal were 10th when Mikel Arteta took over in December 2019. Seven years later they're champions, and top again.",
+  "league": "epl",
+  "venue": "Emirates Stadium"
+ },
+ {
+  "id": "s04-jsn-record",
+  "sport": "nfl",
+  "bed": "hype",
+  "fb": "2026-12-20T21:05:00",
+  "thumb": {
+   "kicker": "NFL record watch",
+   "big": "1,613",
+   "hook": "yards. *351* to go",
+   "sticker": "3 GAMES LEFT",
+   "emoji": "👀"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL record watch",
+    "title": "Calvin Johnson’s record is in trouble",
+    "sub": "It has stood since 2012"
+   },
+   {
+    "type": "stat",
+    "dur": 4.2,
+    "label": "Jaxon Smith-Njigba, 2026",
+    "value": "1613",
+    "unit": "receiving yards",
+    "text": "in 14 games for the Seahawks"
+   },
+   {
+    "type": "list",
+    "dur": 7,
+    "label": "What he needs",
+    "title": "Three games left",
+    "rows": [
+     [
+      "1,964",
+      "Calvin Johnson, 2012",
+      "record"
+     ],
+     [
+      "1,613",
+      "JSN so far",
+      "14 games"
+     ],
+     [
+      "351",
+      "to tie the record",
+      "117 a game"
+     ]
+    ],
+    "note": "He’s averaging 115 a game. It’s that close."
+   },
+   {
+    "type": "text",
+    "dur": 4,
+    "label": "The other number",
+    "title": "387 more gets him to 2,000",
+    "sub": "No receiver has ever had a 2,000-yard season"
+   },
+   {
+    "type": "text",
+    "dur": 4,
+    "label": "Saturday in Philadelphia",
+    "title": "65 yards and touchdown No. 14",
+    "sub": "That’s a Seahawks single-season record for TD catches"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Does he break it?",
+    "sub": "Yes or no in the comments"
+   }
+  ],
+  "fbtext": "👀 Calvin Johnson's 1,964 yards has been the NFL record since 2012. Jaxon Smith-Njigba is 351 away with three games left.\n\nHe had 65 yards and his 14th touchdown catch in Seattle's 25–17 win in Philadelphia. Now he needs 117 a game to tie it, and he's averaging 115.\n\nDoes he break it? 👇\n\n#JSN #Seahawks #NFL #Reels",
+  "title": "Jaxon Smith-Njigba vs Calvin Johnson’s NFL Record 👀 #NFL #shorts",
+  "league": "nfl",
+  "venue": "Lumen Field",
+  "yt": "2026-12-20T20:30:00",
+  "ytBrand": "7677948",
+  "description": "Jaxon Smith-Njigba has 1,613 receiving yards through 14 games of the 2026 NFL season, and Calvin Johnson's single-season record of 1,964 yards is within reach. The Seattle Seahawks receiver needs 351 yards in his last three games to tie it, which is 117 a game. He's averaging 115. He had 65 yards and his 14th touchdown catch, a Seahawks single-season record, in the 25-17 win over the Philadelphia Eagles. No receiver has ever reached 2,000 yards in an NFL season.\n\nNFL scores and standings: https://scorebuzz.net\n\n#JaxonSmithNjigba #Seahawks #NFL",
+  "tags": [
+   "jaxon smith-njigba",
+   "jsn",
+   "calvin johnson record",
+   "nfl receiving yards record",
+   "2000 receiving yards",
+   "seattle seahawks",
+   "seahawks vs eagles",
+   "eagles vs seahawks",
+   "nfl records",
+   "nfl week 15",
+   "nfl shorts",
+   "scorebuzz"
+  ]
+ },
+ {
+  "id": "s05-nhl-board",
+  "sport": "nhl",
+  "bed": "hype",
+  "fb": "2026-12-20T22:55:00",
+  "thumb": {
+   "kicker": "NHL Saturday",
+   "big": "42",
+   "hook": "saves by Jacob *Fowler*",
+   "sticker": "RESULTS",
+   "emoji": "🏒"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 17.2,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "NHL · Sat 19 Dec",
+    "title": "Saturday night in the NHL",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Devils",
+      "homeAbbr": "NJ",
+      "hs": 5,
+      "away": "Bruins",
+      "awayAbbr": "BOS",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+     },
+     {
+      "home": "Panthers",
+      "homeAbbr": "FLA",
+      "hs": 4,
+      "away": "Flames",
+      "awayAbbr": "CGY",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+     },
+     {
+      "home": "Oilers",
+      "homeAbbr": "EDM",
+      "hs": 3,
+      "away": "Mammoth",
+      "awayAbbr": "UTA",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
+     },
+     {
+      "home": "Leafs",
+      "homeAbbr": "TOR",
+      "hs": 1,
+      "away": "Lightning",
+      "awayAbbr": "TB",
+      "as": 5,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+     },
+     {
+      "home": "Capitals",
+      "homeAbbr": "WSH",
+      "hs": 2,
+      "away": "Blues",
+      "awayAbbr": "STL",
+      "as": 5,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+     },
+     {
+      "home": "Jackets",
+      "homeAbbr": "CBJ",
+      "hs": 6,
+      "away": "Kings",
+      "awayAbbr": "LA",
+      "as": 5,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+     },
+     {
+      "home": "Wild",
+      "homeAbbr": "MIN",
+      "hs": 3,
+      "away": "Canadiens",
+      "awayAbbr": "MTL",
+      "as": 4,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+     },
+     {
+      "home": "Jets",
+      "homeAbbr": "WPG",
+      "hs": 4,
+      "away": "Stars",
+      "awayAbbr": "DAL",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 4.2,
+    "label": "15 years later",
+    "title": "Montreal finally win in Minnesota",
+    "sub": "They’d lost 12 in a row there. Larkin scored 36 seconds into overtime"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Result of the night?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "fbtext": "🏒 Montreal hadn't won in Minnesota since 2011. They'd lost 12 in a row there.\n\nThen Jacob Fowler made 42 saves, Dylan Larkin scored 36 seconds into overtime and the Canadiens won 4–3. Elsewhere, the Leafs lost their fourth straight and Columbus came back to beat the Kings in a shootout.\n\nResult of the night? 👇\n\n#NHL #Canadiens #GoHabsGo #Reels",
+  "title": "🏒 Montreal hadn't won in Minnesota since 2011. They'd lost 12 in a row there.",
+  "league": "nhl"
+ },
+ {
+  "id": "s06-cfp-bracket",
+  "sport": "nfl",
+  "bed": "anthem",
+  "fb": "2026-12-21T00:45:00",
+  "thumb": {
+   "kicker": "College Football Playoff",
+   "big": "8",
+   "hook": "teams *left*",
+   "sticker": "QUARTERFINALS",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "College Football Playoff",
+    "title": "Twelve teams. Now there are eight.",
+    "sub": "And the defending champions are out"
+   },
+   {
+    "type": "list",
+    "dur": 6.2,
+    "label": "First round",
+    "title": "Who went through",
+    "rows": [
+     [
+      "BYU",
+      "beat Indiana",
+      "31–21"
+     ],
+     [
+      "Iowa",
+      "beat Tennessee",
+      "25–24"
+     ],
+     [
+      "Texas",
+      "beat Boise State",
+      "44–18"
+     ],
+     [
+      "Miami",
+      "beat Texas Tech",
+      "35–33"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 7,
+    "label": "Quarterfinals",
+    "title": "Who plays who",
+    "rows": [
+     [
+      "Dec 30",
+      "Utah v Miami",
+      "Fiesta"
+     ],
+     [
+      "Jan 1",
+      "Notre Dame v Iowa",
+      "Cotton"
+     ],
+     [
+      "Jan 1",
+      "Georgia v BYU",
+      "Peach"
+     ],
+     [
+      "Jan 1",
+      "Wake Forest v Texas",
+      "Rose"
+     ]
+    ],
+    "note": "Utah, Notre Dame, Georgia and Wake Forest had byes"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "One unbeaten team left",
+    "title": "Utah are 13–0",
+    "sub": "They play first, in Arizona on December 30"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who wins it all?",
+    "sub": "Comment your champion"
+   }
+  ],
+  "fbtext": "🏈 Eight teams left in the College Football Playoff, and last season's champions aren't one of them.\n\nIndiana went out at BYU. Iowa beat Tennessee by a point. Arch Manning threw three touchdowns for Texas, and Miami beat Texas Tech 35–33 in double overtime. Unbeaten Utah are up first on December 30.\n\nWho wins it all? 👇\n\n#CFP #CollegeFootball #HookEm #Reels",
+  "title": "🏈 Eight teams left in the College Football Playoff, and last season's champions aren't one of them.",
+  "league": "ncaaf"
+ },
+ {
+  "id": "s07-mcdavid-1300",
+  "sport": "nhl",
+  "bed": "anthem",
+  "fb": "2026-12-21T03:30:00",
+  "thumb": {
+   "kicker": "Connor McDavid",
+   "big": "1,300",
+   "hook": "points at *29*",
+   "sticker": "MILESTONE",
+   "emoji": "🏒"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NHL history",
+    "title": "Only two players got here faster",
+    "sub": "Connor McDavid joined them on Saturday"
+   },
+   {
+    "type": "list",
+    "dur": 6.2,
+    "label": "Fewest games to 1,300 points",
+    "title": "It’s a short list",
+    "rows": [
+     [
+      "1",
+      "Wayne Gretzky",
+      "539"
+     ],
+     [
+      "2",
+      "Mario Lemieux",
+      "633"
+     ],
+     [
+      "3",
+      "Connor McDavid",
+      "832"
+     ]
+    ],
+    "note": "Regular-season games"
+   },
+   {
+    "type": "score",
+    "dur": 4.2,
+    "label": "Saturday in Edmonton",
+    "home": "Oilers",
+    "homeAbbr": "EDM",
+    "homeScore": 3,
+    "away": "Mammoth",
+    "awayAbbr": "UTA",
+    "awayScore": 2,
+    "status": "FINAL/OT",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+    "note": "McDavid won it 47 seconds into overtime"
+   },
+   {
+    "type": "stat",
+    "dur": 4.4,
+    "label": "And this season?",
+    "value": "80",
+    "unit": "points",
+    "text": "in 38 games. Nobody’s been that quick since 1995–96"
+   },
+   {
+    "type": "outro",
+    "dur": 2.6,
+    "title": "Where does he rank all-time?",
+    "sub": "Follow ScoreBuzz"
+   }
+  ],
+  "fbtext": "🏒 Wayne Gretzky. Mario Lemieux. Connor McDavid. That's the list of the three fastest players to 1,300 NHL points.\n\nMcDavid got there with the overtime winner against Utah on Saturday. He also has 80 points in 38 games, the fastest anyone's done that since Lemieux and Jaromír Jágr in 1995–96. The Oilers host Anaheim tonight at 7pm ET.\n\nWhere does he rank all-time? 👇\n\n#McDavid #Oilers #NHL #Reels",
+  "title": "🏒 Wayne Gretzky. Mario Lemieux. Connor McDavid. That's the list of the three fastest players to 1,300 NHL points.",
+  "league": "nhl",
+  "venue": "Rogers Place"
+ },
+ {
+  "id": "s08-flagg-teen",
+  "sport": "nba",
+  "bed": "hype",
+  "fb": "2026-12-21T05:20:00",
+  "thumb": {
+   "kicker": "Cooper Flagg",
+   "big": "48",
+   "hook": "in his *last* game as a teen",
+   "sticker": "19 YEARS OLD",
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Mavericks v Bulls",
+    "title": "How do you say goodbye to being 19?",
+    "sub": "Cooper Flagg had an idea"
+   },
+   {
+    "type": "stat",
+    "dur": 4.4,
+    "label": "Flagg v Chicago, Saturday",
+    "value": "48",
+    "unit": "points",
+    "text": "on 18-of-24 shooting, with eight assists and seven rebounds"
+   },
+   {
+    "type": "list",
+    "dur": 5,
+    "label": "Most 30-point games by an NBA teenager",
+    "title": "Level with LeBron",
+    "rows": [
+     [
+      "1=",
+      "LeBron James",
+      "20"
+     ],
+     [
+      "1=",
+      "Cooper Flagg",
+      "20"
+     ]
+    ],
+    "note": "And it was his last chance to get there"
+   },
+   {
+    "type": "text",
+    "dur": 4.2,
+    "label": "One record he owns alone",
+    "title": "Four 40-point games before turning 20",
+    "sub": "More than any other teenager in NBA history"
+   },
+   {
+    "type": "score",
+    "dur": 4.2,
+    "label": "American Airlines Center",
+    "home": "Mavericks",
+    "homeAbbr": "DAL",
+    "homeScore": 128,
+    "away": "Bulls",
+    "awayAbbr": "CHI",
+    "awayScore": 107,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+    "note": "He turns 20 on Monday"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best teenager the NBA’s ever had?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "fbtext": "🤯 Cooper Flagg turns 20 on Monday. In his last game as a teenager, he scored 48.\n\n18-of-24 shooting, eight assists, seven rebounds, and a 128–107 Mavericks win over Chicago. It ties LeBron James for the most 30-point games by an NBA teen (20), and nobody else has had four 40-point games at that age.\n\nFlagg or LeBron: better teenager? 👇\n\n#CooperFlagg #Mavericks #LeBron #Reels",
+  "title": "Cooper Flagg Scores 48 in His Last Game as a Teenager 🤯 #NBA #shorts",
+  "league": "nba",
+  "venue": "American Airlines Center",
+  "yt": "2026-12-21T02:30:00",
+  "ytBrand": "7677948",
+  "description": "Cooper Flagg scored 48 points in his final game as a teenager as the Dallas Mavericks beat the Chicago Bulls 128-107 on December 19, 2026. He shot 18 of 24 with eight assists and seven rebounds. Flagg tied LeBron James for the most 30-point games by an NBA teenager with 20, and his four 40-point games are the most by any teen in NBA history. He turns 20 on Monday, December 21.\n\nMavericks vs Bulls final score and NBA scores: https://scorebuzz.net\n\n#CooperFlagg #Mavericks #NBA",
+  "tags": [
+   "cooper flagg",
+   "cooper flagg 48 points",
+   "mavericks vs bulls",
+   "bulls vs mavericks",
+   "dallas mavericks",
+   "chicago bulls",
+   "lebron james teenager",
+   "nba teenager records",
+   "youngest 40 point games",
+   "nba scores today",
+   "nba shorts",
+   "scorebuzz"
+  ]
+ },
+ {
+  "id": "s09-f1-teammates",
+  "sport": "racing",
+  "bed": "drama",
+  "fb": "2026-12-21T08:05:00",
+  "thumb": {
+   "kicker": "F1 2026 qualifying",
+   "big": "21–2",
+   "hook": "*Alonso* v Stroll",
+   "sticker": "TEAMMATES",
+   "emoji": "😬"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "F1 2026",
+    "title": "Who got destroyed by their teammate?",
+    "sub": "Grand Prix qualifying, full season"
+   },
+   {
+    "type": "list",
+    "dur": 6,
+    "label": "The beatings",
+    "title": "Not close at all",
+    "rows": [
+     [
+      "21–2",
+      "Alonso v Stroll",
+      "Aston Martin"
+     ],
+     [
+      "18–5",
+      "Gasly v Colapinto",
+      "Alpine"
+     ],
+     [
+      "18–5",
+      "Sainz v Albon",
+      "Williams"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 6,
+    "label": "The big teams",
+    "title": "Closer than you’d think",
+    "rows": [
+     [
+      "15–8",
+      "Norris v Piastri",
+      "McLaren"
+     ],
+     [
+      "13–10",
+      "Leclerc v Hamilton",
+      "Ferrari"
+     ],
+     [
+      "13–10",
+      "Antonelli v Russell",
+      "Mercedes"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 4.2,
+    "label": "Mercedes, average gap",
+    "title": "Twelve thousandths of a second",
+    "sub": "That’s all Antonelli had over Russell in qualifying this year"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Which one shocked you?",
+    "sub": "Comment below"
+   }
+  ],
+  "fbtext": "😬 21–2. That was Fernando Alonso against Lance Stroll in qualifying this season.\n\nCarlos Sainz beat Alex Albon 18–5 at Williams. Charles Leclerc edged Lewis Hamilton 13–10 at Ferrari, and Kimi Antonelli did the same to George Russell at Mercedes, by an average of 0.012 seconds.\n\nWhich one shocked you? 👇\n\n#F1 #Alonso #Hamilton #Reels",
+  "title": "😬 21–2. That was Fernando Alonso against Lance Stroll in qualifying this season.",
+  "league": "f1"
+ }
+]
