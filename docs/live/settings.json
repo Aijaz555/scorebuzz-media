@@ -140,49 +140,6 @@
    "note": "NHL all games, Saturday, December 19",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "8": {
-   "league": "ncaaf",
-   "event": "401874298",
-   "note": "Miami Hurricanes vs Texas Tech Red Raiders, 2026-12-20T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "Miami 11-2, Texas Tech 11-2",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-2",
-       "a": "11-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "WWWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "11-2 v 11-2"
-    ]
-   }
-  },
   "9": {
    "league": "aleaguew",
    "event": "401913216",
