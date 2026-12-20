@@ -2232,3 +2232,15 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Streamcheck: 3, 10, 16, 17, ScoreBuzz Main right by thumbnail only, scoreboards and trackers not seen; Slots 4 NHL board and 14 NBA board right on real frames. Slot 12 right by thumbnail only. No precheck was due.
   Skipped: 15 at 23:20: Montana State-Stephen F. Austin (FCS) and 14 secondary games, all "channels full".
   FOR THE 23:42 RUN, FIRST: go-live Slots 13, 18, 19 (NHL, KO 00:00) AT ONCE, with a spare at 23:45. Prechecks at once: Slots 9, 15 (NHL), 20 (NBA), KO 00:00. Slots 16, 17, ScoreBuzz Main end ~00:00: then re-plan, Montana State (KO 01:00) should get the first Extra place. 00:05: Slot 11 waiting alert + thumbnail; 00:24: Slot 10 the same. Go-live dispatches: Slot 2 at 00:11:30 and 00:15, Slot 11 at 00:41:30 and 00:45, Slot 10 at 01:01:30 and 01:05. Keep Slot 1 out of the planner's input.
+
+- 19 Dec 2026 23:42 UTC run: BACKUP GO-LIVE WENT LIVE Slots 13 Jets-Stars 23:48:47, 18 Wild-Canadiens 23:49:05, 19 Maple Leafs-Lightning 23:49:22 (NHL, KO 00:00), 2 Miami-Texas Tech (NCAAF, KO 00:30) 00:16:14.
+  The planner stopped the NHL all-games board (Slot 4) 23:47 for Nuggets-Lakers (NBA, KO 02:00), now on Slot 5 (main, Auto-start) scheduled 01:31:40.
+  End watch stopped ~3 min after each final was seen: ScoreBuzz Main project South Dakota State-South Dakota 00:06, 16 Ferris State-Harding 00:07, 17 Texas-Boise State 00:22, 6 Michigan State-Gonzaga 00:29.
+  Re-plans, all on Extra: started 6 Michigan State-Gonzaga (NCAAB, already late in the game, on air 21 min) 00:08, 7 New York Sirens-Ottawa Charge (PWHL, in play) 00:23; scheduled 4 Montana State-Stephen F. Austin (FCS, KO 01:00) 00:31:20, 6 Canucks-Sharks (NHL, KO 03:00) 02:32:00. No refusals, bumps or restarts.
+  PWHL "0th v 0th in the East" was written again by the planner: removed by hand from the description and the slot's angle/th.
+  Waiting alerts sent: 11 Mavericks-Bulls (NBA, KO 01:00) 00:05, 10 Bills-Bears (NFL, KO 01:20) 00:25.
+  Thumbnails sent 1-2 min after each broadcast appeared, workflows ok: 11, 6, 10, 7, 4 (and 9, 20 recorded again). College teams print their name twice on Slot 4 (known bug); Slot 6's said "Can the Gonzaga stop it?".
+  precheck: Slots 9, 15, 20, 4 ok by stream status (preview = thumbnail).
+  Streamcheck: 2, 3, 6, 7, 9, 12, 13, 15, 16, 17, 18, 19, 20, ScoreBuzz Main right by thumbnail only, scoreboards and trackers not seen; Slot 14 NBA board right on real frames.
+  Skipped: 11 at cap 16 in the last plan (10 secondary games and the NHL board).
+  FOR THE 00:42 RUN, FIRST: confirm the go-live of Slot 11 (NBA, KO 01:00; dispatched 00:41), send a spare. Go-live Slot 10 (NFL, KO 01:20) dispatches at 01:01:30 and 01:05. 01:33: thumbnail Slot 5; precheck Slot 5 from 01:40. Slot 3 ends ~01:10, 12 ~01:25. 02:33: thumbnail Slot 6. Keep Slot 1 out of the planner's input.
