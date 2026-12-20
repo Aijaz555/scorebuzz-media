@@ -17,7 +17,7 @@ const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toL
     .map(({ k, sl }) => { const m = sl.note.match(/^(.*), (\d{4}-\d\d-\d\dT[\d:]+Z)$/); if (m) return { k, match: norm(m[1]), kick: Date.parse(m[2]), ref: sl.event ? `Ref: ${sl.league}·${sl.event}` : null };
       // an all-games board on a manual slot ("NHL all games, Thursday, December 10"): no kick-off, so it is due at once (11 Dec 2026)
       const b = sl.note.match(/^(\w+) all games, /); return b ? { k, match: norm(b[1]) + ' live scores', kick: Date.now(), board: true } : null; }).filter(Boolean);
-  const due = games.filter((g) => g.kick - Date.now() <= GOLIVE_MIN * 60e3 && Date.now() - g.kick < 120 * 60e3); // up to 2 h after kick-off: a broadcast still waiting then is put live late rather than never
+  const due = games.filter((g) => g.kick - Date.now() <= GOLIVE_MIN * 60e3 && Date.now() - g.kick < 180 * 60e3); // up to 3 h after kick-off (was 2 h; 20 Dec 2026: Slot 12 restarted in extra time): a broadcast still waiting then is put live late rather than never
   if (!due.length) { console.log('nothing due:', games.map((g) => `${g.k} ${g.match} in ${Math.round((g.kick - Date.now()) / 60e3)} min`).join('; ')); return; }
   // --check (used by the hourly manager's watch loop, which has no YouTube login): only say whether a go-live is due now
   if (process.argv.includes('--check')) { console.log('DUE ' + due.map((g) => `slot ${g.k} ${g.match}`).join('; ')); return; }
