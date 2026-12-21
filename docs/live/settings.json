@@ -559,6 +559,55 @@
     ]
    }
   },
+  "13": {
+   "league": "nba",
+   "event": "401910158",
+   "note": "LA Clippers vs Indiana Pacers, 2026-12-21T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Clippers have lost six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "5-21",
+       "a": "11-16"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "14th",
+       "a": "10th"
+      },
+      {
+       "k": "Streak",
+       "h": "L6",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "1-9",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "WLWWL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Six defeats in a row",
+     "can the Clippers end it?"
+    ]
+   }
+  },
   "14": {
    "league": "nhl",
    "event": "401892975",
@@ -654,49 +703,6 @@
     "headline": [
      "Meeting four",
      "WPG leads series 2-1"
-    ]
-   }
-  },
-  "17": {
-   "league": "nfl",
-   "event": "401873137",
-   "note": "Las Vegas Raiders vs Denver Broncos, 2026-12-20T21:25:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Raiders 5-8, Broncos 10-3",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "5-8",
-       "a": "10-3"
-      },
-      {
-       "k": "American Football seed",
-       "h": "10th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWL",
-       "a": "WWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "10-3 v 5-8",
-     "2nd v 10th in the American Football"
     ]
    }
   },
