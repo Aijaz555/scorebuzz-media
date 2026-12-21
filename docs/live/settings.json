@@ -306,54 +306,6 @@
     ]
    }
   },
-  "9": {
-   "league": "nhl",
-   "event": "401892974",
-   "note": "New Jersey Devils vs Nashville Predators, 2026-12-21T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Devils 27-9-0, Predators 18-10-7",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "27-9-0",
-       "a": "18-10-7"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "2nd",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "9-1-0",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "LWWLW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "18-10-7 v 27-9-0"
-    ]
-   }
-  },
   "14": {
    "league": "nhl",
    "event": "401892975",
@@ -400,44 +352,6 @@
     "headline": [
      "Battle of New York",
      "10th v 8th in the East"
-    ]
-   }
-  },
-  "15": {
-   "league": "pwhl",
-   "event": "401935280",
-   "note": "Seattle Torrent vs Vegas Vanguards, 2026-12-21T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Top of the West",
-    "strap": "0th v 0th in the West",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "",
-       "a": ""
-      },
-      {
-       "k": "West seed",
-       "h": "0th",
-       "a": "0th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L1"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Top of the West",
-    "headline": [
-     "0th v 0th",
-     "in the West"
     ]
    }
   },
