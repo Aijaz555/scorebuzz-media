@@ -449,6 +449,15 @@
     ]
    }
   },
+  "8": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Monday, December 21",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
   "9": {
    "league": "ncaab",
    "event": "401911216",
@@ -595,188 +604,51 @@
    }
   },
   "13": {
-   "league": "epl",
-   "event": "401879202",
-   "note": "Chelsea vs Aston Villa, 2026-12-21T20:00:00Z",
+   "league": "nba",
+   "event": "401910163",
+   "note": "Miami Heat vs Chicago Bulls, 2026-12-22T00:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
    "angle": {
-    "tag": "Premier League",
-    "strap": "9th v 11th in the Premier League",
+    "tag": "Season series",
+    "strap": "Season series: MIA leads series 1-0",
     "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "363",
-     "a": "362",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 16,
-       "gd": 14,
-       "gf": 28,
-       "pts": 37
+       "k": "Record",
+       "h": "19-9",
+       "a": "12-16"
       },
       {
-       "id": "382",
-       "n": "Man City",
-       "p": 16,
-       "gd": 11,
-       "gf": 32,
-       "pts": 31
+       "k": "East seed",
+       "h": "3rd",
+       "a": "9th"
       },
       {
-       "id": "331",
-       "n": "Brighton",
-       "p": 16,
-       "gd": 21,
-       "gf": 32,
-       "pts": 30
+       "k": "Streak",
+       "h": "W2",
+       "a": "L1"
       },
       {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 16,
-       "gd": 7,
-       "gf": 23,
-       "pts": 29
+       "k": "Last 10",
+       "h": "8-2",
+       "a": "6-4"
       },
       {
-       "id": "357",
-       "n": "Leeds",
-       "p": 16,
-       "gd": 10,
-       "gf": 22,
-       "pts": 27
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 16,
-       "gd": 12,
-       "gf": 29,
-       "pts": 25
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 16,
-       "gd": 4,
-       "gf": 25,
-       "pts": 25
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 16,
-       "gd": 6,
-       "gf": 22,
-       "pts": 24
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 15,
-       "gd": 3,
-       "gf": 30,
-       "pts": 23
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 16,
-       "gd": 0,
-       "gf": 22,
-       "pts": 23
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 15,
-       "gd": 4,
-       "gf": 27,
-       "pts": 22
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 16,
-       "gd": 0,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 16,
-       "gd": -4,
-       "gf": 17,
-       "pts": 18
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 16,
-       "gd": -5,
-       "gf": 18,
-       "pts": 18
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 16,
-       "gd": -17,
-       "gf": 17,
-       "pts": 16
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 16,
-       "gd": -11,
-       "gf": 14,
-       "pts": 14
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 16,
-       "gd": -8,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 16,
-       "gd": -16,
-       "gf": 22,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 16,
-       "gd": -17,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 16,
-       "gd": -14,
-       "gf": 21,
-       "pts": 11
+       "k": "Last 5",
+       "h": "WWLWW",
+       "a": "WLWWL"
       }
-     ]
+     ],
+     "note": "Season series: MIA leads series 1-0"
     }
    },
    "th": {
-    "tag": "Premier League",
+    "tag": "Season series",
     "headline": [
-     "9th v 11th",
-     "1 point apart"
+     "Meeting two",
+     "MIA leads series 1-0"
     ]
    }
   },
