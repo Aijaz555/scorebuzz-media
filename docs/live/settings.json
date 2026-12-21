@@ -27,16 +27,16 @@
  "pin": null,
  "slots": {
   "1": {
-   "league": "sb1094",
-   "event": "7433025",
-   "note": "Safa Baku vs Qarabag, 2026-12-21T14:00:00Z",
+   "league": "sb1361",
+   "event": "7483038",
+   "note": "Univ. Craiova vs Otelul, 2026-12-21T18:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
+   "tt": "plain",
    "sb": {
-    "hid": "39340",
-    "aid": "6573",
-    "fx": "4422969",
-    "lg": "Azerbaijan Premier League"
+    "hid": "22468",
+    "aid": "14721",
+    "fx": "4384058",
+    "lg": "Romania Superliga"
    }
   },
   "2": {
@@ -50,19 +50,6 @@
     "aid": "6615",
     "fx": "4469601",
     "lg": "Football"
-   }
-  },
-  "3": {
-   "league": "sb1422",
-   "event": "7496749",
-   "note": "Mardin 1969 vs Pendikspor, 2026-12-21T14:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "30084",
-    "aid": "17089",
-    "fx": "4406334",
-    "lg": "Turkey 1. Lig"
    }
   },
   "4": {
@@ -658,6 +645,49 @@
     "aid": "14497",
     "fx": "4457534",
     "lg": "Football"
+   }
+  },
+  "17": {
+   "league": "ncaab",
+   "event": "401921726",
+   "note": "Miami Hurricanes vs South Carolina Upstate Spartans, 2026-12-21T18:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "College Basketball",
+    "strap": "Miami 10-3, South Carolina Upstate 5-9",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-3",
+       "a": "5-9"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWLW",
+       "a": "WWWLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "College Basketball",
+    "headline": [
+     "5-9 v 10-3"
+    ]
    }
   },
   "19": {
@@ -1822,7 +1852,7 @@
   "38053": "7461059:0",
   "38057": "7488016:1",
   "38080": "7487505:0 7510833:0 7510901:1 7510903:0",
-  "38088": "7389881:1 7389882:1 7389883:1 7389884:1 7389885:1 7389886:1",
+  "38088": "7389881:1 7389882:1 7389883:1 7389884:1 7389885:1 7389886:1 7389887:1 7389888:1",
   "38102": "7385685:1 7385686:1 7385687:1 7385688:1",
   "38111": "7398812:0 7398814:1 7398815:1 7398816:1 7433672:1 7433673:0 7439416:0 7440103:0 7440309:0 7440335:0",
   "38112": "6992411:1 6992412:1 6992413:1 6993856:1 7233701:1 7328659:1",
