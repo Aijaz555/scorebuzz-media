@@ -1,0 +1,1064 @@
+[
+ {
+  "id": "s01-ev-bottom-xmas",
+  "sport": "football",
+  "league": "epl",
+  "bed": "drama",
+  "venue": "Old Trafford",
+  "fb": "2026-12-21T15:35:00",
+  "yt": "2026-12-21T21:30:00",
+  "ytBrand": "8486098",
+  "thumb": {
+   "kicker": "Premier League history",
+   "big": "4/34",
+   "hook": "survived *bottom* at Christmas",
+   "sticker": "HISTORY",
+   "emoji": "😳"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Premier League",
+    "title": "Man United will be bottom on Christmas Day",
+    "sub": "First time since 1936"
+   },
+   {
+    "type": "stat",
+    "dur": 4.4,
+    "label": "Bottom of the Premier League on 25 December",
+    "value": "30",
+    "unit": "of 34",
+    "text": "teams went on to be relegated"
+   },
+   {
+    "type": "list",
+    "dur": 7.2,
+    "label": "The only four who survived",
+    "title": "Every great escape",
+    "rows": [
+     [
+      "2004–05",
+      "West Brom",
+      "17th"
+     ],
+     [
+      "2013–14",
+      "Sunderland",
+      "14th"
+     ],
+     [
+      "2014–15",
+      "Leicester",
+      "14th"
+     ],
+     [
+      "2022–23",
+      "Wolves",
+      "13th"
+     ]
+    ],
+    "note": "Final league position"
+   },
+   {
+    "type": "text",
+    "dur": 4.4,
+    "label": "The one hopeful number",
+    "title": "All four had 10 points at Christmas",
+    "sub": "United have 11, after losing 3–2 at Arsenal"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "West Brom 2004–05",
+    "title": "Stayed up on 34 points",
+    "sub": "Still the lowest total to survive in the Premier League"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Do United stay up?",
+    "sub": "Yes or no in the comments"
+   }
+  ],
+  "title": "Man United Bottom at Christmas: Only 4 Teams Ever Survived 😳 #shorts",
+  "description": "Manchester United will be bottom of the Premier League on Christmas Day 2026, for the first time since 1936, after a 3-2 defeat at Arsenal. History is against them: of the 34 teams bottom of the Premier League on 25 December, 30 were relegated. Only West Brom (2004-05), Sunderland (2013-14), Leicester City (2014-15) and Wolves (2022-23) survived, and all four had 10 points at Christmas. United have 11.\n\nPremier League table and scores: https://scorebuzz.net\n\n#ManUtd #PremierLeague #MUFC",
+  "tags": [
+   "man united bottom at christmas",
+   "manchester united",
+   "man utd relegation",
+   "bottom at christmas premier league",
+   "premier league table",
+   "premier league relegation",
+   "west brom great escape",
+   "leicester great escape",
+   "premier league history",
+   "arsenal vs man united",
+   "scorebuzz"
+  ],
+  "fbtext": "😳 34 teams have been bottom of the Premier League on Christmas Day. 30 of them went down.\n\nManchester United will be the 35th. The only four who survived were West Brom (2004–05), Sunderland (2013–14), Leicester (2014–15) and Wolves (2022–23), and every one of them had 10 points at Christmas. United have 11.\n\nDo United stay up? 👇\n\n#MUFC #PremierLeague #Reels"
+ },
+ {
+  "id": "s02-europe-board",
+  "sport": "football",
+  "bed": "anthem",
+  "fb": "2026-12-21T12:50:00",
+  "thumb": {
+   "kicker": "Sunday in Europe",
+   "big": "3–2",
+   "hook": "United *bottom* at Christmas",
+   "sticker": "RESULTS",
+   "emoji": "⚽"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 20.4,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "Sunday in Europe",
+    "title": "Full-time scores",
+    "badge": "FULL TIME",
+    "rows": [
+     {
+      "home": "Arsenal",
+      "homeAbbr": "ARS",
+      "hs": 3,
+      "away": "Man Utd",
+      "awayAbbr": "MAN",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+     },
+     {
+      "home": "Brighton",
+      "homeAbbr": "BHA",
+      "hs": 4,
+      "away": "Ipswich",
+      "awayAbbr": "IPS",
+      "as": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+     },
+     {
+      "home": "Nottm Forest",
+      "homeAbbr": "NFO",
+      "hs": 2,
+      "away": "Everton",
+      "awayAbbr": "EVE",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+     },
+     {
+      "home": "Sunderland",
+      "homeAbbr": "SUN",
+      "hs": 2,
+      "away": "Palace",
+      "awayAbbr": "CRY",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+     },
+     {
+      "home": "Deportivo",
+      "homeAbbr": "DEP",
+      "hs": 0,
+      "away": "Real Madrid",
+      "awayAbbr": "RMA",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+     },
+     {
+      "home": "Celta",
+      "homeAbbr": "CEL",
+      "hs": 0,
+      "away": "Atlético",
+      "awayAbbr": "ATM",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+     },
+     {
+      "home": "Atalanta",
+      "homeAbbr": "ATA",
+      "hs": 2,
+      "away": "Napoli",
+      "awayAbbr": "NAP",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
+     },
+     {
+      "home": "Fiorentina",
+      "homeAbbr": "FIO",
+      "hs": 1,
+      "away": "Bologna",
+      "awayAbbr": "BOL",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
+     },
+     {
+      "home": "Union",
+      "homeAbbr": "FCU",
+      "hs": 1,
+      "away": "Hoffenheim",
+      "awayAbbr": "TSG",
+      "as": 5,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
+     },
+     {
+      "home": "Schalke",
+      "homeAbbr": "S04",
+      "hs": 2,
+      "away": "Gladbach",
+      "awayAbbr": "BMG",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "The big one",
+    "title": "Man United are bottom",
+    "sub": "They’ll be 20th on Christmas Day for the first time since 1936"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Which result surprised you?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "title": "Sunday in Europe: full-time scores",
+  "fbtext": "⚽ Ten results from Sunday in Europe, and one that will be talked about all Christmas.\n\nArsenal 3–2 Man United leaves United bottom on Christmas Day for the first time since 1936. Brighton hit Ipswich for four, Mbappé scored twice on his birthday and Hoffenheim won 5–1 in Berlin.\n\nWhich result surprised you most? 👇\n\n#PremierLeague #LaLiga #SerieA #Reels"
+ },
+ {
+  "id": "s03-europe-leaders",
+  "sport": "football",
+  "bed": "anthem",
+  "fb": "2026-12-21T18:20:00",
+  "thumb": {
+   "kicker": "Top at Christmas",
+   "big": "+8",
+   "hook": "Barça & PSG *clear*",
+   "sticker": "TABLES",
+   "emoji": "🎄"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Europe’s big five leagues",
+    "title": "Who’s top at Christmas?",
+    "sub": "One race is wide open"
+   },
+   {
+    "type": "table",
+    "dur": 6.4,
+    "label": "League leaders, Christmas 2026",
+    "cols": [
+     "PTS",
+     "LEAD"
+    ],
+    "rows": [
+     [
+      "1",
+      "Barcelona · Spain",
+      "51",
+      "+8"
+     ],
+     [
+      "2",
+      "Lazio · Italy",
+      "42",
+      "+5"
+     ],
+     [
+      "3",
+      "Arsenal · England",
+      "37",
+      "+6"
+     ],
+     [
+      "4",
+      "PSG · France",
+      "35",
+      "+8"
+     ],
+     [
+      "5",
+      "Leverkusen · Germany",
+      "31",
+      "+1"
+     ]
+    ],
+    "highlight": [
+     "1"
+    ],
+    "note": "Points, and lead over second place"
+   },
+   {
+    "type": "text",
+    "dur": 4.2,
+    "label": "LaLiga",
+    "title": "Barcelona have dropped three points all season",
+    "sub": "17 wins and one defeat from 18 games"
+   },
+   {
+    "type": "text",
+    "dur": 4.0,
+    "label": "Serie A",
+    "title": "Lazio still haven’t lost",
+    "sub": "13 wins, 3 draws, 0 defeats"
+   },
+   {
+    "type": "table",
+    "dur": 5.4,
+    "label": "Bundesliga · the tight one",
+    "cols": [
+     "PTS"
+    ],
+    "rows": [
+     [
+      "1",
+      "Leverkusen",
+      "31"
+     ],
+     [
+      "2",
+      "Freiburg",
+      "30"
+     ],
+     [
+      "3",
+      "Dortmund",
+      "30"
+     ],
+     [
+      "4",
+      "Bayern",
+      "29"
+     ]
+    ],
+    "highlight": [
+     "1"
+    ],
+    "note": "Four teams within two points"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Which leader slips first?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "title": "Who is top of Europe at Christmas",
+  "fbtext": "🎄 Who's top of Europe's big leagues at Christmas?\n\nBarcelona and PSG are eight points clear, Lazio are unbeaten and five clear, and Arsenal lead by six. Germany is the one to watch: Leverkusen 31, Freiburg 30, Dortmund 30, Bayern 29.\n\nWhich leader slips first? 👇\n\n#Barca #Arsenal #Bundesliga #Reels"
+ },
+ {
+  "id": "s04-nfl-week15-board",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "fb": "2026-12-21T21:05:00",
+  "yt": "2026-12-21T21:00:00",
+  "ytBrand": "7677948",
+  "thumb": {
+   "kicker": "NFL Week 15",
+   "big": "13–13",
+   "hook": "a *tie* in Pittsburgh",
+   "sticker": "RESULTS",
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 22.2,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "NFL · Week 15",
+    "title": "Sunday’s final scores",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Packers",
+      "homeAbbr": "GB",
+      "hs": 28,
+      "away": "Dolphins",
+      "awayAbbr": "MIA",
+      "as": 7,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+     },
+     {
+      "home": "Titans",
+      "homeAbbr": "TEN",
+      "hs": 20,
+      "away": "Colts",
+      "awayAbbr": "IND",
+      "as": 14,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+     },
+     {
+      "home": "Giants",
+      "homeAbbr": "NYG",
+      "hs": 21,
+      "away": "Browns",
+      "awayAbbr": "CLE",
+      "as": 13,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+     },
+     {
+      "home": "Steelers",
+      "homeAbbr": "PIT",
+      "hs": 13,
+      "away": "Ravens",
+      "awayAbbr": "BAL",
+      "as": 13,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+     },
+     {
+      "home": "Commanders",
+      "homeAbbr": "WSH",
+      "hs": 21,
+      "away": "Falcons",
+      "awayAbbr": "ATL",
+      "as": 22,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+     },
+     {
+      "home": "Panthers",
+      "homeAbbr": "CAR",
+      "hs": 45,
+      "away": "Bengals",
+      "awayAbbr": "CIN",
+      "as": 20,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+     },
+     {
+      "home": "Texans",
+      "homeAbbr": "HOU",
+      "hs": 10,
+      "away": "Jaguars",
+      "awayAbbr": "JAX",
+      "as": 16,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+     },
+     {
+      "home": "Cardinals",
+      "homeAbbr": "ARI",
+      "hs": 14,
+      "away": "Jets",
+      "awayAbbr": "NYJ",
+      "as": 35,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+     },
+     {
+      "home": "Raiders",
+      "homeAbbr": "LV",
+      "hs": 30,
+      "away": "Broncos",
+      "awayAbbr": "DEN",
+      "as": 31,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+     },
+     {
+      "home": "Rams",
+      "homeAbbr": "LAR",
+      "hs": 30,
+      "away": "Cowboys",
+      "awayAbbr": "DAL",
+      "as": 23,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+     },
+     {
+      "home": "Vikings",
+      "homeAbbr": "MIN",
+      "hs": 24,
+      "away": "Lions",
+      "awayAbbr": "DET",
+      "as": 27,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 4.0,
+    "label": "Clinched on Sunday",
+    "title": "Jaguars and Panthers win their divisions",
+    "sub": "Jacksonville the AFC South, Carolina the NFC South"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Game of the week?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "title": "NFL Week 15 Scores: Every Sunday Result 🏈 #NFL #shorts",
+  "description": "NFL Week 15 scores from Sunday: the Lions beat the Vikings 27-24 to tie the Bears for first in the NFC North, the Broncos beat the Raiders 31-30 with 40 seconds left, and the Steelers and Ravens tied 13-13 after overtime. The Jacksonville Jaguars (16-10 at Houston) and the Carolina Panthers (45-20 v Cincinnati) clinched their division titles.\n\nNFL scores and standings: https://scorebuzz.net\n\n#NFL #NFLWeek15 #Lions",
+  "tags": [
+   "nfl week 15",
+   "nfl scores",
+   "nfl scores today",
+   "nfl week 15 scores",
+   "lions vs vikings",
+   "broncos vs raiders",
+   "steelers vs ravens",
+   "panthers vs bengals",
+   "jaguars vs texans",
+   "nfl shorts",
+   "scorebuzz"
+  ],
+  "fbtext": "🏈 Every score from NFL Sunday, Week 15.\n\nThe Lions won in Minnesota to tie the Bears at the top of the NFC North, Bo Nix won it in Vegas with 40 seconds left, and the Steelers and Ravens played 70 minutes for a 13–13 tie. Jacksonville and Carolina are division champions.\n\nGame of the week? 👇\n\n#NFL #NFLWeek15 #Reels"
+ },
+ {
+  "id": "s05-nba-board",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2026-12-21T23:50:00",
+  "thumb": {
+   "kicker": "NBA Sunday",
+   "big": "33",
+   "hook": "Giannis makes *Heat* history",
+   "sticker": "RESULTS",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 18.6,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "NBA · Sunday",
+    "title": "Final scores",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Nets",
+      "homeAbbr": "BKN",
+      "hs": 105,
+      "away": "Wizards",
+      "awayAbbr": "WSH",
+      "as": 102,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+     },
+     {
+      "home": "Raptors",
+      "homeAbbr": "TOR",
+      "hs": 108,
+      "away": "Rockets",
+      "awayAbbr": "HOU",
+      "as": 106,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+     },
+     {
+      "home": "Grizzlies",
+      "homeAbbr": "MEM",
+      "hs": 96,
+      "away": "Suns",
+      "awayAbbr": "PHX",
+      "as": 105,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+     },
+     {
+      "home": "Cavaliers",
+      "homeAbbr": "CLE",
+      "hs": 119,
+      "away": "Jazz",
+      "awayAbbr": "UTAH",
+      "as": 115,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+     },
+     {
+      "home": "Heat",
+      "homeAbbr": "MIA",
+      "hs": 119,
+      "away": "Kings",
+      "awayAbbr": "SAC",
+      "as": 107,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+     },
+     {
+      "home": "Hawks",
+      "homeAbbr": "ATL",
+      "hs": 110,
+      "away": "Thunder",
+      "awayAbbr": "OKC",
+      "as": 120,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+     },
+     {
+      "home": "Pelicans",
+      "homeAbbr": "NO",
+      "hs": 96,
+      "away": "Spurs",
+      "awayAbbr": "SA",
+      "as": 109,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+     },
+     {
+      "home": "Celtics",
+      "homeAbbr": "BOS",
+      "hs": 118,
+      "away": "Pistons",
+      "awayAbbr": "DET",
+      "as": 115,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+     },
+     {
+      "home": "Bucks",
+      "homeAbbr": "MIL",
+      "hs": 101,
+      "away": "Warriors",
+      "awayAbbr": "GS",
+      "as": 116,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 4.2,
+    "label": "The line of the night",
+    "title": "Giannis: 33, 10, 6 and 6 blocks",
+    "sub": "No Heat player had done that before. Miami have won 12 straight at home"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best performance Sunday?",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "title": "NBA Sunday final scores",
+  "fbtext": "🏀 Nine NBA final scores from Sunday.\n\nGiannis Antetokounmpo put up 33, 10, 6 and 6 blocks for Miami, Jayson Tatum scored 14 of Boston's last 16 points for a ninth straight win, and Toronto came back from 16 down to beat Houston.\n\nBest performance of the night? 👇\n\n#NBA #HeatCulture #Celtics #Reels"
+ },
+ {
+  "id": "s06-ev-pats-chiefs",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "drama",
+  "venue": "Arrowhead Stadium",
+  "fb": "2026-12-22T02:35:00",
+  "yt": "2026-12-22T02:00:00",
+  "ytBrand": "7677948",
+  "thumb": {
+   "kicker": "Patriots at Chiefs",
+   "big": "2019",
+   "hook": "New England’s *last* win",
+   "sticker": "TONIGHT",
+   "emoji": "😳"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Monday Night Football",
+    "title": "The Patriots haven’t beaten the Chiefs since 2019",
+    "sub": "They play tonight at Arrowhead"
+   },
+   {
+    "type": "score",
+    "dur": 4.4,
+    "label": "Last Patriots win · AFC Championship, January 2019",
+    "home": "Chiefs",
+    "homeAbbr": "KC",
+    "homeScore": 31,
+    "away": "Patriots",
+    "awayAbbr": "NE",
+    "awayScore": 37,
+    "status": "FINAL / OT",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+    "note": "Overtime in Kansas City"
+   },
+   {
+    "type": "stat",
+    "dur": 4.0,
+    "label": "Since then",
+    "value": "3",
+    "unit": "straight",
+    "text": "Chiefs wins over New England"
+   },
+   {
+    "type": "list",
+    "dur": 6.6,
+    "label": "The rivalry in numbers",
+    "title": "Patriots v Chiefs",
+    "rows": [
+     [
+      "All-time",
+      "Chiefs lead",
+      "21–16–3"
+     ],
+     [
+      "Last meeting",
+      "Dec 2023",
+      "KC 27–17"
+     ],
+     [
+      "Monday night",
+      "Patriots lead",
+      "3–2"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 4.2,
+    "label": "Tonight · 8:15pm ET",
+    "title": "Chiefs 9–4. Patriots 7–6.",
+    "sub": "New England are without Drake Maye"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Do the Patriots end the run?",
+    "sub": "Yes or no in the comments"
+   }
+  ],
+  "title": "Patriots vs Chiefs: New England Haven’t Won Since 2019 😳 #NFL #shorts",
+  "description": "Patriots vs Chiefs on Monday Night Football: New England haven't beaten Kansas City since the January 2019 AFC Championship Game, a 37-31 overtime win at Arrowhead. The Chiefs have won the three meetings since and lead the all-time series 21-16-3; the last game was a 27-17 Kansas City win in December 2023. Tonight the 9-4 Chiefs host the 7-6 Patriots at 8:15pm ET.\n\nNFL scores and standings: https://scorebuzz.net\n\n#Patriots #Chiefs #MNF",
+  "tags": [
+   "patriots vs chiefs",
+   "chiefs vs patriots",
+   "monday night football",
+   "new england patriots",
+   "kansas city chiefs",
+   "patriots chiefs history",
+   "afc championship 2019",
+   "nfl week 15",
+   "mnf",
+   "nfl shorts",
+   "scorebuzz"
+  ],
+  "fbtext": "😳 The New England Patriots haven't beaten the Kansas City Chiefs since January 2019.\n\nThat was the AFC Championship Game, 37–31 in overtime at Arrowhead. Kansas City have won all three meetings since and lead the series 21–16–3. Tonight it's Chiefs (9–4) v Patriots (7–6), 8:15pm ET.\n\nDo the Patriots end the run? 👇\n\n#Patriots #ChiefsKingdom #MNF #Reels"
+ },
+ {
+  "id": "s07-nfl-playoff-picture",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "fb": "2026-12-22T05:20:00",
+  "thumb": {
+   "kicker": "NFL playoff picture",
+   "big": "13–1",
+   "hook": "49ers lead the *NFC*",
+   "sticker": "STANDINGS",
+   "emoji": "👀"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL · Week 15",
+    "title": "If the playoffs started today",
+    "sub": "Before Patriots at Chiefs on Monday night"
+   },
+   {
+    "type": "table",
+    "dur": 6.4,
+    "label": "AFC seeds",
+    "cols": [
+     "W",
+     "L",
+     "T"
+    ],
+    "rows": [
+     [
+      "1",
+      "Bills",
+      "12",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "Broncos",
+      "11",
+      "3",
+      "0"
+     ],
+     [
+      "3",
+      "Jaguars",
+      "10",
+      "4",
+      "0"
+     ],
+     [
+      "4",
+      "Bengals",
+      "9",
+      "5",
+      "0"
+     ],
+     [
+      "5",
+      "Chiefs",
+      "9",
+      "4",
+      "0"
+     ],
+     [
+      "6",
+      "Steelers",
+      "8",
+      "5",
+      "1"
+     ],
+     [
+      "7",
+      "Browns",
+      "8",
+      "6",
+      "0"
+     ]
+    ],
+    "highlight": [
+     "1"
+    ],
+    "note": "Next in: Patriots 7–6"
+   },
+   {
+    "type": "table",
+    "dur": 6.4,
+    "label": "NFC seeds",
+    "cols": [
+     "W",
+     "L",
+     "T"
+    ],
+    "rows": [
+     [
+      "1",
+      "49ers",
+      "13",
+      "1",
+      "0"
+     ],
+     [
+      "2",
+      "Bears",
+      "11",
+      "3",
+      "0"
+     ],
+     [
+      "3",
+      "Giants",
+      "8",
+      "5",
+      "1"
+     ],
+     [
+      "4",
+      "Panthers",
+      "8",
+      "6",
+      "0"
+     ],
+     [
+      "5",
+      "Lions",
+      "11",
+      "3",
+      "0"
+     ],
+     [
+      "6",
+      "Vikings",
+      "10",
+      "4",
+      "0"
+     ],
+     [
+      "7",
+      "Seahawks",
+      "9",
+      "5",
+      "0"
+     ]
+    ],
+    "highlight": [
+     "1"
+    ],
+    "note": "Next in: Rams 8–6, Packers 8–6"
+   },
+   {
+    "type": "text",
+    "dur": 4.0,
+    "label": "The best race",
+    "title": "Bears and Lions are both 11–3",
+    "sub": "They meet in Chicago in two weeks"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who makes the Super Bowl?",
+    "sub": "Comment your two teams"
+   }
+  ],
+  "title": "NFL playoff picture after Week 15 Sunday",
+  "fbtext": "👀 If the NFL playoffs started today, the 49ers (13–1) and Bills (12–2) would have the byes.\n\nThe NFC North is the race to watch: the Bears and Lions are both 11–3 and meet in Chicago in two weeks. Tonight's Patriots–Chiefs game shakes up the AFC wild-card spots.\n\nWho makes the Super Bowl? 👇\n\n#NFL #NFLPlayoffs #Reels"
+ },
+ {
+  "id": "s08-mackinnon-return",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "drama",
+  "venue": "Ball Arena",
+  "fb": "2026-12-22T07:10:00",
+  "thumb": {
+   "kicker": "Avalanche v Kraken",
+   "big": "22.6",
+   "hook": "seconds left. *MacKinnon*",
+   "sticker": "COMEBACK",
+   "emoji": "🚨"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NHL",
+    "title": "16 games out. Back with two goals.",
+    "sub": "Nathan MacKinnon’s return"
+   },
+   {
+    "type": "stat",
+    "dur": 4.0,
+    "label": "Time left when he tied it",
+    "value": "22.6",
+    "unit": "seconds",
+    "text": "with the goalie pulled for an extra skater"
+   },
+   {
+    "type": "score",
+    "dur": 4.4,
+    "label": "Sunday in Denver",
+    "home": "Avalanche",
+    "homeAbbr": "COL",
+    "homeScore": 5,
+    "away": "Kraken",
+    "awayAbbr": "SEA",
+    "awayScore": 4,
+    "status": "FINAL / OT",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/sea.png",
+    "note": "Nazem Kadri won it 2:03 into overtime"
+   },
+   {
+    "type": "text",
+    "dur": 4.2,
+    "label": "Cale Makar",
+    "title": "Three assists, including No. 400",
+    "sub": "The 400th of his NHL career. He set up Kadri’s winner too"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Avs for the Cup?",
+    "sub": "Yes or no in the comments"
+   }
+  ],
+  "title": "MacKinnon returns with two goals",
+  "fbtext": "🚨 Nathan MacKinnon missed 16 games. In his first one back he scored twice, including the tying goal with 22.6 seconds left.\n\nThen Nazem Kadri won it 2:03 into overtime on a pass from Cale Makar, who had three assists, the 400th of his career among them. Avalanche 5, Kraken 4.\n\nAre the Avs Cup favourites again? 👇\n\n#GoAvsGo #MacKinnon #NHL #Reels"
+ },
+ {
+  "id": "s09-broncos-nix",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "fb": "2026-12-22T08:05:00",
+  "thumb": {
+   "kicker": "Broncos at Raiders",
+   "big": "0:40",
+   "hook": "Bo Nix does it *again*",
+   "sticker": "COMEBACK",
+   "emoji": "🐴"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL · Week 15",
+    "title": "Down six. Ball back. Bo Nix again.",
+    "sub": "Broncos at Raiders"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Raiders 30, Broncos 24",
+    "title": "Fernando Mendoza ran 56 yards to score",
+    "sub": "Then Matt Gay kicked a 53-yarder"
+   },
+   {
+    "type": "stat",
+    "dur": 3.8,
+    "label": "Time left when Nix found Troy Franklin",
+    "value": "40",
+    "unit": "seconds",
+    "text": "a 14-yard touchdown pass"
+   },
+   {
+    "type": "score",
+    "dur": 4.2,
+    "label": "Sunday in Las Vegas",
+    "home": "Raiders",
+    "homeAbbr": "LV",
+    "homeScore": 30,
+    "away": "Broncos",
+    "awayAbbr": "DEN",
+    "awayScore": 31,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+    "note": "Nix: 326 yards, 3 TDs"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "AFC West",
+    "title": "Denver are 11–3",
+    "sub": "One game behind Buffalo for the No. 1 seed"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Can Denver catch Buffalo?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "title": "Bo Nix wins it late again",
+  "fbtext": "🐴 Bo Nix and the Broncos did it again.\n\nDown 30–24 in Las Vegas, Nix found Troy Franklin for a 14-yard touchdown with 40 seconds left and Denver won 31–30. He threw for 326 yards and three scores. The Broncos are 11–3, one game behind Buffalo.\n\nCan Denver get the No. 1 seed? 👇\n\n#BroncosCountry #BoNix #NFL #Reels"
+ }
+]
