@@ -74,55 +74,6 @@
   }
  },
  "slots": {
-  "1": {
-   "league": "nba",
-   "event": "401910154",
-   "note": "Atlanta Hawks vs Oklahoma City Thunder, 2026-12-21T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: ATL leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "17-10",
-       "a": "14-13"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "4th",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWW",
-       "a": "LWWWL"
-      }
-     ],
-     "note": "Season series: ATL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "ATL leads series 1-0"
-    ]
-   }
-  },
   "2": {
    "league": "nhl",
    "event": "401892976",
@@ -400,55 +351,6 @@
     "tag": "NHL",
     "headline": [
      "18-10-7 v 27-9-0"
-    ]
-   }
-  },
-  "10": {
-   "league": "nba",
-   "event": "401910155",
-   "note": "New Orleans Pelicans vs San Antonio Spurs, 2026-12-21T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: SA leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-21",
-       "a": "23-6"
-      },
-      {
-       "k": "West seed",
-       "h": "12th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LWWWL"
-      }
-     ],
-     "note": "Season series: SA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "SA leads series 1-0"
     ]
    }
   },
