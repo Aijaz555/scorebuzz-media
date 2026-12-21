@@ -376,45 +376,51 @@
    }
   },
   "10": {
-   "league": "ncaaf",
-   "event": "401874408",
-   "note": "Texas State Bobcats vs Western Michigan Broncos, 2026-12-21T19:30:00Z",
+   "league": "nba",
+   "event": "401910164",
+   "note": "Minnesota Timberwolves vs Phoenix Suns, 2026-12-22T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
    "angle": {
-    "tag": "NCAAF",
-    "strap": "Texas State 7-5, Western Michigan 8-4",
+    "tag": "Winning run",
+    "strap": "Suns have won four in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "7-5",
-       "a": "8-4"
+       "h": "20-9",
+       "a": "14-14"
       },
       {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "5th"
+       "k": "West seed",
+       "h": "4th",
+       "a": "11th"
       },
       {
        "k": "Streak",
-       "h": "L1",
-       "a": "L1"
+       "h": "L2",
+       "a": "W4"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "5-5"
       },
       {
        "k": "Last 5",
-       "h": "LWWWL",
-       "a": "LWWWL"
+       "h": "LWWLL",
+       "a": "LWWWW"
       }
-     ]
+     ],
+     "note": "Season series: MIN leads series 1-0"
     }
    },
    "th": {
-    "tag": "NCAAF",
+    "tag": "Winning run",
     "headline": [
-     "8-4 v 7-5"
+     "Four wins in a row",
+     "can the Timberwolves stop it?"
     ]
    }
   },
