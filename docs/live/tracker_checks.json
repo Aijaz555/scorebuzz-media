@@ -1,24 +1,4 @@
 {
- "401909997": {
-  "slot": "2",
-  "league": "nba",
-  "game": "Nets v 76ers",
-  "url": "https://scorebuzz.net/basketball/nba/nets-vs-76ers-401909997/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 66)",
-  "at": "2026-11-17T02:54:28+00:00"
- },
- "401909998": {
-  "slot": "5",
-  "league": "nba",
-  "game": "Heat v Rockets",
-  "url": "https://scorebuzz.net/basketball/nba/heat-vs-rockets-401909998/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 66)",
-  "at": "2026-11-17T02:54:32+00:00"
- },
  "401892726": {
   "slot": "6",
   "league": "nhl",
@@ -2998,5 +2978,25 @@
   "status": "ok",
   "reason": "ok (contrast 84)",
   "at": "2026-12-21T00:21:17+00:00"
+ },
+ "401873138": {
+  "slot": "4",
+  "league": "nfl",
+  "game": "Vikings v Lions",
+  "url": "https://scorebuzz.net/american-football/nfl/vikings-vs-lions-401873138/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 60)",
+  "at": "2026-12-21T03:53:29+00:00"
+ },
+ "401910158": {
+  "slot": "pin",
+  "league": "nba",
+  "game": "Clippers v Pacers",
+  "url": "https://scorebuzz.net/basketball/nba/clippers-vs-pacers-401910158/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 62)",
+  "at": "2026-12-21T03:53:32+00:00"
  }
 }
