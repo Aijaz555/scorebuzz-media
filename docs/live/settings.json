@@ -125,50 +125,51 @@
    }
   },
   "3": {
-   "league": "nhl",
-   "event": "401892978",
-   "note": "Toronto Maple Leafs vs Washington Capitals, 2026-12-21T19:00:00Z",
+   "league": "nba",
+   "event": "401910161",
+   "note": "Orlando Magic vs Sacramento Kings, 2026-12-22T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Losing run",
-    "strap": "Maple Leafs have lost four in a row",
+    "tag": "Season series",
+    "strap": "Season series: ORL leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "12-19-6",
-       "a": "18-15-0"
+       "h": "14-13",
+       "a": "4-23"
       },
       {
-       "k": "East seed",
-       "h": "16th",
-       "a": "11th"
+       "k": "Conf. seed",
+       "h": "7th",
+       "a": "15th"
       },
       {
        "k": "Streak",
-       "h": "L4",
-       "a": "L2"
+       "h": "L1",
+       "a": "L1"
       },
       {
        "k": "Last 10",
-       "h": "2-5-3",
-       "a": "7-3-0"
+       "h": "7-3",
+       "a": "2-8"
       },
       {
        "k": "Last 5",
-       "h": "WLLLL",
-       "a": "WWWLL"
+       "h": "WWLWL",
+       "a": "WLLWL"
       }
-     ]
+     ],
+     "note": "Season series: ORL leads series 1-0"
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "Season series",
     "headline": [
-     "Four defeats in a row",
-     "can the Maple Leafs end it?"
+     "Meeting two",
+     "ORL leads series 1-0"
     ]
    }
   },
