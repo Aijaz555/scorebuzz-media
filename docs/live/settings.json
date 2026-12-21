@@ -66,29 +66,186 @@
    }
   },
   "4": {
-   "league": "sb1367",
-   "event": "7470320",
-   "note": "Al Orubah vs Al Wehda, 2026-12-21T12:25:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "tur",
+   "event": "401888220",
+   "note": "Trabzonspor vs Kocaelispor, 2026-12-21T17:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain",
-   "sb": {
-    "hid": "15011",
-    "aid": "15021",
-    "fx": "4426411",
-    "lg": "Saudi First Division League"
+   "angle": {
+    "tag": "Turkish Süper Lig",
+    "strap": "3rd v 7th in the Turkish Süper Lig",
+    "mod": {
+     "type": "table",
+     "title": "Turkish Süper Lig · as it stands",
+     "h": "997",
+     "a": "995",
+     "rows": [
+      {
+       "id": "432",
+       "n": "Galatasaray",
+       "p": 16,
+       "gd": 18,
+       "gf": 38,
+       "pts": 39
+      },
+      {
+       "id": "1895",
+       "n": "Besiktas",
+       "p": 16,
+       "gd": 22,
+       "gf": 40,
+       "pts": 35
+      },
+      {
+       "id": "997",
+       "n": "Trabzonspor",
+       "p": 15,
+       "gd": 21,
+       "gf": 32,
+       "pts": 34
+      },
+      {
+       "id": "132335",
+       "n": "Amed SFK",
+       "p": 16,
+       "gd": 19,
+       "gf": 38,
+       "pts": 33
+      },
+      {
+       "id": "436",
+       "n": "Fenerbahce",
+       "p": 16,
+       "gd": 24,
+       "gf": 39,
+       "pts": 28
+      },
+      {
+       "id": "6870",
+       "n": "Kasimpasa",
+       "p": 16,
+       "gd": 7,
+       "gf": 23,
+       "pts": 28
+      },
+      {
+       "id": "995",
+       "n": "Kocaelispor",
+       "p": 15,
+       "gd": 6,
+       "gf": 20,
+       "pts": 27
+      },
+      {
+       "id": "7914",
+       "n": "Istanbul BB",
+       "p": 16,
+       "gd": 6,
+       "gf": 31,
+       "pts": 25
+      },
+      {
+       "id": "7656",
+       "n": "Caykur Rizespor",
+       "p": 16,
+       "gd": -2,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "789",
+       "n": "Goztepe",
+       "p": 16,
+       "gd": 2,
+       "gf": 27,
+       "pts": 22
+      },
+      {
+       "id": "996",
+       "n": "Genclerbirli",
+       "p": 16,
+       "gd": -10,
+       "gf": 17,
+       "pts": 18
+      },
+      {
+       "id": "7648",
+       "n": "Konyaspor",
+       "p": 16,
+       "gd": -8,
+       "gf": 14,
+       "pts": 17
+      },
+      {
+       "id": "132334",
+       "n": "Çorum FK",
+       "p": 16,
+       "gd": -11,
+       "gf": 24,
+       "pts": 16
+      },
+      {
+       "id": "19267",
+       "n": "Erzurum",
+       "p": 16,
+       "gd": -12,
+       "gf": 13,
+       "pts": 16
+      },
+      {
+       "id": "9078",
+       "n": "Alanyaspor",
+       "p": 16,
+       "gd": -12,
+       "gf": 14,
+       "pts": 14
+      },
+      {
+       "id": "11429",
+       "n": "Samsunspor",
+       "p": 16,
+       "gd": -17,
+       "gf": 20,
+       "pts": 14
+      },
+      {
+       "id": "20070",
+       "n": "Gaziantep",
+       "p": 16,
+       "gd": -16,
+       "gf": 12,
+       "pts": 9
+      },
+      {
+       "id": "20729",
+       "n": "Eyupspor",
+       "p": 16,
+       "gd": -37,
+       "gf": 4,
+       "pts": 4
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Turkish Süper Lig",
+    "headline": [
+     "3rd v 7th",
+     "7 points apart"
+    ]
    }
   },
   "5": {
-   "league": "sb1367",
-   "event": "7470321",
-   "note": "Al Ula vs Al Taee, 2026-12-21T12:35:00Z",
+   "league": "sb5202",
+   "event": "7260226",
+   "note": "Al Mesaimeer vs Al Arabi, 2026-12-21T15:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "tt": "plain",
    "sb": {
-    "hid": "42595",
-    "aid": "15020",
-    "fx": "4426412",
-    "lg": "Saudi First Division League"
+    "hid": "14511",
+    "aid": "14496",
+    "fx": "4457531",
+    "lg": "Football"
    }
   },
   "6": {
@@ -301,16 +458,16 @@
    }
   },
   "10": {
-   "league": "sb2487",
-   "event": "7469102",
-   "note": "Ethiopia Nigd Bank vs Hadiya Hossana, 2026-12-21T12:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "league": "sb1336",
+   "event": "7469744",
+   "note": "Fanja SC vs Sur Club, 2026-12-21T15:10:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
    "sb": {
-    "hid": "9567",
-    "aid": "32283",
-    "fx": "4459707",
-    "lg": "Ethiopia Premier League"
+    "hid": "19113",
+    "aid": "13825",
+    "fx": "4472838",
+    "lg": "Oman Professional League"
    }
   },
   "11": {
