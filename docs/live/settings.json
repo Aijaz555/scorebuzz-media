@@ -516,6 +516,50 @@
     "lg": "Football"
    }
   },
+  "9": {
+   "league": "ncaab",
+   "event": "401911216",
+   "note": "George Washington Revolutionaries vs Utah State Aggies, 2026-12-21T23:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "George Washington have won six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-2",
+       "a": "11-1"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "W6",
+       "a": "W4"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LWWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Six wins in a row",
+     "can the Utah State stop it?"
+    ]
+   }
+  },
   "10": {
    "league": "ncaaf",
    "event": "401874408",
@@ -752,19 +796,6 @@
      "9th v 11th",
      "1 point apart"
     ]
-   }
-  },
-  "15": {
-   "league": "sb19257",
-   "event": "7511237",
-   "note": "P17 FC vs Gold Devils, 2026-12-21T20:05:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "",
-    "aid": "",
-    "fx": "",
-    "lg": "Football"
    }
   },
   "16": {
