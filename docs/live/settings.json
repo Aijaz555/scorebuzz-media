@@ -74,49 +74,6 @@
   }
  },
  "slots": {
-  "4": {
-   "league": "nfl",
-   "event": "401873138",
-   "note": "Minnesota Vikings vs Detroit Lions, 2026-12-21T01:20:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Vikings 10-3, Lions 10-3",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-3",
-       "a": "10-3"
-      },
-      {
-       "k": "National Football seed",
-       "h": "6th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "WWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "10-3 v 10-3",
-     "5th v 6th in the National Football"
-    ]
-   }
-  },
   "5": {
    "league": "nba",
    "event": null,
