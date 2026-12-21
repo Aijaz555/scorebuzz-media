@@ -2464,3 +2464,5 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
 - 21 Dec 2026 03:41 UTC run: 1b nothing due. Planner: no actions (nothing new tonight). Stopped after the final: 6 Celtics-Pistons 03:44 (~2 min), 8 Avalanche-Kraken 03:48 (~3 min, OT), 4 Vikings-Lions 04:20 (~3 min).
   Streamcheck: 4, 8 matchups right (thumbnails), 5 NBA board and 17 NHL board right, main Clippers-Pacers right (tracker + full layout). Main thumbnails (7qLKikA0l6c, 2Rg0PREGrqU, CNQU2iWPLl0) not re-sent: main API quota out until ~08:00 UTC. No pre-checks due, no bumps, no restarts.
   Live at 04:21: main 3 (5 NBA board, 17 NHL board, ScoreBuzz Main Clippers-Pacers), Extra 0.
+- 21 Dec 2026 04:41 UTC run: 1b nothing due. Planner: no actions; freed slot 17 (NHL board, all NHL final, already offline). Streamcheck on real frames: 5 NBA board right, main Clippers-Pacers right (3D court + full layout). Main thumbnails still not re-sent (quota out to ~08:00 UTC). No pre-checks due, no bumps, no restarts; Clippers-Pacers still in play at 05:29 (next run's end watch stops it).
+  Live at 05:29: main 2 (5 NBA board, ScoreBuzz Main Clippers-Pacers), Extra 0.
