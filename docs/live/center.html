@@ -272,7 +272,7 @@ function sbTick(t, stats) {
   if (SB.seen[key]) return; SB.seen[key] = 1;
   const T = t.side === 'away' ? R.a : t.side === 'home' ? R.h : '', who = t.player ? `${t.player} (${T})` : T;
   const text = t.state === 'goal' ? `Goal! ${R.h} ${sc.home || 0}, ${R.a} ${sc.away || 0}. ${who}.` : `${tx[1]}${who ? ', ' + who : ''}.`;
-  SB.lines.push({ text, time: { displayValue: (min != null ? min : '') + "'" }, play: { type: { type: tx[0] }, team: { displayName: T } }, _goal: t.state === 'goal', _side: t.side });
+  SB.lines.push({ _sc: [+sc.home || 0, +sc.away || 0], text, time: { displayValue: (min != null ? min : '') + "'" }, play: { type: { type: tx[0] }, team: { displayName: T } }, _goal: t.state === 'goal', _side: t.side });
   if (SB.lines.length > 40) SB.lines.shift();
 }
 addEventListener('message', (e) => { try { if (!/(^|\.)scorebuzz\.net$/.test(new URL(e.origin).hostname)) return; } catch { return; }
@@ -387,6 +387,7 @@ function footPlays(s, H, A) {
   let h = 0, a = 0; const nm = (x) => String(x || '').toLowerCase();
   return (s.commentary || []).filter((x) => x.text && x.time?.displayValue).map((x) => {
     const m = /^(?:Goal!|Own Goal)[^.]*?(\d+),[^.]*?(\d+)\./.exec(x.text) || /(?:ends|Half), [^.]*?(\d+), [^.]*?(\d+)\./.exec(x.text); if (m) { h = +m[1]; a = +m[2]; }
+    if (Array.isArray(x._sc)) { h = Math.max(h, x._sc[0]); a = Math.max(a, x._sc[1]); }      // our own feed's lines carry the score at that moment (21 Dec 2026: a corner after a goal showed 0-0)
     /* the line names the player's club in brackets ("X (Cruz Azul) wins a free kick"): that is the team the play belongs to, ahead of the feed's team field (the fouling side) */
     const br = nm((/\(([^)]+)\)/.exec(x.text) || [])[1]), byTxt = br && [H, A].find((T) => [T.full, T.nick, T.name].filter(Boolean).some((n) => nm(n) === br));
     const tn = nm(x.play?.team?.displayName), tid = byTxt ? byTxt.id : x.play?.team?.id ? String(x.play.team.id) : tn && tn === nm(H.full) ? H.id : tn && tn === nm(A.full) ? A.id : '';
@@ -732,7 +733,7 @@ function render(s, sb) {
   ${side(R, L, 'a')}
   <div class="bot">${evs.map((e) => gameCell(e, e.id === c.id)).join('')}<div class="sub"><div class="bz">Score<b>Buzz</b><span>scorebuzz.net</span></div><div class="btn">SUBSCRIBE</div></div></div>`;
   if (SBL() && !trkUrl) { sbFrame(); if (trkF) trkF.parentNode.style.display = 'none'; } else placeTracker(ST?.trk ? '' : trkUrl || trkUrlPre, !trkUrl && !!trkUrlPre);      // a report covers the tracker box: the site layer hides (its page stays loaded)
-  trackerChip(trkUrl && !trkOnly && FOOT() && !ST?.trk ? { H, A, clk } : null);
+  trackerChip(trkUrl && !trkOnly && FOOT() && !SBL() && !ST?.trk ? { H, A, clk } : null);      // the 2D TV tracker (our feed) has its own score bar: no chip over it (21 Dec 2026)
   if (VOICE && !FOOT()) commentary(all, H, A, per, pre, fin);
 }
 // ---- DEMO: spoken commentary (&voice=1). Turns each new play into a short line and reads it with the browser's own voice. ----
