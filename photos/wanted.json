@@ -6,33 +6,15 @@
   "country": "Spain"
  },
  {
-  "slug": "mapei-stadium",
-  "name": "Mapei Stadium",
-  "city": "Reggio Emilia",
-  "country": "Italy"
- },
- {
   "slug": "new-balance-arena",
   "name": "New Balance Arena",
   "city": "Bergamo",
   "country": "Italy"
  },
  {
-  "slug": "red-bull-arena",
-  "name": "Red Bull Arena",
-  "city": "Leipzig",
-  "country": "Germany"
- },
- {
   "slug": "reliant-stadium",
   "name": "Reliant Stadium",
   "city": "Houston",
-  "country": "USA"
- },
- {
-  "slug": "independence-stadium",
-  "name": "Independence Stadium",
-  "city": "Shreveport",
   "country": "USA"
  },
  {
@@ -42,10 +24,16 @@
   "country": ""
  },
  {
-  "slug": "grand-casino-arena",
-  "name": "Grand Casino Arena",
-  "city": "Saint Paul",
+  "slug": "xfinity-mobile-arena",
+  "name": "Xfinity Mobile Arena",
+  "city": "Philadelphia",
   "country": "USA"
+ },
+ {
+  "slug": "mortgage-matchup-center",
+  "name": "Mortgage Matchup Center",
+  "city": "Phoenix",
+  "country": ""
  },
  {
   "slug": "psd-bank-dome",
@@ -54,15 +42,15 @@
   "country": "Germany"
  },
  {
-  "slug": "xfinity-mobile-arena",
-  "name": "Xfinity Mobile Arena",
-  "city": "Philadelphia",
-  "country": "USA"
- },
- {
   "slug": "benchmark-international-arena",
   "name": "Benchmark International Arena",
   "city": "Tampa",
+  "country": "USA"
+ },
+ {
+  "slug": "grand-casino-arena",
+  "name": "Grand Casino Arena",
+  "city": "Saint Paul",
   "country": "USA"
  }
 ]
