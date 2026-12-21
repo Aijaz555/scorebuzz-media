@@ -316,6 +316,45 @@
     ]
    }
   },
+  "7": {
+   "league": "ncaab",
+   "event": "401913533",
+   "note": "Missouri Tigers vs Illinois Fighting Illini, 2026-12-21T00:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Illinois have won eight in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-5",
+       "a": "10-1"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "16th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "L4",
+       "a": "W8"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Eight wins in a row",
+     "can the Missouri stop it?"
+    ]
+   }
+  },
   "8": {
    "league": "nhl",
    "event": "401892977",
@@ -658,100 +697,40 @@
    }
   },
   "15": {
-   "league": "nhl",
-   "event": "401892973",
-   "note": "Winnipeg Jets vs Dallas Stars, 2026-12-20T22:00:00Z",
+   "league": "pwhl",
+   "event": "401935280",
+   "note": "Seattle Torrent vs Vegas Vanguards, 2026-12-21T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: WPG leads series 2-1",
+    "tag": "Top of the West",
+    "strap": "0th v 0th in the West",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "18-14-5",
-       "a": "20-12-2"
+       "h": "",
+       "a": ""
       },
       {
        "k": "West seed",
-       "h": "9th",
-       "a": "7th"
+       "h": "0th",
+       "a": "0th"
       },
       {
        "k": "Streak",
        "h": "W2",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-5-1",
-       "a": "5-5-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "WWLLL"
+       "a": "L1"
       }
-     ],
-     "note": "Season series: WPG leads series 2-1"
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "Top of the West",
     "headline": [
-     "Meeting four",
-     "WPG leads series 2-1"
-    ]
-   }
-  },
-  "20": {
-   "league": "nhl",
-   "event": "401892971",
-   "note": "Detroit Red Wings vs Tampa Bay Lightning, 2026-12-20T22:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: Series tied 1-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-18-5",
-       "a": "20-11-4"
-      },
-      {
-       "k": "East seed",
-       "h": "16th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-6-2",
-       "a": "5-3-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWL",
-       "a": "LWLWW"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "tied 1-1"
+     "0th v 0th",
+     "in the West"
     ]
    }
   }
