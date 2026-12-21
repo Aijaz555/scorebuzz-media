@@ -2513,3 +2513,6 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
 - Player photos: the page shows /img/darts/<goalserve player id>.jpg when it exists (initials until then). No licensed darts
   photo source yet (Goalserve has none, ESPN does not cover darts); photos must come from the owner with rights to use them.
 - Throw-by-throw panel (?sim=1 demo) waits for a paid visit feed (Sportradar or Statorium).
+- 21 Dec 15:21 UTC: Slot 19 darts went live on main, https://www.youtube.com/watch?v=LKr5pumoQgg (planned 9 h; thumbnail
+  set via live_thumbs, which uses the main-channel token; set-thumbnail.yml gets 403 for main videos). The slot note must start
+  with the title's words ("PDC World Darts Championship, <ISO>") or yt_golive does not find the broadcast.
