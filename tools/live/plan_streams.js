@@ -145,11 +145,15 @@ async function games(extra) {
   const file = process.argv[2];
   if (!file) { console.error('usage: node tools/live/plan_streams.js projects.json [--write]'); process.exit(1); }
   const raw = JSON.parse(fs.readFileSync(file, 'utf8'));
-  const projects = (Array.isArray(raw) ? raw : raw.projects || []).map((p) => {
+  const keyed = (Array.isArray(raw) ? raw : raw.projects || []).map((p) => {
     const m = /^slot\s*(\d+)$/i.exec(String(p.name).trim());
     const key = /^scorebuzz main$/i.test(String(p.name).trim()) ? 'main' : m ? m[1] : null;
     return key ? { ...p, key } : null;
-  }).filter(Boolean)
+  }).filter(Boolean);
+  // 21 Dec 2026: manualSlots projects still hold a place on their YouTube channel (the darts board on Slot 19 made main 11 live
+  // and YouTube refused Athletic-Betis), so the per-channel count below includes them
+  const manualP = keyed.filter((p) => ((settings.streams || {}).manualSlots || []).map(String).includes(p.key));
+  const projects = keyed
     // streams.manualSlots: projects run by hand (owner, 7 Dec 2026: vertical-canvas test with "Disable Auto-start" on Slot 1).
     // The planner neither assigns, starts, stops nor cancels them; the end watch still stops them after the final whistle.
     .filter((p) => !((settings.streams || {}).manualSlots || []).map(String).includes(p.key));
@@ -330,7 +334,8 @@ async function games(extra) {
   const busyP = (q) => q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0;
   const chAdded = new Map(), usAdded = new Map();
   const restartIds = () => new Set(actions.filter((x) => x.type === 'restart').map((x) => x.projectId));
-  const onCh = (c) => projects.filter((q) => chOf(q.key) === c && !stopped.has(q.id) && !gone.has(q.id) && (busyP(q) || restartIds().has(q.id)));
+  const onCh = (c) => projects.filter((q) => chOf(q.key) === c && !stopped.has(q.id) && !gone.has(q.id) && (busyP(q) || restartIds().has(q.id)))
+    .concat(manualP.filter((q) => chOf(q.key) === c && busyP(q)));
   const chUsed = (c) => onCh(c).length + (chAdded.get(c) || 0);
   const isUS = (lg) => !feed.LEAGUES[lg]?.soccer;
   const usUsed = (c) => onCh(c).filter((q) => isUS(getA(q.key)?.league || '')).length + (usAdded.get(c) || 0);
