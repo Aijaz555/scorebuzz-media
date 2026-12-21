@@ -2869,36 +2869,6 @@
   "reason": "ok (contrast 60)",
   "at": "2026-12-20T20:57:38+00:00"
  },
- "401910153": {
-  "slot": "3",
-  "league": "nba",
-  "game": "Heat v Kings",
-  "url": "https://scorebuzz.net/basketball/nba/heat-vs-kings-401910153/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 75)",
-  "at": "2026-12-20T23:47:28+00:00"
- },
- "401910152": {
-  "slot": "6",
-  "league": "nba",
-  "game": "Cavaliers v Jazz",
-  "url": "https://scorebuzz.net/basketball/nba/cavaliers-vs-jazz-401910152/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 75)",
-  "at": "2026-12-20T23:47:33+00:00"
- },
- "401892973": {
-  "slot": "15",
-  "league": "nhl",
-  "game": "Jets v Stars",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/jets-vs-stars-401892973/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 69)",
-  "at": "2026-12-20T23:47:38+00:00"
- },
  "401873135": {
   "slot": "16",
   "league": "nfl",
@@ -2909,16 +2879,6 @@
   "reason": "ok (contrast 60)",
   "at": "2026-12-20T23:47:44+00:00"
  },
- "401873137": {
-  "slot": "17",
-  "league": "nfl",
-  "game": "Raiders v Broncos",
-  "url": "https://scorebuzz.net/american-football/nfl/raiders-vs-broncos-401873137/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 60)",
-  "at": "2026-12-20T23:47:50+00:00"
- },
  "401873136": {
   "slot": "18",
   "league": "nfl",
@@ -2928,26 +2888,6 @@
   "status": "ok",
   "reason": "ok (contrast 60)",
   "at": "2026-12-20T23:47:56+00:00"
- },
- "401892971": {
-  "slot": "20",
-  "league": "nhl",
-  "game": "Red Wings v Lightning",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/red-wings-vs-lightning-401892971/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 69)",
-  "at": "2026-12-20T23:48:01+00:00"
- },
- "401892972": {
-  "slot": "pin",
-  "league": "nhl",
-  "game": "Sabres v Kings",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/sabres-vs-kings-401892972/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 68)",
-  "at": "2026-12-20T23:48:06+00:00"
  },
  "401910154": {
   "slot": "1",
@@ -2998,5 +2938,65 @@
   "status": "ok",
   "reason": "ok (contrast 80)",
   "at": "2026-12-21T00:12:39+00:00"
+ },
+ "401910153": {
+  "slot": "3",
+  "league": "nba",
+  "game": "Heat v Kings",
+  "url": "https://scorebuzz.net/basketball/nba/heat-vs-kings-401910153/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 74)",
+  "at": "2026-12-21T00:20:51+00:00"
+ },
+ "401910152": {
+  "slot": "6",
+  "league": "nba",
+  "game": "Cavaliers v Jazz",
+  "url": "https://scorebuzz.net/basketball/nba/cavaliers-vs-jazz-401910152/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 75)",
+  "at": "2026-12-21T00:20:56+00:00"
+ },
+ "401892973": {
+  "slot": "15",
+  "league": "nhl",
+  "game": "Jets v Stars",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/jets-vs-stars-401892973/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-21T00:21:01+00:00"
+ },
+ "401873137": {
+  "slot": "17",
+  "league": "nfl",
+  "game": "Raiders v Broncos",
+  "url": "https://scorebuzz.net/american-football/nfl/raiders-vs-broncos-401873137/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 60)",
+  "at": "2026-12-21T00:21:07+00:00"
+ },
+ "401892971": {
+  "slot": "20",
+  "league": "nhl",
+  "game": "Red Wings v Lightning",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/red-wings-vs-lightning-401892971/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 84)",
+  "at": "2026-12-21T00:21:12+00:00"
+ },
+ "401892972": {
+  "slot": "pin",
+  "league": "nhl",
+  "game": "Sabres v Kings",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/sabres-vs-kings-401892972/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 84)",
+  "at": "2026-12-21T00:21:17+00:00"
  }
 }
