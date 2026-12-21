@@ -405,17 +405,48 @@
     "lg": "Jamaica Premier League"
    }
   },
-  "8": {
-   "league": "sb2491",
-   "event": "7524083",
-   "note": "Tevragh-Zeina vs Kaedi, 2026-12-21T19:50:00Z",
+  "7": {
+   "league": "ncaab",
+   "event": "401909692",
+   "note": "Duke Blue Devils vs Texas Tech Red Raiders, 2026-12-22T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "12897",
-    "aid": "28810",
-    "fx": "4478875",
-    "lg": "Football"
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Duke have won seven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-2",
+       "a": "9-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "W7",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "WWWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Seven wins in a row",
+     "can the Texas Tech stop it?"
+    ]
    }
   },
   "9": {
