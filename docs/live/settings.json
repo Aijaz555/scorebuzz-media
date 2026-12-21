@@ -751,13 +751,6 @@
    "note": "NHL all games, Monday, December 21",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "12": {
-   "league": "ncaaf",
-   "event": "401874407",
-   "note": "Middle Tennessee Blue Raiders vs App State Mountaineers, 2026-12-21T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0
-  },
   "13": {
    "league": "epl",
    "event": "401879202",
@@ -1204,6 +1197,19 @@
    "event": "all",
    "note": "PDC World Darts Championship, 2026-12-21T15:05:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "20": {
+   "league": "sb37762",
+   "event": "7432583",
+   "note": "O Elvas CAD vs Malveira, 2026-12-21T19:45:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "14391",
+    "aid": "23681",
+    "fx": "4428036",
+    "lg": "Football"
+   }
   }
  },
  "fit": {
