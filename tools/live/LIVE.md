@@ -2456,3 +2456,8 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Stopped ~0-3 min after the final: 6 Cavaliers-Jazz 01:45, ScoreBuzz Main Sabres-Kings 01:53, 1 Hawks-Thunder and 10 Pelicans-Spurs 02:31.
   Thumbnails: 6, 20 (at start, job ok), main ~1 min after live. Streamcheck: 1, 2, 4, 5 (board, real frame), 7, 8, 9, 10, 14, 15, 17, main matchups right (thumbnails). No pre-checks due, no bumps.
   FOR THE 02:41 RUN: precheck ScoreBuzz Main Clippers-Pacers (KO 03:00). While goLiveOut main runs (to 08:00 UTC), keep main games off manual slots.
+- 21 Dec 2026 02:41 UTC run: 1b DUE slot 2 Oilers-Ducks was already live since 23:50; yt_golive job 02:42 failed on "exceeded your quota" (main API quota still out). Planner: no actions all run (nothing new left tonight).
+  Stopped ~3 min after the final: 9 Devils-Predators and 15 Torrent-Vanguards 02:45, 2 Oilers-Ducks and 14 Islanders-Rangers 02:52, 7 Missouri-Illinois 03:10, 20 Bucks-Warriors 03:29.
+  MAIN-CHANNEL THUMBNAILS NOT SET: the live_thumbs runs of 01:47 and 02:31 "succeeded" but YouTube refused 2TW6jTkdi1s (6), ZiBKIswLL6U (20), CNQU2iWPLl0 (main) ("not properly authorized" / "exceeded your quota"); not in done.json. Not re-sent this run (quota out until ~08:00 UTC); a later run can send them once the quota is back.
+  Streamcheck on real frames: 6 Celtics-Pistons and 20 Bucks-Warriors (tracker + full layout), main Clippers-Pacers (pre-game, tip-off countdown), 5 NBA board and 17 NHL board right; 2, 4, 7, 8, 14 matchups right (thumbnails). No pre-checks due, no bumps, no restarts.
+  Live at 03:29: main 4 (5 NBA board, 6 Celtics-Pistons, 17 NHL board, ScoreBuzz Main Clippers-Pacers), Extra 2 (4 Vikings-Lions, 8 Avalanche-Kraken).
