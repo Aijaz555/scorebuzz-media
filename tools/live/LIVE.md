@@ -2508,6 +2508,7 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Precheck Slots 20, 5, 15 ok. End watch stopped 2, 8, 11, 14, 15 at 15:05 (9 had ended); re-plan: 15 LUSAIL-AL GHARAFA and 2 AL MUHARRAQ-AL AHLI MANAMA (manual) now (main),
   14 TMT-COLLEY STARS 16:00 (main), 8 WOLFSBURG W-UNION BERLIN W and 9 AL ITTIHAD-AL SHABAB 16:32 (Extra). Thumbnails 20, 12, 5, 15, 2, 7. 10 secondary skipped (channels full).
   FOR THE 15:42 RUN: BACKUP GO-LIVE FOR SLOTS 12 (NCAAF) AND 2 AT 15:45 (both KO 16:00).
+- 21 Dec 2026 15:42 UTC run: 1b DUE (Slots 1, 3, 10, 19 already live). First yt_golive run's main job hung at checkout (cancelled); re-run put Slots 2 Al Muharraq-Al Ahli Manama and 12 Middle Tennessee-App State live 15:48 (KO 16:00). Planner: no actions at first. Streamcheck Slots 1, 3, 5-7, 10, 15, 17, 19, 20 matchups right. Prechecks 7, 14 ok. End watch stopped 17 Mumbai City-Inter Kashi 15:56, 1 Safa Baku-Qarabag and 3 Mardin-Pendikspor 16:02 (~3 min after FT); re-plan: 1 Univ. Craiova-Otelul (Extra, manual) sched 17:00:20, 17 Miami-SC Upstate (NCAAB, Extra) 17:31:40. Thumbnails 14 (16:03), 4, 8 (16:35), 9 (16:36).
 
 ## Darts (21 Dec 2026)
 - Owner: "start a live stream on darts". app.html: a slot with league "darts" shows https://scorebuzz.net/demo/darts-stream/?stream=1
