@@ -1,54 +1,4 @@
 {
- "401861187": {
-  "slot": "7",
-  "league": "unl",
-  "game": "North Macedonia v Slovenia",
-  "url": "https://scorebuzz.net/football/uefa-nations-league/north-macedonia-vs-slovenia-401861187/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 39)",
-  "at": "2026-11-16T21:33:13+00:00"
- },
- "401861186": {
-  "slot": "8",
-  "league": "unl",
-  "game": "Switzerland v Scotland",
-  "url": "https://scorebuzz.net/football/uefa-nations-league/switzerland-vs-scotland-401861186/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 36)",
-  "at": "2026-11-16T21:33:16+00:00"
- },
- "401909994": {
-  "slot": "1",
-  "league": "nba",
-  "game": "Celtics v Magic",
-  "url": "https://scorebuzz.net/basketball/nba/celtics-vs-magic-401909994/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 64)",
-  "at": "2026-11-17T02:19:48+00:00"
- },
- "401909995": {
-  "slot": "3",
-  "league": "nba",
-  "game": "Cavaliers v Bulls",
-  "url": "https://scorebuzz.net/basketball/nba/cavaliers-vs-bulls-401909995/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 66)",
-  "at": "2026-11-17T02:19:55+00:00"
- },
- "401909996": {
-  "slot": "4",
-  "league": "nba",
-  "game": "Wizards v Grizzlies",
-  "url": "https://scorebuzz.net/basketball/nba/wizards-vs-grizzlies-401909996/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 64)",
-  "at": "2026-11-17T02:19:59+00:00"
- },
  "401909997": {
   "slot": "2",
   "league": "nba",
@@ -2998,5 +2948,55 @@
   "status": "ok",
   "reason": "ok (contrast 68)",
   "at": "2026-12-20T23:48:06+00:00"
+ },
+ "401910154": {
+  "slot": "1",
+  "league": "nba",
+  "game": "Hawks v Thunder",
+  "url": "https://scorebuzz.net/basketball/nba/hawks-vs-thunder-401910154/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 80)",
+  "at": "2026-12-21T00:12:23+00:00"
+ },
+ "401892976": {
+  "slot": "2",
+  "league": "nhl",
+  "game": "Oilers v Ducks",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/oilers-vs-ducks-401892976/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-21T00:12:28+00:00"
+ },
+ "401892974": {
+  "slot": "9",
+  "league": "nhl",
+  "game": "Devils v Predators",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/devils-vs-predators-401892974/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 80)",
+  "at": "2026-12-21T00:12:32+00:00"
+ },
+ "401910155": {
+  "slot": "10",
+  "league": "nba",
+  "game": "Pelicans v Spurs",
+  "url": "https://scorebuzz.net/basketball/nba/pelicans-vs-spurs-401910155/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-21T00:12:36+00:00"
+ },
+ "401892975": {
+  "slot": "14",
+  "league": "nhl",
+  "game": "Islanders v Rangers",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/islanders-vs-rangers-401892975/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 80)",
+  "at": "2026-12-21T00:12:39+00:00"
  }
 }
