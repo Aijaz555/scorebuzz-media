@@ -99,7 +99,7 @@
  "401841339": {
   "day": "2026-12-03",
   "made": 1796312772,
-  "skipped": "narration wrong in the 'Every shot' scene (1:39-1:52): voice and caption say 'Atlético-MG had 14, 4 on target, and scored with 2 of them' but Atlético-MG scored 1 (Bahia 2-1 Atlético-MG; the 2 goals were Bahia's). Same builder fault as 401879217 and 401841340: the 'scored with N of them' clause is attached to the wrong team. Score, thumbnail and the shot map panel (Bahia 12 shots/2 goals, Atlético-MG 14/1) were correct."
+  "skipped": "narration wrong in the 'Every shot' scene (1:39-1:52): voice and caption say 'Atl\u00e9tico-MG had 14, 4 on target, and scored with 2 of them' but Atl\u00e9tico-MG scored 1 (Bahia 2-1 Atl\u00e9tico-MG; the 2 goals were Bahia's). Same builder fault as 401879217 and 401841340: the 'scored with N of them' clause is attached to the wrong team. Score, thumbnail and the shot map panel (Bahia 12 shots/2 goals, Atl\u00e9tico-MG 14/1) were correct."
  },
  "401841344": {
   "day": "2026-12-03",
@@ -154,7 +154,7 @@
  "401879213": {
   "day": "2026-12-05",
   "made": 1796481405,
-  "skipped": "clipped text in the goal scene (0:39-0:52, Moisés Caicedo 17'): the 'Assist: Pedro Neto' line is cut off behind the CHE 1-0 LIV score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere."
+  "skipped": "clipped text in the goal scene (0:39-0:52, Mois\u00e9s Caicedo 17'): the 'Assist: Pedro Neto' line is cut off behind the CHE 1-0 LIV score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere."
  },
  "401880114": {
   "day": "2026-12-05",
@@ -163,7 +163,7 @@
  "401880123": {
   "day": "2026-12-05",
   "made": 1796481419,
-  "skipped": "clipped text in the goal scene (0:38-0:51, Eom Ji-Sung 4'): the 'Assist: Stephen Eustáquio' line is cut off behind the BRC 0-1 SWA score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere."
+  "skipped": "clipped text in the goal scene (0:38-0:51, Eom Ji-Sung 4'): the 'Assist: Stephen Eust\u00e1quio' line is cut off behind the BRC 0-1 SWA score box because the three tags (Header / Centre of the area / From a corner) wrap onto two rows. Same layout fault as 401884718 and 401841344 (tools/recap/recap.html line 93 draws the assist at a fixed height). Score, thumbnail, opening scene and shot map checked correct against ESPN. Not published anywhere."
  },
  "401880119": {
   "day": "2026-12-05",
@@ -303,7 +303,7 @@
  "401882849": {
   "day": "2026-12-09",
   "made": 1796851112,
-  "skipped": "'Goal: Aymeric Laporte 73'' scene (1:29-1:42): on the goal card the line 'Assist: Álex Berenguer' is overlapped by the 'RAY 0-4 ATH' score bar (lower half of the text hidden) for most of the scene; the three tags (Header, Centre of the area, From a corner) wrap to two rows and push the assist line under the bar. Score, thumbnail and shot map (15/9 shots, 0/5 goals) were right."
+  "skipped": "'Goal: Aymeric Laporte 73'' scene (1:29-1:42): on the goal card the line 'Assist: \u00c1lex Berenguer' is overlapped by the 'RAY 0-4 ATH' score bar (lower half of the text hidden) for most of the scene; the three tags (Header, Centre of the area, From a corner) wrap to two rows and push the assist line under the bar. Score, thumbnail and shot map (15/9 shots, 0/5 goals) were right."
  },
  "401880104": {
   "day": "2026-12-09",
@@ -355,7 +355,7 @@
  "401915495": {
   "day": "2026-12-10",
   "made": 1796932361,
-  "skipped": "'Goal: Hugo Álvarez 70'' scene (0:48-1:02): on the goal card the line 'Assist: Pablo Durán' is overlapped by the 'OLM 0-1 CEL' score bar (lower half of the text hidden); the three tags (Right foot, Centre of the area, Through ball) wrap to two rows and push the assist line into the bar. Not published anywhere (Marseille 1-1 Celta Vigo)."
+  "skipped": "'Goal: Hugo \u00c1lvarez 70'' scene (0:48-1:02): on the goal card the line 'Assist: Pablo Dur\u00e1n' is overlapped by the 'OLM 0-1 CEL' score bar (lower half of the text hidden); the three tags (Right foot, Centre of the area, Through ball) wrap to two rows and push the assist line into the bar. Not published anywhere (Marseille 1-1 Celta Vigo)."
  },
  "401915498": {
   "day": "2026-12-10",
@@ -378,7 +378,7 @@
  "401915496": {
   "day": "2026-12-10",
   "made": 1796933666,
-  "skipped": "'Goal: Jørgen Strand Larsen 16'' scene (0:41-0:54): on the goal card the line 'Assist: Quinten Timber' is overlapped by the 'JAG 0-1 CRY' score bar (lower half of the text hidden); the three tags (Left foot, Centre of the area, From a corner) wrap to two rows and push the assist line into the bar. Score, shot map (9 and 9) and thumbnail were right. Not published anywhere (Jagiellonia Bialystok 2-2 Crystal Palace)."
+  "skipped": "'Goal: J\u00f8rgen Strand Larsen 16'' scene (0:41-0:54): on the goal card the line 'Assist: Quinten Timber' is overlapped by the 'JAG 0-1 CRY' score bar (lower half of the text hidden); the three tags (Left foot, Centre of the area, From a corner) wrap to two rows and push the assist line into the bar. Score, shot map (9 and 9) and thumbnail were right. Not published anywhere (Jagiellonia Bialystok 2-2 Crystal Palace)."
  },
  "401915511": {
   "day": "2026-12-10",
@@ -447,7 +447,7 @@
  "401876375": {
   "day": "2026-12-11",
   "made": 1797025851,
-  "skipped": "'Every shot' scene (1:25-1:36): the panel shows Toulouse 17 shots, but ESPN's boxscore has 16 (the caption and 'The numbers' scene say 16); the 79' Christ Tapé own goal appears to be counted as a Toulouse shot. Also 'How the match flowed' (0:28-0:39): on the '79' Tapé 1-1' label the goal marker sits over the text. Title score (1-1 FT), thumbnail, goal cards and the other scenes were correct."
+  "skipped": "'Every shot' scene (1:25-1:36): the panel shows Toulouse 17 shots, but ESPN's boxscore has 16 (the caption and 'The numbers' scene say 16); the 79' Christ Tap\u00e9 own goal appears to be counted as a Toulouse shot. Also 'How the match flowed' (0:28-0:39): on the '79' Tap\u00e9 1-1' label the goal marker sits over the text. Title score (1-1 FT), thumbnail, goal cards and the other scenes were correct."
  },
  "401882773": {
   "day": "2026-12-11",
@@ -546,7 +546,7 @@
  "401880092": {
   "day": "2026-12-12",
   "made": 1797099361,
-  "skipped": "'How the match flowed' scene (0:26-0:37): the three goal labels above the chart, '20' Ayew 1-0', '22' Brereton Díaz 2-0' and '35' Ayew 3-0', are drawn on top of each other and cannot be read (goals 2 and 15 minutes apart; same builder defect as 401880098). Rest of the video checked fine. Not published anywhere (Sheffield United 3-0 Burnley)."
+  "skipped": "'How the match flowed' scene (0:26-0:37): the three goal labels above the chart, '20' Ayew 1-0', '22' Brereton D\u00edaz 2-0' and '35' Ayew 3-0', are drawn on top of each other and cannot be read (goals 2 and 15 minutes apart; same builder defect as 401880098). Rest of the video checked fine. Not published anywhere (Sheffield United 3-0 Burnley)."
  },
  "401876370": {
   "day": "2026-12-12",
@@ -583,7 +583,7 @@
  "401884705": {
   "day": "2026-12-12",
   "made": 1797107275,
-  "skipped": "'How the match flowed' scene (0:29-0:41): the goal label under the chart, '79' Maluze 2-2', has its marker dot drawn on top of the score, so '2-2' cannot be read (same builder defect as 401880095), and the legend top right is cut off at the edge of the frame: it reads 'EINTRACHT' with 'FRANKFURT' clipped; Frankfurt's near-black bars are also hard to see on the dark background. Title score (2-2 FT), thumbnail, goal scenes and shot map (18 / 23 shots, 2 goals each) match ESPN. Not published anywhere (Borussia Mönchengladbach 2-2 Eintracht Frankfurt)."
+  "skipped": "'How the match flowed' scene (0:29-0:41): the goal label under the chart, '79' Maluze 2-2', has its marker dot drawn on top of the score, so '2-2' cannot be read (same builder defect as 401880095), and the legend top right is cut off at the edge of the frame: it reads 'EINTRACHT' with 'FRANKFURT' clipped; Frankfurt's near-black bars are also hard to see on the dark background. Title score (2-2 FT), thumbnail, goal scenes and shot map (18 / 23 shots, 2 goals each) match ESPN. Not published anywhere (Borussia M\u00f6nchengladbach 2-2 Eintracht Frankfurt)."
  },
  "401875513": {
   "day": "2026-12-12",
@@ -593,7 +593,7 @@
  "401874821": {
   "day": "2026-12-12",
   "made": 1797112413,
-  "skipped": "'How the match flowed' scene (0:26-0:37): the goal labels above the chart, '70' Ramón 1-1' and '76' Valle 2-1', are drawn on top of each other and cannot be read, and the 76' marker dot covers part of the text (same builder defect as 401880098, 401878742, 401875513: labels of goals a few minutes apart collide). Title score (2-1 FT), thumbnail, goal scenes and shot map (15 / 12, 2 goals and 1) match ESPN. Not published anywhere."
+  "skipped": "'How the match flowed' scene (0:26-0:37): the goal labels above the chart, '70' Ram\u00f3n 1-1' and '76' Valle 2-1', are drawn on top of each other and cannot be read, and the 76' marker dot covers part of the text (same builder defect as 401880098, 401878742, 401875513: labels of goals a few minutes apart collide). Title score (2-1 FT), thumbnail, goal scenes and shot map (15 / 12, 2 goals and 1) match ESPN. Not published anywhere."
  },
  "401882775": {
   "day": "2026-12-12",
@@ -634,7 +634,7 @@
  "401875518": {
   "day": "2026-12-13",
   "made": 1797176652,
-  "skipped": "'How the match flowed' scene (0:27-0:38): the goal labels are drawn on top of each other and cannot be read: above the chart '25' Willumsson 2-0' runs into '31' Ondrejka 3-0', and below it '40' Zechiël 3-1', '45' Mármol 3-2' and '47' Hadj Moussa 3-3' are stacked on one spot (same builder defect as 401880098, 401875513, 401875514: labels of goals a few minutes apart collide; 11 goals here). Title score (6-5), thumbnail and ESPN final score agree; nothing else was published."
+  "skipped": "'How the match flowed' scene (0:27-0:38): the goal labels are drawn on top of each other and cannot be read: above the chart '25' Willumsson 2-0' runs into '31' Ondrejka 3-0', and below it '40' Zechi\u00ebl 3-1', '45' M\u00e1rmol 3-2' and '47' Hadj Moussa 3-3' are stacked on one spot (same builder defect as 401880098, 401875513, 401875514: labels of goals a few minutes apart collide; 11 goals here). Title score (6-5), thumbnail and ESPN final score agree; nothing else was published."
  },
  "401878745": {
   "day": "2026-12-13",
@@ -643,12 +643,12 @@
  "401874766": {
   "day": "2026-12-13",
   "made": 1797178627,
-  "skipped": "'How the match flowed' scene (0:27-0:38): the last goal label, '89' Martínez 3-3', is drawn to the left of its marker at the right edge of the chart so the marker dot covers the first digit of the score, and the label is still half faded-in when the scene ends (same builder defect as 401875514). Everything else checked out (score 3-3, shots 24 and 12 match ESPN). Not published anywhere."
+  "skipped": "'How the match flowed' scene (0:27-0:38): the last goal label, '89' Mart\u00ednez 3-3', is drawn to the left of its marker at the right edge of the chart so the marker dot covers the first digit of the score, and the label is still half faded-in when the scene ends (same builder defect as 401875514). Everything else checked out (score 3-3, shots 24 and 12 match ESPN). Not published anywhere."
  },
  "401878746": {
   "day": "2026-12-13",
   "made": 1797178640,
-  "skipped": "'How the match flowed' scene (0:26-0:37): the goal labels above the chart, '52' Ødegaard 2-1', '56' Guimarães 3-1' and '75' Ødegaard 4-1', are drawn on top of each other and cannot be read, and the 75' marker dot covers the score (same builder defect as 401875514, 401875518, 401880098). 'Every shot' scene (2:05-2:18): the voice and caption say 'AFC Bournemouth had 18, 3 on target, and scored with 4 of them' but Bournemouth scored 1 (the panel beside it correctly shows 18 shots, 1 goal; ESPN: 4-1): a wrong fact, spoken and on screen (same defect as 401875007). Not published anywhere."
+  "skipped": "'How the match flowed' scene (0:26-0:37): the goal labels above the chart, '52' \u00d8degaard 2-1', '56' Guimar\u00e3es 3-1' and '75' \u00d8degaard 4-1', are drawn on top of each other and cannot be read, and the 75' marker dot covers the score (same builder defect as 401875514, 401875518, 401880098). 'Every shot' scene (2:05-2:18): the voice and caption say 'AFC Bournemouth had 18, 3 on target, and scored with 4 of them' but Bournemouth scored 1 (the panel beside it correctly shows 18 shots, 1 goal; ESPN: 4-1): a wrong fact, spoken and on screen (same defect as 401875007). Not published anywhere."
  },
  "401878741": {
   "day": "2026-12-13",
@@ -728,7 +728,7 @@
  "401882769": {
   "day": "2026-12-13",
   "made": 1797200336,
-  "skipped": "'How the match flowed' scene (0:27-0:38): the goal labels '69' Güler 3-0' and '77' Júnior 4-0' are drawn on top of each other and cannot be read, and the marker dot of the 87' goal covers the '5-' of '87' Espí 5-0' at the right edge of the chart (same builder defect as 401884707, 401884702, 401875520: labels placed left of late-goal markers with no collision check). Everything else checked fine (score 5-0 official and completed, thumbnail, shot map 29/7 shots and 5/0 goals match ESPN). Not published anywhere."
+  "skipped": "'How the match flowed' scene (0:27-0:38): the goal labels '69' G\u00fcler 3-0' and '77' J\u00fanior 4-0' are drawn on top of each other and cannot be read, and the marker dot of the 87' goal covers the '5-' of '87' Esp\u00ed 5-0' at the right edge of the chart (same builder defect as 401884707, 401884702, 401875520: labels placed left of late-goal markers with no collision check). Everything else checked fine (score 5-0 official and completed, thumbnail, shot map 29/7 shots and 5/0 goals match ESPN). Not published anywhere."
  },
  "401938872": {
   "day": "2026-12-14",
@@ -742,7 +742,7 @@
  "401874783": {
   "day": "2026-12-14",
   "made": 1797284922,
-  "skipped": "Two scenes wrong, not published. 'How the match flowed' scene (0:26-0:37): the goal labels '77' Touré 1-1' and '87' Gatti 1-2' are drawn to the left of their markers near the right edge of the chart, so each marker dot covers the score in its label and it cannot be read (same builder defect as 401884702, 401875520, 401882769). 'Every shot' scene (1:27-1:39): the voice and caption say 'Monza had 5, 2 on target, and scored with 2 of them', but the panel beside it shows Monza 5 shots, 1 goal: Monza's second goal was Federico Gatti's own goal (87'), not a Monza shot (builder counts an own goal as one of the winner's shots in that line). Everything else checked out (official score 1-2, full time, thumbnail, shot totals 13 and 5 match ESPN)."
+  "skipped": "Two scenes wrong, not published. 'How the match flowed' scene (0:26-0:37): the goal labels '77' Tour\u00e9 1-1' and '87' Gatti 1-2' are drawn to the left of their markers near the right edge of the chart, so each marker dot covers the score in its label and it cannot be read (same builder defect as 401884702, 401875520, 401882769). 'Every shot' scene (1:27-1:39): the voice and caption say 'Monza had 5, 2 on target, and scored with 2 of them', but the panel beside it shows Monza 5 shots, 1 goal: Monza's second goal was Federico Gatti's own goal (87'), not a Monza shot (builder counts an own goal as one of the winner's shots in that line). Everything else checked out (official score 1-2, full time, thumbnail, shot totals 13 and 5 match ESPN)."
  },
  "401879205": {
   "day": "2026-12-14",
@@ -925,7 +925,7 @@
  "401874813": {
   "day": "2026-12-19",
   "made": 1797717142,
-  "skipped": "Two faults. (1) 'Every shot' scene (1:27-1:38): the shot map panel ends on AS Roma 12 shots, but ESPN's boxscore has AS Roma totalShots 13 (the voice and caption in the same scene say 'AS Roma had 13, 5 on target' and 'The numbers' scene shows 13, so the video contradicts itself); Juventus 16 shots, 3 goals is right. (2) 'How the match flowed' scene (0:27-0:38): the 79' Conceição 0-3 goal label below the chart is drawn to the left of its marker and the marker dot sits on top of the score, so it reads 'Conceição (dot)3' and the 0-3 cannot be read (same label fault as 401884699, 401879200). Title, thumbnail, score and other scenes were fine. Not published anywhere."
+  "skipped": "Two faults. (1) 'Every shot' scene (1:27-1:38): the shot map panel ends on AS Roma 12 shots, but ESPN's boxscore has AS Roma totalShots 13 (the voice and caption in the same scene say 'AS Roma had 13, 5 on target' and 'The numbers' scene shows 13, so the video contradicts itself); Juventus 16 shots, 3 goals is right. (2) 'How the match flowed' scene (0:27-0:38): the 79' Concei\u00e7\u00e3o 0-3 goal label below the chart is drawn to the left of its marker and the marker dot sits on top of the score, so it reads 'Concei\u00e7\u00e3o (dot)3' and the 0-3 cannot be read (same label fault as 401884699, 401879200). Title, thumbnail, score and other scenes were fine. Not published anywhere."
  },
  "401875510": {
   "day": "2026-12-19",
@@ -949,7 +949,7 @@
  "401882759": {
   "day": "2026-12-20",
   "made": 1797779838,
-  "skipped": "'How the match flowed' scene (0:26-0:37): the 50' Pedrosa 2-1 and 52' de Frutos 3-1 goal labels above the chart are drawn on top of each other into one unreadable smear, and the 82' Niño 2-3 label below the chart is drawn to the left of its marker with the marker dot on top of the score, so it reads '82' Niño (dot)2' (same label fault as 401882762, 401875506, 401874836). Score, thumbnail, shot map counts (17-17) and the rest checked fine against ESPN. Not published anywhere."
+  "skipped": "'How the match flowed' scene (0:26-0:37): the 50' Pedrosa 2-1 and 52' de Frutos 3-1 goal labels above the chart are drawn on top of each other into one unreadable smear, and the 82' Ni\u00f1o 2-3 label below the chart is drawn to the left of its marker with the marker dot on top of the score, so it reads '82' Ni\u00f1o (dot)2' (same label fault as 401882762, 401875506, 401874836). Score, thumbnail, shot map counts (17-17) and the rest checked fine against ESPN. Not published anywhere."
  },
  "401875509": {
   "day": "2026-12-20",
@@ -1018,12 +1018,12 @@
  "401882766": {
   "day": "2026-12-20",
   "made": 1797795583,
-  "skipped": "'How the match flowed' scene (0:26-0:37): the 71' Boyé marker dot above the chart is drawn on top of the end of the 59' Martínez 1-0 label, so it reads '59' Martínez 1-(dot)' and the 1-0 cannot be read (same label fault as 401875045, 401879198: goals close together). Everything else checked fine: thumbnail, score 2-0 official and full time, opening, half time 0-0, goal cards, shot map 18 shots/2 goals and 7 shots/0 goals matching ESPN totalShots, table. Not published anywhere."
+  "skipped": "'How the match flowed' scene (0:26-0:37): the 71' Boy\u00e9 marker dot above the chart is drawn on top of the end of the 59' Mart\u00ednez 1-0 label, so it reads '59' Mart\u00ednez 1-(dot)' and the 1-0 cannot be read (same label fault as 401875045, 401879198: goals close together). Everything else checked fine: thumbnail, score 2-0 official and full time, opening, half time 0-0, goal cards, shot map 18 shots/2 goals and 7 shots/0 goals matching ESPN totalShots, table. Not published anywhere."
  },
  "401884693": {
   "day": "2026-12-20",
   "made": 1797799340,
-  "skipped": "Two faults. (1) 'Every shot' scene (1:32-1:45): the voice and caption say 'Borussia Mönchengladbach had 22, 6 on target, and scored with 2 of them' but Gladbach scored 1 (Schalke scored 2): the build_recap.js 'shots' line hangs the winner's 'scored with N of them' on the away team when the home side wins with fewer shots (same fault as 401879204). (2) 'How the match flowed' scene (0:28-0:39): the 90'+4 Ayhan 2-1 winner has no marker or label on the chart (only 30' Hee-Chan 1-0 and 50' Kleindienst 1-1 are shown), and the legend 'BORUSSIA MÖNCHENGLADBACH' is cut off at the right edge of the frame. Score, thumbnail and shot counts (12 / 22) were right. Not published anywhere."
+  "skipped": "Two faults. (1) 'Every shot' scene (1:32-1:45): the voice and caption say 'Borussia M\u00f6nchengladbach had 22, 6 on target, and scored with 2 of them' but Gladbach scored 1 (Schalke scored 2): the build_recap.js 'shots' line hangs the winner's 'scored with N of them' on the away team when the home side wins with fewer shots (same fault as 401879204). (2) 'How the match flowed' scene (0:28-0:39): the 90'+4 Ayhan 2-1 winner has no marker or label on the chart (only 30' Hee-Chan 1-0 and 50' Kleindienst 1-1 are shown), and the legend 'BORUSSIA M\u00d6NCHENGLADBACH' is cut off at the right edge of the frame. Score, thumbnail and shot counts (12 / 22) were right. Not published anywhere."
  },
  "401875505": {
   "day": "2026-12-20",
@@ -1036,6 +1036,10 @@
  "401882763": {
   "day": "2026-12-20",
   "made": 1797804816,
-  "skipped": "'How the match flowed' scene (0:27-0:38): the 65' Mbappé 0-2 and 78' Bellingham 0-3 goal labels below the chart are drawn on top of each other into one unreadable smear, with the 78' marker dot on top of the text (same label fault as 401875045, 401882766: goals close together). Everything else checked fine: thumbnail, score 0-3 official and full time on ESPN, shot map 14 shots/0 goals and 14 shots/3 goals match ESPN totalShots, title has no 'highlights'. Not published anywhere."
+  "skipped": "'How the match flowed' scene (0:27-0:38): the 65' Mbapp\u00e9 0-2 and 78' Bellingham 0-3 goal labels below the chart are drawn on top of each other into one unreadable smear, with the 78' marker dot on top of the text (same label fault as 401875045, 401882766: goals close together). Everything else checked fine: thumbnail, score 0-3 official and full time on ESPN, shot map 14 shots/0 goals and 14 shots/3 goals match ESPN totalShots, title has no 'highlights'. Not published anywhere."
+ },
+ "401879202": {
+  "day": "2026-12-21",
+  "made": 1797891440
  }
 }
