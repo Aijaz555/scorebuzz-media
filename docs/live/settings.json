@@ -174,172 +174,45 @@
    }
   },
   "4": {
-   "league": "por",
-   "event": "401885362",
-   "note": "FC Famalicao vs FC Porto, 2026-12-21T20:45:00Z",
+   "league": "nfl",
+   "event": "401873139",
+   "note": "Kansas City Chiefs vs New England Patriots, 2026-12-22T01:15:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
    "angle": {
-    "tag": "Liga Portugal",
-    "strap": "10th v 1st in the Liga Portugal",
+    "tag": "NFL",
+    "strap": "Chiefs 9-4, Patriots 7-6",
     "mod": {
-     "type": "table",
-     "title": "Liga Portugal · as it stands",
-     "h": "12698",
-     "a": "437",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "437",
-       "n": "FC Porto",
-       "p": 14,
-       "gd": 25,
-       "gf": 34,
-       "pts": 40
+       "k": "Record",
+       "h": "9-4",
+       "a": "7-6"
       },
       {
-       "id": "1929",
-       "n": "Benfica",
-       "p": 14,
-       "gd": 29,
-       "gf": 41,
-       "pts": 37
+       "k": "American Football seed",
+       "h": "5th",
+       "a": "8th"
       },
       {
-       "id": "2250",
-       "n": "Sporting",
-       "p": 14,
-       "gd": 16,
-       "gf": 31,
-       "pts": 30
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
       },
       {
-       "id": "12215",
-       "n": "Santa Clara",
-       "p": 15,
-       "gd": 8,
-       "gf": 21,
-       "pts": 26
-      },
-      {
-       "id": "3699",
-       "n": "Gil Vicente",
-       "p": 15,
-       "gd": 1,
-       "gf": 15,
-       "pts": 24
-      },
-      {
-       "id": "15784",
-       "n": "Arouca",
-       "p": 15,
-       "gd": 4,
-       "gf": 17,
-       "pts": 23
-      },
-      {
-       "id": "2994",
-       "n": "Braga",
-       "p": 14,
-       "gd": 2,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "21607",
-       "n": "Académico",
-       "p": 14,
-       "gd": -1,
-       "gf": 18,
-       "pts": 21
-      },
-      {
-       "id": "21613",
-       "n": "Alverca",
-       "p": 15,
-       "gd": 0,
-       "gf": 21,
-       "pts": 18
-      },
-      {
-       "id": "12698",
-       "n": "FC Famalicao",
-       "p": 14,
-       "gd": -1,
-       "gf": 20,
-       "pts": 17
-      },
-      {
-       "id": "3472",
-       "n": "Nacional",
-       "p": 15,
-       "gd": -10,
-       "gf": 15,
-       "pts": 17
-      },
-      {
-       "id": "3696",
-       "n": "Moreirense",
-       "p": 15,
-       "gd": -9,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "5309",
-       "n": "Vitória ",
-       "p": 15,
-       "gd": 0,
-       "gf": 15,
-       "pts": 15
-      },
-      {
-       "id": "21610",
-       "n": "Estrela",
-       "p": 15,
-       "gd": -5,
-       "gf": 22,
-       "pts": 15
-      },
-      {
-       "id": "3822",
-       "n": "Rio Ave",
-       "p": 14,
-       "gd": -14,
-       "gf": 13,
-       "pts": 12
-      },
-      {
-       "id": "21581",
-       "n": "Casa Pia",
-       "p": 15,
-       "gd": -15,
-       "gf": 10,
-       "pts": 11
-      },
-      {
-       "id": "552",
-       "n": "Maritimo",
-       "p": 14,
-       "gd": -15,
-       "gf": 14,
-       "pts": 9
-      },
-      {
-       "id": "12216",
-       "n": "Estoril",
-       "p": 13,
-       "gd": -15,
-       "gf": 8,
-       "pts": 6
+       "k": "Last 5",
+       "h": "WWLWL",
+       "a": "LLWWL"
       }
      ]
     }
    },
    "th": {
-    "tag": "Liga Portugal",
+    "tag": "NFL",
     "headline": [
-     "10th v 1st",
-     "23 points apart"
+     "7-6 v 9-4",
+     "8th v 5th in the American Football"
     ]
    }
   },
