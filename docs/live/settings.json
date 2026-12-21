@@ -40,16 +40,16 @@
    }
   },
   "2": {
-   "league": "sb1279",
-   "event": "7509974",
-   "note": "Tusker vs 3K FC, 2026-12-21T13:00:00Z",
+   "league": "sb38088",
+   "event": "7389888",
+   "note": "Al Muharraq vs Al Ahli Manama, 2026-12-21T16:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
    "sb": {
-    "hid": "12296",
-    "aid": "41015",
-    "fx": "4447932",
-    "lg": "Kenya Premier League"
+    "hid": "6631",
+    "aid": "6615",
+    "fx": "4469601",
+    "lg": "Football"
    }
   },
   "3": {
@@ -432,29 +432,186 @@
    }
   },
   "8": {
-   "league": "sb1279",
-   "event": "7509972",
-   "note": "Police FC vs Gor Mahia, 2026-12-21T13:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "sb1014",
+   "event": "7394200",
+   "note": "Wolfsburg vs Union Berlin, 2026-12-21T17:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain",
    "sb": {
-    "hid": "10895",
-    "aid": "12287",
-    "fx": "4447930",
-    "lg": "Kenya Premier League"
+    "hid": "26943",
+    "aid": "38964",
+    "fx": "4413813",
+    "lg": "Women's Bundesliga"
    }
   },
   "9": {
-   "league": "sb1336",
-   "event": "7469741",
-   "note": "Ibri vs Al Nahda, 2026-12-21T12:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "ksa",
+   "event": "401900903",
+   "note": "Al Ittihad vs Al Shabab, 2026-12-21T17:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps",
-   "sb": {
-    "hid": "32215",
-    "aid": "13809",
-    "fx": "4472835",
-    "lg": "Oman Professional League"
+   "angle": {
+    "tag": "Saudi Pro League",
+    "strap": "5th v 6th in the Saudi Pro League",
+    "mod": {
+     "type": "table",
+     "title": "Saudi Pro League · as it stands",
+     "h": "2276",
+     "a": "793",
+     "rows": [
+      {
+       "id": "929",
+       "n": "Al Hilal",
+       "p": 15,
+       "gd": 29,
+       "gf": 41,
+       "pts": 40
+      },
+      {
+       "id": "817",
+       "n": "Al Nassr",
+       "p": 16,
+       "gd": 20,
+       "gf": 37,
+       "pts": 40
+      },
+      {
+       "id": "22022",
+       "n": "Al Qadsiah",
+       "p": 16,
+       "gd": 27,
+       "gf": 42,
+       "pts": 37
+      },
+      {
+       "id": "8346",
+       "n": "Al Ahli",
+       "p": 16,
+       "gd": 16,
+       "gf": 40,
+       "pts": 34
+      },
+      {
+       "id": "2276",
+       "n": "Al Ittihad",
+       "p": 15,
+       "gd": 13,
+       "gf": 27,
+       "pts": 32
+      },
+      {
+       "id": "793",
+       "n": "Al Shabab",
+       "p": 15,
+       "gd": 8,
+       "gf": 27,
+       "pts": 23
+      },
+      {
+       "id": "130899",
+       "n": "Neom SC",
+       "p": 16,
+       "gd": 3,
+       "gf": 21,
+       "pts": 23
+      },
+      {
+       "id": "22028",
+       "n": "Al Kholood",
+       "p": 16,
+       "gd": -5,
+       "gf": 27,
+       "pts": 23
+      },
+      {
+       "id": "8363",
+       "n": "Al Ettifaq",
+       "p": 16,
+       "gd": -3,
+       "gf": 22,
+       "pts": 22
+      },
+      {
+       "id": "131746",
+       "n": "Al Diriyah",
+       "p": 16,
+       "gd": -2,
+       "gf": 18,
+       "pts": 20
+      },
+      {
+       "id": "21829",
+       "n": "Al Khaleej",
+       "p": 16,
+       "gd": -12,
+       "gf": 19,
+       "pts": 16
+      },
+      {
+       "id": "21827",
+       "n": "Al Fayha",
+       "p": 16,
+       "gd": -6,
+       "gf": 22,
+       "pts": 15
+      },
+      {
+       "id": "21446",
+       "n": "Al Faisaly",
+       "p": 16,
+       "gd": -12,
+       "gf": 19,
+       "pts": 14
+      },
+      {
+       "id": "21964",
+       "n": "Al Hazem",
+       "p": 16,
+       "gd": -9,
+       "gf": 22,
+       "pts": 13
+      },
+      {
+       "id": "21965",
+       "n": "Al Riyadh",
+       "p": 15,
+       "gd": -21,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "18459",
+       "n": "Al Taawoun",
+       "p": 16,
+       "gd": -13,
+       "gf": 11,
+       "pts": 12
+      },
+      {
+       "id": "13033",
+       "n": "Al Fateh",
+       "p": 16,
+       "gd": -18,
+       "gf": 14,
+       "pts": 9
+      },
+      {
+       "id": "21833",
+       "n": "Abha",
+       "p": 16,
+       "gd": -15,
+       "gf": 9,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Saudi Pro League",
+    "headline": [
+     "5th v 6th",
+     "9 points apart"
+    ]
    }
   },
   "10": {
@@ -470,19 +627,6 @@
     "lg": "Oman Professional League"
    }
   },
-  "11": {
-   "league": "sb18758",
-   "event": "7469888",
-   "note": "Asteras Tripolis B vs Panionios, 2026-12-21T13:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "41223",
-    "aid": "10846",
-    "fx": "4455501",
-    "lg": "Greece Super League 2"
-   }
-  },
   "12": {
    "league": "ncaaf",
    "event": "401874407",
@@ -491,28 +635,28 @@
    "sbtrk": 0
   },
   "14": {
-   "league": "sb1419",
-   "event": "7510682",
-   "note": "AS Agareb vs Soliman, 2026-12-21T13:00:00Z",
+   "league": "sb2481",
+   "event": "7524399",
+   "note": "TMT vs Colley Stars, 2026-12-21T16:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
+   "tt": "caps",
    "sb": {
-    "hid": "32393",
-    "aid": "28835",
-    "fx": "4476865",
+    "hid": "39250",
+    "aid": "45535",
+    "fx": "4475987",
     "lg": "Football"
    }
   },
   "15": {
    "league": "sb5202",
-   "event": "7259981",
-   "note": "Umm-Salal vs Shamal, 2026-12-21T13:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "event": "7260227",
+   "note": "Lusail vs Al Gharafa, 2026-12-21T15:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
    "sb": {
-    "hid": "14513",
-    "aid": "14506",
-    "fx": "4457536",
+    "hid": "32072",
+    "aid": "14497",
+    "fx": "4457534",
     "lg": "Football"
    }
   },
@@ -1593,7 +1737,7 @@
   "1317": "7399183:0 7432139:0 7433143:1 7433144:1 7433145:1 7433146:1 7469075:1 7469076:1 7469077:0 7469078:0",
   "1322": "7432421:1 7432435:1 7432448:1 7432779:1 7433289:1 7467440:1 7468256:1 7468257:1 7469712:1 7469713:1",
   "1323": "7394523:1 7397021:1 7483334:1 7483335:1 7483336:1 7486942:1 7486943:1 7499487:1",
-  "1326": "7433036:1 7433037:1 7441369:1 7464480:0 7470193:0 7470194:0 7470195:0 7470196:0 7470197:0 7487460:1",
+  "1326": "7433037:1 7441369:1 7464480:0 7470193:0 7470194:0 7470195:0 7470196:0 7470197:0 7487064:1 7487460:1",
   "1329": "7428681:1 7428682:1 7431866:0 7431867:0 7431868:1 7431869:1 7464389:0 7464390:0 7469277:1 7469278:0",
   "1331": "7397680:1 7397681:1 7397682:1 7397683:1 7428677:1 7428678:1 7431862:1 7431863:1 7431864:1 7431865:1",
   "1335": "7397881:1 7397882:1 7398196:1 7398991:1 7431773:1 7432438:1 7432442:1 7432443:1",
