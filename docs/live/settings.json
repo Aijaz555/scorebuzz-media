@@ -74,55 +74,6 @@
   }
  },
  "slots": {
-  "2": {
-   "league": "nhl",
-   "event": "401892976",
-   "note": "Edmonton Oilers vs Anaheim Ducks, 2026-12-21T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: Series tied 1-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "26-8-4",
-       "a": "17-17-3"
-      },
-      {
-       "k": "West seed",
-       "h": "1st",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "9-1-0",
-       "a": "5-3-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "WLWWL"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "tied 1-1"
-    ]
-   }
-  },
   "4": {
    "league": "nfl",
    "event": "401873138",
@@ -303,55 +254,6 @@
     "headline": [
      "15-13-6 v 21-9-5",
      "12th v 3rd in the West"
-    ]
-   }
-  },
-  "14": {
-   "league": "nhl",
-   "event": "401892975",
-   "note": "New York Islanders vs New York Rangers, 2026-12-21T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Battle of New York",
-    "strap": "Battle of New York: Islanders v Rangers",
-    "mod": {
-     "type": "duel",
-     "title": "Battle of New York",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "16-12-7",
-       "a": "18-16-2"
-      },
-      {
-       "k": "East seed",
-       "h": "8th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-4-2",
-       "a": "4-5-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLW",
-       "a": "WWWLL"
-      }
-     ],
-     "note": "Season series: NYR lead series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Battle of New York",
-    "headline": [
-     "Battle of New York",
-     "10th v 8th in the East"
     ]
    }
   },
