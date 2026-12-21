@@ -2503,6 +2503,11 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Re-plans: 17 MUMBAI CITY-INTER KASHI (ISL, main, now), 8 POLICE FC-GOR MAHIA (main, now), 3 MARDIN 1969-PENDIKSPOR (Extra, manual, golive 14:06), 2 TUSKER-3K FC (main, manual, golive 14:16), 20 AL SHABAB-SAHAM (main, sched 14:42), 7 AL ITTIFAQ-AL KHALIDIYAH (main, sched 15:32), 10 FANJA SC-SUR CLUB (main, MANUAL, now; waitalert sent 14:35), 5 AL MESAIMEER-AL ARABI (main, sched 15:01), 4 TRABZONSPOR-KOCAELISPOR (Extra, sched 16:31).
   Thumbnails 17, 8, 3, 2, 6, 10 (~2-5 min after live). live_thumbs 14:03 run: X7NqPo5LV2o refused on the Extra login + record step merge conflict -> re-run 14:16 set both (ok). No bumps, no restarts.
   FOR THE 14:41 RUN: BACKUP GO-LIVE FOR SLOT 10 FANJA-SUR AT 14:55 (main, KO 15:10); thumbnail Slot 20 (~14:45) and Slot 5 (~15:04); waitalert Slot 12 Middle Tennessee-App State (~15:02, main, manual, KO 16:00); prechecks 20 (KO 15:10), 5 (KO 15:30).
+- 21 Dec 2026 14:42 UTC run: 1b DUE Slots 1, 2, 3, 11 (already live). Planner: no actions at first. Streamcheck Slots 1-3, 6, 8, 9, 11, 14, 15, 17 correct
+  (custom thumbnails, matchups right). Backup go-live put Slot 10 Fanja-Sur live 14:57. Waitalerts: Slot 12 Middle Tennessee-App State, Slot 2 Al Muharraq-Al Ahli Manama.
+  Precheck Slots 20, 5, 15 ok. End watch stopped 2, 8, 11, 14, 15 at 15:05 (9 had ended); re-plan: 15 LUSAIL-AL GHARAFA and 2 AL MUHARRAQ-AL AHLI MANAMA (manual) now (main),
+  14 TMT-COLLEY STARS 16:00 (main), 8 WOLFSBURG W-UNION BERLIN W and 9 AL ITTIHAD-AL SHABAB 16:32 (Extra). Thumbnails 20, 12, 5, 15, 2, 7. 10 secondary skipped (channels full).
+  FOR THE 15:42 RUN: BACKUP GO-LIVE FOR SLOTS 12 (NCAAF) AND 2 AT 15:45 (both KO 16:00).
 
 ## Darts (21 Dec 2026)
 - Owner: "start a live stream on darts". app.html: a slot with league "darts" shows https://scorebuzz.net/demo/darts-stream/?stream=1
