@@ -284,172 +284,172 @@
    }
   },
   "6": {
-   "league": "ksa",
-   "event": "401900900",
-   "note": "Al Riyadh vs Al Hilal, 2026-12-21T14:45:00Z",
+   "league": "por",
+   "event": "401885360",
+   "note": "Rio Ave vs Benfica, 2026-12-21T18:45:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain",
    "angle": {
-    "tag": "Saudi Pro League",
-    "strap": "15th v 1st in the Saudi Pro League",
+    "tag": "Top spot",
+    "strap": "Benfica go top with a win",
     "mod": {
      "type": "table",
-     "title": "Saudi Pro League · as it stands",
-     "h": "21965",
-     "a": "929",
+     "title": "Liga Portugal · as it stands",
+     "h": "3822",
+     "a": "1929",
      "rows": [
       {
-       "id": "929",
-       "n": "Al Hilal",
-       "p": 15,
+       "id": "437",
+       "n": "FC Porto",
+       "p": 14,
+       "gd": 25,
+       "gf": 34,
+       "pts": 40
+      },
+      {
+       "id": "1929",
+       "n": "Benfica",
+       "p": 14,
        "gd": 29,
        "gf": 41,
-       "pts": 40
-      },
-      {
-       "id": "817",
-       "n": "Al Nassr",
-       "p": 16,
-       "gd": 20,
-       "gf": 37,
-       "pts": 40
-      },
-      {
-       "id": "22022",
-       "n": "Al Qadsiah",
-       "p": 16,
-       "gd": 27,
-       "gf": 42,
        "pts": 37
       },
       {
-       "id": "8346",
-       "n": "Al Ahli",
-       "p": 16,
+       "id": "2250",
+       "n": "Sporting",
+       "p": 14,
        "gd": 16,
-       "gf": 40,
-       "pts": 34
+       "gf": 31,
+       "pts": 30
       },
       {
-       "id": "2276",
-       "n": "Al Ittihad",
-       "p": 15,
-       "gd": 13,
-       "gf": 27,
-       "pts": 32
-      },
-      {
-       "id": "793",
-       "n": "Al Shabab",
+       "id": "12215",
+       "n": "Santa Clara",
        "p": 15,
        "gd": 8,
-       "gf": 27,
-       "pts": 23
-      },
-      {
-       "id": "130899",
-       "n": "Neom SC",
-       "p": 16,
-       "gd": 3,
        "gf": 21,
+       "pts": 26
+      },
+      {
+       "id": "3699",
+       "n": "Gil Vicente",
+       "p": 15,
+       "gd": 1,
+       "gf": 15,
+       "pts": 24
+      },
+      {
+       "id": "15784",
+       "n": "Arouca",
+       "p": 15,
+       "gd": 4,
+       "gf": 17,
        "pts": 23
       },
       {
-       "id": "22028",
-       "n": "Al Kholood",
-       "p": 16,
-       "gd": -5,
-       "gf": 27,
-       "pts": 23
-      },
-      {
-       "id": "8363",
-       "n": "Al Ettifaq",
-       "p": 16,
-       "gd": -3,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "131746",
-       "n": "Al Diriyah",
-       "p": 16,
-       "gd": -2,
-       "gf": 18,
-       "pts": 20
-      },
-      {
-       "id": "21829",
-       "n": "Al Khaleej",
-       "p": 16,
-       "gd": -12,
+       "id": "2994",
+       "n": "Braga",
+       "p": 14,
+       "gd": 2,
        "gf": 19,
+       "pts": 21
+      },
+      {
+       "id": "21607",
+       "n": "Académico",
+       "p": 14,
+       "gd": -1,
+       "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "21613",
+       "n": "Alverca",
+       "p": 15,
+       "gd": 0,
+       "gf": 21,
+       "pts": 18
+      },
+      {
+       "id": "12698",
+       "n": "FC Famalicao",
+       "p": 14,
+       "gd": -1,
+       "gf": 20,
+       "pts": 17
+      },
+      {
+       "id": "3472",
+       "n": "Nacional",
+       "p": 15,
+       "gd": -10,
+       "gf": 15,
+       "pts": 17
+      },
+      {
+       "id": "3696",
+       "n": "Moreirense",
+       "p": 15,
+       "gd": -9,
+       "gf": 18,
        "pts": 16
       },
       {
-       "id": "21827",
-       "n": "Al Fayha",
-       "p": 16,
-       "gd": -6,
+       "id": "5309",
+       "n": "Vitória ",
+       "p": 15,
+       "gd": 0,
+       "gf": 15,
+       "pts": 15
+      },
+      {
+       "id": "21610",
+       "n": "Estrela",
+       "p": 15,
+       "gd": -5,
        "gf": 22,
        "pts": 15
       },
       {
-       "id": "21446",
-       "n": "Al Faisaly",
-       "p": 16,
-       "gd": -12,
-       "gf": 19,
-       "pts": 14
-      },
-      {
-       "id": "21964",
-       "n": "Al Hazem",
-       "p": 16,
-       "gd": -9,
-       "gf": 22,
-       "pts": 13
-      },
-      {
-       "id": "21965",
-       "n": "Al Riyadh",
-       "p": 15,
-       "gd": -21,
+       "id": "3822",
+       "n": "Rio Ave",
+       "p": 14,
+       "gd": -14,
        "gf": 13,
-       "pts": 13
-      },
-      {
-       "id": "18459",
-       "n": "Al Taawoun",
-       "p": 16,
-       "gd": -13,
-       "gf": 11,
        "pts": 12
       },
       {
-       "id": "13033",
-       "n": "Al Fateh",
-       "p": 16,
-       "gd": -18,
+       "id": "21581",
+       "n": "Casa Pia",
+       "p": 15,
+       "gd": -15,
+       "gf": 10,
+       "pts": 11
+      },
+      {
+       "id": "552",
+       "n": "Maritimo",
+       "p": 14,
+       "gd": -15,
        "gf": 14,
        "pts": 9
       },
       {
-       "id": "21833",
-       "n": "Abha",
-       "p": 16,
+       "id": "12216",
+       "n": "Estoril",
+       "p": 13,
        "gd": -15,
-       "gf": 9,
-       "pts": 5
+       "gf": 8,
+       "pts": 6
       }
      ]
     }
    },
    "th": {
-    "tag": "Saudi Pro League",
+    "tag": "Top spot",
     "headline": [
-     "15th v 1st",
-     "27 points apart"
+     "Can Benfica",
+     "go top?"
     ]
    }
   },
