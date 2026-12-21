@@ -1642,6 +1642,14 @@ async function loadSettings() {
         document.open(); document.write('<!doctype html><meta charset="utf-8"><title>ScoreBuzz live</title><body style="margin:0;background:#0a1430;overflow:hidden"><iframe src="' + pu.replace(/"/g, '') + '" style="position:fixed;inset:0;width:100vw;height:100vh;border:0" allow="autoplay"></iframe>' +
           '<script>setInterval(function(){fetch("https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/settings.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(c){var p=c.plusTest;if(!p||String(p.slot)!==' + JSON.stringify(String(SLOT)) + '||p.url!==' + JSON.stringify(pu) + ')location.reload()}).catch(function(){})},60000)<\/script></body>'); document.close();
         return; }
+      // DARTS (owner, 21 Dec 2026: "start a live stream on darts"): a slot with league "darts" shows scorebuzz.net's darts
+      // scoreboard full screen (scorebuzz-site tools/darts_stream_demo.html). event "all" follows the session (first live match,
+      // else the next one); a Goalserve match id pins one match. Reloads when the slot changes or settings.reload changes.
+      if (PIN && String(PIN.league) === 'darts' && /^(all|\d+)$/.test(String(PIN.event))) { if (window.__toDarts) return; window.__toDarts = 1;
+        const pu = 'https://scorebuzz.net/demo/darts-stream/?stream=1' + (String(PIN.event) === 'all' ? '' : '&g=' + PIN.event) + (c.reload != null ? '&r=' + encodeURIComponent(c.reload) : ''), top = setTimeout(() => {}, 0); for (let i = 1; i <= top + 50; i++) { clearTimeout(i); clearInterval(i); }
+        document.open(); document.write('<!doctype html><meta charset="utf-8"><title>ScoreBuzz live</title><body style="margin:0;background:#07130f;overflow:hidden"><iframe src="' + pu + '" style="position:fixed;inset:0;width:100vw;height:100vh;border:0"></iframe>' +
+          '<script>setInterval(function(){fetch("https://raw.githubusercontent.com/Aijaz555/scorebuzz-media/main/docs/live/settings.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(c){var s=' + (SLOT ? '(c.slots||{})[' + JSON.stringify(String(SLOT)) + ']' : 'c.pin') + ';if(!s||s.league!=="darts"||String(s.event)!==' + JSON.stringify(String(PIN.event)) + '||(c.reload==null?null:c.reload)!==' + JSON.stringify(c.reload == null ? null : c.reload) + ')location.reload()}).catch(function(){})},60000)<\/script></body>'); document.close();
+        return; }
       // OUR OWN FEED (owner, 12 Dec 2026: "cover max leagues from espn or our feed"): a slot whose league is "sb<our league id>"
       // (tools/live/sbfeed.js) shows scorebuzz.net's stream screen for that game, full screen. The screen itself follows the
       // game from the countdown to full time. The frame page re-reads the settings every minute and reloads when the slot gets

@@ -2503,3 +2503,13 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Re-plans: 17 MUMBAI CITY-INTER KASHI (ISL, main, now), 8 POLICE FC-GOR MAHIA (main, now), 3 MARDIN 1969-PENDIKSPOR (Extra, manual, golive 14:06), 2 TUSKER-3K FC (main, manual, golive 14:16), 20 AL SHABAB-SAHAM (main, sched 14:42), 7 AL ITTIFAQ-AL KHALIDIYAH (main, sched 15:32), 10 FANJA SC-SUR CLUB (main, MANUAL, now; waitalert sent 14:35), 5 AL MESAIMEER-AL ARABI (main, sched 15:01), 4 TRABZONSPOR-KOCAELISPOR (Extra, sched 16:31).
   Thumbnails 17, 8, 3, 2, 6, 10 (~2-5 min after live). live_thumbs 14:03 run: X7NqPo5LV2o refused on the Extra login + record step merge conflict -> re-run 14:16 set both (ok). No bumps, no restarts.
   FOR THE 14:41 RUN: BACKUP GO-LIVE FOR SLOT 10 FANJA-SUR AT 14:55 (main, KO 15:10); thumbnail Slot 20 (~14:45) and Slot 5 (~15:04); waitalert Slot 12 Middle Tennessee-App State (~15:02, main, manual, KO 16:00); prechecks 20 (KO 15:10), 5 (KO 15:30).
+
+## Darts (21 Dec 2026)
+- Owner: "start a live stream on darts". app.html: a slot with league "darts" shows https://scorebuzz.net/demo/darts-stream/?stream=1
+  full screen (scorebuzz-site tools/darts_stream_demo.html). event "all" follows the session (first live match, else the next);
+  a Goalserve match id pins one match. Data: /api/live/darts.json (Goalserve darts/home: set scores only, no legs/visits).
+- Slot 19 (main) = darts "all", in streams.manualSlots (planner keeps off it). Stop it by hand after the evening session
+  (last match about 22:15 UK + ~1 h), then remove '19' from manualSlots and the slot.
+- Player photos: the page shows /img/darts/<goalserve player id>.jpg when it exists (initials until then). No licensed darts
+  photo source yet (Goalserve has none, ESPN does not cover darts); photos must come from the owner with rights to use them.
+- Throw-by-throw panel (?sim=1 demo) waits for a paid visit feed (Sportradar or Statorium).
