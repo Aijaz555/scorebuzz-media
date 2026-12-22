@@ -2624,11 +2624,11 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Streamcheck 3, 5-11, 14, 15, 17, 20 right (custom thumbnails). End watch stopped 4 Braga-Academico Viseu 20:44, 9 Barnet-Leicester 20:54, 8 Wycombe-Arsenal U21 and 14 Charlton U21-Stoke U21 20:57, 5 Luton-Crystal Palace U21 20:59, 7 Notts County-Blackpool 21:08 (~3 min after FT); 6 ended on its duration 21:17. Re-plan: 4 Caernarfon-Haverfordwest (Cymru Premier, Extra, live 20:55, thumbnail ~2 min).
   Waiting alert 21:02 Slot 12 Georgia Southern-Toledo (manual, KO 22:00), thumbnail set.
   FOR THE 21:41 RUN: BACKUP GO-LIVE 21:45 Slot 12 Georgia Southern-Toledo; ~22:02 waiting alerts + thumbnails main Slots 1 LSU-Louisiana, 2 Kansas-Indiana State, 13 Michigan State-Oakland (manual, KO 23:00; backup go-live 22:45).
-
 - 22 Dec 2026 22:45 UTC run: 1b DUE 1, 2, 13 (+3, 10, 12 already live) -> yt_golive 22:48 WENT LIVE main Slots 1 LSU-Louisiana, 2 Kansas-Indiana State, 13 Michigan State-Oakland (KO 23:00). Planner: NBA Wizards-Raptors (Slot 9) and the NBA all-games board (Slot 4) gave way (schedules cancelled) to NHL Wild-Kings (main Slot 11, manual, 00:03:40) and Stars-Flames (Extra Slot 15, 00:31). Streamcheck 3, 10, 12 right (custom thumbnails).
   End watch stopped 10 UCLA-UC Riverside 23:01, 3 Ole Miss-Southern Miss 23:07 (~3 min after FT). Re-plans: NHL Predators-Jets (main Slot 10, manual, 00:03:20, KO 01:00), NCAAF Washington-Arizona State (main Slot 3, manual, 00:31, KO 01:30). Skipped (cap 16): NBA Wizards-Raptors, OKC-Detroit, NBA and NHL all-games boards.
   Waiting alert 23:03 main Slots 16 Islanders-Bruins, 18 Rangers-Devils, 19 Lightning-Blues (manual, KO 00:00). Thumbnails 16, 18, 19 (~1-2 min), Extra 5, 6, 7, 8, 14 (~1-3 min).
   FOR THE 23:41 RUN: BACKUP GO-LIVE 23:45 Slots 16, 18, 19 (main, KO 00:00); prechecks Extra 5, 6, 7, 8, 14 (KO 00:00); ~00:05 waiting alerts + thumbnails main Slots 10 Predators-Jets, 11 Wild-Kings (manual, KO 01:00; backup go-live 00:45); 00:31 Extra 15 Stars-Flames start, 00:31 main Slot 3 Washington-Arizona State (manual) waiting alert.
+
 ## College basketball layout (23 Dec 2026)
 - Owner approved the demo ("switch it"): ncaab added to centerLeagues and settings "cbbTracker": true. College games use
   center.html (halves H1/H2, 7-foul bonus, 4 timeouts, story talks like the NBA) with the site's live-action court in the box:
