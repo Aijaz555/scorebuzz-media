@@ -216,55 +216,6 @@
     ]
    }
   },
-  "5": {
-   "league": "nba",
-   "event": "401910160",
-   "note": "Cleveland Cavaliers vs New York Knicks, 2026-12-22T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: NY leads series 2-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-17",
-       "a": "15-13"
-      },
-      {
-       "k": "East seed",
-       "h": "11th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "3-7"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLW",
-       "a": "WLWWL"
-      }
-     ],
-     "note": "Season series: NY leads series 2-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting four",
-     "NY leads series 2-1"
-    ]
-   }
-  },
   "6": {
    "league": "nhl",
    "event": "401892982",
@@ -417,6 +368,44 @@
     "headline": [
      "Seven defeats in a row",
      "can the Clippers end it?"
+    ]
+   }
+  },
+  "11": {
+   "league": "ncaab",
+   "event": "401909748",
+   "note": "Arizona Wildcats vs Northern Illinois Huskies, 2026-12-22T02:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "College Basketball",
+    "strap": "Arizona 10-2, Northern Illinois 9-4",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-2",
+       "a": "9-4"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "6th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W1"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "College Basketball",
+    "headline": [
+     "9-4 v 10-2"
     ]
    }
   },
