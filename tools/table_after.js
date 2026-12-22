@@ -89,7 +89,7 @@ async function build(key, dir, forced) {
   for (const r of res) for (const tid of [r.hid, r.aid]) {
     const e = E[tid]; if (!e) throw new Error(`team ${tid} is not in the ${lg.name} table`);
     const sc = await get(`${base}/teams/${tid}/schedule`);
-    const played = sc.events.filter((x) => x.competitions[0].status.type.completed && (!lg.phase || (x.seasonType?.slug || x.season?.slug) === lg.phase))
+    const played = sc.events.filter((x) => x.competitions[0].status.type.completed && (!lg.phase || String(x.seasonType?.slug || x.seasonType?.name || x.season?.slug || '').toLowerCase().replace(/ /g, '-') === lg.phase))
       .sort((x, y) => x.date.localeCompare(y.date)).map((x) => {
         const me = x.competitions[0].competitors.find((c) => c.team.id === tid), op = x.competitions[0].competitors.find((c) => c.team.id !== tid);
         const f = +(me.score?.value ?? me.score?.displayValue ?? me.score), g = +(op.score?.value ?? op.score?.displayValue ?? op.score);
@@ -153,7 +153,7 @@ async function build(key, dir, forced) {
   const inPhase = (e) => !lg.phase || e.season?.slug === lg.phase;
   const earlier = (await days(base, new Date(first - 4 * 864e5), first)).filter((e) => e.status.type.completed && !off(e) && !ids.has(e.id) && e.date < res[0].date && inPhase(e))
     .sort((x, y) => x.date.localeCompare(y.date)).map((e) => { const { h, a } = sideOf(e.competitions[0]); return ['', `${h.team.shortDisplayName} v ${a.team.shortDisplayName}`, +h.score, +a.score]; });
-  const fx = (await days(base, last, new Date(+last + 35 * 864e5))).filter((e) => e.status.type.state === 'pre' && !off(e) && inPhase(e)).sort((x, y) => x.date.localeCompare(y.date));
+  const fx = (await days(base, last, new Date(+last + 50 * 864e5))).filter((e) => e.status.type.state === 'pre' && !off(e) && inPhase(e)).sort((x, y) => x.date.localeCompare(y.date));
   const next = [];
   for (const e of fx) { if (next.length >= 10 || (next.length && new Date(e.date) - new Date(next[next.length - 1].date) > 3 * 864e5)) break; next.push(e); }
   const sameRound = next.length && new Date(next[0].date) - last < 3 * 864e5;
@@ -205,7 +205,7 @@ async function build(key, dir, forced) {
   const v = {
     id, sport: 'football', league: key, format: 'video', tagText: lg.name.toUpperCase(), title,
     description: [
-      `${lg.name} table updated today, ${dayName}: ${res.map((r) => `${r.home} ${r.hs}–${r.as} ${r.away}${goalsLine(r)}`).join(', ')}. ${moved.length ? `${moved.join('; ')}. ` : ''}${leader.team} are top on ${leader.pts} points after ${leader.p} games.`,
+      `${lg.name} table updated today, ${dayName}: ${res.map((r) => `${r.home} ${r.hs}–${r.as} ${r.away}${res.length <= 3 ? goalsLine(r) : ''}`).join(', ')}. ${moved.length ? `${moved.join('; ')}. ` : ''}${leader.team} are top on ${leader.pts} points after ${leader.p} games.`,
       `In this video: the result${res.length > 1 ? 's' : ''} and scorers, who moved in the ${lg.name} standings, the full table after ${mw}, recent form${next.length ? ` and ${sameRound ? 'the games still to play' : 'the next fixtures'}` : ''}.`,
       chapters.join('\n'),
       `${lg.name} live scores, table and fixtures: https://scorebuzz.net`,
@@ -217,7 +217,7 @@ async function build(key, dir, forced) {
       result: { home: lead.home, homeLogo: lead.hl, hs: lead.hs, away: lead.away, awayLogo: lead.al, as: lead.as },
       table: entries.map((e) => ({ rank: e.rank, team: e.team, logo: e.logo, p: e.p, gd: e.gd, pts: e.pts, played: justPlayed.has(e.id) })),
       fixtures: [],
-      story: { lines: story.toUpperCase(), sub: `${dayName} · ${mw}`, movers: movers.slice(0, 4).map((e) => ({ team: e.team, logo: e.logo, text: e.rank === e.was ? `STAY ${ord(e.rank).toUpperCase()}` : `${ord(e.was).toUpperCase()} → ${ord(e.rank).toUpperCase()}`, dir: Math.sign(e.was - e.rank) })) },
+      story: { lines: story.toUpperCase(), sub: `${dayName} · ${mw}`, movers: [E[lead.hid], E[lead.aid]].sort((x, y) => (y.was - y.rank) - (x.was - x.rank)).map((e) => ({ team: e.team, logo: e.logo, text: e.rank === e.was ? `STAY ${ord(e.rank).toUpperCase()}` : `${ord(e.was).toUpperCase()} → ${ord(e.rank).toUpperCase()}`, dir: Math.sign(e.was - e.rank) })) },
     },
     scenes,
     events: res.map((r) => r.id), lastKickoff: res[res.length - 1].date, score: `${lead.home} ${lead.hs}-${lead.as} ${lead.away}`,

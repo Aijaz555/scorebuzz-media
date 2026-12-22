@@ -57,6 +57,7 @@ function css(T) {
   .sp .mv img{width:58px;height:58px;object-fit:contain}.sp .mv i{font-style:normal;margin-left:auto;font-size:38px}
   .sp .mv .u{color:#0E9E5C}.sp .mv .d{color:#D92D20}.sp .mv .e{color:#666}
   .sp .dt{font-size:28px;font-weight:800;color:${T.accent}}
+  .sp{padding-bottom:24px;overflow:hidden}.sp .pill{background:#FFD93B;color:${T.primary};box-shadow:0 6px 0 rgba(0,0,0,.45)}.sp .sb{position:static;margin-top:auto}
   .ph{position:absolute;left:730px;right:0;top:96px;bottom:0;overflow:hidden;background:${T.primary}}
   .ph img{width:100%;height:135%;object-fit:cover;object-position:50% 0}
   .ph .cr{position:absolute;right:8px;bottom:6px;font-size:11px;color:#fff;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:4px;max-width:520px}
@@ -98,7 +99,8 @@ async function build(v) {
       <div class="hl ${tt.story.lines.length > 26 ? 'xs' : tt.story.lines.length > 20 ? 's' : ''}">${esc(tt.story.lines)}</div>
       ${tt.story.movers.slice(0, 2).map((m) => `<div class="mv">${m.logo ? `<img src="${m.logo}">` : ''}<span>${esc(m.text)}</span><i class="${m.dir > 0 ? 'u' : m.dir < 0 ? 'd' : 'e'}">${m.dir > 0 ? '▲' : m.dir < 0 ? '▼' : '●'}</i></div>`).join('')}
       <div class="dt">${esc(tt.story.sub)}</div>
-      <div class="sb">Score<b>Buzz</b></div></div>` : `    <div class="ph">${ph ? `<img src="${ph.src}"><div class="cr">${esc(ph.credit)}</div>` : ''}
+      <div class="sb">Score<b>Buzz</b></div></div>
+      <script>(() => { const sp = document.querySelector('.sp'), hl = sp.querySelector('.hl'); let f = parseFloat(getComputedStyle(hl).fontSize); while (sp.scrollHeight > sp.clientHeight && f > 40) { f -= 3; hl.style.fontSize = f + 'px'; } })();</script>` : `    <div class="ph">${ph ? `<img src="${ph.src}"><div class="cr">${esc(ph.credit)}</div>` : ''}
       <div class="big"><div class="pill">UPDATED TABLE</div></div>
       <div class="sb">Score<b>Buzz</b></div></div>`}
   </body></html>`;
