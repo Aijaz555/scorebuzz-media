@@ -266,16 +266,52 @@
    }
   },
   "6": {
-   "league": "sb1270",
-   "event": "7511328",
-   "note": "Chapelton vs Montego Bay, 2026-12-21T22:05:00Z",
+   "league": "nhl",
+   "event": "401892982",
+   "note": "Vegas Golden Knights vs Carolina Hurricanes, 2026-12-22T03:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "37594",
-    "aid": "20043",
-    "fx": "4478020",
-    "lg": "Jamaica Premier League"
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Golden Knights have lost four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-8-9",
+       "a": "27-5-3"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "4th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "L4",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-2-4",
+       "a": "8-2-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLL",
+       "a": "WWWLW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Four defeats in a row",
+     "can the Golden Knights end it?"
+    ]
    }
   },
   "7": {
@@ -330,50 +366,6 @@
    "boardRank": "nba",
    "note": "NBA all games, Monday, December 21",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "9": {
-   "league": "ncaab",
-   "event": "401911216",
-   "note": "George Washington Revolutionaries vs Utah State Aggies, 2026-12-21T23:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "George Washington have won six in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-2",
-       "a": "11-1"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W6",
-       "a": "W4"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LWWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Six wins in a row",
-     "can the Utah State stop it?"
-    ]
-   }
   },
   "10": {
    "league": "nba",
@@ -665,6 +657,55 @@
     "tag": "NBA",
     "headline": [
      "17-11 v 10-18"
+    ]
+   }
+  },
+  "17": {
+   "league": "nba",
+   "event": "401910167",
+   "note": "Los Angeles Lakers vs Indiana Pacers, 2026-12-22T03:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Lakers have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "22-6",
+       "a": "12-16"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "2nd",
+       "a": "10th"
+      },
+      {
+       "k": "Streak",
+       "h": "W4",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWW",
+       "a": "LWWLW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Pacers stop it?"
     ]
    }
   },
@@ -1592,7 +1633,7 @@
   "1073": "7412561:0 7412562:1 7432142:1 7432144:1 7433029:1 7433030:0 7469083:0 7469084:0 7469085:0 7469086:0",
   "1078": "7471762:1 7471763:0",
   "1082": "7373483:1 7373484:1 7394231:1 7394232:1 7397666:1 7397667:1",
-  "1084": "7464641:1 7464642:1 7469528:1 7471023:1 7488276:0 7499382:1 7499383:1 7504556:1",
+  "1084": "7464641:1 7464642:1 7469528:1 7471023:1 7488276:0 7499382:1 7499383:1 7504556:1 7509964:1",
   "1090": "7428736:1 7432095:1 7432096:1",
   "1093": "7373734:1 7396942:1 7397246:1 7397509:1 7397862:1",
   "1094": "7136132:1 7394129:1 7394130:1 7397669:1 7397670:1 7428672:1 7428673:1 7431856:1 7431857:1 7433025:1",
