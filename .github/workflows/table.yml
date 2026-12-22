@@ -1,0 +1,76 @@
+name: Table after the match video
+# Makes one "table after the match" video (owner, 22 Dec 2026) and commits it: videos/tables/<date>/<id>.mp4, .jpg (thumbnail),
+# .json (title, description with chapters, tags, events). Premier League (epl) or Champions League league phase (ucl): the
+# result(s) just finished, who moved, the full updated table, form, what is next. Music only, a different free track each time.
+# Script: tools/table_after.js. Publishing is done afterwards by the recap task (Metricool, ScoreBuzz Football).
+on:
+  workflow_dispatch:
+    inputs:
+      league: { description: "epl or ucl", required: true }
+      events: { description: "ESPN event ids, comma separated (empty = the games just finished)", default: "" }
+permissions:
+  contents: write
+concurrency:
+  group: table-${{ github.event.inputs.league }}
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-noto-color-emoji >/dev/null
+          npm i --no-save --silent playwright@1.48.2
+          npx playwright install --with-deps chromium >/dev/null
+          fc-list | grep -ci inter
+      - name: Data, video, music, thumbnail
+        env:
+          LEAGUE: ${{ github.event.inputs.league }}
+          EVENTS: ${{ github.event.inputs.events }}
+          MUSIC_FULL: "1"
+        run: |
+          set -e
+          D=$RUNNER_TEMP/table; mkdir -p $D
+          # ESPN's table can be a few minutes behind the final whistle: exit 3 = "not updated yet", wait and look again
+          ok=0
+          for i in 1 2 3 4 5 6 7 8; do
+            set +e
+            if [ -n "$EVENTS" ]; then node tools/table_after.js "$LEAGUE" $D --events "$EVENTS" > $D/out.txt; else node tools/table_after.js "$LEAGUE" $D > $D/out.txt; fi
+            rc=$?; set -e
+            if [ $rc = 0 ]; then ok=1; break; fi
+            if [ $rc != 3 ]; then exit $rc; fi
+            sleep 60
+          done
+          [ $ok = 1 ] || { echo "the table still does not include the result after 8 minutes"; exit 3; }
+          cat $D/out.txt
+          ID=$(node -e "console.log(JSON.parse(require('fs').readFileSync('$D/videos.json'))[0].id)")
+          node tools/make_shorts.js $D/videos.json $D $ID
+          node tools/make_table_thumbs.js $D/videos.json $D $ID
+          DAY=$(date -u +%F); O=videos/tables/$DAY
+          git config user.name scorebuzz-bot; git config user.email bot@users.noreply.github.com
+          ok=0
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            if [ ! -f $D/music.done ]; then node tools/music_pick.js $D/videos.json $D $ID; touch $D/music.done; cp tools/music/library/used.json $D/used.json; fi
+            cp $D/used.json tools/music/library/used.json 2>/dev/null || true
+            mkdir -p $O; cp $D/$ID.mp4 $O/$ID.mp4; cp $D/$ID.thumb.jpg $O/$ID.jpg
+            node - "$D/videos.json" "$O/$ID.json" "$DAY" <<'P'
+          const fs = require('fs');
+          const [src, out, day] = process.argv.slice(2);
+          const v = JSON.parse(fs.readFileSync(src, 'utf8'))[0];
+          fs.writeFileSync(out, JSON.stringify({ id: v.id, league: v.league, title: v.title, description: v.description, tags: v.tags, events: v.events, lastKickoff: v.lastKickoff, score: v.score, music: v.music,
+            seconds: v.scenes.reduce((s, x) => s + x.dur, 0), table: v.tt.table.map((r) => [r.rank, r.team, r.p, r.gd, r.pts]) }, null, 1));
+          const p = 'videos/tables/done.json';
+          const d = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {};
+          for (const e of v.events) d[e] = { id: v.id, day, made: Math.floor(Date.now() / 1000) };
+          fs.writeFileSync(p, JSON.stringify(d, null, 1));
+          P
+            git add videos/tables tools/music/library/used.json && git commit -qm "Table video: $ID"
+            if git push -q origin HEAD:main; then ok=1; break; fi
+            sleep $((RANDOM % 8 + 3))
+          done
+          [ $ok = 1 ] || { echo "could not push the video"; exit 1; }
+          ls -la $O | tail -4

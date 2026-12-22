@@ -30,8 +30,11 @@ for (const id of ids) {
   const sfx = mp4.replace(/\.mp4$/, '.sfx.json');
   const tmp = mp4.replace(/\.mp4$/, '.music.tmp.mp4');
   const args = ['-loglevel', 'error', '-y', '-i', mp4, '-stream_loop', '-1', '-i', path.join(LIB, `${track}.mp3`)];
-  let fc = `[1:a]volume=0.55,afade=t=in:d=1.5,afade=t=out:st=${fo}:d=2.5,atrim=0:${d}[aout]`;
-  if (fs.existsSync(sfx)) {
+  // MUSIC_FULL=1: the music is the whole soundtrack (no voice), so play it at full programme level (-16 LUFS) instead of as a quiet bed
+  let fc = process.env.MUSIC_FULL === '1'
+    ? `[1:a]atrim=0:${d},loudnorm=I=-16:TP=-1.5:LRA=11,afade=t=in:d=1,afade=t=out:st=${fo}:d=2.5[aout]`
+    : `[1:a]volume=0.55,afade=t=in:d=1.5,afade=t=out:st=${fo}:d=2.5,atrim=0:${d}[aout]`;
+  if (fs.existsSync(sfx) && process.env.MUSIC_FULL !== '1') {
     const ts = JSON.parse(fs.readFileSync(sfx, 'utf8'));
     args.push('-i', path.join(__dirname, 'music', 'pop.wav'));
     fc = `[1:a]volume=0.55,afade=t=in:d=1.5,afade=t=out:st=${fo}:d=2.5[bed];[2:a]asplit=${ts.length}${ts.map((_, i) => `[p${i}]`).join('')};`

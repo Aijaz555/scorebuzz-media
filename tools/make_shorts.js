@@ -10,7 +10,7 @@
 // Scene types:
 //   hook:  { kicker, title, sub }                         big opening line (keep it 2-3s)
 //   score: { label, home, homeAbbr, homeScore, away, awayAbbr, awayScore, status, note }
-//   table: { label, cols: ["W","D","L","PTS"], rows: [[pos, team, ...vals]], highlight: [pos...], danger: [pos...], note }
+//   table: { label, cols: ["W","D","L","PTS"], rows: [[pos, team, ...vals]], highlight: [pos...], danger: [pos...], played: [pos...], note }
 //   list:  { label, title, rows: [[left, mid, right]], note }
 //   stat:  { label, value, unit, text }                   value counts up if numeric
 //   text:  { label, title, sub }
@@ -65,10 +65,10 @@ function scene(sc) {
     }
     case 'table': {
       const cols = sc.cols || [];
-      const hi = new Set(sc.highlight || []), dz = new Set(sc.danger || []);
+      const hi = new Set(sc.highlight || []), dz = new Set(sc.danger || []), pl = new Set(sc.played || []); // played: rows of the teams that have just played (dot after the name)
       const head = `<div class="tr th"><span></span><span></span>${cols.map((c) => `<span>${esc(c)}</span>`).join('')}</div>`;
       const step = Math.min(0.12, 2.2 / Math.max(1, sc.rows.length));
-      const rows = sc.rows.map((r, i) => a(0.3 + i * step, `tr ${hi.has(r[0]) ? 'hi' : ''} ${dz.has(r[0]) ? 'dz' : ''}`,
+      const rows = sc.rows.map((r, i) => a(0.3 + i * step, `tr ${hi.has(r[0]) ? 'hi' : ''} ${dz.has(r[0]) ? 'dz' : ''} ${pl.has(r[0]) ? 'pl' : ''}`,
         r.map((c, j) => `<span class="${j === 1 ? 'tn' : ''}">${esc(c)}</span>`).join(''), `style="--n:${cols.length}"`)).join('');
       return `${sc.label ? a(0, 'label', esc(sc.label)) : ''}<div class="table" style="--n:${cols.length}">${head}${rows}</div>${sc.note ? a(0.6 + sc.rows.length * step, 'note', esc(sc.note)) : ''}`;
     }
@@ -158,6 +158,7 @@ function html(v) {
   .tr span:last-child{font-weight:800;color:${s.color}}
   .th{height:56px;font-size:26px;color:#8C95BA;border-top:none;letter-spacing:1px}.th span:last-child{color:#8C95BA}
   .tr.hi{background:${s.color}2a}.tr.dz{background:#FF4D5E26}.tr.dz span:first-child{color:#FF6B78}
+  .tr.pl .tn::after{content:'●';margin-left:14px;font-size:.62em;vertical-align:middle;color:#FF8A3D}.tr.pl .tn{font-weight:900}
   .list{background:#121833cc;border:3px solid #232B50;border-radius:30px;overflow:hidden}
   .row{display:grid;grid-template-columns:1fr auto 1fr;gap:22px;align-items:center;padding:34px 30px;font-size:44px;font-weight:700;border-top:2px solid #232B50}
   .row:first-child{border-top:none}.row .l{text-align:right}.row .m{font-weight:800;color:${s.color};min-width:200px;text-align:center}
