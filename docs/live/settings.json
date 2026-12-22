@@ -171,19 +171,6 @@
     "lg": "Football"
    }
   },
-  "6": {
-   "league": "sb1068",
-   "event": "7394356",
-   "note": "CR Belouizdad vs Kabylie, 2026-12-22T19:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "5743",
-    "aid": "5780",
-    "fx": "4434288",
-    "lg": "Algeria Ligue 1"
-   }
-  },
   "10": {
    "league": "ncaab",
    "event": "401926139",
@@ -1968,7 +1955,7 @@
   "38024": "arg3:9",
   "38041": "gua:9",
   "38057": "copachi:9",
-  "38065": "supercoppa:6",
+  "38065": "supercoppa:7",
   "38239": "aleague:9"
  },
  "sitePreviewNote_17dec": "17 Dec 2026: slots 4, 5, 7, 8, 9, 14, 17, 20 left out too: the same off-centre preview slides showed on NHL pages."
