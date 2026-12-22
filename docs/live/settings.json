@@ -158,17 +158,242 @@
     ]
    }
   },
-  "4": {
-   "league": "sb1452",
-   "event": "7397092",
-   "note": "Caernarfon vs Haverfordwest, 2026-12-22T19:45:00Z",
+  "5": {
+   "league": "nhl",
+   "event": "401892987",
+   "note": "Columbus Blue Jackets vs Montreal Canadiens, 2026-12-23T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "17625",
-    "aid": "17653",
-    "fx": "4395637",
-    "lg": "Football"
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: MTL leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-17-1",
+       "a": "18-12-7"
+      },
+      {
+       "k": "East seed",
+       "h": "13th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3-0",
+       "a": "4-3-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWW",
+       "a": "LWWLW"
+      }
+     ],
+     "note": "Season series: MTL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "MTL leads series 1-0"
+    ]
+   }
+  },
+  "6": {
+   "league": "nhl",
+   "event": "401892986",
+   "note": "Pittsburgh Penguins vs Buffalo Sabres, 2026-12-23T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Sabres have won five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-18-3",
+       "a": "18-13-5"
+      },
+      {
+       "k": "East seed",
+       "h": "14th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W5"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-3-1",
+       "a": "7-2-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLW",
+       "a": "WWWWW"
+      }
+     ],
+     "note": "Season series: PIT leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Five wins in a row",
+     "can the Penguins stop it?"
+    ]
+   }
+  },
+  "7": {
+   "league": "nhl",
+   "event": "401892988",
+   "note": "Detroit Red Wings vs Toronto Maple Leafs, 2026-12-23T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Maple Leafs have lost five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-18-5",
+       "a": "12-20-6"
+      },
+      {
+       "k": "East seed",
+       "h": "15th",
+       "a": "16th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L5"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-5-2",
+       "a": "2-6-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLW",
+       "a": "LLLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Five defeats in a row",
+     "can the Maple Leafs end it?"
+    ]
+   }
+  },
+  "8": {
+   "league": "pwhl",
+   "event": "401935387",
+   "note": "Toronto Sceptres vs New York Sirens, 2026-12-23T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Top of the East",
+    "strap": "0th v 0th in the East",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "",
+       "a": ""
+      },
+      {
+       "k": "East seed",
+       "h": "0th",
+       "a": "0th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWLL",
+       "a": "WLWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top of the East",
+    "headline": [
+     "0th v 0th",
+     "in the East"
+    ]
+   }
+  },
+  "9": {
+   "league": "nba",
+   "event": "401910169",
+   "note": "Washington Wizards vs Toronto Raptors, 2026-12-23T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: Series tied 1-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-19",
+       "a": "12-16"
+      },
+      {
+       "k": "East seed",
+       "h": "14th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWL",
+       "a": "LLLWW"
+      }
+     ],
+     "note": "Season series: Series tied 1-1"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "tied 1-1"
+    ]
    }
   },
   "10": {
@@ -331,400 +556,195 @@
     ]
    }
   },
-  "15": {
-   "league": "league1",
-   "event": "401880833",
-   "note": "Mansfield Town vs Leyton Orient, 2026-12-22T19:45:00Z",
+  "14": {
+   "league": "ncaab",
+   "event": "401916295",
+   "note": "Indiana Hoosiers vs Fairleigh Dickinson Knights, 2026-12-23T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
+   "sbtrk": 0,
    "angle": {
-    "tag": "EFL League One",
-    "strap": "19th v 11th in the EFL League One",
+    "tag": "Winning run",
+    "strap": "Indiana have won 13 in a row",
     "mod": {
-     "type": "table",
-     "title": "EFL League One · as it stands",
-     "h": "304",
-     "a": "309",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "335",
-       "n": "Huddersfield",
-       "p": 19,
-       "gd": 19,
-       "gf": 37,
-       "pts": 41
+       "k": "Record",
+       "h": "13-0",
+       "a": "8-5"
       },
       {
-       "id": "311",
-       "n": "Oxford Utd",
-       "p": 20,
-       "gd": 15,
-       "gf": 35,
-       "pts": 40
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "1st"
       },
       {
-       "id": "400",
-       "n": "Stockport",
-       "p": 20,
-       "gd": 20,
-       "gf": 38,
-       "pts": 39
+       "k": "Streak",
+       "h": "W13",
+       "a": "L1"
       },
       {
-       "id": "387",
-       "n": "Bradford",
-       "p": 19,
-       "gd": 7,
-       "gf": 21,
-       "pts": 34
-      },
-      {
-       "id": "301",
-       "n": "Luton",
-       "p": 19,
-       "gd": 7,
-       "gf": 35,
-       "pts": 32
-      },
-      {
-       "id": "338",
-       "n": "Reading",
-       "p": 20,
-       "gd": 13,
-       "gf": 38,
-       "pts": 31
-      },
-      {
-       "id": "351",
-       "n": "Cambridge",
-       "p": 19,
-       "gd": -1,
-       "gf": 28,
-       "pts": 30
-      },
-      {
-       "id": "375",
-       "n": "Leicester",
-       "p": 19,
-       "gd": 3,
-       "gf": 28,
-       "pts": 29
-      },
-      {
-       "id": "390",
-       "n": "MK Dons",
-       "p": 20,
-       "gd": 7,
-       "gf": 35,
-       "pts": 28
-      },
-      {
-       "id": "399",
-       "n": "Sheffield Wed",
-       "p": 20,
-       "gd": 6,
-       "gf": 30,
-       "pts": 28
-      },
-      {
-       "id": "309",
-       "n": "Leyton Orient",
-       "p": 18,
-       "gd": 8,
-       "gf": 27,
-       "pts": 26
-      },
-      {
-       "id": "307",
-       "n": "Plymouth",
-       "p": 20,
-       "gd": -4,
-       "gf": 26,
-       "pts": 26
-      },
-      {
-       "id": "340",
-       "n": "Notts County",
-       "p": 18,
-       "gd": 3,
-       "gf": 20,
-       "pts": 25
-      },
-      {
-       "id": "344",
-       "n": "Wycombe",
-       "p": 19,
-       "gd": -3,
-       "gf": 30,
-       "pts": 24
-      },
-      {
-       "id": "2567",
-       "n": "Burton Albion",
-       "p": 20,
-       "gd": -7,
-       "gf": 28,
-       "pts": 24
-      },
-      {
-       "id": "279",
-       "n": "Doncaster",
-       "p": 19,
-       "gd": -6,
-       "gf": 23,
-       "pts": 23
-      },
-      {
-       "id": "350",
-       "n": "Wigan",
-       "p": 20,
-       "gd": -7,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "285",
-       "n": "Stevenage",
-       "p": 18,
-       "gd": 3,
-       "gf": 19,
-       "pts": 22
-      },
-      {
-       "id": "304",
-       "n": "Mansfield",
-       "p": 18,
-       "gd": -2,
-       "gf": 23,
-       "pts": 21
-      },
-      {
-       "id": "3802",
-       "n": "Wimbledon",
-       "p": 19,
-       "gd": -14,
-       "gf": 15,
-       "pts": 20
-      },
-      {
-       "id": "342",
-       "n": "Peterborough",
-       "p": 20,
-       "gd": -15,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "3129",
-       "n": "Bromley",
-       "p": 19,
-       "gd": -23,
-       "gf": 18,
-       "pts": 15
-      },
-      {
-       "id": "346",
-       "n": "Blackpool",
-       "p": 19,
-       "gd": -11,
-       "gf": 20,
-       "pts": 14
-      },
-      {
-       "id": "397",
-       "n": "Barnsley",
-       "p": 20,
-       "gd": -18,
-       "gf": 20,
-       "pts": 12
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "WWLWL"
       }
      ]
     }
    },
    "th": {
-    "tag": "EFL League One",
+    "tag": "Winning run",
     "headline": [
-     "19th v 11th",
-     "5 points apart"
+     "13 wins in a row",
+     "can the Fairleigh Dickinson stop it?"
     ]
    }
   },
-  "17": {
-   "league": "por",
-   "event": "401885358",
-   "note": "Sporting CP vs Estoril, 2026-12-22T20:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
+  "16": {
+   "league": "nhl",
+   "event": "401892984",
+   "note": "New York Islanders vs Boston Bruins, 2026-12-23T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Top v bottom",
-    "strap": "3rd against 18th",
+    "tag": "NHL",
+    "strap": "Islanders 17-12-7, Bruins 19-16-1",
     "mod": {
-     "type": "table",
-     "title": "Liga Portugal · as it stands",
-     "h": "2250",
-     "a": "12216",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "437",
-       "n": "FC Porto",
-       "p": 15,
-       "gd": 26,
-       "gf": 38,
-       "pts": 43
+       "k": "Record",
+       "h": "17-12-7",
+       "a": "19-16-1"
       },
       {
-       "id": "1929",
-       "n": "Benfica",
-       "p": 15,
-       "gd": 32,
-       "gf": 46,
-       "pts": 40
+       "k": "East seed",
+       "h": "8th",
+       "a": "9th"
       },
       {
-       "id": "2250",
-       "n": "Sporting",
-       "p": 14,
-       "gd": 16,
-       "gf": 31,
-       "pts": 30
+       "k": "Streak",
+       "h": "W2",
+       "a": "L3"
       },
       {
-       "id": "12215",
-       "n": "Santa Clara",
-       "p": 15,
-       "gd": 8,
-       "gf": 21,
-       "pts": 26
+       "k": "Last 10",
+       "h": "4-4-2",
+       "a": "3-7-0"
       },
       {
-       "id": "3699",
-       "n": "Gil Vicente",
-       "p": 15,
-       "gd": 1,
-       "gf": 15,
-       "pts": 24
-      },
-      {
-       "id": "15784",
-       "n": "Arouca",
-       "p": 15,
-       "gd": 4,
-       "gf": 17,
-       "pts": 23
-      },
-      {
-       "id": "2994",
-       "n": "Braga",
-       "p": 14,
-       "gd": 2,
-       "gf": 19,
-       "pts": 21
-      },
-      {
-       "id": "21607",
-       "n": "Académico",
-       "p": 14,
-       "gd": -1,
-       "gf": 18,
-       "pts": 21
-      },
-      {
-       "id": "21613",
-       "n": "Alverca",
-       "p": 15,
-       "gd": 0,
-       "gf": 21,
-       "pts": 18
-      },
-      {
-       "id": "12698",
-       "n": "FC Famalicao",
-       "p": 15,
-       "gd": -2,
-       "gf": 23,
-       "pts": 17
-      },
-      {
-       "id": "3472",
-       "n": "Nacional",
-       "p": 15,
-       "gd": -10,
-       "gf": 15,
-       "pts": 17
-      },
-      {
-       "id": "3696",
-       "n": "Moreirense",
-       "p": 15,
-       "gd": -9,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "5309",
-       "n": "Vitória ",
-       "p": 15,
-       "gd": 0,
-       "gf": 15,
-       "pts": 15
-      },
-      {
-       "id": "21610",
-       "n": "Estrela",
-       "p": 15,
-       "gd": -5,
-       "gf": 22,
-       "pts": 15
-      },
-      {
-       "id": "3822",
-       "n": "Rio Ave",
-       "p": 15,
-       "gd": -17,
-       "gf": 15,
-       "pts": 12
-      },
-      {
-       "id": "21581",
-       "n": "Casa Pia",
-       "p": 15,
-       "gd": -15,
-       "gf": 10,
-       "pts": 11
-      },
-      {
-       "id": "552",
-       "n": "Maritimo",
-       "p": 14,
-       "gd": -15,
-       "gf": 14,
-       "pts": 9
-      },
-      {
-       "id": "12216",
-       "n": "Estoril",
-       "p": 13,
-       "gd": -15,
-       "gf": 8,
-       "pts": 6
+       "k": "Last 5",
+       "h": "LWLWW",
+       "a": "LWLLL"
       }
      ]
     }
    },
    "th": {
-    "tag": "Top v bottom",
+    "tag": "NHL",
     "headline": [
-     "3rd v 18th",
-     "24 points apart"
+     "19-16-1 v 17-12-7",
+     "9th v 8th in the East"
     ]
    }
   },
-  "20": {
-   "league": "supercoppa",
-   "event": "401928184",
-   "note": "Internazionale vs Lazio, 2026-12-22T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain"
+  "18": {
+   "league": "nhl",
+   "event": "401892985",
+   "note": "New York Rangers vs New Jersey Devils, 2026-12-23T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: NJ leads series 2-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "18-16-3",
+       "a": "27-10-0"
+      },
+      {
+       "k": "East seed",
+       "h": "10th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-4-2",
+       "a": "8-2-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLL",
+       "a": "WLWWL"
+      }
+     ],
+     "note": "Season series: NJ leads series 2-1"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting four",
+     "NJ leads series 2-1"
+    ]
+   }
+  },
+  "19": {
+   "league": "nhl",
+   "event": "401892983",
+   "note": "Tampa Bay Lightning vs St. Louis Blues, 2026-12-23T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: TB leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "20-12-4",
+       "a": "20-14-4"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-4-2",
+       "a": "6-3-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWL",
+       "a": "LLWWW"
+      }
+     ],
+     "note": "Season series: TB leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "TB leads series 1-0"
+    ]
+   }
   }
  },
  "fit": {
@@ -1955,7 +1975,7 @@
   "38024": "arg3:9",
   "38041": "gua:9",
   "38057": "copachi:9",
-  "38065": "supercoppa:7",
+  "38065": "supercoppa:8",
   "38239": "aleague:9"
  },
  "sitePreviewNote_17dec": "17 Dec 2026: slots 4, 5, 7, 8, 9, 14, 17, 20 left out too: the same off-centre preview slides showed on NHL pages."
