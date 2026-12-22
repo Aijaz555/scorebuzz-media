@@ -314,50 +314,6 @@
     ]
    }
   },
-  "7": {
-   "league": "ncaab",
-   "event": "401909692",
-   "note": "Duke Blue Devils vs Texas Tech Red Raiders, 2026-12-22T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Duke have won seven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-2",
-       "a": "9-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "5th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "W7",
-       "a": "W1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "WWWLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Seven wins in a row",
-     "can the Texas Tech stop it?"
-    ]
-   }
-  },
   "8": {
    "league": "nba",
    "event": null,
@@ -367,52 +323,100 @@
    "note": "NBA all games, Monday, December 21",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "10": {
-   "league": "nba",
-   "event": "401910164",
-   "note": "Minnesota Timberwolves vs Phoenix Suns, 2026-12-22T01:00:00Z",
+  "9": {
+   "league": "nhl",
+   "event": "401892981",
+   "note": "Vancouver Canucks vs Utah Mammoth, 2026-12-22T02:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Winning run",
-    "strap": "Suns have won four in a row",
+    "tag": "Season series",
+    "strap": "Season series: VAN leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "20-9",
-       "a": "14-14"
+       "h": "7-29-2",
+       "a": "20-13-5"
       },
       {
        "k": "West seed",
-       "h": "4th",
-       "a": "11th"
+       "h": "16th",
+       "a": "6th"
       },
       {
        "k": "Streak",
-       "h": "L2",
-       "a": "W4"
+       "h": "L3",
+       "a": "L1"
       },
       {
        "k": "Last 10",
-       "h": "6-4",
-       "a": "5-5"
+       "h": "1-8-1",
+       "a": "6-2-2"
       },
       {
        "k": "Last 5",
-       "h": "LWWLL",
-       "a": "LWWWW"
+       "h": "LWLLL",
+       "a": "WWLWL"
       }
      ],
-     "note": "Season series: MIN leads series 1-0"
+     "note": "Season series: VAN leads series 1-0"
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "Season series",
     "headline": [
-     "Four wins in a row",
-     "can the Timberwolves stop it?"
+     "Meeting two",
+     "VAN leads series 1-0"
+    ]
+   }
+  },
+  "10": {
+   "league": "nba",
+   "event": "401910168",
+   "note": "LA Clippers vs Denver Nuggets, 2026-12-22T03:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Clippers have lost seven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "5-22",
+       "a": "14-12"
+      },
+      {
+       "k": "West seed",
+       "h": "14th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "L7",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "1-9",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "LWWLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Seven defeats in a row",
+     "can the Clippers end it?"
     ]
    }
   },
@@ -709,60 +713,60 @@
     ]
    }
   },
-  "18": {
-   "league": "nhl",
-   "event": "401892981",
-   "note": "Vancouver Canucks vs Utah Mammoth, 2026-12-22T02:00:00Z",
+  "19": {
+   "league": "darts",
+   "event": "all",
+   "note": "PDC World Darts Championship, 2026-12-21T15:05:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "20": {
+   "league": "nba",
+   "event": "401910164",
+   "note": "Minnesota Timberwolves vs Phoenix Suns, 2026-12-22T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: VAN leads series 1-0",
+    "tag": "Winning run",
+    "strap": "Suns have won four in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "7-29-2",
-       "a": "20-13-5"
+       "h": "20-9",
+       "a": "14-14"
       },
       {
        "k": "West seed",
-       "h": "16th",
-       "a": "6th"
+       "h": "4th",
+       "a": "11th"
       },
       {
        "k": "Streak",
-       "h": "L3",
-       "a": "L1"
+       "h": "L2",
+       "a": "W4"
       },
       {
        "k": "Last 10",
-       "h": "1-8-1",
-       "a": "6-2-2"
+       "h": "6-4",
+       "a": "5-5"
       },
       {
        "k": "Last 5",
-       "h": "LWLLL",
-       "a": "WWLWL"
+       "h": "LWWLL",
+       "a": "LWWWW"
       }
      ],
-     "note": "Season series: VAN leads series 1-0"
+     "note": "Season series: MIN leads series 1-0"
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "Winning run",
     "headline": [
-     "Meeting two",
-     "VAN leads series 1-0"
+     "Four wins in a row",
+     "can the Timberwolves stop it?"
     ]
    }
-  },
-  "19": {
-   "league": "darts",
-   "event": "all",
-   "note": "PDC World Darts Championship, 2026-12-21T15:05:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   }
  },
  "fit": {
@@ -1516,7 +1520,7 @@
   ],
   "manualLeadMinutes": 60,
   "goLiveOut": {
-   "UC1sD0qi1KiGkClI11V7yKig": "2026-12-21T08:00:00Z"
+   "UC1sD0qi1KiGkClI11V7yKig": "2026-12-22T08:00:00Z"
   },
   "manualGoLiveNote_7dec": "Owner, 7 Dec 2026: slots listed in manualGoLive have YouTube Auto-start off in LiveReacting. They start 60 min before kick-off and wait on YouTube; the owner sets Vertical canvas > Fit to phone width and clicks Go Live. yt_golive.yml puts any still waiting live 15 min before kick-off. Add a slot only after its Auto-start is off in LiveReacting.",
   "titleTest": {
