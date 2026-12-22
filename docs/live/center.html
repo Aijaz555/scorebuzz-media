@@ -703,7 +703,7 @@ function render(s, sb) {
   // live-action court (3D, ESPN play-by-play: real shot spots, makes, misses, fouls, free throws) while the game is in play.
   // Demo first: only with ?cbbtrk=1 or settings "cbbTracker": true.
   const CBBTRK = CBB() && (q.get('cbbtrk') === '1' || window.CBBTRK === true);
-  const trkUrl = CBBTRK ? (live && !/HALFTIME|END OF 1ST HALF/i.test(n) ? `https://scorebuzz.net/demo/ncaab-tracker/?id=${c.id}` : '') : SBL() ? (live && !/HALFTIME/.test(n) && SB.row?.p ? sbUrl() : '') : live && !notInIdx ? trkOnly || siteUrl : '';
+  const trkUrl = CBBTRK ? (live && !/HALFTIME|END OF 1ST HALF/i.test(n) ? `https://scorebuzz.net/demo/ncaab-tracker/?id=${c.id}&top=54` : '') : SBL() ? (live && !/HALFTIME/.test(n) && SB.row?.p ? sbUrl() : '') : live && !notInIdx ? trkOnly || siteUrl : '';
   // owner, 27 Nov 2026: a game with no tracker shows live play-by-play in the tracker's place (never an empty or error box)
   const noTrk = CBBTRK ? !live : NOTRK || (SBL() ? live && !SB.row?.p : FP ? false : wantSite ? SITEFIX[c.id]?.p === '' || notInIdx : !OWN && !noSite && !SITE[league]);
   const feedOn = live && !trkUrl && noTrk && PALL.length > 0;
