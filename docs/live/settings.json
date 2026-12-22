@@ -144,15 +144,15 @@
    }
   },
   "10": {
-   "league": "sb37961",
-   "event": "7460816",
-   "note": "Konyaspor vs Umraniyespor, 2026-12-22T11:30:00Z",
+   "league": "sb2491",
+   "event": "7524080",
+   "note": "Armee vs Douane, 2026-12-22T16:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain",
    "sb": {
-    "hid": "17068",
-    "aid": "19910",
-    "fx": "4472661",
+    "hid": "12890",
+    "aid": "35512",
+    "fx": "4478873",
     "lg": "Football"
    }
   },
@@ -184,26 +184,26 @@
   },
   "14": {
    "league": "isl",
-   "event": "401925379",
-   "note": "Bengaluru FC vs Punjab FC, 2026-12-22T11:30:00Z",
+   "event": "401925378",
+   "note": "FC GOA vs Mohun Bagan Super Giant, 2026-12-22T14:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "tt": "plain",
    "angle": {
-    "tag": "Indian Super League",
-    "strap": "1st v 8th in the Indian Super League",
+    "tag": "Top spot",
+    "strap": "Mohun Bagan go top with a win",
     "mod": {
      "type": "table",
      "title": "Indian Super League · as it stands",
-     "h": "18851",
-     "a": "18894",
+     "h": "18003",
+     "a": "20774",
      "rows": [
       {
        "id": "18851",
        "n": "Bengaluru",
-       "p": 8,
+       "p": 9,
        "gd": 8,
        "gf": 16,
-       "pts": 20
+       "pts": 21
       },
       {
        "id": "20774",
@@ -256,10 +256,10 @@
       {
        "id": "18894",
        "n": "Punjab FC",
-       "p": 8,
+       "p": 9,
        "gd": -1,
        "gf": 9,
-       "pts": 12
+       "pts": 13
       },
       {
        "id": "8897",
@@ -305,10 +305,10 @@
     }
    },
    "th": {
-    "tag": "Indian Super League",
+    "tag": "Top spot",
     "headline": [
-     "1st v 8th",
-     "8 points apart"
+     "Can Mohun Bagan",
+     "go top?"
     ]
    }
   },
