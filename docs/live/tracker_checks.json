@@ -1,124 +1,4 @@
 {
- "401910000": {
-  "slot": "7",
-  "league": "nba",
-  "game": "Pelicans v Warriors",
-  "url": "https://scorebuzz.net/basketball/nba/pelicans-vs-warriors-401910000/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-17T03:27:16+00:00"
- },
- "401909999": {
-  "slot": "9",
-  "league": "nba",
-  "game": "Timberwolves v Trail Blazers",
-  "url": "https://scorebuzz.net/basketball/nba/timberwolves-vs-trail-blazers-401909999/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 63)",
-  "at": "2026-11-17T03:27:22+00:00"
- },
- "401910001": {
-  "slot": "10",
-  "league": "nba",
-  "game": "Nuggets v Suns",
-  "url": "https://scorebuzz.net/basketball/nba/nuggets-vs-suns-401910001/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 66)",
-  "at": "2026-11-17T03:54:01+00:00"
- },
- "401873065": {
-  "slot": "8",
-  "league": "nfl",
-  "game": "Ravens v Chargers",
-  "url": "https://scorebuzz.net/american-football/nfl/ravens-vs-chargers-401873065/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 39)",
-  "at": "2026-11-17T04:02:12+00:00"
- },
- "401892727": {
-  "slot": "11",
-  "league": "nhl",
-  "game": "Mammoth v Canucks",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/mammoth-vs-canucks-401892727/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 83)",
-  "at": "2026-11-17T04:59:13+00:00"
- },
- "401861196": {
-  "slot": "1",
-  "league": "unl",
-  "game": "Bosnia-Herz v Romania",
-  "url": "https://scorebuzz.net/football/uefa-nations-league/bosnia-herz-vs-romania-401861196/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 37)",
-  "at": "2026-11-17T21:18:34+00:00"
- },
- "401861194": {
-  "slot": "2",
-  "league": "unl",
-  "game": "Denmark v Norway",
-  "url": "https://scorebuzz.net/football/uefa-nations-league/denmark-vs-norway-401861194/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 38)",
-  "at": "2026-11-17T21:18:37+00:00"
- },
- "401861191": {
-  "slot": "3",
-  "league": "unl",
-  "game": "Hungary v N Ireland",
-  "url": "https://scorebuzz.net/football/uefa-nations-league/hungary-vs-n-ireland-401861191/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 37)",
-  "at": "2026-11-17T21:18:40+00:00"
- },
- "401861193": {
-  "slot": "4",
-  "league": "unl",
-  "game": "Israel v Austria",
-  "url": "https://scorebuzz.net/football/uefa-nations-league/israel-vs-austria-401861193/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 36)",
-  "at": "2026-11-17T21:18:44+00:00"
- },
- "401861195": {
-  "slot": "5",
-  "league": "unl",
-  "game": "Poland v Sweden",
-  "url": "https://scorebuzz.net/football/uefa-nations-league/poland-vs-sweden-401861195/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 37)",
-  "at": "2026-11-17T21:18:47+00:00"
- },
- "401861192": {
-  "slot": "6",
-  "league": "unl",
-  "game": "Rep Ireland v Kosovo",
-  "url": "https://scorebuzz.net/football/uefa-nations-league/rep-ireland-vs-kosovo-401861192/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 36)",
-  "at": "2026-11-17T21:18:50+00:00"
- },
- "401861190": {
-  "slot": "7",
-  "league": "unl",
-  "game": "Ukraine v Georgia",
-  "url": "https://scorebuzz.net/football/uefa-nations-league/ukraine-vs-georgia-401861190/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 37)",
-  "at": "2026-11-17T21:18:53+00:00"
- },
  "401861189": {
   "slot": "8",
   "league": "unl",
@@ -2998,5 +2878,125 @@
   "status": "ok",
   "reason": "ok (contrast 86)",
   "at": "2026-12-21T21:04:13+00:00"
+ },
+ "401892980": {
+  "slot": "1",
+  "league": "nhl",
+  "game": "Flyers v Blue Jackets",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/flyers-vs-blue-jackets-401892980/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-22T02:20:16+00:00"
+ },
+ "401892979": {
+  "slot": "2",
+  "league": "nhl",
+  "game": "Panthers v Blues",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/panthers-vs-blues-401892979/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 84)",
+  "at": "2026-12-22T02:20:20+00:00"
+ },
+ "401910161": {
+  "slot": "3",
+  "league": "nba",
+  "game": "Magic v Kings",
+  "url": "https://scorebuzz.net/basketball/nba/magic-vs-kings-401910161/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 75)",
+  "at": "2026-12-22T02:20:25+00:00"
+ },
+ "401873139": {
+  "slot": "4",
+  "league": "nfl",
+  "game": "Chiefs v Patriots",
+  "url": "https://scorebuzz.net/american-football/nfl/chiefs-vs-patriots-401873139/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 59)",
+  "at": "2026-12-22T02:20:30+00:00"
+ },
+ "401910160": {
+  "slot": "5",
+  "league": "nba",
+  "game": "Cavaliers v Knicks",
+  "url": "https://scorebuzz.net/basketball/nba/cavaliers-vs-knicks-401910160/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 75)",
+  "at": "2026-12-22T02:20:34+00:00"
+ },
+ "401892981": {
+  "slot": "9",
+  "league": "nhl",
+  "game": "Canucks v Mammoth",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/canucks-vs-mammoth-401892981/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 84)",
+  "at": "2026-12-22T02:20:39+00:00"
+ },
+ "401910159": {
+  "slot": "12",
+  "league": "nba",
+  "game": "Hornets v 76ers",
+  "url": "https://scorebuzz.net/basketball/nba/hornets-vs-76ers-401910159/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 75)",
+  "at": "2026-12-22T02:20:43+00:00"
+ },
+ "401910163": {
+  "slot": "13",
+  "league": "nba",
+  "game": "Heat v Bulls",
+  "url": "https://scorebuzz.net/basketball/nba/heat-vs-bulls-401910163/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 82)",
+  "at": "2026-12-22T02:20:47+00:00"
+ },
+ "401910166": {
+  "slot": "14",
+  "league": "nba",
+  "game": "Spurs v Bucks",
+  "url": "https://scorebuzz.net/basketball/nba/spurs-vs-bucks-401910166/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 86)",
+  "at": "2026-12-22T02:20:52+00:00"
+ },
+ "401910165": {
+  "slot": "15",
+  "league": "nba",
+  "game": "Pelicans v Grizzlies",
+  "url": "https://scorebuzz.net/basketball/nba/pelicans-vs-grizzlies-401910165/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 75)",
+  "at": "2026-12-22T02:20:56+00:00"
+ },
+ "401910162": {
+  "slot": "16",
+  "league": "nba",
+  "game": "Nets v Trail Blazers",
+  "url": "https://scorebuzz.net/basketball/nba/nets-vs-trail-blazers-401910162/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 84)",
+  "at": "2026-12-22T02:21:00+00:00"
+ },
+ "401910164": {
+  "slot": "20",
+  "league": "nba",
+  "game": "Timberwolves v Suns",
+  "url": "https://scorebuzz.net/basketball/nba/timberwolves-vs-suns-401910164/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 76)",
+  "at": "2026-12-22T02:21:04+00:00"
  }
 }
