@@ -69,45 +69,6 @@
     ]
    }
   },
-  "5": {
-   "league": "ncaab",
-   "event": "401906874",
-   "note": "Texas Longhorns vs Prairie View A&M Panthers, 2026-12-22T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Texas have won twelve in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-0",
-       "a": "4-8"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "2nd",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "W12",
-       "a": "W1"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Twelve wins in a row",
-     "can the Prairie View A&M stop it?"
-    ]
-   }
-  },
   "6": {
    "league": "nhl",
    "event": "401892982",
