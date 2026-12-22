@@ -189,12 +189,6 @@
      "can the Pacers stop it?"
     ]
    }
-  },
-  "19": {
-   "league": "darts",
-   "event": "all",
-   "note": "PDC World Darts Championship, 2026-12-21T15:05:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   }
  },
  "fit": {
@@ -810,9 +804,7 @@
    "bra2",
    "arg3",
    "ncaas",
-   "ncaaws",
-   "ncaab",
-   "pwhl"
+   "ncaaws"
   ],
   "endGraceMinutes": 3,
   "endGraceUnseenMinutes": 2,
@@ -932,7 +924,11 @@
    "copabr",
    "acle",
    "acl2",
-   "u17wc"
+   "u17wc",
+   "ncaab",
+   "fcs",
+   "ncaad2",
+   "pwhl"
   ],
   "manualGoLive": [
    "1",
@@ -1030,9 +1026,9 @@
   "siteTrackerOff": [
    "ncaab"
   ],
-  "manualSlots": [
-   "19"
-  ]
+  "manualSlots": [],
+  "usMain": true,
+  "usMainNote": "Owner 22 Dec 2026: 'make sure to stream majority of USA events like college basketball on main channel'. US games keep main places (mainFirst reserve), college basketball (top 25) and PWHL are no longer free-slot leagues, and a US game that finds main full takes the place of a secondary football game on main that is not on air yet (that game goes to Extra)."
  },
  "gsScores": true,
  "story": true,

@@ -2555,3 +2555,13 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
 - 22 Dec 2026 03:42 UTC run: 1b DUE Slots 10, 11 -> yt_golive 03:42 "no waiting broadcast" (both already live on Extra; main job ran fine). Planner: no actions all run (no games left tonight). Streamcheck 4, 6, 7, 8, 9, 10, 11, 17 right (Extra custom thumbnails; NHL/NBA boards and Slot 9 Canucks-Mammoth real frames right). No pre-checks due.
   End watch stopped 20 Timberwolves-Suns 03:44 (~2 min after FT), 11 Arizona-Northern Illinois 04:07 (~3 min), 4 Chiefs-Patriots 04:27 (~3 min). Re-plans: nothing new. Main thumbnail for Slot 9 (J8-_U-zL75I) not sent (main API quota out to ~08:00 UTC).
   FOR THE 04:41 RUN: end watch for 9, 6, 17, 10, boards 7, 8.
+
+## US games on main (22 Dec 2026)
+- Owner: "make sure to stream majority of USA events like college basketball on main channel".
+- settings: ncaab and pwhl are no longer free-slot ("fill") leagues; ncaab/fcs/ncaad2/pwhl added to mainFirst, so a secondary
+  football game only takes a main place if that still leaves one for every US game starting within ~200 min (the reserve now
+  counts only games that would really get a stream: rankTop / ncaafTop / TBA filters).
+- streams.usMain: a US game that finds main full takes the place of a secondary football game on main that is NOT on air yet
+  (cancelled, re-planned to Extra). Streams already on air are never cut.
+- College basketball ranks with the NBA (after it), so a busy college night never pushes NBA games off main.
+- Darts Slot 19 finished (9 h run ended); '19' removed from manualSlots and the slot cleared.

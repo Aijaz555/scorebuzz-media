@@ -254,6 +254,9 @@ async function games(extra) {
   // "streams": {"fill": [leagues]} (owner, 27 Nov 2026: cover every football league we have full data for; small games get
   // more views than big ones): these take only the slots nothing else wants, after every other league including the NBA
   const fill = (g) => (g.board ? (g.rank === 'last' ? 1 : 0) : must(g) ? 0 : (cfg.fill || []).includes(g.league) ? 1 : 0);
+  // NBA ranks after the other main leagues (below); college basketball (22 Dec 2026, no longer a free-slot league) ranks with it,
+  // after the NBA games by league order, so a busy college night never pushes NBA games off the main channel
+  const LAST = (g) => (g.league === 'nba' || g.league === 'ncaab') ? 1 : 0;
   const want = [...all.values()].filter((g) => {
     if (!cfg.leagues.includes(g.league) || busy.has(`${g.league}:${g.id}`) || OFF.test(g.status)) return false;
     if (g.league === 'ncaaf' && g.rank > cfg.ncaafTop) return false;
@@ -273,7 +276,7 @@ async function games(extra) {
     // slots with YouTube Auto-start off (streams.manualGoLive) start earlier (streams.manualLeadMinutes), so look that far ahead
     const leadMax = (cfg.manualGoLive || []).length ? Math.max(cfg.leadMinutes, cfg.manualLeadMinutes || cfg.leadMinutes) : cfg.leadMinutes;
     return g.state === 'pre' && new Date(g.start).getTime() - leadMax * MIN <= now + cfg.lookaheadMinutes * MIN;
-  }).sort((a, b) => fill(a) - fill(b) || (a.league === 'nba') - (b.league === 'nba') || top(b) - top(a) || (b.state === 'in') - (a.state === 'in') || favX(b) - favX(a) || pri(a) - pri(b) || fav(b) - fav(a) || (b.winPct ?? 0.5) - (a.winPct ?? 0.5) || a.start.localeCompare(b.start));
+  }).sort((a, b) => fill(a) - fill(b) || LAST(a) - LAST(b) || top(b) - top(a) || (b.state === 'in') - (a.state === 'in') || favX(b) - favX(a) || pri(a) - pri(b) || fav(b) - fav(a) || (b.winPct ?? 0.5) - (a.winPct ?? 0.5) || a.start.localeCompare(b.start));
   // FILL SPREAD (owner, 1 Dec 2026: "cover the maximum football leagues possible"): among fill games, a league's 2nd game only
   // comes after every other league's 1st, its 3rd after every 2nd, and so on (streams already running count), so the free
   // places go to as many different leagues as possible. Order inside each round keeps the sort above.
@@ -367,7 +370,8 @@ async function games(extra) {
       // a secondary game holds its slot until about 2 h after its kick-off, so count the top games that start before then (+1 h lead)
       const horizon = Math.max(now, new Date(g.start).getTime()) + (cfg.mainReserveMinutes || 200) * MIN;
       return [...all.values()].filter((x) => (topLg(x.league) || must(x)) && cfg.leagues.includes(x.league) && !placed.has(`${x.league}:${x.id}`) && !busy.has(`${x.league}:${x.id}`)
-        && x.state === 'pre' && new Date(x.start).getTime() <= horizon && !(cfg.skipEvents?.[x.league] || []).map(String).includes(String(x.id))).length;
+        && x.state === 'pre' && new Date(x.start).getTime() <= horizon && !(cfg.skipEvents?.[x.league] || []).map(String).includes(String(x.id))
+        && !(cfg.rankTop?.[x.league] && x.rank > cfg.rankTop[x.league]) && !(x.league === 'ncaaf' && x.rank > cfg.ncaafTop) && !/\b(TBA|TBD)\b/.test(x.matchup || '')).length;      // only games that would really get a stream
     };
     for (const c of order.filter(Boolean)) {
       // streams.tonight.chMax {"<channel id>": N}: that channel's limit for tonight (10 Dec 2026: Extra 7 while main keeps 9 for
@@ -456,6 +460,19 @@ async function games(extra) {
         const was = getA(q.key);
         actions.push({ type: liveM(q) ? 'stop' : 'cancel', projectId: q.id, project: q.name, reason: `${was.note || was.league} gives its main-channel place to ${g.matchup} (must game)` });
         const i = ending.findIndex((e) => e.project === q.name); if (i >= 0) ending.splice(i, 1);
+        setA(q.key, null); gone.add(q.id); occupied--;
+      }
+    }
+    // owner, 22 Dec 2026 ("make sure to stream majority of USA events like college basketball on main channel"), streams.usMain:
+    // a US-sport game that finds the main channel full takes the place of a secondary football (free-slot) game on main that is
+    // NOT on air yet; that game is planned again and goes to ScoreBuzz Extra. Streams already on air are never cut.
+    if (cfg.usMain && isUS(g.league) && !g.board && MAIN && MAIN.max && chUsed(MAIN) >= MAIN.max) {
+      const q = onCh(MAIN).filter((x) => { const a = getA(x.key); return a && !a.board && !MUST.has(`${a.league}:${a.event}`) && !isUS(a.league) && (cfg.fill || []).includes(a.league)
+        && !(x.liveStatus === 'LIVE' || x.liveStatus === 'PREPARING') && !restartIds().has(x.id); })
+        .sort((x, y) => { const ax = all.get(`${getA(x.key).league}:${getA(x.key).event}`), ay = all.get(`${getA(y.key).league}:${getA(y.key).event}`); return new Date(ay?.start || 0) - new Date(ax?.start || 0); })[0];
+      if (q) {
+        const was = getA(q.key);
+        actions.push({ type: 'cancel', projectId: q.id, project: q.name, reason: `${was.note || was.league} (football, not on air yet) gives its main-channel place to ${g.league.toUpperCase()} ${g.matchup}` });
         setA(q.key, null); gone.add(q.id); occupied--;
       }
     }
