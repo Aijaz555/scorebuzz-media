@@ -2568,3 +2568,5 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   (cancelled, re-planned to Extra). Streams already on air are never cut.
 - College basketball ranks with the NBA (after it), so a busy college night never pushes NBA games off main.
 - Darts Slot 19 finished (9 h run ended); '19' removed from manualSlots and the slot cleared.
+- 22 Dec 2026 05:42 UTC run: 1b DUE Slot 10 -> yt_golive "no waiting broadcast" (Clippers-Nuggets already live on Extra). Planner: no actions all run (no games left tonight). Streamcheck 6, 7, 8, 10 right (Extra custom thumbnails; NHL/NBA boards real frames right). No pre-checks due.
+  End watch stopped 6 Golden Knights-Hurricanes 05:46 and 10 Clippers-Nuggets 05:53 (~3 min after FT). Re-plans: nothing new. Boards 7 (NHL) and 8 (NBA) left to end on their planned duration (~06:16 / ~06:47).
