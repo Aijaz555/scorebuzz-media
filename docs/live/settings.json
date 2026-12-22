@@ -418,54 +418,6 @@
     ]
    }
   },
-  "16": {
-   "league": "nba",
-   "event": "401910162",
-   "note": "Brooklyn Nets vs Portland Trail Blazers, 2026-12-22T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Nets 10-18, Trail Blazers 17-11",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-18",
-       "a": "17-11"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "12th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLW",
-       "a": "LLLWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "17-11 v 10-18"
-    ]
-   }
-  },
   "17": {
    "league": "nba",
    "event": "401910167",
