@@ -271,55 +271,6 @@
     ]
    }
   },
-  "15": {
-   "league": "nba",
-   "event": "401910165",
-   "note": "New Orleans Pelicans vs Memphis Grizzlies, 2026-12-22T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Pelicans have lost four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-22",
-       "a": "19-11"
-      },
-      {
-       "k": "West seed",
-       "h": "12th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L4",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-8",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLL",
-       "a": "WWWLL"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Four defeats in a row",
-     "can the Pelicans end it?"
-    ]
-   }
-  },
   "17": {
    "league": "nba",
    "event": "401910167",
