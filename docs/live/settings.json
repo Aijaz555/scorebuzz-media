@@ -26,49 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "4": {
-   "league": "nfl",
-   "event": "401873139",
-   "note": "Kansas City Chiefs vs New England Patriots, 2026-12-22T01:15:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Chiefs 9-4, Patriots 7-6",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-4",
-       "a": "7-6"
-      },
-      {
-       "k": "American Football seed",
-       "h": "5th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWL",
-       "a": "LLWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "7-6 v 9-4",
-     "8th v 5th in the American Football"
-    ]
-   }
-  },
   "6": {
    "league": "nhl",
    "event": "401892982",
