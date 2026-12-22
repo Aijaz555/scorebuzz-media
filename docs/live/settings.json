@@ -158,6 +158,15 @@
     ]
    }
   },
+  "4": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Tuesday, December 22",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
   "5": {
    "league": "nhl",
    "event": "401892987",
@@ -437,49 +446,6 @@
     "headline": [
      "Five wins in a row",
      "can the UC Riverside stop it?"
-    ]
-   }
-  },
-  "11": {
-   "league": "ncaaf",
-   "event": "401874409",
-   "note": "Miami (OH) RedHawks vs Delaware Blue Hens, 2026-12-22T18:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "Miami (OH) 8-4, Delaware 6-6",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-4",
-       "a": "6-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "WLWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "6-6 v 8-4"
     ]
    }
   },
@@ -1976,7 +1942,7 @@
   "38024": "arg3:9",
   "38041": "gua:9",
   "38057": "copachi:9",
-  "38065": "supercoppa:8",
+  "38065": "supercoppa:9",
   "38239": "aleague:9"
  },
  "sitePreviewNote_17dec": "17 Dec 2026: slots 4, 5, 7, 8, 9, 14, 17, 20 left out too: the same off-centre preview slides showed on NHL pages.",
