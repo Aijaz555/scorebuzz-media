@@ -723,7 +723,7 @@ function render(s, sb) {
   let ST = null;
   if (STORY) { storyLoad(); if (window.SBStory) try {
     const brk = live && (/HALFTIME/.test(n) || (!FOOT() && /END/.test(n)));
-    ST = window.SBStory.frame({ s, H: { ...H, mark: vivid(H.color) }, A: { ...A, mark: vivid(A.color) }, L: { ...L, mark: vivid(L.color) }, R: { ...R, mark: vivid(R.color) }, league, event: String(c.id), kind: FOOT() ? 'foot' : league, pre, live, fin: !!fin, brk, half: /HALFTIME/.test(n), per, clk, sub: pre ? '' : FOOT() ? (live && !brk ? half(per) : '') : (live && !brk ? perName(per) : ''), venue,
+    ST = window.SBStory.frame({ s, H: { ...H, mark: vivid(H.color) }, A: { ...A, mark: vivid(A.color) }, L: { ...L, mark: vivid(L.color) }, R: { ...R, mark: vivid(R.color) }, league, event: String(c.id), kind: FOOT() ? 'foot' : CBB() ? 'nba' : league,      /* college basketball talks like the NBA (23 Dec 2026: it said "GOAL!") */ pre, live, fin: !!fin, brk, half: /HALFTIME/.test(n), per, clk, sub: pre ? '' : FOOT() ? (live && !brk ? half(per) : '') : (live && !brk ? perName(per) : ''), venue,
       when: `${et(c.date)}${mins >= 1440 ? ` on ${dayOf(c.date)}` : ''}`, replay: REPLAY, perLong: (p) => (FOOT() ? (p === 1 ? 'first half' : p === 2 ? 'second half' : 'extra time') : perLong(p).toLowerCase()) });
   } catch (e) { console.error('story', e); ST = null; } }
   if (ST?.pbp) pbp = ST.pbp + (ST.keep && P.length ? P.slice(0, ST.keep).map(playCard).join('') : '');

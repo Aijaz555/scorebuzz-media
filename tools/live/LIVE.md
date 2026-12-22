@@ -2624,3 +2624,9 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Streamcheck 3, 5-11, 14, 15, 17, 20 right (custom thumbnails). End watch stopped 4 Braga-Academico Viseu 20:44, 9 Barnet-Leicester 20:54, 8 Wycombe-Arsenal U21 and 14 Charlton U21-Stoke U21 20:57, 5 Luton-Crystal Palace U21 20:59, 7 Notts County-Blackpool 21:08 (~3 min after FT); 6 ended on its duration 21:17. Re-plan: 4 Caernarfon-Haverfordwest (Cymru Premier, Extra, live 20:55, thumbnail ~2 min).
   Waiting alert 21:02 Slot 12 Georgia Southern-Toledo (manual, KO 22:00), thumbnail set.
   FOR THE 21:41 RUN: BACKUP GO-LIVE 21:45 Slot 12 Georgia Southern-Toledo; ~22:02 waiting alerts + thumbnails main Slots 1 LSU-Louisiana, 2 Kansas-Indiana State, 13 Michigan State-Oakland (manual, KO 23:00; backup go-live 22:45).
+
+## College basketball layout (23 Dec 2026)
+- Owner approved the demo ("switch it"): ncaab added to centerLeagues and settings "cbbTracker": true. College games use
+  center.html (halves H1/H2, 7-foul bonus, 4 timeouts, story talks like the NBA) with the site's live-action court in the box:
+  https://scorebuzz.net/demo/ncaab-tracker/?id=<ESPN id>&top=54 (scorebuzz-site tools/ncaab_tracker_demo.html).
+  Back to the old us.html layout: remove ncaab from centerLeagues (and/or set cbbTracker false for play-by-play in the box).
