@@ -79,13 +79,17 @@
    }
   },
   "8": {
-   "league": "nba",
-   "event": null,
-   "multi": "nba",
-   "board": "nba",
-   "boardRank": "nba",
-   "note": "NBA all games, Monday, December 21",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "sb1449",
+   "event": "7470173",
+   "note": "Gia Lai vs Hong Linh Ha Tinh, 2026-12-22T10:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "17581",
+    "aid": "30426",
+    "fx": "4452796",
+    "lg": "Vietnam V.League 1"
+   }
   },
   "9": {
    "league": "sb37940",
