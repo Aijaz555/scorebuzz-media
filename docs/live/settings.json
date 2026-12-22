@@ -271,55 +271,6 @@
     ]
    }
   },
-  "14": {
-   "league": "nba",
-   "event": "401910166",
-   "note": "San Antonio Spurs vs Milwaukee Bucks, 2026-12-22T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Bucks have lost seven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "24-6",
-       "a": "5-25"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "15th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L7"
-      },
-      {
-       "k": "Last 10",
-       "h": "8-2",
-       "a": "3-7"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLW",
-       "a": "LLLLL"
-      }
-     ],
-     "note": "Season series: MIL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Seven defeats in a row",
-     "can the Bucks end it?"
-    ]
-   }
-  },
   "15": {
    "league": "nba",
    "event": "401910165",
