@@ -2630,3 +2630,5 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   center.html (halves H1/H2, 7-foul bonus, 4 timeouts, story talks like the NBA) with the site's live-action court in the box:
   https://scorebuzz.net/demo/ncaab-tracker/?id=<ESPN id>&top=54 (scorebuzz-site tools/ncaab_tracker_demo.html).
   Back to the old us.html layout: remove ncaab from centerLeagues (and/or set cbbTracker false for play-by-play in the box).
+- 23 Dec: the reload bump did NOT move the running us.html college streams over (still old layout after 6 min);
+  livereacting_sync_stream on the project did (Slot 10 UCLA, Slot 3 Ole Miss). Check us.html's reload watch later.
