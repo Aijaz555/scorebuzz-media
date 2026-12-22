@@ -2909,16 +2909,6 @@
   "reason": "ok (contrast 75)",
   "at": "2026-12-22T02:20:25+00:00"
  },
- "401873139": {
-  "slot": "4",
-  "league": "nfl",
-  "game": "Chiefs v Patriots",
-  "url": "https://scorebuzz.net/american-football/nfl/chiefs-vs-patriots-401873139/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 59)",
-  "at": "2026-12-22T02:20:30+00:00"
- },
  "401910160": {
   "slot": "5",
   "league": "nba",
@@ -2928,16 +2918,6 @@
   "status": "ok",
   "reason": "ok (contrast 75)",
   "at": "2026-12-22T02:20:34+00:00"
- },
- "401892981": {
-  "slot": "9",
-  "league": "nhl",
-  "game": "Canucks v Mammoth",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/canucks-vs-mammoth-401892981/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 84)",
-  "at": "2026-12-22T02:20:39+00:00"
  },
  "401910159": {
   "slot": "12",
@@ -2949,6 +2929,26 @@
   "reason": "ok (contrast 75)",
   "at": "2026-12-22T02:20:43+00:00"
  },
+ "401873139": {
+  "slot": "4",
+  "league": "nfl",
+  "game": "Chiefs v Patriots",
+  "url": "https://scorebuzz.net/american-football/nfl/chiefs-vs-patriots-401873139/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 65)",
+  "at": "2026-12-22T02:53:20+00:00"
+ },
+ "401892981": {
+  "slot": "9",
+  "league": "nhl",
+  "game": "Canucks v Mammoth",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/canucks-vs-mammoth-401892981/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 69)",
+  "at": "2026-12-22T02:53:24+00:00"
+ },
  "401910163": {
   "slot": "13",
   "league": "nba",
@@ -2957,7 +2957,7 @@
   "mode": "website",
   "status": "ok",
   "reason": "ok (contrast 82)",
-  "at": "2026-12-22T02:20:47+00:00"
+  "at": "2026-12-22T02:53:29+00:00"
  },
  "401910166": {
   "slot": "14",
@@ -2966,8 +2966,8 @@
   "url": "https://scorebuzz.net/basketball/nba/spurs-vs-bucks-401910166/",
   "mode": "website",
   "status": "ok",
-  "reason": "ok (contrast 86)",
-  "at": "2026-12-22T02:20:52+00:00"
+  "reason": "ok (contrast 77)",
+  "at": "2026-12-22T02:53:33+00:00"
  },
  "401910165": {
   "slot": "15",
@@ -2976,8 +2976,8 @@
   "url": "https://scorebuzz.net/basketball/nba/pelicans-vs-grizzlies-401910165/",
   "mode": "website",
   "status": "ok",
-  "reason": "ok (contrast 75)",
-  "at": "2026-12-22T02:20:56+00:00"
+  "reason": "ok (contrast 84)",
+  "at": "2026-12-22T02:53:37+00:00"
  },
  "401910162": {
   "slot": "16",
@@ -2986,8 +2986,8 @@
   "url": "https://scorebuzz.net/basketball/nba/nets-vs-trail-blazers-401910162/",
   "mode": "website",
   "status": "ok",
-  "reason": "ok (contrast 84)",
-  "at": "2026-12-22T02:21:00+00:00"
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-22T02:53:41+00:00"
  },
  "401910164": {
   "slot": "20",
@@ -2996,7 +2996,7 @@
   "url": "https://scorebuzz.net/basketball/nba/timberwolves-vs-suns-401910164/",
   "mode": "website",
   "status": "ok",
-  "reason": "ok (contrast 76)",
-  "at": "2026-12-22T02:21:04+00:00"
+  "reason": "ok (contrast 81)",
+  "at": "2026-12-22T02:53:45+00:00"
  }
 }
