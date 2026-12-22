@@ -26,63 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "ncaab",
-   "event": "401921807",
-   "note": "Kentucky Wildcats vs Sacred Heart Pioneers, 2026-12-22T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Kentucky have won five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "9-3",
-       "a": "4-9"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "10th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "W5",
-       "a": "L5"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LLLLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Sacred Heart stop it?"
-    ]
-   }
-  },
-  "2": {
-   "league": "sb1193",
-   "event": "7487068",
-   "note": "Ghazl El Mahallah vs Arab Contractors, 2026-12-22T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "8924",
-    "aid": "8884",
-    "fx": "4434867",
-    "lg": "Football"
-   }
-  },
   "3": {
    "league": "ncaab",
    "event": "401929376",
@@ -686,16 +629,173 @@
    }
   },
   "17": {
-   "league": "sb1353",
-   "event": "7483095",
-   "note": "FC Porto B vs Sporting CP B, 2026-12-22T18:00:00Z",
+   "league": "por",
+   "event": "401885358",
+   "note": "Sporting CP vs Estoril, 2026-12-22T20:45:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "14410",
-    "aid": "14450",
-    "fx": "4395178",
-    "lg": "Liga Portugal 2"
+   "tt": "plain",
+   "angle": {
+    "tag": "Top v bottom",
+    "strap": "3rd against 18th",
+    "mod": {
+     "type": "table",
+     "title": "Liga Portugal · as it stands",
+     "h": "2250",
+     "a": "12216",
+     "rows": [
+      {
+       "id": "437",
+       "n": "FC Porto",
+       "p": 15,
+       "gd": 26,
+       "gf": 38,
+       "pts": 43
+      },
+      {
+       "id": "1929",
+       "n": "Benfica",
+       "p": 15,
+       "gd": 32,
+       "gf": 46,
+       "pts": 40
+      },
+      {
+       "id": "2250",
+       "n": "Sporting",
+       "p": 14,
+       "gd": 16,
+       "gf": 31,
+       "pts": 30
+      },
+      {
+       "id": "12215",
+       "n": "Santa Clara",
+       "p": 15,
+       "gd": 8,
+       "gf": 21,
+       "pts": 26
+      },
+      {
+       "id": "3699",
+       "n": "Gil Vicente",
+       "p": 15,
+       "gd": 1,
+       "gf": 15,
+       "pts": 24
+      },
+      {
+       "id": "15784",
+       "n": "Arouca",
+       "p": 15,
+       "gd": 4,
+       "gf": 17,
+       "pts": 23
+      },
+      {
+       "id": "2994",
+       "n": "Braga",
+       "p": 14,
+       "gd": 2,
+       "gf": 19,
+       "pts": 21
+      },
+      {
+       "id": "21607",
+       "n": "Académico",
+       "p": 14,
+       "gd": -1,
+       "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "21613",
+       "n": "Alverca",
+       "p": 15,
+       "gd": 0,
+       "gf": 21,
+       "pts": 18
+      },
+      {
+       "id": "12698",
+       "n": "FC Famalicao",
+       "p": 15,
+       "gd": -2,
+       "gf": 23,
+       "pts": 17
+      },
+      {
+       "id": "3472",
+       "n": "Nacional",
+       "p": 15,
+       "gd": -10,
+       "gf": 15,
+       "pts": 17
+      },
+      {
+       "id": "3696",
+       "n": "Moreirense",
+       "p": 15,
+       "gd": -9,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "5309",
+       "n": "Vitória ",
+       "p": 15,
+       "gd": 0,
+       "gf": 15,
+       "pts": 15
+      },
+      {
+       "id": "21610",
+       "n": "Estrela",
+       "p": 15,
+       "gd": -5,
+       "gf": 22,
+       "pts": 15
+      },
+      {
+       "id": "3822",
+       "n": "Rio Ave",
+       "p": 15,
+       "gd": -17,
+       "gf": 15,
+       "pts": 12
+      },
+      {
+       "id": "21581",
+       "n": "Casa Pia",
+       "p": 15,
+       "gd": -15,
+       "gf": 10,
+       "pts": 11
+      },
+      {
+       "id": "552",
+       "n": "Maritimo",
+       "p": 14,
+       "gd": -15,
+       "gf": 14,
+       "pts": 9
+      },
+      {
+       "id": "12216",
+       "n": "Estoril",
+       "p": 13,
+       "gd": -15,
+       "gf": 8,
+       "pts": 6
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top v bottom",
+    "headline": [
+     "3rd v 18th",
+     "24 points apart"
+    ]
    }
   },
   "20": {
@@ -1851,6 +1951,7 @@
   "38052": "7461016:1 7461017:0",
   "38053": "7461059:0",
   "38057": "7488016:1",
+  "38065": "7325249:1",
   "38080": "7487505:0 7510833:0 7510901:1 7510903:0",
   "38088": "7389881:1 7389882:1 7389883:1 7389884:1 7389885:1 7389886:1 7389887:1 7389888:1",
   "38102": "7385685:1 7385686:1 7385687:1 7385688:1",
@@ -1915,7 +2016,7 @@
   "37694": "ficup:9",
   "37697": "col:9",
   "37701": "mls:9",
-  "37707": "efltrophy:3",
+  "37707": "efltrophy:4",
   "37710": "copadelrey:9",
   "37711": "eflcup:9",
   "37722": "coppa:9",
@@ -1933,6 +2034,7 @@
   "38024": "arg3:9",
   "38041": "gua:9",
   "38057": "copachi:9",
+  "38065": "supercoppa:1",
   "38239": "aleague:9"
  },
  "sitePreviewNote_17dec": "17 Dec 2026: slots 4, 5, 7, 8, 9, 14, 17, 20 left out too: the same off-centre preview slides showed on NHL pages."
