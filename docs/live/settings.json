@@ -71,29 +71,186 @@
    }
   },
   "2": {
-   "league": "sb1094",
-   "event": "7433026",
-   "note": "Sumqayit vs Kapaz, 2026-12-22T15:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "league": "sb1193",
+   "event": "7487068",
+   "note": "Ghazl El Mahallah vs Arab Contractors, 2026-12-22T18:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
    "sb": {
-    "hid": "6568",
-    "aid": "6561",
-    "fx": "4422970",
-    "lg": "Azerbaijan Premier League"
+    "hid": "8924",
+    "aid": "8884",
+    "fx": "4434867",
+    "lg": "Football"
    }
   },
-  "3": {
-   "league": "sb37961",
-   "event": "7460803",
-   "note": "Adana vs Amedspor, 2026-12-22T15:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+  "4": {
+   "league": "por",
+   "event": "401885363",
+   "note": "Braga vs Académico de Viseu, 2026-12-22T18:45:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
-   "sb": {
-    "hid": "38652",
-    "aid": "17014",
-    "fx": "4472648",
-    "lg": "Football"
+   "angle": {
+    "tag": "European places",
+    "strap": "7th v 8th, level on points",
+    "mod": {
+     "type": "table",
+     "title": "Liga Portugal · as it stands",
+     "h": "2994",
+     "a": "21607",
+     "rows": [
+      {
+       "id": "437",
+       "n": "FC Porto",
+       "p": 15,
+       "gd": 26,
+       "gf": 38,
+       "pts": 43
+      },
+      {
+       "id": "1929",
+       "n": "Benfica",
+       "p": 15,
+       "gd": 32,
+       "gf": 46,
+       "pts": 40
+      },
+      {
+       "id": "2250",
+       "n": "Sporting",
+       "p": 14,
+       "gd": 16,
+       "gf": 31,
+       "pts": 30
+      },
+      {
+       "id": "12215",
+       "n": "Santa Clara",
+       "p": 15,
+       "gd": 8,
+       "gf": 21,
+       "pts": 26
+      },
+      {
+       "id": "3699",
+       "n": "Gil Vicente",
+       "p": 15,
+       "gd": 1,
+       "gf": 15,
+       "pts": 24
+      },
+      {
+       "id": "15784",
+       "n": "Arouca",
+       "p": 15,
+       "gd": 4,
+       "gf": 17,
+       "pts": 23
+      },
+      {
+       "id": "2994",
+       "n": "Braga",
+       "p": 14,
+       "gd": 2,
+       "gf": 19,
+       "pts": 21
+      },
+      {
+       "id": "21607",
+       "n": "Académico",
+       "p": 14,
+       "gd": -1,
+       "gf": 18,
+       "pts": 21
+      },
+      {
+       "id": "21613",
+       "n": "Alverca",
+       "p": 15,
+       "gd": 0,
+       "gf": 21,
+       "pts": 18
+      },
+      {
+       "id": "12698",
+       "n": "FC Famalicao",
+       "p": 15,
+       "gd": -2,
+       "gf": 23,
+       "pts": 17
+      },
+      {
+       "id": "3472",
+       "n": "Nacional",
+       "p": 15,
+       "gd": -10,
+       "gf": 15,
+       "pts": 17
+      },
+      {
+       "id": "3696",
+       "n": "Moreirense",
+       "p": 15,
+       "gd": -9,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "5309",
+       "n": "Vitória ",
+       "p": 15,
+       "gd": 0,
+       "gf": 15,
+       "pts": 15
+      },
+      {
+       "id": "21610",
+       "n": "Estrela",
+       "p": 15,
+       "gd": -5,
+       "gf": 22,
+       "pts": 15
+      },
+      {
+       "id": "3822",
+       "n": "Rio Ave",
+       "p": 15,
+       "gd": -17,
+       "gf": 15,
+       "pts": 12
+      },
+      {
+       "id": "21581",
+       "n": "Casa Pia",
+       "p": 15,
+       "gd": -15,
+       "gf": 10,
+       "pts": 11
+      },
+      {
+       "id": "552",
+       "n": "Maritimo",
+       "p": 14,
+       "gd": -15,
+       "gf": 14,
+       "pts": 9
+      },
+      {
+       "id": "12216",
+       "n": "Estoril",
+       "p": 13,
+       "gd": -15,
+       "gf": 8,
+       "pts": 6
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "European places",
+    "headline": [
+     "7th v 8th",
+     "level on points"
+    ]
    }
   },
   "5": {
@@ -110,16 +267,16 @@
    }
   },
   "6": {
-   "league": "sb5172",
-   "event": "7487740",
-   "note": "Estoril U23 vs Vizela U23, 2026-12-22T15:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "sb1068",
+   "event": "7394356",
+   "note": "CR Belouizdad vs Kabylie, 2026-12-22T19:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain",
    "sb": {
-    "hid": "30103",
-    "aid": "35227",
-    "fx": "4418817",
-    "lg": "Football"
+    "hid": "5743",
+    "aid": "5780",
+    "fx": "4434288",
+    "lg": "Algeria Ligue 1"
    }
   },
   "7": {
@@ -136,30 +293,18 @@
    }
   },
   "8": {
-   "league": "sb5172",
-   "event": "7487742",
-   "note": "Torreense U23 vs Maritimo U23, 2026-12-22T15:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "38442",
-    "aid": "30107",
-    "fx": "4418825",
-    "lg": "Football"
-   }
+   "league": "efltrophy",
+   "event": "401936555",
+   "note": "Wycombe Wanderers vs Arsenal U21, 2026-12-22T19:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps"
   },
   "9": {
-   "league": "sb5172",
-   "event": "7486950",
-   "note": "Felgueiras U23 vs Sporting CP U23, 2026-12-22T15:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "44780",
-    "aid": "30110",
-    "fx": "4418819",
-    "lg": "Football"
-   }
+   "league": "efltrophy",
+   "event": "401936562",
+   "note": "Barnet vs Leicester City, 2026-12-22T19:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain"
   },
   "10": {
    "league": "sb2491",
@@ -215,19 +360,6 @@
     "headline": [
      "6-6 v 8-4"
     ]
-   }
-  },
-  "12": {
-   "league": "sb1193",
-   "event": "7487067",
-   "note": "Asyut Petroleum vs Enppi, 2026-12-22T15:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "8892",
-    "aid": "8921",
-    "fx": "4434866",
-    "lg": "Football"
    }
   },
   "14": {
