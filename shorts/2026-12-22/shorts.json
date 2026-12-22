@@ -643,6 +643,148 @@
   "fbtext": "🎄 The NFL's very first Christmas Day game is still the longest game in league history.\n\n25 December 1971: Dolphins 27, Chiefs 24 in double overtime, won by a Garo Yepremian field goal. This Christmas there are three games, and Bills at Broncos is first v second in the AFC.\n\nWhich Christmas game are you watching? 👇\n\n#NFL #NFLChristmas #BillsMafia #Reels"
  },
  {
+  "id": "s07-nba-board",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2026-12-23T05:20:00",
+  "thumb": {
+   "kicker": "NBA Monday",
+   "big": "3,000",
+   "hook": "Klay joins the *club*",
+   "sticker": "RESULTS",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 20.4,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "NBA · Monday",
+    "title": "Final scores",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Hornets",
+      "homeAbbr": "CHA",
+      "hs": 107,
+      "away": "76ers",
+      "awayAbbr": "PHI",
+      "as": 96,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+     },
+     {
+      "home": "Cavaliers",
+      "homeAbbr": "CLE",
+      "hs": 107,
+      "away": "Knicks",
+      "awayAbbr": "NY",
+      "as": 100,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+     },
+     {
+      "home": "Magic",
+      "homeAbbr": "ORL",
+      "hs": 136,
+      "away": "Kings",
+      "awayAbbr": "SAC",
+      "as": 103,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+     },
+     {
+      "home": "Nets",
+      "homeAbbr": "BKN",
+      "hs": 112,
+      "away": "Trail Blazers",
+      "awayAbbr": "POR",
+      "as": 95,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+     },
+     {
+      "home": "Heat",
+      "homeAbbr": "MIA",
+      "hs": 128,
+      "away": "Bulls",
+      "awayAbbr": "CHI",
+      "as": 122,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+     },
+     {
+      "home": "Timberwolves",
+      "homeAbbr": "MIN",
+      "hs": 113,
+      "away": "Suns",
+      "awayAbbr": "PHX",
+      "as": 119,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+     },
+     {
+      "home": "Pelicans",
+      "homeAbbr": "NO",
+      "hs": 90,
+      "away": "Grizzlies",
+      "awayAbbr": "MEM",
+      "as": 102,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+     },
+     {
+      "home": "Spurs",
+      "homeAbbr": "SA",
+      "hs": 118,
+      "away": "Bucks",
+      "awayAbbr": "MIL",
+      "as": 103,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+     },
+     {
+      "home": "Lakers",
+      "homeAbbr": "LAL",
+      "hs": 109,
+      "away": "Pacers",
+      "awayAbbr": "IND",
+      "as": 108,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+     },
+     {
+      "home": "Clippers",
+      "homeAbbr": "LAC",
+      "hs": 88,
+      "away": "Nuggets",
+      "awayAbbr": "DEN",
+      "as": 126,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 4.0,
+    "label": "Night of the 40s",
+    "title": "Booker 40, Norman Powell 40, Doncic 39",
+    "sub": "Phoenix and the Lakers won. Powell’s Bulls lost in Miami"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best performance of the night?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "title": "NBA scores Monday",
+  "fbtext": "🏀 Ten NBA final scores from Monday night.\n\nKlay Thompson hit his 3,000th three as the Heat held off the Bulls, Devin Booker scored 40 in a Suns comeback in Minnesota, Luka Doncic had 39 in the Lakers' 109–108 win over Indiana, and Denver beat the Clippers by 38.\n\nBest performance of the night? 👇\n\n#NBA #Lakers #Suns #Reels"
+ },
+ {
   "id": "s08-nba-christmas",
   "sport": "nba",
   "league": "nba",
@@ -716,7 +858,7 @@
     "dur": 4.0,
     "label": "76ers at Lakers",
     "title": "Luka v Jaylen Brown",
-    "sub": "Doncic scored 34 on Monday night"
+    "sub": "Doncic scored 39 in Monday’s 109–108 win over Indiana"
    },
    {
     "type": "cta",
