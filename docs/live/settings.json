@@ -93,55 +93,6 @@
    "note": "NBA all games, Monday, December 21",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "9": {
-   "league": "nhl",
-   "event": "401892981",
-   "note": "Vancouver Canucks vs Utah Mammoth, 2026-12-22T02:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: VAN leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-29-2",
-       "a": "20-13-5"
-      },
-      {
-       "k": "West seed",
-       "h": "16th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "1-8-1",
-       "a": "6-2-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "WWLWL"
-      }
-     ],
-     "note": "Season series: VAN leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "VAN leads series 1-0"
-    ]
-   }
-  },
   "10": {
    "league": "nba",
    "event": "401910168",
