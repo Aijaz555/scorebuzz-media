@@ -1,0 +1,347 @@
+[
+ {
+  "id": "01-villa-chelsea",
+  "time": "2026-12-22T11:00:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE",
+  "venue": "Stamford Bridge",
+  "kind": "score",
+  "home": "Chelsea",
+  "homeScore": 0,
+  "away": "Aston Villa",
+  "awayScore": 2,
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "status": "FULL TIME",
+  "headline": "Ten-man Villa win at the Bridge",
+  "sub": "Alysson scored twice. Villa are unbeaten in 12 Premier League games.",
+  "caption": "🟣 Aston Villa won 2–0 at Stamford Bridge, and finished it with 10 men.\n\nAlysson headed in the first on nine minutes and rifled in the second on 37. João Gomes was sent off early in the second half, Chelsea had two goals ruled out for offside, and Villa held on. That's 12 Premier League games without defeat. Unai Emery called the win his \"Christmas\".\n\nAre Villa a top-four side? 👇\n\n#AVFC #CFC #PremierLeague"
+ },
+ {
+  "id": "02-athletic-betis",
+  "time": "2026-12-22T11:55:00",
+  "sport": "football",
+  "league": "laliga",
+  "label": "LALIGA",
+  "kind": "score",
+  "home": "Athletic Club",
+  "homeScore": 2,
+  "away": "Real Betis",
+  "awayScore": 1,
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+  "status": "FULL TIME",
+  "headline": "Iñaki sent off. Nico wins it.",
+  "sub": "Athletic came from behind with 10 men. Nico Williams scored the winner from a free kick.",
+  "caption": "🦁 Athletic Club lost Iñaki Williams to a red card just before half-time, 1–0 down to Betis. They still won.\n\nRobert Navarro equalised from a tight angle four minutes after the break, and Nico Williams curled in a free kick on 66 minutes to make it 2–1 at San Mamés. Brothers, eh.\n\nBest free-kick taker in LaLiga? 👇\n\n#AthleticClub #RealBetis #LaLiga"
+ },
+ {
+  "id": "04-ipswich-oneil",
+  "time": "2026-12-22T13:45:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE",
+  "venue": "Portman Road",
+  "kind": "headline",
+  "headline": "Ipswich have sacked Gary O’Neil",
+  "sub": "It came after a 4–0 defeat at Brighton. Ipswich are 19th, with 12 points from 16 games.",
+  "caption": "🚨 Ipswich Town have sacked Gary O'Neil.\n\nThe decision came after Saturday's 4–0 defeat at Brighton. Ipswich go into Christmas 19th in the Premier League with 12 points from 16 games, level with Crystal Palace and one ahead of bottom side Man United.\n\nWho should Ipswich go for next? 👇\n\n#ITFC #Ipswich #PremierLeague"
+ },
+ {
+  "id": "05-laliga-table",
+  "time": "2026-12-22T14:40:00",
+  "sport": "football",
+  "league": "laliga",
+  "label": "LALIGA · AT CHRISTMAS",
+  "kind": "list",
+  "headline": "Barcelona are eight points clear",
+  "sub": "17 wins from 18 games. Betis and Sevilla have a game in hand on the top three.",
+  "rows": [
+   [
+    "1",
+    "Barcelona",
+    "51 pts"
+   ],
+   [
+    "2",
+    "Real Madrid",
+    "43 pts"
+   ],
+   [
+    "3",
+    "Atlético Madrid",
+    "38 pts"
+   ],
+   [
+    "4",
+    "Real Betis",
+    "31 pts"
+   ],
+   [
+    "5",
+    "Sevilla",
+    "29 pts"
+   ]
+  ],
+  "caption": "🔵🔴 The LaLiga table at Christmas, and it's Barcelona daylight.\n\nBarça have 51 points from 18 games, with 17 wins and one defeat. Real Madrid are eight behind on 43, Atlético are third on 38, and Betis stay fourth even after losing at Athletic on Monday.\n\nCan Madrid close an eight-point gap? 👇\n\n#Barca #RealMadrid #LaLiga"
+ },
+ {
+  "id": "07-epl-table-xmas",
+  "time": "2026-12-22T16:30:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · AT CHRISTMAS",
+  "kind": "list",
+  "headline": "Arsenal top, six points clear",
+  "sub": "Bottom three: Palace 12, Ipswich 12, Man United 11. Everyone has played 16.",
+  "rows": [
+   [
+    "1",
+    "Arsenal",
+    "37 pts"
+   ],
+   [
+    "2",
+    "Man City",
+    "31 pts"
+   ],
+   [
+    "3",
+    "Brighton",
+    "30 pts"
+   ],
+   [
+    "4",
+    "Liverpool",
+    "29 pts"
+   ],
+   [
+    "5",
+    "Leeds",
+    "27 pts"
+   ]
+  ],
+  "caption": "🎄 This is how the Premier League looks on Christmas Day.\n\nArsenal are six points clear of Man City at the top, Brighton are third and Leeds are fifth. At the bottom it's Crystal Palace and Ipswich on 12 and Man United on 11, with all 20 teams on 16 games played.\n\nWho's top on the final day? 👇\n\n#PremierLeague #Arsenal #MCFC"
+ },
+ {
+  "id": "08-dana-white-casino",
+  "time": "2026-12-22T17:25:00",
+  "sport": "mma",
+  "league": "ufc",
+  "label": "UFC",
+  "kind": "headline",
+  "headline": "Dana White has bought an online casino",
+  "sub": "The UFC boss announced on Monday that he has purchased Goated.com, an international crypto casino and sportsbook.",
+  "caption": "🎰 UFC CEO Dana White has a new side business.\n\nWhite announced on Monday that he has bought Goated.com, an international online crypto casino and sportsbook.\n\nGood move or bad look for the UFC boss? 👇\n\n#UFC #DanaWhite #MMA"
+ },
+ {
+  "id": "10-boxing-day",
+  "time": "2026-12-22T19:15:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · BOXING DAY",
+  "kind": "list",
+  "headline": "Seven games on Saturday 26 December",
+  "sub": "UK times. Sunday: Coventry v Chelsea, Man Utd v Forest, Palace v Arsenal.",
+  "rows": [
+   [
+    "12:30",
+    "Aston Villa v Leeds",
+    ""
+   ],
+   [
+    "15:00",
+    "Everton v Sunderland",
+    ""
+   ],
+   [
+    "15:00",
+    "Fulham v Brighton",
+    ""
+   ],
+   [
+    "15:00",
+    "Ipswich v Brentford",
+    ""
+   ],
+   [
+    "15:00",
+    "Spurs v Bournemouth",
+    ""
+   ],
+   [
+    "17:30",
+    "Hull v Liverpool",
+    ""
+   ],
+   [
+    "20:00",
+    "Newcastle v Man City",
+    ""
+   ]
+  ],
+  "caption": "🥊 Boxing Day is four days away. Here's Saturday's Premier League schedule (UK times).\n\nAston Villa v Leeds kicks it off at 12:30 GMT (7:30am ET), four games go at 3pm, Hull host Liverpool at 5:30pm, and Newcastle v Man City closes the day at 8pm. Leaders Arsenal are at Crystal Palace on Sunday.\n\nWhich game are you watching? 👇\n\n#BoxingDay #PremierLeague #EPL"
+ },
+ {
+  "id": "11-seriea-table",
+  "time": "2026-12-22T20:10:00",
+  "sport": "football",
+  "league": "seriea",
+  "label": "SERIE A · AT CHRISTMAS",
+  "kind": "list",
+  "headline": "Lazio still haven’t lost",
+  "sub": "13 wins and 3 draws from 16 games. Roma and Como are level on 33 points.",
+  "rows": [
+   [
+    "1",
+    "Lazio",
+    "42 pts"
+   ],
+   [
+    "2",
+    "Inter",
+    "37 pts"
+   ],
+   [
+    "3",
+    "AC Milan",
+    "35 pts"
+   ],
+   [
+    "4",
+    "Roma",
+    "33 pts"
+   ],
+   [
+    "5",
+    "Como",
+    "33 pts"
+   ]
+  ],
+  "caption": "🦅 Lazio are top of Serie A at Christmas, and they're still unbeaten.\n\n13 wins and 3 draws from 16 games puts them five points clear of Inter. AC Milan are third, and Roma and Como are level on 33 points in the race for fourth.\n\nCan anyone stop Lazio? 👇\n\n#Lazio #SerieA #Inter"
+ },
+ {
+  "id": "13-kelce-800",
+  "time": "2026-12-22T22:00:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "label": "NFL · HISTORY",
+  "venue": "Arrowhead Stadium",
+  "kind": "headline",
+  "headline": "13 seasons in a row with 800 receiving yards",
+  "sub": "Travis Kelce is the first player in NFL history to do it. He got there with 62 yards against the Patriots.",
+  "stat": [
+   "13",
+   "straight 800-yard seasons"
+  ],
+  "caption": "📈 Travis Kelce just did something no NFL player had ever done.\n\nHis 62 receiving yards on Monday night made him the first player with at least 800 receiving yards in 13 consecutive seasons. The bad news for Kansas City: the Patriots won 23–20.\n\nWhere does Kelce rank among the all-time tight ends? 👇\n\n#Chiefs #Kelce #NFL"
+ },
+ {
+  "id": "14-antonelli-pope",
+  "time": "2026-12-22T22:55:00",
+  "sport": "racing",
+  "league": "f1",
+  "label": "FORMULA 1",
+  "kind": "headline",
+  "headline": "The F1 champion meets the Pope",
+  "sub": "Pope Leo XIV met Kimi Antonelli at the Vatican on Monday to congratulate him on his world title.",
+  "caption": "🏁 Kimi Antonelli has had quite a few weeks since winning the Formula 1 world title.\n\nOn Monday, Pope Leo XIV, a known car fan, met the 2026 champion at the Vatican to congratulate him. Antonelli is the youngest world champion in F1 history.\n\nCan Antonelli win it again in 2027? 👇\n\n#F1 #Antonelli #Formula1"
+ },
+ {
+  "id": "16-booker-40",
+  "time": "2026-12-23T00:45:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA",
+  "venue": "Target Center",
+  "kind": "score",
+  "home": "Timberwolves",
+  "homeScore": 113,
+  "away": "Suns",
+  "awayScore": 119,
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+  "status": "FINAL",
+  "headline": "Booker 40, Suns win five straight",
+  "sub": "Phoenix were down seven with 4:30 left. LaMelo Ball scored a season-high 39 for Minnesota.",
+  "caption": "☀️ Devin Booker scored 40 and the Phoenix Suns came back from seven down with 4:30 left to win 119–113 in Minnesota.\n\nBooker went 17 of 18 from the line, and Phoenix finished their road trip 4–0 for a fifth straight win. LaMelo Ball's season-high 39 wasn't enough for the Wolves.\n\nAre the Suns for real? 👇\n\n#Suns #DevinBooker #NBA"
+ },
+ {
+  "id": "17-spurs-harper",
+  "time": "2026-12-23T01:40:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA",
+  "kind": "score",
+  "home": "Spurs",
+  "homeScore": 118,
+  "away": "Bucks",
+  "awayScore": 103,
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+  "status": "FINAL",
+  "headline": "No Wemby? No problem.",
+  "sub": "Dylan Harper scored 30 and Stephon Castle 25. San Antonio are 25–6.",
+  "caption": "🖤 The Spurs rested Victor Wembanyama and still beat Milwaukee by 15.\n\nDylan Harper scored 30, Stephon Castle added 25 and San Antonio won 118–103 to move to 25–6. They're at Madison Square Garden on Christmas Day.\n\nIs Harper the NBA's next star guard? 👇\n\n#Spurs #DylanHarper #NBA"
+ },
+ {
+  "id": "19-nba-tonight",
+  "time": "2026-12-23T03:30:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · TUESDAY NIGHT",
+  "kind": "list",
+  "headline": "Three games tonight",
+  "sub": "All times ET.",
+  "rows": [
+   [
+    "7:00",
+    "Raptors at Wizards",
+    ""
+   ],
+   [
+    "8:00",
+    "Pistons at Thunder",
+    ""
+   ],
+   [
+    "10:30",
+    "Mavericks at Warriors",
+    ""
+   ]
+  ],
+  "caption": "🏀 Three NBA games tonight (ET).\n\nToronto visit Washington at 7pm, Detroit are in Oklahoma City at 8pm, and the Mavericks play the Warriors in San Francisco at 10:30pm.\n\nWho are you backing tonight? 👇\n\n#NBA #Thunder #Pistons"
+ },
+ {
+  "id": "20-independence-bowl",
+  "time": "2026-12-23T04:25:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "label": "COLLEGE FOOTBALL · BOWL SEASON",
+  "kind": "headline",
+  "headline": "Washington v Arizona State in the Independence Bowl",
+  "sub": "No. 22 Washington (8–4) v Arizona State (6–6), tonight 8:30pm ET in Shreveport, Louisiana.",
+  "caption": "🏈 Bowl season rolls on tonight: the Independence Bowl in Shreveport.\n\nNo. 22 Washington (8–4) take on Arizona State (6–6) at 8:30pm ET. Earlier today it's the Puerto Rico Bowl (Delaware v Miami (OH)) and the Cure Bowl (Toledo v Georgia Southern).\n\nWho wins the Independence Bowl? 👇\n\n#CFB #Huskies #SunDevils",
+  "venue": "Independence Stadium"
+ },
+ {
+  "id": "22-blues-seven",
+  "time": "2026-12-23T06:15:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "label": "NHL",
+  "venue": "Amerant Bank Arena",
+  "kind": "score",
+  "home": "Panthers",
+  "homeScore": 5,
+  "away": "Blues",
+  "awayScore": 7,
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/fla.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/stl.png",
+  "status": "FINAL",
+  "headline": "Seven goals, seven different scorers",
+  "sub": "St. Louis trailed 5–4 early in the third period and scored the last three.",
+  "caption": "🎵 Twelve goals in Sunrise, and the Blues got seven of them from seven different players.\n\nFlorida led 5–4 early in the third period. Then St. Louis took over: 15 shots in the third period alone, more than in the first two combined, and three straight goals. Pavel Buchnevich and Jimmy Snuggerud each had a goal and two assists in the 7–5 win.\n\nGame of the night? 👇\n\n#STLBlues #FlaPanthers #NHL"
+ }
+]
