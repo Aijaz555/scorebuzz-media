@@ -2939,26 +2939,6 @@
   "reason": "ok (contrast 85)",
   "at": "2026-12-23T02:45:47+00:00"
  },
- "401892993": {
-  "slot": "17",
-  "league": "nhl",
-  "game": "Ducks v Golden Knights",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/ducks-vs-golden-knights-401892993/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 79)",
-  "at": "2026-12-23T02:53:54+00:00"
- },
- "401892992": {
-  "slot": "20",
-  "league": "nhl",
-  "game": "Kraken v Sharks",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/kraken-vs-sharks-401892992/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 79)",
-  "at": "2026-12-23T02:53:58+00:00"
- },
  "401910170": {
   "slot": "3",
   "league": "nba",
@@ -2998,5 +2978,25 @@
   "status": "ok",
   "reason": "ok (contrast 84)",
   "at": "2026-12-23T03:18:23+00:00"
+ },
+ "401892993": {
+  "slot": "17",
+  "league": "nhl",
+  "game": "Ducks v Golden Knights",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/ducks-vs-golden-knights-401892993/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 69)",
+  "at": "2026-12-23T03:26:31+00:00"
+ },
+ "401892992": {
+  "slot": "20",
+  "league": "nhl",
+  "game": "Kraken v Sharks",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/kraken-vs-sharks-401892992/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 84)",
+  "at": "2026-12-23T03:26:36+00:00"
  }
 }
