@@ -234,54 +234,6 @@
    "note": "NHL all games, Tuesday, December 22",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
-  "9": {
-   "league": "nhl",
-   "event": "401892989",
-   "note": "Nashville Predators vs Winnipeg Jets, 2026-12-23T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Predators 19-10-7, Jets 18-15-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-10-7",
-       "a": "18-15-5"
-      },
-      {
-       "k": "West seed",
-       "h": "5th",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-4-1",
-       "a": "4-5-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "WLWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "18-15-5 v 19-10-7",
-     "9th v 5th in the West"
-    ]
-   }
-  },
   "17": {
    "league": "nhl",
    "event": "401892993",
