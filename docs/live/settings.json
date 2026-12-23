@@ -117,16 +117,109 @@
    "sbtrk": 0
   },
   "6": {
-   "league": "sb38458",
-   "event": "7524214",
-   "note": "Al Ahli SC vs Al Nassr, 2026-12-23T16:00:00Z",
+   "league": "sco2",
+   "event": "401878501",
+   "note": "Arbroath vs Inverness Caledonian Thistle, 2026-12-23T19:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "14990",
-    "aid": "15010",
-    "fx": "4479256",
-    "lg": "Football"
+   "tt": "caps",
+   "angle": {
+    "tag": "Scottish Championship",
+    "strap": "7th v 5th in the Scottish Championship",
+    "mod": {
+     "type": "table",
+     "title": "Scottish Championship · as it stands",
+     "h": "252",
+     "a": "253",
+     "rows": [
+      {
+       "id": "247",
+       "n": "Partick",
+       "p": 19,
+       "gd": 18,
+       "gf": 30,
+       "pts": 41
+      },
+      {
+       "id": "265",
+       "n": "Dunfermline",
+       "p": 19,
+       "gd": 18,
+       "gf": 26,
+       "pts": 38
+      },
+      {
+       "id": "405",
+       "n": "Stenhousem'r",
+       "p": 19,
+       "gd": -3,
+       "gf": 22,
+       "pts": 32
+      },
+      {
+       "id": "259",
+       "n": "Livingston",
+       "p": 19,
+       "gd": 10,
+       "gf": 28,
+       "pts": 30
+      },
+      {
+       "id": "253",
+       "n": "Inverness CT",
+       "p": 19,
+       "gd": 3,
+       "gf": 26,
+       "pts": 27
+      },
+      {
+       "id": "249",
+       "n": "Raith",
+       "p": 19,
+       "gd": 4,
+       "gf": 25,
+       "pts": 26
+      },
+      {
+       "id": "252",
+       "n": "Arbroath",
+       "p": 19,
+       "gd": -12,
+       "gf": 18,
+       "pts": 23
+      },
+      {
+       "id": "248",
+       "n": "Ayr",
+       "p": 18,
+       "gd": -2,
+       "gf": 20,
+       "pts": 22
+      },
+      {
+       "id": "411",
+       "n": "Morton",
+       "p": 18,
+       "gd": -11,
+       "gf": 20,
+       "pts": 16
+      },
+      {
+       "id": "422",
+       "n": "Queen's Park",
+       "p": 19,
+       "gd": -25,
+       "gf": 11,
+       "pts": 8
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Scottish Championship",
+    "headline": [
+     "7th v 5th",
+     "4 points apart"
+    ]
    }
   },
   "7": {
@@ -182,16 +275,16 @@
    }
   },
   "11": {
-   "league": "sb37961",
-   "event": "7460804",
-   "note": "Alanyaspor vs Trabzon FK, 2026-12-23T16:00:00Z",
+   "league": "sb1375",
+   "event": "7398149",
+   "note": "Elgin City vs Forfar Athletic, 2026-12-23T19:45:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
+   "tt": "caps",
    "sb": {
-    "hid": "16973",
-    "aid": "30117",
-    "fx": "4472649",
-    "lg": "Football"
+    "hid": "15071",
+    "aid": "15073",
+    "fx": "4376108",
+    "lg": "Scotland League Two"
    }
   },
   "13": {
@@ -208,16 +301,141 @@
    }
   },
   "14": {
-   "league": "sb2490",
-   "event": "7525543",
-   "note": "USFAS Bamako vs Real Bamako, 2026-12-23T16:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "league": "gre",
+   "event": "401896717",
+   "note": "Olympiacos vs AEK Athens, 2026-12-23T18:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
-   "sb": {
-    "hid": "25248",
-    "aid": "18436",
-    "fx": "4476736",
-    "lg": "Mali Premiere Division"
+   "angle": {
+    "tag": "Top of the table",
+    "strap": "2nd v 3rd: 2 points between them",
+    "mod": {
+     "type": "table",
+     "title": "Greek Super League · as it stands",
+     "h": "435",
+     "a": "887",
+     "rows": [
+      {
+       "id": "443",
+       "n": "Panathinaikos",
+       "p": 15,
+       "gd": 28,
+       "gf": 35,
+       "pts": 42
+      },
+      {
+       "id": "435",
+       "n": "Olympiacos",
+       "p": 14,
+       "gd": 22,
+       "gf": 30,
+       "pts": 35
+      },
+      {
+       "id": "887",
+       "n": "AEK Athens",
+       "p": 14,
+       "gd": 26,
+       "gf": 34,
+       "pts": 33
+      },
+      {
+       "id": "605",
+       "n": "PAOK",
+       "p": 15,
+       "gd": 11,
+       "gf": 30,
+       "pts": 28
+      },
+      {
+       "id": "1010",
+       "n": "OFI Crete",
+       "p": 15,
+       "gd": 4,
+       "gf": 20,
+       "pts": 27
+      },
+      {
+       "id": "11553",
+       "n": "Aris",
+       "p": 15,
+       "gd": -3,
+       "gf": 19,
+       "pts": 26
+      },
+      {
+       "id": "21969",
+       "n": "Kifisia",
+       "p": 15,
+       "gd": 0,
+       "gf": 25,
+       "pts": 22
+      },
+      {
+       "id": "132429",
+       "n": "Kalamata",
+       "p": 15,
+       "gd": -3,
+       "gf": 22,
+       "pts": 19
+      },
+      {
+       "id": "11431",
+       "n": "Panetolikos",
+       "p": 15,
+       "gd": -18,
+       "gf": 12,
+       "pts": 15
+      },
+      {
+       "id": "2575",
+       "n": "Iraklis",
+       "p": 15,
+       "gd": -9,
+       "gf": 18,
+       "pts": 13
+      },
+      {
+       "id": "5276",
+       "n": "Levadiakos",
+       "p": 15,
+       "gd": -12,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "8354",
+       "n": "Asteras Trip",
+       "p": 15,
+       "gd": -14,
+       "gf": 12,
+       "pts": 9
+      },
+      {
+       "id": "6790",
+       "n": "Atromitos",
+       "p": 15,
+       "gd": -13,
+       "gf": 13,
+       "pts": 7
+      },
+      {
+       "id": "20043",
+       "n": "Volos",
+       "p": 15,
+       "gd": -19,
+       "gf": 9,
+       "pts": 2
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top of the table",
+    "headline": [
+     "2nd v 3rd",
+     "2 points apart"
+    ]
    }
   },
   "15": {
@@ -247,16 +465,16 @@
    }
   },
   "20": {
-   "league": "sb1275",
-   "event": "7374001",
-   "note": "Al Hussein vs Shabab Al Ordon, 2026-12-23T16:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "league": "sb1270",
+   "event": "7511330",
+   "note": "Portmore vs Cavalier, 2026-12-23T20:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
    "sb": {
-    "hid": "12203",
-    "aid": "12209",
-    "fx": "4467834",
-    "lg": "Jordan Premier League"
+    "hid": "12114",
+    "aid": "21459",
+    "fx": "4478022",
+    "lg": "Jamaica Premier League"
    }
   }
  },
@@ -1213,7 +1431,7 @@
   "1344": "7193275:1 7196977:1 7431728:1 7431729:1 7432527:1 7432528:1 7432529:1 7433292:1 7433293:1",
   "1348": "7431730:1 7431731:1 7432531:1 7432532:1 7432533:1 7433294:1",
   "1352": "7433346:1 7433443:1 7433622:1 7467452:1 7467818:1 7468268:1 7469734:1 7469735:1 7469777:1 7469999:1",
-  "1353": "7432566:1 7433347:1 7433348:1 7433623:1 7453451:1 7453452:1 7467945:1 7469827:1 7469828:1 7483095:1",
+  "1353": "7433347:1 7433348:1 7433623:1 7453451:1 7453452:1 7467945:1 7469827:1 7469828:1 7483095:1 7483097:1",
   "1359": "7432669:1 7432670:0 7432671:1 7432672:1 7432673:1 7432674:0 7433638:1 7433639:1 7467947:1 7469916:1",
   "1361": "7406927:1 7406928:1 7431738:1 7432667:1 7433305:1 7433637:1 7435470:1 7435471:1 7469915:1 7483038:1",
   "1365": "7433728:1 7441387:1 7441388:1 7441389:1 7441390:1 7441391:1 7469106:1 7469107:1 7469108:1 7470221:1",
