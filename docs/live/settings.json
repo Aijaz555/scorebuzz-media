@@ -94,55 +94,6 @@
     ]
    }
   },
-  "4": {
-   "league": "nhl",
-   "event": "401892991",
-   "note": "Minnesota Wild vs Los Angeles Kings, 2026-12-23T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: MIN leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "24-7-7",
-       "a": "14-17-3"
-      },
-      {
-       "k": "West seed",
-       "h": "2nd",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "4-5-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "LLWLL"
-      }
-     ],
-     "note": "Season series: MIN leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "MIN leads series 1-0"
-    ]
-   }
-  },
   "5": {
    "league": "ncaaf",
    "event": "401874411",
