@@ -162,57 +162,6 @@
     ]
    }
   },
-  "4": {
-   "league": "ncaab",
-   "event": "401920578",
-   "note": "UConn Huskies vs Georgetown Hoyas, 2026-12-23T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "College Basketball",
-    "strap": "UConn 8-4, Georgetown 9-4",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-4",
-       "a": "9-4"
-      },
-      {
-       "k": "Big East seed",
-       "h": "8th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "WWLWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "College Basketball",
-    "headline": [
-     "9-4 v 8-4",
-     "10th v 8th in the Big East"
-    ]
-   }
-  },
-  "5": {
-   "league": "ncaaf",
-   "event": "401874412",
-   "note": "Jacksonville State Gamecocks vs Louisiana Ragin' Cajuns, 2026-12-23T19:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0
-  },
   "6": {
    "league": "pwhl",
    "event": "401935397",
@@ -323,19 +272,6 @@
     "headline": [
      "25-6 v 11-18"
     ]
-   }
-  },
-  "10": {
-   "league": "sb1353",
-   "event": "7483098",
-   "note": "Tondela vs Benfica B, 2026-12-23T20:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "14294",
-    "aid": "14269",
-    "fx": "4395182",
-    "lg": "Liga Portugal 2"
    }
   },
   "11": {
