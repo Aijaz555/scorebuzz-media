@@ -26,44 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "5": {
-   "league": "ncaaf",
-   "event": "401874411",
-   "note": "Washington Huskies vs Arizona State Sun Devils, 2026-12-23T01:40:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "Washington 8-4, Arizona State 6-6",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-4",
-       "a": "6-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "8th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "L2"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "6-6 v 8-4"
-    ]
-   }
-  },
   "6": {
    "league": "nba",
    "event": "401910171",
