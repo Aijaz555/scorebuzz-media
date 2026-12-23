@@ -24,7 +24,48 @@
   "SUN"
  ],
  "top25": 15,
- "pin": null,
+ "pin": {
+  "league": "pwhl",
+  "event": "401935368",
+  "note": "Vancouver Goldeneyes vs Boston Fleet, 2026-12-23T02:30:00Z",
+  "ch": "UC1sD0qi1KiGkClI11V7yKig",
+  "angle": {
+   "tag": "PWHL",
+   "strap": "Vancouver Goldeneyes , Boston Fleet ",
+   "mod": {
+    "type": "duel",
+    "title": "Tale of the tape",
+    "rows": [
+     {
+      "k": "Record",
+      "h": "",
+      "a": ""
+     },
+     {
+      "k": "Conf. seed",
+      "h": "0th",
+      "a": "0th"
+     },
+     {
+      "k": "Streak",
+      "h": "L2",
+      "a": "W3"
+     },
+     {
+      "k": "Last 5",
+      "h": "WWWLL",
+      "a": "LLWWW"
+     }
+    ]
+   }
+  },
+  "th": {
+   "tag": "PWHL",
+   "headline": [
+    " v "
+   ]
+  }
+ },
  "slots": {
   "1": {
    "league": "ncaab",
@@ -382,50 +423,6 @@
     "headline": [
      "Seven wins in a row",
      "can the Georgia Southern stop it?"
-    ]
-   }
-  },
-  "13": {
-   "league": "ncaab",
-   "event": "401925759",
-   "note": "Michigan State Spartans vs Oakland Golden Grizzlies, 2026-12-22T23:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Michigan State have won seven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-1",
-       "a": "1-12"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "4th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "W7",
-       "a": "L7"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LLLLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Seven wins in a row",
-     "can the Oakland stop it?"
     ]
    }
   },
