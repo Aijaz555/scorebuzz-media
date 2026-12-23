@@ -26,17 +26,96 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "2": {
-   "league": "sb1270",
-   "event": "7511331",
-   "note": "Tivoli vs Treasure Beach, 2026-12-23T20:00:00Z",
+  "1": {
+   "league": "ncaaf",
+   "event": "401915245",
+   "note": "Oregon State Beavers vs Stanford Cardinal, 2026-12-24T00:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "12120",
-    "aid": "39221",
-    "fx": "4478023",
-    "lg": "Jamaica Premier League"
+   "sbtrk": 0,
+   "angle": {
+    "tag": "NCAAF",
+    "strap": "Oregon State 7-5, Stanford 7-5",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-5",
+       "a": "7-5"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "4th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWW",
+       "a": "WLWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NCAAF",
+    "headline": [
+     "7-5 v 7-5"
+    ]
+   }
+  },
+  "2": {
+   "league": "nba",
+   "event": "401910179",
+   "note": "Philadelphia 76ers vs Houston Rockets, 2026-12-24T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: HOU leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-10",
+       "a": "21-8"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWL",
+       "a": "LLWWL"
+      }
+     ],
+     "note": "Season series: HOU leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "HOU leads series 1-0"
+    ]
    }
   },
   "3": {
@@ -177,17 +256,13 @@
    }
   },
   "7": {
-   "league": "sb1313",
-   "event": "7510507",
-   "note": "FAR Rabat vs Amal Tiznit, 2026-12-23T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "13105",
-    "aid": "36121",
-    "fx": "4475829",
-    "lg": "Morocco Botola Pro"
-   }
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Wednesday, December 23",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "8": {
    "league": "sb1270",
@@ -202,6 +277,54 @@
     "lg": "Jamaica Premier League"
    }
   },
+  "9": {
+   "league": "nba",
+   "event": "401910176",
+   "note": "Brooklyn Nets vs San Antonio Spurs, 2026-12-24T00:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Nets 11-18, Spurs 25-6",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-18",
+       "a": "25-6"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "12th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "8-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWW",
+       "a": "WWLWW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "25-6 v 11-18"
+    ]
+   }
+  },
   "10": {
    "league": "sb1353",
    "event": "7483098",
@@ -213,6 +336,55 @@
     "aid": "14269",
     "fx": "4395182",
     "lg": "Liga Portugal 2"
+   }
+  },
+  "11": {
+   "league": "nba",
+   "event": "401910175",
+   "note": "Boston Celtics vs Portland Trail Blazers, 2026-12-24T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Celtics have won nine in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "21-8",
+       "a": "17-12"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "W9",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "9-1",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LLWWL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Nine wins in a row",
+     "can the Trail Blazers stop it?"
+    ]
    }
   },
   "12": {
@@ -312,6 +484,104 @@
     ]
    }
   },
+  "14": {
+   "league": "nba",
+   "event": "401910177",
+   "note": "Miami Heat vs Chicago Bulls, 2026-12-24T00:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: MIA leads series 2-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "20-9",
+       "a": "12-17"
+      },
+      {
+       "k": "East seed",
+       "h": "2nd",
+       "a": "10th"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "8-2",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWW",
+       "a": "LWWLL"
+      }
+     ],
+     "note": "Season series: MIA leads series 2-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "MIA leads series 2-0"
+    ]
+   }
+  },
+  "15": {
+   "league": "nba",
+   "event": "401910178",
+   "note": "New York Knicks vs Utah Jazz, 2026-12-24T00:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Jazz have lost five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-14",
+       "a": "7-23"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "7th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "L5"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLL",
+       "a": "LLLLL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Five defeats in a row",
+     "can the Jazz end it?"
+    ]
+   }
+  },
   "16": {
    "league": "nba",
    "event": "401910174",
@@ -359,19 +629,6 @@
      "Meeting two",
      "CLE leads series 1-0"
     ]
-   }
-  },
-  "20": {
-   "league": "sb1270",
-   "event": "7511330",
-   "note": "Portmore vs Cavalier, 2026-12-23T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "12114",
-    "aid": "21459",
-    "fx": "4478022",
-    "lg": "Jamaica Premier League"
    }
   }
  },
