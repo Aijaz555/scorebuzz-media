@@ -2664,3 +2664,5 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   End watch stopped 6 Warriors-Mavericks 06:07 (~3 min after FT). Re-plan scheduled main Slot 4 Madura United-Persita (Indonesia Super League, 08:01:20, KO 08:30). Board 8 ends on its planned duration ~06:12.
   FOR THE 07:41 RUN: thumbnail Slot 4 after ~08:02 (main quota back 08:00 UTC); precheck 4 at ~08:10-08:25.
 - 23 Dec 2026 06:42 UTC run: 1b nothing due. Planner: no actions; removed finished Slot 8 NHL board from settings. Nothing live on either channel; Slot 4 Madura United-Persita scheduled 08:01 (main). FOR THE 07:41 RUN: thumbnail Slot 4 after ~08:02 (main quota back 08:00 UTC); precheck 4 at ~08:10-08:25.
+- 23 Dec 2026 07:42 UTC run: 1b nothing due. Planner assigned main Slot 5 Mingachevir-MOIK Baku (Azerbaijan I Liqa, 09:31:40) and Slot 6 Bandirmaspor-Genclerbirligi (Turkish Cup qual., 09:32), KO 10:00. Slot 4 Madura United-Persita live 08:01 (GG7YzNBW528), thumbnail ~3 min (main quota back; live_thumbs ok). Precheck 4 ok (preview shows the custom thumbnail, right matchup).
+  FOR THE 08:41 RUN: main thumbnails 5, 6 after ~09:33; prechecks 5, 6 ~09:40-09:55.
