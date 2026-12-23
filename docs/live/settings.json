@@ -39,19 +39,6 @@
     "lg": "Morocco Botola Pro"
    }
   },
-  "2": {
-   "league": "sb37971",
-   "event": "7440143",
-   "note": "OFI Crete vs Asteras Tripolis, 2026-12-23T15:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "10827",
-    "aid": "10772",
-    "fx": "4472492",
-    "lg": "Football"
-   }
-  },
   "3": {
    "league": "sb37971",
    "event": "7440142",
@@ -212,6 +199,19 @@
     "hid": "8959",
     "aid": "8901",
     "fx": "4434871",
+    "lg": "Football"
+   }
+  },
+  "17": {
+   "league": "sb37961",
+   "event": "7460809",
+   "note": "Galatasaray vs Musspor, 2026-12-23T17:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "17029",
+    "aid": "30082",
+    "fx": "4472655",
     "lg": "Football"
    }
   },
