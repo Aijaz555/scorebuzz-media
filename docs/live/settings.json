@@ -24,48 +24,7 @@
   "SUN"
  ],
  "top25": 15,
- "pin": {
-  "league": "pwhl",
-  "event": "401935368",
-  "note": "Vancouver Goldeneyes vs Boston Fleet, 2026-12-23T02:30:00Z",
-  "ch": "UC1sD0qi1KiGkClI11V7yKig",
-  "angle": {
-   "tag": "PWHL",
-   "strap": "Vancouver Goldeneyes , Boston Fleet ",
-   "mod": {
-    "type": "duel",
-    "title": "Tale of the tape",
-    "rows": [
-     {
-      "k": "Record",
-      "h": "",
-      "a": ""
-     },
-     {
-      "k": "Conf. seed",
-      "h": "0th",
-      "a": "0th"
-     },
-     {
-      "k": "Streak",
-      "h": "L2",
-      "a": "W3"
-     },
-     {
-      "k": "Last 5",
-      "h": "WWWLL",
-      "a": "LLWWW"
-     }
-    ]
-   }
-  },
-  "th": {
-   "tag": "PWHL",
-   "headline": [
-    " v "
-   ]
-  }
- },
+ "pin": null,
  "slots": {
   "5": {
    "league": "ncaaf",
