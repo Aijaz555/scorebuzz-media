@@ -1,0 +1,921 @@
+[
+ {
+  "id": "s01-ev-top-xmas",
+  "sport": "football",
+  "league": "epl",
+  "bed": "anthem",
+  "venue": "Emirates Stadium",
+  "fb": "2026-12-23T12:50:00",
+  "yt": "2026-12-23T14:30:00",
+  "ytBrand": "8486098",
+  "thumb": {
+   "kicker": "Premier League",
+   "big": "18/34",
+   "hook": "top at Christmas *won it*",
+   "sticker": "HISTORY",
+   "emoji": "🎄"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Premier League history",
+    "title": "Top at Christmas. Does it mean the title?",
+    "sub": "Every season since 1992–93"
+   },
+   {
+    "type": "stat",
+    "dur": 4.0,
+    "label": "Christmas leaders who won the league",
+    "value": "18",
+    "unit": "of 34",
+    "text": "1992–93 to 2025–26"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Most often top at Christmas",
+    "title": "Man United and Liverpool: 7 each",
+    "sub": "United won the title 5 times out of 7. Liverpool won it twice."
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "The big drop",
+    "title": "Aston Villa 1998–99: top at Christmas, 6th in May",
+    "sub": "Norwich were top in 1992–93 and finished 3rd"
+   },
+   {
+    "type": "list",
+    "dur": 5.6,
+    "label": "Arsenal top at Christmas",
+    "title": "Where they finished",
+    "rows": [
+     [
+      "2002–03",
+      "2nd",
+      ""
+     ],
+     [
+      "2007–08",
+      "3rd",
+      ""
+     ],
+     [
+      "2022–23",
+      "2nd",
+      ""
+     ],
+     [
+      "2023–24",
+      "2nd",
+      ""
+     ],
+     [
+      "2025–26",
+      "1st",
+      "CHAMPIONS"
+     ]
+    ],
+    "note": "As of December 2026"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Christmas 2026",
+    "title": "Arsenal are top again, six points clear",
+    "sub": "37 points from 16 games. Man City are second on 31"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Do Arsenal win it again?",
+    "sub": "Yes or no in the comments"
+   }
+  ],
+  "title": "Top of the Premier League at Christmas: Who Won the Title? 🎄 #shorts",
+  "description": "Being top of the Premier League at Christmas has led to the title 18 times in 34 seasons, from 1992-93 to 2025-26. Manchester United and Liverpool have been top on Christmas Day most often, seven times each: United went on to win the league five times, Liverpool twice. Arsenal were top at Christmas in 2002-03, 2007-08, 2022-23 and 2023-24 without winning it, then won the title in 2025-26. In 2026 Arsenal are top again, six points clear of Manchester City.\n\nPremier League table and scores: https://scorebuzz.net\n\n#PremierLeague #Arsenal #Christmas #shorts",
+  "tags": [
+   "premier league top at christmas",
+   "premier league table christmas",
+   "arsenal",
+   "arsenal title race",
+   "premier league title race",
+   "man city",
+   "liverpool",
+   "man united",
+   "premier league history",
+   "premier league records",
+   "scorebuzz"
+  ],
+  "fbtext": "🎄 Top of the Premier League at Christmas. Does it mean the title?\n\nOnly just: 18 of the 34 Christmas leaders went on to win the league. Arsenal were top at Christmas four times and missed out, then finally did it last season. Now they're six points clear again.\n\nDo Arsenal win it again? 👇\n\n#PremierLeague #Arsenal #Reels"
+ },
+ {
+  "id": "s02-europe-leaders",
+  "sport": "football",
+  "bed": "hype",
+  "fb": "2026-12-23T15:35:00",
+  "thumb": {
+   "kicker": "Europe at Christmas",
+   "big": "+8",
+   "hook": "who's *top* everywhere",
+   "sticker": "TABLES",
+   "emoji": "🎄"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Europe's top five leagues",
+    "title": "Who's top at Christmas?",
+    "sub": "And by how much"
+   },
+   {
+    "type": "list",
+    "dur": 6.0,
+    "label": "Leaders at Christmas",
+    "title": "Gap to second",
+    "rows": [
+     [
+      "EPL",
+      "Arsenal",
+      "+6"
+     ],
+     [
+      "LaLiga",
+      "Barcelona",
+      "+8"
+     ],
+     [
+      "Serie A",
+      "Lazio",
+      "+5"
+     ],
+     [
+      "Ligue 1",
+      "PSG",
+      "+8"
+     ],
+     [
+      "Bundesliga",
+      "Leverkusen",
+      "+1"
+     ]
+    ],
+    "note": "Points clear of second place"
+   },
+   {
+    "type": "stat",
+    "dur": 3.8,
+    "label": "Barcelona in LaLiga",
+    "value": "17",
+    "unit": "wins from 18",
+    "text": "51 points, eight clear of Real Madrid"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Serie A",
+    "title": "Lazio are still unbeaten",
+    "sub": "13 wins, 3 draws. Five points clear of Inter"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Bundesliga",
+    "title": "Four teams, two points",
+    "sub": "Leverkusen 31, Freiburg 30, Dortmund 30, Bayern 29"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Which leader won't win the league?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "title": "Who's Top in Europe at Christmas? Arsenal, Barcelona, Lazio, PSG #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🎄 Who's top of Europe's big five leagues at Christmas?\n\nArsenal lead the Premier League by six, Barcelona and PSG by eight, unbeaten Lazio by five in Serie A. The Bundesliga is the wild one: Leverkusen are top by a single point with four teams covered by two.\n\nWhich leader won't win the league? 👇\n\n#Football #Arsenal #Barca #Reels"
+ },
+ {
+  "id": "s03-nhl-board",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "hype",
+  "fb": "2026-12-23T18:20:00",
+  "thumb": {
+   "kicker": "NHL Tuesday",
+   "big": "9–3",
+   "hook": "Kings go *wild*",
+   "sticker": "RESULTS",
+   "emoji": "🏒"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 22.4,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "NHL · Tuesday",
+    "title": "Final scores",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Lightning",
+      "homeAbbr": "TB",
+      "hs": 1,
+      "away": "Blues",
+      "awayAbbr": "STL",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+      "note": "SO"
+     },
+     {
+      "home": "Islanders",
+      "homeAbbr": "NYI",
+      "hs": 5,
+      "away": "Bruins",
+      "awayAbbr": "BOS",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+     },
+     {
+      "home": "Rangers",
+      "homeAbbr": "NYR",
+      "hs": 3,
+      "away": "Devils",
+      "awayAbbr": "NJ",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+     },
+     {
+      "home": "Penguins",
+      "homeAbbr": "PIT",
+      "hs": 3,
+      "away": "Sabres",
+      "awayAbbr": "BUF",
+      "as": 4,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+     },
+     {
+      "home": "Blue Jackets",
+      "homeAbbr": "CBJ",
+      "hs": 4,
+      "away": "Canadiens",
+      "awayAbbr": "MTL",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+      "note": "OT"
+     },
+     {
+      "home": "Red Wings",
+      "homeAbbr": "DET",
+      "hs": 6,
+      "away": "Maple Leafs",
+      "awayAbbr": "TOR",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+     },
+     {
+      "home": "Predators",
+      "homeAbbr": "NSH",
+      "hs": 2,
+      "away": "Jets",
+      "awayAbbr": "WPG",
+      "as": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+      "note": "SO"
+     },
+     {
+      "home": "Stars",
+      "homeAbbr": "DAL",
+      "hs": 5,
+      "away": "Flames",
+      "awayAbbr": "CGY",
+      "as": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+     },
+     {
+      "home": "Wild",
+      "homeAbbr": "MIN",
+      "hs": 3,
+      "away": "Kings",
+      "awayAbbr": "LA",
+      "as": 9,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+     },
+     {
+      "home": "Ducks",
+      "homeAbbr": "ANA",
+      "hs": 3,
+      "away": "Golden Knights",
+      "awayAbbr": "VGK",
+      "as": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+     },
+     {
+      "home": "Kraken",
+      "homeAbbr": "SEA",
+      "hs": 2,
+      "away": "Sharks",
+      "awayAbbr": "SJ",
+      "as": 5,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Biggest win",
+    "title": "Kings 9, Wild 3",
+    "sub": "Adrian Kempe hat trick. Seven goals in the first period"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best result of the night?",
+    "sub": "Drop it in the comments"
+   }
+  ],
+  "title": "",
+  "description": "",
+  "tags": [],
+  "fbtext": "🏒 Every NHL final score from Tuesday night.\n\nThe Kings scored nine in Minnesota, Matthew Schaefer scored on his first two shifts for the Islanders, and Mark Scheifele won his 1,000th Jets game in a shootout. Columbus came from behind again, too.\n\nBest result of the night? 👇\n\n#NHL #GoKingsGo #Isles #Reels"
+ },
+ {
+  "id": "s04-ev-nba-expansion",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "anthem",
+  "venue": "T-Mobile Arena",
+  "fb": "2026-12-23T21:05:00",
+  "thumb": {
+   "kicker": "NBA expansion",
+   "big": "2004",
+   "hook": "the *last* new team",
+   "sticker": "HISTORY",
+   "emoji": "🎰"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NBA news",
+    "title": "The NBA is going to Las Vegas",
+    "sub": "Owners voted unanimously on Tuesday"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Las Vegas",
+    "title": "Team No. 31 is awarded",
+    "sub": "To Nancy Walton Laurie and Bill Laurie. Seattle is expected to follow"
+   },
+   {
+    "type": "list",
+    "dur": 6.4,
+    "label": "Every NBA expansion team since 1980",
+    "title": "The new kids",
+    "rows": [
+     [
+      "1980",
+      "Dallas Mavericks",
+      ""
+     ],
+     [
+      "1988",
+      "Charlotte Hornets",
+      "Miami Heat"
+     ],
+     [
+      "1989",
+      "Minnesota Timberwolves",
+      "Orlando Magic"
+     ],
+     [
+      "1995",
+      "Toronto Raptors",
+      "Vancouver Grizzlies"
+     ],
+     [
+      "2004",
+      "Charlotte Bobcats",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.8,
+    "label": "Years since the NBA last added a team",
+    "value": "22",
+    "unit": "years",
+    "text": "30 teams since the Bobcats in 2004"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Did you know?",
+    "title": "Two of them have moved or changed names",
+    "sub": "Vancouver Grizzlies are now Memphis. The Bobcats became the Hornets"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "What should the Vegas team be called?",
+    "sub": "Best name in the comments"
+   }
+  ],
+  "title": "NBA Las Vegas Expansion: Every New NBA Team Since 1980 🎰 #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🎰 The NBA is going to Las Vegas.\n\nOwners voted unanimously on Tuesday to award an expansion team to Nancy Walton Laurie and Bill Laurie, with Seattle expected to follow. It's been 22 years since the league last added a team: the Charlotte Bobcats in 2004.\n\nWhat should the Vegas team be called? 👇\n\n#NBA #LasVegas #NBAExpansion #Reels"
+ },
+ {
+  "id": "s05-nfl-playoff-picture",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "drama",
+  "fb": "2026-12-23T23:50:00",
+  "yt": "2026-12-23T21:30:00",
+  "ytBrand": "7677948",
+  "thumb": {
+   "kicker": "NFL playoff picture",
+   "big": "11–3",
+   "hook": "and only a *wild card*",
+   "sticker": "WEEK 16",
+   "emoji": "😳"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NFL playoff picture",
+    "title": "11–3 and only the No. 5 seed",
+    "sub": "The Detroit Lions, after Week 15"
+   },
+   {
+    "type": "table",
+    "dur": 6.2,
+    "label": "AFC seeds",
+    "cols": [
+     "W",
+     "L",
+     "T"
+    ],
+    "rows": [
+     [
+      "1",
+      "Bills",
+      "12",
+      "2",
+      "0"
+     ],
+     [
+      "2",
+      "Broncos",
+      "11",
+      "3",
+      "0"
+     ],
+     [
+      "3",
+      "Jaguars",
+      "10",
+      "4",
+      "0"
+     ],
+     [
+      "4",
+      "Bengals",
+      "9",
+      "5",
+      "0"
+     ],
+     [
+      "5",
+      "Chiefs",
+      "9",
+      "5",
+      "0"
+     ],
+     [
+      "6",
+      "Steelers",
+      "8",
+      "5",
+      "1"
+     ],
+     [
+      "7",
+      "Patriots",
+      "8",
+      "6",
+      "0"
+     ]
+    ],
+    "highlight": [
+     1
+    ],
+    "note": "Browns 8-6 are first out"
+   },
+   {
+    "type": "table",
+    "dur": 6.2,
+    "label": "NFC seeds",
+    "cols": [
+     "W",
+     "L",
+     "T"
+    ],
+    "rows": [
+     [
+      "1",
+      "49ers",
+      "13",
+      "1",
+      "0"
+     ],
+     [
+      "2",
+      "Bears",
+      "11",
+      "3",
+      "0"
+     ],
+     [
+      "3",
+      "Giants",
+      "8",
+      "5",
+      "1"
+     ],
+     [
+      "4",
+      "Panthers",
+      "8",
+      "6",
+      "0"
+     ],
+     [
+      "5",
+      "Lions",
+      "11",
+      "3",
+      "0"
+     ],
+     [
+      "6",
+      "Vikings",
+      "10",
+      "4",
+      "0"
+     ],
+     [
+      "7",
+      "Seahawks",
+      "9",
+      "5",
+      "0"
+     ]
+    ],
+    "highlight": [
+     5
+    ],
+    "note": "Rams 8-6 and Packers 8-6 are just out"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "The NFC North",
+    "title": "Bears, Lions and Vikings: 32 wins between them",
+    "sub": "Only one can win the division. The 8-6 Panthers have already won theirs"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Christmas Day",
+    "title": "Packers at Bears. Bills at Broncos.",
+    "sub": "Bills v Broncos is No. 1 v No. 2 in the AFC"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who wins the NFC North?",
+    "sub": "Bears, Lions or Vikings?"
+   }
+  ],
+  "title": "NFL Playoff Picture: 11-3 Lions Are Only the 5th Seed 😳 #NFL #shorts",
+  "description": "The NFL playoff picture after Week 15: the Detroit Lions are 11-3 but only the NFC's fifth seed, because the Chicago Bears are also 11-3 and lead the NFC North, with the Minnesota Vikings 10-4 in sixth. The San Francisco 49ers (13-1) and Buffalo Bills (12-2) hold the No. 1 seeds, while the 8-6 Carolina Panthers have already clinched the NFC South. On Christmas Day the Packers visit the Bears and the Bills visit the Broncos in a No. 1 v No. 2 AFC game.\n\nNFL standings and scores: https://scorebuzz.net\n\n#NFL #Lions #Bears #shorts",
+  "tags": [
+   "nfl playoff picture",
+   "nfl standings",
+   "nfl playoff picture week 16",
+   "detroit lions",
+   "chicago bears",
+   "nfc north",
+   "minnesota vikings",
+   "49ers",
+   "buffalo bills",
+   "bills vs broncos",
+   "packers vs bears",
+   "nfl shorts"
+  ],
+  "fbtext": "😳 The Lions are 11–3 and they're only the NFC's No. 5 seed.\n\nThat's because the Bears are 11–3 too and lead the NFC North, with the Vikings 10–4 right behind. Meanwhile the 8–6 Panthers have already clinched their division. Packers at Bears on Christmas Day could decide a lot.\n\nWho wins the NFC North? 👇\n\n#NFL #Lions #Bears #Reels"
+ },
+ {
+  "id": "s06-schaefer-two-shifts",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "hype",
+  "venue": "UBS Arena",
+  "fb": "2026-12-24T02:35:00",
+  "thumb": {
+   "kicker": "Islanders",
+   "big": "2:32",
+   "hook": "two shifts, *two goals*",
+   "sticker": "RECORD",
+   "emoji": "🚨"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NHL · Islanders",
+    "title": "Two shifts. Two goals.",
+    "sub": "Matthew Schaefer, 19 years old"
+   },
+   {
+    "type": "stat",
+    "dur": 4.0,
+    "label": "Time to score twice",
+    "value": "2:32",
+    "unit": "into the game",
+    "text": "Both on his first two shifts against the Bruins"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Defensemen, any age",
+    "title": "Only one was ever faster",
+    "sub": "Rick Chartraw, Montreal: two goals in 49 seconds in 1980"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Teenage defensemen",
+    "title": "His fourth five-game point streak",
+    "sub": "More than Phil Housley or Larry Murphy managed as teens"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "NHL · Tuesday",
+    "home": "Islanders",
+    "homeAbbr": "NYI",
+    "homeScore": 5,
+    "away": "Bruins",
+    "awayAbbr": "BOS",
+    "awayScore": 2,
+    "status": "FINAL",
+    "note": "Schaefer: 4 goals in his last 2 games",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best young defenseman in the NHL?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "title": "Matthew Schaefer: 2 Goals on His First 2 Shifts 🚨 #NHL #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🚨 Two shifts, two goals for 19-year-old Matthew Schaefer.\n\nThe Islanders defenseman scored twice in the first 2:32 against the Bruins. Only one defenseman of any age has ever done it faster: Montreal's Rick Chartraw, in 49 seconds in 1980. The Isles won 5–2.\n\nBest young defenseman in the NHL? 👇\n\n#Isles #Schaefer #NHL #Reels"
+ },
+ {
+  "id": "s07-ev-nba-xmas-records",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "anthem",
+  "venue": "Madison Square Garden",
+  "fb": "2026-12-24T04:25:00",
+  "yt": "2026-12-24T02:30:00",
+  "ytBrand": "7677948",
+  "thumb": {
+   "kicker": "NBA Christmas Day",
+   "big": "60",
+   "hook": "the *record* nobody beats",
+   "sticker": "RECORD",
+   "emoji": "🎄"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NBA on Christmas Day",
+    "title": "60 points on Christmas Day",
+    "sub": "The record has stood since 1984"
+   },
+   {
+    "type": "stat",
+    "dur": 4.0,
+    "label": "Bernard King, Knicks v Nets, 1984",
+    "value": "60",
+    "unit": "points",
+    "text": "The most ever in an NBA Christmas game"
+   },
+   {
+    "type": "list",
+    "dur": 5.8,
+    "label": "Most points in a Christmas game",
+    "title": "The top five",
+    "rows": [
+     [
+      "60",
+      "Bernard King",
+      "1984"
+     ],
+     [
+      "59",
+      "Wilt Chamberlain",
+      "1961"
+     ],
+     [
+      "56",
+      "Nikola Jokić",
+      "2025"
+     ],
+     [
+      "50",
+      "Luka Dončić",
+      "2023"
+     ],
+     [
+      "50",
+      "Rick Barry",
+      "1966"
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 4.0,
+    "label": "Most career Christmas Day points",
+    "value": "525",
+    "unit": "LeBron James",
+    "text": "Kobe Bryant is second with 395"
+   },
+   {
+    "type": "list",
+    "dur": 5.4,
+    "label": "Career Christmas Day points",
+    "title": "All-time leaders",
+    "rows": [
+     [
+      "1",
+      "LeBron James",
+      "525"
+     ],
+     [
+      "2",
+      "Kobe Bryant",
+      "395"
+     ],
+     [
+      "3",
+      "Oscar Robertson",
+      "377"
+     ],
+     [
+      "4",
+      "Kevin Durant",
+      "367"
+     ],
+     [
+      "5",
+      "Dwyane Wade",
+      "314"
+     ]
+    ],
+    "note": "Before Christmas Day 2026"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Christmas Day 2026",
+    "title": "Five games, starting at noon ET",
+    "sub": "Spurs at Knicks opens the day at Madison Square Garden"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who scores 50 this Christmas?",
+    "sub": "Make your pick in the comments"
+   }
+  ],
+  "title": "NBA Christmas Day Records: Bernard King's 60 Still Stands 🎄 #NBA #shorts",
+  "description": "Bernard King's 60 points for the New York Knicks against the New Jersey Nets in 1984 is still the NBA's Christmas Day scoring record, ahead of Wilt Chamberlain's 59 in 1961 and Nikola Jokic's 56 in 2025. LeBron James has scored more career points on Christmas Day than anyone, 525, with Kobe Bryant second on 395, Oscar Robertson third and Kevin Durant fourth. This year's five Christmas Day games start with Spurs at Knicks at noon ET.\n\nNBA scores and schedule: https://scorebuzz.net\n\n#NBAXmas #NBA #LeBronJames #shorts",
+  "tags": [
+   "nba christmas day",
+   "nba christmas records",
+   "bernard king 60 points",
+   "most points christmas day nba",
+   "lebron james christmas",
+   "nikola jokic",
+   "kobe bryant",
+   "spurs vs knicks",
+   "nba christmas 2026",
+   "nba records",
+   "scorebuzz"
+  ],
+  "fbtext": "🎄 60 points on Christmas Day. Bernard King did it for the Knicks in 1984, and nobody has topped it since.\n\nWilt got 59 in 1961, Jokić 56 last year. And LeBron has scored 525 career points on Christmas, 130 more than Kobe.\n\nWho scores 50 this Christmas? 👇\n\n#NBAXmas #NBA #Knicks #Reels"
+ },
+ {
+  "id": "s08-f1-ferrari-boss",
+  "sport": "racing",
+  "league": "f1",
+  "bed": "drama",
+  "fb": "2026-12-24T06:15:00",
+  "thumb": {
+   "kicker": "Formula 1",
+   "big": "?",
+   "hook": "Ferrari need a *boss*",
+   "sticker": "F1 NEWS",
+   "emoji": "🏎️"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Formula 1",
+    "title": "Ferrari need a new team boss",
+    "sub": "Who takes the hardest job in F1?"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "14 December",
+    "title": "Fred Vasseur resigned",
+    "sub": "Ferrari accepted the team principal's resignation after a tough season"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Days later",
+    "title": "A second senior exit",
+    "sub": "Head of track engineering Matteo Togninalli has left too"
+   },
+   {
+    "type": "list",
+    "dur": 4.8,
+    "label": "Names in the frame",
+    "title": "Contenders",
+    "rows": [
+     [
+      "",
+      "Massimo Rivola",
+      "MotoGP team boss"
+     ],
+     [
+      "",
+      "Christian Horner",
+      "ex-Red Bull chief"
+     ]
+    ],
+    "note": "Ferrari have not named anyone"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Ferrari CEO Benedetto Vigna",
+    "title": "No \"big name\" needed",
+    "sub": "He wouldn't comment on the Horner links"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who should run Ferrari?",
+    "sub": "Your pick in the comments"
+   }
+  ],
+  "title": "Who Will Be Ferrari's Next F1 Boss? 🏎️ #F1 #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🏎️ Ferrari need a new team boss, and the list is getting interesting.\n\nFred Vasseur resigned on 14 December, and head of track engineering Matteo Togninalli has left since. MotoGP team boss Massimo Rivola and ex-Red Bull chief Christian Horner are among the names. Ferrari's CEO says they don't need a \"big name\".\n\nWho should run Ferrari? 👇\n\n#F1 #Ferrari #Formula1 #Reels"
+ }
+]
