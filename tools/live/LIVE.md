@@ -2629,6 +2629,10 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   Waiting alert 23:03 main Slots 16 Islanders-Bruins, 18 Rangers-Devils, 19 Lightning-Blues (manual, KO 00:00). Thumbnails 16, 18, 19 (~1-2 min), Extra 5, 6, 7, 8, 14 (~1-3 min).
   FOR THE 23:41 RUN: BACKUP GO-LIVE 23:45 Slots 16, 18, 19 (main, KO 00:00); prechecks Extra 5, 6, 7, 8, 14 (KO 00:00); ~00:05 waiting alerts + thumbnails main Slots 10 Predators-Jets, 11 Wild-Kings (manual, KO 01:00; backup go-live 00:45); 00:31 Extra 15 Stars-Flames start, 00:31 main Slot 3 Washington-Arizona State (manual) waiting alert.
 
+- 22 Dec 2026 23:41 UTC run: 1b DUE -> yt_golive 23:42 WENT LIVE main Slots 16 Islanders-Bruins, 18 Rangers-Devils (KO 00:00); Slot 19 Lightning-Blues go-live failed twice (main channel YouTube API quota exceeded, owner notified), third try 00:34 WENT LIVE (~34 min after KO). Planner: no actions; skipped (cap 16) NBA Wizards-Raptors, OKC-Detroit, América-Monterrey, NBA and NHL boards. Streamcheck 1, 2, 5-8, 12-14 right (custom thumbnails). Prechecks Extra 5, 6, 7, 8, 14 ok by status.
+  Waiting alerts 00:05 main Slots 10 Predators-Jets, 11 Wild-Kings (KO 01:00); 00:33 Slot 3 Washington-Arizona State (KO 01:30). Thumbnails 10 (~2 min), 11 refused (quota), 15 and 3 queued 00:34. End watch: no finals.
+  FOR THE 00:41 RUN: BACKUP GO-LIVE 00:45 Slots 10, 11 (KO 01:00), 01:15 Slot 3 (KO 01:30); retry thumbnail Slot 11 (2tGHaNbKK9Y) if quota allows; precheck Extra 15 Stars-Flames (KO 01:00).
+
 ## College basketball layout (23 Dec 2026)
 - Owner approved the demo ("switch it"): ncaab added to centerLeagues and settings "cbbTracker": true. College games use
   center.html (halves H1/H2, 7-foul bonus, 4 timeouts, story talks like the NBA) with the site's live-action court in the box:
