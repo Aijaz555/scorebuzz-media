@@ -147,6 +147,48 @@
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "sbtrk": 0
   },
+  "6": {
+   "league": "pwhl",
+   "event": "401935397",
+   "note": "Ottawa Charge vs Detroit Clutch, 2026-12-24T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "PWHL",
+    "strap": "Ottawa Charge , Detroit Clutch ",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "",
+       "a": ""
+      },
+      {
+       "k": "Conf. seed",
+       "h": "0th",
+       "a": "0th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWL",
+       "a": "LLLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "PWHL",
+    "headline": [
+     " v "
+    ]
+   }
+  },
   "7": {
    "league": "sb1313",
    "event": "7510507",
@@ -210,6 +252,152 @@
     "aid": "15073",
     "fx": "4376108",
     "lg": "Scotland League Two"
+   }
+  },
+  "12": {
+   "league": "nba",
+   "event": "401910172",
+   "note": "Atlanta Hawks vs Detroit Pistons, 2026-12-24T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: ATL leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-11",
+       "a": "17-12"
+      },
+      {
+       "k": "East seed",
+       "h": "4th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWL",
+       "a": "LLWLW"
+      }
+     ],
+     "note": "Season series: ATL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "ATL leads series 1-0"
+    ]
+   }
+  },
+  "13": {
+   "league": "nba",
+   "event": "401910173",
+   "note": "Orlando Magic vs Charlotte Hornets, 2026-12-24T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Magic 15-13, Hornets 10-18",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-13",
+       "a": "10-18"
+      },
+      {
+       "k": "East seed",
+       "h": "6th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWLW",
+       "a": "WWWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "10-18 v 15-13",
+     "14th v 6th in the East"
+    ]
+   }
+  },
+  "16": {
+   "league": "nba",
+   "event": "401910174",
+   "note": "Washington Wizards vs Cleveland Cavaliers, 2026-12-24T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: CLE leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-19",
+       "a": "13-17"
+      },
+      {
+       "k": "East seed",
+       "h": "13th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLW",
+       "a": "LWLWW"
+      }
+     ],
+     "note": "Season series: CLE leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "CLE leads series 1-0"
+    ]
    }
   },
   "17": {
@@ -1443,7 +1631,7 @@
   "37819": "7468869:1 7468870:1 7470044:1 7470045:1 7470046:1 7470047:1 7470048:1 7470049:1 7486500:1 7486501:1",
   "37820": "7432796:1 7464352:1 7468871:1 7468872:1 7468873:1 7470050:0 7470051:1 7470052:1 7486502:1 7486503:1",
   "37829": "7469597:1 7510521:0 7510578:0 7510579:0",
-  "37838": "7510831:0 7510941:0 7511217:1 7511302:0 7515250:0 7518814:0 7521399:0 7521413:0 7521864:1 7523558:1",
+  "37838": "7511217:1 7511302:0 7511867:0 7515250:0 7518814:0 7521399:0 7521413:0 7521864:1 7523558:1 7524845:0",
   "37860": "7359564:1 7359565:1 7359566:1 7359567:1 7359568:1 7359569:1 7359570:1",
   "37867": "7467990:1 7467991:1 7467992:1 7469825:1 7483331:1 7487532:1 7499458:1 7499459:1 7499460:1 7499462:1",
   "37868": "7467997:1 7469826:1 7483332:1 7487739:1 7488277:1 7488278:1 7496744:1 7496745:1 7496746:1 7499464:1",
