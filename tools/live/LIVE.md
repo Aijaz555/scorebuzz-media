@@ -2682,3 +2682,6 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   End watch stopped 14 Shatin U22-Tai Po U22, 9 Southern District U22-HK Rangers U22 12:46, 7 Rasisalai-Prachuap, 8 Fenerbahce U19-Goztepe U19 13:00, 20 Sukhothai-Pathum United 13:31 (~3 min after FT). Re-plans (main): 14 Laci-Skenderbeu (live 12:47, thumbnail ~2 min), 9 Hajer-Damac 14:08, 8 Al Masry-El Gouna 14:32:40, 7 Ajman-Al Wasl 15:07:20, 20 Al Salt-Doqarah (live 13:33, thumbnail ~1 min).
   Note: the local clone was on a detached HEAD: push with `git push origin HEAD:main` after `git fetch origin main && git rebase FETCH_HEAD`.
   FOR THE 13:41 RUN: thumbnails + prechecks 9 (14:08, KO 14:35), 8 (14:32, KO 15:00); 7 starts 15:07 (KO 15:35); main schedules may vanish on the rate limit.
+- 23 Dec: owner saw Extra used while main had free places. Cause: the 22 Dec reserve for college basketball (mainFirst ncaab
+  etc.) kept main places free from early afternoon UTC for the noon-ET college games, so football went to Extra. Removed
+  ncaab/fcs/ncaad2/pwhl from mainFirst; the usMain swap (scheduled football on main gives way to a US game) stays.
