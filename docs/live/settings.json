@@ -26,6 +26,45 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "sb1415",
+   "event": "7486514",
+   "note": "Uthai Thani vs Buriram, 2026-12-23T12:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "32541",
+    "aid": "16861",
+    "fx": "4416667",
+    "lg": "Thai League 1"
+   }
+  },
+  "2": {
+   "league": "sb38029",
+   "event": "7487188",
+   "note": "Machida vs Kashiwa Reysol, 2026-12-23T09:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "12157",
+    "aid": "12152",
+    "fx": "4474684",
+    "lg": "Japan Emperors Cup"
+   }
+  },
+  "3": {
+   "league": "sb2440",
+   "event": "7327093",
+   "note": "Al Riyadi Abbasiyah vs Al Ansar, 2026-12-23T12:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "39342",
+    "aid": "12480",
+    "fx": "4460480",
+    "lg": "Lebanon Premier League"
+   }
+  },
   "4": {
    "league": "sb1252",
    "event": "7509518",
@@ -104,6 +143,45 @@
     "lg": "Football"
    }
   },
+  "10": {
+   "league": "sb38029",
+   "event": "7487189",
+   "note": "Sanfrecce Hiroshima vs Gamba Osaka, 2026-12-23T09:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "12175",
+    "aid": "12143",
+    "fx": "4474685",
+    "lg": "Japan Emperors Cup"
+   }
+  },
+  "11": {
+   "league": "sb37961",
+   "event": "7460817",
+   "note": "Sivasspor vs Samsunspor, 2026-12-23T12:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "17097",
+    "aid": "17092",
+    "fx": "4472662",
+    "lg": "Football"
+   }
+  },
+  "12": {
+   "league": "sb38029",
+   "event": "7487271",
+   "note": "Shimizu S-Pulse vs Kashima Antlers, 2026-12-23T10:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "12176",
+    "aid": "12151",
+    "fx": "4474686",
+    "lg": "Japan Emperors Cup"
+   }
+  },
   "14": {
    "league": "sb19245",
    "event": "7374782",
@@ -115,6 +193,45 @@
     "aid": "45437",
     "fx": "4468632",
     "lg": "Football"
+   }
+  },
+  "15": {
+   "league": "sb1302",
+   "event": "7428683",
+   "note": "Johor DT vs Selangor, 2026-12-23T12:15:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "12780",
+    "aid": "12813",
+    "fx": "4422410",
+    "lg": "Malaysia Super League"
+   }
+  },
+  "17": {
+   "league": "sb1252",
+   "event": "7510541",
+   "note": "Persib Bandung vs FC Bhayangkara, 2026-12-23T12:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "11378",
+    "aid": "25640",
+    "fx": "4441673",
+    "lg": "Indonesia Super League"
+   }
+  },
+  "20": {
+   "league": "sb1415",
+   "event": "7470166",
+   "note": "Sukhothai vs Pathum United, 2026-12-23T11:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "24247",
+    "aid": "16848",
+    "fx": "4416666",
+    "lg": "Thai League 1"
    }
   }
  },
@@ -1258,6 +1375,7 @@
   "38007": "7438508:1 7438560:1 7438561:1 7438562:1 7438590:1 7438591:1 7438746:1 7504565:1 7504566:1 7504567:1",
   "38010": "7487750:0",
   "38024": "7470000:1 7470001:1",
+  "38029": "7487188:1 7487189:1",
   "38039": "7487230:1",
   "38040": "7508469:1 7508470:1",
   "38041": "7469986:1 7469987:1 7510052:1 7510053:1",
