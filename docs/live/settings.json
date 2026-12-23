@@ -26,53 +26,17 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "6": {
-   "league": "nba",
-   "event": "401910171",
-   "note": "Golden State Warriors vs Dallas Mavericks, 2026-12-23T03:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: DAL leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-13",
-       "a": "16-11"
-      },
-      {
-       "k": "West seed",
-       "h": "10th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLW",
-       "a": "WWWLW"
-      }
-     ],
-     "note": "Season series: DAL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "DAL leads series 1-0"
-    ]
+  "4": {
+   "league": "sb1252",
+   "event": "7509518",
+   "note": "Madura United vs Persita, 2026-12-23T08:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "25613",
+    "aid": "11412",
+    "fx": "4441672",
+    "lg": "Indonesia Super League"
    }
   },
   "8": {
