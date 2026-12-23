@@ -258,7 +258,8 @@ const API = () => `https://site.api.espn.com/apis/site/v2/sports/${SPORT[league]
 // and SB builds an ESPN-shaped summary from it for render(). The frame stays loaded (hidden) before kick-off so the data keeps coming.
 const SB = { row: null, lg: {}, others: [], md: null, col: null, t: null, stats: null, tAt: 0, lines: [], seen: {}, h1: null, last1: null, ev: '' };
 const sbReset = (ev) => { if (SB.ev === ev) return; Object.assign(SB, { row: null, lg: {}, others: [], md: null, col: null, t: null, stats: null, tAt: 0, lines: [], seen: {}, h1: null, last1: null, ev }); };
-const sbUrl = () => `https://scorebuzz.net/trk?g=${encodeURIComponent(event)}&trk=tv${q.get('zoom') ? '&zoom=' + encodeURIComponent(q.get('zoom')) : ''}`;
+// owner, 23 Dec 2026 ("switch it"): &pl=ball = only the player on the ball, red attack arrows + bar, country flag tag
+const sbUrl = () => `https://scorebuzz.net/trk?g=${encodeURIComponent(event)}&trk=tv&pl=ball${q.get('zoom') ? '&zoom=' + encodeURIComponent(q.get('zoom')) : ''}`;
 const SBTX = { goal: ['goal', 'Goal!'], shot_on: ['shot-on-target', 'Shot on target'], shot: ['shot-off-target', 'Shot off target'], corner: ['corner-awarded', 'Corner'],
   yellow: ['yellow-card', 'Yellow card'], red: ['red-card', 'Red card'], penalty: ['penalty', 'Penalty'], offside: ['offside', 'Offside'], dangerous_attack: ['attack', 'Dangerous attack'] };
 function sbAb(n) { const w = String(n || '').replace(/[^A-Za-z\u00C0-\u024F0-9 ]/g, ' ').trim().split(/\s+/), k = w.filter((x) => x.length > 2 && !/^(a?fc|cf|sc|fk|ac|as|cd|ud|sd|al|el|de|la|le|club|united|city|u\d\d|ii|iii|\d+)$/i.test(x)); return ((k.length ? k : w).slice(-1)[0] || 'TM').slice(0, 3).toUpperCase(); }
