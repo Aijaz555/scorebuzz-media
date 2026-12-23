@@ -114,46 +114,52 @@
     ]
    }
   },
-  "3": {
-   "league": "ncaaf",
-   "event": "401874411",
-   "note": "Washington Huskies vs Arizona State Sun Devils, 2026-12-23T01:30:00Z",
+  "4": {
+   "league": "nhl",
+   "event": "401892991",
+   "note": "Minnesota Wild vs Los Angeles Kings, 2026-12-23T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
    "angle": {
-    "tag": "NCAAF",
-    "strap": "Washington 8-4, Arizona State 6-6",
+    "tag": "Season series",
+    "strap": "Season series: MIN leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "8-4",
-       "a": "6-6"
+       "h": "24-7-7",
+       "a": "14-17-3"
       },
       {
-       "k": "Conf. seed",
-       "h": "8th",
-       "a": "7th"
+       "k": "West seed",
+       "h": "2nd",
+       "a": "14th"
       },
       {
        "k": "Streak",
-       "h": "W3",
+       "h": "L1",
        "a": "L2"
       },
       {
+       "k": "Last 10",
+       "h": "6-3-1",
+       "a": "4-5-1"
+      },
+      {
        "k": "Last 5",
-       "h": "WLWWW",
-       "a": "LWWLL"
+       "h": "LWWWL",
+       "a": "LLWLL"
       }
-     ]
+     ],
+     "note": "Season series: MIN leads series 1-0"
     }
    },
    "th": {
-    "tag": "NCAAF",
+    "tag": "Season series",
     "headline": [
-     "6-6 v 8-4"
+     "Meeting two",
+     "MIN leads series 1-0"
     ]
    }
   },
@@ -346,7 +352,7 @@
     ]
    }
   },
-  "10": {
+  "9": {
    "league": "nhl",
    "event": "401892989",
    "note": "Nashville Predators vs Winnipeg Jets, 2026-12-23T01:00:00Z",
@@ -391,55 +397,6 @@
     "headline": [
      "18-15-5 v 19-10-7",
      "9th v 5th in the West"
-    ]
-   }
-  },
-  "11": {
-   "league": "nhl",
-   "event": "401892991",
-   "note": "Minnesota Wild vs Los Angeles Kings, 2026-12-23T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: MIN leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "24-7-7",
-       "a": "14-17-3"
-      },
-      {
-       "k": "West seed",
-       "h": "2nd",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "4-5-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "LLWLL"
-      }
-     ],
-     "note": "Season series: MIN leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "MIN leads series 1-0"
     ]
    }
   },
@@ -653,6 +610,55 @@
     "headline": [
      "19-16-1 v 17-12-7",
      "9th v 8th in the East"
+    ]
+   }
+  },
+  "17": {
+   "league": "nhl",
+   "event": "401892993",
+   "note": "Anaheim Ducks vs Vegas Golden Knights, 2026-12-23T02:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: ANA leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-18-3",
+       "a": "20-8-9"
+      },
+      {
+       "k": "West seed",
+       "h": "12th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-3-2",
+       "a": "5-1-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLL",
+       "a": "LLLLW"
+      }
+     ],
+     "note": "Season series: ANA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "ANA leads series 1-0"
     ]
    }
   },
@@ -1509,7 +1515,7 @@
   ],
   "manualLeadMinutes": 60,
   "goLiveOut": {
-   "UC1sD0qi1KiGkClI11V7yKig": "2026-12-22T08:00:00Z"
+   "UC1sD0qi1KiGkClI11V7yKig": "2026-12-23T08:00:00Z"
   },
   "manualGoLiveNote_7dec": "Owner, 7 Dec 2026: slots listed in manualGoLive have YouTube Auto-start off in LiveReacting. They start 60 min before kick-off and wait on YouTube; the owner sets Vertical canvas > Fit to phone width and clicks Go Live. yt_golive.yml puts any still waiting live 15 min before kick-off. Add a slot only after its Auto-start is off in LiveReacting.",
   "titleTest": {
