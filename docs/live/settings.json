@@ -128,55 +128,6 @@
    "note": "NHL all games, Tuesday, December 22",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA"
   },
-  "17": {
-   "league": "nhl",
-   "event": "401892993",
-   "note": "Anaheim Ducks vs Vegas Golden Knights, 2026-12-23T02:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: ANA leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "17-18-3",
-       "a": "20-8-9"
-      },
-      {
-       "k": "West seed",
-       "h": "12th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-3-2",
-       "a": "5-1-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLL",
-       "a": "LLLLW"
-      }
-     ],
-     "note": "Season series: ANA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "ANA leads series 1-0"
-    ]
-   }
-  },
   "20": {
    "league": "nhl",
    "event": "401892992",
