@@ -2645,6 +2645,10 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   MAIN ALSO REFUSES NEW STARTS ("User requests exceed the rate limit", 02:47-03:08), so moved to ScoreBuzz Extra (settings ch changed): 7 USC-Western Michigan (live 02:50), 6 Warriors-Mavericks (main 03:02 schedule vanished; live on Extra 03:03), 8 NHL all-games board (live 03:09; planner then wanted a second NHL board on main Slot 14: skipped). Extra 1 America-Monterrey (Liga MX Femenil, manual) yt_golive Extra WENT LIVE 02:54. Thumbnails 1, 7, 6 (~1-3 min). Streamcheck 3, 4, 9, 15, 17, 19, 20, Main right. Precheck 7, 6 ok.
   FOR THE 03:41 RUN: main quota/rate limit out to ~08:00 UTC; main now 7 live (4, 5, 9, 17, 20, Main), Extra 6 (1, 3, 6, 7, 8, 15).
 
+- 23 Dec 2026 03:42 UTC run: 1b DUE 1, 3 (both already live on Extra; yt_golive run cancelled, nothing waiting). Planner wanted a second NHL board on main Slot 14 again: skipped (board on Extra Slot 8, main quota out). Streamcheck 1, 4-9, 17, 20, Main right. Main thumbnails still held (quota to 08:00 UTC).
+  End watch stopped 3 Thunder-Pistons, 15 Stars-Flames ~03:45, 4 Wild-Kings ~03:49, 9 Predators-Jets ~03:53, 1 America-Monterrey ~04:07 (~3 min after FT). Re-plans: nothing to start. At 04:31 live: main 5, 17, 20, Main (4); Extra 6, 7, 8 (3).
+  FOR THE 04:41 RUN: main quota back 08:00 UTC (then main thumbnails 5, 17, 20, Main).
+
 ## College basketball layout (23 Dec 2026)
 - Owner approved the demo ("switch it"): ncaab added to centerLeagues and settings "cbbTracker": true. College games use
   center.html (halves H1/H2, 7-foul bonus, 4 timeouts, story talks like the NBA) with the site's live-action court in the box:
