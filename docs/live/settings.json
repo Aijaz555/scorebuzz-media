@@ -162,6 +162,99 @@
     ]
    }
   },
+  "4": {
+   "league": "nba",
+   "event": "401910182",
+   "note": "New Orleans Pelicans vs Oklahoma City Thunder, 2026-12-24T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Pelicans have lost five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-23",
+       "a": "15-14"
+      },
+      {
+       "k": "West seed",
+       "h": "12th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "L5",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-8",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "WWLWL"
+      }
+     ],
+     "note": "Season series: OKC leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Five defeats in a row",
+     "can the Pelicans end it?"
+    ]
+   }
+  },
+  "5": {
+   "league": "ncaab",
+   "event": "401920577",
+   "note": "Seton Hall Pirates vs St. John's Red Storm, 2026-12-24T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Seton Hall have won nine in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-1",
+       "a": "11-2"
+      },
+      {
+       "k": "Big East seed",
+       "h": "1st",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "W9",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "WWWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Nine wins in a row",
+     "can the St. John's stop it?"
+    ]
+   }
+  },
   "6": {
    "league": "pwhl",
    "event": "401935397",
@@ -213,19 +306,6 @@
    "note": "NBA all games, Wednesday, December 23",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "8": {
-   "league": "sb1270",
-   "event": "7511332",
-   "note": "Waterhouse vs Humble Lions, 2026-12-24T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "12123",
-    "aid": "12111",
-    "fx": "",
-    "lg": "Jamaica Premier League"
-   }
-  },
   "9": {
    "league": "nba",
    "event": "401910176",
@@ -271,6 +351,55 @@
     "tag": "NBA",
     "headline": [
      "25-6 v 11-18"
+    ]
+   }
+  },
+  "10": {
+   "league": "nba",
+   "event": "401910180",
+   "note": "Memphis Grizzlies vs Toronto Raptors, 2026-12-24T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: MEM leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "20-11",
+       "a": "12-17"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLW",
+       "a": "LLWWL"
+      }
+     ],
+     "note": "Season series: MEM leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "MEM leads series 1-0"
     ]
    }
   },
@@ -564,6 +693,55 @@
     "headline": [
      "Meeting two",
      "CLE leads series 1-0"
+    ]
+   }
+  },
+  "18": {
+   "league": "nba",
+   "event": "401910181",
+   "note": "Milwaukee Bucks vs Minnesota Timberwolves, 2026-12-24T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Bucks have lost eight in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "5-26",
+       "a": "20-10"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "15th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "L8",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-8",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "WWLLL"
+      }
+     ],
+     "note": "Season series: MIN leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Eight defeats in a row",
+     "can the Bucks end it?"
     ]
    }
   }
