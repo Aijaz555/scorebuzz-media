@@ -75,50 +75,6 @@
     ]
    }
   },
-  "7": {
-   "league": "ncaab",
-   "event": "401926775",
-   "note": "USC Trojans vs Western Michigan Broncos, 2026-12-23T03:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "USC have won five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-1",
-       "a": "9-3"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "4th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "W5",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "WLLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Western Michigan stop it?"
-    ]
-   }
-  },
   "8": {
    "league": "nhl",
    "event": null,
