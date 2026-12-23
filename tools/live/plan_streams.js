@@ -253,7 +253,12 @@ async function games(extra) {
   const top = (g) => (g.league === 'nfl' || g.league === 'nhl' || must(g)) ? 1 : 0;
   // "streams": {"fill": [leagues]} (owner, 27 Nov 2026: cover every football league we have full data for; small games get
   // more views than big ones): these take only the slots nothing else wants, after every other league including the NBA
-  const fill = (g) => (g.board ? (g.rank === 'last' ? 1 : 0) : must(g) ? 0 : (cfg.fill || []).includes(g.league) ? 1 : 0);
+  // owner, 23 Dec 2026 ("check which streams got high views today on main, cover those on main"): streams.hot = the leagues
+  // whose streams get the most views (tools/live/yt_league_views.js, both channels). They rank with the main leagues (ahead of
+  // every other free-slot league), never wait behind the main-league reserve, and take a main place from an ordinary free-slot
+  // game that is not on air yet when main is full.
+  const HOT = new Set(cfg.hot || []);
+  const fill = (g) => (g.board ? (g.rank === 'last' ? 1 : 0) : must(g) ? 0 : HOT.has(g.league) ? 0 : (cfg.fill || []).includes(g.league) ? 1 : 0);
   // NBA ranks after the other main leagues (below); college basketball (22 Dec 2026, no longer a free-slot league) ranks with it,
   // after the NBA games by league order, so a busy college night never pushes NBA games off the main channel
   const LAST = (g) => (g.league === 'nba' || g.league === 'ncaab') ? 1 : 0;
@@ -364,7 +369,7 @@ async function games(extra) {
     // (streams.mainFirst) uses the main channel only if that still leaves a main place for every top-league game starting in
     // the 200 minutes after its own kick-off (streams.mainReserveMinutes), so an afternoon of secondary games can't push the evening's Champions League,
     // NBA or NHL games onto ScoreBuzz Extra.
-    const topLg = (lg) => !Array.isArray(cfg.mainFirst) || cfg.mainFirst.includes(lg);
+    const topLg = (lg) => !Array.isArray(cfg.mainFirst) || cfg.mainFirst.includes(lg) || HOT.has(lg);
     const reserve = () => {
       if (topLg(g.league) || must(g)) return 0;
       // a secondary game holds its slot until about 2 h after its kick-off, so count the top games that start before then (+1 h lead)
@@ -411,8 +416,9 @@ async function games(extra) {
     // at the cap, a game from the main leagues takes the place of a free-slot ("fill") stream: one that has not started yet
     // if there is one, else a running one (27 Nov 2026: fill games must never cost an NFL / NHL / NBA / top-league stream)
     if (occupied >= cfg.maxLive && !fill(g)) {
-      const cands = projects.filter((q) => !stopped.has(q.id) && !gone.has(q.id) && !MUST.has(`${getA(q.key)?.league}:${getA(q.key)?.event}`) && (((cfg.fill || []).includes(getA(q.key)?.league) && !getA(q.key)?.board) || getA(q.key)?.boardRank === 'last')
-        && (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0));
+      const cands = projects.filter((q) => !stopped.has(q.id) && !gone.has(q.id) && !MUST.has(`${getA(q.key)?.league}:${getA(q.key)?.event}`) && (((cfg.fill || []).includes(getA(q.key)?.league) && !HOT.has(getA(q.key)?.league) && !getA(q.key)?.board) || getA(q.key)?.boardRank === 'last')
+        && (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING' || q.liveStatus === 'SCHEDULED' || q.scheduledLivesCount > 0)
+        && !(HOT.has(g.league) && (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING')));      // a high-views league game never cuts a stream already on air
       const live = (q) => (q.liveStatus === 'LIVE' || q.liveStatus === 'PREPARING') ? 1 : 0;
       // 19 Dec 2026: only a stream whose place this game can really use gives way (the NHL board on main was stopped for an FCS
       // game that may not take a main place, so the game stayed "channels full" and the board was started again)
@@ -466,13 +472,13 @@ async function games(extra) {
     // owner, 22 Dec 2026 ("make sure to stream majority of USA events like college basketball on main channel"), streams.usMain:
     // a US-sport game that finds the main channel full takes the place of a secondary football (free-slot) game on main that is
     // NOT on air yet; that game is planned again and goes to ScoreBuzz Extra. Streams already on air are never cut.
-    if (cfg.usMain && isUS(g.league) && !g.board && MAIN && MAIN.max && chUsed(MAIN) >= MAIN.max) {
-      const q = onCh(MAIN).filter((x) => { const a = getA(x.key); return a && !a.board && !MUST.has(`${a.league}:${a.event}`) && !isUS(a.league) && (cfg.fill || []).includes(a.league)
+    if (((cfg.usMain && isUS(g.league)) || HOT.has(g.league)) && !g.board && MAIN && MAIN.max && chUsed(MAIN) >= MAIN.max) {
+      const q = onCh(MAIN).filter((x) => { const a = getA(x.key); return a && !a.board && !MUST.has(`${a.league}:${a.event}`) && !isUS(a.league) && !HOT.has(a.league) && (cfg.fill || []).includes(a.league)
         && !(x.liveStatus === 'LIVE' || x.liveStatus === 'PREPARING') && !restartIds().has(x.id); })
         .sort((x, y) => { const ax = all.get(`${getA(x.key).league}:${getA(x.key).event}`), ay = all.get(`${getA(y.key).league}:${getA(y.key).event}`); return new Date(ay?.start || 0) - new Date(ax?.start || 0); })[0];
       if (q) {
         const was = getA(q.key);
-        actions.push({ type: 'cancel', projectId: q.id, project: q.name, reason: `${was.note || was.league} (football, not on air yet) gives its main-channel place to ${g.league.toUpperCase()} ${g.matchup}` });
+        actions.push({ type: 'cancel', projectId: q.id, project: q.name, reason: `${was.note || was.league} (not on air yet) gives its main-channel place to ${HOT.has(g.league) ? 'high-views league ' : ''}${g.league.toUpperCase()} ${g.matchup}` });
         setA(q.key, null); gone.add(q.id); occupied--;
       }
     }

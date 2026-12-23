@@ -2689,3 +2689,8 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   End watch stopped 6 Ittihad Kalba-Bani Yas, 10 Hatta-United FC 14:51, 2 AS Marsa-Club Africain, 11 Nkana-Konkola, 13 Terengganu-Kuching City, 17 Kigezi HomeBoyz-Blacks Power, 20 Al Salt-Doqarah 15:04 (~3-4 min after FT). Re-plans: main 10 Majestic-ASFA Yennega (manual, 14:55), 2 OFI Crete-Asteras (manual, 15:05), 20 Al Hussein-Shabab Al Ordon 15:32:40, 17 Vllaznia-Vora 17:01:40; Extra 6 Al Ahli SC-Al Nassr 15:32, 11 Alanyaspor-Trabzon FK (manual, 15:05), 12 RDF-Sporting Cascades (manual, 15:05). Slot 13 left free (cap 16).
   Waitalerts: 10 Majestic (14:55), 1 Berkane-Widad Temara (15:01), 12 RDF + 11 Alanyaspor (15:06). Thumbnails 10, 1, 4, 2, 11, 12, 7, 6, 20 (~1-4 min), 14 (~5 min; 15:06 run's record push conflicted, records for 2, 11, 12 added by hand).
   FOR THE 15:41 RUN: hG backup go-live Extra 1 Berkane-Widad Temara and 11 Alanyaspor-Trabzon at 15:45 (KO 16:00); prechecks 14 USFAS Bamako-Real Bamako (starts 15:30, KO 16:00), 20, 6 (KO 16:00); 17 starts 17:01.
+- 23 Dec: streams.hot (owner: "check which streams got high views today on main, cover those on main"): leagues with the
+  best views per stream over the last 2 days on both channels (league_views.yml, DAYS=2) rank with the main leagues, skip the
+  main reserve, and take a place from an ordinary free-slot game that is NOT on air (never cut a live stream). Main-league
+  views were low (EPL 12, NBA 50, NHL 89 on main) while Tunisia L1, Malaysia, Liga Portugal 2, Emperor's Cup, Egypt, Saudi,
+  Turkish cup did 600-4,600. Refresh the list from league_views.yml every few days.

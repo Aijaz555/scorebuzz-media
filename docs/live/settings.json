@@ -1071,7 +1071,23 @@
   ],
   "manualSlots": [],
   "usMain": true,
-  "usMainNote": "Owner 22 Dec 2026: 'make sure to stream majority of USA events like college basketball on main channel'. US games keep main places (mainFirst reserve), college basketball (top 25) and PWHL are no longer free-slot leagues, and a US game that finds main full takes the place of a secondary football game on main that is not on air yet (that game goes to Extra). 23 Dec 2026 (owner: 'why we still stream on extra even when we have free slots available on main?'): college basketball/FCS/D2/PWHL no longer hold main places in advance (they did from 17:00 UTC, so football went to Extra with main half empty); a US game that finds main full still takes the place of a football game on main that is not on air yet."
+  "usMainNote": "Owner 22 Dec 2026: 'make sure to stream majority of USA events like college basketball on main channel'. US games keep main places (mainFirst reserve), college basketball (top 25) and PWHL are no longer free-slot leagues, and a US game that finds main full takes the place of a secondary football game on main that is not on air yet (that game goes to Extra). 23 Dec 2026 (owner: 'why we still stream on extra even when we have free slots available on main?'): college basketball/FCS/D2/PWHL no longer hold main places in advance (they did from 17:00 UTC, so football went to Extra with main half empty); a US game that finds main full still takes the place of a football game on main that is not on air yet.",
+  "hot": [
+   "sb1420",
+   "sb1302",
+   "sb1353",
+   "sb38029",
+   "sb1193",
+   "sb1415",
+   "sb1014",
+   "tur",
+   "sb1367",
+   "ksa",
+   "sb37961",
+   "sb1094",
+   "sb38458"
+  ],
+  "hotNote": "Owner 23 Dec 2026: 'check which streams got high views today on main, cover those on main'. Leagues averaging ~550+ views per stream over 21-23 Dec (league_views.yml, both channels): Tunisia Ligue 1, Malaysia Super League, Liga Portugal 2, Emperor's Cup, Egypt Premier League, Thai League 1, Frauen-Bundesliga, Turkish Super Lig, Saudi First Division, Saudi Pro League, Turkish Cup, Azerbaijan Premier League. Refresh from league_views.yml every few days. Also the Saudi Super Cup (Al Nassr / Al Hilal games)."
  },
  "gsScores": true,
  "story": true,
