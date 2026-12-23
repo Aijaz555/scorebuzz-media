@@ -26,19 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "sb1376",
-   "event": "7398145",
-   "note": "Alloa vs East Fife, 2026-12-23T19:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "15036",
-    "aid": "15066",
-    "fx": "4375550",
-    "lg": "Scotland League One"
-   }
-  },
   "2": {
    "league": "sb1270",
    "event": "7511331",
@@ -203,29 +190,16 @@
    }
   },
   "8": {
-   "league": "sb1376",
-   "event": "7398146",
-   "note": "Ross County vs Montrose, 2026-12-23T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "sb1270",
+   "event": "7511332",
+   "note": "Waterhouse vs Humble Lions, 2026-12-24T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain",
    "sb": {
-    "hid": "15114",
-    "aid": "15101",
-    "fx": "4375554",
-    "lg": "Scotland League One"
-   }
-  },
-  "9": {
-   "league": "sb1375",
-   "event": "7398150",
-   "note": "Stranraer vs Annan, 2026-12-23T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "15123",
-    "aid": "15037",
-    "fx": "4376111",
-    "lg": "Scotland League Two"
+    "hid": "12123",
+    "aid": "12111",
+    "fx": "",
+    "lg": "Jamaica Premier League"
    }
   },
   "10": {
@@ -239,19 +213,6 @@
     "aid": "14269",
     "fx": "4395182",
     "lg": "Liga Portugal 2"
-   }
-  },
-  "11": {
-   "league": "sb1375",
-   "event": "7398149",
-   "note": "Elgin City vs Forfar Athletic, 2026-12-23T19:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "15071",
-    "aid": "15073",
-    "fx": "4376108",
-    "lg": "Scotland League Two"
    }
   },
   "12": {
@@ -397,112 +358,6 @@
     "headline": [
      "Meeting two",
      "CLE leads series 1-0"
-    ]
-   }
-  },
-  "17": {
-   "league": "sco2",
-   "event": "401878500",
-   "note": "Ayr United vs Greenock Morton, 2026-12-23T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "angle": {
-    "tag": "Scottish Championship",
-    "strap": "8th v 9th in the Scottish Championship",
-    "mod": {
-     "type": "table",
-     "title": "Scottish Championship · as it stands",
-     "h": "248",
-     "a": "411",
-     "rows": [
-      {
-       "id": "247",
-       "n": "Partick",
-       "p": 19,
-       "gd": 18,
-       "gf": 30,
-       "pts": 41
-      },
-      {
-       "id": "265",
-       "n": "Dunfermline",
-       "p": 19,
-       "gd": 18,
-       "gf": 26,
-       "pts": 38
-      },
-      {
-       "id": "405",
-       "n": "Stenhousem'r",
-       "p": 19,
-       "gd": -3,
-       "gf": 22,
-       "pts": 32
-      },
-      {
-       "id": "259",
-       "n": "Livingston",
-       "p": 19,
-       "gd": 10,
-       "gf": 28,
-       "pts": 30
-      },
-      {
-       "id": "253",
-       "n": "Inverness CT",
-       "p": 19,
-       "gd": 3,
-       "gf": 26,
-       "pts": 27
-      },
-      {
-       "id": "249",
-       "n": "Raith",
-       "p": 19,
-       "gd": 4,
-       "gf": 25,
-       "pts": 26
-      },
-      {
-       "id": "252",
-       "n": "Arbroath",
-       "p": 19,
-       "gd": -12,
-       "gf": 18,
-       "pts": 23
-      },
-      {
-       "id": "248",
-       "n": "Ayr",
-       "p": 18,
-       "gd": -2,
-       "gf": 20,
-       "pts": 22
-      },
-      {
-       "id": "411",
-       "n": "Morton",
-       "p": 18,
-       "gd": -11,
-       "gf": 20,
-       "pts": 16
-      },
-      {
-       "id": "422",
-       "n": "Queen's Park",
-       "p": 19,
-       "gd": -25,
-       "gf": 11,
-       "pts": 8
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Scottish Championship",
-    "headline": [
-     "8th v 9th",
-     "6 points apart"
     ]
    }
   },
