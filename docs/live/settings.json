@@ -67,33 +67,6 @@
   }
  },
  "slots": {
-  "1": {
-   "league": "mexw",
-   "event": "401944636",
-   "note": "América vs Monterrey, 2026-12-23T02:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "angle": {
-    "tag": "Finals · 2nd leg",
-    "strap": "América (W) lead 4–2 on aggregate",
-    "mod": {
-     "type": "agg",
-     "title": "Finals · 2nd leg",
-     "first": "1st leg: Monterrey (W) 2–4 América (W)",
-     "base": [
-      4,
-      2
-     ]
-    }
-   },
-   "th": {
-    "tag": "Finals · 2nd leg",
-    "headline": [
-     "América (W) lead 4–2",
-     "can Monterrey (W) turn it round?"
-    ]
-   }
-  },
   "5": {
    "league": "ncaaf",
    "event": "401874411",
