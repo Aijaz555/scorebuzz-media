@@ -119,6 +119,48 @@
    "note": "NBA all games, Tuesday, December 22",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "3": {
+   "league": "nba",
+   "event": "401910170",
+   "note": "Oklahoma City Thunder vs Detroit Pistons, 2026-12-23T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Thunder 15-13, Pistons 16-12",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-13",
+       "a": "16-12"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "4-6"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "16-12 v 15-13"
+    ]
+   }
+  },
   "4": {
    "league": "nhl",
    "event": "401892991",
@@ -402,50 +444,6 @@
     "headline": [
      "18-15-5 v 19-10-7",
      "9th v 5th in the West"
-    ]
-   }
-  },
-  "14": {
-   "league": "ncaab",
-   "event": "401916295",
-   "note": "Indiana Hoosiers vs Fairleigh Dickinson Knights, 2026-12-23T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Indiana have won 13 in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-0",
-       "a": "8-5"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W13",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "WWLWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "13 wins in a row",
-     "can the Fairleigh Dickinson stop it?"
     ]
    }
   },
