@@ -316,6 +316,15 @@
     ]
    }
   },
+  "8": {
+   "league": "nhl",
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Tuesday, December 22",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
   "9": {
    "league": "nhl",
    "event": "401892989",
@@ -458,55 +467,6 @@
     "headline": [
      "Meeting two",
      "ANA leads series 1-0"
-    ]
-   }
-  },
-  "18": {
-   "league": "nhl",
-   "event": "401892985",
-   "note": "New York Rangers vs New Jersey Devils, 2026-12-23T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: NJ leads series 2-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-16-3",
-       "a": "27-10-0"
-      },
-      {
-       "k": "East seed",
-       "h": "10th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-4-2",
-       "a": "8-2-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLLL",
-       "a": "WLWWL"
-      }
-     ],
-     "note": "Season series: NJ leads series 2-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting four",
-     "NJ leads series 2-1"
     ]
    }
   },
