@@ -103,6 +103,7 @@ const LEAGUES = {
   kingscup: { path: 'soccer/ksa.kings.cup', label: 'SAUDI KING\'S CUP', name: 'Saudi King\'s Cup', sport: 'football', periods: 2, soccer: true },
   copaarg: { path: 'soccer/arg.copa', label: 'COPA ARGENTINA', name: 'Copa Argentina', sport: 'football', periods: 2, soccer: true },
   copacol: { path: 'soccer/col.copa', label: 'COPA COLOMBIA', name: 'Copa Colombia', sport: 'football', periods: 2, soccer: true },
+  reina: { path: 'soccer/esp.copa_de_la_reina', label: 'COPA DE LA REINA', name: 'Copa de la Reina', sport: 'football', periods: 2, soccer: true, women: true },
   copachi: { path: 'soccer/chi.copa_chi', label: 'COPA CHILE', name: 'Copa Chile', sport: 'football', periods: 2, soccer: true },
   efltrophy: { path: 'soccer/eng.trophy', label: 'EFL TROPHY', name: 'EFL Trophy', sport: 'football', periods: 2, soccer: true },
   supercoppa: { path: 'soccer/ita.super_cup', label: 'SUPERCOPPA ITALIANA', name: 'Supercoppa Italiana', sport: 'football', periods: 2, soccer: true },
