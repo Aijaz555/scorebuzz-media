@@ -53,28 +53,28 @@
    }
   },
   "6": {
-   "league": "sb1096",
-   "event": "7385862",
-   "note": "Baku Sporting vs Gancabasar, 2026-12-24T10:00:00Z",
+   "league": "sb1415",
+   "event": "7504422",
+   "note": "Lamphun Warrior vs Ratchaburi, 2026-12-24T12:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
    "sb": {
-    "hid": "39328",
-    "aid": "39326",
-    "fx": "4449007",
-    "lg": "Football"
+    "hid": "31041",
+    "aid": "20411",
+    "fx": "4416669",
+    "lg": "Thai League 1"
    }
   },
   "7": {
-   "league": "sb1096",
-   "event": "7385863",
-   "note": "Karvan vs Sabail, 2026-12-24T10:00:00Z",
+   "league": "sb37961",
+   "event": "7460815",
+   "note": "Keciorengucu vs Kocaelispor, 2026-12-24T12:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
    "sb": {
-    "hid": "6576",
-    "aid": "26345",
-    "fx": "4449008",
+    "hid": "17063",
+    "aid": "17066",
+    "fx": "4472660",
     "lg": "Football"
    }
   },
@@ -89,6 +89,45 @@
     "aid": "16853",
     "fx": "4416668",
     "lg": "Thai League 1"
+   }
+  },
+  "9": {
+   "league": "sb1096",
+   "event": "7385862",
+   "note": "Baku Sporting vs Gancabasar, 2026-12-24T10:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "39328",
+    "aid": "39326",
+    "fx": "4449007",
+    "lg": "Football"
+   }
+  },
+  "14": {
+   "league": "sb1275",
+   "event": "7374002",
+   "note": "Al Jazeera Amman vs Al Arabi Irbid, 2026-12-24T12:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "12199",
+    "aid": "12200",
+    "fx": "4467835",
+    "lg": "Jordan Premier League"
+   }
+  },
+  "15": {
+   "league": "sb1096",
+   "event": "7385863",
+   "note": "Karvan vs Sabail, 2026-12-24T10:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "6576",
+    "aid": "26345",
+    "fx": "4449008",
+    "lg": "Football"
    }
   }
  },
