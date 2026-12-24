@@ -82,6 +82,49 @@
     "lg": "Jamaica Premier League"
    }
   },
+  "3": {
+   "league": "ncaaf",
+   "event": "401874416",
+   "note": "UNLV Rebels vs San Diego State Aztecs, 2026-12-25T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "NCAAF",
+    "strap": "UNLV 8-4, San Diego State 6-7",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-4",
+       "a": "6-7"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "L2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWW",
+       "a": "WWWLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NCAAF",
+    "headline": [
+     "6-7 v 8-4"
+    ]
+   }
+  },
   "4": {
    "league": "sb1270",
    "event": "7511335",
