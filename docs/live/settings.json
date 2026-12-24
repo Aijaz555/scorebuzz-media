@@ -26,49 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "3": {
-   "league": "ncaaf",
-   "event": "401874414",
-   "note": "New Mexico Lobos vs Liberty Flames, 2026-12-24T02:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "New Mexico 11-2, Liberty 11-2",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-2",
-       "a": "11-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "WWWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "11-2 v 11-2"
-    ]
-   }
-  },
   "6": {
    "league": "nba",
    "event": "401910186",
@@ -126,55 +83,6 @@
    "boardRank": "nba",
    "note": "NBA all games, Wednesday, December 23",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "13": {
-   "league": "nba",
-   "event": "401910185",
-   "note": "Sacramento Kings vs Dallas Mavericks, 2026-12-24T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: SAC leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "4-24",
-       "a": "17-11"
-      },
-      {
-       "k": "West seed",
-       "h": "15th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-8",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLL",
-       "a": "WWLWW"
-      }
-     ],
-     "note": "Season series: SAC leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "SAC leads series 1-0"
-    ]
-   }
   }
  },
  "fit": {
