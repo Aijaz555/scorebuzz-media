@@ -26,6 +26,45 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "sb1431",
+   "event": "7397335",
+   "note": "Al Nasr vs Khorfakkan, 2026-12-24T12:50:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "17240",
+    "aid": "17239",
+    "fx": "4461390",
+    "lg": "UAE Pro League"
+   }
+  },
+  "2": {
+   "league": "sb1455",
+   "event": "7511197",
+   "note": "Makeni All Stars vs Trident, 2026-12-24T13:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "45019",
+    "aid": "38568",
+    "fx": "4448791",
+    "lg": "Zambia Super League"
+   }
+  },
+  "3": {
+   "league": "sb18869",
+   "event": "7499134",
+   "note": "Al Nasr vs WE SC, 2026-12-24T12:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "8944",
+    "aid": "8931",
+    "fx": "4415418",
+    "lg": "Egypt Division 2 A"
+   }
+  },
   "4": {
    "league": "sb1252",
    "event": "7510542",
@@ -104,6 +143,19 @@
     "lg": "Football"
    }
   },
+  "10": {
+   "league": "sb18869",
+   "event": "7487849",
+   "note": "El Entag El Harby vs Masar, 2026-12-24T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "8900",
+    "aid": "41676",
+    "fx": "4415413",
+    "lg": "Egypt Division 2 A"
+   }
+  },
   "14": {
    "league": "sb1275",
    "event": "7374002",
@@ -128,6 +180,32 @@
     "aid": "26345",
     "fx": "4449008",
     "lg": "Football"
+   }
+  },
+  "17": {
+   "league": "sb1420",
+   "event": "7397850",
+   "note": "Olympique Beja vs CS Sfaxien, 2026-12-24T13:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "16945",
+    "aid": "16927",
+    "fx": "4429492",
+    "lg": "Tunisia Ligue Professionnelle 1"
+   }
+  },
+  "20": {
+   "league": "sb2024",
+   "event": "7511186",
+   "note": "Al Kahraba vs Al Mosul, 2026-12-24T13:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "11523",
+    "aid": "42783",
+    "fx": "4447008",
+    "lg": "Iraq Stars League"
    }
   }
  },
