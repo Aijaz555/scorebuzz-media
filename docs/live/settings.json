@@ -26,53 +26,17 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "6": {
-   "league": "nba",
-   "event": "401910186",
-   "note": "LA Clippers vs Golden State Warriors, 2026-12-24T03:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Clippers have lost eight in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "5-23",
-       "a": "15-14"
-      },
-      {
-       "k": "West seed",
-       "h": "14th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "L8",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "1-9",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLL",
-       "a": "LLLWL"
-      }
-     ],
-     "note": "Season series: GS leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Eight defeats in a row",
-     "can the Clippers end it?"
-    ]
+  "4": {
+   "league": "sb1252",
+   "event": "7510542",
+   "note": "Borneo vs Arema FC, 2026-12-24T08:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "23241",
+    "aid": "21774",
+    "fx": "4441671",
+    "lg": "Indonesia Super League"
    }
   },
   "7": {
