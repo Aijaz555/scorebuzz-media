@@ -643,53 +643,11 @@
    }
   },
   "15": {
-   "league": "nba",
-   "event": "401910178",
-   "note": "New York Knicks vs Utah Jazz, 2026-12-24T00:30:00Z",
+   "league": "crc",
+   "event": "401915250",
+   "note": "Alajuelense vs Cartaginés, 2026-12-24T02:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Jazz have lost five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-14",
-       "a": "7-23"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "7th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L5"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLL",
-       "a": "LLLLL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Five defeats in a row",
-     "can the Jazz end it?"
-    ]
-   }
+   "tt": "plain"
   },
   "18": {
    "league": "nba",
