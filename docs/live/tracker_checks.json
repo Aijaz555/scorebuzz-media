@@ -1,14 +1,4 @@
 {
- "401910017": {
-  "slot": "4",
-  "league": "nba",
-  "game": "Lakers v Jazz",
-  "url": "https://scorebuzz.net/basketball/nba/lakers-vs-jazz-401910017/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 66)",
-  "at": "2026-11-19T05:00:07+00:00"
- },
  "401892741": {
   "slot": "5",
   "league": "nhl",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 75)",
   "at": "2026-12-24T02:17:05+00:00"
+ },
+ "401910183": {
+  "slot": "8",
+  "league": "nba",
+  "game": "Suns v Pacers",
+  "url": "https://scorebuzz.net/basketball/nba/suns-vs-pacers-401910183/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 84)",
+  "at": "2026-12-24T02:33:17+00:00"
  }
 }
