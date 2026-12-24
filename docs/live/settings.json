@@ -255,44 +255,51 @@
    }
   },
   "6": {
-   "league": "pwhl",
-   "event": "401935397",
-   "note": "Ottawa Charge vs Detroit Clutch, 2026-12-24T00:00:00Z",
+   "league": "nba",
+   "event": "401910186",
+   "note": "LA Clippers vs Golden State Warriors, 2026-12-24T03:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "PWHL",
-    "strap": "Ottawa Charge , Detroit Clutch ",
+    "tag": "Losing run",
+    "strap": "Clippers have lost eight in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "",
-       "a": ""
+       "h": "5-23",
+       "a": "15-14"
       },
       {
-       "k": "Conf. seed",
-       "h": "0th",
-       "a": "0th"
+       "k": "West seed",
+       "h": "14th",
+       "a": "10th"
       },
       {
        "k": "Streak",
-       "h": "L1",
-       "a": "W2"
+       "h": "L8",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "1-9",
+       "a": "5-5"
       },
       {
        "k": "Last 5",
-       "h": "LLWWL",
-       "a": "LLLWW"
+       "h": "LLLLL",
+       "a": "LLLWL"
       }
-     ]
+     ],
+     "note": "Season series: GS leads series 2-0"
     }
    },
    "th": {
-    "tag": "PWHL",
+    "tag": "Losing run",
     "headline": [
-     " v "
+     "Eight defeats in a row",
+     "can the Clippers end it?"
     ]
    }
   },
