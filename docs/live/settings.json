@@ -355,54 +355,6 @@
     ]
    }
   },
-  "9": {
-   "league": "nba",
-   "event": "401910176",
-   "note": "Brooklyn Nets vs San Antonio Spurs, 2026-12-24T00:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Nets 11-18, Spurs 25-6",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-18",
-       "a": "25-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "12th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLWW",
-       "a": "WWLWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "25-6 v 11-18"
-    ]
-   }
-  },
   "10": {
    "league": "nba",
    "event": "401910180",
