@@ -593,51 +593,45 @@
    }
   },
   "14": {
-   "league": "nba",
-   "event": "401910177",
-   "note": "Miami Heat vs Chicago Bulls, 2026-12-24T00:30:00Z",
+   "league": "pwhl",
+   "event": "401935448",
+   "note": "Seattle Torrent vs Boston Fleet, 2026-12-24T03:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: MIA leads series 2-0",
+    "tag": "Winning run",
+    "strap": "Boston Fleet have won four in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "20-9",
-       "a": "12-17"
+       "h": "",
+       "a": ""
       },
       {
-       "k": "East seed",
-       "h": "2nd",
-       "a": "10th"
+       "k": "Conf. seed",
+       "h": "0th",
+       "a": "0th"
       },
       {
        "k": "Streak",
        "h": "W3",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "8-2",
-       "a": "5-5"
+       "a": "W4"
       },
       {
        "k": "Last 5",
        "h": "WLWWW",
-       "a": "LWWLL"
+       "a": "LWWWW"
       }
-     ],
-     "note": "Season series: MIA leads series 2-0"
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "Winning run",
     "headline": [
-     "Meeting three",
-     "MIA leads series 2-0"
+     "Four wins in a row",
+     "can the Seattle Torrent stop it?"
     ]
    }
   },
