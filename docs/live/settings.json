@@ -26,49 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "ncaaf",
-   "event": "401915245",
-   "note": "Oregon State Beavers vs Stanford Cardinal, 2026-12-24T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "Oregon State 7-5, Stanford 7-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-5",
-       "a": "7-5"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "4th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWW",
-       "a": "WLWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "7-5 v 7-5"
-    ]
-   }
-  },
   "3": {
    "league": "ncaaf",
    "event": "401874414",
