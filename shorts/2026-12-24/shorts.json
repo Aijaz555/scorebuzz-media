@@ -498,6 +498,100 @@
   "fbtext": "🧠 James Harden is now 10th on the NBA's all-time assists list.\n\nHis fifth assist against the Wizards took him past Isiah Thomas, and he finished on 9,068. Only Harden and LeBron are in the all-time top 10 for both points and assists.\n\nCan he reach the top 5? 👇\n\n#JamesHarden #NBA #Cavs #Reels"
  },
  {
+  "id": "s05-bowls",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "hype",
+  "venue": "Snapdragon Stadium",
+  "fb": "2026-12-25T02:30:00",
+  "thumb": {
+   "kicker": "Bowl season",
+   "big": "50",
+   "hook": "Stanford *roll* on",
+   "sticker": "BOWLS",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "College football · bowl season",
+    "title": "Stanford dropped 50 in a bowl game",
+    "sub": "Poinsettia Bowl, San Diego"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "Poinsettia Bowl",
+    "home": "Oregon State",
+    "homeAbbr": "ORST",
+    "homeScore": 35,
+    "away": "Stanford",
+    "awayAbbr": "STAN",
+    "awayScore": 50,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+    "note": "Micah Ford 3 TDs · Davis Warren 349 passing yards"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Stanford history",
+    "title": "First 50-point bowl game ever",
+    "sub": "Emmet Kenney kicked a bowl-record five field goals. First winning season since 2020."
+   },
+   {
+    "type": "list",
+    "dur": 4.8,
+    "label": "Wednesday's other bowls",
+    "title": "Final scores",
+    "rows": [
+     [
+      "New Orleans",
+      "Louisiana 31",
+      "Jax State 25"
+     ],
+     [
+      "Armed Forces",
+      "Air Force 31",
+      "UTSA 7"
+     ],
+     [
+      "Frisco",
+      "New Mexico 34",
+      "Liberty 20"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 4.0,
+    "label": "Christmas Eve bowls (ET)",
+    "title": "Next up",
+    "rows": [
+     [
+      "2:30pm",
+      "Wyoming v Tulane",
+      "New Mexico Bowl"
+     ],
+     [
+      "7:00pm",
+      "San Diego State v UNLV",
+      "Hawaii Bowl"
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best bowl so far?",
+    "sub": "Comment below 👇"
+   }
+  ],
+  "fbtext": "🏈 Stanford scored 50 in a bowl game for the first time ever.\n\nMicah Ford had three touchdowns, Davis Warren threw for 349 yards and Emmet Kenney kicked a bowl-record five field goals in a 50–35 Poinsettia Bowl win over Oregon State. Also on Wednesday: Louisiana 31–25 Jacksonville State, Air Force 31–7 UTSA and New Mexico 34–20 Liberty.\n\nBest bowl game so far? 👇\n\n#CollegeFootball #Stanford #BowlSeason #Reels"
+ },
+ {
   "id": "s06-ev-bears-packers",
   "sport": "nfl",
   "league": "nfl",
@@ -673,5 +767,228 @@
    }
   ],
   "fbtext": "☘️ Ten straight wins for the Celtics, and this one needed overtime.\n\nJayson Tatum scored 26, five of them in OT, as Boston beat Portland 107–104. The Celtics are 22–8 and host the Heat on Christmas Day at 2:30pm ET.\n\nDoes the streak hit 11? 👇\n\n#Celtics #NBA #Tatum #Reels"
+ },
+ {
+  "id": "s08-nba-board",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2026-12-24T21:00:00",
+  "thumb": {
+   "kicker": "NBA Wednesday",
+   "big": "143",
+   "hook": "Bulls *blow out* Miami",
+   "sticker": "RESULTS",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 22.4,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "NBA · Wednesday",
+    "title": "Final scores",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Hawks",
+      "homeAbbr": "ATL",
+      "hs": 129,
+      "away": "Pistons",
+      "awayAbbr": "DET",
+      "as": 102,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+     },
+     {
+      "home": "Wizards",
+      "homeAbbr": "WSH",
+      "hs": 112,
+      "away": "Cavaliers",
+      "awayAbbr": "CLE",
+      "as": 125,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+     },
+     {
+      "home": "Celtics",
+      "homeAbbr": "BOS",
+      "hs": 107,
+      "away": "Trail Blazers",
+      "awayAbbr": "POR",
+      "as": 104,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "note": "OT"
+     },
+     {
+      "home": "Nets",
+      "homeAbbr": "BKN",
+      "hs": 90,
+      "away": "Spurs",
+      "awayAbbr": "SA",
+      "as": 94,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+     },
+     {
+      "home": "Heat",
+      "homeAbbr": "MIA",
+      "hs": 110,
+      "away": "Bulls",
+      "awayAbbr": "CHI",
+      "as": 143,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+     },
+     {
+      "home": "Knicks",
+      "homeAbbr": "NY",
+      "hs": 114,
+      "away": "Jazz",
+      "awayAbbr": "UTAH",
+      "as": 127,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+     },
+     {
+      "home": "76ers",
+      "homeAbbr": "PHI",
+      "hs": 97,
+      "away": "Rockets",
+      "awayAbbr": "HOU",
+      "as": 124,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+     },
+     {
+      "home": "Bucks",
+      "homeAbbr": "MIL",
+      "hs": 96,
+      "away": "Timberwolves",
+      "awayAbbr": "MIN",
+      "as": 104,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+     },
+     {
+      "home": "Pelicans",
+      "homeAbbr": "NO",
+      "hs": 98,
+      "away": "Thunder",
+      "awayAbbr": "OKC",
+      "as": 108,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+     },
+     {
+      "home": "Suns",
+      "homeAbbr": "PHX",
+      "hs": 82,
+      "away": "Pacers",
+      "awayAbbr": "IND",
+      "as": 111,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+     },
+     {
+      "home": "Lakers",
+      "homeAbbr": "LAL",
+      "hs": 110,
+      "away": "Nuggets",
+      "awayAbbr": "DEN",
+      "as": 132,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best result of the night?",
+    "sub": "Comment below 👇"
+   }
+  ],
+  "fbtext": "🏀 Wednesday's NBA scores before the Christmas break.\n\nThe Bulls scored 143 in Miami, the Jazz won at Madison Square Garden, Houston routed the Sixers, Denver won by 22 at the Lakers and Boston made it 10 straight in overtime.\n\nBest result of the night? 👇\n\n#NBA #Bulls #Celtics #Reels"
+ },
+ {
+  "id": "s09-nba-christmas",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "anthem",
+  "venue": "Madison Square Garden",
+  "fb": "2026-12-25T09:00:00",
+  "thumb": {
+   "kicker": "NBA Christmas Day",
+   "big": "5",
+   "hook": "games, one *rematch*",
+   "sticker": "XMAS",
+   "emoji": "🎄"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NBA · Christmas Day",
+    "title": "The Finals rematch opens Christmas",
+    "sub": "Spurs at Knicks, 12pm ET"
+   },
+   {
+    "type": "text",
+    "dur": 4.0,
+    "label": "Christmas Day · Madison Square Garden",
+    "title": "Spurs (26–6) at Knicks (15–15)",
+    "sub": "The Knicks beat the Spurs in five games in June"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Form check",
+    "title": "Knicks: lost 9 of their last 12",
+    "sub": "The Spurs have won 26 of 32"
+   },
+   {
+    "type": "list",
+    "dur": 5.2,
+    "label": "Christmas Day (ET)",
+    "title": "All five games",
+    "rows": [
+     [
+      "12:00pm",
+      "Spurs at Knicks",
+      "ABC/ESPN"
+     ],
+     [
+      "2:30pm",
+      "Heat at Celtics",
+      "ABC/ESPN"
+     ],
+     [
+      "5:00pm",
+      "76ers at Lakers",
+      "ABC/ESPN"
+     ],
+     [
+      "8:00pm",
+      "Thunder at Wolves",
+      "ABC/ESPN"
+     ],
+     [
+      "10:30pm",
+      "Nuggets at Warriors",
+      "ABC/ESPN"
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Which game are you watching?",
+    "sub": "Tell us in the comments"
+   }
+  ],
+  "fbtext": "🎄 NBA Christmas Day starts with the Finals rematch: Spurs at Knicks, 12pm ET.\n\nNew York beat San Antonio in five games in June, but the Knicks (15–15) have lost nine of their last 12 and the Spurs are 26–6. Then it's Heat at Celtics, 76ers at Lakers, Thunder at Wolves and Nuggets at Warriors.\n\nWhich game are you watching? 👇\n\n#NBAXmas #Knicks #Spurs #Reels"
  }
 ]
