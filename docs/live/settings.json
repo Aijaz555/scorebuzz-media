@@ -124,6 +124,48 @@
      "6-7 v 8-4"
     ]
    }
+  },
+  "10": {
+   "league": "nfl",
+   "event": "401873140",
+   "note": "Philadelphia Eagles vs Houston Texans, 2026-12-25T01:15:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Eagles 4-10, Texans 5-9",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "4-10",
+       "a": "5-9"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "16th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "L3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLL",
+       "a": "WWLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "5-9 v 4-10"
+    ]
+   }
   }
  },
  "fit": {
