@@ -69,55 +69,6 @@
     ]
    }
   },
-  "2": {
-   "league": "nba",
-   "event": "401910179",
-   "note": "Philadelphia 76ers vs Houston Rockets, 2026-12-24T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: HOU leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-10",
-       "a": "21-8"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWL",
-       "a": "LLWWL"
-      }
-     ],
-     "note": "Season series: HOU leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "HOU leads series 1-0"
-    ]
-   }
-  },
   "3": {
    "league": "ncaaf",
    "event": "401874414",
