@@ -39,14 +39,44 @@
     "lg": "Indonesia Super League"
    }
   },
+  "5": {
+   "league": "sb37961",
+   "event": "7460810",
+   "note": "Gaziantep vs Balikesirspor, 2026-12-24T10:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "17031",
+    "aid": "16987",
+    "fx": "4472656",
+    "lg": "Football"
+   }
+  },
+  "6": {
+   "league": "sb1096",
+   "event": "7385862",
+   "note": "Baku Sporting vs Gancabasar, 2026-12-24T10:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "39328",
+    "aid": "39326",
+    "fx": "4449007",
+    "lg": "Football"
+   }
+  },
   "7": {
-   "league": "nba",
-   "event": null,
-   "multi": "nba",
-   "board": "nba",
-   "boardRank": "nba",
-   "note": "NBA all games, Wednesday, December 23",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "sb1096",
+   "event": "7385863",
+   "note": "Karvan vs Sabail, 2026-12-24T10:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "6576",
+    "aid": "26345",
+    "fx": "4449008",
+    "lg": "Football"
+   }
   }
  },
  "fit": {
