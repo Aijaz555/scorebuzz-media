@@ -1,14 +1,4 @@
 {
- "401892742": {
-  "slot": "7",
-  "league": "nhl",
-  "game": "Maple Leafs v Kings",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/maple-leafs-vs-kings-401892742/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 83)",
-  "at": "2026-11-20T02:54:31+00:00"
- },
  "401910021": {
   "slot": "4",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 75)",
   "at": "2026-12-25T21:51:38+00:00"
+ },
+ "401909099": {
+  "slot": "3",
+  "league": "nba",
+  "game": "Lakers v 76ers",
+  "url": "https://scorebuzz.net/basketball/nba/lakers-vs-76ers-401909099/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 82)",
+  "at": "2026-12-25T22:15:46+00:00"
  }
 }
