@@ -117,6 +117,54 @@
     ]
    }
   },
+  "3": {
+   "league": "nba",
+   "event": "401909099",
+   "note": "Los Angeles Lakers vs Philadelphia 76ers, 2026-12-25T22:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Lakers 23-7, 76ers 19-11",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "23-7",
+       "a": "19-11"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "2nd",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "3-7"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "LLWLL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "19-11 v 23-7"
+    ]
+   }
+  },
   "6": {
    "league": "nba",
    "event": null,
