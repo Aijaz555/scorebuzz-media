@@ -77,6 +77,58 @@
     "fx": "",
     "lg": "Myanmar M League"
    }
+  },
+  "8": {
+   "league": "sb1096",
+   "event": "7385864",
+   "note": "Zaqatala vs Sahdag Qusar, 2026-12-25T10:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "25027",
+    "aid": "6565",
+    "fx": "4449011",
+    "lg": "Football"
+   }
+  },
+  "9": {
+   "league": "sb37867",
+   "event": "7508237",
+   "note": "M. Kiryat Ata-Bialik vs Nahariya, 2026-12-25T09:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "37292",
+    "aid": "30266",
+    "fx": "4439512",
+    "lg": "Israel Liga Alef North"
+   }
+  },
+  "14": {
+   "league": "sb37868",
+   "event": "7503169",
+   "note": "H. Marmorek vs Jerusalem FC, 2026-12-25T10:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "11663",
+    "aid": "35538",
+    "fx": "4439813",
+    "lg": "Football"
+   }
+  },
+  "15": {
+   "league": "sb37868",
+   "event": "7511097",
+   "note": "Nordia Jerusalem vs Hapoel Sderot, 2026-12-25T10:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "28256",
+    "aid": "30400",
+    "fx": "4439816",
+    "lg": "Football"
+   }
   }
  },
  "fit": {
