@@ -2785,3 +2785,4 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   FOR THE 01:41 RUN: end watch main 3 UNLV-San Diego State and main 10 Eagles-Texans.
 - 25 Dec 2026 01:42 UTC run: 1b DUE 3, 10 (both already live since 23:49 / 01:00: no workflow). Planner: nothing to do. Streamcheck 3 UNLV-San Diego State, 10 Eagles-Texans right (custom thumbnails). No ends by 02:31; live: main 3, main 10; Extra 0.
   FOR THE 02:41 RUN: end watch main 3 UNLV-San Diego State and main 10 Eagles-Texans.
+- 25 Dec 2026 03:42 UTC run: 1b DUE 10 -> yt_golive 03:42: no waiting broadcast (main 10 Eagles-Texans live since 01:00). Planner: nothing to do. Streamcheck 10 right (custom thumbnail). End watch stopped main 10 Eagles-Texans 04:20 (~3 min after the final); re-plan: no new games. Live at the end: none (main 0, Extra 0). Local main had stale unpushed commits from 24 Dec 15:36 (superseded): reset to origin/main.
