@@ -69,54 +69,6 @@
     ]
    }
   },
-  "2": {
-   "league": "nba",
-   "event": "401909098",
-   "note": "Boston Celtics vs Miami Heat, 2026-12-25T19:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Celtics have won ten in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "22-8",
-       "a": "20-10"
-      },
-      {
-       "k": "East seed",
-       "h": "1st",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W10",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "10-0",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LWWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Ten wins in a row",
-     "can the Heat stop it?"
-    ]
-   }
-  },
   "3": {
    "league": "nba",
    "event": "401909099",
@@ -173,19 +125,6 @@
    "boardRank": "nba",
    "note": "NBA all games, Friday, December 25",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "8": {
-   "league": "sb2491",
-   "event": "7524756",
-   "note": "Gendrim vs Nouakchott King's, 2026-12-25T19:50:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "37532",
-    "aid": "26965",
-    "fx": "4479274",
-    "lg": "Football"
-   }
   }
  },
  "fit": {
