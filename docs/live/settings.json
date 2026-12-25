@@ -25,7 +25,60 @@
  ],
  "top25": 15,
  "pin": null,
- "slots": {},
+ "slots": {
+  "4": {
+   "league": "sb1098",
+   "event": "7433676",
+   "note": "Dhaka Wanderers vs Bangladesh Police, 2026-12-25T08:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "41613",
+    "aid": "32370",
+    "fx": "4458398",
+    "lg": "Bangladesh Football League"
+   }
+  },
+  "5": {
+   "league": "sb1098",
+   "event": "7431895",
+   "note": "Mohammedan vs Chattogram, 2026-12-25T08:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "6644",
+    "aid": "45203",
+    "fx": "4458402",
+    "lg": "Bangladesh Football League"
+   }
+  },
+  "6": {
+   "league": "sb1098",
+   "event": "7431896",
+   "note": "PWD Sports Club vs Bashundara Kings, 2026-12-25T08:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "43458",
+    "aid": "30664",
+    "fx": "4458399",
+    "lg": "Bangladesh Football League"
+   }
+  },
+  "7": {
+   "league": "sb19255",
+   "event": "7335660",
+   "note": "Ayeyawady vs Shan Utd, 2026-12-25T09:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "20130",
+    "aid": "13147",
+    "fx": "",
+    "lg": "Myanmar M League"
+   }
+  }
+ },
  "fit": {
   "win": true,
   "fit": "fill"
