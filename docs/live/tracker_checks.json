@@ -1,24 +1,4 @@
 {
- "401910015": {
-  "slot": "14",
-  "league": "nba",
-  "game": "Nuggets v Celtics",
-  "url": "https://scorebuzz.net/basketball/nba/nuggets-vs-celtics-401910015/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 66)",
-  "at": "2026-11-19T05:00:16+00:00"
- },
- "401892744": {
-  "slot": "2",
-  "league": "nhl",
-  "game": "Lightning v Oilers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/lightning-vs-oilers-401892744/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 83)",
-  "at": "2026-11-20T02:54:27+00:00"
- },
  "401892742": {
   "slot": "7",
   "league": "nhl",
@@ -2998,5 +2978,25 @@
   "status": "ok",
   "reason": "ok (contrast 62)",
   "at": "2026-12-25T17:13:31+00:00"
+ },
+ "401873142": {
+  "slot": "1",
+  "league": "nfl",
+  "game": "Broncos v Bills",
+  "url": "https://scorebuzz.net/american-football/nfl/broncos-vs-bills-401873142/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 60)",
+  "at": "2026-12-25T21:51:33+00:00"
+ },
+ "401909098": {
+  "slot": "2",
+  "league": "nba",
+  "game": "Celtics v Heat",
+  "url": "https://scorebuzz.net/basketball/nba/celtics-vs-heat-401909098/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 75)",
+  "at": "2026-12-25T21:51:38+00:00"
  }
 }
