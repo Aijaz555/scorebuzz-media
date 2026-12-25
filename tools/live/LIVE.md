@@ -2781,3 +2781,5 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   FOR THE 23:41 RUN: backup go-live main 3 at 23:45 (KO 00:00); waitalert + thumbnail main 10 Eagles-Texans (~00:20); backup go-live 10 at 01:00.
 - 24 Dec 2026 23:42 UTC run: 1b nothing due. Planner: main 4 Al Nasr-WE SC (Egypt Div 2 A) scheduled again 25 Dec 12:01:20 (it was cancelled at 21:05 as STATUS_FULL_TIME; watch whether the feed marks it full time again). yt_golive 23:45 WENT LIVE main 3 UNLV-San Diego State (~23:49, KO 00:00). No streams to check, no ends. Waitalert main 10 Eagles-Texans 00:20 + thumbnail (~2 min).
   FOR THE 00:41 RUN: backup go-live main 10 Eagles-Texans at 01:00 (KO 01:15); end watch main 3 UNLV-San Diego State.
+- 25 Dec 2026 00:41 UTC run: 1b DUE 3 → yt_golive: no waiting broadcast (main 3 UNLV-San Diego State already live). Planner: nothing to do. yt_golive 01:00 WENT LIVE main 10 Eagles-Texans (KO 01:15). End watch 01:06: feed marked main 4 Al Nasr-WE SC full time again → re-plan cancelled its 12:01 schedule. Live at the end: main 3, main 10; Extra 0.
+  FOR THE 01:41 RUN: end watch main 3 UNLV-San Diego State and main 10 Eagles-Texans.
