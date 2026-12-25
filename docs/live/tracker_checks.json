@@ -2969,16 +2969,6 @@
   "reason": "ok (contrast 62)",
   "at": "2026-12-25T17:13:31+00:00"
  },
- "401873142": {
-  "slot": "1",
-  "league": "nfl",
-  "game": "Broncos v Bills",
-  "url": "https://scorebuzz.net/american-football/nfl/broncos-vs-bills-401873142/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 60)",
-  "at": "2026-12-25T21:51:33+00:00"
- },
  "401909098": {
   "slot": "2",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 82)",
   "at": "2026-12-25T22:15:46+00:00"
+ },
+ "401873142": {
+  "slot": "1",
+  "league": "nfl",
+  "game": "Broncos v Bills",
+  "url": "https://scorebuzz.net/american-football/nfl/broncos-vs-bills-401873142/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 59)",
+  "at": "2026-12-25T22:23:55+00:00"
  }
 }
