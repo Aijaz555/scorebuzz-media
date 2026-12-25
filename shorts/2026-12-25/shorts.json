@@ -1,0 +1,1039 @@
+[
+ {
+  "id": "s01-ev-invincibles",
+  "sport": "football",
+  "league": "epl",
+  "bed": "anthem",
+  "fb": "2026-12-25T12:45:00",
+  "yt": "2026-12-25T16:30:00",
+  "ytBrand": "8486098",
+  "thumb": {
+   "kicker": "Premier League 2003–04",
+   "big": "0",
+   "hook": "defeats. *All* season.",
+   "sticker": "HISTORY",
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Premier League history",
+    "title": "38 games. ZERO defeats.",
+    "sub": "Arsenal, 2003–04"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Arsenal 2003–04",
+    "value": "0",
+    "unit": "league defeats",
+    "text": "26 wins, 12 draws"
+   },
+   {
+    "type": "list",
+    "dur": 4.6,
+    "label": "The Invincibles",
+    "title": "By the numbers",
+    "rows": [
+     [
+      "Points",
+      "90",
+      ""
+     ],
+     [
+      "Goals scored",
+      "73",
+      ""
+     ],
+     [
+      "Thierry Henry",
+      "30",
+      "goals"
+     ],
+     [
+      "Gap to 2nd (Chelsea)",
+      "11",
+      "pts"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "The run",
+    "title": "49 league games unbeaten",
+    "sub": "Ended by a 2–0 defeat at Manchester United"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "The only other unbeaten top-flight season",
+    "title": "Preston North End, 1888–89",
+    "sub": "22 games: 18 wins, 4 draws"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "The reward",
+    "title": "A one-off GOLD Premier League trophy",
+    "sub": "Given to Arsène Wenger in 2018"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Will anyone ever do it again?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Arsenal's Invincibles: 38 Games, Zero Defeats 🏆 #PremierLeague #shorts",
+  "description": "Arsenal's Invincibles went the whole 2003-04 Premier League season unbeaten: 26 wins, 12 draws and 0 defeats from 38 games, 90 points and 73 goals, with Thierry Henry scoring 30. Arsenal won the title by 11 points from Chelsea and stretched the run to 49 league games before a 2-0 defeat at Manchester United. The only other unbeaten top-flight season in England was Preston North End's 22 games in 1888-89, and the Premier League made a one-off gold trophy for Arsenal.\n\nPremier League table, scores and fixtures: https://scorebuzz.net\n\n#Arsenal #Invincibles #PremierLeague #shorts",
+  "tags": [
+   "arsenal invincibles",
+   "invincibles 2003-04",
+   "arsenal unbeaten season",
+   "arsenal 49 games unbeaten",
+   "premier league history",
+   "thierry henry",
+   "arsene wenger",
+   "premier league records",
+   "gold premier league trophy",
+   "scorebuzz"
+  ],
+  "fbtext": "🏆 38 games. Zero defeats. Arsenal's 2003–04 Invincibles.\n\n26 wins, 12 draws, 90 points, 30 goals for Thierry Henry and the title by 11 points. The run reached 49 league games, and the Premier League made them a one-off gold trophy.\n\nWill anyone ever go unbeaten again? 👇\n\n#Arsenal #Invincibles #PremierLeague #Reels"
+ },
+ {
+  "id": "s02-cfb-bowl-board",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "hype",
+  "fb": "2026-12-25T15:30:00",
+  "thumb": {
+   "kicker": "College football bowls",
+   "big": "65",
+   "hook": "Texas State *rolls*",
+   "sticker": "RESULTS",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 22.6,
+    "first": 1.0,
+    "step": 1.8,
+    "kicker": "Bowl season · 21–24 Dec",
+    "title": "Bowl results",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Middle Tennessee",
+      "homeAbbr": "MTSU",
+      "hs": 10,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
+      "away": "App State",
+      "awayAbbr": "APP",
+      "as": 45,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+      "note": "Myrtle Beach"
+     },
+     {
+      "home": "Texas State",
+      "homeAbbr": "TXST",
+      "hs": 65,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+      "away": "W. Michigan",
+      "awayAbbr": "WMU",
+      "as": 17,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png",
+      "note": "Potato"
+     },
+     {
+      "home": "Washington",
+      "homeAbbr": "WASH",
+      "hs": 41,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+      "away": "Arizona State",
+      "awayAbbr": "ASU",
+      "as": 23,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
+      "note": "Independence"
+     },
+     {
+      "home": "Miami (OH)",
+      "homeAbbr": "M-OH",
+      "hs": 28,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+      "away": "Delaware",
+      "awayAbbr": "DEL",
+      "as": 9,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
+      "note": "Puerto Rico"
+     },
+     {
+      "home": "Georgia Southern",
+      "homeAbbr": "GASO",
+      "hs": 21,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+      "away": "Toledo",
+      "awayAbbr": "TOL",
+      "as": 13,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+      "note": "Cure"
+     },
+     {
+      "home": "Jacksonville St",
+      "homeAbbr": "JXST",
+      "hs": 25,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+      "away": "Louisiana",
+      "awayAbbr": "UL",
+      "as": 31,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+      "note": "New Orleans"
+     },
+     {
+      "home": "Air Force",
+      "homeAbbr": "AFA",
+      "hs": 31,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+      "away": "UTSA",
+      "awayAbbr": "UTSA",
+      "as": 7,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+      "note": "Armed Forces"
+     },
+     {
+      "home": "Oregon State",
+      "homeAbbr": "ORST",
+      "hs": 35,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+      "away": "Stanford",
+      "awayAbbr": "STAN",
+      "as": 50,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+      "note": "Poinsettia"
+     },
+     {
+      "home": "New Mexico",
+      "homeAbbr": "UNM",
+      "hs": 34,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
+      "away": "Liberty",
+      "awayAbbr": "LIB",
+      "as": 20,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
+      "note": "Frisco"
+     },
+     {
+      "home": "Tulane",
+      "homeAbbr": "TULN",
+      "hs": 26,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+      "away": "Wyoming",
+      "awayAbbr": "WYO",
+      "as": 34,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
+      "note": "New Mexico"
+     },
+     {
+      "home": "UNLV",
+      "homeAbbr": "UNLV",
+      "hs": 47,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+      "away": "San Diego St",
+      "awayAbbr": "SDSU",
+      "as": 25,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+      "note": "Hawaiʻi"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best bowl game so far?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "College Football Bowl Scores: 11 Results 🏈 #CFB #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🏈 11 bowl games, 21–24 December. Texas State hung 65 on Western Michigan, App State won by 35, Stanford scored 50 and UNLV beat San Diego State 47–25 in the Hawaiʻi Bowl on Christmas Eve.\n\nBest bowl game so far? 👇\n\n#CFB #BowlSeason #CollegeFootball #Reels"
+ },
+ {
+  "id": "s03-epl-boxing-day",
+  "sport": "football",
+  "league": "epl",
+  "bed": "anthem",
+  "fb": "2026-12-25T18:15:00",
+  "thumb": {
+   "kicker": "Premier League · Boxing Day",
+   "big": "10",
+   "hook": "games. Your *predictions?*",
+   "sticker": "PREDICT",
+   "emoji": "🎁"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Premier League · Boxing Day weekend",
+    "title": "10 games. Your predictions?",
+    "sub": "Saturday 26 – Sunday 27 December"
+   },
+   {
+    "type": "list",
+    "dur": 4.8,
+    "label": "Saturday 26 Dec · GMT",
+    "title": "Part 1",
+    "rows": [
+     [
+      "Aston Villa",
+      "12:30",
+      "Leeds"
+     ],
+     [
+      "Everton",
+      "15:00",
+      "Sunderland"
+     ],
+     [
+      "Fulham",
+      "15:00",
+      "Brighton"
+     ],
+     [
+      "Ipswich",
+      "15:00",
+      "Brentford"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 4.4,
+    "label": "Saturday 26 Dec · GMT",
+    "title": "Part 2",
+    "rows": [
+     [
+      "Spurs",
+      "15:00",
+      "Bournemouth"
+     ],
+     [
+      "Hull",
+      "17:30",
+      "Liverpool"
+     ],
+     [
+      "Newcastle",
+      "20:00",
+      "Man City"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 4.4,
+    "label": "Sunday 27 Dec · GMT",
+    "title": "Part 3",
+    "rows": [
+     [
+      "Coventry",
+      "14:00",
+      "Chelsea"
+     ],
+     [
+      "Man United",
+      "16:30",
+      "Forest"
+     ],
+     [
+      "Crystal Palace",
+      "19:00",
+      "Arsenal"
+     ]
+    ]
+   },
+   {
+    "type": "table",
+    "dur": 4.6,
+    "label": "Top five at Christmas",
+    "cols": [
+     "P",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Arsenal",
+      16,
+      37
+     ],
+     [
+      2,
+      "Man City",
+      16,
+      31
+     ],
+     [
+      3,
+      "Brighton",
+      16,
+      30
+     ],
+     [
+      4,
+      "Liverpool",
+      16,
+      29
+     ],
+     [
+      5,
+      "Leeds",
+      16,
+      27
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Predict the scores 👇",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "title": "Premier League Boxing Day Predictions 2026 🎁 #PremierLeague #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🎁 Ten Premier League games this Boxing Day weekend, starting with Aston Villa v Leeds at 12:30pm GMT (7:30am ET) on Saturday and ending with Crystal Palace v Arsenal on Sunday night.\n\nPredict the scores below 👇\n\n#PremierLeague #BoxingDay #EPL #Reels"
+ },
+ {
+  "id": "s04-nba-xmas-standings",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2026-12-25T21:00:00",
+  "thumb": {
+   "kicker": "NBA at Christmas",
+   "big": "26–6",
+   "hook": "Spurs on *top*",
+   "sticker": "STANDINGS",
+   "emoji": "🎄"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA at Christmas",
+    "title": "Who's on top?",
+    "sub": "The standings on 25 December"
+   },
+   {
+    "type": "table",
+    "dur": 4.6,
+    "label": "West · top 5",
+    "cols": [
+     "W",
+     "L"
+    ],
+    "rows": [
+     [
+      1,
+      "Spurs",
+      26,
+      6
+     ],
+     [
+      2,
+      "Lakers",
+      23,
+      7
+     ],
+     [
+      3,
+      "Rockets",
+      22,
+      8
+     ],
+     [
+      4,
+      "Timberwolves",
+      21,
+      10
+     ],
+     [
+      5,
+      "Grizzlies",
+      21,
+      11
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   },
+   {
+    "type": "table",
+    "dur": 4.6,
+    "label": "East · top 5",
+    "cols": [
+     "W",
+     "L"
+    ],
+    "rows": [
+     [
+      1,
+      "Celtics",
+      22,
+      8
+     ],
+     [
+      2,
+      "Heat",
+      20,
+      10
+     ],
+     [
+      3,
+      "76ers",
+      19,
+      11
+     ],
+     [
+      4,
+      "Hawks",
+      18,
+      11
+     ],
+     [
+      5,
+      "Pistons",
+      17,
+      13
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Hottest team",
+    "title": "Celtics: 10 straight wins",
+    "sub": "They host Miami on Christmas Day"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Coldest team",
+    "title": "Bucks: 5–27, nine losses in a row",
+    "sub": "The Kings are 4–25 in the West"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who wins the title? 👇",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "title": "NBA Standings at Christmas 2026 🎄 #NBA #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🎄 The NBA at Christmas: the Spurs (26–6) lead the West, the Celtics (22–8) lead the East and have won 10 straight, and the Bucks are 5–27.\n\nWho's your title pick right now? 👇\n\n#NBA #NBAXmas #Spurs #Celtics"
+ },
+ {
+  "id": "s05-ev-dolphins-1972",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "drama",
+  "fb": "2026-12-25T23:15:00",
+  "yt": "2026-12-25T23:40:00",
+  "ytBrand": "7677948",
+  "thumb": {
+   "kicker": "1972 Miami Dolphins",
+   "big": "17–0",
+   "hook": "The *only* perfect season",
+   "sticker": "HISTORY",
+   "emoji": "🐬"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL history",
+    "title": "The only perfect season",
+    "sub": "1972 Miami Dolphins"
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "1972 Dolphins",
+    "value": "17",
+    "unit": "wins, 0 losses",
+    "text": "14–0 regular season + 3 playoff wins"
+   },
+   {
+    "type": "list",
+    "dur": 4.4,
+    "label": "The playoff run",
+    "title": "Perfect to the end",
+    "rows": [
+     [
+      "Divisional",
+      "20–14",
+      "Browns"
+     ],
+     [
+      "AFC title",
+      "21–17",
+      "at Steelers"
+     ],
+     [
+      "Super Bowl VII",
+      "14–7",
+      "Washington"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Week 5",
+    "title": "QB Bob Griese broke his ankle",
+    "sub": "Earl Morrall, 38, started 11 of the 17 wins"
+   },
+   {
+    "type": "list",
+    "dur": 4.0,
+    "label": "A first in NFL history",
+    "title": "Two 1,000-yard rushers",
+    "rows": [
+     [
+      "Larry Csonka",
+      "1,117",
+      "yds"
+     ],
+     [
+      "Mercury Morris",
+      "1,000",
+      "yds"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Super Bowl VII MVP",
+    "title": "Safety Jake Scott",
+    "sub": "Two interceptions"
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "The Dolphins in 2026",
+    "title": "1–13",
+    "sub": "The NFL's worst record this season"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Will we ever see another perfect season?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "1972 Dolphins: The NFL's Only Perfect Season 17-0 🐬 #NFL #shorts",
+  "description": "The 1972 Miami Dolphins are the only team in NFL history to finish a perfect season: 14-0 in the regular season, then wins over the Cleveland Browns (20-14), the Pittsburgh Steelers (21-17) and Washington (14-7 in Super Bowl VII) to finish 17-0 under Don Shula. Earl Morrall, 38, started 11 of the wins after Bob Griese broke his ankle in Week 5, Larry Csonka (1,117 yards) and Mercury Morris (1,000) became the first teammates with 1,000 rushing yards each, and safety Jake Scott was Super Bowl VII MVP with two interceptions. In 2026 the Dolphins are 1-13.\n\nNFL scores and standings: https://scorebuzz.net\n\n#Dolphins #NFL #PerfectSeason #shorts",
+  "tags": [
+   "1972 dolphins",
+   "miami dolphins perfect season",
+   "nfl perfect season",
+   "17-0",
+   "super bowl vii",
+   "don shula",
+   "larry csonka",
+   "mercury morris",
+   "nfl history",
+   "nfl shorts",
+   "scorebuzz"
+  ],
+  "fbtext": "🐬 17–0. The 1972 Miami Dolphins are still the NFL's only perfect team.\n\nThey lost their starting QB Bob Griese in Week 5, won 11 games with 38-year-old Earl Morrall, had two 1,000-yard rushers and beat Washington 14–7 in Super Bowl VII. This year's Dolphins are 1–13.\n\nWill anyone ever go perfect again? 👇\n\n#Dolphins #NFL #FinsUp #Reels"
+ },
+ {
+  "id": "s06-bills-broncos",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "fb": "2026-12-26T01:05:00",
+  "venue": "Empower Field at Mile High",
+  "thumb": {
+   "kicker": "Christmas Day · 4:30pm ET",
+   "big": "No. 1",
+   "hook": "AFC seed *on the line*",
+   "sticker": "TODAY",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Christmas Day · 4:30pm ET",
+    "title": "The AFC's No. 1 seed is on the line",
+    "sub": "Bills at Broncos"
+   },
+   {
+    "type": "table",
+    "dur": 4.2,
+    "label": "AFC top four",
+    "cols": [
+     "W",
+     "L"
+    ],
+    "rows": [
+     [
+      1,
+      "Bills",
+      12,
+      2
+     ],
+     [
+      2,
+      "Broncos",
+      11,
+      3
+     ],
+     [
+      3,
+      "Jaguars",
+      10,
+      4
+     ],
+     [
+      4,
+      "Bengals",
+      9,
+      5
+     ]
+    ],
+    "highlight": [
+     1,
+     2
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Denver",
+    "title": "18 straight one-score wins",
+    "sub": "An NFL record"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Buffalo",
+    "title": "Josh Allen: 8 TD passes in two games",
+    "sub": "Rallied from double digits down in both"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Last meeting",
+    "title": "An overtime playoff thriller in January",
+    "sub": "Bo Nix broke his ankle in it"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who gets the No. 1 seed? 👇",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "title": "Bills vs Broncos: AFC No. 1 Seed on the Line 🏈 #NFL #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🏈 Bills at Broncos, 4:30pm ET, and the AFC's No. 1 seed is up for grabs.\n\nBuffalo (12–2) lead Denver (11–3) by a game. The Broncos have won an NFL-record 18 straight one-score games; Josh Allen has thrown eight TD passes in his last two.\n\nWho wins it? 👇\n\n#BillsMafia #BroncosCountry #NFL #NFLChristmas"
+ },
+ {
+  "id": "s07-newcastle-city",
+  "sport": "football",
+  "league": "epl",
+  "bed": "drama",
+  "fb": "2026-12-26T02:55:00",
+  "venue": "St. James' Park",
+  "thumb": {
+   "kicker": "Boxing Day · 8pm GMT",
+   "big": "6",
+   "hook": "points behind *Arsenal*",
+   "sticker": "BIG GAME",
+   "emoji": "⚔️"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Boxing Day · 8pm GMT / 3pm ET",
+    "title": "Can City close the gap?",
+    "sub": "Newcastle v Man City at St. James' Park"
+   },
+   {
+    "type": "table",
+    "dur": 4.6,
+    "label": "Premier League · top 8",
+    "cols": [
+     "P",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Arsenal",
+      16,
+      37
+     ],
+     [
+      2,
+      "Man City",
+      16,
+      31
+     ],
+     [
+      3,
+      "Brighton",
+      16,
+      30
+     ],
+     [
+      4,
+      "Liverpool",
+      16,
+      29
+     ],
+     [
+      5,
+      "Leeds",
+      16,
+      27
+     ],
+     [
+      6,
+      "Brentford",
+      16,
+      25
+     ],
+     [
+      7,
+      "Aston Villa",
+      16,
+      25
+     ],
+     [
+      8,
+      "Newcastle",
+      16,
+      25
+     ]
+    ],
+    "highlight": [
+     2,
+     8
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Man City's gap to Arsenal",
+    "value": "6",
+    "unit": "points",
+    "text": "Arsenal go to Crystal Palace on Sunday"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Enzo Maresca",
+    "title": "City must rediscover their early-season consistency",
+    "sub": "if they are to challenge for honours"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Newcastle or City? 👇",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "title": "Newcastle vs Man City Boxing Day Preview ⚔️ #PremierLeague #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "⚔️ Boxing Day's late game: Newcastle v Man City, 8pm GMT / 3pm ET.\n\nCity are second, six points behind Arsenal, and Enzo Maresca admits they need to rediscover their early-season consistency. Newcastle are eighth on 25.\n\nNewcastle or City? 👇\n\n#NUFC #ManCity #PremierLeague #Reels"
+ },
+ {
+  "id": "s08-ev-wilt-100",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "drama",
+  "fb": "2026-12-26T06:35:00",
+  "yt": "2026-12-26T06:45:00",
+  "ytBrand": "7677948",
+  "thumb": {
+   "kicker": "NBA history · 1962",
+   "big": "100",
+   "hook": "points. *No* video.",
+   "sticker": "RECORD",
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NBA history",
+    "title": "100 points in ONE game",
+    "sub": "Wilt Chamberlain · 2 March 1962"
+   },
+   {
+    "type": "score",
+    "dur": 3.6,
+    "label": "Hershey, Pennsylvania",
+    "home": "Warriors",
+    "homeAbbr": "PHW",
+    "homeScore": 169,
+    "away": "Knicks",
+    "awayAbbr": "NYK",
+    "awayScore": 147,
+    "status": "FINAL",
+    "note": "Philadelphia Warriors v New York Knicks"
+   },
+   {
+    "type": "list",
+    "dur": 4.2,
+    "label": "Wilt's line",
+    "title": "The 100",
+    "rows": [
+     [
+      "Field goals",
+      "36",
+      "of 63"
+     ],
+     [
+      "Free throws",
+      "28",
+      "of 32"
+     ],
+     [
+      "Points",
+      "100",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "No cameras",
+    "title": "It wasn't on TV",
+    "sub": "No video has ever been found. Only radio audio of the 4th quarter."
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "In the building",
+    "title": "Only 4,124 fans",
+    "sub": "The old record, 78, was under three months old"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Wilt's 1961–62 season",
+    "value": "50.4",
+    "unit": "points per game",
+    "text": "Still the single-season record"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Will anyone ever score 100 again?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Wilt Chamberlain's 100-Point Game: No Video Exists 🤯 #NBA #shorts",
+  "description": "Wilt Chamberlain scored 100 points for the Philadelphia Warriors in a 169-147 win over the New York Knicks on 2 March 1962 in Hershey, Pennsylvania, the NBA single-game record. He made 36 of 63 field goals and 28 of 32 free throws in front of 4,124 fans. The game was not televised and no video has been found, only radio audio of the fourth quarter. Chamberlain averaged 50.4 points that season, still the single-season record.\n\nNBA scores and standings: https://scorebuzz.net\n\n#WiltChamberlain #NBA #NBAHistory #shorts",
+  "tags": [
+   "wilt chamberlain",
+   "wilt chamberlain 100 points",
+   "100 point game",
+   "nba records",
+   "nba history",
+   "most points in a nba game",
+   "warriors vs knicks",
+   "50.4 ppg",
+   "nba shorts",
+   "scorebuzz"
+  ],
+  "fbtext": "🤯 100 points in one NBA game, and there's no video of it.\n\nWilt Chamberlain went 36 of 63 from the field and 28 of 32 from the line as the Philadelphia Warriors beat the Knicks 169–147 on 2 March 1962. Only 4,124 people were there, and only radio audio of the fourth quarter survives.\n\nWill anyone ever score 100 again? 👇\n\n#WiltChamberlain #NBA #NBAHistory #Reels"
+ },
+ {
+  "id": "s09-rams-seahawks",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "drama",
+  "fb": "2026-12-26T04:45:00",
+  "venue": "Lumen Field",
+  "thumb": {
+   "kicker": "Christmas night · 8:15pm ET",
+   "big": "9–5",
+   "hook": "Rams *chasing* Seattle",
+   "sticker": "TONIGHT",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Christmas night · 8:15pm ET",
+    "title": "One playoff spot. Two meetings in three weeks.",
+    "sub": "Rams at Seahawks"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Seattle (9–5)",
+    "title": "Hold the NFC's last playoff spot",
+    "sub": "The Rams (8–6) are one game back"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "LA's ground game",
+    "title": "Corum & Williams: 1,000+ scrimmage yards each",
+    "sub": "The first Rams RB duo to do it since 1973"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Seattle's run defense",
+    "value": "43",
+    "unit": "games",
+    "text": "in a row without allowing a 100-yard rusher"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "Rams injury news",
+    "title": "Davante Adams is out",
+    "sub": "He has missed eight games with a hamstring injury"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who takes round one? 👇",
+    "sub": "Like · Comment · Share"
+   }
+  ],
+  "title": "Rams vs Seahawks: Christmas Night Playoff Race 🏈 #NFL #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🏈 Christmas night football: Rams at Seahawks, 8:15pm ET on Fox.\n\nSeattle (9–5) hold the NFC's last playoff spot and the Rams (8–6) are a game back, with the two meeting twice in three weeks. Davante Adams is out for LA.\n\nWho wins round one? 👇\n\n#Rams #Seahawks #NFL #NFLChristmas"
+ }
+]
