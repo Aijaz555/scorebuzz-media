@@ -1,14 +1,4 @@
 {
- "401910018": {
-  "slot": "7",
-  "league": "nba",
-  "game": "Kings v Suns",
-  "url": "https://scorebuzz.net/basketball/nba/kings-vs-suns-401910018/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 66)",
-  "at": "2026-11-19T05:00:13+00:00"
- },
  "401910015": {
   "slot": "14",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 60)",
   "at": "2026-12-25T02:45:11+00:00"
+ },
+ "401909097": {
+  "slot": "12",
+  "league": "nba",
+  "game": "Knicks v Spurs",
+  "url": "https://scorebuzz.net/basketball/nba/knicks-vs-spurs-401909097/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 62)",
+  "at": "2026-12-25T17:13:31+00:00"
  }
 }
