@@ -169,6 +169,54 @@
     "lg": "Tunisia Ligue Professionnelle 1"
    }
   },
+  "12": {
+   "league": "nba",
+   "event": "401909097",
+   "note": "New York Knicks vs San Antonio Spurs, 2026-12-25T17:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Knicks 15-15, Spurs 26-6",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-15",
+       "a": "26-6"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "7th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "9-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLL",
+       "a": "WLWWW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "26-6 v 15-15"
+    ]
+   }
+  },
   "14": {
    "league": "sb1070",
    "event": "7517069",
