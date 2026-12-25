@@ -1,14 +1,4 @@
 {
- "401892741": {
-  "slot": "5",
-  "league": "nhl",
-  "game": "Mammoth v Avalanche",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/mammoth-vs-avalanche-401892741/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 80)",
-  "at": "2026-11-19T05:00:10+00:00"
- },
  "401910018": {
   "slot": "7",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 82)",
   "at": "2026-12-24T02:50:00+00:00"
+ },
+ "401873140": {
+  "slot": "10",
+  "league": "nfl",
+  "game": "Eagles v Texans",
+  "url": "https://scorebuzz.net/american-football/nfl/eagles-vs-texans-401873140/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 59)",
+  "at": "2026-12-25T02:12:58+00:00"
  }
 }
