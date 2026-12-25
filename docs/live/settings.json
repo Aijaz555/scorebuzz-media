@@ -26,6 +26,49 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "nfl",
+   "event": "401873142",
+   "note": "Denver Broncos vs Buffalo Bills, 2026-12-25T21:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Top of the American Football",
+    "strap": "2nd v 1st in the American Football",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-3",
+       "a": "12-2"
+      },
+      {
+       "k": "American Football seed",
+       "h": "2nd",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWW",
+       "a": "WWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top of the American Football",
+    "headline": [
+     "1st v 2nd",
+     "in the American Football"
+    ]
+   }
+  },
   "2": {
    "league": "nba",
    "event": "401909098",
@@ -198,19 +241,6 @@
     "headline": [
      "26-6 v 15-15"
     ]
-   }
-  },
-  "17": {
-   "league": "sb2491",
-   "event": "7524755",
-   "note": "Douane vs Police, 2026-12-25T17:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "35512",
-    "aid": "12895",
-    "fx": "4479273",
-    "lg": "Football"
    }
   }
  },
