@@ -126,19 +126,6 @@
     "lg": "Jordan Premier League"
    }
   },
-  "9": {
-   "league": "sb2024",
-   "event": "7511871",
-   "note": "Al Zawraa vs Al Karma, 2026-12-25T13:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "11518",
-    "aid": "41313",
-    "fx": "4447012",
-    "lg": "Iraq Stars League"
-   }
-  },
   "10": {
    "league": "sb1097",
    "event": "7390138",
@@ -150,6 +137,49 @@
     "aid": "6620",
     "fx": "4469549",
     "lg": "Bahrain Premier League"
+   }
+  },
+  "11": {
+   "league": "nfl",
+   "event": "401873141",
+   "note": "Chicago Bears vs Green Bay Packers, 2026-12-25T18:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Bears 11-3, Packers 8-6",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-3",
+       "a": "8-6"
+      },
+      {
+       "k": "National Football seed",
+       "h": "2nd",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "LLWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "8-6 v 11-3",
+     "9th v 2nd in the National Football"
+    ]
    }
   },
   "12": {
