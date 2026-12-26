@@ -161,188 +161,50 @@
    }
   },
   "3": {
-   "league": "epl",
-   "event": "401878733",
-   "note": "Hull City vs Liverpool, 2026-12-26T17:30:00Z",
+   "league": "nba",
+   "event": "401910189",
+   "note": "Utah Jazz vs Indiana Pacers, 2026-12-26T22:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
    "angle": {
-    "tag": "Premier League",
-    "strap": "9th v 4th in the Premier League",
+    "tag": "NBA",
+    "strap": "Jazz 8-23, Pacers 13-17",
     "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "306",
-     "a": "364",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 16,
-       "gd": 14,
-       "gf": 28,
-       "pts": 37
+       "k": "Record",
+       "h": "8-23",
+       "a": "13-17"
       },
       {
-       "id": "382",
-       "n": "Man City",
-       "p": 16,
-       "gd": 11,
-       "gf": 32,
-       "pts": 31
+       "k": "Conf. seed",
+       "h": "12th",
+       "a": "10th"
       },
       {
-       "id": "331",
-       "n": "Brighton",
-       "p": 16,
-       "gd": 21,
-       "gf": 32,
-       "pts": 30
+       "k": "Streak",
+       "h": "W1",
+       "a": "W1"
       },
       {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 16,
-       "gd": 7,
-       "gf": 23,
-       "pts": 29
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "7-3"
       },
       {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 17,
-       "gd": 8,
-       "gf": 31,
-       "pts": 28
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 17,
-       "gd": 8,
-       "gf": 22,
-       "pts": 27
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 16,
-       "gd": 12,
-       "gf": 29,
-       "pts": 25
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 16,
-       "gd": 4,
-       "gf": 25,
-       "pts": 25
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 16,
-       "gd": 6,
-       "gf": 22,
-       "pts": 24
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 16,
-       "gd": 1,
-       "gf": 30,
-       "pts": 23
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 16,
-       "gd": 0,
-       "gf": 22,
-       "pts": 23
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 16,
-       "gd": 0,
-       "gf": 17,
-       "pts": 20
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 16,
-       "gd": -4,
-       "gf": 17,
-       "pts": 18
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 16,
-       "gd": -5,
-       "gf": 18,
-       "pts": 18
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 16,
-       "gd": -17,
-       "gf": 17,
-       "pts": 16
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 16,
-       "gd": -11,
-       "gf": 14,
-       "pts": 14
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 16,
-       "gd": -8,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 16,
-       "gd": -16,
-       "gf": 22,
-       "pts": 12
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 16,
-       "gd": -17,
-       "gf": 18,
-       "pts": 12
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 16,
-       "gd": -14,
-       "gf": 21,
-       "pts": 11
+       "k": "Last 5",
+       "h": "LLLLW",
+       "a": "WLWLW"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "Premier League",
+    "tag": "NBA",
     "headline": [
-     "9th v 4th",
-     "5 points apart"
+     "13-17 v 8-23"
     ]
    }
   },
@@ -400,6 +262,19 @@
     "aid": "21654",
     "fx": "4480952",
     "lg": "Mali Premiere Division"
+   }
+  },
+  "6": {
+   "league": "sb37867",
+   "event": "7511088",
+   "note": "Hapoel Umm al-Fahm vs Hapoel Tirat Karmel, 2026-12-26T18:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "27147",
+    "aid": "30279",
+    "fx": "4439507",
+    "lg": "Israel Liga Alef North"
    }
   },
   "7": {
