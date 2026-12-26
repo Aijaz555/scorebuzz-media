@@ -26,49 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "nfl",
-   "event": "401873142",
-   "note": "Denver Broncos vs Buffalo Bills, 2026-12-25T21:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Top of the American Football",
-    "strap": "2nd v 1st in the American Football",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-3",
-       "a": "12-2"
-      },
-      {
-       "k": "American Football seed",
-       "h": "2nd",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "WWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Top of the American Football",
-    "headline": [
-     "1st v 2nd",
-     "in the American Football"
-    ]
-   }
-  },
   "2": {
    "league": "nfl",
    "event": "401873143",
@@ -109,54 +66,6 @@
     "headline": [
      "8-6 v 9-5",
      "8th v 7th in the National Football"
-    ]
-   }
-  },
-  "3": {
-   "league": "nba",
-   "event": "401909099",
-   "note": "Los Angeles Lakers vs Philadelphia 76ers, 2026-12-25T22:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Lakers 23-7, 76ers 19-11",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "23-7",
-       "a": "19-11"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "2nd",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "3-7"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWL",
-       "a": "LLWLL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "19-11 v 23-7"
     ]
    }
   },
