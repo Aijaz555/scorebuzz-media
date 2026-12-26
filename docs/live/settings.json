@@ -74,6 +74,49 @@
   }
  },
  "slots": {
+  "1": {
+   "league": "nfl",
+   "event": "401873145",
+   "note": "Indianapolis Colts vs Cincinnati Bengals, 2026-12-26T21:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Colts 4-10, Bengals 9-5",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "4-10",
+       "a": "9-5"
+      },
+      {
+       "k": "American Football seed",
+       "h": "13th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWL",
+       "a": "LWLWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "9-5 v 4-10",
+     "4th v 13th in the American Football"
+    ]
+   }
+  },
   "2": {
    "league": "ncaaf",
    "event": "401874417",
@@ -346,17 +389,17 @@
     ]
    }
   },
-  "6": {
-   "league": "sb1068",
-   "event": "7258855",
-   "note": "CR Belouizdad vs Olympique Akbou, 2026-12-26T17:00:00Z",
+  "5": {
+   "league": "sb2490",
+   "event": "7526031",
+   "note": "Derby Academie vs Onze Createurs, 2026-12-26T18:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps",
    "sb": {
-    "hid": "5743",
-    "aid": "30587",
-    "fx": "4434225",
-    "lg": "Algeria Ligue 1"
+    "hid": "43830",
+    "aid": "21654",
+    "fx": "4480952",
+    "lg": "Mali Premiere Division"
    }
   },
   "7": {
@@ -492,19 +535,6 @@
     "aid": "13105",
     "fx": "4475833",
     "lg": "Morocco Botola Pro"
-   }
-  },
-  "9": {
-   "league": "sb1317",
-   "event": "7525494",
-   "note": "Yacoub El Mansour vs Olympique de Safi, 2026-12-26T17:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "41306",
-    "aid": "13120",
-    "fx": "4481342",
-    "lg": "Morocco Botola 2"
    }
   },
   "10": {
