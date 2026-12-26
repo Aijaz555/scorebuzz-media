@@ -1,0 +1,370 @@
+[
+ {
+  "id": "01-wemby-41",
+  "time": "2026-12-26T11:00:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · CHRISTMAS DAY · FINALS REMATCH",
+  "venue": "Madison Square Garden",
+  "kind": "score",
+  "home": "Knicks",
+  "homeScore": 91,
+  "away": "Spurs",
+  "awayScore": 93,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+  "headline": "Wembanyama: 41 points, 13 rebounds",
+  "sub": "A late and-one drew Towns' sixth foul, and he went 19 of 22 at the line. The Knicks (15–16) have lost four straight.",
+  "caption": "🎄 Victor Wembanyama wasn't letting this one slip.\n\n41 points and 13 rebounds as the Spurs edged the Knicks 93–91 at Madison Square Garden in the first meeting since June's NBA Finals. His late three-point play fouled out Karl-Anthony Towns, and he made 19 of 22 free throws. Jalen Brunson scored 32 for New York, who have now lost four in a row and fallen to 15–16.\n\nIs Wemby the best player in the world right now? 👇\n\n#Wembanyama #Spurs #Knicks #NBAXmas"
+ },
+ {
+  "id": "02-poch-warriors",
+  "time": "2026-12-26T11:50:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "MAN UNITED · JANUARY WINDOW",
+  "venue": "Old Trafford",
+  "kind": "headline",
+  "headline": "Pochettino wants \"warriors\"",
+  "sub": "United are bottom at Christmas for the first time since 1936, with 35 goals conceded in 16 league games. Forest visit Old Trafford on Sunday.",
+  "stat": [
+   "20th",
+   "11 points from 16 games"
+  ],
+  "caption": "🔴 Mauricio Pochettino knows what Manchester United need in January: \"warriors\".\n\nThe manager says United need players who \"perform now\" and aren't affected by the pressure. United are bottom of the Premier League at Christmas for the first time since 1936, with 11 points and 35 goals conceded in 16 games. Nottingham Forest visit Old Trafford on Sunday (4:30pm GMT / 11:30am ET).\n\nWho's the one player United should sign? 👇\n\n#MUFC #ManUnited #Pochettino #PremierLeague"
+ },
+ {
+  "id": "03-suspensions",
+  "time": "2026-12-26T13:40:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · BOXING DAY",
+  "kind": "list",
+  "headline": "Banned for Boxing Day",
+  "rows": [
+   [
+    "Ronald Araujo",
+    "Liverpool",
+    "5 yellows"
+   ],
+   [
+    "Ethan Ampadu",
+    "Leeds",
+    "5 yellows"
+   ],
+   [
+    "James Garner",
+    "Everton",
+    "5 yellows"
+   ],
+   [
+    "Yoane Wissa",
+    "Newcastle",
+    "5 yellows"
+   ],
+   [
+    "Shea Charles",
+    "Fulham",
+    "5 yellows"
+   ],
+   [
+    "Antonee Robinson",
+    "Fulham",
+    "red card"
+   ],
+   [
+    "Caoimhin Kelleher",
+    "Brentford",
+    "red card"
+   ],
+   [
+    "Joao Gomes",
+    "Aston Villa",
+    "red (2 games)"
+   ]
+  ],
+  "sub": "Eight players miss out today.",
+  "caption": "🟥 Eight Premier League players are suspended for Boxing Day.\n\nLiverpool lose Ronald Araujo for the trip to Hull, Leeds are without Ethan Ampadu at Villa Park and Newcastle miss Yoane Wissa against Man City. Fulham are down two (Shea Charles and Antonee Robinson), and Everton's James Garner, Brentford keeper Caoimhin Kelleher and Villa's Joao Gomes also sit out.\n\nWhich absence hurts most? 👇\n\n#PremierLeague #BoxingDay #EPL"
+ },
+ {
+  "id": "04-celtics-heat",
+  "time": "2026-12-26T14:35:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · CHRISTMAS DAY",
+  "venue": "TD Garden",
+  "kind": "score",
+  "home": "Celtics",
+  "homeScore": 131,
+  "away": "Heat",
+  "awayScore": 85,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+  "headline": "11 straight. A 46-point Christmas rout.",
+  "sub": "Tatum 30 points, 9 assists. Boston opened the third quarter on a 22–2 run in a meeting of the East's top two.",
+  "caption": "☘️ The Celtics made a statement on Christmas Day.\n\nJayson Tatum had 30 points and nine assists as Boston thrashed Miami 131–85 in a meeting of the East's top two teams. The Heat started the third quarter 0 for 9 with seven turnovers as the Celtics went on a 22–2 run. Boston have now won 11 straight regular-season games. Giannis Antetokounmpo led Miami with 21.\n\nAre the Celtics the team to beat in the East? 👇\n\n#Celtics #Tatum #HeatNation #NBAXmas"
+ },
+ {
+  "id": "05-relegation",
+  "time": "2026-12-26T16:25:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · BOTTOM AT CHRISTMAS",
+  "kind": "list",
+  "headline": "The relegation fight at Christmas",
+  "rows": [
+   [
+    "16. Sunderland",
+    "16 games",
+    "14 pts"
+   ],
+   [
+    "17. Fulham",
+    "16 games",
+    "13 pts"
+   ],
+   [
+    "18. Crystal Palace",
+    "16 games",
+    "12 pts"
+   ],
+   [
+    "19. Ipswich Town",
+    "16 games",
+    "12 pts"
+   ],
+   [
+    "20. Man United",
+    "16 games",
+    "11 pts"
+   ]
+  ],
+  "sub": "Three points cover 16th to 20th. Today: Everton v Sunderland, Fulham v Brighton and Ipswich v Brentford, all 3pm GMT / 10am ET.",
+  "caption": "😬 Three points. That's all that separates 16th from 20th in the Premier League.\n\nSunderland (14), Fulham (13), Crystal Palace (12), Ipswich (12) and Manchester United (11) are all in the mix at Christmas. Sunderland go to Everton, Fulham host Brighton and Ipswich host Brentford at 3pm GMT (10am ET) today.\n\nWhich three go down? 👇\n\n#PremierLeague #Relegation #ITFC #FFC"
+ },
+ {
+  "id": "06-bears-clinch",
+  "time": "2026-12-26T17:20:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "label": "NFL · CHRISTMAS DAY",
+  "venue": "Soldier Field",
+  "kind": "score",
+  "home": "Bears",
+  "homeScore": 21,
+  "away": "Packers",
+  "awayScore": 19,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+  "headline": "Bears clinch back-to-back playoffs",
+  "sub": "D'Andre Swift ran in two second-half TDs. Chicago's first consecutive postseason trips in two decades.",
+  "caption": "🐻 The Bears are going back to the playoffs.\n\nD'Andre Swift rushed for two second-half touchdowns and Chicago held off Green Bay 21–19 on Christmas Day to clinch back-to-back postseason trips for the first time in two decades. Ben Johnson is the first coach in Bears history to reach the playoffs in each of his first two seasons. Chicago (12–3) host Detroit on 3 January with the NFC North on the line.\n\nHow far can the Bears go? 👇\n\n#DaBears #Bears #Packers #NFL"
+ },
+ {
+  "id": "07-solanke",
+  "time": "2026-12-26T19:10:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "TOTTENHAM · 3PM GMT V BOURNEMOUTH",
+  "venue": "Tottenham Hotspur Stadium",
+  "kind": "headline",
+  "headline": "\"I hugged him many times\"",
+  "sub": "Roberto De Zerbi on Dominic Solanke, who has one goal in his last nine games. Spurs host Bournemouth at 3pm GMT / 10am ET.",
+  "stat": [
+   "1",
+   "goal in 9 games"
+  ],
+  "caption": "🤗 \"I hugged him many times.\"\n\nRoberto De Zerbi admits Dominic Solanke is short of confidence after one goal in his last nine matches. Tottenham host Bournemouth at 3pm GMT (10am ET) today, with Richarlison gone to Trabzonspor.\n\nDoes Solanke score today? 👇\n\n#Spurs #THFC #Solanke #AFCB"
+ },
+ {
+  "id": "08-sga-mccain",
+  "time": "2026-12-26T20:05:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · CHRISTMAS NIGHT",
+  "venue": "Target Center",
+  "kind": "score",
+  "home": "Timberwolves",
+  "homeScore": 107,
+  "away": "Thunder",
+  "awayScore": 114,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+  "headline": "SGA 38 + McCain 31 = 69",
+  "sub": "A season-high for Jared McCain. Minnesota's first-ever Christmas home game, and Donte DiVincenzo's return after eight months out.",
+  "caption": "⚡ 69 points from two guards.\n\nShai Gilgeous-Alexander scored 38 and Jared McCain added a season-high 31 as the Thunder beat the Timberwolves 114–107 in Minnesota's first-ever Christmas Day home game. The Wolves did get Donte DiVincenzo back, eight months after he tore his Achilles, and he scored 13.\n\nIs McCain OKC's new second star? 👇\n\n#ThunderUp #SGA #Timberwolves #NBAXmas"
+ },
+ {
+  "id": "09-bowl-saturday",
+  "time": "2026-12-26T21:40:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "label": "COLLEGE FOOTBALL · BOWL SATURDAY",
+  "kind": "list",
+  "headline": "5 bowl games today",
+  "rows": [
+   [
+    "Northwestern v Virginia",
+    "Yankee Stadium",
+    "12pm ET"
+   ],
+   [
+    "Pitt v James Madison",
+    "Fenway Park",
+    "2pm ET"
+   ],
+   [
+    "UNC v Illinois",
+    "Charlotte",
+    "3:30pm ET"
+   ],
+   [
+    "C. Michigan v Marshall",
+    "Hancock Whitney",
+    "5:30pm ET"
+   ],
+   [
+    "UCF v Minnesota",
+    "Mountain America",
+    "7:30pm ET"
+   ]
+  ],
+  "sub": "Two baseball cathedrals host college football today: Yankee Stadium and Fenway Park.",
+  "caption": "🏈 Bowl Saturday starts in the Bronx.\n\nNorthwestern v Virginia at Yankee Stadium (12pm ET), Pitt v James Madison at Fenway Park (2pm ET), North Carolina v Illinois in Charlotte (3:30pm ET), Central Michigan v Marshall (5:30pm ET) and UCF v Minnesota (7:30pm ET).\n\nWhich one are you watching? 👇\n\n#CFB #BowlSeason #CollegeFootball"
+ },
+ {
+  "id": "10-ferrari-boss",
+  "time": "2026-12-26T22:30:00",
+  "sport": "racing",
+  "league": "f1",
+  "label": "F1 · FERRARI",
+  "kind": "headline",
+  "headline": "Ferrari need a new team boss",
+  "sub": "Fred Vasseur has resigned. CEO Benedetto Vigna says Ferrari don't need a \"big name\", and want someone in place for the start of 2027.",
+  "caption": "🏁 Ferrari are hunting for a new team principal.\n\nFred Vasseur has resigned, and the team say they will look at \"internal and external\" options. CEO Benedetto Vigna says Ferrari don't need a \"big name\" and want a leader with \"confident humility\", in place for the start of 2027. Aprilia MotoGP boss Massimo Rivola, Christian Horner and deputy Jerome d'Ambrosio are among the names in the Italian and British press.\n\nWho should Ferrari hire? 👇\n\n#F1 #Ferrari #Formula1"
+ },
+ {
+  "id": "11-nfl-saturday",
+  "time": "2026-12-27T00:10:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "label": "NFL · SATURDAY DOUBLEHEADER",
+  "kind": "list",
+  "headline": "Two NFL games tonight",
+  "rows": [
+   [
+    "Bengals (9–5) at Colts (4–10)",
+    "",
+    "4:30pm ET"
+   ],
+   [
+    "Commanders (6–7–1) at Vikings (10–4)",
+    "",
+    "8pm ET"
+   ]
+  ],
+  "sub": "Cincinnati's AFC North lead is down to half a game. Kirk Cousins has thrown an interception in all six games since rejoining Minnesota.",
+  "caption": "🏈 Saturday football is here.\n\nThe Bengals (9–5) visit the Colts (4–10) at 4:30pm ET with their AFC North lead down to half a game. Then the Vikings (10–4) host the Commanders (6–7–1) at 8pm ET, with Kirk Cousins having thrown an interception in all six games since his return to Minnesota.\n\nYour picks? 👇\n\n#Bengals #Colts #Vikings #NFL"
+ },
+ {
+  "id": "12-seahawks-rams",
+  "time": "2026-12-27T01:00:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "label": "NFL · CHRISTMAS NIGHT",
+  "venue": "Lumen Field",
+  "kind": "score",
+  "home": "Seahawks",
+  "homeScore": 20,
+  "away": "Rams",
+  "awayScore": 13,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+  "headline": "Stuffed on 4th-and-1, beaten next play",
+  "sub": "Stafford's sneak was stopped at the LA 29 at 10–10. Darnold hit Smith-Njigba for a 29-yard TD on the very next snap.",
+  "caption": "🦅 One gamble decided Christmas night.\n\nTied 10–10 early in the fourth, Sean McVay went for it on fourth-and-1 from the Rams' own 29. Jarran Reed and Byron Murphy II stuffed Matthew Stafford, and Sam Darnold hit Jaxon Smith-Njigba for a 29-yard touchdown on the next play. Seattle won 20–13 and lead the Rams and Packers by two games for the NFC's last playoff spot, with two to play.\n\nRight call or wrong call from McVay? 👇\n\n#Seahawks #Rams #NFL #GoHawks"
+ },
+ {
+  "id": "13-nhl-back",
+  "time": "2026-12-27T02:45:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "label": "NHL · BACK FROM THE CHRISTMAS BREAK",
+  "kind": "list",
+  "headline": "11 NHL games tonight",
+  "rows": [
+   [
+    "Lightning at Panthers",
+    "",
+    "6pm ET"
+   ],
+   [
+    "Devils (27–11) at Sabres",
+    "",
+    "7pm ET"
+   ],
+   [
+    "Penguins at Hurricanes (27–6–3)",
+    "",
+    "7pm ET"
+   ],
+   [
+    "Maple Leafs at Canadiens",
+    "",
+    "7pm ET"
+   ],
+   [
+    "Golden Knights at Sharks",
+    "",
+    "10pm ET"
+   ]
+  ],
+  "sub": "Plus Islanders at Bruins, Red Wings at Predators, Jets at Wild, Blue Jackets at Capitals, Canucks at Flames and Mammoth at Kings.",
+  "caption": "🏒 The NHL is back after Christmas, and there are 11 games tonight.\n\nThe Florida-Tampa Bay derby gets it going at 6pm ET. The Devils (27–11) are at Buffalo, the Hurricanes (27–6–3) host Pittsburgh and Toronto visit Montreal, all at 7pm ET.\n\nWhich game are you watching? 👇\n\n#NHL #Hurricanes #NJDevils #LeafsForever"
+ },
+ {
+  "id": "15-epl-sunday",
+  "time": "2026-12-27T05:30:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · SUNDAY 27 DEC",
+  "kind": "list",
+  "headline": "Sunday's Premier League games",
+  "rows": [
+   [
+    "Coventry v Chelsea",
+    "2pm GMT",
+    "9am ET"
+   ],
+   [
+    "Man United v Forest",
+    "4:30pm GMT",
+    "11:30am ET"
+   ],
+   [
+    "Crystal Palace v Arsenal",
+    "7pm GMT",
+    "2pm ET"
+   ]
+  ],
+  "sub": "Leaders Arsenal go to Palace, and bottom side United need a win.",
+  "caption": "⚽ Three more Premier League games on Sunday.\n\nCoventry v Chelsea (2pm GMT / 9am ET), Manchester United v Nottingham Forest (4:30pm GMT / 11:30am ET) and Crystal Palace v Arsenal (7pm GMT / 2pm ET). Leaders Arsenal go to relegation-threatened Palace, and bottom club United need a win at Old Trafford.\n\nPredict the three scores 👇\n\n#PremierLeague #Arsenal #MUFC #CFC"
+ },
+ {
+  "id": "16-alonso-it-can",
+  "time": "2026-12-27T07:20:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "CHELSEA · SUNDAY AT COVENTRY",
+  "venue": "Stamford Bridge",
+  "kind": "headline",
+  "headline": "Can it get worse for Chelsea? \"It can.\"",
+  "sub": "Xabi Alonso borrowed Mick McCarthy's famous line. Chelsea have lost seven of 16 league games, and go to Coventry on Sunday.",
+  "caption": "😅 Xabi Alonso has been taught the Mick McCarthy classic.\n\nAsked if Chelsea's position could get worse, the manager said: \"It can.\" Chelsea, 10th before the weekend, have lost seven of their 16 Premier League games. \"You get what you deserve. Right now we are responsible for where we are,\" Alonso said. They go to Coventry on Sunday at 2pm GMT (9am ET).\n\nWhere will Chelsea finish? 👇\n\n#Chelsea #CFC #Alonso #PremierLeague"
+ }
+]
