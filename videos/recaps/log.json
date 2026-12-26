@@ -1392,5 +1392,20 @@
    "timePKT": "2026-12-27T01:20:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-6964772766415305829"
   }
+ },
+ "401880074": {
+  "title": "Cardiff City vs Millwall 0-1 | Millwall Take the Points | League Championship Match Recap",
+  "league": "eng.2",
+  "day": "2026-12-26",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-27T00:25:00",
+  "scheduledUTC": "2026-12-26T19:25:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=-4186625538172697067",
+  "afterFinalMin": 153,
+  "note": "match was 136 min past the final whistle when first picked (earlier runs were busy with the other 15:00 games); video ready 9 min after the build started. Facebook: daily posts and earlier recaps sit at 00:30, 01:00, 01:20 and 01:50 PKT, so the first slot 20 min clear of all of them is 02:10 PKT.",
+  "fb": {
+   "timePKT": "2026-12-27T02:10:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=6829532853362248718"
+  }
  }
 }
