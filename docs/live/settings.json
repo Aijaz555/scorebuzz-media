@@ -214,6 +214,48 @@
     ]
    }
   },
+  "5": {
+   "league": "pwhl",
+   "event": "401935431",
+   "note": "Vegas Vanguards vs Boston Fleet, 2026-12-27T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "PWHL",
+    "strap": "Vegas Vanguards , Boston Fleet ",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "",
+       "a": ""
+      },
+      {
+       "k": "Conf. seed",
+       "h": "0th",
+       "a": "0th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLL",
+       "a": "WWWWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "PWHL",
+    "headline": [
+     " v "
+    ]
+   }
+  },
   "8": {
    "league": "nhl",
    "event": "401892996",
@@ -654,49 +696,6 @@
     "headline": [
      "Original Six rivalry",
      "16th v 6th in the East"
-    ]
-   }
-  },
-  "20": {
-   "league": "ncaaf",
-   "event": "401874419",
-   "note": "North Carolina Tar Heels vs Illinois Fighting Illini, 2026-12-26T20:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "North Carolina 6-6, Illinois 6-6",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "6-6",
-       "a": "6-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "9th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLW",
-       "a": "WWLLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "6-6 v 6-6"
     ]
    }
   }
