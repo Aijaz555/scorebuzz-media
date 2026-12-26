@@ -26,6 +26,55 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "nba",
+   "event": "401909101",
+   "note": "Golden State Warriors vs Denver Nuggets, 2026-12-26T03:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: GS leads series 2-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-15",
+       "a": "16-12"
+      },
+      {
+       "k": "West seed",
+       "h": "10th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLL",
+       "a": "WLLWW"
+      }
+     ],
+     "note": "Season series: GS leads series 2-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "GS leads series 2-0"
+    ]
+   }
+  },
   "2": {
    "league": "nfl",
    "event": "401873143",
