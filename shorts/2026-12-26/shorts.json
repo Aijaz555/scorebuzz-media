@@ -17,7 +17,7 @@
   "scenes": [
    {
     "type": "board",
-    "dur": 13.0,
+    "dur": 15.0,
     "first": 1.0,
     "step": 2.0,
     "kicker": "NBA · Christmas Day 2026",
@@ -58,7 +58,7 @@
       "note": "Maxey 29, LeBron 24"
      },
      {
-      "home": "Timberwolves",
+      "home": "Wolves",
       "homeAbbr": "MIN",
       "hs": 107,
       "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
@@ -67,6 +67,17 @@
       "as": 114,
       "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
       "note": "SGA 38, McCain 31"
+     },
+     {
+      "home": "Warriors",
+      "homeAbbr": "GS",
+      "hs": 108,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "away": "Nuggets",
+      "awayAbbr": "DEN",
+      "as": 116,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "note": "Jokic 22-14-14"
      }
     ]
    },
@@ -100,8 +111,8 @@
     "sub": "Tell us below 👇"
    }
   ],
-  "title": "NBA Christmas Day Scores: Wemby 41, Celtics Win by 46 🎄 #shorts",
-  "description": "NBA Christmas Day 2026 scores: Victor Wembanyama scored 41 as the San Antonio Spurs beat the New York Knicks 93-91, the Boston Celtics routed the Miami Heat 131-85 for their 11th straight win, LeBron James and the Philadelphia 76ers won 126-104 at the Los Angeles Lakers, and Shai Gilgeous-Alexander's 38 led the Oklahoma City Thunder past the Minnesota Timberwolves 114-107.\n\nNBA scores today and standings: https://scorebuzz.net\n\n#NBA #NBAXmas #Wembanyama #shorts",
+  "title": "NBA Christmas Day Scores: Wemby 41, Jokic Triple-Double 🎄 #shorts",
+  "description": "NBA Christmas Day 2026 scores: Victor Wembanyama scored 41 as the San Antonio Spurs beat the New York Knicks 93-91, the Boston Celtics routed the Miami Heat 131-85 for their 11th straight win, LeBron James and the Philadelphia 76ers won 126-104 at the Los Angeles Lakers, Shai Gilgeous-Alexander's 38 led the Oklahoma City Thunder past the Minnesota Timberwolves 114-107, and Nikola Jokic had 22 points, 14 rebounds and 14 assists as the Denver Nuggets beat the Golden State Warriors 116-108.\n\nNBA scores today and standings: https://scorebuzz.net\n\n#NBA #NBAXmas #Wembanyama #shorts",
   "tags": [
    "nba christmas day",
    "nba christmas scores",
@@ -110,12 +121,13 @@
    "celtics vs heat",
    "76ers vs lakers",
    "thunder vs timberwolves",
+   "nuggets vs warriors",
    "victor wembanyama",
+   "nikola jokic",
    "lebron james",
-   "jayson tatum",
    "scorebuzz"
   ],
-  "fbtext": "🎄 NBA Christmas Day, every score.\n\nWemby's 41 beat the Knicks, the Celtics won by 46 for an 11th straight win, LeBron's Sixers beat the Lakers in LA and SGA and Jared McCain combined for 69 in Minnesota.\n\nBest game of the day? 👇\n\n#NBA #NBAXmas #Wembanyama #Reels"
+  "fbtext": "🎄 NBA Christmas Day, every score.\n\nWemby's 41 beat the Knicks, the Celtics won by 46 for an 11th straight win, LeBron's Sixers beat the Lakers in LA, SGA and Jared McCain combined for 69 in Minnesota, and Nikola Jokic's triple-double (22-14-14) sank the Warriors.\n\nBest game of the day? 👇\n\n#NBA #NBAXmas #Wembanyama #Reels"
  },
  {
   "id": "s02-epl-christmas-table",
