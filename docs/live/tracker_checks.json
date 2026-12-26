@@ -1,14 +1,4 @@
 {
- "401910020": {
-  "slot": "6",
-  "league": "nba",
-  "game": "Bucks v Trail Blazers",
-  "url": "https://scorebuzz.net/basketball/nba/bucks-vs-trail-blazers-401910020/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-20T03:03:08+00:00"
- },
  "401892753": {
   "slot": "8",
   "league": "nhl",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 76)",
   "at": "2026-12-26T02:35:58+00:00"
+ },
+ "401910187": {
+  "slot": "10",
+  "league": "nba",
+  "game": "Wizards v Trail Blazers",
+  "url": "https://scorebuzz.net/basketball/nba/wizards-vs-trail-blazers-401910187/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 81)",
+  "at": "2026-12-26T19:42:37+00:00"
  }
 }
