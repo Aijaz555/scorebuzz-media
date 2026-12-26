@@ -1347,5 +1347,20 @@
    "timePKT": "2026-12-26T22:50:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=5968208330802548603"
   }
+ },
+ "401879197": {
+  "title": "Everton vs Sunderland 0-2 | Sunderland Take the Points | Premier League Match Recap",
+  "league": "eng.1",
+  "day": "2026-12-26",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-26T22:51:00",
+  "scheduledUTC": "2026-12-26T17:51:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=-3743463966488901421",
+  "afterFinalMin": 60,
+  "note": "match was 13 min past the final whistle when first picked; video ready 10 min after the build started; 22:51 PKT is the first slot 30 min after the Tottenham-Bournemouth recap (22:21). Facebook: 22:50 and 23:20 PKT posts are within 20 min, so 23:40 PKT.",
+  "fb": {
+   "timePKT": "2026-12-26T23:40:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=2320067603534729193"
+  }
  }
 }
