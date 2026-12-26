@@ -92,16 +92,16 @@
    }
   },
   "6": {
-   "league": "sb1252",
-   "event": "7510543",
-   "note": "Bali United vs Persebaya, 2026-12-26T08:30:00Z",
+   "league": "sb1415",
+   "event": "7509706",
+   "note": "Chiangrai Utd vs Rayong FC, 2026-12-26T12:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "tt": "plain",
    "sb": {
-    "hid": "11410",
-    "aid": "11367",
-    "fx": "4441674",
-    "lg": "Indonesia Super League"
+    "hid": "18852",
+    "aid": "21848",
+    "fx": "4416673",
+    "lg": "Thai League 1"
    }
   },
   "7": {
@@ -118,16 +118,16 @@
    }
   },
   "8": {
-   "league": "sb1252",
-   "event": "7510544",
-   "note": "Java United vs Dewa United, 2026-12-26T08:30:00Z",
+   "league": "sb1420",
+   "event": "7469271",
+   "note": "Ben Guerdane vs Esperance Tunis, 2026-12-26T13:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
+   "tt": "caps",
    "sb": {
-    "hid": "38947",
-    "aid": "35457",
-    "fx": "4441675",
-    "lg": "Indonesia Super League"
+    "hid": "16957",
+    "aid": "16933",
+    "fx": "4429494",
+    "lg": "Tunisia Ligue Professionnelle 1"
    }
   },
   "9": {
@@ -169,17 +169,203 @@
     "lg": "Indonesia Super League"
    }
   },
+  "12": {
+   "league": "epl",
+   "event": "401878737",
+   "note": "Aston Villa vs Leeds United, 2026-12-26T12:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "angle": {
+    "tag": "European places",
+    "strap": "5th v 7th, 2 points apart",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "362",
+     "a": "357",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 16,
+       "gd": 14,
+       "gf": 28,
+       "pts": 37
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 16,
+       "gd": 11,
+       "gf": 32,
+       "pts": 31
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 16,
+       "gd": 21,
+       "gf": 32,
+       "pts": 30
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 16,
+       "gd": 7,
+       "gf": 23,
+       "pts": 29
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 16,
+       "gd": 10,
+       "gf": 22,
+       "pts": 27
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 16,
+       "gd": 12,
+       "gf": 29,
+       "pts": 25
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 16,
+       "gd": 6,
+       "gf": 29,
+       "pts": 25
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 16,
+       "gd": 4,
+       "gf": 25,
+       "pts": 25
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 16,
+       "gd": 6,
+       "gf": 22,
+       "pts": 24
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 16,
+       "gd": 1,
+       "gf": 30,
+       "pts": 23
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 16,
+       "gd": 0,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 16,
+       "gd": 0,
+       "gf": 17,
+       "pts": 20
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 16,
+       "gd": -4,
+       "gf": 17,
+       "pts": 18
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 16,
+       "gd": -5,
+       "gf": 18,
+       "pts": 18
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 16,
+       "gd": -17,
+       "gf": 17,
+       "pts": 16
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 16,
+       "gd": -11,
+       "gf": 14,
+       "pts": 14
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 16,
+       "gd": -8,
+       "gf": 15,
+       "pts": 13
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 16,
+       "gd": -16,
+       "gf": 22,
+       "pts": 12
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 16,
+       "gd": -17,
+       "gf": 18,
+       "pts": 12
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 16,
+       "gd": -14,
+       "gf": 21,
+       "pts": 11
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "European places",
+    "headline": [
+     "5th v 7th",
+     "2 points apart"
+    ]
+   }
+  },
   "14": {
-   "league": "sb1098",
-   "event": "7468975",
-   "note": "Rahmatgonj MFS vs Fortis, 2026-12-26T08:30:00Z",
+   "league": "sb1420",
+   "event": "7486527",
+   "note": "Hamam-Sousse vs AS Marsa, 2026-12-26T13:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
    "sb": {
-    "hid": "6646",
-    "aid": "37742",
-    "fx": "4458403",
-    "lg": "Bangladesh Football League"
+    "hid": "16936",
+    "aid": "16943",
+    "fx": "4429498",
+    "lg": "Tunisia Ligue Professionnelle 1"
    }
   },
   "15": {
@@ -302,19 +488,6 @@
      "Can Western Sydney",
      "go top?"
     ]
-   }
-  },
-  "17": {
-   "league": "sb2014",
-   "event": "7520183",
-   "note": "Kirivong Sok Sen Chey vs Dangkor, 2026-12-26T08:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "18676",
-    "aid": "38459",
-    "fx": "4432852",
-    "lg": "Cambodian Premier League"
    }
   },
   "20": {
