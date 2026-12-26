@@ -1049,14 +1049,17 @@
  },
  "401880075": {
   "day": "2026-12-26",
-  "made": 1798295785
+  "made": 1798295785,
+  "skipped": "'How the match flowed' scene (0:27-0:38): the 79' Hardie 2-1 goal label is drawn to the left of its marker (right-aligned) but without the offset, so the marker dot sits on top of the text and hides the '2-' of '2-1' and the end of 'Hardie'. Label fault in recap.html (gx > 1500 branch). Everything else checked out (score 2-1 official and completed, shot map 22 and 8 shots match ESPN). Not published."
  },
  "401879681": {
   "day": "2026-12-26",
-  "made": 1798295798
+  "made": 1798295798,
+  "skipped": "'Every shot' scene (1:03-1:16): the voice and caption say 'Middlesbrough had 10, 0 on target, and scored with 1 of them' but Middlesbrough did not score (Sheffield United won 1-0): the build_recap.js 'shots' line hangs the winner's goal on the loser, same fault as 401884693. Not published."
  },
  "401878737": {
   "day": "2026-12-26",
-  "made": 1798295849
+  "made": 1798295849,
+  "skipped": "'How the match flowed' scene (0:27-0:38): the 16' Jackson 1-0 and 28' Gruev 2-0 goal labels above the chart run into each other; the 28' marker dot is drawn on top of the end of the first label, hiding the '0' of '1-0' (reads \"16' Jackson 1-\"). Same label fault in recap.html as 401882763. Everything else checked out (score 2-0 official and completed, shot map 19 and 9 shots match ESPN). Not published."
  }
 }
