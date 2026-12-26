@@ -610,54 +610,6 @@
     ]
    }
   },
-  "10": {
-   "league": "nba",
-   "event": "401910187",
-   "note": "Washington Wizards vs Portland Trail Blazers, 2026-12-26T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Wizards 11-20, Trail Blazers 17-13",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-20",
-       "a": "17-13"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "14th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "3-7"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWL",
-       "a": "LWWLL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "17-13 v 11-20"
-    ]
-   }
-  },
   "11": {
    "league": "ncaaf",
    "event": "401874418",
