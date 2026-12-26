@@ -1437,5 +1437,20 @@
    "timePKT": "2026-12-27T03:25:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=2506285402242698271"
   }
+ },
+ "401878733": {
+  "title": "Hull City vs Liverpool 1-1 | Points Shared | Premier League Match Recap",
+  "league": "eng.1",
+  "day": "2026-12-26",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-27T01:55:00",
+  "scheduledUTC": "2026-12-26T20:55:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=-7911417185673657832",
+  "afterFinalMin": 93,
+  "note": "match was 9 min past the final whistle when first picked; video ready 11 min after the build started (20 min after the whistle), but three Championship recaps from the same run already held 00:25, 00:55 and 01:25 PKT, so 01:55 PKT is the first slot 30 min clear. The video, description and chapters give Mac Allister's goal as 45'; ESPN's record says 45'+1'. Facebook: 03:45 PKT is the first slot 20 min clear of the 03:25 recap; that is the 8th recap on Facebook in 24 hours.",
+  "fb": {
+   "timePKT": "2026-12-27T03:45:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=3492207223751657391"
+  }
  }
 }
