@@ -1422,5 +1422,20 @@
    "timePKT": "2026-12-27T03:05:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-7504533216158858711"
   }
+ },
+ "401879679": {
+  "title": "West Ham United vs Norwich City 1-1 | Points Shared | League Championship Match Recap",
+  "league": "eng.2",
+  "day": "2026-12-26",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2026-12-27T01:25:00",
+  "scheduledUTC": "2026-12-26T20:25:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=6406975403050944400",
+  "afterFinalMin": 213,
+  "note": "match was 136 min past the final whistle when first picked; the build took 21 min (the runner's Tools step alone took 11); 01:25 PKT is the first slot 30 min after the Lincoln-West Brom recap (00:55). Goal scene caption for Musaba reads 'scores with his right foot .' (stray space, no place given in the data). Facebook: 03:25 PKT is the first slot 20 min clear of the 03:05 recap and the daily posts.",
+  "fb": {
+   "timePKT": "2026-12-27T03:25:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=2506285402242698271"
+  }
  }
 }
