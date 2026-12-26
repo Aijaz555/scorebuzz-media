@@ -822,19 +822,6 @@
     "lg": "Vietnam V.League 1"
    }
   },
-  "11": {
-   "league": "sb1252",
-   "event": "7511455",
-   "note": "Garudayaksa vs Isenmulang Kalteng, 2026-12-26T12:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "42789",
-    "aid": "41269",
-    "fx": "4441676",
-    "lg": "Indonesia Super League"
-   }
-  },
   "12": {
    "league": "epl",
    "event": "401878737",
@@ -1621,6 +1608,192 @@
     "headline": [
      "14th v 16th",
      "4 points apart"
+    ]
+   }
+  },
+  "17": {
+   "league": "serieb",
+   "event": "401899478",
+   "note": "US Avellino vs Juve Stabia, 2026-12-26T16:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "angle": {
+    "tag": "Serie B",
+    "strap": "5th v 17th in the Serie B",
+    "mod": {
+     "type": "table",
+     "title": "Serie B · as it stands",
+     "h": "4055",
+     "a": "3975",
+     "rows": [
+      {
+       "id": "2923",
+       "n": "Palermo",
+       "p": 18,
+       "gd": 22,
+       "gf": 43,
+       "pts": 41
+      },
+      {
+       "id": "2573",
+       "n": "Modena",
+       "p": 18,
+       "gd": 20,
+       "gf": 32,
+       "pts": 39
+      },
+      {
+       "id": "3991",
+       "n": "Mantova",
+       "p": 18,
+       "gd": 10,
+       "gf": 30,
+       "pts": 33
+      },
+      {
+       "id": "11139",
+       "n": "Sudtirol",
+       "p": 18,
+       "gd": 1,
+       "gf": 20,
+       "pts": 28
+      },
+      {
+       "id": "4055",
+       "n": "Avellino",
+       "p": 18,
+       "gd": 8,
+       "gf": 28,
+       "pts": 27
+      },
+      {
+       "id": "3346",
+       "n": "Ascoli",
+       "p": 18,
+       "gd": 6,
+       "gf": 28,
+       "pts": 27
+      },
+      {
+       "id": "3988",
+       "n": "Carrarese",
+       "p": 18,
+       "gd": 3,
+       "gf": 21,
+       "pts": 27
+      },
+      {
+       "id": "4059",
+       "n": "Benevento",
+       "p": 18,
+       "gd": 8,
+       "gf": 30,
+       "pts": 26
+      },
+      {
+       "id": "3956",
+       "n": "Pisa",
+       "p": 18,
+       "gd": 0,
+       "gf": 26,
+       "pts": 24
+      },
+      {
+       "id": "2734",
+       "n": "Sampdoria",
+       "p": 18,
+       "gd": -7,
+       "gf": 20,
+       "pts": 23
+      },
+      {
+       "id": "119",
+       "n": "Verona",
+       "p": 18,
+       "gd": 3,
+       "gf": 27,
+       "pts": 22
+      },
+      {
+       "id": "4050",
+       "n": "Cremonese",
+       "p": 18,
+       "gd": 1,
+       "gf": 23,
+       "pts": 22
+      },
+      {
+       "id": "3337",
+       "n": "Cesena",
+       "p": 18,
+       "gd": -2,
+       "gf": 21,
+       "pts": 22
+      },
+      {
+       "id": "3345",
+       "n": "Arezzo",
+       "p": 18,
+       "gd": -14,
+       "gf": 15,
+       "pts": 22
+      },
+      {
+       "id": "3257",
+       "n": "Catanzaro",
+       "p": 18,
+       "gd": -6,
+       "gf": 24,
+       "pts": 20
+      },
+      {
+       "id": "3952",
+       "n": "Padova",
+       "p": 18,
+       "gd": -6,
+       "gf": 19,
+       "pts": 20
+      },
+      {
+       "id": "3975",
+       "n": "Juve Stabia",
+       "p": 18,
+       "gd": -4,
+       "gf": 22,
+       "pts": 19
+      },
+      {
+       "id": "11137",
+       "n": "Virtus Entella",
+       "p": 18,
+       "gd": -13,
+       "gf": 15,
+       "pts": 14
+      },
+      {
+       "id": "2574",
+       "n": "Empoli",
+       "p": 18,
+       "gd": -14,
+       "gf": 20,
+       "pts": 14
+      },
+      {
+       "id": "120",
+       "n": "Vicenza",
+       "p": 18,
+       "gd": -16,
+       "gf": 20,
+       "pts": 12
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Serie B",
+    "headline": [
+     "5th v 17th",
+     "8 points apart"
     ]
    }
   },
