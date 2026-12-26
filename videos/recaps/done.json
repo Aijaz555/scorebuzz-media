@@ -1107,5 +1107,9 @@
   "day": "2026-12-26",
   "made": 1798309685,
   "skipped": "'How the match flowed' scene (0:28-0:39): the 86' Alemayehu 1-0 goal label above the chart is drawn to the left of its marker without the offset, so the marker dot sits on top of the text and hides the score (reads \"86' Alemayehu\" then the dot then \"0\"); same label fault in recap.html as 401880075. The 90'+2' Greenwood 1-1 goal has no label (known gap). Not published."
+ },
+ "401880074": {
+  "day": "2026-12-26",
+  "made": 1798312585
  }
 }
