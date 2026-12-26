@@ -24,55 +24,7 @@
   "SUN"
  ],
  "top25": 15,
- "pin": {
-  "league": "nba",
-  "event": "401910188",
-  "note": "Atlanta Hawks vs Charlotte Hornets, 2026-12-26T20:30:00Z",
-  "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-  "angle": {
-   "tag": "Season series",
-   "strap": "Season series: ATL leads series 2-0",
-   "mod": {
-    "type": "duel",
-    "title": "Tale of the tape",
-    "rows": [
-     {
-      "k": "Record",
-      "h": "18-11",
-      "a": "11-18"
-     },
-     {
-      "k": "East seed",
-      "h": "4th",
-      "a": "12th"
-     },
-     {
-      "k": "Streak",
-      "h": "W1",
-      "a": "W2"
-     },
-     {
-      "k": "Last 10",
-      "h": "5-5",
-      "a": "6-4"
-     },
-     {
-      "k": "Last 5",
-      "h": "LWWLW",
-      "a": "WWLWW"
-     }
-    ],
-    "note": "Season series: ATL leads series 2-0"
-   }
-  },
-  "th": {
-   "tag": "Season series",
-   "headline": [
-    "Meeting three",
-    "ATL leads series 2-0"
-   ]
-  }
- },
+ "pin": null,
  "slots": {
   "1": {
    "league": "nfl",
@@ -211,6 +163,54 @@
     "tag": "NBA",
     "headline": [
      "13-17 v 8-23"
+    ]
+   }
+  },
+  "4": {
+   "league": "nhl",
+   "event": "401892998",
+   "note": "Washington Capitals vs Columbus Blue Jackets, 2026-12-27T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Blue Jackets have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-15-0",
+       "a": "18-17-1"
+      },
+      {
+       "k": "East seed",
+       "h": "11th",
+       "a": "12th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W4"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3-0",
+       "a": "7-3-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLW",
+       "a": "LWWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Capitals stop it?"
     ]
    }
   },
