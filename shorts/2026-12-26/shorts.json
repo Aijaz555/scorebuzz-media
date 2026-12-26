@@ -1,0 +1,845 @@
+[
+ {
+  "id": "s01-nba-xmas-board",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2026-12-26T15:30:00",
+  "yt": "2026-12-26T19:30:00",
+  "ytBrand": "7677948",
+  "thumb": {
+   "kicker": "NBA Christmas Day",
+   "big": "5",
+   "hook": "games. All the *scores*",
+   "sticker": "FINAL",
+   "emoji": "🎄"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 13.0,
+    "first": 1.0,
+    "step": 2.0,
+    "kicker": "NBA · Christmas Day 2026",
+    "title": "Christmas scores",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Knicks",
+      "homeAbbr": "NY",
+      "hs": 91,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+      "away": "Spurs",
+      "awayAbbr": "SA",
+      "as": 93,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+      "note": "Wembanyama 41"
+     },
+     {
+      "home": "Celtics",
+      "homeAbbr": "BOS",
+      "hs": 131,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "away": "Heat",
+      "awayAbbr": "MIA",
+      "as": 85,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+      "note": "Tatum 30"
+     },
+     {
+      "home": "Lakers",
+      "homeAbbr": "LAL",
+      "hs": 104,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+      "away": "76ers",
+      "awayAbbr": "PHI",
+      "as": 126,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+      "note": "Maxey 29, LeBron 24"
+     },
+     {
+      "home": "Timberwolves",
+      "homeAbbr": "MIN",
+      "hs": 107,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+      "away": "Thunder",
+      "awayAbbr": "OKC",
+      "as": 114,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+      "note": "SGA 38, McCain 31"
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 4.2,
+    "label": "Christmas takeaways",
+    "title": "What we learned",
+    "rows": [
+     [
+      "Celtics",
+      "11",
+      "straight wins"
+     ],
+     [
+      "Knicks",
+      "15–16",
+      "4 losses in a row"
+     ],
+     [
+      "Lakers",
+      "2",
+      "straight losses (1st time)"
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best game of Christmas Day?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "NBA Christmas Day Scores: Wemby 41, Celtics Win by 46 🎄 #shorts",
+  "description": "NBA Christmas Day 2026 scores: Victor Wembanyama scored 41 as the San Antonio Spurs beat the New York Knicks 93-91, the Boston Celtics routed the Miami Heat 131-85 for their 11th straight win, LeBron James and the Philadelphia 76ers won 126-104 at the Los Angeles Lakers, and Shai Gilgeous-Alexander's 38 led the Oklahoma City Thunder past the Minnesota Timberwolves 114-107.\n\nNBA scores today and standings: https://scorebuzz.net\n\n#NBA #NBAXmas #Wembanyama #shorts",
+  "tags": [
+   "nba christmas day",
+   "nba christmas scores",
+   "nba scores today",
+   "spurs vs knicks",
+   "celtics vs heat",
+   "76ers vs lakers",
+   "thunder vs timberwolves",
+   "victor wembanyama",
+   "lebron james",
+   "jayson tatum",
+   "scorebuzz"
+  ],
+  "fbtext": "🎄 NBA Christmas Day, every score.\n\nWemby's 41 beat the Knicks, the Celtics won by 46 for an 11th straight win, LeBron's Sixers beat the Lakers in LA and SGA and Jared McCain combined for 69 in Minnesota.\n\nBest game of the day? 👇\n\n#NBA #NBAXmas #Wembanyama #Reels"
+ },
+ {
+  "id": "s02-epl-christmas-table",
+  "sport": "football",
+  "league": "epl",
+  "bed": "anthem",
+  "fb": "2026-12-26T12:45:00",
+  "thumb": {
+   "kicker": "Premier League at Christmas",
+   "big": "+6",
+   "hook": "Arsenal *clear* on top",
+   "sticker": "TABLE",
+   "emoji": "🎄"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Premier League · Christmas Day",
+    "title": "Arsenal top by SIX",
+    "sub": "The table before Boxing Day"
+   },
+   {
+    "type": "table",
+    "dur": 7.0,
+    "label": "Premier League · 16 games",
+    "cols": [
+     "W",
+     "D",
+     "L",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Arsenal",
+      11,
+      4,
+      1,
+      37
+     ],
+     [
+      2,
+      "Man City",
+      9,
+      4,
+      3,
+      31
+     ],
+     [
+      3,
+      "Brighton",
+      9,
+      3,
+      4,
+      30
+     ],
+     [
+      4,
+      "Liverpool",
+      8,
+      5,
+      3,
+      29
+     ],
+     [
+      5,
+      "Leeds",
+      7,
+      6,
+      3,
+      27
+     ],
+     [
+      6,
+      "Brentford",
+      6,
+      7,
+      3,
+      25
+     ],
+     [
+      7,
+      "Aston Villa",
+      6,
+      7,
+      3,
+      25
+     ],
+     [
+      8,
+      "Newcastle",
+      7,
+      4,
+      5,
+      25
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Arsenal",
+    "value": "1",
+    "unit": "league defeat",
+    "text": "in 16 games"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Boxing Day",
+    "title": "Newcastle v Man City",
+    "sub": "8pm GMT / 3pm ET · City can cut the gap to 3"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who wins the league?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Premier League Table at Christmas: Arsenal 6 Points Clear 🎄 #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🎄 The Premier League table at Christmas.\n\nArsenal are six points clear with one defeat in 16 games. Man City are second, surprise package Brighton third and Liverpool fourth, with Leeds fifth. City can cut the gap at Newcastle tonight (8pm GMT / 3pm ET).\n\nWho wins the league? 👇\n\n#PremierLeague #Arsenal #ManCity #Reels"
+ },
+ {
+  "id": "s03-hull-liverpool",
+  "sport": "football",
+  "league": "epl",
+  "bed": "drama",
+  "venue": "The MKM Stadium",
+  "fb": "2026-12-26T18:15:00",
+  "thumb": {
+   "kicker": "Hull v Liverpool · Boxing Day",
+   "big": "0",
+   "hook": "home *defeats* for Hull",
+   "sticker": "TODAY",
+   "emoji": "🏟️"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Premier League · 5:30pm GMT",
+    "title": "No away team has won here this season",
+    "sub": "Hull City v Liverpool"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Hull at home",
+    "value": "8",
+    "unit": "games unbeaten",
+    "text": "3 wins, 5 draws"
+   },
+   {
+    "type": "list",
+    "dur": 4.6,
+    "label": "The numbers",
+    "title": "Hull v Liverpool",
+    "rows": [
+     [
+      "Hull's last 3 PL home games v Liverpool",
+      "3",
+      "wins"
+     ],
+     [
+      "Liverpool's last 8 PL Boxing Days",
+      "8",
+      "wins"
+     ],
+     [
+      "Liverpool in the table",
+      "4th",
+      "29 pts"
+     ],
+     [
+      "Hull in the table",
+      "9th",
+      "24 pts"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 4.0,
+    "label": "Opta's prediction",
+    "title": "Win chances",
+    "rows": [
+     [
+      "Liverpool",
+      "43.0%",
+      ""
+     ],
+     [
+      "Draw",
+      "25.3%",
+      ""
+     ],
+     [
+      "Hull",
+      "31.7%",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Hull or Liverpool?",
+    "sub": "Predict the score 👇"
+   }
+  ],
+  "title": "Hull vs Liverpool: Hull Unbeaten at Home 🏟️ #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🏟️ No away team has won at Hull this season.\n\nHull City are unbeaten in eight Premier League home games (W3 D5) and have won their last three home league games against Liverpool. But Liverpool have won their last eight Premier League Boxing Day games. Kick-off 5:30pm GMT / 12:30pm ET.\n\nPredict the score 👇\n\n#HullCity #LFC #Liverpool #Reels"
+ },
+ {
+  "id": "s04-bills-broncos",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "drama",
+  "venue": "Empower Field at Mile High",
+  "fb": "2026-12-26T20:55:00",
+  "thumb": {
+   "kicker": "Bills at Broncos · Christmas",
+   "big": "46",
+   "hook": "yards. *1:10* left.",
+   "sticker": "THRILLER",
+   "emoji": "🎯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NFL · Christmas Day",
+    "title": "90 seconds of chaos in Denver",
+    "sub": "Bills at Broncos"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "1:30 left",
+    "title": "Broncos lead 20–17",
+    "sub": "Wil Lutz kicks a 32-yard field goal"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "1:10 left",
+    "title": "Allen to DJ Moore, 46 yards",
+    "sub": "3 plays, 63 yards, 20 seconds"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Closing seconds",
+    "title": "Pat Bryant fumbles at the Buffalo 23",
+    "sub": "Amani Hooker recovers"
+   },
+   {
+    "type": "score",
+    "dur": 3.4,
+    "label": "Final",
+    "home": "Broncos",
+    "homeAbbr": "DEN",
+    "homeScore": 20,
+    "away": "Bills",
+    "awayAbbr": "BUF",
+    "awayScore": 24,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+    "note": "Denver's NFL-record run of 18 straight one-score wins is over"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Bills or Broncos in January?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Bills vs Broncos: Josh Allen 46-Yard TD With 1:10 Left #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🎯 Denver kicked ahead with 90 seconds left. Josh Allen needed 20.\n\nAllen hit DJ Moore for a 46-yard touchdown with 1:10 to go, then Amani Hooker recovered Pat Bryant's fumble to seal a 24–20 Bills win. It ended the Broncos' NFL-record run of 18 straight one-score wins, and Buffalo (13–2) can clinch the AFC's No. 1 seed on Sunday if Dallas beat or tie Jacksonville.\n\nWho comes out of the AFC? 👇\n\n#BillsMafia #Broncos #JoshAllen #Reels"
+ },
+ {
+  "id": "s05-barca-17-of-18",
+  "sport": "football",
+  "league": "laliga",
+  "bed": "anthem",
+  "fb": "2026-12-26T23:20:00",
+  "thumb": {
+   "kicker": "LaLiga at the winter break",
+   "big": "17/18",
+   "hook": "wins for *Barça*",
+   "sticker": "WOW",
+   "emoji": "🔵🔴"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "LaLiga · winter break",
+    "title": "17 wins from 18 games",
+    "sub": "Barcelona are flying"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Barcelona",
+    "value": "71",
+    "unit": "goals",
+    "text": "in 18 LaLiga games"
+   },
+   {
+    "type": "table",
+    "dur": 6.0,
+    "label": "LaLiga · winter break",
+    "cols": [
+     "P",
+     "W",
+     "D",
+     "L",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Barcelona",
+      18,
+      17,
+      0,
+      1,
+      51
+     ],
+     [
+      2,
+      "Real Madrid",
+      18,
+      14,
+      1,
+      3,
+      43
+     ],
+     [
+      3,
+      "Atlético Madrid",
+      18,
+      12,
+      2,
+      4,
+      38
+     ],
+     [
+      4,
+      "Real Betis",
+      17,
+      9,
+      4,
+      4,
+      31
+     ],
+     [
+      5,
+      "Sevilla",
+      17,
+      8,
+      5,
+      4,
+      29
+     ],
+     [
+      6,
+      "Athletic Club",
+      17,
+      7,
+      6,
+      4,
+      27
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "The gap",
+    "title": "8 points clear of Real Madrid",
+    "sub": "Zero draws all season"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Can anyone catch Barça?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Barcelona: 17 Wins From 18 LaLiga Games #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "🔵🔴 17 wins from 18 games.\n\nBarcelona go into LaLiga's winter break on 51 points, eight clear of Real Madrid, with 71 goals scored and not a single draw. Atlético are third on 38.\n\nCan anyone catch Barça? 👇\n\n#Barca #FCBarcelona #LaLiga #Reels"
+ },
+ {
+  "id": "s06-europe-christmas",
+  "sport": "football",
+  "bed": "anthem",
+  "fb": "2026-12-27T01:50:00",
+  "thumb": {
+   "kicker": "Europe at Christmas",
+   "big": "4th",
+   "hook": "Bayern are *4th*?!",
+   "sticker": "SURPRISE",
+   "emoji": "😳"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Europe's top leagues at Christmas",
+    "title": "Lazio top. Bayern 4th.",
+    "sub": "The table surprises of 2026–27"
+   },
+   {
+    "type": "table",
+    "dur": 5.2,
+    "label": "Serie A · 16 games",
+    "cols": [
+     "W",
+     "D",
+     "L",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Lazio",
+      13,
+      3,
+      0,
+      42
+     ],
+     [
+      2,
+      "Inter",
+      11,
+      4,
+      1,
+      37
+     ],
+     [
+      3,
+      "AC Milan",
+      10,
+      5,
+      1,
+      35
+     ],
+     [
+      4,
+      "Roma",
+      10,
+      3,
+      3,
+      33
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   },
+   {
+    "type": "table",
+    "dur": 5.2,
+    "label": "Bundesliga · 14 games",
+    "cols": [
+     "W",
+     "D",
+     "L",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Leverkusen",
+      10,
+      1,
+      3,
+      31
+     ],
+     [
+      2,
+      "Freiburg",
+      9,
+      3,
+      2,
+      30
+     ],
+     [
+      3,
+      "Dortmund",
+      9,
+      3,
+      2,
+      30
+     ],
+     [
+      4,
+      "Bayern Munich",
+      8,
+      5,
+      1,
+      29
+     ]
+    ],
+    "highlight": [
+     4
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Ligue 1 · 14 games",
+    "title": "PSG 8 points clear",
+    "sub": "35 points, Marseille second on 27"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Lazio or Inter for the Scudetto?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Lazio Unbeaten, Bayern 4th: Europe's Tables at Christmas #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "😳 Lazio top and unbeaten. Bayern fourth.\n\nLazio lead Serie A by five points after 16 games without a defeat (13 wins, 3 draws). In Germany, Leverkusen top the Bundesliga with Bayern Munich two points back in fourth. PSG are eight clear in Ligue 1.\n\nBiggest surprise of the season so far? 👇\n\n#SerieA #Lazio #Bundesliga #Reels"
+ },
+ {
+  "id": "s07-jsn-record",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "drama",
+  "venue": "Lumen Field",
+  "fb": "2026-12-27T04:35:00",
+  "yt": "2026-12-27T03:30:00",
+  "ytBrand": "7677948",
+  "thumb": {
+   "kicker": "Jaxon Smith-Njigba",
+   "big": "231",
+   "hook": "yards from *history*",
+   "sticker": "RECORD",
+   "emoji": "📈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NFL record watch",
+    "title": "231 yards from history",
+    "sub": "Jaxon Smith-Njigba, Seahawks"
+   },
+   {
+    "type": "stat",
+    "dur": 3.6,
+    "label": "JSN in 2026",
+    "value": "1734",
+    "unit": "receiving yards",
+    "text": "through 15 games"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "The record",
+    "value": "1964",
+    "unit": "yards",
+    "text": "Calvin Johnson, the NFL single-season mark"
+   },
+   {
+    "type": "list",
+    "dur": 4.4,
+    "label": "What he needs",
+    "title": "2 games left",
+    "rows": [
+     [
+      "To break the record",
+      "231",
+      "yds"
+     ],
+     [
+      "Per game",
+      "116",
+      "yds"
+     ],
+     [
+      "His average so far",
+      "115.6",
+      "yds"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.2,
+    "label": "Christmas night v Rams",
+    "title": "9 catches, 121 yards, 1 TD",
+    "sub": "His 16th touchdown catch of the season"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Does JSN break it?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Jaxon Smith-Njigba Is 231 Yards From Calvin Johnson's Record 📈 #shorts",
+  "description": "Seattle Seahawks receiver Jaxon Smith-Njigba has 1,734 receiving yards through 15 games, 231 short of breaking Calvin Johnson's NFL single-season record of 1,964 yards with two games left. He needs about 116 yards a game, almost exactly his season average, after 9 catches for 121 yards and his 16th touchdown catch of the season in Seattle's 20-13 win over the Los Angeles Rams.\n\nNFL scores, stats and standings: https://scorebuzz.net\n\n#JSN #Seahawks #NFL #shorts",
+  "tags": [
+   "jaxon smith-njigba",
+   "jsn",
+   "jaxon smith-njigba record",
+   "calvin johnson record",
+   "nfl receiving yards record",
+   "most receiving yards in a season",
+   "seahawks",
+   "seahawks vs rams",
+   "nfl records",
+   "nfl shorts",
+   "scorebuzz"
+  ],
+  "fbtext": "📈 Jaxon Smith-Njigba is 231 yards from NFL history.\n\nThe Seahawks star has 1,734 receiving yards through 15 games. Calvin Johnson's single-season record is 1,964. JSN needs about 116 yards a game in Seattle's last two, which is basically his average so far.\n\nDoes he break it? 👇\n\n#JSN #Seahawks #NFL #Reels"
+ },
+ {
+  "id": "s08-lebron-bronny",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "anthem",
+  "venue": "crypto.com Arena",
+  "fb": "2026-12-27T06:25:00",
+  "thumb": {
+   "kicker": "76ers at Lakers · Christmas",
+   "big": "24+12",
+   "hook": "LeBron's *LA return*",
+   "sticker": "HISTORY",
+   "emoji": "👑"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NBA · Christmas Day",
+    "title": "LeBron came back to LA and won",
+    "sub": "Then he guarded his son"
+   },
+   {
+    "type": "score",
+    "dur": 3.4,
+    "label": "Christmas Day",
+    "home": "Lakers",
+    "homeAbbr": "LAL",
+    "homeScore": 104,
+    "away": "76ers",
+    "awayAbbr": "PHI",
+    "awayScore": 126,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+    "note": "Luka Doncic sat out injured"
+   },
+   {
+    "type": "list",
+    "dur": 4.2,
+    "label": "LeBron James",
+    "title": "His Christmas",
+    "rows": [
+     [
+      "Points",
+      "24",
+      ""
+     ],
+     [
+      "Rebounds",
+      "12",
+      ""
+     ],
+     [
+      "Christmas games (record)",
+      "21",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "The final minutes",
+    "title": "LeBron v Bronny",
+    "sub": "The NBA's first father-son matchup"
+   },
+   {
+    "type": "text",
+    "dur": 3.0,
+    "label": "Next week",
+    "title": "LeBron turns 42",
+    "sub": "Maxey scored 29, Edgecombe 21"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who wins: LeBron or Bronny?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "LeBron vs Bronny: Father Guards Son in LA Return 👑 #shorts",
+  "description": "",
+  "tags": [],
+  "fbtext": "👑 LeBron's first game back in LA ended with him guarding his son.\n\nLeBron James had 24 points and 12 rebounds in a record 21st Christmas game as the 76ers beat the Lakers 126–104. In the final minutes he checked back in to go up against Bronny, the NBA's first father-son matchup.\n\nWhat a moment. Who won the duel? 👇\n\n#LeBron #Bronny #Sixers #Reels"
+ }
+]
