@@ -173,15 +173,6 @@
     ]
    }
   },
-  "4": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Sunday, December 27",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "5": {
    "league": "pwhl",
    "event": "401935256",
@@ -296,45 +287,51 @@
    }
   },
   "10": {
-   "league": "nfl",
-   "event": "401873149",
-   "note": "Baltimore Ravens vs Cleveland Browns, 2026-12-27T18:00:00Z",
+   "league": "nhl",
+   "event": "401893009",
+   "note": "New Jersey Devils vs Boston Bruins, 2026-12-28T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "NFL",
-    "strap": "Ravens 4-9-1, Browns 8-6",
+    "tag": "Season series",
+    "strap": "Season series: NJ leads series 2-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "4-9-1",
-       "a": "8-6"
+       "h": "27-12-0",
+       "a": "20-17-1"
       },
       {
-       "k": "American Football seed",
-       "h": "12th",
-       "a": "8th"
+       "k": "East seed",
+       "h": "2nd",
+       "a": "10th"
       },
       {
        "k": "Streak",
-       "h": "-",
-       "a": "L1"
+       "h": "L3",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4-0",
+       "a": "3-7-0"
       },
       {
        "k": "Last 5",
-       "h": "LLLLT",
-       "a": "WLWWL"
+       "h": "WWLLL",
+       "a": "LLLLW"
       }
-     ]
+     ],
+     "note": "Season series: NJ leads series 2-0"
     }
    },
    "th": {
-    "tag": "NFL",
+    "tag": "Season series",
     "headline": [
-     "8-6 v 4-9-1",
-     "8th v 12th in the American Football"
+     "Meeting three",
+     "NJ leads series 2-0"
     ]
    }
   },
@@ -387,51 +384,52 @@
     ]
    }
   },
-  "12": {
-   "league": "nba",
-   "event": "401910200",
-   "note": "Sacramento Kings vs Utah Jazz, 2026-12-27T23:00:00Z",
+  "13": {
+   "league": "nhl",
+   "event": "401893008",
+   "note": "Montreal Canadiens vs Dallas Stars, 2026-12-28T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "NBA",
-    "strap": "Kings 4-25, Jazz 8-24",
+    "tag": "Season series",
+    "strap": "Season series: MTL leads series 1-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "4-25",
-       "a": "8-24"
+       "h": "19-12-8",
+       "a": "22-12-2"
       },
       {
-       "k": "West seed",
-       "h": "15th",
-       "a": "12th"
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "6th"
       },
       {
        "k": "Streak",
-       "h": "L3",
-       "a": "L1"
+       "h": "W1",
+       "a": "W2"
       },
       {
        "k": "Last 10",
-       "h": "2-8",
-       "a": "3-7"
+       "h": "5-2-3",
+       "a": "6-4-0"
       },
       {
        "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LLLWL"
+       "h": "WLWLW",
+       "a": "LLLWW"
       }
-     ]
+     ],
+     "note": "Season series: MTL leads series 1-0"
     }
    },
    "th": {
-    "tag": "NBA",
+    "tag": "Season series",
     "headline": [
-     "8-24 v 4-25",
-     "12th v 15th in the West"
+     "Meeting two",
+     "MTL leads series 1-0"
     ]
    }
   },
@@ -620,6 +618,55 @@
     "tag": "NHL",
     "headline": [
      "27-8-4 v 18-18-1"
+    ]
+   }
+  },
+  "19": {
+   "league": "nhl",
+   "event": "401893010",
+   "note": "New York Islanders vs Ottawa Senators, 2026-12-28T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: OTT leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "18-13-7",
+       "a": "23-10-5"
+      },
+      {
+       "k": "East seed",
+       "h": "8th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-4-2",
+       "a": "6-2-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWL",
+       "a": "WLLLW"
+      }
+     ],
+     "note": "Season series: OTT leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "OTT leads series 1-0"
     ]
    }
   },
