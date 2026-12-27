@@ -366,17 +366,13 @@
    }
   },
   "7": {
-   "league": "sb1353",
-   "event": "7508270",
-   "note": "Felgueiras vs Academica, 2026-12-27T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "22382",
-    "aid": "14236",
-    "fx": "4395189",
-    "lg": "Liga Portugal 2"
-   }
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Sunday, December 27",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "9": {
    "league": "nhl",
@@ -2026,7 +2022,7 @@
   "37791": "cafcl:9",
   "37792": "cafcc:9",
   "37800": "arg2:9",
-  "37821": "acle:4",
+  "37821": "acle:5",
   "37899": "slv:9",
   "37903": "ligamx:9",
   "37969": "hon:9",
