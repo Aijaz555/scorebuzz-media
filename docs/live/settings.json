@@ -26,55 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "2": {
-   "league": "nhl",
-   "event": "401892994",
-   "note": "Florida Panthers vs Tampa Bay Lightning, 2026-12-26T23:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Battle of Florida",
-    "strap": "Battle of Florida: Panthers v Lightning",
-    "mod": {
-     "type": "duel",
-     "title": "Battle of Florida",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "21-11-5",
-       "a": "20-12-5"
-      },
-      {
-       "k": "East seed",
-       "h": "4th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-2-2",
-       "a": "3-4-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLWL",
-       "a": "LWWLL"
-      }
-     ],
-     "note": "Season series: TB leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Battle of Florida",
-    "headline": [
-     "Battle of Florida",
-     "5th v 4th in the East"
-    ]
-   }
-  },
   "4": {
    "league": "nhl",
    "event": "401892998",
@@ -709,6 +660,15 @@
      "16th v 6th in the East"
     ]
    }
+  },
+  "20": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Saturday, December 26",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   }
  },
  "fit": {
