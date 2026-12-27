@@ -382,55 +382,6 @@
     ]
    }
   },
-  "7": {
-   "league": "nhl",
-   "event": "401893003",
-   "note": "Los Angeles Kings vs Utah Mammoth, 2026-12-27T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: LA leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-17-3",
-       "a": "20-14-5"
-      },
-      {
-       "k": "West seed",
-       "h": "13th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-5-1",
-       "a": "5-3-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLW",
-       "a": "WLWLL"
-      }
-     ],
-     "note": "Season series: LA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "LA leads series 1-0"
-    ]
-   }
-  },
   "8": {
    "league": "sb19245",
    "event": "7385581",
@@ -582,55 +533,6 @@
     "aid": "45434",
     "fx": "4468635",
     "lg": "Football"
-   }
-  },
-  "17": {
-   "league": "nhl",
-   "event": "401893002",
-   "note": "Calgary Flames vs Vancouver Canucks, 2026-12-27T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Flames have lost five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-20-4",
-       "a": "8-29-2"
-      },
-      {
-       "k": "West seed",
-       "h": "14th",
-       "a": "16th"
-      },
-      {
-       "k": "Streak",
-       "h": "L5",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-5-2",
-       "a": "2-8-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLL",
-       "a": "WLLLW"
-      }
-     ],
-     "note": "Season series: VAN leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Five defeats in a row",
-     "can the Flames end it?"
-    ]
    }
   },
   "20": {
