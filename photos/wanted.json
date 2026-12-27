@@ -12,6 +12,12 @@
   "country": ""
  },
  {
+  "slug": "gainbridge-fieldhouse",
+  "name": "Gainbridge Fieldhouse",
+  "city": "Indianapolis",
+  "country": ""
+ },
+ {
   "slug": "lenovo-center",
   "name": "Lenovo Center",
   "city": "Raleigh",
@@ -21,6 +27,12 @@
   "slug": "grand-casino-arena",
   "name": "Grand Casino Arena",
   "city": "Saint Paul",
+  "country": "USA"
+ },
+ {
+  "slug": "benchmark-international-arena",
+  "name": "Benchmark International Arena",
+  "city": "Tampa",
   "country": "USA"
  }
 ]
