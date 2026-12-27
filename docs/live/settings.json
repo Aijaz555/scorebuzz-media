@@ -60,124 +60,188 @@
    }
   },
   "4": {
-   "league": "spl",
-   "event": "401878299",
-   "note": "Heart of Midlothian vs Hibernian, 2026-12-27T12:00:00Z",
+   "league": "serieb",
+   "event": "401899474",
+   "note": "Mantova vs Padova, 2026-12-27T14:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "tt": "plain",
    "angle": {
-    "tag": "Scottish Premiership",
-    "strap": "3rd v 11th in the Scottish Premiership",
+    "tag": "Serie B",
+    "strap": "3rd v 16th in the Serie B",
     "mod": {
      "type": "table",
-     "title": "Scottish Premiership · as it stands",
-     "h": "262",
-     "a": "258",
+     "title": "Serie B · as it stands",
+     "h": "3991",
+     "a": "3952",
      "rows": [
       {
-       "id": "257",
-       "n": "Rangers",
+       "id": "2923",
+       "n": "Palermo",
        "p": 19,
-       "gd": 25,
-       "gf": 41,
-       "pts": 48
-      },
-      {
-       "id": "256",
-       "n": "Celtic",
-       "p": 19,
-       "gd": 28,
-       "gf": 45,
-       "pts": 44
-      },
-      {
-       "id": "262",
-       "n": "Hearts",
-       "p": 18,
        "gd": 22,
-       "gf": 50,
-       "pts": 35
+       "gf": 44,
+       "pts": 42
       },
       {
-       "id": "264",
-       "n": "Dundee Utd",
+       "id": "2573",
+       "n": "Modena",
        "p": 19,
-       "gd": -3,
-       "gf": 27,
-       "pts": 29
+       "gd": 20,
+       "gf": 33,
+       "pts": 40
       },
       {
-       "id": "254",
-       "n": "Falkirk",
-       "p": 20,
-       "gd": 4,
-       "gf": 26,
+       "id": "3991",
+       "n": "Mantova",
+       "p": 18,
+       "gd": 10,
+       "gf": 30,
+       "pts": 33
+      },
+      {
+       "id": "4055",
+       "n": "Avellino",
+       "p": 19,
+       "gd": 14,
+       "gf": 34,
+       "pts": 30
+      },
+      {
+       "id": "11139",
+       "n": "Sudtirol",
+       "p": 18,
+       "gd": 1,
+       "gf": 20,
+       "pts": 28
+      },
+      {
+       "id": "3346",
+       "n": "Ascoli",
+       "p": 18,
+       "gd": 6,
+       "gf": 28,
        "pts": 27
       },
       {
-       "id": "261",
-       "n": "Dundee",
-       "p": 20,
-       "gd": -12,
-       "gf": 25,
+       "id": "3988",
+       "n": "Carrarese",
+       "p": 18,
+       "gd": 3,
+       "gf": 21,
+       "pts": 27
+      },
+      {
+       "id": "4059",
+       "n": "Benevento",
+       "p": 18,
+       "gd": 8,
+       "gf": 30,
+       "pts": 26
+      },
+      {
+       "id": "3956",
+       "n": "Pisa",
+       "p": 18,
+       "gd": 0,
+       "gf": 26,
+       "pts": 24
+      },
+      {
+       "id": "2734",
+       "n": "Sampdoria",
+       "p": 18,
+       "gd": -7,
+       "gf": 20,
        "pts": 23
       },
       {
-       "id": "266",
-       "n": "Motherwell",
-       "p": 20,
-       "gd": -6,
-       "gf": 23,
-       "pts": 21
-      },
-      {
-       "id": "267",
-       "n": "St Johnstone",
-       "p": 19,
-       "gd": -7,
-       "gf": 31,
-       "pts": 21
-      },
-      {
-       "id": "263",
-       "n": "Aberdeen",
-       "p": 20,
-       "gd": -9,
-       "gf": 25,
-       "pts": 21
-      },
-      {
-       "id": "250",
-       "n": "St Mirren",
-       "p": 20,
-       "gd": -17,
-       "gf": 24,
-       "pts": 21
-      },
-      {
-       "id": "258",
-       "n": "Hibernian",
+       "id": "119",
+       "n": "Verona",
        "p": 18,
-       "gd": -8,
-       "gf": 22,
-       "pts": 18
+       "gd": 3,
+       "gf": 27,
+       "pts": 22
       },
       {
-       "id": "260",
-       "n": "Kilmarnock",
-       "p": 20,
-       "gd": -17,
-       "gf": 25,
-       "pts": 18
+       "id": "4050",
+       "n": "Cremonese",
+       "p": 18,
+       "gd": 1,
+       "gf": 23,
+       "pts": 22
+      },
+      {
+       "id": "3337",
+       "n": "Cesena",
+       "p": 18,
+       "gd": -2,
+       "gf": 21,
+       "pts": 22
+      },
+      {
+       "id": "3345",
+       "n": "Arezzo",
+       "p": 18,
+       "gd": -14,
+       "gf": 15,
+       "pts": 22
+      },
+      {
+       "id": "3257",
+       "n": "Catanzaro",
+       "p": 18,
+       "gd": -6,
+       "gf": 24,
+       "pts": 20
+      },
+      {
+       "id": "3952",
+       "n": "Padova",
+       "p": 18,
+       "gd": -6,
+       "gf": 19,
+       "pts": 20
+      },
+      {
+       "id": "3975",
+       "n": "Juve Stabia",
+       "p": 19,
+       "gd": -10,
+       "gf": 22,
+       "pts": 19
+      },
+      {
+       "id": "11137",
+       "n": "Virtus Entella",
+       "p": 18,
+       "gd": -13,
+       "gf": 15,
+       "pts": 14
+      },
+      {
+       "id": "2574",
+       "n": "Empoli",
+       "p": 18,
+       "gd": -14,
+       "gf": 20,
+       "pts": 14
+      },
+      {
+       "id": "120",
+       "n": "Vicenza",
+       "p": 18,
+       "gd": -16,
+       "gf": 20,
+       "pts": 12
       }
      ]
     }
    },
    "th": {
-    "tag": "Scottish Premiership",
+    "tag": "Serie B",
     "headline": [
-     "3rd v 11th",
-     "17 points apart"
+     "3rd v 16th",
+     "13 points apart"
     ]
    }
   },
@@ -638,6 +702,192 @@
     "headline": [
      "4th v 14th",
      "11 points apart"
+    ]
+   }
+  },
+  "16": {
+   "league": "epl",
+   "event": "401879195",
+   "note": "Manchester United vs Nottingham Forest, 2026-12-27T16:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "Man Utd can leave the bottom three with a win",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "360",
+     "a": "393",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 16,
+       "gd": 14,
+       "gf": 28,
+       "pts": 37
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 17,
+       "gd": 12,
+       "gf": 34,
+       "pts": 34
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 17,
+       "gd": 25,
+       "gf": 36,
+       "pts": 33
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 17,
+       "gd": 7,
+       "gf": 24,
+       "pts": 30
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 17,
+       "gd": 8,
+       "gf": 31,
+       "pts": 28
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 17,
+       "gd": 8,
+       "gf": 22,
+       "pts": 27
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 17,
+       "gd": 12,
+       "gf": 29,
+       "pts": 26
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 17,
+       "gd": 6,
+       "gf": 23,
+       "pts": 25
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 17,
+       "gd": 3,
+       "gf": 26,
+       "pts": 25
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 16,
+       "gd": 1,
+       "gf": 30,
+       "pts": 23
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 17,
+       "gd": 1,
+       "gf": 18,
+       "pts": 23
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 17,
+       "gd": -1,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 16,
+       "gd": -4,
+       "gf": 17,
+       "pts": 18
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 17,
+       "gd": -7,
+       "gf": 18,
+       "pts": 18
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 17,
+       "gd": -9,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 16,
+       "gd": -17,
+       "gf": 17,
+       "pts": 16
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 17,
+       "gd": -12,
+       "gf": 15,
+       "pts": 13
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 17,
+       "gd": -17,
+       "gf": 18,
+       "pts": 13
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 16,
+       "gd": -16,
+       "gf": 22,
+       "pts": 12
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 16,
+       "gd": -14,
+       "gf": 21,
+       "pts": 11
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Relegation fight",
+    "headline": [
+     "Can Man Utd",
+     "climb out?"
     ]
    }
   },
