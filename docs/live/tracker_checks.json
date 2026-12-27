@@ -2959,36 +2959,6 @@
   "reason": "ok (contrast 59)",
   "at": "2026-12-27T21:18:46+00:00"
  },
- "401910195": {
-  "slot": "14",
-  "league": "nba",
-  "game": "Rockets v Thunder",
-  "url": "https://scorebuzz.net/basketball/nba/rockets-vs-thunder-401910195/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 74)",
-  "at": "2026-12-27T21:18:52+00:00"
- },
- "401893005": {
-  "slot": "16",
-  "league": "nhl",
-  "game": "Blackhawks v Flyers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/blackhawks-vs-flyers-401893005/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 85)",
-  "at": "2026-12-27T21:18:58+00:00"
- },
- "401873152": {
-  "slot": "20",
-  "league": "nfl",
-  "game": "Raiders v Titans",
-  "url": "https://scorebuzz.net/american-football/nfl/raiders-vs-titans-401873152/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 61)",
-  "at": "2026-12-27T21:19:04+00:00"
- },
  "401873153": {
   "slot": "17",
   "league": "nfl",
@@ -2998,5 +2968,35 @@
   "status": "ok",
   "reason": "ok (contrast 60)",
   "at": "2026-12-27T21:27:15+00:00"
+ },
+ "401910195": {
+  "slot": "14",
+  "league": "nba",
+  "game": "Rockets v Thunder",
+  "url": "https://scorebuzz.net/basketball/nba/rockets-vs-thunder-401910195/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 74)",
+  "at": "2026-12-27T21:51:28+00:00"
+ },
+ "401893005": {
+  "slot": "16",
+  "league": "nhl",
+  "game": "Blackhawks v Flyers",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/blackhawks-vs-flyers-401893005/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 69)",
+  "at": "2026-12-27T21:51:33+00:00"
+ },
+ "401873152": {
+  "slot": "20",
+  "league": "nfl",
+  "game": "Raiders v Titans",
+  "url": "https://scorebuzz.net/american-football/nfl/raiders-vs-titans-401873152/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 60)",
+  "at": "2026-12-27T21:51:40+00:00"
  }
 }
