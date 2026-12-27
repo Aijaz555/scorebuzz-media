@@ -502,13 +502,17 @@
    "sbtrk": 0
   },
   "14": {
-   "league": "nba",
-   "event": null,
-   "multi": "nba",
-   "board": "nba",
-   "boardRank": "nba",
-   "note": "NBA all games, Saturday, December 26",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "sb38029",
+   "event": "7525691",
+   "note": "Kashiwa Reysol vs Gamba Osaka, 2026-12-27T04:10:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "12152",
+    "aid": "12143",
+    "fx": "4484549",
+    "lg": "Football"
+   }
   },
   "15": {
    "league": "nhl",
