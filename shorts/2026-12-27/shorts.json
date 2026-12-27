@@ -9,7 +9,7 @@
   "ytBrand": "7677948",
   "thumb": {
    "kicker": "NBA Saturday",
-   "big": "7",
+   "big": "8",
    "hook": "games. Every *score*",
    "sticker": "FINAL",
    "emoji": "🏀"
@@ -17,7 +17,7 @@
   "scenes": [
    {
     "type": "board",
-    "dur": 15.7,
+    "dur": 17.6,
     "first": 1.0,
     "step": 1.9,
     "kicker": "NBA · Saturday, Dec 26",
@@ -99,6 +99,17 @@
       "as": 109,
       "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
       "note": "Flagg 41 & 15"
+     },
+     {
+      "home": "Clippers",
+      "homeAbbr": "LAC",
+      "hs": 100,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "away": "Grizzlies",
+      "awayAbbr": "MEM",
+      "as": 122,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "note": "Hendricks 23"
      }
     ]
    },
@@ -133,7 +144,7 @@
    }
   ],
   "title": "NBA Scores Today: Cooper Flagg 41 & 15, Mavs Rally Past Suns 🏀 #shorts",
-  "description": "NBA scores from Saturday, December 26: Cooper Flagg had 41 points and 15 assists as the Dallas Mavericks rallied from 14 down to beat the Phoenix Suns 117-109, Naz Reid scored 31 as the Charlotte Hornets won at the Atlanta Hawks 111-107 for their seventh win in eight games, Julius Randle's 33 led the Brooklyn Nets past the New Orleans Pelicans 113-110, and Isaiah Joe scored 28 in the Detroit Pistons' 115-106 win over the Chicago Bulls. Also: Wizards 123-113 Trail Blazers, Pacers 118-114 Jazz and Magic 94-84 Raptors.\n\nNBA scores today and standings: https://scorebuzz.net\n\n#NBA #CooperFlagg #Mavericks #shorts",
+  "description": "NBA scores from Saturday, December 26: Cooper Flagg had 41 points and 15 assists as the Dallas Mavericks rallied from 14 down to beat the Phoenix Suns 117-109, Naz Reid scored 31 as the Charlotte Hornets won at the Atlanta Hawks 111-107 for their seventh win in eight games, Julius Randle's 33 led the Brooklyn Nets past the New Orleans Pelicans 113-110, and Isaiah Joe scored 28 in the Detroit Pistons' 115-106 win over the Chicago Bulls. Also: Wizards 123-113 Trail Blazers, Pacers 118-114 Jazz and Magic 94-84 Raptors and Grizzlies 122-100 Clippers.\n\nNBA scores today and standings: https://scorebuzz.net\n\n#NBA #CooperFlagg #Mavericks #shorts",
   "tags": [
    "nba scores today",
    "nba scores",
@@ -667,7 +678,7 @@
   "fb": "2026-12-28T04:15:00",
   "thumb": {
    "kicker": "NHL Saturday",
-   "big": "8",
+   "big": "11",
    "hook": "games. Every *score*",
    "sticker": "FINAL",
    "emoji": "🏒"
@@ -675,7 +686,7 @@
   "scenes": [
    {
     "type": "board",
-    "dur": 16.8,
+    "dur": 22.2,
     "first": 1.0,
     "step": 1.8,
     "kicker": "NHL · Saturday, Dec 26",
@@ -764,6 +775,37 @@
       "as": 4,
       "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
       "note": "Tuch hat trick"
+     },
+     {
+      "home": "Flames",
+      "homeAbbr": "CGY",
+      "hs": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+      "away": "Canucks",
+      "awayAbbr": "VAN",
+      "as": 1,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+     },
+     {
+      "home": "Kings",
+      "homeAbbr": "LA",
+      "hs": 4,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+      "away": "Mammoth",
+      "awayAbbr": "UTA",
+      "as": 0,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
+     },
+     {
+      "home": "Sharks",
+      "homeAbbr": "SJ",
+      "hs": 4,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+      "away": "Golden Knights",
+      "awayAbbr": "VGK",
+      "as": 3,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+      "note": "SO"
      }
     ]
    },
