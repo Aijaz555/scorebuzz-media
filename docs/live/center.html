@@ -287,6 +287,13 @@ function sbFrame() {      // the scorebuzz.net frame, created at once (before th
   if (!trkF) { const L = document.createElement('div'); L.id = 'trkL'; trkF = document.createElement('iframe'); L.appendChild(trkF); const sl = document.createElement('div'); sl.id = 'simL'; sl.textContent = 'SIMULATION · drawn from live data · not match footage'; L.appendChild(sl); document.body.appendChild(L); L.style.display = 'none'; }
   const u = sbUrl(); if (trkSrc !== u) { trkSrc = u; trkF.src = u; trkAt = Date.now(); }
 }
+// 27 Dec 2026 (owner: "fix this tracker", Bhayangkara v Persik: the frame showed its flag tag but no pitch and sent no ticks
+// for the whole 2nd half): if a game is in play and the frame has sent no tracker tick for 2 minutes, load the frame again.
+setInterval(() => { try {
+  if (!SBL() || !trkF || !SB.row || SB.row.s !== 'in') return;
+  if ((SB.tAt && Date.now() - SB.tAt < 120000) || Date.now() - (trkAt || 0) < 120000) return;
+  trkAt = Date.now(); trkF.src = sbUrl() + '&rl=' + Date.now();
+} catch (e) {} }, 30000);
 // the summary / scoreboard render() reads, built from what the frame sent
 function sbData() {
   const R = SB.row; if (!R) return null;
