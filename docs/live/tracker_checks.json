@@ -1,14 +1,4 @@
 {
- "401882798": {
-  "slot": "2",
-  "league": "laliga",
-  "game": "Real Madrid v Celta Vigo",
-  "url": "https://scorebuzz.net/football/la-liga/real-madrid-vs-celta-vigo-401882798/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 37)",
-  "at": "2026-11-21T21:29:41+00:00"
- },
  "401876396": {
   "slot": "3",
   "league": "ligue1",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 61)",
   "at": "2026-12-27T21:19:04+00:00"
+ },
+ "401873153": {
+  "slot": "17",
+  "league": "nfl",
+  "game": "Chiefs v 49ers",
+  "url": "https://scorebuzz.net/american-football/nfl/chiefs-vs-49ers-401873153/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 60)",
+  "at": "2026-12-27T21:27:15+00:00"
  }
 }
