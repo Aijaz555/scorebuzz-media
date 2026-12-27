@@ -173,6 +173,48 @@
     ]
    }
   },
+  "4": {
+   "league": "nfl",
+   "event": "401873154",
+   "note": "Dallas Cowboys vs Jacksonville Jaguars, 2026-12-28T01:20:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Cowboys 5-9, Jaguars 10-4",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "5-9",
+       "a": "10-4"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "12th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLLL",
+       "a": "LWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "10-4 v 5-9"
+    ]
+   }
+  },
   "5": {
    "league": "pwhl",
    "event": "401935256",
@@ -213,19 +255,6 @@
     "headline": [
      " v "
     ]
-   }
-  },
-  "6": {
-   "league": "sb1353",
-   "event": "7508271",
-   "note": "SC Farense vs Portimonense, 2026-12-27T20:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "14425",
-    "aid": "14407",
-    "fx": "4395192",
-    "lg": "Liga Portugal 2"
    }
   },
   "7": {
