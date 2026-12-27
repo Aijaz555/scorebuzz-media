@@ -105,125 +105,16 @@
    }
   },
   "7": {
-   "league": "aleague",
-   "event": "401892114",
-   "note": "Adelaide United FC vs Central Coast Mariners FC, 2026-12-27T09:00:00Z",
+   "league": "sb1420",
+   "event": "7433027",
+   "note": "Zarzis vs Etoile Sahel, 2026-12-27T13:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "angle": {
-    "tag": "A-League",
-    "strap": "12th v 10th in the A-League",
-    "mod": {
-     "type": "table",
-     "title": "A-League · as it stands",
-     "h": "5321",
-     "a": "5325",
-     "rows": [
-      {
-       "id": "13696",
-       "n": "Western Sydney",
-       "p": 9,
-       "gd": 5,
-       "gf": 19,
-       "pts": 17
-      },
-      {
-       "id": "8352",
-       "n": "Wellington",
-       "p": 8,
-       "gd": 9,
-       "gf": 17,
-       "pts": 16
-      },
-      {
-       "id": "5327",
-       "n": "Sydney FC",
-       "p": 8,
-       "gd": 5,
-       "gf": 12,
-       "pts": 15
-      },
-      {
-       "id": "19340",
-       "n": "Macarthur",
-       "p": 8,
-       "gd": 3,
-       "gf": 11,
-       "pts": 14
-      },
-      {
-       "id": "5326",
-       "n": "Brisbane",
-       "p": 7,
-       "gd": 1,
-       "gf": 7,
-       "pts": 14
-      },
-      {
-       "id": "22344",
-       "n": "Auckland",
-       "p": 8,
-       "gd": 1,
-       "gf": 13,
-       "pts": 12
-      },
-      {
-       "id": "11143",
-       "n": "Melbourne C",
-       "p": 7,
-       "gd": -1,
-       "gf": 7,
-       "pts": 11
-      },
-      {
-       "id": "5328",
-       "n": "Melbourne V",
-       "p": 8,
-       "gd": 0,
-       "gf": 10,
-       "pts": 9
-      },
-      {
-       "id": "5322",
-       "n": "Perth Glory",
-       "p": 8,
-       "gd": 0,
-       "gf": 9,
-       "pts": 7
-      },
-      {
-       "id": "5325",
-       "n": "CC Mariners",
-       "p": 8,
-       "gd": -6,
-       "gf": 9,
-       "pts": 6
-      },
-      {
-       "id": "5323",
-       "n": "Newcastle Jets",
-       "p": 7,
-       "gd": -7,
-       "gf": 8,
-       "pts": 3
-      },
-      {
-       "id": "5321",
-       "n": "Adelaide Utd",
-       "p": 8,
-       "gd": -10,
-       "gf": 7,
-       "pts": 2
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "A-League",
-    "headline": [
-     "12th v 10th",
-     "4 points apart"
-    ]
+   "tt": "caps",
+   "sb": {
+    "hid": "16960",
+    "aid": "16934",
+    "fx": "4429501",
+    "lg": "Tunisia Ligue Professionnelle 1"
    }
   },
   "8": {
