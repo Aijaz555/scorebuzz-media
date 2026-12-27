@@ -1,34 +1,4 @@
 {
- "401876398": {
-  "slot": "1",
-  "league": "ligue1",
-  "game": "Nice v PSG",
-  "url": "https://scorebuzz.net/football/ligue-1/nice-vs-psg-401876398/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 35)",
-  "at": "2026-11-21T16:23:10+00:00"
- },
- "401879238": {
-  "slot": "5",
-  "league": "epl",
-  "game": "Bournemouth v Nottm Forest",
-  "url": "https://scorebuzz.net/football/english-premier-league/bournemouth-vs-nottm-forest-401879238/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 37)",
-  "at": "2026-11-21T16:31:20+00:00"
- },
- "401878756": {
-  "slot": "6",
-  "league": "epl",
-  "game": "Aston Villa v Sunderland",
-  "url": "https://scorebuzz.net/football/english-premier-league/aston-villa-vs-sunderland-401878756/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 35)",
-  "at": "2026-11-21T16:31:23+00:00"
- },
  "401879235": {
   "slot": "7",
   "league": "epl",
@@ -2998,5 +2968,35 @@
   "status": "ok",
   "reason": "ok (contrast 80)",
   "at": "2026-12-27T02:47:38+00:00"
+ },
+ "401893004": {
+  "slot": "6",
+  "league": "nhl",
+  "game": "Sharks v Golden Knights",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/sharks-vs-golden-knights-401893004/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 79)",
+  "at": "2026-12-27T03:11:50+00:00"
+ },
+ "401893003": {
+  "slot": "7",
+  "league": "nhl",
+  "game": "Kings v Mammoth",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/kings-vs-mammoth-401893003/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-27T03:11:55+00:00"
+ },
+ "401893002": {
+  "slot": "17",
+  "league": "nhl",
+  "game": "Flames v Canucks",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/flames-vs-canucks-401893002/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 58)",
+  "at": "2026-12-27T03:12:00+00:00"
  }
 }
