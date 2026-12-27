@@ -69,6 +69,64 @@
   }
  },
  "slots": {
+  "1": {
+   "league": "nba",
+   "event": "401910194",
+   "note": "LA Clippers vs Memphis Grizzlies, 2026-12-27T03:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: MEM leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "6-23",
+       "a": "21-11"
+      },
+      {
+       "k": "West seed",
+       "h": "14th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-8",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLW",
+       "a": "WLLWW"
+      }
+     ],
+     "note": "Season series: MEM leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "MEM leads series 1-0"
+    ]
+   }
+  },
+  "2": {
+   "league": "nhl",
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Saturday, December 26",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
   "4": {
    "league": "nhl",
    "event": "401892998",
@@ -118,44 +176,29 @@
    }
   },
   "5": {
-   "league": "pwhl",
-   "event": "401935431",
-   "note": "Vegas Vanguards vs Boston Fleet, 2026-12-27T00:00:00Z",
+   "league": "crc",
+   "event": "401915248",
+   "note": "Cartaginés vs Alajuelense, 2026-12-27T02:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
    "angle": {
-    "tag": "PWHL",
-    "strap": "Vegas Vanguards , Boston Fleet ",
+    "tag": "Finals · 2nd leg",
+    "strap": "Alajuelense lead 1–0 on aggregate",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "",
-       "a": ""
-      },
-      {
-       "k": "Conf. seed",
-       "h": "0th",
-       "a": "0th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLL",
-       "a": "WWWWL"
-      }
+     "type": "agg",
+     "title": "Finals · 2nd leg",
+     "first": "1st leg: Alajuelense 1–0 Cartaginés",
+     "base": [
+      0,
+      1
      ]
     }
    },
    "th": {
-    "tag": "PWHL",
+    "tag": "Finals · 2nd leg",
     "headline": [
-     " v "
+     "Alajuelense lead 1–0",
+     "can Cartaginés turn it round?"
     ]
    }
   },
@@ -301,99 +344,116 @@
    }
   },
   "9": {
-   "league": "nhl",
-   "event": "401892999",
-   "note": "Carolina Hurricanes vs Pittsburgh Penguins, 2026-12-27T00:00:00Z",
+   "league": "aleaguew",
+   "event": "401913215",
+   "note": "Melbourne City vs Sydney FC , 2026-12-27T04:15:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
    "angle": {
-    "tag": "NHL",
-    "strap": "Hurricanes 27-6-3, Penguins 15-19-3",
+    "tag": "Race for the top places",
+    "strap": "7th v 8th, 1 point apart",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "A-League Women · as it stands",
+     "h": "20280",
+     "a": "20285",
      "rows": [
       {
-       "k": "Record",
-       "h": "27-6-3",
-       "a": "15-19-3"
+       "id": "20282",
+       "n": "Perth Glory",
+       "p": 8,
+       "gd": 6,
+       "gf": 7,
+       "pts": 15
       },
       {
-       "k": "East seed",
-       "h": "1st",
-       "a": "15th"
+       "id": "20288",
+       "n": "Canberra Utd",
+       "p": 7,
+       "gd": 0,
+       "gf": 8,
+       "pts": 15
       },
       {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
+       "id": "21991",
+       "n": "CC Mariners",
+       "p": 7,
+       "gd": 7,
+       "gf": 15,
+       "pts": 13
       },
       {
-       "k": "Last 10",
-       "h": "7-3-0",
-       "a": "6-3-1"
+       "id": "21133",
+       "n": "Wellington",
+       "p": 8,
+       "gd": 6,
+       "gf": 13,
+       "pts": 13
       },
       {
-       "k": "Last 5",
-       "h": "WWLWL",
-       "a": "WWLWL"
+       "id": "20284",
+       "n": "Melbourne V",
+       "p": 7,
+       "gd": 1,
+       "gf": 5,
+       "pts": 12
+      },
+      {
+       "id": "20281",
+       "n": "Brisbane",
+       "p": 8,
+       "gd": -6,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "20280",
+       "n": "Melbourne C",
+       "p": 6,
+       "gd": 4,
+       "gf": 8,
+       "pts": 8
+      },
+      {
+       "id": "20285",
+       "n": "Sydney FC",
+       "p": 7,
+       "gd": -8,
+       "gf": 7,
+       "pts": 7
+      },
+      {
+       "id": "20283",
+       "n": "Western Sydney",
+       "p": 6,
+       "gd": -3,
+       "gf": 6,
+       "pts": 6
+      },
+      {
+       "id": "20287",
+       "n": "Newcastle Jets ",
+       "p": 6,
+       "gd": -2,
+       "gf": 4,
+       "pts": 5
+      },
+      {
+       "id": "20286",
+       "n": "Adelaide Utd",
+       "p": 6,
+       "gd": -5,
+       "gf": 4,
+       "pts": 3
       }
      ]
     }
    },
    "th": {
-    "tag": "NHL",
+    "tag": "Race for the top places",
     "headline": [
-     "15-19-3 v 27-6-3",
-     "15th v 1st in the East"
-    ]
-   }
-  },
-  "10": {
-   "league": "nhl",
-   "event": "401892995",
-   "note": "Boston Bruins vs New York Islanders, 2026-12-27T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Bruins have lost four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-17-1",
-       "a": "18-12-7"
-      },
-      {
-       "k": "East seed",
-       "h": "10th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "L4",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7-0",
-       "a": "5-3-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLL",
-       "a": "WLWWW"
-      }
-     ],
-     "note": "Season series: NYI lead series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Four defeats in a row",
-     "can the Bruins end it?"
+     "7th v 8th",
+     "1 point apart"
     ]
    }
   },
@@ -591,55 +651,6 @@
     "headline": [
      "Five defeats in a row",
      "can the Flames end it?"
-    ]
-   }
-  },
-  "18": {
-   "league": "nhl",
-   "event": "401893000",
-   "note": "Nashville Predators vs Detroit Red Wings, 2026-12-27T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: NSH leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-10-8",
-       "a": "14-18-5"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "6th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-3-2",
-       "a": "4-4-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWL",
-       "a": "WWLWW"
-      }
-     ],
-     "note": "Season series: NSH leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "NSH leads series 1-0"
     ]
    }
   },
