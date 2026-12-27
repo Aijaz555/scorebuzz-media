@@ -2959,16 +2959,6 @@
   "reason": "ok (contrast 59)",
   "at": "2026-12-27T21:18:46+00:00"
  },
- "401873153": {
-  "slot": "17",
-  "league": "nfl",
-  "game": "Chiefs v 49ers",
-  "url": "https://scorebuzz.net/american-football/nfl/chiefs-vs-49ers-401873153/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 60)",
-  "at": "2026-12-27T21:27:15+00:00"
- },
  "401910195": {
   "slot": "14",
   "league": "nba",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 60)",
   "at": "2026-12-27T21:51:40+00:00"
+ },
+ "401873153": {
+  "slot": "17",
+  "league": "nfl",
+  "game": "Chiefs v 49ers",
+  "url": "https://scorebuzz.net/american-football/nfl/chiefs-vs-49ers-401873153/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 60)",
+  "at": "2026-12-27T21:59:50+00:00"
  }
 }
