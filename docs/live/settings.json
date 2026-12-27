@@ -24,50 +24,7 @@
   "SUN"
  ],
  "top25": 15,
- "pin": {
-  "league": "nba",
-  "event": "401910193",
-  "note": "Dallas Mavericks vs Phoenix Suns, 2026-12-27T01:00:00Z",
-  "ch": "UC1sD0qi1KiGkClI11V7yKig",
-  "angle": {
-   "tag": "Season series",
-   "strap": "Season series: DAL leads series 1-0",
-   "mod": {
-    "type": "duel",
-    "title": "Tale of the tape",
-    "rows": [
-     {
-      "k": "Record",
-      "h": "18-11",
-      "a": "15-15"
-     },
-     {
-      "k": "West seed",
-      "h": "6th",
-      "a": "10th"
-     },
-     {
-      "k": "Streak",
-      "h": "W3",
-      "a": "L1"
-     },
-     {
-      "k": "Last 10",
-      "h": "6-4",
-      "a": "6-4"
-     }
-    ],
-    "note": "Season series: DAL leads series 1-0"
-   }
-  },
-  "th": {
-   "tag": "Season series",
-   "headline": [
-    "Meeting two",
-    "DAL leads series 1-0"
-   ]
-  }
- },
+ "pin": null,
  "slots": {
   "1": {
    "league": "nba",
@@ -141,50 +98,116 @@
    }
   },
   "4": {
-   "league": "nhl",
-   "event": "401892998",
-   "note": "Washington Capitals vs Columbus Blue Jackets, 2026-12-27T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "league": "aleaguew",
+   "event": "401913214",
+   "note": "Adelaide United  vs Central Coast Mariners, 2026-12-27T05:50:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
    "angle": {
-    "tag": "Winning run",
-    "strap": "Blue Jackets have won four in a row",
+    "tag": "Top spot",
+    "strap": "CC Mariners (W) go top with a win",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "A-League Women · as it stands",
+     "h": "20286",
+     "a": "21991",
      "rows": [
       {
-       "k": "Record",
-       "h": "19-15-0",
-       "a": "18-17-1"
+       "id": "20282",
+       "n": "Perth Glory",
+       "p": 8,
+       "gd": 6,
+       "gf": 7,
+       "pts": 15
       },
       {
-       "k": "East seed",
-       "h": "11th",
-       "a": "12th"
+       "id": "20288",
+       "n": "Canberra Utd",
+       "p": 7,
+       "gd": 0,
+       "gf": 8,
+       "pts": 15
       },
       {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W4"
+       "id": "21991",
+       "n": "CC Mariners",
+       "p": 7,
+       "gd": 7,
+       "gf": 15,
+       "pts": 13
       },
       {
-       "k": "Last 10",
-       "h": "7-3-0",
-       "a": "7-3-0"
+       "id": "21133",
+       "n": "Wellington",
+       "p": 8,
+       "gd": 6,
+       "gf": 13,
+       "pts": 13
       },
       {
-       "k": "Last 5",
-       "h": "WWLLW",
-       "a": "LWWWW"
+       "id": "20284",
+       "n": "Melbourne V",
+       "p": 7,
+       "gd": 1,
+       "gf": 5,
+       "pts": 12
+      },
+      {
+       "id": "20281",
+       "n": "Brisbane",
+       "p": 8,
+       "gd": -6,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "20280",
+       "n": "Melbourne C",
+       "p": 6,
+       "gd": 4,
+       "gf": 8,
+       "pts": 8
+      },
+      {
+       "id": "20285",
+       "n": "Sydney FC",
+       "p": 7,
+       "gd": -8,
+       "gf": 7,
+       "pts": 7
+      },
+      {
+       "id": "20283",
+       "n": "Western Sydney",
+       "p": 6,
+       "gd": -3,
+       "gf": 6,
+       "pts": 6
+      },
+      {
+       "id": "20287",
+       "n": "Newcastle Jets ",
+       "p": 6,
+       "gd": -2,
+       "gf": 4,
+       "pts": 5
+      },
+      {
+       "id": "20286",
+       "n": "Adelaide Utd",
+       "p": 6,
+       "gd": -5,
+       "gf": 4,
+       "pts": 3
       }
      ]
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "Top spot",
     "headline": [
-     "Four wins in a row",
-     "can the Capitals stop it?"
+     "Can CC Mariners (W)",
+     "go top?"
     ]
    }
   },
@@ -310,49 +333,6 @@
     "headline": [
      "Meeting two",
      "LA leads series 1-0"
-    ]
-   }
-  },
-  "8": {
-   "league": "nba",
-   "event": "401910192",
-   "note": "Chicago Bulls vs Detroit Pistons, 2026-12-27T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NBA",
-    "strap": "Bulls 13-17, Pistons 17-13",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-17",
-       "a": "17-13"
-      },
-      {
-       "k": "East seed",
-       "h": "10th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "4-6"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NBA",
-    "headline": [
-     "17-13 v 13-17",
-     "5th v 10th in the East"
     ]
    }
   },
