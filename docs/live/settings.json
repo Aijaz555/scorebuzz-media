@@ -257,6 +257,49 @@
     ]
    }
   },
+  "6": {
+   "league": "pwhl",
+   "event": "401935239",
+   "note": "Seattle Torrent vs Minnesota Frost, 2026-12-28T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Top of the West",
+    "strap": "0th v 0th in the West",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "",
+       "a": ""
+      },
+      {
+       "k": "West seed",
+       "h": "0th",
+       "a": "0th"
+      },
+      {
+       "k": "Streak",
+       "h": "W4",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWW",
+       "a": "WLLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top of the West",
+    "headline": [
+     "0th v 0th",
+     "in the West"
+    ]
+   }
+  },
   "7": {
    "league": "nba",
    "event": null,
@@ -508,55 +551,6 @@
     "headline": [
      "Meeting two",
      "MTL leads series 1-0"
-    ]
-   }
-  },
-  "14": {
-   "league": "nba",
-   "event": "401910195",
-   "note": "Houston Rockets vs Oklahoma City Thunder, 2026-12-27T20:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: HOU leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "22-8",
-       "a": "17-14"
-      },
-      {
-       "k": "West seed",
-       "h": "3rd",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWLW",
-       "a": "LWLWW"
-      }
-     ],
-     "note": "Season series: HOU leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "HOU leads series 1-0"
     ]
    }
   },
