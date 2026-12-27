@@ -618,55 +618,6 @@
     ]
    }
   },
-  "19": {
-   "league": "nhl",
-   "event": "401892997",
-   "note": "Montreal Canadiens vs Toronto Maple Leafs, 2026-12-27T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Original Six rivalry",
-    "strap": "Original Six rivalry: Canadiens v Maple Leafs",
-    "mod": {
-     "type": "duel",
-     "title": "Original Six rivalry",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-12-8",
-       "a": "12-21-6"
-      },
-      {
-       "k": "East seed",
-       "h": "6th",
-       "a": "16th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L6"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-3-3",
-       "a": "1-7-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWL",
-       "a": "LLLLL"
-      }
-     ],
-     "note": "Season series: MTL leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Original Six rivalry",
-    "headline": [
-     "Original Six rivalry",
-     "16th v 6th in the East"
-    ]
-   }
-  },
   "20": {
    "league": "nba",
    "event": null,
