@@ -216,44 +216,45 @@
    }
   },
   "5": {
-   "league": "pwhl",
-   "event": "401935256",
-   "note": "San Jose Sea Lions vs New York Sirens, 2026-12-27T21:00:00Z",
+   "league": "nba",
+   "event": "401910200",
+   "note": "Sacramento Kings vs Utah Jazz, 2026-12-27T23:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "PWHL",
-    "strap": "San Jose Sea Lions , New York Sirens ",
+    "tag": "NBA",
+    "strap": "Kings 4-25, Jazz 8-24",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "",
-       "a": ""
+       "h": "4-25",
+       "a": "8-24"
       },
       {
-       "k": "Conf. seed",
-       "h": "0th",
-       "a": "0th"
+       "k": "West seed",
+       "h": "15th",
+       "a": "12th"
       },
       {
        "k": "Streak",
-       "h": "W1",
+       "h": "L3",
        "a": "L1"
       },
       {
-       "k": "Last 5",
-       "h": "LLLLW",
-       "a": "LWLWL"
+       "k": "Last 10",
+       "h": "2-8",
+       "a": "3-7"
       }
      ]
     }
    },
    "th": {
-    "tag": "PWHL",
+    "tag": "NBA",
     "headline": [
-     " v "
+     "8-24 v 4-25",
+     "12th v 15th in the West"
     ]
    }
   },
