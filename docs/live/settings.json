@@ -52,6 +52,19 @@
     "lg": "Malaysia Super League"
    }
   },
+  "3": {
+   "league": "sb1302",
+   "event": "7397708",
+   "note": "Kelantan Red Warrior vs Melaka FC, 2026-12-27T13:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "44066",
+    "aid": "37920",
+    "fx": "4422407",
+    "lg": "Malaysia Super League"
+   }
+  },
   "4": {
    "league": "sb1415",
    "event": "7509707",
@@ -237,6 +250,45 @@
     "aid": "34054",
     "fx": "4416675",
     "lg": "Thai League 1"
+   }
+  },
+  "10": {
+   "league": "sb1420",
+   "event": "7470180",
+   "note": "Club Africain vs Hammam-Lif, 2026-12-27T13:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "16921",
+    "aid": "16935",
+    "fx": "4429496",
+    "lg": "Tunisia Ligue Professionnelle 1"
+   }
+  },
+  "11": {
+   "league": "sb1420",
+   "event": "7433534",
+   "note": "CS Sfaxien vs Metlaoui, 2026-12-27T13:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "16927",
+    "aid": "21673",
+    "fx": "4429497",
+    "lg": "Tunisia Ligue Professionnelle 1"
+   }
+  },
+  "12": {
+   "league": "sb1420",
+   "event": "7486528",
+   "note": "Monastir vs Olympique Beja, 2026-12-27T13:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "16944",
+    "aid": "16945",
+    "fx": "4429499",
+    "lg": "Tunisia Ligue Professionnelle 1"
    }
   },
   "14": {
