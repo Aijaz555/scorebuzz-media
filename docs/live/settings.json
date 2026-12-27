@@ -801,6 +801,49 @@
     ]
    }
   },
+  "12": {
+   "league": "nfl",
+   "event": "401873150",
+   "note": "Miami Dolphins vs Los Angeles Chargers, 2026-12-27T18:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Dolphins have lost eight in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "1-13",
+       "a": "2-12"
+      },
+      {
+       "k": "American Football seed",
+       "h": "16th",
+       "a": "15th"
+      },
+      {
+       "k": "Streak",
+       "h": "L8",
+       "a": "L1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "LLLWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Eight defeats in a row",
+     "can the Dolphins end it?"
+    ]
+   }
+  },
   "13": {
    "league": "epl",
    "event": "401878736",
@@ -984,192 +1027,6 @@
     "headline": [
      "16th v 10th",
      "7 points apart"
-    ]
-   }
-  },
-  "14": {
-   "league": "serieb",
-   "event": "401899470",
-   "note": "Virtus Entella vs Benevento, 2026-12-27T14:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "angle": {
-    "tag": "Serie B",
-    "strap": "18th v 8th in the Serie B",
-    "mod": {
-     "type": "table",
-     "title": "Serie B · as it stands",
-     "h": "11137",
-     "a": "4059",
-     "rows": [
-      {
-       "id": "2923",
-       "n": "Palermo",
-       "p": 19,
-       "gd": 22,
-       "gf": 44,
-       "pts": 42
-      },
-      {
-       "id": "2573",
-       "n": "Modena",
-       "p": 19,
-       "gd": 20,
-       "gf": 33,
-       "pts": 40
-      },
-      {
-       "id": "3991",
-       "n": "Mantova",
-       "p": 18,
-       "gd": 10,
-       "gf": 30,
-       "pts": 33
-      },
-      {
-       "id": "4055",
-       "n": "Avellino",
-       "p": 19,
-       "gd": 14,
-       "gf": 34,
-       "pts": 30
-      },
-      {
-       "id": "11139",
-       "n": "Sudtirol",
-       "p": 18,
-       "gd": 1,
-       "gf": 20,
-       "pts": 28
-      },
-      {
-       "id": "3346",
-       "n": "Ascoli",
-       "p": 18,
-       "gd": 6,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "3988",
-       "n": "Carrarese",
-       "p": 18,
-       "gd": 3,
-       "gf": 21,
-       "pts": 27
-      },
-      {
-       "id": "4059",
-       "n": "Benevento",
-       "p": 18,
-       "gd": 8,
-       "gf": 30,
-       "pts": 26
-      },
-      {
-       "id": "3956",
-       "n": "Pisa",
-       "p": 18,
-       "gd": 0,
-       "gf": 26,
-       "pts": 24
-      },
-      {
-       "id": "2734",
-       "n": "Sampdoria",
-       "p": 18,
-       "gd": -7,
-       "gf": 20,
-       "pts": 23
-      },
-      {
-       "id": "119",
-       "n": "Verona",
-       "p": 18,
-       "gd": 3,
-       "gf": 27,
-       "pts": 22
-      },
-      {
-       "id": "4050",
-       "n": "Cremonese",
-       "p": 18,
-       "gd": 1,
-       "gf": 23,
-       "pts": 22
-      },
-      {
-       "id": "3337",
-       "n": "Cesena",
-       "p": 18,
-       "gd": -2,
-       "gf": 21,
-       "pts": 22
-      },
-      {
-       "id": "3345",
-       "n": "Arezzo",
-       "p": 18,
-       "gd": -14,
-       "gf": 15,
-       "pts": 22
-      },
-      {
-       "id": "3257",
-       "n": "Catanzaro",
-       "p": 18,
-       "gd": -6,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "3952",
-       "n": "Padova",
-       "p": 18,
-       "gd": -6,
-       "gf": 19,
-       "pts": 20
-      },
-      {
-       "id": "3975",
-       "n": "Juve Stabia",
-       "p": 19,
-       "gd": -10,
-       "gf": 22,
-       "pts": 19
-      },
-      {
-       "id": "11137",
-       "n": "Virtus Entella",
-       "p": 18,
-       "gd": -13,
-       "gf": 15,
-       "pts": 14
-      },
-      {
-       "id": "2574",
-       "n": "Empoli",
-       "p": 18,
-       "gd": -14,
-       "gf": 20,
-       "pts": 14
-      },
-      {
-       "id": "120",
-       "n": "Vicenza",
-       "p": 18,
-       "gd": -16,
-       "gf": 20,
-       "pts": 12
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Serie B",
-    "headline": [
-     "18th v 8th",
-     "12 points apart"
     ]
    }
   },
@@ -1526,192 +1383,6 @@
     "headline": [
      "Can Man Utd",
      "climb out?"
-    ]
-   }
-  },
-  "17": {
-   "league": "serieb",
-   "event": "401899471",
-   "note": "Sudtirol vs Carrarese, 2026-12-27T14:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "angle": {
-    "tag": "European places",
-    "strap": "5th v 7th, 1 point apart",
-    "mod": {
-     "type": "table",
-     "title": "Serie B · as it stands",
-     "h": "11139",
-     "a": "3988",
-     "rows": [
-      {
-       "id": "2923",
-       "n": "Palermo",
-       "p": 18,
-       "gd": 22,
-       "gf": 43,
-       "pts": 41
-      },
-      {
-       "id": "2573",
-       "n": "Modena",
-       "p": 18,
-       "gd": 20,
-       "gf": 32,
-       "pts": 39
-      },
-      {
-       "id": "3991",
-       "n": "Mantova",
-       "p": 18,
-       "gd": 10,
-       "gf": 30,
-       "pts": 33
-      },
-      {
-       "id": "4055",
-       "n": "Avellino",
-       "p": 19,
-       "gd": 14,
-       "gf": 34,
-       "pts": 30
-      },
-      {
-       "id": "11139",
-       "n": "Sudtirol",
-       "p": 18,
-       "gd": 1,
-       "gf": 20,
-       "pts": 28
-      },
-      {
-       "id": "3346",
-       "n": "Ascoli",
-       "p": 18,
-       "gd": 6,
-       "gf": 28,
-       "pts": 27
-      },
-      {
-       "id": "3988",
-       "n": "Carrarese",
-       "p": 18,
-       "gd": 3,
-       "gf": 21,
-       "pts": 27
-      },
-      {
-       "id": "4059",
-       "n": "Benevento",
-       "p": 18,
-       "gd": 8,
-       "gf": 30,
-       "pts": 26
-      },
-      {
-       "id": "3956",
-       "n": "Pisa",
-       "p": 18,
-       "gd": 0,
-       "gf": 26,
-       "pts": 24
-      },
-      {
-       "id": "2734",
-       "n": "Sampdoria",
-       "p": 18,
-       "gd": -7,
-       "gf": 20,
-       "pts": 23
-      },
-      {
-       "id": "119",
-       "n": "Verona",
-       "p": 18,
-       "gd": 3,
-       "gf": 27,
-       "pts": 22
-      },
-      {
-       "id": "4050",
-       "n": "Cremonese",
-       "p": 18,
-       "gd": 1,
-       "gf": 23,
-       "pts": 22
-      },
-      {
-       "id": "3337",
-       "n": "Cesena",
-       "p": 18,
-       "gd": -2,
-       "gf": 21,
-       "pts": 22
-      },
-      {
-       "id": "3345",
-       "n": "Arezzo",
-       "p": 18,
-       "gd": -14,
-       "gf": 15,
-       "pts": 22
-      },
-      {
-       "id": "3257",
-       "n": "Catanzaro",
-       "p": 18,
-       "gd": -6,
-       "gf": 24,
-       "pts": 20
-      },
-      {
-       "id": "3952",
-       "n": "Padova",
-       "p": 18,
-       "gd": -6,
-       "gf": 19,
-       "pts": 20
-      },
-      {
-       "id": "3975",
-       "n": "Juve Stabia",
-       "p": 19,
-       "gd": -10,
-       "gf": 22,
-       "pts": 19
-      },
-      {
-       "id": "11137",
-       "n": "Virtus Entella",
-       "p": 18,
-       "gd": -13,
-       "gf": 15,
-       "pts": 14
-      },
-      {
-       "id": "2574",
-       "n": "Empoli",
-       "p": 18,
-       "gd": -14,
-       "gf": 20,
-       "pts": 14
-      },
-      {
-       "id": "120",
-       "n": "Vicenza",
-       "p": 18,
-       "gd": -16,
-       "gf": 20,
-       "pts": 12
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "European places",
-    "headline": [
-     "5th v 7th",
-     "1 point apart"
     ]
    }
   }
@@ -2616,7 +2287,7 @@
   "1160": "7480098:1",
   "1164": "7357924:1 7369484:1",
   "1167": "7487507:1",
-  "1171": "7511284:0 7511285:1 7511286:1 7511287:1 7511288:0 7511289:0 7511290:0 7511291:0 7525850:0 7525851:1",
+  "1171": "7511287:1 7511288:0 7511289:0 7511290:0 7511291:0 7525850:0 7525851:1 7525852:0 7525853:0 7525854:0",
   "1172": "7372622:1 7372623:1 7373541:1 7373542:1 7374508:1 7397605:1 7398326:1 7398327:1 7399038:1 7399228:1",
   "1177": "7432295:0 7432296:1 7432297:1 7432300:1 7432301:1 7433137:1 7464380:1 7469253:0 7469254:1 7469255:1",
   "1179": "7433136:1 7433458:1 7433732:1 7441321:1 7441322:1 7441323:1 7456497:1 7456498:1 7456499:1 7469252:1",
