@@ -557,52 +557,16 @@
    }
   },
   "15": {
-   "league": "nhl",
-   "event": "401893001",
-   "note": "Minnesota Wild vs Winnipeg Jets, 2026-12-27T00:00:00Z",
+   "league": "sb19245",
+   "event": "7263419",
+   "note": "Kitchee U22 vs Southern District U22, 2026-12-27T05:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: Series tied 1-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "24-8-7",
-       "a": "19-15-5"
-      },
-      {
-       "k": "West seed",
-       "h": "2nd",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLL",
-       "a": "LWWLW"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "tied 1-1"
-    ]
+   "tt": "caps",
+   "sb": {
+    "hid": "45433",
+    "aid": "45434",
+    "fx": "4468635",
+    "lg": "Football"
    }
   },
   "17": {
