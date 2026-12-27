@@ -76,44 +76,51 @@
    }
   },
   "2": {
-   "league": "nfl",
-   "event": "401873144",
-   "note": "Pittsburgh Steelers vs Carolina Panthers, 2026-12-27T18:00:00Z",
+   "league": "nba",
+   "event": "401910196",
+   "note": "Cleveland Cavaliers vs Washington Wizards, 2026-12-27T23:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "NFL",
-    "strap": "Steelers 8-5-1, Panthers 8-6",
+    "tag": "Season series",
+    "strap": "Season series: CLE leads series 2-0",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "8-5-1",
-       "a": "8-6"
+       "h": "14-17",
+       "a": "12-20"
       },
       {
-       "k": "Conf. seed",
-       "h": "6th",
-       "a": "4th"
+       "k": "East seed",
+       "h": "8th",
+       "a": "14th"
       },
       {
        "k": "Streak",
-       "h": "-",
-       "a": "W2"
+       "h": "W3",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "5-5"
       },
       {
        "k": "Last 5",
-       "h": "LWWLT",
-       "a": "WWLWW"
+       "h": "WLWWW",
+       "a": "WLWLW"
       }
-     ]
+     ],
+     "note": "Season series: CLE leads series 2-0"
     }
    },
    "th": {
-    "tag": "NFL",
+    "tag": "Season series",
     "headline": [
-     "8-6 v 8-5-1"
+     "Meeting three",
+     "CLE leads series 2-0"
     ]
    }
   },
@@ -165,6 +172,15 @@
      "13th v 7th in the East"
     ]
    }
+  },
+  "4": {
+   "league": "nhl",
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Sunday, December 27",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "5": {
    "league": "pwhl",
@@ -323,131 +339,99 @@
    }
   },
   "11": {
-   "league": "nfl",
-   "event": "401873146",
-   "note": "Atlanta Falcons vs Tampa Bay Buccaneers, 2026-12-27T18:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Falcons 4-10, Buccaneers 5-9",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "4-10",
-       "a": "5-9"
-      },
-      {
-       "k": "National Football seed",
-       "h": "13th",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLW",
-       "a": "LLWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "5-9 v 4-10",
-     "11th v 13th in the National Football"
-    ]
-   }
-  },
-  "12": {
-   "league": "nfl",
-   "event": "401873150",
-   "note": "Miami Dolphins vs Los Angeles Chargers, 2026-12-27T18:00:00Z",
+   "league": "nba",
+   "event": "401910199",
+   "note": "Orlando Magic vs Milwaukee Bucks, 2026-12-27T23:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
     "tag": "Losing run",
-    "strap": "Dolphins have lost eight in a row",
+    "strap": "Bucks have lost nine in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "1-13",
-       "a": "2-12"
+       "h": "16-14",
+       "a": "5-27"
       },
       {
-       "k": "American Football seed",
-       "h": "16th",
+       "k": "East seed",
+       "h": "6th",
        "a": "15th"
       },
       {
        "k": "Streak",
-       "h": "L8",
-       "a": "L1"
+       "h": "W1",
+       "a": "L9"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "1-9"
       },
       {
        "k": "Last 5",
-       "h": "LLLLL",
-       "a": "LLLWL"
+       "h": "WLWLW",
+       "a": "LLLLL"
       }
-     ]
+     ],
+     "note": "Season series: ORL leads series 1-0"
     }
    },
    "th": {
     "tag": "Losing run",
     "headline": [
-     "Eight defeats in a row",
-     "can the Dolphins end it?"
+     "Nine defeats in a row",
+     "can the Bucks end it?"
     ]
    }
   },
-  "13": {
-   "league": "nfl",
-   "event": "401873148",
-   "note": "New Orleans Saints vs Arizona Cardinals, 2026-12-27T18:00:00Z",
+  "12": {
+   "league": "nba",
+   "event": "401910200",
+   "note": "Sacramento Kings vs Utah Jazz, 2026-12-27T23:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "NFL",
-    "strap": "Saints 4-10, Cardinals 4-10",
+    "tag": "NBA",
+    "strap": "Kings 4-25, Jazz 8-24",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "4-10",
-       "a": "4-10"
+       "h": "4-25",
+       "a": "8-24"
       },
       {
-       "k": "National Football seed",
+       "k": "West seed",
        "h": "15th",
-       "a": "14th"
+       "a": "12th"
       },
       {
        "k": "Streak",
-       "h": "W1",
+       "h": "L3",
        "a": "L1"
       },
       {
+       "k": "Last 10",
+       "h": "2-8",
+       "a": "3-7"
+      },
+      {
        "k": "Last 5",
-       "h": "LLLLW",
+       "h": "LWLLL",
        "a": "LLLWL"
       }
      ]
     }
    },
    "th": {
-    "tag": "NFL",
+    "tag": "NBA",
     "headline": [
-     "4-10 v 4-10",
-     "14th v 15th in the National Football"
+     "8-24 v 4-25",
+     "12th v 15th in the West"
     ]
    }
   },
