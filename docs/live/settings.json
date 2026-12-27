@@ -118,45 +118,51 @@
    }
   },
   "3": {
-   "league": "nfl",
-   "event": "401873151",
-   "note": "New York Jets vs New England Patriots, 2026-12-27T18:00:00Z",
+   "league": "nba",
+   "event": "401910198",
+   "note": "New York Knicks vs Brooklyn Nets, 2026-12-27T23:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "NFL",
-    "strap": "Jets 5-9, Patriots 8-6",
+    "tag": "Battle of New York",
+    "strap": "Battle of New York: Knicks v Nets",
     "mod": {
      "type": "duel",
-     "title": "Tale of the tape",
+     "title": "Battle of New York",
      "rows": [
       {
        "k": "Record",
-       "h": "5-9",
-       "a": "8-6"
+       "h": "15-16",
+       "a": "12-19"
       },
       {
-       "k": "American Football seed",
-       "h": "11th",
-       "a": "7th"
+       "k": "East seed",
+       "h": "7th",
+       "a": "13th"
       },
       {
        "k": "Streak",
-       "h": "W1",
+       "h": "L4",
        "a": "W1"
       },
       {
+       "k": "Last 10",
+       "h": "3-7",
+       "a": "6-4"
+      },
+      {
        "k": "Last 5",
-       "h": "LWWLW",
+       "h": "WLLLL",
        "a": "LWWLW"
       }
-     ]
+     ],
+     "note": "Season series: NY leads series 1-0"
     }
    },
    "th": {
-    "tag": "NFL",
+    "tag": "Battle of New York",
     "headline": [
-     "8-6 v 5-9",
-     "7th v 11th in the American Football"
+     "Battle of New York",
+     "13th v 7th in the East"
     ]
    }
   },
@@ -1920,7 +1926,7 @@
   "37791": "cafcl:9",
   "37792": "cafcc:9",
   "37800": "arg2:9",
-  "37821": "acle:8",
+  "37821": "acle:9",
   "37899": "slv:9",
   "37903": "ligamx:9",
   "37969": "hon:9",
