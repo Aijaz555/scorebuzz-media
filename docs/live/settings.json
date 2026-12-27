@@ -450,49 +450,6 @@
     ]
    }
   },
-  "11": {
-   "league": "nfl",
-   "event": "401873147",
-   "note": "Minnesota Vikings vs Washington Commanders, 2026-12-27T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Vikings 10-4, Commanders 6-7-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "10-4",
-       "a": "6-7-1"
-      },
-      {
-       "k": "National Football seed",
-       "h": "6th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "WWLWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "6-7-1 v 10-4",
-     "10th v 6th in the National Football"
-    ]
-   }
-  },
   "14": {
    "league": "sb38029",
    "event": "7525691",
