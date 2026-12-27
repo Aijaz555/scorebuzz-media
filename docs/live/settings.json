@@ -333,55 +333,6 @@
     ]
    }
   },
-  "6": {
-   "league": "nhl",
-   "event": "401893004",
-   "note": "San Jose Sharks vs Vegas Golden Knights, 2026-12-27T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Sharks have won five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-18-3",
-       "a": "20-9-9"
-      },
-      {
-       "k": "West seed",
-       "h": "10th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "W5",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-2-1",
-       "a": "4-2-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LLLWL"
-      }
-     ],
-     "note": "Season series: SJ leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Golden Knights stop it?"
-    ]
-   }
-  },
   "8": {
    "league": "sb19245",
    "event": "7385581",
