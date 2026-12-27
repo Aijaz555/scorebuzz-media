@@ -26,15 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "2": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Saturday, December 26",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "3": {
    "league": "sb38029",
    "event": "7525692",
@@ -307,19 +298,6 @@
     "hid": "45436",
     "aid": "45431",
     "fx": "4468637",
-    "lg": "Football"
-   }
-  },
-  "14": {
-   "league": "sb38029",
-   "event": "7525691",
-   "note": "Kashiwa Reysol vs Gamba Osaka, 2026-12-27T04:10:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "12152",
-    "aid": "12143",
-    "fx": "4484549",
     "lg": "Football"
    }
   },
