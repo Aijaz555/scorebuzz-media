@@ -1,14 +1,4 @@
 {
- "401892764": {
-  "slot": "9",
-  "league": "nhl",
-  "game": "Jets v Golden Knights",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/jets-vs-golden-knights-401892764/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 87)",
-  "at": "2026-11-22T02:04:00+00:00"
- },
  "401892761": {
   "slot": "10",
   "league": "nhl",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 82)",
   "at": "2026-12-28T02:14:03+00:00"
+ },
+ "401893012": {
+  "slot": "12",
+  "league": "nhl",
+  "game": "Wild v Golden Knights",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/wild-vs-golden-knights-401893012/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 49)",
+  "at": "2026-12-28T19:45:41+00:00"
  }
 }
