@@ -26,48 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "4": {
-   "league": "nfl",
-   "event": "401873154",
-   "note": "Dallas Cowboys vs Jacksonville Jaguars, 2026-12-28T01:20:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Cowboys 5-9, Jaguars 10-4",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "5-9",
-       "a": "10-4"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "12th",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "10-4 v 5-9"
-    ]
-   }
-  },
   "6": {
    "league": "aleaguew",
    "event": "401913213",
