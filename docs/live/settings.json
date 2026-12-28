@@ -116,6 +116,120 @@
     ]
    }
   },
+  "6": {
+   "league": "aleaguew",
+   "event": "401913213",
+   "note": "Western Sydney  vs Canberra United , 2026-12-28T06:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "angle": {
+    "tag": "Top spot",
+    "strap": "Canberra Utd (W) go top with a win",
+    "mod": {
+     "type": "table",
+     "title": "A-League Women · as it stands",
+     "h": "20283",
+     "a": "20288",
+     "rows": [
+      {
+       "id": "20282",
+       "n": "Perth Glory",
+       "p": 8,
+       "gd": 6,
+       "gf": 7,
+       "pts": 15
+      },
+      {
+       "id": "20288",
+       "n": "Canberra Utd",
+       "p": 7,
+       "gd": 0,
+       "gf": 8,
+       "pts": 15
+      },
+      {
+       "id": "21991",
+       "n": "CC Mariners",
+       "p": 8,
+       "gd": 6,
+       "gf": 16,
+       "pts": 13
+      },
+      {
+       "id": "21133",
+       "n": "Wellington",
+       "p": 8,
+       "gd": 6,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "20284",
+       "n": "Melbourne V",
+       "p": 7,
+       "gd": 1,
+       "gf": 5,
+       "pts": 12
+      },
+      {
+       "id": "20280",
+       "n": "Melbourne C",
+       "p": 7,
+       "gd": 9,
+       "gf": 13,
+       "pts": 11
+      },
+      {
+       "id": "20281",
+       "n": "Brisbane",
+       "p": 8,
+       "gd": -6,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "20285",
+       "n": "Sydney FC",
+       "p": 8,
+       "gd": -13,
+       "gf": 7,
+       "pts": 7
+      },
+      {
+       "id": "20283",
+       "n": "Western Sydney",
+       "p": 6,
+       "gd": -3,
+       "gf": 6,
+       "pts": 6
+      },
+      {
+       "id": "20286",
+       "n": "Adelaide Utd",
+       "p": 7,
+       "gd": -4,
+       "gf": 6,
+       "pts": 6
+      },
+      {
+       "id": "20287",
+       "n": "Newcastle Jets ",
+       "p": 6,
+       "gd": -2,
+       "gf": 4,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top spot",
+    "headline": [
+     "Can Canberra Utd (W)",
+     "go top?"
+    ]
+   }
+  },
   "7": {
    "league": "nba",
    "event": null,
@@ -220,50 +334,6 @@
     "headline": [
      "Meeting two",
      "COL leads series 1-0"
-    ]
-   }
-  },
-  "15": {
-   "league": "nba",
-   "event": "401910203",
-   "note": "Denver Nuggets vs Indiana Pacers, 2026-12-28T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: DEN leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "17-12",
-       "a": "14-17"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "7th",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "7-3"
-      }
-     ],
-     "note": "Season series: DEN leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "DEN leads series 1-0"
     ]
    }
   },
