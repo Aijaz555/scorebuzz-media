@@ -230,15 +230,6 @@
     ]
    }
   },
-  "7": {
-   "league": "nba",
-   "event": null,
-   "multi": "nba",
-   "board": "nba",
-   "boardRank": "nba",
-   "note": "NBA all games, Sunday, December 27",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "8": {
    "league": "nba",
    "event": "401910206",
@@ -285,55 +276,6 @@
     "headline": [
      "Meeting two",
      "LAL lead series 1-0"
-    ]
-   }
-  },
-  "17": {
-   "league": "nba",
-   "event": "401910204",
-   "note": "Golden State Warriors vs Minnesota Timberwolves, 2026-12-28T01:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: GS leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-16",
-       "a": "21-11"
-      },
-      {
-       "k": "West seed",
-       "h": "10th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "LLLWL"
-      }
-     ],
-     "note": "Season series: GS leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "GS leads series 1-0"
     ]
    }
   },
