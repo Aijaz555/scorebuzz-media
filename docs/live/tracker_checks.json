@@ -1,24 +1,4 @@
 {
- "401892760": {
-  "slot": "7",
-  "league": "nhl",
-  "game": "Canadiens v Flyers",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/canadiens-vs-flyers-401892760/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 80)",
-  "at": "2026-11-22T02:03:54+00:00"
- },
- "401892763": {
-  "slot": "8",
-  "league": "nhl",
-  "game": "Blues v Devils",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/blues-vs-devils-401892763/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 88)",
-  "at": "2026-11-22T02:03:57+00:00"
- },
  "401892764": {
   "slot": "9",
   "league": "nhl",
@@ -2998,5 +2978,25 @@
   "status": "ok",
   "reason": "ok (contrast 69)",
   "at": "2026-12-28T02:05:49+00:00"
+ },
+ "401910205": {
+  "slot": "5",
+  "league": "nba",
+  "game": "Clippers v 76ers",
+  "url": "https://scorebuzz.net/basketball/nba/clippers-vs-76ers-401910205/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 85)",
+  "at": "2026-12-28T02:13:58+00:00"
+ },
+ "401910206": {
+  "slot": "8",
+  "league": "nba",
+  "game": "Lakers v Grizzlies",
+  "url": "https://scorebuzz.net/basketball/nba/lakers-vs-grizzlies-401910206/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 82)",
+  "at": "2026-12-28T02:14:03+00:00"
  }
 }
