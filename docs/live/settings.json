@@ -380,55 +380,6 @@
     ]
    }
   },
-  "12": {
-   "league": "nhl",
-   "event": "401893012",
-   "note": "Minnesota Wild vs Vegas Golden Knights, 2026-12-28T19:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Top of the West",
-    "strap": "2nd v 3rd in the West",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "24-9-7",
-       "a": "20-9-10"
-      },
-      {
-       "k": "West seed",
-       "h": "2nd",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-4-1",
-       "a": "4-2-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLLL",
-       "a": "LLWLL"
-      }
-     ],
-     "note": "Season series: MIN leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Top of the West",
-    "headline": [
-     "2nd v 3rd",
-     "in the West"
-    ]
-   }
-  },
   "13": {
    "league": "ncaaf",
    "event": "401874423",
