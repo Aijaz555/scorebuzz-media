@@ -167,19 +167,6 @@
     ]
    }
   },
-  "4": {
-   "league": "sb1270",
-   "event": "7534534",
-   "note": "Tru-Juice vs Molynes, 2026-12-28T22:05:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "45190",
-    "aid": "22984",
-    "fx": "4485484",
-    "lg": "Jamaica Premier League"
-   }
-  },
   "5": {
    "league": "pwhl",
    "event": "401935366",
@@ -309,15 +296,6 @@
      "can the Gardner-Webb stop it?"
     ]
    }
-  },
-  "8": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Monday, December 28",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "9": {
    "league": "ncaab",
@@ -457,6 +435,97 @@
     "tag": "NHL",
     "headline": [
      "20-10-8 v 22-11-5"
+    ]
+   }
+  },
+  "12": {
+   "league": "nfl",
+   "event": "401873155",
+   "note": "Detroit Lions vs New York Giants, 2026-12-29T01:15:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Lions 11-3, Giants 8-5-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "11-3",
+       "a": "8-5-1"
+      },
+      {
+       "k": "National Football seed",
+       "h": "5th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWWW",
+       "a": "WWLLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "8-5-1 v 11-3",
+     "3rd v 5th in the National Football"
+    ]
+   }
+  },
+  "13": {
+   "league": "nhl",
+   "event": "401893017",
+   "note": "Winnipeg Jets vs San Jose Sharks, 2026-12-29T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Sharks have won six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "20-15-5",
+       "a": "20-18-3"
+      },
+      {
+       "k": "West seed",
+       "h": "8th",
+       "a": "10th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W6"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4-0",
+       "a": "8-1-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWW",
+       "a": "WWWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Six wins in a row",
+     "can the Jets stop it?"
     ]
    }
   },
@@ -630,6 +699,15 @@
     ]
    }
   },
+  "15": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Monday, December 28",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
   "16": {
    "league": "nhl",
    "event": "401893013",
@@ -675,6 +753,98 @@
     "headline": [
      "Seven wins in a row",
      "can the Red Wings stop it?"
+    ]
+   }
+  },
+  "17": {
+   "league": "ncaab",
+   "event": "401921814",
+   "note": "LSU Tigers vs Washington State Cougars, 2026-12-29T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "LSU have won twelve in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-0",
+       "a": "6-9"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "W12",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LLWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Twelve wins in a row",
+     "can the Washington State stop it?"
+    ]
+   }
+  },
+  "18": {
+   "league": "nba",
+   "event": "401910208",
+   "note": "Boston Celtics vs Cleveland Cavaliers, 2026-12-29T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Celtics have won eleven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "23-8",
+       "a": "15-17"
+      },
+      {
+       "k": "East seed",
+       "h": "1st",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "W11",
+       "a": "W4"
+      },
+      {
+       "k": "Last 10",
+       "h": "10-0",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LWWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Eleven wins in a row",
+     "can the Cavaliers stop it?"
     ]
    }
   }
@@ -1687,7 +1857,7 @@
   "1452": "7431701:1 7431702:1 7431703:1 7431704:1 7431705:1 7431706:1 7432616:1 7469851:1 7469852:1 7469853:1",
   "1455": "7499510:0 7499511:1 7499512:0 7504617:1 7504618:1 7510897:1 7510899:1 7511197:0 7511198:1 7511199:1",
   "1511": "7372109:0 7373525:0 7373526:0 7394100:0 7397295:0 7397296:0 7398217:0 7398218:0 7428685:0",
-  "1534": "7510941:0 7511217:1 7511302:0 7511867:0 7515250:0 7518814:0 7521399:0 7521864:1 7523558:1 7524845:0",
+  "1534": "7511217:1 7511302:0 7511867:0 7515250:0 7518814:0 7521399:0 7521864:1 7523558:1 7524237:0 7524845:0",
   "1535": "7469597:0 7525590:0",
   "1656": "7371451:1 7371452:1",
   "1671": "7359426:1",
