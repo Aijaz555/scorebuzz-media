@@ -2919,3 +2919,5 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   FOR THE 04:41 RUN: end watch Extra 4; thumbnail + precheck main 6 (live 05:32, KO 06:00) in the 05:41 run's window.
 - 28 Dec 2026 04:42 UTC run: local checkout detached → reset to origin/main. 1b: nothing due. Planner: no actions. End watch stopped Extra 4 Cowboys-Jaguars (NFL) 04:45 (~3 min after final); re-plan had nothing to assign. Nothing live; main 6 Western Sydney (W)-Canberra Utd (W) scheduled 05:32.
   FOR THE 05:41 RUN: thumbnail + precheck main 6 (live 05:32, KO 06:00).
+- 28 Dec 2026 05:42 UTC run: local main had diverged → reset to origin/main. 1b: nothing due. Planner: assign main 4 Sydney FC-Macarthur (A-League, KO 08:00) scheduled 07:31:20. Thumbnail main 6 Western Sydney (W)-Canberra Utd (W) (live 05:32, set ~05:45). Precheck/streamcheck main 6 ok (full pre-game layout, right teams). End watch idle.
+  FOR THE 06:41 RUN: nothing due. FOR THE 07:41 RUN: thumbnail + precheck main 4 (live 07:31, KO 08:00); end watch main 6 (~08:00).
