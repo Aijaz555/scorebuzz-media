@@ -82,6 +82,55 @@
     "lg": "Football"
    }
   },
+  "3": {
+   "league": "nhl",
+   "event": "401893016",
+   "note": "Carolina Hurricanes vs Tampa Bay Lightning, 2026-12-29T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: CAR leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "28-6-3",
+       "a": "20-13-5"
+      },
+      {
+       "k": "East seed",
+       "h": "1st",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3-0",
+       "a": "3-4-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWLW",
+       "a": "WWLLL"
+      }
+     ],
+     "note": "Season series: CAR leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "CAR leads series 1-0"
+    ]
+   }
+  },
   "4": {
    "league": "sb1270",
    "event": "7534534",
@@ -95,6 +144,136 @@
     "lg": "Jamaica Premier League"
    }
   },
+  "5": {
+   "league": "pwhl",
+   "event": "401935366",
+   "note": "Detroit Clutch vs Toronto Sceptres, 2026-12-29T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "PWHL",
+    "strap": "Detroit Clutch , Toronto Sceptres ",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "",
+       "a": ""
+      },
+      {
+       "k": "Conf. seed",
+       "h": "0th",
+       "a": "0th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWL",
+       "a": "WLLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "PWHL",
+    "headline": [
+     " v "
+    ]
+   }
+  },
+  "6": {
+   "league": "ncaab",
+   "event": "401921041",
+   "note": "Ole Miss Rebels vs Jackson State Tigers, 2026-12-29T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Jackson State have lost eight in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-1",
+       "a": "2-11"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "4th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W6",
+       "a": "L8"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LLLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Eight defeats in a row",
+     "can the Jackson State end it?"
+    ]
+   }
+  },
+  "7": {
+   "league": "ncaab",
+   "event": "401911400",
+   "note": "Kentucky Wildcats vs Gardner-Webb Runnin' Bulldogs, 2026-12-29T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Kentucky have won six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-3",
+       "a": "4-10"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "W6",
+       "a": "L1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LLLWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Six wins in a row",
+     "can the Gardner-Webb stop it?"
+    ]
+   }
+  },
   "8": {
    "league": "nhl",
    "event": null,
@@ -103,6 +282,103 @@
    "boardRank": "last",
    "note": "NHL all games, Monday, December 28",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "10": {
+   "league": "nhl",
+   "event": "401893015",
+   "note": "Washington Capitals vs Edmonton Oilers, 2026-12-29T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Oilers have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "20-15-0",
+       "a": "28-8-4"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "11th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W4"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3-0",
+       "a": "9-1-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWW",
+       "a": "LWWWW"
+      }
+     ],
+     "note": "Season series: EDM leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Capitals stop it?"
+    ]
+   }
+  },
+  "11": {
+   "league": "nhl",
+   "event": "401893014",
+   "note": "Florida Panthers vs Nashville Predators, 2026-12-29T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Panthers 22-11-5, Predators 20-10-8",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "22-11-5",
+       "a": "20-10-8"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "4th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-2-2",
+       "a": "5-3-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLW",
+       "a": "LWWLW"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "20-10-8 v 22-11-5"
+    ]
+   }
   },
   "12": {
    "league": "nhl",
@@ -364,6 +640,54 @@
     "headline": [
      "1st v 11th",
      "26 points apart"
+    ]
+   }
+  },
+  "16": {
+   "league": "nhl",
+   "event": "401893013",
+   "note": "Buffalo Sabres vs Detroit Red Wings, 2026-12-29T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Sabres have won seven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "20-13-5",
+       "a": "14-19-5"
+      },
+      {
+       "k": "East seed",
+       "h": "7th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "W7",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "8-2-0",
+       "a": "4-4-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "WLWWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Seven wins in a row",
+     "can the Red Wings stop it?"
     ]
    }
   }
@@ -1321,7 +1645,7 @@
   "1342": "7465224:0",
   "1344": "7193275:1 7196977:1 7431728:1 7431729:1 7432527:1 7432528:1 7432529:1 7433292:1 7433293:1",
   "1348": "7431730:1 7431731:1 7432531:1 7432532:1 7432533:1 7433294:1",
-  "1352": "7467452:1 7467818:1 7468268:1 7469734:1 7469735:1 7469777:1 7469999:1 7483094:1 7486947:1 7502857:1",
+  "1352": "7467818:1 7468268:1 7469734:1 7469735:1 7469777:1 7469999:1 7483094:1 7486947:1 7502857:1 7503360:1",
   "1353": "7453452:1 7467945:1 7469827:1 7469828:1 7483095:1 7483097:1 7483098:1 7487376:1 7508270:1 7508271:1",
   "1359": "7432669:1 7432670:0 7432671:1 7432672:1 7432673:1 7432674:0 7433638:1 7433639:1 7467947:1 7469916:1",
   "1361": "7406927:1 7406928:1 7431738:1 7432667:1 7433305:1 7433637:1 7435470:1 7435471:1 7469915:1 7483038:1",
@@ -1415,7 +1739,7 @@
   "19245": "7355322:1 7355323:1 7371405:1 7374331:1 7374782:1 7385163:1 7385164:1 7385580:1 7385581:1 7412537:1",
   "19255": "7469577:1 7469578:1 7469579:1 7471028:1 7499483:1 7499484:1 7499485:1 7504588:1 7504589:1 7509977:1",
   "19256": "7385605:1 7385891:1 7394237:1 7394238:1 7399047:1 7399380:1 7412559:1 7412560:1",
-  "19257": "7487687:1 7511234:1 7511235:1 7511236:1 7511237:1 7511238:1 7511239:1 7525327:1 7525328:1 7537372:0",
+  "19257": "7487687:1 7511234:1 7511235:1 7511236:1 7511237:1 7511238:1 7511239:1 7525327:1 7525328:1 7537372:1",
   "19262": "7487457:1 7487479:1 7504288:0 7504289:1 7504568:1 7504569:1 7509521:1 7509523:1 7509524:1 7509969:1",
   "19264": "7469530:0 7469531:0 7469532:0 7469533:0 7499391:0 7499392:0 7499393:0 7499394:0 7499395:0 7504564:0",
   "19265": "7517336:1",
@@ -1487,7 +1811,7 @@
   "37820": "7432796:1 7464352:1 7468871:1 7468872:1 7468873:1 7470050:0 7470051:1 7470052:1 7486502:1 7486503:1",
   "37821": "7341810:1",
   "37829": "7469597:1 7510521:0 7510578:0 7510579:0 7525590:0 7536848:0 7537251:0",
-  "37838": "7511302:0 7511867:0 7511881:1 7515250:0 7518814:0 7521399:0 7521413:0 7521864:1 7523558:1 7524845:0",
+  "37838": "7511867:0 7511881:1 7515250:0 7518814:0 7521399:0 7521413:0 7521864:1 7523558:1 7524237:0 7524845:0",
   "37860": "7359564:1 7359565:1 7359566:1 7359567:1 7359568:1 7359569:1 7359570:1",
   "37867": "7499460:1 7499462:1 7503168:1 7508237:1 7510640:1 7511086:1 7511087:1 7511088:1 7511089:1 7511090:1",
   "37868": "7496746:1 7499464:1 7503169:1 7503170:1 7510641:1 7511093:1 7511095:1 7511096:1 7511097:1 7511098:1",
