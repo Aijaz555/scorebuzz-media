@@ -168,44 +168,49 @@
   },
   "5": {
    "league": "nba",
-   "event": "401910200",
-   "note": "Sacramento Kings vs Utah Jazz, 2026-12-27T23:00:00Z",
+   "event": "401910205",
+   "note": "LA Clippers vs Philadelphia 76ers, 2026-12-28T02:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
     "tag": "NBA",
-    "strap": "Kings 4-25, Jazz 8-24",
+    "strap": "Clippers 6-24, 76ers 20-11",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "4-25",
-       "a": "8-24"
+       "h": "6-24",
+       "a": "20-11"
       },
       {
-       "k": "West seed",
-       "h": "15th",
-       "a": "12th"
+       "k": "Conf. seed",
+       "h": "14th",
+       "a": "2nd"
       },
       {
        "k": "Streak",
-       "h": "L3",
-       "a": "L1"
+       "h": "L1",
+       "a": "W1"
       },
       {
        "k": "Last 10",
-       "h": "2-8",
-       "a": "3-7"
+       "h": "1-9",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWL",
+       "a": "LWLLW"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
     "tag": "NBA",
     "headline": [
-     "8-24 v 4-25",
-     "12th v 15th in the West"
+     "20-11 v 6-24"
     ]
    }
   },
