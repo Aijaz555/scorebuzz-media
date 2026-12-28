@@ -69,6 +69,55 @@
     ]
    }
   },
+  "2": {
+   "league": "nba",
+   "event": "401910207",
+   "note": "Toronto Raptors vs New Orleans Pelicans, 2026-12-29T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Pelicans have lost seven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-19",
+       "a": "8-25"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "12th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "L3",
+       "a": "L7"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "1-9"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLL",
+       "a": "LLLLL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Seven defeats in a row",
+     "can the Pelicans end it?"
+    ]
+   }
+  },
   "3": {
    "league": "nhl",
    "event": "401893016",
@@ -270,6 +319,50 @@
    "note": "NHL all games, Monday, December 28",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "9": {
+   "league": "ncaab",
+   "event": "401921138",
+   "note": "Texas Tech Red Raiders vs Mississippi Valley State Delta Devils, 2026-12-29T00:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Mississippi Valley State have lost twelve in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "9-3",
+       "a": "0-12"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "12th",
+       "a": "10th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L12"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWL",
+       "a": "LLLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Twelve defeats in a row",
+     "can the Mississippi Valley State end it?"
+    ]
+   }
+  },
   "10": {
    "league": "nhl",
    "event": "401893015",
@@ -364,50 +457,6 @@
     "tag": "NHL",
     "headline": [
      "20-10-8 v 22-11-5"
-    ]
-   }
-  },
-  "13": {
-   "league": "ncaaf",
-   "event": "401874423",
-   "note": "Virginia Tech Hokies vs Army Black Knights, 2026-12-28T19:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Virginia Tech have lost four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "6-6",
-       "a": "7-5"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "12th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "L4",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLL",
-       "a": "LLLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Four defeats in a row",
-     "can the Virginia Tech end it?"
     ]
    }
   },
@@ -1579,7 +1628,7 @@
   "1261": "7432653:1 7433617:1 7439181:1 7439182:1 7439183:1 7439184:1 7453449:1 7462734:1 7462735:1 7469821:1",
   "1265": "7504186:1 7504187:1 7504188:1 7504189:1 7504190:1 7509831:1 7509832:1 7509833:1 7509834:1 7509835:1",
   "1269": "7464369:1 7467798:1 7468241:1 7468987:1 7469730:1 7469774:1 7469992:1 7470388:1 7484290:1 7486507:1",
-  "1270": "7511332:1 7511333:1 7511334:1 7511335:1 7511336:1 7534529:1 7534530:1 7534531:1 7534532:0 7534533:1",
+  "1270": "7511333:1 7511334:1 7511335:1 7511336:1 7534529:1 7534530:1 7534531:1 7534532:0 7534533:1 7534534:1",
   "1271": "7469807:1 7469808:1 7469809:1 7469810:1 7483184:1 7483185:1 7483186:1 7483187:1 7499477:1 7499478:1",
   "1274": "7433415:1 7433416:1 7433417:1",
   "1275": "7373997:1 7373998:1 7373999:1 7374000:1 7374001:1 7374002:1 7374003:1 7374313:1",
