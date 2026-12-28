@@ -406,49 +406,6 @@
     ]
    }
   },
-  "14": {
-   "league": "nba",
-   "event": "401910202",
-   "note": "San Antonio Spurs vs Atlanta Hawks, 2026-12-28T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Spurs have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "27-6",
-       "a": "18-12"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "W4",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "9-1",
-       "a": "5-5"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Hawks stop it?"
-    ]
-   }
-  },
   "15": {
    "league": "nba",
    "event": "401910203",
