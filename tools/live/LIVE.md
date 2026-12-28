@@ -2921,3 +2921,5 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   FOR THE 05:41 RUN: thumbnail + precheck main 6 (live 05:32, KO 06:00).
 - 28 Dec 2026 05:42 UTC run: local main had diverged → reset to origin/main. 1b: nothing due. Planner: assign main 4 Sydney FC-Macarthur (A-League, KO 08:00) scheduled 07:31:20. Thumbnail main 6 Western Sydney (W)-Canberra Utd (W) (live 05:32, set ~05:45). Precheck/streamcheck main 6 ok (full pre-game layout, right teams). End watch idle.
   FOR THE 06:41 RUN: nothing due. FOR THE 07:41 RUN: thumbnail + precheck main 4 (live 07:31, KO 08:00); end watch main 6 (~08:00).
+- 28 Dec 2026 06:42 UTC run: local main diverged → reset to origin/main. 1b: nothing due. Planner: assign main 5 Arema FC-Persita (Indonesia Super League, KO 08:30) scheduled 08:01:40. Streamcheck main 6 Western Sydney (W)-Canberra Utd (W) right (custom thumbnail). Thumbnail main 4 Sydney FC-Macarthur (live 07:31, workflow dispatched 07:33). End watch: nothing ended.
+  FOR THE 07:41 RUN: precheck main 4 (KO 08:00); end watch main 6 (~08:00); thumbnail + precheck main 5 (live 08:01, KO 08:30).
