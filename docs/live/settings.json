@@ -75,55 +75,6 @@
     ]
    }
   },
-  "2": {
-   "league": "nba",
-   "event": "401910196",
-   "note": "Cleveland Cavaliers vs Washington Wizards, 2026-12-27T23:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: CLE leads series 2-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-17",
-       "a": "12-20"
-      },
-      {
-       "k": "East seed",
-       "h": "8th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "WLWLW"
-      }
-     ],
-     "note": "Season series: CLE leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "CLE leads series 2-0"
-    ]
-   }
-  },
   "3": {
    "league": "nba",
    "event": "401910198",
@@ -637,6 +588,50 @@
     "headline": [
      "Four wins in a row",
      "can the Hawks stop it?"
+    ]
+   }
+  },
+  "15": {
+   "league": "nba",
+   "event": "401910203",
+   "note": "Denver Nuggets vs Indiana Pacers, 2026-12-28T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: DEN leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-12",
+       "a": "14-17"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "7th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "7-3"
+      }
+     ],
+     "note": "Season series: DEN leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "DEN leads series 1-0"
     ]
    }
   },
