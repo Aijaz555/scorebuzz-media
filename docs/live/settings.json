@@ -26,6 +26,62 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "ncaaf",
+   "event": "401915453",
+   "note": "Arizona Wildcats vs Duke Blue Devils, 2026-12-28T22:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "NCAAF",
+    "strap": "Arizona 9-3, Duke 7-5",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "9-3",
+       "a": "7-5"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "4th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWW",
+       "a": "WWLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NCAAF",
+    "headline": [
+     "7-5 v 9-3"
+    ]
+   }
+  },
+  "2": {
+   "league": "sb19257",
+   "event": "7537372",
+   "note": "SDS vs Wembley Rangers, 2026-12-28T20:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "",
+    "aid": "",
+    "fx": "",
+    "lg": "Football"
+   }
+  },
   "3": {
    "league": "sb37868",
    "event": "7511093",
@@ -37,6 +93,19 @@
     "aid": "22925",
     "fx": "4439810",
     "lg": "Football"
+   }
+  },
+  "4": {
+   "league": "sb1270",
+   "event": "7534534",
+   "note": "Tru-Juice vs Molynes, 2026-12-28T22:05:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "45190",
+    "aid": "22984",
+    "fx": "4485484",
+    "lg": "Jamaica Premier League"
    }
   },
   "5": {
