@@ -288,55 +288,6 @@
     ]
    }
   },
-  "12": {
-   "league": "nhl",
-   "event": "401893011",
-   "note": "Anaheim Ducks vs Colorado Avalanche, 2026-12-28T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: COL leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-18-3",
-       "a": "22-9-5"
-      },
-      {
-       "k": "West seed",
-       "h": "11th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-3-1",
-       "a": "6-2-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLLW",
-       "a": "LLWLW"
-      }
-     ],
-     "note": "Season series: COL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "COL leads series 1-0"
-    ]
-   }
-  },
   "17": {
    "league": "nba",
    "event": "401910204",
