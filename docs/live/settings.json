@@ -181,55 +181,6 @@
      "go top?"
     ]
    }
-  },
-  "8": {
-   "league": "nba",
-   "event": "401910206",
-   "note": "Los Angeles Lakers vs Memphis Grizzlies, 2026-12-28T02:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: LAL lead series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "23-8",
-       "a": "22-11"
-      },
-      {
-       "k": "West seed",
-       "h": "2nd",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "7-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLL",
-       "a": "LLWWW"
-      }
-     ],
-     "note": "Season series: LAL lead series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "LAL lead series 1-0"
-    ]
-   }
   }
  },
  "fit": {
