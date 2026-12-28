@@ -26,17 +26,30 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "5": {
-   "league": "sb1252",
-   "event": "7519975",
-   "note": "Arema FC vs Persita, 2026-12-28T08:30:00Z",
+  "4": {
+   "league": "sb1367",
+   "event": "7499127",
+   "note": "Al Jandal vs Al Ula, 2026-12-28T12:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "caps",
    "sb": {
-    "hid": "21774",
-    "aid": "11412",
-    "fx": "4441679",
-    "lg": "Indonesia Super League"
+    "hid": "30605",
+    "aid": "42595",
+    "fx": "4426419",
+    "lg": "Saudi First Division League"
+   }
+  },
+  "5": {
+   "league": "sb1367",
+   "event": "7499128",
+   "note": "Al Taee vs Al Jeel, 2026-12-28T12:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "15020",
+    "aid": "15005",
+    "fx": "4426420",
+    "lg": "Saudi First Division League"
    }
   },
   "6": {
@@ -76,6 +89,58 @@
     "aid": "25613",
     "fx": "4441680",
     "lg": "Indonesia Super League"
+   }
+  },
+  "9": {
+   "league": "sb2485",
+   "event": "7537250",
+   "note": "NEC FC vs Vipers, 2026-12-28T13:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "39031",
+    "aid": "25305",
+    "fx": "4453804",
+    "lg": "Football"
+   }
+  },
+  "14": {
+   "league": "sb2487",
+   "event": "7510558",
+   "note": "Ethiopian Insurance vs Halaba Ketema, 2026-12-28T12:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "33062",
+    "aid": "45225",
+    "fx": "4459717",
+    "lg": "Ethiopia Premier League"
+   }
+  },
+  "15": {
+   "league": "sb5202",
+   "event": "7322121",
+   "note": "Al Arabi vs Lusail, 2026-12-28T13:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "14496",
+    "aid": "32072",
+    "fx": "4457537",
+    "lg": "Football"
+   }
+  },
+  "17": {
+   "league": "sb19245",
+   "event": "7412537",
+   "note": "North District U22 vs Tai Po U22, 2026-12-28T12:45:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "45432",
+    "aid": "45437",
+    "fx": "4468638",
+    "lg": "Football"
    }
   }
  },
