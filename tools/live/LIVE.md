@@ -2950,3 +2950,6 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   FOR THE 20:41 RUN: waitalert main 1 Arizona-Duke ~21:02 (KO 22:00), hG 21:45/21:50; thumbnail + precheck Extra 4 Tru-Juice-Molynes (live 21:36, KO 22:05); end watch 3, 5, 9, 12, 13, 14, 2.
 - 28 Dec 2026 20:42 UTC run: 1b DUE 2, 3, 12, 13 → yt_golive 20:42: "no waiting broadcast" (all already live). Planner: no actions. Streamcheck 2, 8, 12, 13, 14 right (custom thumbnails / NHL board). End watch stopped Extra 3 Maccabi Yavne-Hapoel Mahane Yehuda, Extra 5 M. Ironi Ashdod-Hapoel Azor, main 9 Gil Vicente-Arouca 20:45 (~3 min after FT); re-plan no actions. Waiting alert 21:02 main 1 Arizona-Duke (KO 22:00), thumbnail ~5 min. Extra 4 Tru-Juice-Molynes live 21:36, thumbnail ~1 min.
   FOR THE 21:41 RUN: hG 21:45/21:50 main 1 Arizona-Duke (KO 22:00); precheck Extra 4 Tru-Juice-Molynes (KO 22:05); end watch 12, 13, 14, 2.
+- 29 Dec: owner: Fry Irish stopped streaming, cover his leagues. Every league on his list was already covered (ESPN or our feed
+  with trackers) except K League 1 (off-season until spring; no ESPN key yet) and Australian Championship play-offs (no
+  tracker). His leagues added to streams.hot so they take main places first.
