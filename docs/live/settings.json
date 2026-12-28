@@ -24,672 +24,45 @@
   "SUN"
  ],
  "top25": 15,
- "pin": {
-  "league": "natl",
-  "event": "401889410",
-  "note": "AFC Hornchurch vs Boreham Wood, 2026-12-28T15:00:00Z",
-  "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-  "tt": "plain",
-  "angle": {
-   "tag": "English National League",
-   "strap": "18th v 1st in the English National League",
-   "mod": {
-    "type": "table",
-    "title": "English National League · as it stands",
-    "h": "10167",
-    "a": "2595",
-    "rows": [
-     {
-      "id": "2595",
-      "n": "Boreham Wood",
-      "p": 23,
-      "gd": 32,
-      "gf": 60,
-      "pts": 56
-     },
-     {
-      "id": "310",
-      "n": "Southend Utd",
-      "p": 24,
-      "gd": 15,
-      "gf": 53,
-      "pts": 45
-     },
-     {
-      "id": "322",
-      "n": "Carlisle",
-      "p": 23,
-      "gd": 19,
-      "gf": 49,
-      "pts": 44
-     },
-     {
-      "id": "284",
-      "n": "Yeovil",
-      "p": 23,
-      "gd": 20,
-      "gf": 50,
-      "pts": 42
-     },
-     {
-      "id": "19262",
-      "n": "Harrogate",
-      "p": 23,
-      "gd": 13,
-      "gf": 47,
-      "pts": 40
-     },
-     {
-      "id": "128663",
-      "n": "Worthing",
-      "p": 24,
-      "gd": 7,
-      "gf": 45,
-      "pts": 39
-     },
-     {
-      "id": "13884",
-      "n": "AFC Fylde",
-      "p": 22,
-      "gd": 6,
-      "gf": 41,
-      "pts": 39
-     },
-     {
-      "id": "633",
-      "n": "Altrincham",
-      "p": 24,
-      "gd": 1,
-      "gf": 35,
-      "pts": 39
-     },
-     {
-      "id": "312",
-      "n": "Halifax",
-      "p": 23,
-      "gd": 16,
-      "gf": 43,
-      "pts": 38
-     },
-     {
-      "id": "642",
-      "n": "Barrow",
-      "p": 21,
-      "gd": 13,
-      "gf": 36,
-      "pts": 38
-     },
-     {
-      "id": "290",
-      "n": "Woking",
-      "p": 23,
-      "gd": -1,
-      "gf": 39,
-      "pts": 33
-     },
-     {
-      "id": "3897",
-      "n": "Eastleigh",
-      "p": 24,
-      "gd": -6,
-      "gf": 32,
-      "pts": 31
-     },
-     {
-      "id": "282",
-      "n": "Forest Green",
-      "p": 21,
-      "gd": 5,
-      "gf": 39,
-      "pts": 30
-     },
-     {
-      "id": "323",
-      "n": "Hartlepool",
-      "p": 24,
-      "gd": -2,
-      "gf": 32,
-      "pts": 30
-     },
-     {
-      "id": "632",
-      "n": "Aldershot",
-      "p": 24,
-      "gd": -5,
-      "gf": 30,
-      "pts": 30
-     },
-     {
-      "id": "319",
-      "n": "Kid'minster",
-      "p": 23,
-      "gd": -4,
-      "gf": 26,
-      "pts": 29
-     },
-     {
-      "id": "3231",
-      "n": "Sutton Utd",
-      "p": 23,
-      "gd": -9,
-      "gf": 24,
-      "pts": 29
-     },
-     {
-      "id": "10167",
-      "n": "Hornchurh",
-      "p": 24,
-      "gd": -13,
-      "gf": 26,
-      "pts": 29
-     },
-     {
-      "id": "3887",
-      "n": "Wealdstone",
-      "p": 24,
-      "gd": -7,
-      "gf": 35,
-      "pts": 28
-     },
-     {
-      "id": "13061",
-      "n": "Solihull",
-      "p": 24,
-      "gd": -17,
-      "gf": 33,
-      "pts": 28
-     },
-     {
-      "id": "645",
-      "n": "Tamworth",
-      "p": 23,
-      "gd": -16,
-      "gf": 33,
-      "pts": 22
-     },
-     {
-      "id": "3256",
-      "n": "Boston Utd",
-      "p": 24,
-      "gd": -21,
-      "gf": 25,
-      "pts": 18
-     },
-     {
-      "id": "313",
-      "n": "Scunthorpe",
-      "p": 22,
-      "gd": -15,
-      "gf": 30,
-      "pts": 15
-     },
-     {
-      "id": "3138",
-      "n": "Gateshead",
-      "p": 23,
-      "gd": -31,
-      "gf": 19,
-      "pts": 11
-     }
-    ]
-   }
-  },
-  "th": {
-   "tag": "English National League",
-   "headline": [
-    "18th v 1st",
-    "27 points apart"
-   ]
-  }
- },
+ "pin": null,
  "slots": {
   "1": {
-   "league": "sb1193",
-   "event": "7510567",
-   "note": "El Gouna vs Ghazl El Mahallah, 2026-12-28T15:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "league": "sb2481",
+   "event": "7537243",
+   "note": "Hart Academy vs Dutch Lions, 2026-12-28T16:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps",
    "sb": {
-    "hid": "8902",
-    "aid": "8924",
-    "fx": "4434875",
+    "hid": "41620",
+    "aid": "41619",
+    "fx": "4475993",
     "lg": "Football"
    }
   },
   "2": {
-   "league": "natl",
-   "event": "401889123",
-   "note": "Altrincham vs Barrow, 2026-12-28T15:00:00Z",
+   "league": "sb2490",
+   "event": "7537247",
+   "note": "Stade Malien vs AS Kayes, 2026-12-28T16:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps",
-   "angle": {
-    "tag": "European places",
-    "strap": "8th v 10th, 1 point apart",
-    "mod": {
-     "type": "table",
-     "title": "English National League · as it stands",
-     "h": "633",
-     "a": "642",
-     "rows": [
-      {
-       "id": "2595",
-       "n": "Boreham Wood",
-       "p": 23,
-       "gd": 32,
-       "gf": 60,
-       "pts": 56
-      },
-      {
-       "id": "310",
-       "n": "Southend Utd",
-       "p": 24,
-       "gd": 15,
-       "gf": 53,
-       "pts": 45
-      },
-      {
-       "id": "322",
-       "n": "Carlisle",
-       "p": 23,
-       "gd": 19,
-       "gf": 49,
-       "pts": 44
-      },
-      {
-       "id": "284",
-       "n": "Yeovil",
-       "p": 23,
-       "gd": 20,
-       "gf": 50,
-       "pts": 42
-      },
-      {
-       "id": "19262",
-       "n": "Harrogate",
-       "p": 23,
-       "gd": 13,
-       "gf": 47,
-       "pts": 40
-      },
-      {
-       "id": "128663",
-       "n": "Worthing",
-       "p": 24,
-       "gd": 7,
-       "gf": 45,
-       "pts": 39
-      },
-      {
-       "id": "13884",
-       "n": "AFC Fylde",
-       "p": 22,
-       "gd": 6,
-       "gf": 41,
-       "pts": 39
-      },
-      {
-       "id": "633",
-       "n": "Altrincham",
-       "p": 24,
-       "gd": 1,
-       "gf": 35,
-       "pts": 39
-      },
-      {
-       "id": "312",
-       "n": "Halifax",
-       "p": 23,
-       "gd": 16,
-       "gf": 43,
-       "pts": 38
-      },
-      {
-       "id": "642",
-       "n": "Barrow",
-       "p": 21,
-       "gd": 13,
-       "gf": 36,
-       "pts": 38
-      },
-      {
-       "id": "290",
-       "n": "Woking",
-       "p": 23,
-       "gd": -1,
-       "gf": 39,
-       "pts": 33
-      },
-      {
-       "id": "3897",
-       "n": "Eastleigh",
-       "p": 24,
-       "gd": -6,
-       "gf": 32,
-       "pts": 31
-      },
-      {
-       "id": "282",
-       "n": "Forest Green",
-       "p": 21,
-       "gd": 5,
-       "gf": 39,
-       "pts": 30
-      },
-      {
-       "id": "323",
-       "n": "Hartlepool",
-       "p": 24,
-       "gd": -2,
-       "gf": 32,
-       "pts": 30
-      },
-      {
-       "id": "632",
-       "n": "Aldershot",
-       "p": 24,
-       "gd": -5,
-       "gf": 30,
-       "pts": 30
-      },
-      {
-       "id": "319",
-       "n": "Kid'minster",
-       "p": 23,
-       "gd": -4,
-       "gf": 26,
-       "pts": 29
-      },
-      {
-       "id": "3231",
-       "n": "Sutton Utd",
-       "p": 23,
-       "gd": -9,
-       "gf": 24,
-       "pts": 29
-      },
-      {
-       "id": "10167",
-       "n": "Hornchurh",
-       "p": 24,
-       "gd": -13,
-       "gf": 26,
-       "pts": 29
-      },
-      {
-       "id": "3887",
-       "n": "Wealdstone",
-       "p": 24,
-       "gd": -7,
-       "gf": 35,
-       "pts": 28
-      },
-      {
-       "id": "13061",
-       "n": "Solihull",
-       "p": 24,
-       "gd": -17,
-       "gf": 33,
-       "pts": 28
-      },
-      {
-       "id": "645",
-       "n": "Tamworth",
-       "p": 23,
-       "gd": -16,
-       "gf": 33,
-       "pts": 22
-      },
-      {
-       "id": "3256",
-       "n": "Boston Utd",
-       "p": 24,
-       "gd": -21,
-       "gf": 25,
-       "pts": 18
-      },
-      {
-       "id": "313",
-       "n": "Scunthorpe",
-       "p": 22,
-       "gd": -15,
-       "gf": 30,
-       "pts": 15
-      },
-      {
-       "id": "3138",
-       "n": "Gateshead",
-       "p": 23,
-       "gd": -31,
-       "gf": 19,
-       "pts": 11
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "European places",
-    "headline": [
-     "8th v 10th",
-     "1 point apart"
-    ]
+   "sb": {
+    "hid": "20546",
+    "aid": "45341",
+    "fx": "4480955",
+    "lg": "Mali Premiere Division"
    }
   },
   "3": {
-   "league": "natl",
-   "event": "401889115",
-   "note": "Woking vs Yeovil Town, 2026-12-28T15:00:00Z",
+   "league": "sb37868",
+   "event": "7511093",
+   "note": "Maccabi Yavne vs Hapoel Mahane Yehuda, 2026-12-28T18:40:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps",
-   "angle": {
-    "tag": "English National League",
-    "strap": "11th v 4th in the English National League",
-    "mod": {
-     "type": "table",
-     "title": "English National League · as it stands",
-     "h": "290",
-     "a": "284",
-     "rows": [
-      {
-       "id": "2595",
-       "n": "Boreham Wood",
-       "p": 23,
-       "gd": 32,
-       "gf": 60,
-       "pts": 56
-      },
-      {
-       "id": "310",
-       "n": "Southend Utd",
-       "p": 24,
-       "gd": 15,
-       "gf": 53,
-       "pts": 45
-      },
-      {
-       "id": "322",
-       "n": "Carlisle",
-       "p": 23,
-       "gd": 19,
-       "gf": 49,
-       "pts": 44
-      },
-      {
-       "id": "284",
-       "n": "Yeovil",
-       "p": 23,
-       "gd": 20,
-       "gf": 50,
-       "pts": 42
-      },
-      {
-       "id": "19262",
-       "n": "Harrogate",
-       "p": 23,
-       "gd": 13,
-       "gf": 47,
-       "pts": 40
-      },
-      {
-       "id": "128663",
-       "n": "Worthing",
-       "p": 24,
-       "gd": 7,
-       "gf": 45,
-       "pts": 39
-      },
-      {
-       "id": "13884",
-       "n": "AFC Fylde",
-       "p": 22,
-       "gd": 6,
-       "gf": 41,
-       "pts": 39
-      },
-      {
-       "id": "633",
-       "n": "Altrincham",
-       "p": 24,
-       "gd": 1,
-       "gf": 35,
-       "pts": 39
-      },
-      {
-       "id": "312",
-       "n": "Halifax",
-       "p": 23,
-       "gd": 16,
-       "gf": 43,
-       "pts": 38
-      },
-      {
-       "id": "642",
-       "n": "Barrow",
-       "p": 21,
-       "gd": 13,
-       "gf": 36,
-       "pts": 38
-      },
-      {
-       "id": "290",
-       "n": "Woking",
-       "p": 23,
-       "gd": -1,
-       "gf": 39,
-       "pts": 33
-      },
-      {
-       "id": "3897",
-       "n": "Eastleigh",
-       "p": 24,
-       "gd": -6,
-       "gf": 32,
-       "pts": 31
-      },
-      {
-       "id": "282",
-       "n": "Forest Green",
-       "p": 21,
-       "gd": 5,
-       "gf": 39,
-       "pts": 30
-      },
-      {
-       "id": "323",
-       "n": "Hartlepool",
-       "p": 24,
-       "gd": -2,
-       "gf": 32,
-       "pts": 30
-      },
-      {
-       "id": "632",
-       "n": "Aldershot",
-       "p": 24,
-       "gd": -5,
-       "gf": 30,
-       "pts": 30
-      },
-      {
-       "id": "319",
-       "n": "Kid'minster",
-       "p": 23,
-       "gd": -4,
-       "gf": 26,
-       "pts": 29
-      },
-      {
-       "id": "3231",
-       "n": "Sutton Utd",
-       "p": 23,
-       "gd": -9,
-       "gf": 24,
-       "pts": 29
-      },
-      {
-       "id": "10167",
-       "n": "Hornchurh",
-       "p": 24,
-       "gd": -13,
-       "gf": 26,
-       "pts": 29
-      },
-      {
-       "id": "3887",
-       "n": "Wealdstone",
-       "p": 24,
-       "gd": -7,
-       "gf": 35,
-       "pts": 28
-      },
-      {
-       "id": "13061",
-       "n": "Solihull",
-       "p": 24,
-       "gd": -17,
-       "gf": 33,
-       "pts": 28
-      },
-      {
-       "id": "645",
-       "n": "Tamworth",
-       "p": 23,
-       "gd": -16,
-       "gf": 33,
-       "pts": 22
-      },
-      {
-       "id": "3256",
-       "n": "Boston Utd",
-       "p": 24,
-       "gd": -21,
-       "gf": 25,
-       "pts": 18
-      },
-      {
-       "id": "313",
-       "n": "Scunthorpe",
-       "p": 22,
-       "gd": -15,
-       "gf": 30,
-       "pts": 15
-      },
-      {
-       "id": "3138",
-       "n": "Gateshead",
-       "p": 23,
-       "gd": -31,
-       "gf": 19,
-       "pts": 11
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "English National League",
-    "headline": [
-     "11th v 4th",
-     "9 points apart"
-    ]
+   "sb": {
+    "hid": "11708",
+    "aid": "22925",
+    "fx": "4439810",
+    "lg": "Football"
    }
   },
   "4": {
@@ -915,438 +288,172 @@
    }
   },
   "9": {
-   "league": "natl",
-   "event": "401889114",
-   "note": "Worthing vs Aldershot Town, 2026-12-28T15:00:00Z",
+   "league": "por",
+   "event": "401885355",
+   "note": "Gil Vicente vs Arouca, 2026-12-28T18:45:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "angle": {
-    "tag": "English National League",
-    "strap": "6th v 15th in the English National League",
-    "mod": {
-     "type": "table",
-     "title": "English National League · as it stands",
-     "h": "128663",
-     "a": "632",
-     "rows": [
-      {
-       "id": "2595",
-       "n": "Boreham Wood",
-       "p": 23,
-       "gd": 32,
-       "gf": 60,
-       "pts": 56
-      },
-      {
-       "id": "310",
-       "n": "Southend Utd",
-       "p": 24,
-       "gd": 15,
-       "gf": 53,
-       "pts": 45
-      },
-      {
-       "id": "322",
-       "n": "Carlisle",
-       "p": 23,
-       "gd": 19,
-       "gf": 49,
-       "pts": 44
-      },
-      {
-       "id": "284",
-       "n": "Yeovil",
-       "p": 23,
-       "gd": 20,
-       "gf": 50,
-       "pts": 42
-      },
-      {
-       "id": "19262",
-       "n": "Harrogate",
-       "p": 23,
-       "gd": 13,
-       "gf": 47,
-       "pts": 40
-      },
-      {
-       "id": "128663",
-       "n": "Worthing",
-       "p": 24,
-       "gd": 7,
-       "gf": 45,
-       "pts": 39
-      },
-      {
-       "id": "13884",
-       "n": "AFC Fylde",
-       "p": 22,
-       "gd": 6,
-       "gf": 41,
-       "pts": 39
-      },
-      {
-       "id": "633",
-       "n": "Altrincham",
-       "p": 24,
-       "gd": 1,
-       "gf": 35,
-       "pts": 39
-      },
-      {
-       "id": "312",
-       "n": "Halifax",
-       "p": 23,
-       "gd": 16,
-       "gf": 43,
-       "pts": 38
-      },
-      {
-       "id": "642",
-       "n": "Barrow",
-       "p": 21,
-       "gd": 13,
-       "gf": 36,
-       "pts": 38
-      },
-      {
-       "id": "290",
-       "n": "Woking",
-       "p": 23,
-       "gd": -1,
-       "gf": 39,
-       "pts": 33
-      },
-      {
-       "id": "3897",
-       "n": "Eastleigh",
-       "p": 24,
-       "gd": -6,
-       "gf": 32,
-       "pts": 31
-      },
-      {
-       "id": "282",
-       "n": "Forest Green",
-       "p": 21,
-       "gd": 5,
-       "gf": 39,
-       "pts": 30
-      },
-      {
-       "id": "323",
-       "n": "Hartlepool",
-       "p": 24,
-       "gd": -2,
-       "gf": 32,
-       "pts": 30
-      },
-      {
-       "id": "632",
-       "n": "Aldershot",
-       "p": 24,
-       "gd": -5,
-       "gf": 30,
-       "pts": 30
-      },
-      {
-       "id": "319",
-       "n": "Kid'minster",
-       "p": 23,
-       "gd": -4,
-       "gf": 26,
-       "pts": 29
-      },
-      {
-       "id": "3231",
-       "n": "Sutton Utd",
-       "p": 23,
-       "gd": -9,
-       "gf": 24,
-       "pts": 29
-      },
-      {
-       "id": "10167",
-       "n": "Hornchurh",
-       "p": 24,
-       "gd": -13,
-       "gf": 26,
-       "pts": 29
-      },
-      {
-       "id": "3887",
-       "n": "Wealdstone",
-       "p": 24,
-       "gd": -7,
-       "gf": 35,
-       "pts": 28
-      },
-      {
-       "id": "13061",
-       "n": "Solihull",
-       "p": 24,
-       "gd": -17,
-       "gf": 33,
-       "pts": 28
-      },
-      {
-       "id": "645",
-       "n": "Tamworth",
-       "p": 23,
-       "gd": -16,
-       "gf": 33,
-       "pts": 22
-      },
-      {
-       "id": "3256",
-       "n": "Boston Utd",
-       "p": 24,
-       "gd": -21,
-       "gf": 25,
-       "pts": 18
-      },
-      {
-       "id": "313",
-       "n": "Scunthorpe",
-       "p": 22,
-       "gd": -15,
-       "gf": 30,
-       "pts": 15
-      },
-      {
-       "id": "3138",
-       "n": "Gateshead",
-       "p": 23,
-       "gd": -31,
-       "gf": 19,
-       "pts": 11
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "English National League",
-    "headline": [
-     "6th v 15th",
-     "9 points apart"
-    ]
-   }
-  },
-  "10": {
-   "league": "natl",
-   "event": "401889121",
-   "note": "Carlisle United vs Hartlepool United, 2026-12-28T15:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "caps",
    "angle": {
-    "tag": "English National League",
-    "strap": "3rd v 14th in the English National League",
+    "tag": "European places",
+    "strap": "5th v 7th, 1 point apart",
     "mod": {
      "type": "table",
-     "title": "English National League · as it stands",
-     "h": "322",
-     "a": "323",
+     "title": "Liga Portugal · as it stands",
+     "h": "3699",
+     "a": "15784",
      "rows": [
       {
-       "id": "2595",
-       "n": "Boreham Wood",
-       "p": 23,
+       "id": "437",
+       "n": "FC Porto",
+       "p": 15,
+       "gd": 26,
+       "gf": 38,
+       "pts": 43
+      },
+      {
+       "id": "1929",
+       "n": "Benfica",
+       "p": 15,
        "gd": 32,
-       "gf": 60,
-       "pts": 56
-      },
-      {
-       "id": "310",
-       "n": "Southend Utd",
-       "p": 24,
-       "gd": 15,
-       "gf": 53,
-       "pts": 45
-      },
-      {
-       "id": "322",
-       "n": "Carlisle",
-       "p": 23,
-       "gd": 19,
-       "gf": 49,
-       "pts": 44
-      },
-      {
-       "id": "284",
-       "n": "Yeovil",
-       "p": 23,
-       "gd": 20,
-       "gf": 50,
-       "pts": 42
-      },
-      {
-       "id": "19262",
-       "n": "Harrogate",
-       "p": 23,
-       "gd": 13,
-       "gf": 47,
+       "gf": 46,
        "pts": 40
       },
       {
-       "id": "128663",
-       "n": "Worthing",
-       "p": 24,
-       "gd": 7,
-       "gf": 45,
-       "pts": 39
-      },
-      {
-       "id": "13884",
-       "n": "AFC Fylde",
-       "p": 22,
-       "gd": 6,
-       "gf": 41,
-       "pts": 39
-      },
-      {
-       "id": "633",
-       "n": "Altrincham",
-       "p": 24,
-       "gd": 1,
-       "gf": 35,
-       "pts": 39
-      },
-      {
-       "id": "312",
-       "n": "Halifax",
-       "p": 23,
-       "gd": 16,
-       "gf": 43,
-       "pts": 38
-      },
-      {
-       "id": "642",
-       "n": "Barrow",
-       "p": 21,
-       "gd": 13,
-       "gf": 36,
-       "pts": 38
-      },
-      {
-       "id": "290",
-       "n": "Woking",
-       "p": 23,
-       "gd": -1,
-       "gf": 39,
+       "id": "2250",
+       "n": "Sporting",
+       "p": 15,
+       "gd": 18,
+       "gf": 34,
        "pts": 33
       },
       {
-       "id": "3897",
-       "n": "Eastleigh",
-       "p": 24,
-       "gd": -6,
-       "gf": 32,
-       "pts": 31
-      },
-      {
-       "id": "282",
-       "n": "Forest Green",
-       "p": 21,
-       "gd": 5,
-       "gf": 39,
-       "pts": 30
-      },
-      {
-       "id": "323",
-       "n": "Hartlepool",
-       "p": 24,
-       "gd": -2,
-       "gf": 32,
-       "pts": 30
-      },
-      {
-       "id": "632",
-       "n": "Aldershot",
-       "p": 24,
-       "gd": -5,
-       "gf": 30,
-       "pts": 30
-      },
-      {
-       "id": "319",
-       "n": "Kid'minster",
-       "p": 23,
-       "gd": -4,
-       "gf": 26,
-       "pts": 29
-      },
-      {
-       "id": "3231",
-       "n": "Sutton Utd",
-       "p": 23,
-       "gd": -9,
-       "gf": 24,
-       "pts": 29
-      },
-      {
-       "id": "10167",
-       "n": "Hornchurh",
-       "p": 24,
-       "gd": -13,
-       "gf": 26,
-       "pts": 29
-      },
-      {
-       "id": "3887",
-       "n": "Wealdstone",
-       "p": 24,
-       "gd": -7,
-       "gf": 35,
-       "pts": 28
-      },
-      {
-       "id": "13061",
-       "n": "Solihull",
-       "p": 24,
-       "gd": -17,
-       "gf": 33,
-       "pts": 28
-      },
-      {
-       "id": "645",
-       "n": "Tamworth",
-       "p": 23,
-       "gd": -16,
-       "gf": 33,
-       "pts": 22
-      },
-      {
-       "id": "3256",
-       "n": "Boston Utd",
-       "p": 24,
-       "gd": -21,
+       "id": "12215",
+       "n": "Santa Clara",
+       "p": 16,
+       "gd": 12,
        "gf": 25,
+       "pts": 29
+      },
+      {
+       "id": "3699",
+       "n": "Gil Vicente",
+       "p": 15,
+       "gd": 1,
+       "gf": 15,
+       "pts": 24
+      },
+      {
+       "id": "2994",
+       "n": "Braga",
+       "p": 15,
+       "gd": 3,
+       "gf": 22,
+       "pts": 24
+      },
+      {
+       "id": "15784",
+       "n": "Arouca",
+       "p": 15,
+       "gd": 4,
+       "gf": 17,
+       "pts": 23
+      },
+      {
+       "id": "21607",
+       "n": "Académico",
+       "p": 15,
+       "gd": -2,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "21613",
+       "n": "Alverca",
+       "p": 15,
+       "gd": 0,
+       "gf": 21,
        "pts": 18
       },
       {
-       "id": "313",
-       "n": "Scunthorpe",
-       "p": 22,
-       "gd": -15,
-       "gf": 30,
+       "id": "12698",
+       "n": "FC Famalicao",
+       "p": 15,
+       "gd": -2,
+       "gf": 23,
+       "pts": 17
+      },
+      {
+       "id": "3472",
+       "n": "Nacional",
+       "p": 15,
+       "gd": -10,
+       "gf": 15,
+       "pts": 17
+      },
+      {
+       "id": "3696",
+       "n": "Moreirense",
+       "p": 15,
+       "gd": -9,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "5309",
+       "n": "Vitória ",
+       "p": 15,
+       "gd": 0,
+       "gf": 15,
        "pts": 15
       },
       {
-       "id": "3138",
-       "n": "Gateshead",
-       "p": 23,
-       "gd": -31,
-       "gf": 19,
+       "id": "21610",
+       "n": "Estrela",
+       "p": 16,
+       "gd": -9,
+       "gf": 22,
+       "pts": 15
+      },
+      {
+       "id": "3822",
+       "n": "Rio Ave",
+       "p": 15,
+       "gd": -17,
+       "gf": 15,
+       "pts": 12
+      },
+      {
+       "id": "21581",
+       "n": "Casa Pia",
+       "p": 15,
+       "gd": -15,
+       "gf": 10,
        "pts": 11
+      },
+      {
+       "id": "552",
+       "n": "Maritimo",
+       "p": 14,
+       "gd": -15,
+       "gf": 14,
+       "pts": 9
+      },
+      {
+       "id": "12216",
+       "n": "Estoril",
+       "p": 14,
+       "gd": -17,
+       "gf": 9,
+       "pts": 6
       }
      ]
     }
    },
    "th": {
-    "tag": "English National League",
+    "tag": "European places",
     "headline": [
-     "3rd v 14th",
-     "14 points apart"
+     "5th v 7th",
+     "1 point apart"
     ]
    }
   },
@@ -1454,6 +561,32 @@
      "Four defeats in a row",
      "can the Virginia Tech end it?"
     ]
+   }
+  },
+  "14": {
+   "league": "sb2490",
+   "event": "7537246",
+   "note": "Djoliba vs Bakaridjan, 2026-12-28T16:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "12840",
+    "aid": "25245",
+    "fx": "4480954",
+    "lg": "Mali Premiere Division"
+   }
+  },
+  "15": {
+   "league": "sb37867",
+   "event": "7511089",
+   "note": "Ironi Nesher vs Beit Shean, 2026-12-28T18:35:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "24448",
+    "aid": "11640",
+    "fx": "4439509",
+    "lg": "Israel Liga Alef North"
    }
   },
   "17": {
