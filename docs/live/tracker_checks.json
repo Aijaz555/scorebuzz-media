@@ -1,14 +1,4 @@
 {
- "401892762": {
-  "slot": "5",
-  "league": "nhl",
-  "game": "Red Wings v Islanders",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/red-wings-vs-islanders-401892762/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 80)",
-  "at": "2026-11-22T02:03:50+00:00"
- },
  "401892760": {
   "slot": "7",
   "league": "nhl",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 81)",
   "at": "2026-12-28T01:32:53+00:00"
+ },
+ "401910204": {
+  "slot": "17",
+  "league": "nba",
+  "game": "Warriors v Timberwolves",
+  "url": "https://scorebuzz.net/basketball/nba/warriors-vs-timberwolves-401910204/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 81)",
+  "at": "2026-12-28T01:49:04+00:00"
  }
 }
