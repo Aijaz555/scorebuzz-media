@@ -693,16 +693,16 @@
    }
   },
   "4": {
-   "league": "sb1367",
-   "event": "7499127",
-   "note": "Al Jandal vs Al Ula, 2026-12-28T12:30:00Z",
+   "league": "sb5202",
+   "event": "7325426",
+   "note": "Al Kharitiyath vs Al Bidda, 2026-12-28T15:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "tt": "plain",
    "sb": {
-    "hid": "30605",
-    "aid": "42595",
-    "fx": "4426419",
-    "lg": "Saudi First Division League"
+    "hid": "14499",
+    "aid": "30297",
+    "fx": "4457539",
+    "lg": "Football"
    }
   },
   "5": {
@@ -742,6 +742,19 @@
     "aid": "15014",
     "fx": "4426421",
     "lg": "Saudi First Division League"
+   }
+  },
+  "8": {
+   "league": "sb5202",
+   "event": "7322123",
+   "note": "Al Shahaniya vs Al Mesaimeer, 2026-12-28T15:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "14509",
+    "aid": "14511",
+    "fx": "4457542",
+    "lg": "Football"
    }
   },
   "9": {
@@ -973,19 +986,6 @@
      "3rd v 14th",
      "14 points apart"
     ]
-   }
-  },
-  "14": {
-   "league": "sb2487",
-   "event": "7510558",
-   "note": "Ethiopian Insurance vs Halaba Ketema, 2026-12-28T12:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "33062",
-    "aid": "45225",
-    "fx": "4459717",
-    "lg": "Ethiopia Premier League"
    }
   },
   "15": {
