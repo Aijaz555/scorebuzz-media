@@ -316,55 +316,6 @@
     ]
    }
   },
-  "19": {
-   "league": "nhl",
-   "event": "401893010",
-   "note": "New York Islanders vs Ottawa Senators, 2026-12-28T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: OTT leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-13-7",
-       "a": "23-10-5"
-      },
-      {
-       "k": "East seed",
-       "h": "8th",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-4-2",
-       "a": "6-2-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWL",
-       "a": "WLLLW"
-      }
-     ],
-     "note": "Season series: OTT leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "OTT leads series 1-0"
-    ]
-   }
-  },
   "20": {
    "league": "nhl",
    "event": null,
