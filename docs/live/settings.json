@@ -76,45 +76,51 @@
    }
   },
   "2": {
-   "league": "ncaaf",
-   "event": "401874424",
-   "note": "South Carolina Gamecocks vs East Carolina Pirates, 2026-12-29T19:00:00Z",
+   "league": "nba",
+   "event": "401910214",
+   "note": "Dallas Mavericks vs Miami Heat, 2026-12-30T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
    "angle": {
-    "tag": "NCAAF",
-    "strap": "South Carolina 6-6, East Carolina 7-5",
+    "tag": "Winning run",
+    "strap": "Mavericks have won four in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "6-6",
-       "a": "7-5"
+       "h": "19-11",
+       "a": "20-12"
       },
       {
        "k": "Conf. seed",
-       "h": "12th",
-       "a": "6th"
+       "h": "6th",
+       "a": "3rd"
       },
       {
        "k": "Streak",
-       "h": "L3",
-       "a": "L1"
+       "h": "W4",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "6-4"
       },
       {
        "k": "Last 5",
-       "h": "WWLLL",
-       "a": "WWWWL"
+       "h": "LWWWW",
+       "a": "WWLLL"
       }
-     ]
+     ],
+     "note": "Season series: DAL leads series 1-0"
     }
    },
    "th": {
-    "tag": "NCAAF",
+    "tag": "Winning run",
     "headline": [
-     "7-5 v 6-6"
+     "Four wins in a row",
+     "can the Heat stop it?"
     ]
    }
   },
