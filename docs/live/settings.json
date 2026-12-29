@@ -359,54 +359,6 @@
     ]
    }
   },
-  "13": {
-   "league": "nhl",
-   "event": "401893017",
-   "note": "Winnipeg Jets vs San Jose Sharks, 2026-12-29T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Sharks have won six in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "20-15-5",
-       "a": "20-18-3"
-      },
-      {
-       "k": "West seed",
-       "h": "8th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W6"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4-0",
-       "a": "8-1-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "WWWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Six wins in a row",
-     "can the Jets stop it?"
-    ]
-   }
-  },
   "15": {
    "league": "nba",
    "event": null,
@@ -415,54 +367,6 @@
    "boardRank": "nba",
    "note": "NBA all games, Monday, December 28",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "16": {
-   "league": "nhl",
-   "event": "401893013",
-   "note": "Buffalo Sabres vs Detroit Red Wings, 2026-12-29T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Sabres have won seven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "20-13-5",
-       "a": "14-19-5"
-      },
-      {
-       "k": "East seed",
-       "h": "7th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "W7",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "8-2-0",
-       "a": "4-4-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "WLWWL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Seven wins in a row",
-     "can the Red Wings stop it?"
-    ]
-   }
   },
   "17": {
    "league": "ncaab",
