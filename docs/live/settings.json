@@ -75,55 +75,6 @@
     ]
    }
   },
-  "2": {
-   "league": "nba",
-   "event": "401910207",
-   "note": "Toronto Raptors vs New Orleans Pelicans, 2026-12-29T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Pelicans have lost seven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-19",
-       "a": "8-25"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "12th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "L7"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "1-9"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLLL",
-       "a": "LLLLL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Seven defeats in a row",
-     "can the Pelicans end it?"
-    ]
-   }
-  },
   "4": {
    "league": "nhl",
    "event": "401893018",
