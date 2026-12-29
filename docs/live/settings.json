@@ -82,19 +82,6 @@
     "lg": "Oman Professional League"
    }
   },
-  "2": {
-   "league": "sb2485",
-   "event": "7537404",
-   "note": "Kampala City vs Kitara, 2026-12-29T13:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "17129",
-    "aid": "34366",
-    "fx": "4453799",
-    "lg": "Football"
-   }
-  },
   "3": {
    "league": "sb2479",
    "event": "7537406",
@@ -108,6 +95,19 @@
     "lg": "Tanzanian Premier League"
    }
   },
+  "4": {
+   "league": "sb2024",
+   "event": "7525094",
+   "note": "Al Talaba vs Al Mosul, 2026-12-29T15:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "11517",
+    "aid": "42783",
+    "fx": "4447023",
+    "lg": "Iraq Stars League"
+   }
+  },
   "5": {
    "league": "sb1070",
    "event": "7525063",
@@ -119,6 +119,32 @@
     "aid": "5808",
     "fx": "4478201",
     "lg": "Algeria Ligue 2"
+   }
+  },
+  "6": {
+   "league": "sb1431",
+   "event": "7268059",
+   "note": "Al Ain vs Ajman, 2026-12-29T15:45:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "17231",
+    "aid": "17229",
+    "fx": "4461353",
+    "lg": "UAE Pro League"
+   }
+  },
+  "7": {
+   "league": "sb1261",
+   "event": "7469822",
+   "note": "Ironi Tiberias vs Maccabi Petah Tikva, 2026-12-29T17:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "23344",
+    "aid": "11704",
+    "fx": "4373833",
+    "lg": "Israel Ligat Ha'Al"
    }
   },
   "8": {
@@ -171,32 +197,6 @@
     "aid": "15015",
     "fx": "4426424",
     "lg": "Saudi First Division League"
-   }
-  },
-  "14": {
-   "league": "sb1431",
-   "event": "7268065",
-   "note": "Al Sharjah vs Al Nasr, 2026-12-29T12:55:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "17256",
-    "aid": "17240",
-    "fx": "4461359",
-    "lg": "UAE Pro League"
-   }
-  },
-  "15": {
-   "league": "sb1431",
-   "event": "7268061",
-   "note": "United FC vs Khorfakkan, 2026-12-29T12:55:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "38860",
-    "aid": "17239",
-    "fx": "4461355",
-    "lg": "UAE Pro League"
    }
   },
   "17": {
