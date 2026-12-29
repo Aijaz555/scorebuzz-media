@@ -2971,3 +2971,5 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   FOR THE 05:41 RUN: end watch Extra 7, boards 5, 15.
 - 29 Dec 2026 05:42 UTC run: 1b nothing due. Planner: no actions at first. Streamcheck Extra 7, boards main 5 (NHL), 15 (NBA) right (custom thumbnail / boards); thumbnails all already set. Main 5 NHL board ended on its planned duration (~05:48). End watch stopped Extra 7 Nuggets-Timberwolves 06:10. Re-plan scheduled main 4 Melbourne V-Wellington (A-League, 08:16:20, KO 08:45), main 5, 6, 7 Bangladesh Federation Cup (08:01:40-08:02:20, KO 08:30). Live at the end: main 15 NBA board. Skipped: none.
   FOR THE 06:41 RUN: board main 15 ends on its own ~07:06; 07:41 run: thumbnails + prechecks main 4, 5, 6, 7.
+- 29 Dec 2026 06:42 UTC run: 1b nothing due. Planner: no actions. Main 15 NBA board ends on its planned duration ~06:45 (stream check skipped, 3 min left). End watch idle. Scheduled: main 4 Melbourne V-Wellington (08:16), main 5, 6, 7 Bangladesh Federation Cup (08:01-08:02). Skipped: none.
+  FOR THE 07:41 RUN: thumbnails + prechecks main 4, 5, 6, 7 (KO 08:30/08:45).
