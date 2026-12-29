@@ -168,172 +168,51 @@
    }
   },
   "4": {
-   "league": "por",
-   "event": "401885350",
-   "note": "Benfica vs Sporting CP, 2026-12-29T20:45:00Z",
+   "league": "nba",
+   "event": "401910215",
+   "note": "Memphis Grizzlies vs San Antonio Spurs, 2026-12-30T01:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
    "angle": {
-    "tag": "Top of the table",
-    "strap": "2nd v 3rd: 7 points between them",
+    "tag": "Winning run",
+    "strap": "Spurs have won five in a row",
     "mod": {
-     "type": "table",
-     "title": "Liga Portugal · as it stands",
-     "h": "1929",
-     "a": "2250",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "437",
-       "n": "FC Porto",
-       "p": 16,
-       "gd": 28,
-       "gf": 41,
-       "pts": 46
+       "k": "Record",
+       "h": "22-12",
+       "a": "28-6"
       },
       {
-       "id": "1929",
-       "n": "Benfica",
-       "p": 15,
-       "gd": 32,
-       "gf": 46,
-       "pts": 40
+       "k": "West seed",
+       "h": "5th",
+       "a": "1st"
       },
       {
-       "id": "2250",
-       "n": "Sporting",
-       "p": 15,
-       "gd": 18,
-       "gf": 34,
-       "pts": 33
+       "k": "Streak",
+       "h": "L1",
+       "a": "W5"
       },
       {
-       "id": "12215",
-       "n": "Santa Clara",
-       "p": 16,
-       "gd": 12,
-       "gf": 25,
-       "pts": 29
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "9-1"
       },
       {
-       "id": "2994",
-       "n": "Braga",
-       "p": 16,
-       "gd": 5,
-       "gf": 24,
-       "pts": 27
-      },
-      {
-       "id": "3699",
-       "n": "Gil Vicente",
-       "p": 16,
-       "gd": 1,
-       "gf": 16,
-       "pts": 25
-      },
-      {
-       "id": "15784",
-       "n": "Arouca",
-       "p": 16,
-       "gd": 4,
-       "gf": 18,
-       "pts": 24
-      },
-      {
-       "id": "21607",
-       "n": "Académico",
-       "p": 15,
-       "gd": -2,
-       "gf": 20,
-       "pts": 21
-      },
-      {
-       "id": "21613",
-       "n": "Alverca",
-       "p": 15,
-       "gd": 0,
-       "gf": 21,
-       "pts": 18
-      },
-      {
-       "id": "12698",
-       "n": "FC Famalicao",
-       "p": 16,
-       "gd": -2,
-       "gf": 25,
-       "pts": 18
-      },
-      {
-       "id": "3472",
-       "n": "Nacional",
-       "p": 16,
-       "gd": -12,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "3696",
-       "n": "Moreirense",
-       "p": 15,
-       "gd": -9,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "5309",
-       "n": "Vitória ",
-       "p": 15,
-       "gd": 0,
-       "gf": 15,
-       "pts": 15
-      },
-      {
-       "id": "21610",
-       "n": "Estrela",
-       "p": 16,
-       "gd": -9,
-       "gf": 22,
-       "pts": 15
-      },
-      {
-       "id": "21581",
-       "n": "Casa Pia",
-       "p": 16,
-       "gd": -15,
-       "gf": 12,
-       "pts": 12
-      },
-      {
-       "id": "3822",
-       "n": "Rio Ave",
-       "p": 15,
-       "gd": -17,
-       "gf": 15,
-       "pts": 12
-      },
-      {
-       "id": "552",
-       "n": "Maritimo",
-       "p": 15,
-       "gd": -17,
-       "gf": 14,
-       "pts": 9
-      },
-      {
-       "id": "12216",
-       "n": "Estoril",
-       "p": 14,
-       "gd": -17,
-       "gf": 9,
-       "pts": 6
+       "k": "Last 5",
+       "h": "LWWWL",
+       "a": "WWWWW"
       }
-     ]
+     ],
+     "note": "Season series: SA leads series 1-0"
     }
    },
    "th": {
-    "tag": "Top of the table",
+    "tag": "Winning run",
     "headline": [
-     "2nd v 3rd",
-     "7 points apart"
+     "Five wins in a row",
+     "can the Grizzlies stop it?"
     ]
    }
   },
