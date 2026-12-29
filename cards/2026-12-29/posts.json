@@ -1,0 +1,282 @@
+[
+ {
+  "id": "01-everton-city-preview",
+  "time": "2026-12-29T11:00:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · TONIGHT",
+  "venue": "Hill Dickinson Stadium",
+  "kind": "headline",
+  "headline": "Win at Everton and Man City are ONE point behind Arsenal",
+  "sub": "Everton v Man City · 8:15pm GMT / 3:15pm ET. Arsenal 38 pts, City 34, Everton 14th on 18.",
+  "caption": "👀 Man City can turn the title race into a one-point gap tonight.\n\nCity (34 pts) go to Everton's Hill Dickinson Stadium at 8:15pm GMT (3:15pm ET). A win takes them to 37, one behind Arsenal, who don't play until Wednesday at Fulham. Everton are 14th with 18 points.\n\nWhat's your score prediction? 👇\n\n#ManCity #Everton #PremierLeague #EVEMCI"
+ },
+ {
+  "id": "02-lions-giants",
+  "time": "2026-12-29T11:55:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "label": "MONDAY NIGHT FOOTBALL · WEEK 16",
+  "venue": "Ford Field",
+  "kind": "score",
+  "home": "Lions",
+  "homeScore": 17,
+  "away": "Giants",
+  "awayScore": 10,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+  "headline": "Gibbs scores twice, Lions hold on. Next: Chicago for first place",
+  "sub": "Detroit (12-3) have won 10 of 11. Winston's last heave fell incomplete. Giants 8-6-1, lost 3 of 4.",
+  "caption": "🦁 The Lions held on, and now it's Bears week.\n\nJahmyr Gibbs ran for 94 yards and scored two touchdowns as Detroit beat the Giants 17–10 on Monday night. New York converted a fourth-and-18 on the final drive, but Jameis Winston's last throw fell incomplete in the end zone. The Lions (12-3) have won 10 of their last 11 and visit the 12-3 Bears on Sunday with first place in the NFC North at stake.\n\nLions or Bears for the division? 👇\n\n#Lions #OnePride #Giants #NFL"
+ },
+ {
+  "id": "03-ovechkin-1700",
+  "time": "2026-12-29T13:45:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "label": "NHL · MONDAY",
+  "venue": "Capital One Arena",
+  "kind": "score",
+  "home": "Capitals",
+  "homeScore": 4,
+  "away": "Oilers",
+  "awayScore": 2,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+  "headline": "Ovechkin reaches 1,700 points in his last game v McDavid",
+  "sub": "Only the 10th player in NHL history to get there. McDavid scored: 17-game point streak.",
+  "caption": "🚨 1,700 for Alex Ovechkin.\n\nOvechkin assisted Jakob Chychrun's third-period power-play winner as Washington beat Edmonton 4–2, making him the 10th player in NHL history with 1,700 points (932 goals, 768 assists). It was his last scheduled game against Connor McDavid, who scored again to stretch his point streak to 17 games.\n\nWhere does Ovi rank among the all-time greats? 👇\n\n#Ovechkin #ALLCAPS #Oilers #NHL"
+ },
+ {
+  "id": "04-spurs-brighton-preview",
+  "time": "2026-12-29T14:40:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · TONIGHT",
+  "venue": "Tottenham Hotspur Stadium",
+  "kind": "headline",
+  "headline": "De Zerbi v his old club. And Brighton are 3rd.",
+  "sub": "Spurs v Brighton · 7:30pm GMT / 2:30pm ET. Brighton 33 pts and the league's best goal difference (+25). Spurs 11th, 23 pts.",
+  "caption": "🔵 Roberto De Zerbi faces his old club tonight, and he says they're genuine title contenders.\n\nBrighton are third on 33 points with the best goal difference in the Premier League (+25). De Zerbi's Tottenham are 11th on 23. Kick-off at the Tottenham Hotspur Stadium is 7:30pm GMT (2:30pm ET).\n\nAre Brighton real title contenders? 👇\n\n#THFC #BHAFC #Spurs #PremierLeague"
+ },
+ {
+  "id": "05-wrexham-blackburn",
+  "time": "2026-12-29T16:30:00",
+  "sport": "football",
+  "league": "champ",
+  "label": "CHAMPIONSHIP · TONIGHT",
+  "kind": "headline",
+  "headline": "Wrexham are one point off the play-offs",
+  "sub": "Wrexham v Blackburn · 6pm GMT / 1pm ET. Wrexham 10th on 35 pts, Swansea 6th on 36. Blackburn 15th.",
+  "caption": "🐉 Wrexham could be in the Championship play-off places by tonight.\n\nWrexham are 10th on 35 points, one behind sixth-placed Swansea, with a home game against Blackburn (15th) at 6pm GMT (1pm ET). Southampton, Sheffield United and West Ham are also on 35.\n\nCan Wrexham finish in the top six? 👇\n\n#Wrexham #WxmAFC #Championship #EFL"
+ },
+ {
+  "id": "06-suns-warriors",
+  "time": "2026-12-29T17:25:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · MONDAY",
+  "kind": "score",
+  "home": "Suns",
+  "homeScore": 110,
+  "away": "Warriors",
+  "awayScore": 107,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+  "headline": "No Curry, and Booker's 32 is enough for Phoenix",
+  "sub": "Brandon Williams scored 34 for Golden State. Curry is day-to-day with a right knee bone bruise.",
+  "caption": "☀️ Devin Booker scored 32 as Phoenix held off a short-handed Golden State 110–107.\n\nBrandon Williams had 34 for the Warriors, who were without Stephen Curry. The good news for Golden State: an MRI on Curry's right knee showed a bone bruise and no structural damage, and he's listed as day-to-day. Both teams are around .500 (Suns 16-16, Warriors 16-17).\n\nAre the Warriors a playoff team this season? 👇\n\n#Suns #Warriors #DubNation #NBA"
+ },
+ {
+  "id": "07-hull-leeds-preview",
+  "time": "2026-12-29T19:15:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · TONIGHT",
+  "venue": "The MKM Stadium",
+  "kind": "headline",
+  "headline": "Hull v Leeds: two points apart in the top nine",
+  "sub": "7:30pm GMT / 2:30pm ET. Leeds 6th on 27 pts, Hull 9th on 25. A Leeds win takes them to 30.",
+  "caption": "🏟️ A Yorkshire derby in the Premier League tonight.\n\nHull (9th, 25 pts) host Leeds (6th, 27 pts) at 7:30pm GMT (2:30pm ET). A Leeds win would put them level on points with fourth-placed Liverpool; a Hull win would take them above Leeds.\n\nHull or Leeds? 👇\n\n#HCAFC #LUFC #Leeds #PremierLeague"
+ },
+ {
+  "id": "08-bobby-kerr",
+  "time": "2026-12-29T21:05:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "SUNDERLAND · 1947–2026",
+  "venue": "Stadium of Light",
+  "kind": "headline",
+  "headline": "Bobby Kerr, Sunderland's 1973 FA Cup-winning captain, has died aged 79",
+  "sub": "He lifted the Cup at Wembley after Sunderland beat Leeds 1-0.",
+  "caption": "🕊️ Sunderland's 1973 FA Cup-winning captain Bobby Kerr has died at the age of 79.\n\nBorn in Alexandria, Scotland, Kerr captained Sunderland to one of the most famous FA Cup final wins, 1–0 against Leeds United at Wembley.\n\nRest in peace, Bobby. Share your memories below 👇\n\n#SAFC #Sunderland #FACup"
+ },
+ {
+  "id": "09-bowls-tuesday",
+  "time": "2026-12-29T22:00:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "label": "COLLEGE FOOTBALL · BOWL TUESDAY",
+  "kind": "list",
+  "headline": "Three bowls today",
+  "rows": [
+   [
+    "Birmingham Bowl",
+    "ECU v S. Carolina",
+    "2pm ET"
+   ],
+   [
+    "Pop-Tarts Bowl",
+    "Okla. St v Clemson",
+    "5:30pm ET"
+   ],
+   [
+    "Alamo Bowl",
+    "No.18 Houston v No.17 Oregon",
+    "9pm ET"
+   ]
+  ],
+  "sub": "Houston (9-3) v Oregon (8-4) in San Antonio is the pick of the night.",
+  "caption": "🏈 Bowl Tuesday: three games, from lunchtime to late night.\n\nEast Carolina face South Carolina in the Birmingham Bowl at 2pm ET, Oklahoma State play Clemson in the Pop-Tarts Bowl at 5:30pm ET, then No. 18 Houston (9-3) take on No. 17 Oregon (8-4) in the Alamo Bowl at 9pm ET.\n\nWhich one are you watching? 👇\n\n#CFB #BowlSeason #Clemson #GoDucks"
+ },
+ {
+  "id": "10-relegation-fight",
+  "time": "2026-12-29T23:50:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · RELEGATION",
+  "kind": "list",
+  "headline": "Four clubs, one point. All at home on Wednesday.",
+  "rows": [
+   [
+    "17 Man United",
+    "14 pts",
+    "v Sunderland"
+   ],
+   [
+    "18 Fulham",
+    "13 pts",
+    "v Arsenal"
+   ],
+   [
+    "19 Crystal Palace",
+    "13 pts",
+    "v Bournemouth"
+   ],
+   [
+    "20 Ipswich",
+    "13 pts",
+    "v Chelsea"
+   ]
+  ],
+  "sub": "Coventry are 16th on 16. Every one of these games kicks off on Wednesday night.",
+  "caption": "😬 The bottom of the Premier League is a one-point scrap.\n\nMan United (14) sit just above Fulham, Crystal Palace and Ipswich (all 13), and all four are at home on Wednesday: United v Sunderland, Fulham v leaders Arsenal, Palace v Bournemouth and Ipswich v Chelsea. Coventry are 16th on 16.\n\nWhich three go down? 👇\n\n#PremierLeague #MUFC #FFC #CPFC"
+ },
+ {
+  "id": "11-nba-tonight",
+  "time": "2026-12-30T01:40:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · TONIGHT",
+  "kind": "list",
+  "headline": "West No.3 v No.2 tops tonight's nine games",
+  "rows": [
+   [
+    "Rockets at Lakers",
+    "22-9 v 24-8",
+    "10:30pm ET"
+   ],
+   [
+    "Spurs at Grizzlies",
+    "28-6 v 22-12",
+    "8pm ET"
+   ],
+   [
+    "Heat at Mavericks",
+    "20-12 v 19-11",
+    "8pm ET"
+   ],
+   [
+    "Bucks at Thunder",
+    "5-28 v 18-14",
+    "8pm ET"
+   ]
+  ],
+  "sub": "Nine games in all, starting at 7pm ET.",
+  "caption": "🏀 Nine NBA games tonight, and the late one is the big one.\n\nThe Rockets (22-9, 3rd in the West) visit the Lakers (24-8, 2nd) at 10:30pm ET. Earlier, the West-leading Spurs (28-6) are at Memphis, Miami visit Dallas, and the 5-28 Bucks go to Oklahoma City, all at 8pm ET.\n\nWho wins Rockets v Lakers? 👇\n\n#Lakers #Rockets #Spurs #NBA"
+ },
+ {
+  "id": "12-trotter-brothers",
+  "time": "2026-12-30T02:35:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "label": "NFL · INJURY NEWS",
+  "kind": "headline",
+  "headline": "Brothers, same week, same injury",
+  "sub": "The Eagles' Jeremiah Trotter Jr. and the Buccaneers' Josiah Trotter both tore an ACL in Week 16, ESPN's sources say.",
+  "caption": "💔 A cruel week for the Trotter family.\n\nBrothers Jeremiah Trotter Jr. (Eagles) and Josiah Trotter (Buccaneers) have both torn an ACL, according to ESPN sources. Both were hurt in Week 16, and both were having outstanding seasons.\n\nWishing both of them a full recovery 🙏 How big a blow is this for the Eagles and the Bucs? 👇\n\n#Eagles #Bucs #NFL"
+ },
+ {
+  "id": "13-gane-raf",
+  "time": "2026-12-30T04:25:00",
+  "sport": "mma",
+  "league": "ufc",
+  "label": "UFC · CROSSOVER",
+  "kind": "headline",
+  "headline": "A UFC champion is about to wrestle Cain Velasquez",
+  "sub": "Ciryl Gane will be the first active UFC champion to compete in RAF when he debuts against Velasquez in February.",
+  "caption": "🤼 Ciryl Gane v Cain Velasquez. On the mats, not in the cage.\n\nGane will become the first active UFC champion to compete in an RAF match when he makes his debut against former UFC heavyweight champion Velasquez in February.\n\nWould you watch this? 👇\n\n#UFC #Gane #CainVelasquez #MMA"
+ },
+ {
+  "id": "14-lambiase-mclaren",
+  "time": "2026-12-30T06:15:00",
+  "sport": "racing",
+  "league": "f1",
+  "label": "F1 · 2027",
+  "kind": "headline",
+  "headline": "Verstappen's race engineer becomes McLaren's racing boss",
+  "sub": "Gianpiero Lambiase starts as McLaren's chief racing officer on July 1, 2027.",
+  "caption": "🏎️ One of the most famous voices on the F1 team radio is changing teams.\n\nMcLaren have confirmed that Gianpiero Lambiase, Max Verstappen's long-time race engineer at Red Bull, will start as their chief racing officer on July 1 next year.\n\nHow big a loss is this for Verstappen? 👇\n\n#F1 #McLaren #Verstappen #RedBull"
+ },
+ {
+  "id": "15-epl-wednesday",
+  "time": "2026-12-30T07:10:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · WEDNESDAY",
+  "kind": "list",
+  "headline": "Seven games on Wednesday",
+  "rows": [
+   [
+    "Fulham v Arsenal",
+    "7:30 GMT",
+    "2:30 ET"
+   ],
+   [
+    "Man Utd v Sunderland",
+    "7:30 GMT",
+    "2:30 ET"
+   ],
+   [
+    "Newcastle v Forest",
+    "7:30 GMT",
+    "2:30 ET"
+   ],
+   [
+    "Villa v Liverpool",
+    "8:15 GMT",
+    "3:15 ET"
+   ],
+   [
+    "Ipswich v Chelsea",
+    "8:15 GMT",
+    "3:15 ET"
+   ]
+  ],
+  "sub": "Also at 7:30pm GMT: Palace v Bournemouth, Coventry v Brentford.",
+  "caption": "📅 Seven Premier League games on Wednesday.\n\nLeaders Arsenal visit Fulham, Man United host Sunderland and Newcastle host Forest at 7:30pm GMT (2:30pm ET). Then it's Aston Villa (28 pts) v Liverpool (30 pts) and Ipswich v Chelsea at 8:15pm GMT (3:15pm ET).\n\nWhich game are you most looking forward to? 👇\n\n#PremierLeague #AVLLIV #Arsenal #MUFC"
+ }
+]
