@@ -26,6 +26,55 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "nhl",
+   "event": "401893025",
+   "note": "Calgary Flames vs San Jose Sharks, 2026-12-30T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Sharks have won seven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-20-4",
+       "a": "21-18-3"
+      },
+      {
+       "k": "West seed",
+       "h": "14th",
+       "a": "10th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W7"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-5-2",
+       "a": "8-1-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLW",
+       "a": "WWWWW"
+      }
+     ],
+     "note": "Season series: CGY leads series 2-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Seven wins in a row",
+     "can the Flames stop it?"
+    ]
+   }
+  },
   "2": {
    "league": "ncaaf",
    "event": "401874424",
@@ -282,15 +331,6 @@
     ]
    }
   },
-  "5": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Tuesday, December 29",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
   "6": {
    "league": "pwhl",
    "event": "401935224",
@@ -331,55 +371,6 @@
     "headline": [
      "0th v 0th",
      "in the East"
-    ]
-   }
-  },
-  "7": {
-   "league": "nba",
-   "event": "401910213",
-   "note": "Indiana Pacers vs LA Clippers, 2026-12-30T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: IND leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-18",
-       "a": "6-25"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "9th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-4",
-       "a": "1-9"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWL",
-       "a": "LLWLL"
-      }
-     ],
-     "note": "Season series: IND leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "IND leads series 1-0"
     ]
    }
   },
@@ -671,6 +662,55 @@
     "tag": "College Basketball",
     "headline": [
      "5-12 v 10-3"
+    ]
+   }
+  },
+  "15": {
+   "league": "nhl",
+   "event": "401893024",
+   "note": "Chicago Blackhawks vs Vegas Golden Knights, 2026-12-30T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: VGK leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "14-21-2",
+       "a": "20-9-11"
+      },
+      {
+       "k": "West seed",
+       "h": "15th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-7-0",
+       "a": "3-2-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLW",
+       "a": "LWLLL"
+      }
+     ],
+     "note": "Season series: VGK leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "VGK leads series 1-0"
     ]
    }
   },
