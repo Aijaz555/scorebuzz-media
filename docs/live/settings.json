@@ -24,7 +24,50 @@
   "SUN"
  ],
  "top25": 15,
- "pin": null,
+ "pin": {
+  "league": "ncaab",
+  "event": "401918095",
+  "note": "Clemson Tigers vs Virginia Cavaliers, 2026-12-29T17:00:00Z",
+  "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+  "sbtrk": 0,
+  "angle": {
+   "tag": "College Basketball",
+   "strap": "Clemson 7-7, Virginia 12-1",
+   "mod": {
+    "type": "duel",
+    "title": "Tale of the tape",
+    "rows": [
+     {
+      "k": "Record",
+      "h": "7-7",
+      "a": "12-1"
+     },
+     {
+      "k": "Atlantic Coast seed",
+      "h": "18th",
+      "a": "2nd"
+     },
+     {
+      "k": "Streak",
+      "h": "W1",
+      "a": "W3"
+     },
+     {
+      "k": "Last 5",
+      "h": "WLWLW",
+      "a": "WLWWW"
+     }
+    ]
+   }
+  },
+  "th": {
+   "tag": "College Basketball",
+   "headline": [
+    "12-1 v 7-7",
+    "2nd v 18th in the Atlantic Coast"
+   ]
+  }
+ },
  "slots": {
   "1": {
    "league": "sb1336",
@@ -219,19 +262,6 @@
     "aid": "44986",
     "fx": "4478200",
     "lg": "Algeria Ligue 2"
-   }
-  },
-  "20": {
-   "league": "sb1275",
-   "event": "7432766",
-   "note": "Al Arabi Irbid vs Al Hussein, 2026-12-29T13:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "12200",
-    "aid": "12203",
-    "fx": "4467842",
-    "lg": "Jordan Premier League"
    }
   }
  },
