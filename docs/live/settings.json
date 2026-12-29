@@ -472,17 +472,217 @@
     ]
    }
   },
+  "3": {
+   "league": "ncaaf",
+   "event": "401874425",
+   "note": "Clemson Tigers vs Oklahoma State Cowboys, 2026-12-29T22:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "NCAAF",
+    "strap": "Clemson 8-4, Oklahoma State 8-4",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-4",
+       "a": "8-4"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "4th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWW",
+       "a": "LWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NCAAF",
+    "headline": [
+     "8-4 v 8-4"
+    ]
+   }
+  },
   "4": {
-   "league": "sb1068",
-   "event": "7373292",
-   "note": "MC Alger vs Saoura, 2026-12-29T19:00:00Z",
+   "league": "por",
+   "event": "401885350",
+   "note": "Benfica vs Sporting CP, 2026-12-29T20:45:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "tt": "plain",
-   "sb": {
-    "hid": "5784",
-    "aid": "27202",
-    "fx": "4434282",
-    "lg": "Algeria Ligue 1"
+   "angle": {
+    "tag": "Top of the table",
+    "strap": "2nd v 3rd: 7 points between them",
+    "mod": {
+     "type": "table",
+     "title": "Liga Portugal · as it stands",
+     "h": "1929",
+     "a": "2250",
+     "rows": [
+      {
+       "id": "437",
+       "n": "FC Porto",
+       "p": 16,
+       "gd": 28,
+       "gf": 41,
+       "pts": 46
+      },
+      {
+       "id": "1929",
+       "n": "Benfica",
+       "p": 15,
+       "gd": 32,
+       "gf": 46,
+       "pts": 40
+      },
+      {
+       "id": "2250",
+       "n": "Sporting",
+       "p": 15,
+       "gd": 18,
+       "gf": 34,
+       "pts": 33
+      },
+      {
+       "id": "12215",
+       "n": "Santa Clara",
+       "p": 16,
+       "gd": 12,
+       "gf": 25,
+       "pts": 29
+      },
+      {
+       "id": "2994",
+       "n": "Braga",
+       "p": 16,
+       "gd": 5,
+       "gf": 24,
+       "pts": 27
+      },
+      {
+       "id": "3699",
+       "n": "Gil Vicente",
+       "p": 16,
+       "gd": 1,
+       "gf": 16,
+       "pts": 25
+      },
+      {
+       "id": "15784",
+       "n": "Arouca",
+       "p": 16,
+       "gd": 4,
+       "gf": 18,
+       "pts": 24
+      },
+      {
+       "id": "21607",
+       "n": "Académico",
+       "p": 15,
+       "gd": -2,
+       "gf": 20,
+       "pts": 21
+      },
+      {
+       "id": "21613",
+       "n": "Alverca",
+       "p": 15,
+       "gd": 0,
+       "gf": 21,
+       "pts": 18
+      },
+      {
+       "id": "12698",
+       "n": "FC Famalicao",
+       "p": 16,
+       "gd": -2,
+       "gf": 25,
+       "pts": 18
+      },
+      {
+       "id": "3472",
+       "n": "Nacional",
+       "p": 16,
+       "gd": -12,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "3696",
+       "n": "Moreirense",
+       "p": 15,
+       "gd": -9,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "5309",
+       "n": "Vitória ",
+       "p": 15,
+       "gd": 0,
+       "gf": 15,
+       "pts": 15
+      },
+      {
+       "id": "21610",
+       "n": "Estrela",
+       "p": 16,
+       "gd": -9,
+       "gf": 22,
+       "pts": 15
+      },
+      {
+       "id": "21581",
+       "n": "Casa Pia",
+       "p": 16,
+       "gd": -15,
+       "gf": 12,
+       "pts": 12
+      },
+      {
+       "id": "3822",
+       "n": "Rio Ave",
+       "p": 15,
+       "gd": -17,
+       "gf": 15,
+       "pts": 12
+      },
+      {
+       "id": "552",
+       "n": "Maritimo",
+       "p": 15,
+       "gd": -17,
+       "gf": 14,
+       "pts": 9
+      },
+      {
+       "id": "12216",
+       "n": "Estoril",
+       "p": 14,
+       "gd": -17,
+       "gf": 9,
+       "pts": 6
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Top of the table",
+    "headline": [
+     "2nd v 3rd",
+     "7 points apart"
+    ]
    }
   },
   "5": {
@@ -1944,49 +2144,6 @@
     "headline": [
      "6th v 9th",
      "2 points apart"
-    ]
-   }
-  },
-  "13": {
-   "league": "ncaab",
-   "event": "401925102",
-   "note": "Houston Cougars vs Texas A&M-Corpus Christi Islanders, 2026-12-29T19:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "College Basketball",
-    "strap": "Houston 12-1, Texas A&M-Corpus Christi 7-6",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-1",
-       "a": "7-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLW",
-       "a": "WWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "College Basketball",
-    "headline": [
-     "7-6 v 12-1"
     ]
    }
   },
@@ -3835,7 +3992,7 @@
   "1342": "7465224:0",
   "1344": "7193275:1 7196977:1 7431728:1 7431729:1 7432527:1 7432528:1 7432529:1 7433292:1 7433293:1",
   "1348": "7431730:1 7431731:1 7432531:1 7432532:1 7432533:1 7433294:1",
-  "1352": "7468268:1 7469734:1 7469735:1 7469777:1 7469999:1 7483094:1 7486947:1 7502857:1 7503360:1 7503820:1",
+  "1352": "7469734:1 7469735:1 7469777:1 7469999:1 7483094:1 7486947:1 7502857:1 7503360:1 7503820:1 7507673:1",
   "1353": "7467945:1 7469827:1 7469828:1 7483095:1 7483097:1 7483098:1 7487376:1 7508270:1 7508271:1 7508272:1",
   "1359": "7432669:1 7432670:0 7432671:1 7432672:1 7432673:1 7432674:0 7433638:1 7433639:1 7467947:1 7469916:1",
   "1361": "7406927:1 7406928:1 7431738:1 7432667:1 7433305:1 7433637:1 7435470:1 7435471:1 7469915:1 7483038:1",
