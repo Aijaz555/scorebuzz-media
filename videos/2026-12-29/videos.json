@@ -1,0 +1,889 @@
+[
+  {
+    "id": "epl-mw17",
+    "sport": "football",
+    "league": "epl",
+    "format": "video",
+    "title": "Man Utd Climb Out of the Bottom Three, Arsenal Held | Premier League Matchweek 17 Recap ⚽",
+    "description": "Three days after spending Christmas bottom of the Premier League, Manchester United beat Nottingham Forest 2–0 to climb to 17th, with Youri Tielemans scoring and Marcus Rashford getting his first United goal in 756 days. That leaves Fulham, Crystal Palace and Ipswich all on 13 points in the bottom three after Brighton won 4–0 at Fulham and Ipswich kept their first top-flight clean sheet in 36 games. At the top, Axel Disasi's late header held Arsenal to a 1–1 draw at Selhurst Park, and Jérémy Doku's winner at Newcastle leaves Man City four points behind. Aston Villa made it 13 league games unbeaten against Leeds and João Pedro marked his return with a hat-trick in Chelsea's 3–1 win at Coventry.\n\n0:00 Man Utd out of the bottom three\n0:06 Man Utd 2–0 Nottm Forest\n0:22 Three teams on 13 points\n1:02 The table: 11–20\n1:16 Title race: Arsenal held\n1:47 Villa 13 unbeaten\n2:18 The table: top 10\n2:32 All Matchweek 17 results\n2:45 What to watch next\n\nPremier League live scores, table and fixtures: https://scorebuzz.net\n\n#PremierLeague #ManUtd #Arsenal #ScoreBuzz\n\nMusic: \"Gonna Start\" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/)",
+    "tags": [
+      "premier league",
+      "premier league matchweek 17",
+      "Man Utd vs Nottm Forest",
+      "Manchester United",
+      "Marcus Rashford",
+      "Crystal Palace vs Arsenal",
+      "Arsenal",
+      "Man City",
+      "Newcastle vs Man City",
+      "Jeremy Doku",
+      "Fulham vs Brighton",
+      "Aston Villa",
+      "Chelsea",
+      "Joao Pedro",
+      "Ipswich Town",
+      "premier league table",
+      "scorebuzz"
+    ],
+    "tt": {
+      "league": "epl",
+      "name": "Premier League",
+      "mw": 17,
+      "season": "2026/27",
+      "zones": {
+        "ucl": 4,
+        "rel": 3
+      },
+      "result": {
+        "home": "Man Utd",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "hs": 2,
+        "away": "Nottm Forest",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+        "as": 0,
+        "venue": "Old Trafford"
+      },
+      "table": [
+        {
+          "rank": 1,
+          "team": "Arsenal",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "p": 17,
+          "gd": "+14",
+          "pts": 38,
+          "played": false
+        },
+        {
+          "rank": 2,
+          "team": "Man City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "p": 17,
+          "gd": "+12",
+          "pts": 34,
+          "played": false
+        },
+        {
+          "rank": 3,
+          "team": "Brighton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "p": 17,
+          "gd": "+25",
+          "pts": 33,
+          "played": false
+        },
+        {
+          "rank": 4,
+          "team": "Liverpool",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "p": 17,
+          "gd": "+7",
+          "pts": 30,
+          "played": false
+        },
+        {
+          "rank": 5,
+          "team": "Aston Villa",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "p": 17,
+          "gd": "+8",
+          "pts": 28,
+          "played": false
+        },
+        {
+          "rank": 6,
+          "team": "Leeds",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+          "p": 17,
+          "gd": "+8",
+          "pts": 27,
+          "played": false
+        },
+        {
+          "rank": 7,
+          "team": "Brentford",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+          "p": 17,
+          "gd": "+12",
+          "pts": 26,
+          "played": false
+        },
+        {
+          "rank": 8,
+          "team": "Chelsea",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "p": 17,
+          "gd": "+3",
+          "pts": 26,
+          "played": false
+        },
+        {
+          "rank": 9,
+          "team": "Hull",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "p": 17,
+          "gd": "+6",
+          "pts": 25,
+          "played": false
+        },
+        {
+          "rank": 10,
+          "team": "Newcastle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "p": 17,
+          "gd": "+3",
+          "pts": 25,
+          "played": false
+        },
+        {
+          "rank": 11,
+          "team": "Spurs",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "p": 17,
+          "gd": "+1",
+          "pts": 23,
+          "played": false
+        },
+        {
+          "rank": 12,
+          "team": "Bournemouth",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "p": 17,
+          "gd": "-1",
+          "pts": 23,
+          "played": false
+        },
+        {
+          "rank": 13,
+          "team": "Nottm Forest",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+          "p": 17,
+          "gd": "-6",
+          "pts": 18,
+          "played": true
+        },
+        {
+          "rank": 14,
+          "team": "Everton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "p": 17,
+          "gd": "-7",
+          "pts": 18,
+          "played": false
+        },
+        {
+          "rank": 15,
+          "team": "Sunderland",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "p": 17,
+          "gd": "-9",
+          "pts": 17,
+          "played": false
+        },
+        {
+          "rank": 16,
+          "team": "Coventry",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "p": 17,
+          "gd": "-19",
+          "pts": 16,
+          "played": false
+        },
+        {
+          "rank": 17,
+          "team": "Man Utd",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "p": 17,
+          "gd": "-12",
+          "pts": 14,
+          "played": true
+        },
+        {
+          "rank": 18,
+          "team": "Fulham",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "p": 17,
+          "gd": "-12",
+          "pts": 13,
+          "played": false
+        },
+        {
+          "rank": 19,
+          "team": "C Palace",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "p": 17,
+          "gd": "-16",
+          "pts": 13,
+          "played": false
+        },
+        {
+          "rank": 20,
+          "team": "Ipswich",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "p": 17,
+          "gd": "-17",
+          "pts": 13,
+          "played": false
+        }
+      ],
+      "fixtures": [
+        {
+          "date": "2026-12-29T19:30Z",
+          "home": "Hull",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+          "away": "Leeds",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
+        },
+        {
+          "date": "2026-12-29T19:30Z",
+          "home": "Spurs",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+          "away": "Brighton",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+        },
+        {
+          "date": "2026-12-29T20:15Z",
+          "home": "Everton",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "away": "Man City",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+        },
+        {
+          "date": "2026-12-30T19:30Z",
+          "home": "Coventry",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "away": "Brentford",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+        },
+        {
+          "date": "2026-12-30T19:30Z",
+          "home": "C Palace",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "away": "Bournemouth",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+        },
+        {
+          "date": "2026-12-30T19:30Z",
+          "home": "Fulham",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+          "away": "Arsenal",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+        },
+        {
+          "date": "2026-12-30T19:30Z",
+          "home": "Man Utd",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "away": "Sunderland",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+        },
+        {
+          "date": "2026-12-30T19:30Z",
+          "home": "Newcastle",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+          "away": "Nottm Forest",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+        },
+        {
+          "date": "2026-12-30T20:15Z",
+          "home": "Aston Villa",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+          "away": "Liverpool",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+        },
+        {
+          "date": "2026-12-30T20:15Z",
+          "home": "Ipswich",
+          "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+          "away": "Chelsea",
+          "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+        }
+      ],
+      "story": {
+        "lines": "Man Utd out of the bottom three",
+        "movers": [
+          {
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+            "text": "Man Utd 20th → 17th",
+            "dir": 1
+          },
+          {
+            "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+            "text": "Arsenal lead cut to 4",
+            "dir": -1
+          }
+        ],
+        "sub": "Matchweek 17 · Boxing Day"
+      }
+    },
+    "thumb": {
+      "kicker": "Premier League · Matchweek 17",
+      "big": "38 PTS",
+      "hook": "Arsenal *top*",
+      "sticker": "TABLE",
+      "emoji": "⚽"
+    },
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 6,
+        "kicker": "Premier League · Matchweek 17",
+        "title": "Man Utd climb out of the bottom three",
+        "sub": "Bottom on Christmas Day, 17th three days later"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sun 27 Dec",
+        "home": "Man Utd",
+        "homeAbbr": "MAN",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "homeScore": 2,
+        "away": "Nottm Forest",
+        "awayAbbr": "NFO",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "MAN: Y. Tielemans 47' · M. Rashford 51'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Old Trafford",
+        "title": "Rashford's first United goal in 756 days",
+        "sub": "Tielemans scored two minutes after half-time and Rashford hit the inside of the post four minutes later. Pochettino's second win in charge, and United's first top-flight clean sheet of the season."
+      },
+      {
+        "type": "stat",
+        "dur": 9,
+        "label": "Below the line",
+        "value": "13 pts",
+        "unit": "three teams level",
+        "text": "Fulham, Crystal Palace and Ipswich are all on 13 points, one behind Man Utd. Only goal difference separates them."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sat 26 Dec",
+        "home": "Fulham",
+        "homeAbbr": "FUL",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+        "homeScore": 0,
+        "away": "Brighton",
+        "awayAbbr": "BHA",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "awayScore": 4,
+        "status": "FULL TIME",
+        "note": "BHA: J. Hinshelwood 6', 50' · C. Kostoulas 57' · Y. Ayari 90'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Craven Cottage",
+        "title": "Fulham slide into the fight",
+        "sub": "Jack Hinshelwood scored twice as Brighton won a league game at Fulham for the first time. Fulham have not won in the league since October and drop to 18th."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sat 26 Dec",
+        "home": "Ipswich",
+        "homeAbbr": "IPS",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+        "homeScore": 0,
+        "away": "Brentford",
+        "awayAbbr": "BRE",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "No goals"
+      },
+      {
+        "type": "text",
+        "dur": 8,
+        "label": "Portman Road",
+        "title": "Ipswich keep a clean sheet at last",
+        "sub": "The first in 36 top-flight games, in interim coach Sone Aluko's first match in charge. Still bottom, on goal difference."
+      },
+      {
+        "type": "table",
+        "dur": 14,
+        "label": "Premier League table · after Matchweek 17 (11–20)",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            11,
+            "Spurs",
+            17,
+            6,
+            5,
+            6,
+            "+1",
+            23
+          ],
+          [
+            12,
+            "Bournemouth",
+            17,
+            6,
+            5,
+            6,
+            "-1",
+            23
+          ],
+          [
+            13,
+            "Nottm Forest",
+            17,
+            4,
+            6,
+            7,
+            "-6",
+            18
+          ],
+          [
+            14,
+            "Everton",
+            17,
+            4,
+            6,
+            7,
+            "-7",
+            18
+          ],
+          [
+            15,
+            "Sunderland",
+            17,
+            4,
+            5,
+            8,
+            "-9",
+            17
+          ],
+          [
+            16,
+            "Coventry",
+            17,
+            5,
+            1,
+            11,
+            "-19",
+            16
+          ],
+          [
+            17,
+            "Man Utd",
+            17,
+            3,
+            5,
+            9,
+            "-12",
+            14
+          ],
+          [
+            18,
+            "Fulham",
+            17,
+            2,
+            7,
+            8,
+            "-12",
+            13
+          ],
+          [
+            19,
+            "C Palace",
+            17,
+            3,
+            4,
+            10,
+            "-16",
+            13
+          ],
+          [
+            20,
+            "Ipswich",
+            17,
+            3,
+            4,
+            10,
+            "-17",
+            13
+          ]
+        ],
+        "danger": [
+          18,
+          19,
+          20
+        ],
+        "note": "Bottom 3: relegation zone"
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sun 27 Dec",
+        "home": "C Palace",
+        "homeAbbr": "CRY",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "homeScore": 1,
+        "away": "Arsenal",
+        "awayAbbr": "ARS",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+        "awayScore": 1,
+        "status": "FULL TIME",
+        "note": "CRY: A. Disasi 80'  |  ARS: K. Havertz 71'"
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Selhurst Park",
+        "title": "Arsenal's lead cut to four",
+        "sub": "Havertz scored on 71 minutes but Axel Disasi headed Palace level nine minutes later. Arsenal have not kept a clean sheet in nine straight games in all competitions."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sat 26 Dec",
+        "home": "Newcastle",
+        "homeAbbr": "NEW",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+        "homeScore": 1,
+        "away": "Man City",
+        "awayAbbr": "MNC",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+        "awayScore": 2,
+        "status": "FULL TIME",
+        "note": "NEW: J. Murphy 41'  |  MNC: E. Haaland 17' · J. Doku 44'"
+      },
+      {
+        "type": "text",
+        "dur": 8,
+        "label": "St James' Park",
+        "title": "Doku answers Donnarumma's error",
+        "sub": "Haaland scored first, Jacob Murphy chipped Donnarumma after a poor throw, and Doku won it on the stroke of half-time. Man City: 34 points, Arsenal 38."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sat 26 Dec",
+        "home": "Aston Villa",
+        "homeAbbr": "AVL",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+        "homeScore": 2,
+        "away": "Leeds",
+        "awayAbbr": "LEE",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+        "awayScore": 0,
+        "status": "FULL TIME",
+        "note": "AVL: N. Jackson 16' · I. Gruev (og) 28'"
+      },
+      {
+        "type": "stat",
+        "dur": 9,
+        "label": "Villa Park",
+        "value": "13",
+        "unit": "league games unbeaten",
+        "text": "Nicolas Jackson's 10th league goal and Ilia Gruev's 30-yard back pass into his own net. Villa have not lost in the league since 12 September and climb from seventh to fifth."
+      },
+      {
+        "type": "score",
+        "dur": 7,
+        "label": "Premier League · Sun 27 Dec",
+        "home": "Coventry",
+        "homeAbbr": "COV",
+        "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+        "homeScore": 1,
+        "away": "Chelsea",
+        "awayAbbr": "CHE",
+        "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+        "awayScore": 3,
+        "status": "FULL TIME",
+        "note": "COV: E. Mason-Clark 76'  |  CHE: João Pedro 7', 56', 62'"
+      },
+      {
+        "type": "text",
+        "dur": 8,
+        "label": "Who climbed",
+        "title": "João Pedro hat-trick on his return",
+        "sub": "Back in the side after a thigh injury since October, he scored all three in Chelsea's first away win since October. Chelsea climb from 10th to eighth."
+      },
+      {
+        "type": "table",
+        "dur": 14,
+        "label": "Premier League table · after Matchweek 17",
+        "cols": [
+          "P",
+          "W",
+          "D",
+          "L",
+          "GD",
+          "PTS"
+        ],
+        "rows": [
+          [
+            1,
+            "Arsenal",
+            17,
+            11,
+            5,
+            1,
+            "+14",
+            38
+          ],
+          [
+            2,
+            "Man City",
+            17,
+            10,
+            4,
+            3,
+            "+12",
+            34
+          ],
+          [
+            3,
+            "Brighton",
+            17,
+            10,
+            3,
+            4,
+            "+25",
+            33
+          ],
+          [
+            4,
+            "Liverpool",
+            17,
+            8,
+            6,
+            3,
+            "+7",
+            30
+          ],
+          [
+            5,
+            "Aston Villa",
+            17,
+            7,
+            7,
+            3,
+            "+8",
+            28
+          ],
+          [
+            6,
+            "Leeds",
+            17,
+            7,
+            6,
+            4,
+            "+8",
+            27
+          ],
+          [
+            7,
+            "Brentford",
+            17,
+            6,
+            8,
+            3,
+            "+12",
+            26
+          ],
+          [
+            8,
+            "Chelsea",
+            17,
+            8,
+            2,
+            7,
+            "+3",
+            26
+          ],
+          [
+            9,
+            "Hull",
+            17,
+            6,
+            7,
+            4,
+            "+6",
+            25
+          ],
+          [
+            10,
+            "Newcastle",
+            17,
+            7,
+            4,
+            6,
+            "+3",
+            25
+          ]
+        ],
+        "highlight": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "Top 4: Champions League places"
+      },
+      {
+        "type": "table",
+        "dur": 13,
+        "label": "Premier League · Matchweek 17 results",
+        "cols": [
+          "",
+          ""
+        ],
+        "rows": [
+          [
+            "",
+            "Aston Villa v Leeds",
+            2,
+            0
+          ],
+          [
+            "",
+            "Everton v Sunderland",
+            0,
+            2
+          ],
+          [
+            "",
+            "Fulham v Brighton",
+            0,
+            4
+          ],
+          [
+            "",
+            "Ipswich v Brentford",
+            0,
+            0
+          ],
+          [
+            "",
+            "Spurs v Bournemouth",
+            1,
+            0
+          ],
+          [
+            "",
+            "Hull v Liverpool",
+            1,
+            1
+          ],
+          [
+            "",
+            "Newcastle v Man City",
+            1,
+            2
+          ],
+          [
+            "",
+            "Coventry v Chelsea",
+            1,
+            3
+          ],
+          [
+            "",
+            "Man Utd v Nottm Forest",
+            2,
+            0
+          ],
+          [
+            "",
+            "C Palace v Arsenal",
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "dur": 9,
+        "label": "Next up · Wed 30 Dec, 20:15 UK",
+        "title": "Aston Villa v Liverpool",
+        "sub": "Fifth hosts fourth, two points apart. Tonight Everton, seven league games without a win, host Man City; on Wednesday leaders Arsenal go to Fulham and Man Utd host Sunderland."
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "Premier League · Matchweek 18 fixtures (UK · ET)",
+        "rows": [
+          [
+            "Tue 29 Dec",
+            "Hull v Leeds",
+            "19:30 · 2:30 PM"
+          ],
+          [
+            "Tue 29 Dec",
+            "Spurs v Brighton",
+            "19:30 · 2:30 PM"
+          ],
+          [
+            "Tue 29 Dec",
+            "Everton v Man City",
+            "20:15 · 3:15 PM"
+          ],
+          [
+            "Wed 30 Dec",
+            "Coventry v Brentford",
+            "19:30 · 2:30 PM"
+          ],
+          [
+            "Wed 30 Dec",
+            "C Palace v Bournemouth",
+            "19:30 · 2:30 PM"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "dur": 11,
+        "label": "Premier League · Matchweek 18 fixtures (UK · ET) cont.",
+        "rows": [
+          [
+            "Wed 30 Dec",
+            "Fulham v Arsenal",
+            "19:30 · 2:30 PM"
+          ],
+          [
+            "Wed 30 Dec",
+            "Man Utd v Sunderland",
+            "19:30 · 2:30 PM"
+          ],
+          [
+            "Wed 30 Dec",
+            "Newcastle v Nottm Forest",
+            "19:30 · 2:30 PM"
+          ],
+          [
+            "Wed 30 Dec",
+            "Aston Villa v Liverpool",
+            "20:15 · 3:15 PM"
+          ],
+          [
+            "Wed 30 Dec",
+            "Ipswich v Chelsea",
+            "20:15 · 3:15 PM"
+          ]
+        ]
+      },
+      {
+        "type": "cta",
+        "dur": 6,
+        "title": "Can Man Utd stay out of the bottom three?",
+        "sub": "Tell us in the comments"
+      }
+    ],
+    "music": "Gonna Start"
+  }
+]
