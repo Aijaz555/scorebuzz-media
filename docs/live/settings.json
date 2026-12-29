@@ -348,29 +348,375 @@
    }
   },
   "10": {
-   "league": "sb1193",
-   "event": "7511170",
-   "note": "El Gaish vs Ceramica Cleopatra, 2026-12-29T15:00:00Z",
+   "league": "epl",
+   "event": "401879186",
+   "note": "Tottenham Hotspur vs Brighton & Hove Albion, 2026-12-29T19:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
-   "sb": {
-    "hid": "8901",
-    "aid": "33716",
-    "fx": "4434884",
-    "lg": "Football"
+   "angle": {
+    "tag": "Premier League",
+    "strap": "11th v 3rd in the Premier League",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "367",
+     "a": "331",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 17,
+       "gd": 14,
+       "gf": 29,
+       "pts": 38
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 17,
+       "gd": 12,
+       "gf": 34,
+       "pts": 34
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 17,
+       "gd": 25,
+       "gf": 36,
+       "pts": 33
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 17,
+       "gd": 7,
+       "gf": 24,
+       "pts": 30
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 17,
+       "gd": 8,
+       "gf": 31,
+       "pts": 28
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 17,
+       "gd": 8,
+       "gf": 22,
+       "pts": 27
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 17,
+       "gd": 12,
+       "gf": 29,
+       "pts": 26
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 17,
+       "gd": 3,
+       "gf": 33,
+       "pts": 26
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 17,
+       "gd": 6,
+       "gf": 23,
+       "pts": 25
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 17,
+       "gd": 3,
+       "gf": 26,
+       "pts": 25
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 17,
+       "gd": 1,
+       "gf": 18,
+       "pts": 23
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 17,
+       "gd": -1,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 17,
+       "gd": -6,
+       "gf": 17,
+       "pts": 18
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 17,
+       "gd": -7,
+       "gf": 18,
+       "pts": 18
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 17,
+       "gd": -9,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 17,
+       "gd": -19,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 17,
+       "gd": -12,
+       "gf": 23,
+       "pts": 14
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 17,
+       "gd": -12,
+       "gf": 15,
+       "pts": 13
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 17,
+       "gd": -16,
+       "gf": 23,
+       "pts": 13
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 17,
+       "gd": -17,
+       "gf": 18,
+       "pts": 13
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Premier League",
+    "headline": [
+     "11th v 3rd",
+     "10 points apart"
+    ]
    }
   },
   "11": {
-   "league": "sb1193",
-   "event": "7511169",
-   "note": "Wadi Degla vs Asyut Petroleum, 2026-12-29T15:00:00Z",
+   "league": "epl",
+   "event": "401879190",
+   "note": "Hull City vs Leeds United, 2026-12-29T19:30:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "8958",
-    "aid": "8892",
-    "fx": "4434882",
-    "lg": "Football"
+   "tt": "plain",
+   "angle": {
+    "tag": "European places",
+    "strap": "6th v 9th, 2 points apart",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "306",
+     "a": "357",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 17,
+       "gd": 14,
+       "gf": 29,
+       "pts": 38
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 17,
+       "gd": 12,
+       "gf": 34,
+       "pts": 34
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 17,
+       "gd": 25,
+       "gf": 36,
+       "pts": 33
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 17,
+       "gd": 7,
+       "gf": 24,
+       "pts": 30
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 17,
+       "gd": 8,
+       "gf": 31,
+       "pts": 28
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 17,
+       "gd": 8,
+       "gf": 22,
+       "pts": 27
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 17,
+       "gd": 12,
+       "gf": 29,
+       "pts": 26
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 17,
+       "gd": 3,
+       "gf": 33,
+       "pts": 26
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 17,
+       "gd": 6,
+       "gf": 23,
+       "pts": 25
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 17,
+       "gd": 3,
+       "gf": 26,
+       "pts": 25
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 17,
+       "gd": 1,
+       "gf": 18,
+       "pts": 23
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 17,
+       "gd": -1,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 17,
+       "gd": -6,
+       "gf": 17,
+       "pts": 18
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 17,
+       "gd": -7,
+       "gf": 18,
+       "pts": 18
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 17,
+       "gd": -9,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 17,
+       "gd": -19,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 17,
+       "gd": -12,
+       "gf": 23,
+       "pts": 14
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 17,
+       "gd": -12,
+       "gf": 15,
+       "pts": 13
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 17,
+       "gd": -16,
+       "gf": 23,
+       "pts": 13
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 17,
+       "gd": -17,
+       "gf": 18,
+       "pts": 13
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "European places",
+    "headline": [
+     "6th v 9th",
+     "2 points apart"
+    ]
    }
   },
   "12": {
