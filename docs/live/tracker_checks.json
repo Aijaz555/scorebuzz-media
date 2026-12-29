@@ -2939,16 +2939,6 @@
   "reason": "ok (contrast 85)",
   "at": "2026-12-28T20:17:58+00:00"
  },
- "401910209": {
-  "slot": "1",
-  "league": "nba",
-  "game": "Suns v Warriors",
-  "url": "https://scorebuzz.net/basketball/nba/suns-vs-warriors-401910209/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 84)",
-  "at": "2026-12-29T02:46:36+00:00"
- },
  "401910207": {
   "slot": "2",
   "league": "nba",
@@ -2958,16 +2948,6 @@
   "status": "ok",
   "reason": "ok (contrast 80)",
   "at": "2026-12-29T02:46:42+00:00"
- },
- "401893018": {
-  "slot": "4",
-  "league": "nhl",
-  "game": "Canucks v Kings",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/canucks-vs-kings-401893018/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 84)",
-  "at": "2026-12-29T02:46:47+00:00"
  },
  "401893014": {
   "slot": "11",
@@ -2979,6 +2959,26 @@
   "reason": "ok (contrast 69)",
   "at": "2026-12-29T02:46:53+00:00"
  },
+ "401910209": {
+  "slot": "1",
+  "league": "nba",
+  "game": "Suns v Warriors",
+  "url": "https://scorebuzz.net/basketball/nba/suns-vs-warriors-401910209/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 76)",
+  "at": "2026-12-29T03:19:22+00:00"
+ },
+ "401893018": {
+  "slot": "4",
+  "league": "nhl",
+  "game": "Canucks v Kings",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/canucks-vs-kings-401893018/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 86)",
+  "at": "2026-12-29T03:19:28+00:00"
+ },
  "401873155": {
   "slot": "12",
   "league": "nfl",
@@ -2987,7 +2987,7 @@
   "mode": "website",
   "status": "ok",
   "reason": "ok (contrast 59)",
-  "at": "2026-12-29T02:46:59+00:00"
+  "at": "2026-12-29T03:19:34+00:00"
  },
  "401910208": {
   "slot": "18",
@@ -2996,7 +2996,7 @@
   "url": "https://scorebuzz.net/basketball/nba/celtics-vs-cavaliers-401910208/",
   "mode": "website",
   "status": "ok",
-  "reason": "ok (contrast 79)",
-  "at": "2026-12-29T02:47:04+00:00"
+  "reason": "ok (contrast 63)",
+  "at": "2026-12-29T03:19:39+00:00"
  }
 }
