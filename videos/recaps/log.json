@@ -1488,15 +1488,16 @@
   "league": "eng.2",
   "day": "2026-12-29",
   "channel": "scorebuzz-football",
-  "scheduledPKT": "2026-12-30T04:21:00",
-  "scheduledUTC": "2026-12-29T23:21:00Z",
-  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=4879928970346447619",
-  "afterFinalMin": 104,
-  "note": "match was 88 min past the final whistle when first picked (four Championship matches of the evening were still unmade); video ready 9 min after the build started. Facebook: 04:45 PKT is the first slot 20 min clear of the 04:25 daily post.",
+  "scheduledPKT": "2026-12-30T05:21:00",
+  "scheduledUTC": "2026-12-30T00:21:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=-4346470568003810649",
+  "afterFinalMin": 164,
+  "note": "match was 88 min past the final whistle when first picked (four Championship matches of the evening were still unmade); video ready 9 min after the build started. Facebook: 04:45 PKT is the first slot 20 min clear of the 04:25 daily post. The first YouTube post (04:21 PKT) went to ERROR: \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day'\" for Metricool's YouTube project (not our channel's cap); it was left in the planner untouched. The Watford-Wolves recap published normally at 04:51, so a second YouTube post was scheduled once for 05:21 PKT (30 min after it). Facebook published at 04:45.",
   "fb": {
    "timePKT": "2026-12-30T04:45:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=4017994313627485336"
-  }
+  },
+  "firstPlannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=4879928970346447619"
  },
  "401879668": {
   "title": "Watford vs Wolverhampton Wanderers 0-0 | Goalless Draw | League Championship Match Recap",
@@ -1511,6 +1512,7 @@
   "fb": {
    "timePKT": "2026-12-30T05:40:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=1691862802149229075"
-  }
+  },
+  "youtubeUrl": "https://www.youtube.com/watch?v=yCZDiBC5upo"
  }
 }
