@@ -268,54 +268,6 @@
     ]
    }
   },
-  "11": {
-   "league": "nhl",
-   "event": "401893014",
-   "note": "Florida Panthers vs Nashville Predators, 2026-12-29T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Panthers 22-11-5, Predators 20-10-8",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "22-11-5",
-       "a": "20-10-8"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "4th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-2-2",
-       "a": "5-3-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLW",
-       "a": "LWWLW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "20-10-8 v 22-11-5"
-    ]
-   }
-  },
   "12": {
    "league": "nfl",
    "event": "401873155",
@@ -367,50 +319,6 @@
    "boardRank": "nba",
    "note": "NBA all games, Monday, December 28",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "17": {
-   "league": "ncaab",
-   "event": "401921814",
-   "note": "LSU Tigers vs Washington State Cougars, 2026-12-29T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "LSU have won twelve in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-0",
-       "a": "6-9"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "3rd",
-       "a": "9th"
-      },
-      {
-       "k": "Streak",
-       "h": "W12",
-       "a": "W1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LLWLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Twelve wins in a row",
-     "can the Washington State stop it?"
-    ]
-   }
   },
   "18": {
    "league": "nba",
