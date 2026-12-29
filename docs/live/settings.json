@@ -24,224 +24,7 @@
   "SUN"
  ],
  "top25": 15,
- "pin": {
-  "league": "champ",
-  "event": "401879674",
-  "note": "Derby County vs Sheffield United, 2026-12-29T19:45:00Z",
-  "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-  "tt": "plain",
-  "angle": {
-   "tag": "EFL Championship",
-   "strap": "21st v 9th in the EFL Championship",
-   "mod": {
-    "type": "table",
-    "title": "EFL Championship · as it stands",
-    "h": "374",
-    "a": "398",
-    "rows": [
-     {
-      "id": "369",
-      "n": "Boro",
-      "p": 23,
-      "gd": 16,
-      "gf": 41,
-      "pts": 45
-     },
-     {
-      "id": "380",
-      "n": "Wolves",
-      "p": 23,
-      "gd": 14,
-      "gf": 40,
-      "pts": 43
-     },
-     {
-      "id": "383",
-      "n": "West Brom",
-      "p": 23,
-      "gd": 14,
-      "gf": 34,
-      "pts": 43
-     },
-     {
-      "id": "336",
-      "n": "Stoke",
-      "p": 23,
-      "gd": 6,
-      "gf": 33,
-      "pts": 42
-     },
-     {
-      "id": "392",
-      "n": "Birmingham",
-      "p": 23,
-      "gd": 13,
-      "gf": 39,
-      "pts": 39
-     },
-     {
-      "id": "318",
-      "n": "Swansea",
-      "p": 23,
-      "gd": 7,
-      "gf": 37,
-      "pts": 36
-     },
-     {
-      "id": "371",
-      "n": "West Ham",
-      "p": 23,
-      "gd": 16,
-      "gf": 45,
-      "pts": 35
-     },
-     {
-      "id": "376",
-      "n": "Southampton",
-      "p": 23,
-      "gd": 12,
-      "gf": 41,
-      "pts": 35
-     },
-     {
-      "id": "398",
-      "n": "Sheffield Utd",
-      "p": 23,
-      "gd": 8,
-      "gf": 34,
-      "pts": 35
-     },
-     {
-      "id": "352",
-      "n": "Wrexham",
-      "p": 24,
-      "gd": 2,
-      "gf": 28,
-      "pts": 35
-     },
-     {
-      "id": "381",
-      "n": "Norwich City",
-      "p": 23,
-      "gd": 11,
-      "gf": 45,
-      "pts": 33
-     },
-     {
-      "id": "334",
-      "n": "QPR",
-      "p": 23,
-      "gd": 5,
-      "gf": 32,
-      "pts": 33
-     },
-     {
-      "id": "358",
-      "n": "Bolton",
-      "p": 23,
-      "gd": -5,
-      "gf": 36,
-      "pts": 33
-     },
-     {
-      "id": "365",
-      "n": "Blackburn",
-      "p": 24,
-      "gd": -4,
-      "gf": 32,
-      "pts": 32
-     },
-     {
-      "id": "385",
-      "n": "Portsmouth",
-      "p": 23,
-      "gd": -1,
-      "gf": 27,
-      "pts": 30
-     },
-     {
-      "id": "347",
-      "n": "Cardiff",
-      "p": 23,
-      "gd": -2,
-      "gf": 40,
-      "pts": 28
-     },
-     {
-      "id": "372",
-      "n": "Charlton",
-      "p": 23,
-      "gd": -8,
-      "gf": 24,
-      "pts": 28
-     },
-     {
-      "id": "391",
-      "n": "Millwall",
-      "p": 23,
-      "gd": -5,
-      "gf": 31,
-      "pts": 27
-     },
-     {
-      "id": "314",
-      "n": "Lincoln City",
-      "p": 23,
-      "gd": -15,
-      "gf": 22,
-      "pts": 22
-     },
-     {
-      "id": "395",
-      "n": "Watford",
-      "p": 23,
-      "gd": -16,
-      "gf": 26,
-      "pts": 21
-     },
-     {
-      "id": "374",
-      "n": "Derby",
-      "p": 23,
-      "gd": -17,
-      "gf": 21,
-      "pts": 20
-     },
-     {
-      "id": "333",
-      "n": "Bristol City",
-      "p": 23,
-      "gd": -21,
-      "gf": 21,
-      "pts": 20
-     },
-     {
-      "id": "379",
-      "n": "Burnley",
-      "p": 23,
-      "gd": -14,
-      "gf": 31,
-      "pts": 17
-     },
-     {
-      "id": "394",
-      "n": "Preston",
-      "p": 23,
-      "gd": -16,
-      "gf": 23,
-      "pts": 16
-     }
-    ]
-   }
-  },
-  "th": {
-   "tag": "EFL Championship",
-   "headline": [
-    "21st v 9th",
-    "15 points apart"
-   ]
-  }
- },
+ "pin": null,
  "slots": {
   "1": {
    "league": "epl",
@@ -904,438 +687,94 @@
    }
   },
   "6": {
-   "league": "champ",
-   "event": "401879673",
-   "note": "Middlesbrough vs Bolton Wanderers, 2026-12-29T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "league": "pwhl",
+   "event": "401935224",
+   "note": "Montréal Victoire vs Hamilton Havoc, 2026-12-30T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "EFL Championship",
-    "strap": "1st v 13th in the EFL Championship",
+    "tag": "Top of the East",
+    "strap": "0th v 0th in the East",
     "mod": {
-     "type": "table",
-     "title": "EFL Championship · as it stands",
-     "h": "369",
-     "a": "358",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "369",
-       "n": "Boro",
-       "p": 23,
-       "gd": 16,
-       "gf": 41,
-       "pts": 45
+       "k": "Record",
+       "h": "",
+       "a": ""
       },
       {
-       "id": "380",
-       "n": "Wolves",
-       "p": 23,
-       "gd": 14,
-       "gf": 40,
-       "pts": 43
+       "k": "East seed",
+       "h": "0th",
+       "a": "0th"
       },
       {
-       "id": "383",
-       "n": "West Brom",
-       "p": 23,
-       "gd": 14,
-       "gf": 34,
-       "pts": 43
+       "k": "Streak",
+       "h": "L3",
+       "a": "L1"
       },
       {
-       "id": "336",
-       "n": "Stoke",
-       "p": 23,
-       "gd": 6,
-       "gf": 33,
-       "pts": 42
-      },
-      {
-       "id": "392",
-       "n": "Birmingham",
-       "p": 23,
-       "gd": 13,
-       "gf": 39,
-       "pts": 39
-      },
-      {
-       "id": "318",
-       "n": "Swansea",
-       "p": 23,
-       "gd": 7,
-       "gf": 37,
-       "pts": 36
-      },
-      {
-       "id": "371",
-       "n": "West Ham",
-       "p": 23,
-       "gd": 16,
-       "gf": 45,
-       "pts": 35
-      },
-      {
-       "id": "376",
-       "n": "Southampton",
-       "p": 23,
-       "gd": 12,
-       "gf": 41,
-       "pts": 35
-      },
-      {
-       "id": "398",
-       "n": "Sheffield Utd",
-       "p": 23,
-       "gd": 8,
-       "gf": 34,
-       "pts": 35
-      },
-      {
-       "id": "352",
-       "n": "Wrexham",
-       "p": 23,
-       "gd": 3,
-       "gf": 28,
-       "pts": 35
-      },
-      {
-       "id": "381",
-       "n": "Norwich City",
-       "p": 23,
-       "gd": 11,
-       "gf": 45,
-       "pts": 33
-      },
-      {
-       "id": "334",
-       "n": "QPR",
-       "p": 23,
-       "gd": 5,
-       "gf": 32,
-       "pts": 33
-      },
-      {
-       "id": "358",
-       "n": "Bolton",
-       "p": 23,
-       "gd": -5,
-       "gf": 36,
-       "pts": 33
-      },
-      {
-       "id": "385",
-       "n": "Portsmouth",
-       "p": 23,
-       "gd": -1,
-       "gf": 27,
-       "pts": 30
-      },
-      {
-       "id": "365",
-       "n": "Blackburn",
-       "p": 23,
-       "gd": -5,
-       "gf": 31,
-       "pts": 29
-      },
-      {
-       "id": "347",
-       "n": "Cardiff",
-       "p": 23,
-       "gd": -2,
-       "gf": 40,
-       "pts": 28
-      },
-      {
-       "id": "372",
-       "n": "Charlton",
-       "p": 23,
-       "gd": -8,
-       "gf": 24,
-       "pts": 28
-      },
-      {
-       "id": "391",
-       "n": "Millwall",
-       "p": 23,
-       "gd": -5,
-       "gf": 31,
-       "pts": 27
-      },
-      {
-       "id": "314",
-       "n": "Lincoln City",
-       "p": 23,
-       "gd": -15,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "395",
-       "n": "Watford",
-       "p": 23,
-       "gd": -16,
-       "gf": 26,
-       "pts": 21
-      },
-      {
-       "id": "374",
-       "n": "Derby",
-       "p": 23,
-       "gd": -17,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "333",
-       "n": "Bristol City",
-       "p": 23,
-       "gd": -21,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "379",
-       "n": "Burnley",
-       "p": 23,
-       "gd": -14,
-       "gf": 31,
-       "pts": 17
-      },
-      {
-       "id": "394",
-       "n": "Preston",
-       "p": 23,
-       "gd": -16,
-       "gf": 23,
-       "pts": 16
+       "k": "Last 5",
+       "h": "WWLLL",
+       "a": "LLLWL"
       }
      ]
     }
    },
    "th": {
-    "tag": "EFL Championship",
+    "tag": "Top of the East",
     "headline": [
-     "1st v 13th",
-     "12 points apart"
+     "0th v 0th",
+     "in the East"
     ]
    }
   },
   "7": {
-   "league": "champ",
-   "event": "401879676",
-   "note": "Bristol City vs Stoke City, 2026-12-29T19:45:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
+   "league": "nba",
+   "event": "401910213",
+   "note": "Indiana Pacers vs LA Clippers, 2026-12-30T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "angle": {
-    "tag": "Relegation fight",
-    "strap": "Bristol City can leave the bottom three with a win",
+    "tag": "Season series",
+    "strap": "Season series: IND leads series 1-0",
     "mod": {
-     "type": "table",
-     "title": "EFL Championship · as it stands",
-     "h": "333",
-     "a": "336",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "369",
-       "n": "Boro",
-       "p": 23,
-       "gd": 16,
-       "gf": 41,
-       "pts": 45
+       "k": "Record",
+       "h": "14-18",
+       "a": "6-25"
       },
       {
-       "id": "380",
-       "n": "Wolves",
-       "p": 23,
-       "gd": 14,
-       "gf": 40,
-       "pts": 43
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "14th"
       },
       {
-       "id": "383",
-       "n": "West Brom",
-       "p": 23,
-       "gd": 14,
-       "gf": 34,
-       "pts": 43
+       "k": "Streak",
+       "h": "L1",
+       "a": "L2"
       },
       {
-       "id": "336",
-       "n": "Stoke",
-       "p": 23,
-       "gd": 6,
-       "gf": 33,
-       "pts": 42
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "1-9"
       },
       {
-       "id": "392",
-       "n": "Birmingham",
-       "p": 23,
-       "gd": 13,
-       "gf": 39,
-       "pts": 39
-      },
-      {
-       "id": "318",
-       "n": "Swansea",
-       "p": 23,
-       "gd": 7,
-       "gf": 37,
-       "pts": 36
-      },
-      {
-       "id": "371",
-       "n": "West Ham",
-       "p": 23,
-       "gd": 16,
-       "gf": 45,
-       "pts": 35
-      },
-      {
-       "id": "376",
-       "n": "Southampton",
-       "p": 23,
-       "gd": 12,
-       "gf": 41,
-       "pts": 35
-      },
-      {
-       "id": "398",
-       "n": "Sheffield Utd",
-       "p": 23,
-       "gd": 8,
-       "gf": 34,
-       "pts": 35
-      },
-      {
-       "id": "352",
-       "n": "Wrexham",
-       "p": 23,
-       "gd": 3,
-       "gf": 28,
-       "pts": 35
-      },
-      {
-       "id": "381",
-       "n": "Norwich City",
-       "p": 23,
-       "gd": 11,
-       "gf": 45,
-       "pts": 33
-      },
-      {
-       "id": "334",
-       "n": "QPR",
-       "p": 23,
-       "gd": 5,
-       "gf": 32,
-       "pts": 33
-      },
-      {
-       "id": "358",
-       "n": "Bolton",
-       "p": 23,
-       "gd": -5,
-       "gf": 36,
-       "pts": 33
-      },
-      {
-       "id": "385",
-       "n": "Portsmouth",
-       "p": 23,
-       "gd": -1,
-       "gf": 27,
-       "pts": 30
-      },
-      {
-       "id": "365",
-       "n": "Blackburn",
-       "p": 23,
-       "gd": -5,
-       "gf": 31,
-       "pts": 29
-      },
-      {
-       "id": "347",
-       "n": "Cardiff",
-       "p": 23,
-       "gd": -2,
-       "gf": 40,
-       "pts": 28
-      },
-      {
-       "id": "372",
-       "n": "Charlton",
-       "p": 23,
-       "gd": -8,
-       "gf": 24,
-       "pts": 28
-      },
-      {
-       "id": "391",
-       "n": "Millwall",
-       "p": 23,
-       "gd": -5,
-       "gf": 31,
-       "pts": 27
-      },
-      {
-       "id": "314",
-       "n": "Lincoln City",
-       "p": 23,
-       "gd": -15,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "395",
-       "n": "Watford",
-       "p": 23,
-       "gd": -16,
-       "gf": 26,
-       "pts": 21
-      },
-      {
-       "id": "374",
-       "n": "Derby",
-       "p": 23,
-       "gd": -17,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "333",
-       "n": "Bristol City",
-       "p": 23,
-       "gd": -21,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "379",
-       "n": "Burnley",
-       "p": 23,
-       "gd": -14,
-       "gf": 31,
-       "pts": 17
-      },
-      {
-       "id": "394",
-       "n": "Preston",
-       "p": 23,
-       "gd": -16,
-       "gf": 23,
-       "pts": 16
+       "k": "Last 5",
+       "h": "WLWWL",
+       "a": "LLWLL"
       }
-     ]
+     ],
+     "note": "Season series: IND leads series 1-0"
     }
    },
    "th": {
-    "tag": "Relegation fight",
+    "tag": "Season series",
     "headline": [
-     "Can Bristol City",
-     "climb out?"
+     "Meeting two",
+     "IND leads series 1-0"
     ]
    }
   },
@@ -1554,224 +993,6 @@
     "headline": [
      "5th v 16th",
      "11 points apart"
-    ]
-   }
-  },
-  "9": {
-   "league": "champ",
-   "event": "401879669",
-   "note": "Swansea City vs Queens Park Rangers, 2026-12-29T19:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "angle": {
-    "tag": "EFL Championship",
-    "strap": "6th v 12th in the EFL Championship",
-    "mod": {
-     "type": "table",
-     "title": "EFL Championship · as it stands",
-     "h": "318",
-     "a": "334",
-     "rows": [
-      {
-       "id": "369",
-       "n": "Boro",
-       "p": 23,
-       "gd": 16,
-       "gf": 41,
-       "pts": 45
-      },
-      {
-       "id": "380",
-       "n": "Wolves",
-       "p": 23,
-       "gd": 14,
-       "gf": 40,
-       "pts": 43
-      },
-      {
-       "id": "383",
-       "n": "West Brom",
-       "p": 23,
-       "gd": 14,
-       "gf": 34,
-       "pts": 43
-      },
-      {
-       "id": "336",
-       "n": "Stoke",
-       "p": 23,
-       "gd": 6,
-       "gf": 33,
-       "pts": 42
-      },
-      {
-       "id": "392",
-       "n": "Birmingham",
-       "p": 23,
-       "gd": 13,
-       "gf": 39,
-       "pts": 39
-      },
-      {
-       "id": "318",
-       "n": "Swansea",
-       "p": 23,
-       "gd": 7,
-       "gf": 37,
-       "pts": 36
-      },
-      {
-       "id": "371",
-       "n": "West Ham",
-       "p": 23,
-       "gd": 16,
-       "gf": 45,
-       "pts": 35
-      },
-      {
-       "id": "376",
-       "n": "Southampton",
-       "p": 23,
-       "gd": 12,
-       "gf": 41,
-       "pts": 35
-      },
-      {
-       "id": "398",
-       "n": "Sheffield Utd",
-       "p": 23,
-       "gd": 8,
-       "gf": 34,
-       "pts": 35
-      },
-      {
-       "id": "352",
-       "n": "Wrexham",
-       "p": 23,
-       "gd": 3,
-       "gf": 28,
-       "pts": 35
-      },
-      {
-       "id": "381",
-       "n": "Norwich City",
-       "p": 23,
-       "gd": 11,
-       "gf": 45,
-       "pts": 33
-      },
-      {
-       "id": "334",
-       "n": "QPR",
-       "p": 23,
-       "gd": 5,
-       "gf": 32,
-       "pts": 33
-      },
-      {
-       "id": "358",
-       "n": "Bolton",
-       "p": 23,
-       "gd": -5,
-       "gf": 36,
-       "pts": 33
-      },
-      {
-       "id": "385",
-       "n": "Portsmouth",
-       "p": 23,
-       "gd": -1,
-       "gf": 27,
-       "pts": 30
-      },
-      {
-       "id": "365",
-       "n": "Blackburn",
-       "p": 23,
-       "gd": -5,
-       "gf": 31,
-       "pts": 29
-      },
-      {
-       "id": "347",
-       "n": "Cardiff",
-       "p": 23,
-       "gd": -2,
-       "gf": 40,
-       "pts": 28
-      },
-      {
-       "id": "372",
-       "n": "Charlton",
-       "p": 23,
-       "gd": -8,
-       "gf": 24,
-       "pts": 28
-      },
-      {
-       "id": "391",
-       "n": "Millwall",
-       "p": 23,
-       "gd": -5,
-       "gf": 31,
-       "pts": 27
-      },
-      {
-       "id": "314",
-       "n": "Lincoln City",
-       "p": 23,
-       "gd": -15,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "395",
-       "n": "Watford",
-       "p": 23,
-       "gd": -16,
-       "gf": 26,
-       "pts": 21
-      },
-      {
-       "id": "374",
-       "n": "Derby",
-       "p": 23,
-       "gd": -17,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "333",
-       "n": "Bristol City",
-       "p": 23,
-       "gd": -21,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "379",
-       "n": "Burnley",
-       "p": 23,
-       "gd": -14,
-       "gf": 31,
-       "pts": 17
-      },
-      {
-       "id": "394",
-       "n": "Preston",
-       "p": 23,
-       "gd": -16,
-       "gf": 23,
-       "pts": 16
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "EFL Championship",
-    "headline": [
-     "6th v 12th",
-     "3 points apart"
     ]
    }
   },
@@ -2234,6 +1455,104 @@
     "headline": [
      "Meeting three",
      "NYR lead series 2-0"
+    ]
+   }
+  },
+  "18": {
+   "league": "nba",
+   "event": "401910211",
+   "note": "Atlanta Hawks vs Chicago Bulls, 2026-12-30T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: CHI leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "18-13",
+       "a": "13-18"
+      },
+      {
+       "k": "East seed",
+       "h": "5th",
+       "a": "10th"
+      },
+      {
+       "k": "Streak",
+       "h": "L2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWLL",
+       "a": "WLLWL"
+      }
+     ],
+     "note": "Season series: CHI leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "CHI leads series 1-0"
+    ]
+   }
+  },
+  "19": {
+   "league": "nba",
+   "event": "401910212",
+   "note": "Charlotte Hornets vs Orlando Magic, 2026-12-30T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Hornets have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-18",
+       "a": "17-14"
+      },
+      {
+       "k": "East seed",
+       "h": "11th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W4",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "8-2",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWW",
+       "a": "LWLWW"
+      }
+     ],
+     "note": "Season series: CHA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Magic stop it?"
     ]
    }
   }
