@@ -779,222 +779,57 @@
    }
   },
   "8": {
-   "league": "champ",
-   "event": "401879677",
-   "note": "Birmingham City vs Cardiff City, 2026-12-29T20:00:00Z",
+   "league": "ncaab",
+   "event": "401913534",
+   "note": "Illinois Fighting Illini vs Seattle U Redhawks, 2026-12-30T00:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
+   "sbtrk": 0,
    "angle": {
-    "tag": "EFL Championship",
-    "strap": "5th v 16th in the EFL Championship",
+    "tag": "Winning run",
+    "strap": "Illinois have won nine in a row",
     "mod": {
-     "type": "table",
-     "title": "EFL Championship · as it stands",
-     "h": "392",
-     "a": "347",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "369",
-       "n": "Boro",
-       "p": 23,
-       "gd": 16,
-       "gf": 41,
-       "pts": 45
+       "k": "Record",
+       "h": "11-1",
+       "a": "11-3"
       },
       {
-       "id": "380",
-       "n": "Wolves",
-       "p": 23,
-       "gd": 14,
-       "gf": 40,
-       "pts": 43
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "1st"
       },
       {
-       "id": "383",
-       "n": "West Brom",
-       "p": 23,
-       "gd": 14,
-       "gf": 34,
-       "pts": 43
+       "k": "Streak",
+       "h": "W9",
+       "a": "W6"
       },
       {
-       "id": "336",
-       "n": "Stoke",
-       "p": 23,
-       "gd": 6,
-       "gf": 33,
-       "pts": 42
-      },
-      {
-       "id": "392",
-       "n": "Birmingham",
-       "p": 23,
-       "gd": 13,
-       "gf": 39,
-       "pts": 39
-      },
-      {
-       "id": "318",
-       "n": "Swansea",
-       "p": 23,
-       "gd": 7,
-       "gf": 37,
-       "pts": 36
-      },
-      {
-       "id": "371",
-       "n": "West Ham",
-       "p": 23,
-       "gd": 16,
-       "gf": 45,
-       "pts": 35
-      },
-      {
-       "id": "376",
-       "n": "Southampton",
-       "p": 23,
-       "gd": 12,
-       "gf": 41,
-       "pts": 35
-      },
-      {
-       "id": "398",
-       "n": "Sheffield Utd",
-       "p": 23,
-       "gd": 8,
-       "gf": 34,
-       "pts": 35
-      },
-      {
-       "id": "352",
-       "n": "Wrexham",
-       "p": 23,
-       "gd": 3,
-       "gf": 28,
-       "pts": 35
-      },
-      {
-       "id": "381",
-       "n": "Norwich City",
-       "p": 23,
-       "gd": 11,
-       "gf": 45,
-       "pts": 33
-      },
-      {
-       "id": "334",
-       "n": "QPR",
-       "p": 23,
-       "gd": 5,
-       "gf": 32,
-       "pts": 33
-      },
-      {
-       "id": "358",
-       "n": "Bolton",
-       "p": 23,
-       "gd": -5,
-       "gf": 36,
-       "pts": 33
-      },
-      {
-       "id": "385",
-       "n": "Portsmouth",
-       "p": 23,
-       "gd": -1,
-       "gf": 27,
-       "pts": 30
-      },
-      {
-       "id": "365",
-       "n": "Blackburn",
-       "p": 23,
-       "gd": -5,
-       "gf": 31,
-       "pts": 29
-      },
-      {
-       "id": "347",
-       "n": "Cardiff",
-       "p": 23,
-       "gd": -2,
-       "gf": 40,
-       "pts": 28
-      },
-      {
-       "id": "372",
-       "n": "Charlton",
-       "p": 23,
-       "gd": -8,
-       "gf": 24,
-       "pts": 28
-      },
-      {
-       "id": "391",
-       "n": "Millwall",
-       "p": 23,
-       "gd": -5,
-       "gf": 31,
-       "pts": 27
-      },
-      {
-       "id": "314",
-       "n": "Lincoln City",
-       "p": 23,
-       "gd": -15,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "395",
-       "n": "Watford",
-       "p": 23,
-       "gd": -16,
-       "gf": 26,
-       "pts": 21
-      },
-      {
-       "id": "374",
-       "n": "Derby",
-       "p": 23,
-       "gd": -17,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "333",
-       "n": "Bristol City",
-       "p": 23,
-       "gd": -21,
-       "gf": 21,
-       "pts": 20
-      },
-      {
-       "id": "379",
-       "n": "Burnley",
-       "p": 23,
-       "gd": -14,
-       "gf": 31,
-       "pts": 17
-      },
-      {
-       "id": "394",
-       "n": "Preston",
-       "p": 23,
-       "gd": -16,
-       "gf": 23,
-       "pts": 16
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "WWWWW"
       }
      ]
     }
    },
    "th": {
-    "tag": "EFL Championship",
+    "tag": "Winning run",
     "headline": [
-     "5th v 16th",
-     "11 points apart"
+     "Nine wins in a row",
+     "can the Seattle U stop it?"
     ]
    }
+  },
+  "9": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Tuesday, December 29",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "10": {
    "league": "nhl",
@@ -2529,7 +2364,7 @@
   "38053": "7461059:0",
   "38057": "7488016:1",
   "38065": "7325249:1",
-  "38080": "7487505:0 7510833:0 7510901:1 7510903:0 7525091:0 7525092:1 7525095:1",
+  "38080": "7487505:0 7510833:0 7510901:1 7510903:0 7525091:0 7525092:1 7525093:1 7525095:1 7525096:1",
   "38088": "7389881:1 7389882:1 7389883:1 7389884:1 7389885:1 7389886:1 7389887:1 7389888:1",
   "38102": "7385685:1 7385686:1 7385687:1 7385688:1",
   "38111": "7398812:0 7398814:1 7398815:1 7398816:1 7433672:1 7433673:0 7439416:0 7440103:0 7440309:0 7440335:0",
