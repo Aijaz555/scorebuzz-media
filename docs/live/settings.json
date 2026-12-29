@@ -26,55 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "nba",
-   "event": "401910209",
-   "note": "Phoenix Suns vs Golden State Warriors, 2026-12-29T02:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: Series tied 1-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-16",
-       "a": "16-16"
-      },
-      {
-       "k": "West seed",
-       "h": "11th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWLL",
-       "a": "WLLLW"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "tied 1-1"
-    ]
-   }
-  },
   "4": {
    "league": "nhl",
    "event": "401893018",
@@ -178,49 +129,6 @@
     "headline": [
      "Four wins in a row",
      "can the Timberwolves stop it?"
-    ]
-   }
-  },
-  "12": {
-   "league": "nfl",
-   "event": "401873155",
-   "note": "Detroit Lions vs New York Giants, 2026-12-29T01:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NFL",
-    "strap": "Lions 11-3, Giants 8-5-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "11-3",
-       "a": "8-5-1"
-      },
-      {
-       "k": "National Football seed",
-       "h": "5th",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "W3",
-       "a": "W1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWWW",
-       "a": "WWLLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NFL",
-    "headline": [
-     "8-5-1 v 11-3",
-     "3rd v 5th in the National Football"
     ]
    }
   },
