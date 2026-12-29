@@ -270,54 +270,6 @@
    "boardRank": "nba",
    "note": "NBA all games, Monday, December 28",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "18": {
-   "league": "nba",
-   "event": "401910208",
-   "note": "Boston Celtics vs Cleveland Cavaliers, 2026-12-29T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Celtics have won eleven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "23-8",
-       "a": "15-17"
-      },
-      {
-       "k": "East seed",
-       "h": "1st",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "W11",
-       "a": "W4"
-      },
-      {
-       "k": "Last 10",
-       "h": "10-0",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LWWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Eleven wins in a row",
-     "can the Cavaliers stop it?"
-    ]
-   }
   }
  },
  "fit": {
