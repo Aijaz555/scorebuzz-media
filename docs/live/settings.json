@@ -69,19 +69,6 @@
   }
  },
  "slots": {
-  "1": {
-   "league": "sb2481",
-   "event": "7537401",
-   "note": "Falcons vs Real Banjul, 2026-12-29T16:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "33219",
-    "aid": "21723",
-    "fx": "4475996",
-    "lg": "Football"
-   }
-  },
   "2": {
    "league": "ncaaf",
    "event": "401874424",
@@ -768,6 +755,224 @@
     "aid": "5811",
     "fx": "4434285",
     "lg": "Algeria Ligue 1"
+   }
+  },
+  "9": {
+   "league": "champ",
+   "event": "401879669",
+   "note": "Swansea City vs Queens Park Rangers, 2026-12-29T19:45:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "angle": {
+    "tag": "EFL Championship",
+    "strap": "6th v 12th in the EFL Championship",
+    "mod": {
+     "type": "table",
+     "title": "EFL Championship · as it stands",
+     "h": "318",
+     "a": "334",
+     "rows": [
+      {
+       "id": "369",
+       "n": "Boro",
+       "p": 23,
+       "gd": 16,
+       "gf": 41,
+       "pts": 45
+      },
+      {
+       "id": "380",
+       "n": "Wolves",
+       "p": 23,
+       "gd": 14,
+       "gf": 40,
+       "pts": 43
+      },
+      {
+       "id": "383",
+       "n": "West Brom",
+       "p": 23,
+       "gd": 14,
+       "gf": 34,
+       "pts": 43
+      },
+      {
+       "id": "336",
+       "n": "Stoke",
+       "p": 23,
+       "gd": 6,
+       "gf": 33,
+       "pts": 42
+      },
+      {
+       "id": "392",
+       "n": "Birmingham",
+       "p": 23,
+       "gd": 13,
+       "gf": 39,
+       "pts": 39
+      },
+      {
+       "id": "318",
+       "n": "Swansea",
+       "p": 23,
+       "gd": 7,
+       "gf": 37,
+       "pts": 36
+      },
+      {
+       "id": "371",
+       "n": "West Ham",
+       "p": 23,
+       "gd": 16,
+       "gf": 45,
+       "pts": 35
+      },
+      {
+       "id": "376",
+       "n": "Southampton",
+       "p": 23,
+       "gd": 12,
+       "gf": 41,
+       "pts": 35
+      },
+      {
+       "id": "398",
+       "n": "Sheffield Utd",
+       "p": 23,
+       "gd": 8,
+       "gf": 34,
+       "pts": 35
+      },
+      {
+       "id": "352",
+       "n": "Wrexham",
+       "p": 23,
+       "gd": 3,
+       "gf": 28,
+       "pts": 35
+      },
+      {
+       "id": "381",
+       "n": "Norwich City",
+       "p": 23,
+       "gd": 11,
+       "gf": 45,
+       "pts": 33
+      },
+      {
+       "id": "334",
+       "n": "QPR",
+       "p": 23,
+       "gd": 5,
+       "gf": 32,
+       "pts": 33
+      },
+      {
+       "id": "358",
+       "n": "Bolton",
+       "p": 23,
+       "gd": -5,
+       "gf": 36,
+       "pts": 33
+      },
+      {
+       "id": "385",
+       "n": "Portsmouth",
+       "p": 23,
+       "gd": -1,
+       "gf": 27,
+       "pts": 30
+      },
+      {
+       "id": "365",
+       "n": "Blackburn",
+       "p": 23,
+       "gd": -5,
+       "gf": 31,
+       "pts": 29
+      },
+      {
+       "id": "347",
+       "n": "Cardiff",
+       "p": 23,
+       "gd": -2,
+       "gf": 40,
+       "pts": 28
+      },
+      {
+       "id": "372",
+       "n": "Charlton",
+       "p": 23,
+       "gd": -8,
+       "gf": 24,
+       "pts": 28
+      },
+      {
+       "id": "391",
+       "n": "Millwall",
+       "p": 23,
+       "gd": -5,
+       "gf": 31,
+       "pts": 27
+      },
+      {
+       "id": "314",
+       "n": "Lincoln City",
+       "p": 23,
+       "gd": -15,
+       "gf": 22,
+       "pts": 22
+      },
+      {
+       "id": "395",
+       "n": "Watford",
+       "p": 23,
+       "gd": -16,
+       "gf": 26,
+       "pts": 21
+      },
+      {
+       "id": "374",
+       "n": "Derby",
+       "p": 23,
+       "gd": -17,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "333",
+       "n": "Bristol City",
+       "p": 23,
+       "gd": -21,
+       "gf": 21,
+       "pts": 20
+      },
+      {
+       "id": "379",
+       "n": "Burnley",
+       "p": 23,
+       "gd": -14,
+       "gf": 31,
+       "pts": 17
+      },
+      {
+       "id": "394",
+       "n": "Preston",
+       "p": 23,
+       "gd": -16,
+       "gf": 23,
+       "pts": 16
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "EFL Championship",
+    "headline": [
+     "6th v 12th",
+     "3 points apart"
+    ]
    }
   },
   "10": {
