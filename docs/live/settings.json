@@ -309,37 +309,41 @@
    }
   },
   "7": {
-   "league": "ncaab",
-   "event": "401911400",
-   "note": "Kentucky Wildcats vs Gardner-Webb Runnin' Bulldogs, 2026-12-29T00:00:00Z",
+   "league": "nba",
+   "event": "401910210",
+   "note": "Denver Nuggets vs Minnesota Timberwolves, 2026-12-29T03:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
    "angle": {
     "tag": "Winning run",
-    "strap": "Kentucky have won six in a row",
+    "strap": "Nuggets have won four in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "10-3",
-       "a": "4-10"
+       "h": "18-12",
+       "a": "21-12"
       },
       {
-       "k": "Conf. seed",
-       "h": "9th",
-       "a": "8th"
+       "k": "West seed",
+       "h": "7th",
+       "a": "5th"
       },
       {
        "k": "Streak",
-       "h": "W6",
-       "a": "L1"
+       "h": "W4",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "4-6"
       },
       {
        "k": "Last 5",
-       "h": "WWWWW",
-       "a": "LLLWL"
+       "h": "LWWWW",
+       "a": "LLWLL"
       }
      ]
     }
@@ -347,8 +351,8 @@
    "th": {
     "tag": "Winning run",
     "headline": [
-     "Six wins in a row",
-     "can the Gardner-Webb stop it?"
+     "Four wins in a row",
+     "can the Timberwolves stop it?"
     ]
    }
   },
