@@ -2977,3 +2977,5 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   FOR THE 08:41 RUN: end watch main 5, 6, 7 (KO 08:30), 4 (KO 08:45); stream check them.
 - 29 Dec 2026 08:42 UTC run: local main was stale (diverged) → reset to origin/main. 1b nothing due. Planner: no actions. Streamcheck main 4 Melbourne V-Wellington, 5, 6, 7 Bangladesh Federation Cup right (custom thumbnails); thumbnails all already set. End watch to 09:26: nothing ended. Live at the end: main 4, 5, 6, 7 (4 secondary). Skipped: none.
   FOR THE 09:41 RUN: end watch main 5, 6, 7 (KO 08:30), 4 (KO 08:45).
+- 29 Dec 2026 09:42 UTC run: local checkout detached → main. 1b nothing due. Planner: no actions. Streamcheck main 4 Melbourne V-Wellington, 5, 6, 7 Bangladesh Federation Cup right (custom thumbnails); thumbnails all already set. End watch to 10:32: nothing ended (no final seen for any of the four). Live at the end: main 4, 5, 6, 7 (4 secondary). Skipped: none.
+  FOR THE 10:41 RUN: end watch main 4, 5, 6, 7 (planned durations end ~10:46-11:02).
