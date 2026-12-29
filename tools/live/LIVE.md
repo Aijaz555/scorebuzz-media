@@ -2973,3 +2973,5 @@ FOR THE HOURLY MANAGER: nothing new in the steps. A slot with `sbtrk: 0` is corr
   FOR THE 06:41 RUN: board main 15 ends on its own ~07:06; 07:41 run: thumbnails + prechecks main 4, 5, 6, 7.
 - 29 Dec 2026 06:42 UTC run: 1b nothing due. Planner: no actions. Main 15 NBA board ends on its planned duration ~06:45 (stream check skipped, 3 min left). End watch idle. Scheduled: main 4 Melbourne V-Wellington (08:16), main 5, 6, 7 Bangladesh Federation Cup (08:01-08:02). Skipped: none.
   FOR THE 07:41 RUN: thumbnails + prechecks main 4, 5, 6, 7 (KO 08:30/08:45).
+- 29 Dec 2026 07:42 UTC run: 1b nothing due. Planner: no actions (cleared finished slot 15 NBA board from settings). Main 5, 6, 7 Bangladesh Federation Cup live 08:01-08:02, thumbnails 08:04 (~2 min); main 4 Melbourne V-Wellington live 08:16, thumbnail 08:19 (~3 min); workflows success. Precheck main 5, 6, 7, 4 ok (LIVE, no error, right teams; preview = thumbnail). End watch idle. Skipped: none.
+  FOR THE 08:41 RUN: end watch main 5, 6, 7 (KO 08:30), 4 (KO 08:45); stream check them.
