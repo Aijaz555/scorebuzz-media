@@ -1776,374 +1776,99 @@
    }
   },
   "10": {
-   "league": "epl",
-   "event": "401879186",
-   "note": "Tottenham Hotspur vs Brighton & Hove Albion, 2026-12-29T19:30:00Z",
+   "league": "nhl",
+   "event": "401893020",
+   "note": "Ottawa Senators vs Dallas Stars, 2026-12-30T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
    "angle": {
-    "tag": "Premier League",
-    "strap": "11th v 3rd in the Premier League",
+    "tag": "NHL",
+    "strap": "Senators 23-11-5, Stars 22-12-3",
     "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "367",
-     "a": "331",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 17,
-       "gd": 14,
-       "gf": 29,
-       "pts": 38
+       "k": "Record",
+       "h": "23-11-5",
+       "a": "22-12-3"
       },
       {
-       "id": "382",
-       "n": "Man City",
-       "p": 17,
-       "gd": 12,
-       "gf": 34,
-       "pts": 34
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "6th"
       },
       {
-       "id": "331",
-       "n": "Brighton",
-       "p": 17,
-       "gd": 25,
-       "gf": 36,
-       "pts": 33
+       "k": "Streak",
+       "h": "L1",
+       "a": "L1"
       },
       {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 17,
-       "gd": 7,
-       "gf": 24,
-       "pts": 30
+       "k": "Last 10",
+       "h": "5-3-2",
+       "a": "5-4-1"
       },
       {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 17,
-       "gd": 8,
-       "gf": 31,
-       "pts": 28
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 17,
-       "gd": 8,
-       "gf": 22,
-       "pts": 27
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 17,
-       "gd": 12,
-       "gf": 29,
-       "pts": 26
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 17,
-       "gd": 3,
-       "gf": 33,
-       "pts": 26
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 17,
-       "gd": 6,
-       "gf": 23,
-       "pts": 25
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 17,
-       "gd": 3,
-       "gf": 26,
-       "pts": 25
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 17,
-       "gd": 1,
-       "gf": 18,
-       "pts": 23
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 17,
-       "gd": -1,
-       "gf": 22,
-       "pts": 23
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 17,
-       "gd": -6,
-       "gf": 17,
-       "pts": 18
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 17,
-       "gd": -7,
-       "gf": 18,
-       "pts": 18
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 17,
-       "gd": -9,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 17,
-       "gd": -19,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 17,
-       "gd": -12,
-       "gf": 23,
-       "pts": 14
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 17,
-       "gd": -12,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 17,
-       "gd": -16,
-       "gf": 23,
-       "pts": 13
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 17,
-       "gd": -17,
-       "gf": 18,
-       "pts": 13
+       "k": "Last 5",
+       "h": "LLLWL",
+       "a": "LLWWL"
       }
-     ]
+     ],
+     "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "Premier League",
+    "tag": "NHL",
     "headline": [
-     "11th v 3rd",
-     "10 points apart"
+     "22-12-3 v 23-11-5"
     ]
    }
   },
   "11": {
-   "league": "epl",
-   "event": "401879190",
-   "note": "Hull City vs Leeds United, 2026-12-29T19:30:00Z",
+   "league": "nhl",
+   "event": "401893023",
+   "note": "Pittsburgh Penguins vs Carolina Hurricanes, 2026-12-30T00:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
    "angle": {
-    "tag": "European places",
-    "strap": "6th v 9th, 2 points apart",
+    "tag": "Season series",
+    "strap": "Season series: CAR leads series 1-0",
     "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "306",
-     "a": "357",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 17,
-       "gd": 14,
-       "gf": 29,
-       "pts": 38
+       "k": "Record",
+       "h": "15-20-3",
+       "a": "29-6-3"
       },
       {
-       "id": "382",
-       "n": "Man City",
-       "p": 17,
-       "gd": 12,
-       "gf": 34,
-       "pts": 34
+       "k": "East seed",
+       "h": "15th",
+       "a": "1st"
       },
       {
-       "id": "331",
-       "n": "Brighton",
-       "p": 17,
-       "gd": 25,
-       "gf": 36,
-       "pts": 33
+       "k": "Streak",
+       "h": "L2",
+       "a": "W2"
       },
       {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 17,
-       "gd": 7,
-       "gf": 24,
-       "pts": 30
+       "k": "Last 10",
+       "h": "5-4-1",
+       "a": "8-2-0"
       },
       {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 17,
-       "gd": 8,
-       "gf": 31,
-       "pts": 28
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 17,
-       "gd": 8,
-       "gf": 22,
-       "pts": 27
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 17,
-       "gd": 12,
-       "gf": 29,
-       "pts": 26
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 17,
-       "gd": 3,
-       "gf": 33,
-       "pts": 26
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 17,
-       "gd": 6,
-       "gf": 23,
-       "pts": 25
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 17,
-       "gd": 3,
-       "gf": 26,
-       "pts": 25
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 17,
-       "gd": 1,
-       "gf": 18,
-       "pts": 23
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 17,
-       "gd": -1,
-       "gf": 22,
-       "pts": 23
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 17,
-       "gd": -6,
-       "gf": 17,
-       "pts": 18
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 17,
-       "gd": -7,
-       "gf": 18,
-       "pts": 18
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 17,
-       "gd": -9,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 17,
-       "gd": -19,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 17,
-       "gd": -12,
-       "gf": 23,
-       "pts": 14
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 17,
-       "gd": -12,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 17,
-       "gd": -16,
-       "gf": 23,
-       "pts": 13
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 17,
-       "gd": -17,
-       "gf": 18,
-       "pts": 13
+       "k": "Last 5",
+       "h": "WLWLL",
+       "a": "LWLWW"
       }
-     ]
+     ],
+     "note": "Season series: CAR leads series 1-0"
     }
    },
    "th": {
-    "tag": "European places",
+    "tag": "Season series",
     "headline": [
-     "6th v 9th",
-     "2 points apart"
+     "Meeting two",
+     "CAR leads series 1-0"
     ]
    }
   },
@@ -4158,7 +3883,7 @@
   "37820": "7432796:1 7464352:1 7468871:1 7468872:1 7468873:1 7470050:0 7470051:1 7470052:1 7486502:1 7486503:1",
   "37821": "7341810:1",
   "37829": "7469597:1 7510521:0 7510578:0 7510579:0 7525590:0 7536848:0 7537251:0",
-  "37838": "7515250:0 7518814:0 7521399:0 7521413:0 7521864:1 7523558:1 7524237:0 7524845:0 7525685:0 7537351:1",
+  "37838": "7518814:0 7521399:0 7521413:0 7521864:1 7523558:1 7524237:0 7524845:0 7525685:0 7537350:0 7537351:1",
   "37860": "7359564:1 7359565:1 7359566:1 7359567:1 7359568:1 7359569:1 7359570:1",
   "37867": "7499460:1 7499462:1 7503168:1 7508237:1 7510640:1 7511086:1 7511087:1 7511088:1 7511089:1 7511090:1",
   "37868": "7496746:1 7499464:1 7503169:1 7503170:1 7510641:1 7511093:1 7511095:1 7511096:1 7511097:1 7511098:1",
