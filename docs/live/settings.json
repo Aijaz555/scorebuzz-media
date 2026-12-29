@@ -96,16 +96,16 @@
    }
   },
   "5": {
-   "league": "sb1070",
-   "event": "7525063",
-   "note": "ASM Oran vs Tlemcen, 2026-12-29T13:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
+   "league": "sb1275",
+   "event": "7427448",
+   "note": "Al Wehdat vs Al Jazeera Amman, 2026-12-29T16:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
    "sb": {
-    "hid": "5741",
-    "aid": "5808",
-    "fx": "4478201",
-    "lg": "Algeria Ligue 2"
+    "hid": "12205",
+    "aid": "12199",
+    "fx": "4467838",
+    "lg": "Jordan Premier League"
    }
   },
   "6": {
@@ -147,6 +147,19 @@
     "lg": "Algeria Ligue 1"
    }
   },
+  "9": {
+   "league": "sb1336",
+   "event": "7537184",
+   "note": "Bahla vs Al Msnaa, 2026-12-29T15:25:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "13818",
+    "aid": "21471",
+    "fx": "4486098",
+    "lg": "Oman Professional League"
+   }
+  },
   "10": {
    "league": "sb1193",
    "event": "7511170",
@@ -184,19 +197,6 @@
     "aid": "15015",
     "fx": "4426424",
     "lg": "Saudi First Division League"
-   }
-  },
-  "17": {
-   "league": "sb1070",
-   "event": "7525062",
-   "note": "Arba vs Sidi Benali, 2026-12-29T13:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "20681",
-    "aid": "44986",
-    "fx": "4478200",
-    "lg": "Algeria Ligue 2"
    }
   }
  },
