@@ -26,55 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "4": {
-   "league": "nhl",
-   "event": "401893018",
-   "note": "Vancouver Canucks vs Los Angeles Kings, 2026-12-29T02:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: VAN leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-30-2",
-       "a": "16-17-3"
-      },
-      {
-       "k": "West seed",
-       "h": "16th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-8-0",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWL",
-       "a": "WLLWW"
-      }
-     ],
-     "note": "Season series: VAN leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "VAN leads series 1-0"
-    ]
-   }
-  },
   "5": {
    "league": "nhl",
    "event": null,
