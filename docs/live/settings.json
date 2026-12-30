@@ -124,6 +124,55 @@
     ]
    }
   },
+  "3": {
+   "league": "nba",
+   "event": "401910219",
+   "note": "Los Angeles Lakers vs Houston Rockets, 2026-12-30T03:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Top of the West",
+    "strap": "2nd v 3rd in the West",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "24-8",
+       "a": "22-9"
+      },
+      {
+       "k": "West seed",
+       "h": "2nd",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLW",
+       "a": "WWLWL"
+      }
+     ],
+     "note": "Season series: HOU leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Top of the West",
+    "headline": [
+     "2nd v 3rd",
+     "in the West"
+    ]
+   }
+  },
   "4": {
    "league": "nhl",
    "event": "401893029",
@@ -223,45 +272,41 @@
    }
   },
   "6": {
-   "league": "pwhl",
-   "event": "401935224",
-   "note": "Montréal Victoire vs Hamilton Havoc, 2026-12-30T00:00:00Z",
+   "league": "ncaab",
+   "event": "401921190",
+   "note": "Michigan State Spartans vs Pennsylvania Quakers, 2026-12-30T01:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
    "angle": {
-    "tag": "Top of the East",
-    "strap": "0th v 0th in the East",
+    "tag": "Winning run",
+    "strap": "Michigan State have won eight in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "",
-       "a": ""
+       "h": "12-1",
+       "a": "10-4"
       },
       {
-       "k": "East seed",
-       "h": "0th",
-       "a": "0th"
+       "k": "Conf. seed",
+       "h": "4th",
+       "a": "2nd"
       },
       {
        "k": "Streak",
-       "h": "L3",
-       "a": "L1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLLL",
-       "a": "LLLWL"
+       "h": "W8",
+       "a": "W6"
       }
      ]
     }
    },
    "th": {
-    "tag": "Top of the East",
+    "tag": "Winning run",
     "headline": [
-     "0th v 0th",
-     "in the East"
+     "Eight wins in a row",
+     "can the Pennsylvania stop it?"
     ]
    }
   },
@@ -366,99 +411,51 @@
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "10": {
-   "league": "nhl",
-   "event": "401893020",
-   "note": "Ottawa Senators vs Dallas Stars, 2026-12-30T00:00:00Z",
+   "league": "nba",
+   "event": "401910218",
+   "note": "Sacramento Kings vs Philadelphia 76ers, 2026-12-30T03:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "angle": {
-    "tag": "NHL",
-    "strap": "Senators 23-11-5, Stars 22-12-3",
+    "tag": "Losing run",
+    "strap": "Kings have lost four in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "23-11-5",
-       "a": "22-12-3"
+       "h": "4-26",
+       "a": "21-11"
       },
       {
        "k": "Conf. seed",
-       "h": "3rd",
-       "a": "6th"
+       "h": "15th",
+       "a": "2nd"
       },
       {
        "k": "Streak",
-       "h": "L1",
-       "a": "L1"
+       "h": "L4",
+       "a": "W2"
       },
       {
        "k": "Last 10",
-       "h": "5-3-2",
-       "a": "5-4-1"
+       "h": "2-8",
+       "a": "4-6"
       },
       {
        "k": "Last 5",
-       "h": "LLLWL",
-       "a": "LLWWL"
+       "h": "WLLLL",
+       "a": "WLLWW"
       }
      ],
      "note": "Season series: first meeting"
     }
    },
    "th": {
-    "tag": "NHL",
+    "tag": "Losing run",
     "headline": [
-     "22-12-3 v 23-11-5"
-    ]
-   }
-  },
-  "11": {
-   "league": "nhl",
-   "event": "401893023",
-   "note": "Pittsburgh Penguins vs Carolina Hurricanes, 2026-12-30T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: CAR leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-20-3",
-       "a": "29-6-3"
-      },
-      {
-       "k": "East seed",
-       "h": "15th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-4-1",
-       "a": "8-2-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLL",
-       "a": "LWLWW"
-      }
-     ],
-     "note": "Season series: CAR leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "CAR leads series 1-0"
+     "Four defeats in a row",
+     "can the Kings end it?"
     ]
    }
   },
