@@ -508,55 +508,6 @@
     ]
    }
   },
-  "13": {
-   "league": "nhl",
-   "event": "401893019",
-   "note": "Montreal Canadiens vs Columbus Blue Jackets, 2026-12-30T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: Series tied 1-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "20-12-8",
-       "a": "18-18-2"
-      },
-      {
-       "k": "East seed",
-       "h": "5th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-2-3",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWW",
-       "a": "WWWLL"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting three",
-     "tied 1-1"
-    ]
-   }
-  },
   "14": {
    "league": "ncaaf",
    "event": "401874426",
@@ -739,6 +690,55 @@
     "headline": [
      "Four wins in a row",
      "can the Heat stop it?"
+    ]
+   }
+  },
+  "20": {
+   "league": "nba",
+   "event": "401910217",
+   "note": "Portland Trail Blazers vs Brooklyn Nets, 2026-12-30T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Trail Blazers have lost four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "17-15",
+       "a": "12-20"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "9th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "L4",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-8",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLL",
+       "a": "WWLWL"
+      }
+     ],
+     "note": "Season series: BKN leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Four defeats in a row",
+     "can the Trail Blazers end it?"
     ]
    }
   }
