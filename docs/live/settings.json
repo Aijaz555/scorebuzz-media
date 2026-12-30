@@ -667,50 +667,6 @@
     ]
    }
   },
-  "17": {
-   "league": "nba",
-   "event": "401910214",
-   "note": "Dallas Mavericks vs Miami Heat, 2026-12-30T01:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Mavericks have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-11",
-       "a": "20-12"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "6th",
-       "a": "3rd"
-      },
-      {
-       "k": "Streak",
-       "h": "W4",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "7-3",
-       "a": "6-4"
-      }
-     ],
-     "note": "Season series: DAL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Heat stop it?"
-    ]
-   }
-  },
   "20": {
    "league": "nba",
    "event": "401910217",
