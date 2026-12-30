@@ -117,6 +117,50 @@
     "lg": "Algeria Ligue 1"
    }
   },
+  "8": {
+   "league": "ncaab",
+   "event": "401926066",
+   "note": "Nebraska Cornhuskers vs New Haven Chargers, 2026-12-30T19:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Nebraska have won five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-1",
+       "a": "6-8"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "11th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "W5",
+       "a": "L3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LWLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Five wins in a row",
+     "can the New Haven stop it?"
+    ]
+   }
+  },
   "9": {
    "league": "sb2479",
    "event": "7537572",
@@ -128,19 +172,6 @@
     "aid": "21657",
     "fx": "4421508",
     "lg": "Tanzanian Premier League"
-   }
-  },
-  "11": {
-   "league": "sb1367",
-   "event": "7511166",
-   "note": "Al Adalah vs Al Zulfi, 2026-12-30T14:40:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "14989",
-    "aid": "23306",
-    "fx": "4426427",
-    "lg": "Saudi First Division League"
    }
   },
   "12": {
@@ -211,19 +242,6 @@
     "aid": "17248",
     "fx": "4461358",
     "lg": "UAE Pro League"
-   }
-  },
-  "17": {
-   "league": "sb1155",
-   "event": "7456536",
-   "note": "Bamenda vs Victoria United, 2026-12-30T14:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "7885",
-    "aid": "42402",
-    "fx": "4464176",
-    "lg": "Cameroon Elite One"
    }
   },
   "20": {
@@ -1248,7 +1266,7 @@
   "1452": "7431701:1 7431702:1 7431703:1 7431704:1 7431705:1 7431706:1 7432616:1 7469851:1 7469852:1 7469853:1",
   "1455": "7499512:0 7504617:1 7504618:1 7510896:0 7510897:1 7510899:1 7511196:1 7511197:1 7511198:1 7511199:1",
   "1511": "7372109:0 7373525:0 7373526:0 7394100:0 7397295:0 7397296:0 7398217:0 7398218:0 7428685:0",
-  "1534": "7511217:1 7511302:0 7511867:0 7515250:0 7518814:0 7521399:0 7521864:1 7523558:1 7524237:0 7524845:0",
+  "1534": "7515250:0 7518814:0 7521399:0 7521864:1 7523558:1 7524237:0 7524771:0 7524845:0 7537486:0 7537694:0",
   "1535": "7469597:0 7525590:0",
   "1656": "7371451:1 7371452:1",
   "1671": "7359426:1",
