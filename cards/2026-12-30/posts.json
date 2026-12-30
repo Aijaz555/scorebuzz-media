@@ -1,0 +1,331 @@
+[
+ {
+  "id": "01-hull-leeds",
+  "time": "2026-12-30T12:00:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · YORKSHIRE DERBY",
+  "venue": "The MKM Stadium",
+  "kind": "score",
+  "home": "Hull City",
+  "homeScore": 0,
+  "away": "Leeds United",
+  "awayScore": 5,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+  "headline": "Leeds run riot in Hull and go fourth",
+  "sub": "Calvert-Lewin (pen), Justin, Elvedi, then a late Stach double. Hull's unbeaten home record is gone.",
+  "caption": "🤯 Leeds 5, Hull 0. In Hull.\n\nDominic Calvert-Lewin scored a 5th-minute penalty, James Justin and Nico Elvedi made it 3-0 before half-time, and Anton Stach added two late goals. Sean Longstaff set up two of them. Hull's long unbeaten home record is over, and Leeds are up to fourth on 30 points.\n\nCan Leeds stay in the top four? 👇\n\n#LUFC #Leeds #HullCity #PremierLeague"
+ },
+ {
+  "id": "02-spurs-brighton",
+  "time": "2026-12-30T12:55:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · MATCHWEEK 18",
+  "venue": "Tottenham Hotspur Stadium",
+  "kind": "score",
+  "home": "Tottenham",
+  "homeScore": 1,
+  "away": "Brighton",
+  "awayScore": 1,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+  "headline": "Marmoush answers De Zerbi, Kostoulas hits 10",
+  "sub": "Dropped last game, Marmoush scored after 4 minutes. Spurs: 7 home league games unbeaten, a stadium record.",
+  "caption": "🗣️ Publicly criticised by his manager. Back in the team. Scores after four minutes.\n\nOmar Marmoush put Spurs ahead against Brighton with only his second Tottenham goal, before Charalampos Kostoulas levelled for his 10th of the season. Marmoush and Pedro Porro both hit the woodwork after the break. It finished 1-1: Spurs are now seven Premier League home games unbeaten, their longest run at Tottenham Hotspur Stadium, and Brighton stay third.\n\nWas De Zerbi right to call him out? 👇\n\n#COYS #Spurs #BHAFC #PremierLeague"
+ },
+ {
+  "id": "04-everton-city",
+  "time": "2026-12-30T14:45:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · MATCHWEEK 18",
+  "venue": "Hill Dickinson Stadium",
+  "kind": "score",
+  "home": "Everton",
+  "homeScore": 0,
+  "away": "Man City",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+  "headline": "City miss their chance. Haaland's streak ends.",
+  "sub": "Two shots on target. Donnarumma dropped for Rulli's league debut. City 35 pts, Arsenal 38 with a game in hand.",
+  "caption": "😶 Manchester City could have cut Arsenal's lead to one point. They managed two shots on target.\n\nEverton held City 0-0 at Hill Dickinson Stadium, ending Erling Haaland's seven-match scoring streak. Enzo Maresca benched Gianluigi Donnarumma and handed Gerónimo Rulli his Premier League debut. Everton are still without a league win in eight, but this one felt like a point gained.\n\nIs the title race slipping away from City? 👇\n\n#ManCity #EFC #Haaland #PremierLeague"
+ },
+ {
+  "id": "05-flames-66",
+  "time": "2026-12-30T15:40:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "label": "NHL · NEW RECORD",
+  "kind": "headline",
+  "headline": "66 in a row: the Flames' crazy record",
+  "sub": "An NHL record, passing the Rangers' 65 (2011-14). The run began on 16 Dec 2023.",
+  "stat": [
+   "66",
+   "straight wins when scoring 4+"
+  ],
+  "caption": "🔥 Score four, win. Every time, for three years.\n\nThe Calgary Flames beat San Jose 5-1 on Tuesday (Matt Coronato scored twice) for their 66th straight win when scoring four or more goals. That's a new NHL record, passing the New York Rangers' 65 from 2011 to 2014. The run started on 16 December 2023 with a 4-2 win over Tampa Bay. The win also ended the Sharks' seven-game winning streak.\n\nWhich team will finally break it? 👇\n\n#Flames #NHL #Calgary #NHLRecords"
+ },
+ {
+  "id": "07-fulham-arsenal",
+  "time": "2026-12-30T17:30:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · TONIGHT 7:30PM GMT / 2:30PM ET",
+  "venue": "Craven Cottage",
+  "kind": "score",
+  "home": "Fulham",
+  "homeScore": "18th",
+  "away": "Arsenal",
+  "awayScore": "1st",
+  "status": "13 PTS v 38 PTS",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "headline": "Win and Arsenal go six clear",
+  "sub": "City were held at Everton. Fulham are in the bottom three, level with Palace and Ipswich on 13.",
+  "caption": "🔴 Man City slipped. Now it's Arsenal's turn.\n\nThe leaders (38 pts) go to Craven Cottage tonight, 7:30pm GMT / 2:30pm ET, three points clear of City, who drew 0-0 at Everton. A win puts Arsenal six clear. Fulham are 18th on 13 points, level with Crystal Palace and Ipswich.\n\nYour prediction for Fulham v Arsenal? 👇\n\n#Arsenal #FFC #FULARS #PremierLeague"
+ },
+ {
+  "id": "08-bowl-day",
+  "time": "2026-12-30T18:25:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "label": "COLLEGE FOOTBALL · WEDNESDAY",
+  "kind": "list",
+  "headline": "Bowl Wednesday, plus a CFP quarterfinal",
+  "rows": [
+   [
+    "Gator Bowl",
+    "Louisville v Auburn",
+    "11:30am ET"
+   ],
+   [
+    "Music City Bowl",
+    "Penn State v Kentucky",
+    "3pm ET"
+   ],
+   [
+    "Fiesta Bowl · CFP QF",
+    "Miami v Utah",
+    "7:30pm ET"
+   ]
+  ],
+  "sub": "Utah are 13-0. Miami are 12-2. The winner is in the CFP semifinals.",
+  "caption": "🏈 Three bowl games today, and the night cap is a College Football Playoff quarterfinal.\n\nTaxSlayer Gator Bowl: Louisville v Auburn, 11:30am ET\nMusic City Bowl: Penn State v Kentucky, 3pm ET\nFiesta Bowl (CFP quarterfinal): Miami (12-2) v unbeaten Utah (13-0), 7:30pm ET\n\nCan anyone stop Utah? 👇\n\n#CollegeFootball #CFP #FiestaBowl #BowlSeason"
+ },
+ {
+  "id": "10-villa-liverpool",
+  "time": "2026-12-30T20:15:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · TONIGHT 8:15PM GMT / 3:15PM ET",
+  "venue": "Villa Park",
+  "kind": "score",
+  "home": "Aston Villa",
+  "homeScore": "6th",
+  "away": "Liverpool",
+  "awayScore": "5th",
+  "status": "28 PTS v 30 PTS",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "headline": "Fifth v sixth, and fourth place is up for grabs",
+  "sub": "Leeds jumped to 4th (30 pts) last night. A win tonight takes either side above them.",
+  "caption": "⚔️ The big one tonight: Aston Villa v Liverpool, 8:15pm GMT / 3:15pm ET.\n\nLiverpool are fifth on 30 points, Villa sixth on 28, both with 17 games played. Leeds moved into fourth (30 points, 18 played) with their 5-0 win at Hull, so the winner at Villa Park goes above them.\n\nWho takes it? 👇\n\n#AVFC #LFC #AVLLIV #PremierLeague"
+ },
+ {
+  "id": "11-sga-40",
+  "time": "2026-12-30T21:10:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · TUESDAY",
+  "venue": "Paycom Center",
+  "kind": "score",
+  "home": "Thunder",
+  "homeScore": 116,
+  "away": "Bucks",
+  "awayScore": 104,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+  "headline": "SGA's back: 40 points on 17-of-25",
+  "sub": "3-for-3 from deep in his return from a sprained ankle. OKC have won 4 straight. Milwaukee have lost 11 in a row (5-29).",
+  "caption": "🔥 One game off with a sprained ankle. Then 40 points.\n\nShai Gilgeous-Alexander went 17 of 25 from the field and 3 for 3 from three as the Thunder beat the Bucks 116-104. OKC have won four straight and eight of their last 10. Milwaukee have now lost 11 in a row and are 5-29.\n\nIs SGA the best scorer in the league right now? 👇\n\n#ThunderUp #SGA #Bucks #NBA"
+ },
+ {
+  "id": "13-pl-bottom",
+  "time": "2026-12-30T23:00:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · THE BOTTOM FIVE",
+  "kind": "list",
+  "headline": "Three points cover the bottom five. All play tonight.",
+  "rows": [
+   [
+    "16 Coventry",
+    "v Brentford (H)",
+    "16"
+   ],
+   [
+    "17 Man United",
+    "v Sunderland (H)",
+    "14"
+   ],
+   [
+    "18 Fulham",
+    "v Arsenal (H)",
+    "13"
+   ],
+   [
+    "19 Crystal Palace",
+    "v Bournemouth (H)",
+    "13"
+   ],
+   [
+    "20 Ipswich",
+    "v Chelsea (H)",
+    "13"
+   ]
+  ],
+  "sub": "All five are at home tonight. Kick-offs 7:30pm GMT (Ipswich 8:15pm).",
+  "caption": "😬 The relegation scrap is tight: three points cover the bottom five.\n\nCoventry (16), Man United (14), Fulham, Crystal Palace and Ipswich (13 each) are all at home tonight: Brentford, Sunderland, Arsenal, Bournemouth and Chelsea are the visitors. Kick-off 7:30pm GMT / 2:30pm ET, Ipswich v Chelsea 8:15pm GMT.\n\nWho's in the bottom three by midnight? 👇\n\n#PremierLeague #MUFC #CPFC #ITFC"
+ },
+ {
+  "id": "15-flagg-39",
+  "time": "2026-12-31T00:50:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · TUESDAY",
+  "venue": "American Airlines Center",
+  "kind": "score",
+  "home": "Mavericks",
+  "homeScore": 115,
+  "away": "Heat",
+  "awayScore": 99,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+  "headline": "Cooper Flagg: 39 points, 11 rebounds, 10 assists",
+  "sub": "His second career triple-double, despite hurting his right arm late on. Dallas have won five straight.",
+  "caption": "🦄 Cooper Flagg went 39-11-10, and played through a hurt arm to get there.\n\nThe reigning Rookie of the Year posted his second career triple-double as Dallas beat Miami 115-99. The Mavs let most of a 26-point lead slip in the second half before closing it out, and have now won five in a row (20-11).\n\nHow good can Flagg get? 👇\n\n#MFFL #CooperFlagg #Mavericks #NBA"
+ },
+ {
+  "id": "17-celtics-13",
+  "time": "2026-12-31T02:40:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · TONIGHT 8PM ET",
+  "kind": "headline",
+  "headline": "Celtics go for 13 straight in Chicago",
+  "sub": "Boston lead the East. Chicago (13-19) lost 112-111 in Atlanta last night, on a back-to-back.",
+  "caption": "☘️ 12 wins in a row. Number 13 tonight?\n\nThe Celtics (24-8, first in the East) visit the Bulls at 8pm ET. Chicago are on a back-to-back after losing 112-111 in Atlanta last night, when Nickeil Alexander-Walker scored 17 in the fourth quarter.\n\nDoes the streak reach 13? 👇\n\n#Celtics #Bulls #BleedGreen #NBA",
+  "stat": [
+   "12",
+   "straight wins · Boston 24-8"
+  ]
+ },
+ {
+  "id": "18-fiesta-bowl",
+  "time": "2026-12-31T03:35:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "label": "CFP QUARTERFINAL · FIESTA BOWL · 7:30PM ET",
+  "kind": "headline",
+  "headline": "Unbeaten Utah v Miami: winner reaches the CFP semis",
+  "sub": "Fiesta Bowl, State Farm Stadium, Glendale, Arizona. Kick-off 7:30pm ET.",
+  "caption": "🏈 13-0 Utah v 12-2 Miami, tonight at 7:30pm ET.\n\nThe Fiesta Bowl at State Farm Stadium in Glendale is a College Football Playoff quarterfinal: win and you're in the semifinals. Utah haven't lost all season; Miami have lost twice.\n\nWho wins it? 👇\n\n#CFP #FiestaBowl #GoUtes #MiamiHurricanes",
+  "stat": [
+   "13-0",
+   "Utah's record · Miami 12-2"
+  ]
+ },
+ {
+  "id": "20-bengals-clinch",
+  "time": "2026-12-31T05:25:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "label": "NFL · WEEK 17 · THURSDAY 8:15PM ET",
+  "kind": "list",
+  "headline": "Beat the Ravens and the Bengals win the AFC North",
+  "rows": [
+   [
+    "Bengals",
+    "W-L",
+    "10-5"
+   ],
+   [
+    "Steelers",
+    "W-L-T",
+    "8-6-1"
+   ],
+   [
+    "Browns",
+    "W-L",
+    "8-7"
+   ],
+   [
+    "Ravens (out)",
+    "W-L-T",
+    "5-9-1"
+   ]
+  ],
+  "sub": "Ravens at Bengals, New Year's Eve, 8:15pm ET. Baltimore are already eliminated.",
+  "caption": "🐯 One win from the AFC North title.\n\nThe Bengals (10-5) host the already-eliminated Ravens (5-9-1) on New Year's Eve, 8:15pm ET. A Cincinnati win would put them out of reach of the Steelers (8-6-1) and Browns (8-7) with a week to spare.\n\nDo the Bengals get it done? 👇\n\n#Bengals #RuleTheJungle #Ravens #NFL"
+ },
+ {
+  "id": "22-spurs-wemby",
+  "time": "2026-12-31T07:15:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · TUESDAY",
+  "venue": "FedExForum",
+  "kind": "score",
+  "home": "Grizzlies",
+  "homeScore": 104,
+  "away": "Spurs",
+  "awayScore": 123,
+  "status": "FINAL",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+  "headline": "Wemby back: 25 points, 9 rebounds, 7 blocks",
+  "sub": "Memphis shot 35%. Six straight wins for San Antonio, the NBA's best team at 29-6.",
+  "caption": "🚫 Victor Wembanyama missed one game with an ankle sprain. Memphis wish he'd missed two.\n\nWemby had 25 points, nine rebounds and seven blocks as the Spurs won 123-104 in Memphis, who shot 35% (22% in the first half). Dylan Harper added 20, Stephon Castle 19. That's six straight wins and an NBA-best 29-6 record.\n\nAre the Spurs the favourites now? 👇\n\n#PorVida #Spurs #Wembanyama #NBA"
+ },
+ {
+  "id": "23-ufc-2027",
+  "time": "2026-12-31T09:05:00",
+  "sport": "mma",
+  "league": "ufc",
+  "label": "UFC · FIRST FOUR EVENTS OF 2027",
+  "kind": "list",
+  "headline": "UFC's 2027 starts here",
+  "rows": [
+   [
+    "16 Jan · Dallas",
+    "Rodriguez v Garcia",
+    ""
+   ],
+   [
+    "23 Jan · Las Vegas",
+    "Bonfim v Brady",
+    ""
+   ],
+   [
+    "30 Jan · Toronto",
+    "Van v Kape",
+    "TITLE"
+   ],
+   [
+    "6 Feb · Sydney",
+    "Salkilld v Saint Denis",
+    ""
+   ]
+  ],
+  "sub": "Main events of the first four cards. Toronto's is for a world title.",
+  "caption": "🥊 The UFC's first four main events of 2027 are set.\n\n16 Jan, Dallas: Yair Rodriguez v Steve Garcia\n23 Jan, Las Vegas: Gabriel Bonfim v Sean Brady\n30 Jan, Toronto: Van v Kape, for a world title\n6 Feb, Sydney: Quillan Salkilld v Saint Denis\n\nWhich one are you watching? 👇\n\n#UFC #MMA #UFCToronto #UFCDallas"
+ }
+]
