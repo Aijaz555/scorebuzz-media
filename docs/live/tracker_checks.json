@@ -2959,36 +2959,6 @@
   "reason": "ok (contrast 84)",
   "at": "2026-12-30T04:53:25+00:00"
  },
- "401910219": {
-  "slot": "3",
-  "league": "nba",
-  "game": "Lakers v Rockets",
-  "url": "https://scorebuzz.net/basketball/nba/lakers-vs-rockets-401910219/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 75)",
-  "at": "2026-12-30T04:53:30+00:00"
- },
- "401893029": {
-  "slot": "4",
-  "league": "nhl",
-  "game": "Ducks v Maple Leafs",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/ducks-vs-maple-leafs-401893029/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 69)",
-  "at": "2026-12-30T04:53:34+00:00"
- },
- "401910218": {
-  "slot": "10",
-  "league": "nba",
-  "game": "Kings v 76ers",
-  "url": "https://scorebuzz.net/basketball/nba/kings-vs-76ers-401910218/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 81)",
-  "at": "2026-12-30T04:53:38+00:00"
- },
  "401910217": {
   "slot": "20",
   "league": "nba",
@@ -2998,5 +2968,35 @@
   "status": "ok",
   "reason": "ok (contrast 73)",
   "at": "2026-12-30T04:53:41+00:00"
+ },
+ "401910219": {
+  "slot": "3",
+  "league": "nba",
+  "game": "Lakers v Rockets",
+  "url": "https://scorebuzz.net/basketball/nba/lakers-vs-rockets-401910219/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 75)",
+  "at": "2026-12-30T05:26:00+00:00"
+ },
+ "401893029": {
+  "slot": "4",
+  "league": "nhl",
+  "game": "Ducks v Maple Leafs",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/ducks-vs-maple-leafs-401893029/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 86)",
+  "at": "2026-12-30T05:26:05+00:00"
+ },
+ "401910218": {
+  "slot": "10",
+  "league": "nba",
+  "game": "Kings v 76ers",
+  "url": "https://scorebuzz.net/basketball/nba/kings-vs-76ers-401910218/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 81)",
+  "at": "2026-12-30T05:26:09+00:00"
  }
 }
