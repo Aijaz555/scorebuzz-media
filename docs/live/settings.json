@@ -532,6 +532,15 @@
     ]
    }
   },
+  "7": {
+   "league": "nba",
+   "event": null,
+   "multi": "nba",
+   "board": "nba",
+   "boardRank": "nba",
+   "note": "NBA all games, Wednesday, December 30",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
   "8": {
    "league": "ncaab",
    "event": "401921892",
@@ -587,6 +596,147 @@
     "aid": "14462",
     "fx": "4395190",
     "lg": "Liga Portugal 2"
+   }
+  },
+  "10": {
+   "league": "nhl",
+   "event": "401893032",
+   "note": "Boston Bruins vs Edmonton Oilers, 2026-12-31T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Bruins 21-17-1, Oilers 28-9-4",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "21-17-1",
+       "a": "28-9-4"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "10th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6-0",
+       "a": "8-2-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWW",
+       "a": "WWWWL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "28-9-4 v 21-17-1"
+    ]
+   }
+  },
+  "11": {
+   "league": "ncaaf",
+   "event": "401874299",
+   "note": "Utah Utes vs Miami Hurricanes, 2026-12-31T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Utah have won 13 in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-0",
+       "a": "12-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "W13",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "WWWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "13 wins in a row",
+     "can the Miami stop it?"
+    ]
+   }
+  },
+  "12": {
+   "league": "nba",
+   "event": "401910221",
+   "note": "Toronto Raptors vs Washington Wizards, 2026-12-31T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: WSH leads series 2-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "13-19",
+       "a": "12-21"
+      },
+      {
+       "k": "East seed",
+       "h": "11th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-6",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLW",
+       "a": "LWLWL"
+      }
+     ],
+     "note": "Season series: WSH leads series 2-1"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting four",
+     "WSH leads series 2-1"
+    ]
    }
   },
   "14": {
@@ -821,19 +971,6 @@
      "21-15-0 v 19-13-7",
      "11th v 8th in the East"
     ]
-   }
-  },
-  "20": {
-   "league": "sb1313",
-   "event": "7399163",
-   "note": "Berkane vs FUS Rabat, 2026-12-30T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "13127",
-    "aid": "13106",
-    "fx": "4475841",
-    "lg": "Morocco Botola Pro"
    }
   }
  },
@@ -1975,7 +2112,7 @@
   "37820": "7432796:1 7464352:1 7468871:1 7468872:1 7468873:1 7470050:0 7470051:1 7470052:1 7486502:1 7486503:1",
   "37821": "7341810:1",
   "37829": "7469597:1 7510521:0 7510578:0 7510579:0 7525590:0 7536848:0 7536954:1 7537251:0",
-  "37838": "7537350:0 7537351:1 7537353:1 7537484:0 7537485:0 7537486:0 7537667:0 7537691:0 7537692:0 7537694:0",
+  "37838": "7537350:0 7537351:1 7537353:1 7537484:0 7537485:0 7537486:0 7537667:0 7537691:0 7537692:1 7537694:0",
   "37860": "7359564:1 7359565:1 7359566:1 7359567:1 7359568:1 7359569:1 7359570:1",
   "37867": "7499460:1 7499462:1 7503168:1 7508237:1 7510640:1 7511086:1 7511087:1 7511088:1 7511089:1 7511090:1",
   "37868": "7496746:1 7499464:1 7503169:1 7503170:1 7510641:1 7511093:1 7511095:1 7511096:1 7511097:1 7511098:1",
