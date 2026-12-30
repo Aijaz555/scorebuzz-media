@@ -26,55 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "2": {
-   "league": "nhl",
-   "event": "401893028",
-   "note": "Seattle Kraken vs Philadelphia Flyers, 2026-12-30T02:40:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Kraken have lost four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-14-7",
-       "a": "15-18-7"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "12th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "L4",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-3-5",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLL",
-       "a": "WWWLL"
-      }
-     ],
-     "note": "Season series: SEA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Four defeats in a row",
-     "can the Kraken end it?"
-    ]
-   }
-  },
   "3": {
    "league": "nba",
    "event": "401910219",
