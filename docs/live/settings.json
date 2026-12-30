@@ -310,13 +310,13 @@
   },
   "6": {
    "league": "ncaab",
-   "event": "401921190",
-   "note": "Michigan State Spartans vs Pennsylvania Quakers, 2026-12-30T01:00:00Z",
+   "event": "401926140",
+   "note": "UCLA Bruins vs San Diego State Aztecs, 2026-12-30T03:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
    "sbtrk": 0,
    "angle": {
     "tag": "Winning run",
-    "strap": "Michigan State have won eight in a row",
+    "strap": "UCLA have won six in a row",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
@@ -324,17 +324,22 @@
       {
        "k": "Record",
        "h": "12-1",
-       "a": "10-4"
+       "a": "10-2"
       },
       {
        "k": "Conf. seed",
-       "h": "4th",
-       "a": "2nd"
+       "h": "5th",
+       "a": "4th"
       },
       {
        "k": "Streak",
-       "h": "W8",
-       "a": "W6"
+       "h": "W6",
+       "a": "W4"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LWWWW"
       }
      ]
     }
@@ -342,8 +347,8 @@
    "th": {
     "tag": "Winning run",
     "headline": [
-     "Eight wins in a row",
-     "can the Pennsylvania stop it?"
+     "Six wins in a row",
+     "can the San Diego State stop it?"
     ]
    }
   },
