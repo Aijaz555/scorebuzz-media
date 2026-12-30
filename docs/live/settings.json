@@ -78,6 +78,235 @@
     "lg": "Morocco Botola Pro"
    }
   },
+  "5": {
+   "league": "epl",
+   "event": "401879194",
+   "note": "Aston Villa vs Liverpool, 2026-12-30T20:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "angle": {
+    "tag": "European places",
+    "strap": "5th v 6th, 2 points apart",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "362",
+     "a": "364",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 17,
+       "gd": 14,
+       "gf": 29,
+       "pts": 38
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 18,
+       "gd": 12,
+       "gf": 34,
+       "pts": 35
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 18,
+       "gd": 25,
+       "gf": 37,
+       "pts": 34
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 18,
+       "gd": 13,
+       "gf": 27,
+       "pts": 30
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 17,
+       "gd": 7,
+       "gf": 24,
+       "pts": 30
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 17,
+       "gd": 8,
+       "gf": 31,
+       "pts": 28
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 17,
+       "gd": 12,
+       "gf": 29,
+       "pts": 26
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 17,
+       "gd": 3,
+       "gf": 33,
+       "pts": 26
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 17,
+       "gd": 3,
+       "gf": 26,
+       "pts": 25
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 18,
+       "gd": 1,
+       "gf": 23,
+       "pts": 25
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 18,
+       "gd": 1,
+       "gf": 19,
+       "pts": 24
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 17,
+       "gd": -1,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 18,
+       "gd": -7,
+       "gf": 18,
+       "pts": 19
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 17,
+       "gd": -6,
+       "gf": 17,
+       "pts": 18
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 17,
+       "gd": -9,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 17,
+       "gd": -19,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 17,
+       "gd": -12,
+       "gf": 23,
+       "pts": 14
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 17,
+       "gd": -12,
+       "gf": 15,
+       "pts": 13
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 17,
+       "gd": -16,
+       "gf": 23,
+       "pts": 13
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 17,
+       "gd": -17,
+       "gf": 18,
+       "pts": 13
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "European places",
+    "headline": [
+     "5th v 6th",
+     "2 points apart"
+    ]
+   }
+  },
+  "6": {
+   "league": "ncaaf",
+   "event": "401874428",
+   "note": "Kentucky Wildcats vs Penn State Nittany Lions, 2026-12-30T20:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "NCAAF",
+    "strap": "Kentucky 8-4, Penn State 7-5",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-4",
+       "a": "7-5"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "8th",
+       "a": "11th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLW",
+       "a": "WWWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NCAAF",
+    "headline": [
+     "7-5 v 8-4"
+    ]
+   }
+  },
   "7": {
    "league": "sb1068",
    "event": "7365121",
@@ -750,32 +979,6 @@
     ]
    }
   },
-  "14": {
-   "league": "sb2024",
-   "event": "7525581",
-   "note": "Al Quwa Al Jawiya vs Al Golan, 2026-12-30T16:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "11510",
-    "aid": "45011",
-    "fx": "4447022",
-    "lg": "Iraq Stars League"
-   }
-  },
-  "15": {
-   "league": "sb1431",
-   "event": "7268064",
-   "note": "Al Jazira vs Bani Yas, 2026-12-30T15:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "17237",
-    "aid": "17248",
-    "fx": "4461358",
-    "lg": "UAE Pro League"
-   }
-  },
   "16": {
    "league": "epl",
    "event": "401878730",
@@ -959,6 +1162,192 @@
     "headline": [
      "16th v 7th",
      "10 points apart"
+    ]
+   }
+  },
+  "17": {
+   "league": "epl",
+   "event": "401879189",
+   "note": "Ipswich Town vs Chelsea, 2026-12-30T20:15:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "angle": {
+    "tag": "Relegation fight",
+    "strap": "Ipswich can leave the bottom three with a win",
+    "mod": {
+     "type": "table",
+     "title": "Premier League · as it stands",
+     "h": "373",
+     "a": "363",
+     "rows": [
+      {
+       "id": "359",
+       "n": "Arsenal",
+       "p": 17,
+       "gd": 14,
+       "gf": 29,
+       "pts": 38
+      },
+      {
+       "id": "382",
+       "n": "Man City",
+       "p": 18,
+       "gd": 12,
+       "gf": 34,
+       "pts": 35
+      },
+      {
+       "id": "331",
+       "n": "Brighton",
+       "p": 18,
+       "gd": 25,
+       "gf": 37,
+       "pts": 34
+      },
+      {
+       "id": "357",
+       "n": "Leeds",
+       "p": 18,
+       "gd": 13,
+       "gf": 27,
+       "pts": 30
+      },
+      {
+       "id": "364",
+       "n": "Liverpool",
+       "p": 17,
+       "gd": 7,
+       "gf": 24,
+       "pts": 30
+      },
+      {
+       "id": "362",
+       "n": "Aston Villa",
+       "p": 17,
+       "gd": 8,
+       "gf": 31,
+       "pts": 28
+      },
+      {
+       "id": "337",
+       "n": "Brentford",
+       "p": 17,
+       "gd": 12,
+       "gf": 29,
+       "pts": 26
+      },
+      {
+       "id": "363",
+       "n": "Chelsea",
+       "p": 17,
+       "gd": 3,
+       "gf": 33,
+       "pts": 26
+      },
+      {
+       "id": "361",
+       "n": "Newcastle",
+       "p": 17,
+       "gd": 3,
+       "gf": 26,
+       "pts": 25
+      },
+      {
+       "id": "306",
+       "n": "Hull",
+       "p": 18,
+       "gd": 1,
+       "gf": 23,
+       "pts": 25
+      },
+      {
+       "id": "367",
+       "n": "Spurs",
+       "p": 18,
+       "gd": 1,
+       "gf": 19,
+       "pts": 24
+      },
+      {
+       "id": "349",
+       "n": "Bournemouth",
+       "p": 17,
+       "gd": -1,
+       "gf": 22,
+       "pts": 23
+      },
+      {
+       "id": "368",
+       "n": "Everton",
+       "p": 18,
+       "gd": -7,
+       "gf": 18,
+       "pts": 19
+      },
+      {
+       "id": "393",
+       "n": "Nottm Forest",
+       "p": 17,
+       "gd": -6,
+       "gf": 17,
+       "pts": 18
+      },
+      {
+       "id": "366",
+       "n": "Sunderland",
+       "p": 17,
+       "gd": -9,
+       "gf": 16,
+       "pts": 17
+      },
+      {
+       "id": "388",
+       "n": "Coventry",
+       "p": 17,
+       "gd": -19,
+       "gf": 18,
+       "pts": 16
+      },
+      {
+       "id": "360",
+       "n": "Man Utd",
+       "p": 17,
+       "gd": -12,
+       "gf": 23,
+       "pts": 14
+      },
+      {
+       "id": "370",
+       "n": "Fulham",
+       "p": 17,
+       "gd": -12,
+       "gf": 15,
+       "pts": 13
+      },
+      {
+       "id": "384",
+       "n": "C Palace",
+       "p": 17,
+       "gd": -16,
+       "gf": 23,
+       "pts": 13
+      },
+      {
+       "id": "373",
+       "n": "Ipswich",
+       "p": 17,
+       "gd": -17,
+       "gf": 18,
+       "pts": 13
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Relegation fight",
+    "headline": [
+     "Can Ipswich",
+     "climb out?"
     ]
    }
   },
@@ -1146,19 +1535,6 @@
      "9th v 14th",
      "7 points apart"
     ]
-   }
-  },
-  "20": {
-   "league": "sb1275",
-   "event": "7431805",
-   "note": "Al Faisaly Amman vs Al Salt, 2026-12-30T16:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "12202",
-    "aid": "29955",
-    "fx": "4467840",
-    "lg": "Jordan Premier League"
    }
   }
  },
