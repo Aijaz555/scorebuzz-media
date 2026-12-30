@@ -1,0 +1,914 @@
+[
+ {
+  "id": "s01-ev-pl-title-managers",
+  "sport": "football",
+  "league": "epl",
+  "bed": "anthem",
+  "fb": "2026-12-30T13:50:00",
+  "yt": "2026-12-30T13:00:00",
+  "ytBrand": "8486098",
+  "evergreen": true,
+  "thumb": {
+   "kicker": "Premier League title managers",
+   "big": "13",
+   "hook": "Only 13 have *won it*",
+   "sticker": "RECORD",
+   "emoji": "🏆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Premier League · 1992-2026",
+    "title": "Only 13 managers have won it",
+    "sub": "Who has won the Premier League the most?"
+   },
+   {
+    "type": "list",
+    "dur": 5.4,
+    "label": "One title each",
+    "title": "The one-time winners",
+    "rows": [
+     [
+      "Kenny Dalglish",
+      "Blackburn",
+      "1"
+     ],
+     [
+      "Carlo Ancelotti",
+      "Chelsea",
+      "1"
+     ],
+     [
+      "Roberto Mancini",
+      "Man City",
+      "1"
+     ],
+     [
+      "Manuel Pellegrini",
+      "Man City",
+      "1"
+     ],
+     [
+      "Claudio Ranieri",
+      "Leicester",
+      "1"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 4.8,
+    "label": "One title each",
+    "title": "...and four more",
+    "rows": [
+     [
+      "Antonio Conte",
+      "Chelsea",
+      "1"
+     ],
+     [
+      "Jürgen Klopp",
+      "Liverpool",
+      "1"
+     ],
+     [
+      "Arne Slot",
+      "Liverpool",
+      "1"
+     ],
+     [
+      "Mikel Arteta",
+      "Arsenal",
+      "1"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 4.2,
+    "label": "Three titles",
+    "title": "The rivals",
+    "rows": [
+     [
+      "José Mourinho",
+      "Chelsea",
+      "3"
+     ],
+     [
+      "Arsène Wenger",
+      "Arsenal",
+      "3"
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "2nd · Pep Guardiola",
+    "value": "6",
+    "unit": "titles",
+    "text": "Man City, 2017-18 to 2023-24"
+   },
+   {
+    "type": "stat",
+    "dur": 3.6,
+    "label": "1st · Sir Alex Ferguson",
+    "value": "13",
+    "unit": "titles",
+    "text": "Man United, 1992-93 to 2012-13"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Did you know?",
+    "title": "Pellegrini: the only non-European",
+    "sub": "Chile's Manuel Pellegrini won it with City in 2013-14"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who's the 14th?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Every Premier League Title-Winning Manager: Only 13 Ever 🏆 #shorts",
+  "description": "Every manager who has won the Premier League. Sir Alex Ferguson won 13 titles with Manchester United between 1992-93 and 2012-13, Pep Guardiola has six with Manchester City, and José Mourinho (Chelsea) and Arsène Wenger (Arsenal) won three each. Kenny Dalglish, Carlo Ancelotti, Roberto Mancini, Manuel Pellegrini, Claudio Ranieri, Antonio Conte, Jürgen Klopp, Arne Slot and Mikel Arteta (Arsenal, 2025-26) have one each: 13 managers in all (as of December 2026).\n\nPremier League table, scores and records: https://scorebuzz.net\n\n#PremierLeague #Ferguson #Guardiola #shorts",
+  "tags": [
+   "premier league winning managers",
+   "most premier league titles manager",
+   "alex ferguson",
+   "pep guardiola",
+   "jose mourinho",
+   "arsene wenger",
+   "mikel arteta",
+   "premier league history",
+   "premier league records",
+   "scorebuzz"
+  ],
+  "fbtext": "🏆 34 Premier League seasons. Only 13 managers have won it.\n\nSir Alex Ferguson won 13, Pep Guardiola six, José Mourinho and Arsène Wenger three each. Mikel Arteta became the latest one-time winner with Arsenal last season, and Manuel Pellegrini is still the only non-European to do it.\n\nWho's the 14th? 👇\n\n#PremierLeague #Ferguson #Guardiola #Reels"
+ },
+ {
+  "id": "s02-champ-board",
+  "sport": "football",
+  "league": "champ",
+  "bed": "hype",
+  "fb": "2026-12-30T16:35:00",
+  "thumb": {
+   "kicker": "Championship results",
+   "big": "0-6",
+   "hook": "Preston *destroy* West Brom",
+   "sticker": "FINAL",
+   "emoji": "😱"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 22.6,
+    "first": 1.0,
+    "step": 1.9,
+    "kicker": "Championship · Tuesday 29 December",
+    "title": "Every result",
+    "badge": "FULL TIME",
+    "rows": [
+     {
+      "home": "Boro",
+      "homeAbbr": "MID",
+      "hs": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+      "away": "Bolton",
+      "awayAbbr": "BOL",
+      "as": 2,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
+      "note": "Top stay 3 clear"
+     },
+     {
+      "home": "West Brom",
+      "homeAbbr": "WBA",
+      "hs": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
+      "away": "Preston",
+      "awayAbbr": "PNE",
+      "as": 6,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
+      "note": "Six for Preston"
+     },
+     {
+      "home": "Watford",
+      "homeAbbr": "WAT",
+      "hs": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
+      "away": "Wolves",
+      "awayAbbr": "WOL",
+      "as": 0,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png"
+     },
+     {
+      "home": "Bristol City",
+      "homeAbbr": "BRC",
+      "hs": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
+      "away": "Stoke",
+      "awayAbbr": "STK",
+      "as": 3,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+      "note": "Stoke up to 2nd"
+     },
+     {
+      "home": "Southampton",
+      "homeAbbr": "SOU",
+      "hs": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+      "away": "West Ham",
+      "awayAbbr": "WHU",
+      "as": 3,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "note": "Hammers into top 6"
+     },
+     {
+      "home": "Birmingham",
+      "homeAbbr": "BIR",
+      "hs": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
+      "away": "Cardiff",
+      "awayAbbr": "CAR",
+      "as": 4,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+      "note": "Seven-goal thriller"
+     },
+     {
+      "home": "Millwall",
+      "homeAbbr": "MIL",
+      "hs": 4,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+      "away": "Portsmouth",
+      "awayAbbr": "POR",
+      "as": 2,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png"
+     },
+     {
+      "home": "Derby",
+      "homeAbbr": "DER",
+      "hs": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
+      "away": "Sheffield Utd",
+      "awayAbbr": "SHU",
+      "as": 2,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png"
+     },
+     {
+      "home": "Swansea",
+      "homeAbbr": "SWA",
+      "hs": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+      "away": "QPR",
+      "awayAbbr": "QPR",
+      "as": 2,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png"
+     },
+     {
+      "home": "Burnley",
+      "homeAbbr": "BUR",
+      "hs": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+      "away": "Lincoln City",
+      "awayAbbr": "LCN",
+      "as": 0,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png"
+     },
+     {
+      "home": "Wrexham",
+      "homeAbbr": "WXM",
+      "hs": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+      "away": "Blackburn",
+      "awayAbbr": "BLK",
+      "as": 1,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png"
+     }
+    ]
+   },
+   {
+    "type": "table",
+    "dur": 6.4,
+    "label": "Championship · top six after 24 games",
+    "cols": [
+     "P",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Middlesbrough",
+      24,
+      48
+     ],
+     [
+      2,
+      "Stoke",
+      24,
+      45
+     ],
+     [
+      3,
+      "Wolves",
+      24,
+      44
+     ],
+     [
+      4,
+      "West Brom",
+      24,
+      43
+     ],
+     [
+      5,
+      "Birmingham",
+      24,
+      39
+     ],
+     [
+      6,
+      "West Ham",
+      24,
+      38
+     ]
+    ],
+    "highlight": [
+     1,
+     2
+    ],
+    "note": "Top two go up. 3rd to 6th: play-offs."
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who goes up automatically?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "fbtext": "😱 Preston went to West Brom and won 6-0.\n\nEvery Championship result from Tuesday: Middlesbrough beat Bolton 3-2 to stay top (48 pts), Stoke won 3-0 at Bristol City to go second, West Ham won 3-0 at Southampton and Cardiff edged Birmingham 4-3.\n\nWho goes up automatically? 👇\n\n#Championship #EFL #PNE #Reels"
+ },
+ {
+  "id": "s03-arsenal-six-clear",
+  "sport": "football",
+  "league": "epl",
+  "bed": "drama",
+  "venue": "Craven Cottage",
+  "fb": "2026-12-30T19:20:00",
+  "thumb": {
+   "kicker": "Fulham v Arsenal tonight",
+   "big": "+6",
+   "hook": "Arsenal can go *six* clear",
+   "sticker": "TONIGHT",
+   "emoji": "👀"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Premier League · tonight",
+    "title": "Arsenal can go SIX clear",
+    "sub": "Man City slipped at Everton. Now it's the leaders' turn."
+   },
+   {
+    "type": "table",
+    "dur": 6.4,
+    "label": "Premier League · top six",
+    "cols": [
+     "P",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Arsenal",
+      17,
+      38
+     ],
+     [
+      2,
+      "Man City",
+      18,
+      35
+     ],
+     [
+      3,
+      "Brighton",
+      18,
+      34
+     ],
+     [
+      4,
+      "Leeds",
+      18,
+      30
+     ],
+     [
+      5,
+      "Liverpool",
+      17,
+      30
+     ],
+     [
+      6,
+      "Aston Villa",
+      17,
+      28
+     ]
+    ],
+    "highlight": [
+     1,
+     5,
+     6
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "7:30pm GMT · 2:30pm ET",
+    "title": "Fulham v Arsenal",
+    "sub": "Fulham are 18th with 13 points"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "8:15pm GMT · 3:15pm ET",
+    "title": "Aston Villa v Liverpool",
+    "sub": "Win it and you go fourth"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Last night",
+    "title": "Everton 0-0 Man City",
+    "sub": "Hull 0-5 Leeds · Spurs 1-1 Brighton"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Predict Fulham v Arsenal",
+    "sub": "Drop your score 👇"
+   }
+  ],
+  "fbtext": "👀 Arsenal can go six points clear tonight.\n\nMan City were held 0-0 at Everton, so a win at Fulham (7:30pm GMT / 2:30pm ET) would put the leaders on 41. Then at 8:15pm it's Aston Villa v Liverpool, and the winner goes fourth.\n\nPredict Fulham v Arsenal 👇\n\n#Arsenal #PremierLeague #LFC #Reels"
+ },
+ {
+  "id": "s04-ev-winter-classic",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "anthem",
+  "venue": "Rice-Eccles Stadium",
+  "fb": "2026-12-30T22:05:00",
+  "yt": "2026-12-30T21:00:00",
+  "ytBrand": "7677948",
+  "evergreen": true,
+  "thumb": {
+   "kicker": "Every NHL Winter Classic",
+   "big": "0-5",
+   "hook": "Chicago's *outdoor* curse",
+   "sticker": "HISTORY",
+   "emoji": "🥶"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NHL Winter Classic · 2008-2026",
+    "title": "17 Winter Classics. Every winner.",
+    "sub": "Avalanche v Mammoth is No. 18, on New Year's Eve"
+   },
+   {
+    "type": "list",
+    "dur": 5.4,
+    "label": "Winter Classic winners",
+    "title": "2008 to 2012",
+    "rows": [
+     [
+      "2008",
+      "Penguins 2-1 Sabres",
+      "SO"
+     ],
+     [
+      "2009",
+      "Red Wings 6-4 Blackhawks",
+      ""
+     ],
+     [
+      "2010",
+      "Bruins 2-1 Flyers",
+      "OT"
+     ],
+     [
+      "2011",
+      "Capitals 3-1 Penguins",
+      ""
+     ],
+     [
+      "2012",
+      "Rangers 3-2 Flyers",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 6.2,
+    "label": "Winter Classic winners",
+    "title": "2014 to 2019",
+    "rows": [
+     [
+      "2014",
+      "Maple Leafs 3-2 Red Wings",
+      "SO"
+     ],
+     [
+      "2015",
+      "Capitals 3-2 Blackhawks",
+      ""
+     ],
+     [
+      "2016",
+      "Canadiens 5-1 Bruins",
+      ""
+     ],
+     [
+      "2017",
+      "Blues 4-1 Blackhawks",
+      ""
+     ],
+     [
+      "2018",
+      "Rangers 3-2 Sabres",
+      "OT"
+     ],
+     [
+      "2019",
+      "Bruins 4-2 Blackhawks",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 6.2,
+    "label": "Winter Classic winners",
+    "title": "2020 to 2026",
+    "rows": [
+     [
+      "2020",
+      "Stars 4-2 Predators",
+      ""
+     ],
+     [
+      "2022",
+      "Blues 6-4 Wild",
+      ""
+     ],
+     [
+      "2023",
+      "Bruins 2-1 Penguins",
+      ""
+     ],
+     [
+      "2024",
+      "Kraken 3-0 Golden Knights",
+      ""
+     ],
+     [
+      "2025",
+      "Blues 6-2 Blackhawks",
+      ""
+     ],
+     [
+      "2026",
+      "Rangers 5-1 Panthers",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Most wins",
+    "value": "3",
+    "unit": "each",
+    "text": "Bruins, Blues and Rangers"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Chicago Blackhawks",
+    "value": "0",
+    "unit": "wins in 5",
+    "text": "Most appearances, never a win"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Record crowd · 2014",
+    "value": "105,491",
+    "unit": "fans",
+    "text": "Michigan Stadium, Leafs v Red Wings"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "31 December · 6pm ET",
+    "title": "Avalanche at Mammoth",
+    "sub": "Rice-Eccles Stadium, Salt Lake City. Utah's first outdoor game."
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who wins the Winter Classic?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Every NHL Winter Classic Winner (2008-2026) 🥶 Avalanche vs Mammoth Next #shorts",
+  "description": "Every NHL Winter Classic result from the first one in 2008 (Penguins 2-1 Sabres in a shootout) to the New York Rangers' 5-1 win over the Florida Panthers in 2026. The Boston Bruins, St. Louis Blues and Rangers have won it three times each, the Chicago Blackhawks have lost all five of their Winter Classics, and the record crowd is 105,491 at Michigan Stadium in 2014. The 2027 Winter Classic is Colorado Avalanche vs Utah Mammoth at Rice-Eccles Stadium in Salt Lake City on New Year's Eve, the Mammoth's first outdoor game.\n\nNHL scores and standings: https://scorebuzz.net\n\n#WinterClassic #NHL #Avalanche #shorts",
+  "tags": [
+   "nhl winter classic",
+   "winter classic 2027",
+   "avalanche vs mammoth",
+   "mammoth vs avalanche",
+   "winter classic winners",
+   "utah mammoth",
+   "colorado avalanche",
+   "nhl outdoor games",
+   "nhl history",
+   "nhl shorts",
+   "scorebuzz"
+  ],
+  "fbtext": "🥶 17 Winter Classics, and the Blackhawks have lost all five of theirs.\n\nThe Bruins, Blues and Rangers have won it three times each, and the record crowd is 105,491 at Michigan Stadium in 2014. No. 18 is Avalanche at Mammoth in Salt Lake City on New Year's Eve, 6pm ET: Utah's first outdoor game.\n\nWho wins it? 👇\n\n#WinterClassic #NHL #Avalanche #Reels"
+ },
+ {
+  "id": "s06-ev-nba-worst-records",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "drama",
+  "fb": "2026-12-31T01:45:00",
+  "yt": "2026-12-31T02:30:00",
+  "ytBrand": "7677948",
+  "evergreen": true,
+  "thumb": {
+   "kicker": "Worst records in NBA history",
+   "big": "5-29",
+   "hook": "Bucks chasing *history*?",
+   "sticker": "RECORD",
+   "emoji": "📉"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NBA · all-time",
+    "title": "The WORST records in NBA history",
+    "sub": "And the Bucks are 5-29"
+   },
+   {
+    "type": "list",
+    "dur": 5.2,
+    "label": "Worst win % ever",
+    "title": "8th to 5th",
+    "rows": [
+     [
+      "Clippers 1986-87",
+      "12-70",
+      ".146"
+     ],
+     [
+      "Nets 2009-10",
+      "12-70",
+      ".146"
+     ],
+     [
+      "Mavericks 1992-93",
+      "11-71",
+      ".134"
+     ],
+     [
+      "Nuggets 1997-98",
+      "11-71",
+      ".134"
+     ]
+    ]
+   },
+   {
+    "type": "list",
+    "dur": 4.8,
+    "label": "Worst win % ever",
+    "title": "4th to 2nd",
+    "rows": [
+     [
+      "Providence 1947-48",
+      "6-42",
+      ".125"
+     ],
+     [
+      "76ers 2015-16",
+      "10-72",
+      ".122"
+     ],
+     [
+      "76ers 1972-73",
+      "9-73",
+      ".110"
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.6,
+    "label": "1st · Charlotte Bobcats 2011-12",
+    "value": "7",
+    "unit": "wins",
+    "text": "7-59 in a 66-game season: .106"
+   },
+   {
+    "type": "stat",
+    "dur": 3.6,
+    "label": "Milwaukee Bucks today",
+    "value": "5",
+    "unit": "wins",
+    "text": "5-29 (.147) after 11 straight losses"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "The pace",
+    "title": "About 12 wins",
+    "sub": "At this rate over 82 games. 12-70 is .146."
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Do the Bucks make this list?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Worst Records in NBA History 📉 Are the 5-29 Bucks Next? #shorts",
+  "description": "The worst records in NBA history by winning percentage: the 2011-12 Charlotte Bobcats (7-59, .106), the 1972-73 Philadelphia 76ers (9-73), the 2015-16 76ers (10-72), the 1947-48 Providence Steamrollers, the 1992-93 Dallas Mavericks and 1997-98 Denver Nuggets (11-71), and the 1986-87 LA Clippers and 2009-10 New Jersey Nets (12-70). The Milwaukee Bucks are 5-29 after an 11-game losing streak (as of 30 December 2026).\n\nNBA scores and standings: https://scorebuzz.net\n\n#Bucks #NBA #NBAHistory #shorts",
+  "tags": [
+   "worst nba records",
+   "worst nba team ever",
+   "milwaukee bucks",
+   "bucks losing streak",
+   "charlotte bobcats 7-59",
+   "76ers 9-73",
+   "nba history",
+   "nba records",
+   "nba standings",
+   "scorebuzz"
+  ],
+  "fbtext": "📉 7-59. That's the worst record in NBA history: the 2011-12 Charlotte Bobcats.\n\nThe 1972-73 76ers (9-73) and 2015-16 76ers (10-72) are next. The Bucks are 5-29 right now, after 11 straight losses, on pace for about 12 wins.\n\nDo the Bucks end up on this list? 👇\n\n#Bucks #NBA #NBAHistory #Reels"
+ },
+ {
+  "id": "s08-nfl-playoff-picture",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "fb": "2026-12-31T06:20:00",
+  "thumb": {
+   "kicker": "NFL playoff picture · Week 17",
+   "big": "14",
+   "hook": "spots, *two* weeks left",
+   "sticker": "WEEK 17",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NFL · Week 17",
+    "title": "Two weeks left. Who's in?",
+    "sub": "The playoff picture going into Week 17"
+   },
+   {
+    "type": "table",
+    "dur": 7.0,
+    "label": "AFC · if the season ended today",
+    "cols": [
+     "W-L"
+    ],
+    "rows": [
+     [
+      1,
+      "Bills (East ✓)",
+      "13-2"
+     ],
+     [
+      2,
+      "Broncos (in)",
+      "11-4"
+     ],
+     [
+      3,
+      "Jaguars (South ✓)",
+      "11-4"
+     ],
+     [
+      4,
+      "Bengals",
+      "10-5"
+     ],
+     [
+      5,
+      "Chiefs",
+      "10-5"
+     ],
+     [
+      6,
+      "Steelers",
+      "8-6-1"
+     ],
+     [
+      7,
+      "Patriots",
+      "8-7"
+     ]
+    ],
+    "highlight": [
+     4
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "AFC · first team out",
+    "title": "Browns 8-7",
+    "sub": "Level with the Patriots on record"
+   },
+   {
+    "type": "table",
+    "dur": 7.0,
+    "label": "NFC · if the season ended today",
+    "cols": [
+     "W-L"
+    ],
+    "rows": [
+     [
+      1,
+      "49ers (West ✓)",
+      "13-2"
+     ],
+     [
+      2,
+      "Bears (in)",
+      "12-3"
+     ],
+     [
+      3,
+      "Panthers (South ✓)",
+      "9-6"
+     ],
+     [
+      4,
+      "Giants",
+      "8-6-1"
+     ],
+     [
+      5,
+      "Lions (in)",
+      "12-3"
+     ],
+     [
+      6,
+      "Vikings",
+      "10-5"
+     ],
+     [
+      7,
+      "Seahawks",
+      "10-5"
+     ]
+    ],
+    "highlight": [
+     2,
+     5
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "NFC North",
+    "title": "Bears 12-3, Lions 12-3",
+    "sub": "Both in. Only one wins the division."
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Thursday · 8:15pm ET",
+    "title": "Ravens at Bengals",
+    "sub": "A Cincinnati win clinches the AFC North"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who's your Super Bowl pick?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "fbtext": "🏈 Two weeks left in the NFL regular season. Here's who's in.\n\nThe Bills, Jaguars, 49ers and Panthers have won their divisions; the Broncos, Bears and Lions have clinched spots. The Bengals can win the AFC North against the Ravens on Thursday, and the Browns (8-7) are the first team out in the AFC.\n\nWho's your Super Bowl pick? 👇\n\n#NFL #NFLPlayoffs #Bengals #Reels"
+ }
+]
