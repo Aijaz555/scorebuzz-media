@@ -1,5 +1,5 @@
 name: YouTube backup go-live (Auto-start off slots)
-# Every 5 minutes: puts a stream that is still waiting (YouTube Auto-start off) live 15 minutes before kick-off.
+# Every 5 minutes: puts a stream that is still waiting (YouTube Auto-start off) live 5 minutes before kick-off.
 # See tools/live/yt_golive.js.
 on:
   schedule:
@@ -26,3 +26,5 @@ jobs:
         with:
           node-version: 20
       - run: node tools/live/yt_golive.js
+        env:
+          GOLIVE_MIN: '5'

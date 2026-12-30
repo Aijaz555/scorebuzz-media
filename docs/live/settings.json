@@ -1367,7 +1367,7 @@
    "2",
    "3"
   ],
-  "manualLeadMinutes": 60,
+  "manualLeadMinutes": 15,
   "goLiveOut": {
    "UC1sD0qi1KiGkClI11V7yKig": "2026-12-23T08:00:00Z"
   },
@@ -1488,7 +1488,9 @@
    "bundesliga2",
    "eredivisie"
   ],
-  "hotNote": "Owner 23 Dec 2026: 'check which streams got high views today on main, cover those on main'. Leagues averaging ~550+ views per stream over 21-23 Dec (league_views.yml, both channels): Tunisia Ligue 1, Malaysia Super League, Liga Portugal 2, Emperor's Cup, Egypt Premier League, Thai League 1, Frauen-Bundesliga, Turkish Super Lig, Saudi First Division, Saudi Pro League, Turkish Cup, Azerbaijan Premier League. Refresh from league_views.yml every few days. Also the Saudi Super Cup (Al Nassr / Al Hilal games). 29 Dec 2026, owner: Fry Irish (the rival channel) stopped streaming; his leagues added so they get main places first: Tanzania Ligi Kuu, Indonesia Super League, Algeria Ligue 1, South Africa Carling Knockout, Swiss Super League, Ukraine Premier League, Bulgarian Cup, Austria 2. Liga, Cambodia CPL, Taiwan, Hong Kong, Liga Portugal, A-League, J.League, LaLiga 2, Championship, Serie B, 2. Bundesliga, Eredivisie, Azerbaijan."
+  "hotNote": "Owner 23 Dec 2026: 'check which streams got high views today on main, cover those on main'. Leagues averaging ~550+ views per stream over 21-23 Dec (league_views.yml, both channels): Tunisia Ligue 1, Malaysia Super League, Liga Portugal 2, Emperor's Cup, Egypt Premier League, Thai League 1, Frauen-Bundesliga, Turkish Super Lig, Saudi First Division, Saudi Pro League, Turkish Cup, Azerbaijan Premier League. Refresh from league_views.yml every few days. Also the Saudi Super Cup (Al Nassr / Al Hilal games). 29 Dec 2026, owner: Fry Irish (the rival channel) stopped streaming; his leagues added so they get main places first: Tanzania Ligi Kuu, Indonesia Super League, Algeria Ligue 1, South Africa Carling Knockout, Swiss Super League, Ukraine Premier League, Bulgarian Cup, Austria 2. Liga, Cambodia CPL, Taiwan, Hong Kong, Liga Portugal, A-League, J.League, LaLiga 2, Championship, Serie B, 2. Bundesliga, Eredivisie, Azerbaijan.",
+  "leadMinutes": 10,
+  "leadNote": "31 Dec 2026, owner: start streams 5-10 min before kick-off (was 30 / 60 for manual Go Live slots) so slots turn over faster and more games fit. Manual slots start 15 min before and yt_golive puts them live 5 min before (GOLIVE_MIN 5)."
  },
  "gsScores": true,
  "story": true,
