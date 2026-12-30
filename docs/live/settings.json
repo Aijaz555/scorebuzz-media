@@ -133,189 +133,47 @@
     ]
    }
   },
-  "5": {
-   "league": "epl",
-   "event": "401879194",
-   "note": "Aston Villa vs Liverpool, 2026-12-30T20:15:00Z",
+  "4": {
+   "league": "ncaab",
+   "event": "401918098",
+   "note": "Georgia Tech Yellow Jackets vs Duke Blue Devils, 2026-12-31T00:30:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
+   "sbtrk": 0,
    "angle": {
-    "tag": "European places",
-    "strap": "5th v 6th, 2 points apart",
+    "tag": "Winning run",
+    "strap": "Duke have won eight in a row",
     "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "362",
-     "a": "364",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 17,
-       "gd": 14,
-       "gf": 29,
-       "pts": 38
+       "k": "Record",
+       "h": "8-6",
+       "a": "11-2"
       },
       {
-       "id": "382",
-       "n": "Man City",
-       "p": 18,
-       "gd": 12,
-       "gf": 34,
-       "pts": 35
+       "k": "Atlantic Coast seed",
+       "h": "14th",
+       "a": "8th"
       },
       {
-       "id": "331",
-       "n": "Brighton",
-       "p": 18,
-       "gd": 25,
-       "gf": 37,
-       "pts": 34
+       "k": "Streak",
+       "h": "W1",
+       "a": "W8"
       },
       {
-       "id": "357",
-       "n": "Leeds",
-       "p": 18,
-       "gd": 13,
-       "gf": 27,
-       "pts": 30
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 17,
-       "gd": 7,
-       "gf": 24,
-       "pts": 30
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 17,
-       "gd": 8,
-       "gf": 31,
-       "pts": 28
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 17,
-       "gd": 12,
-       "gf": 29,
-       "pts": 26
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 17,
-       "gd": 3,
-       "gf": 33,
-       "pts": 26
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 17,
-       "gd": 3,
-       "gf": 26,
-       "pts": 25
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 18,
-       "gd": 1,
-       "gf": 23,
-       "pts": 25
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 18,
-       "gd": 1,
-       "gf": 19,
-       "pts": 24
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 17,
-       "gd": -1,
-       "gf": 22,
-       "pts": 23
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 18,
-       "gd": -7,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 17,
-       "gd": -6,
-       "gf": 17,
-       "pts": 18
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 17,
-       "gd": -9,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 17,
-       "gd": -19,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 17,
-       "gd": -12,
-       "gf": 23,
-       "pts": 14
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 17,
-       "gd": -12,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 17,
-       "gd": -16,
-       "gf": 23,
-       "pts": 13
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 17,
-       "gd": -17,
-       "gf": 18,
-       "pts": 13
+       "k": "Last 5",
+       "h": "LWLLW",
+       "a": "WWWWW"
       }
      ]
     }
    },
    "th": {
-    "tag": "European places",
+    "tag": "Winning run",
     "headline": [
-     "5th v 6th",
-     "2 points apart"
+     "Eight wins in a row",
+     "can the Georgia Tech stop it?"
     ]
    }
   },
