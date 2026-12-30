@@ -567,13 +567,61 @@
      "11th v 8th in the East"
     ]
    }
+  },
+  "18": {
+   "league": "nhl",
+   "event": "401893030",
+   "note": "New York Islanders vs Washington Capitals, 2026-12-30T21:00:00Z (main copy, 30 Dec, owner asked)",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Islanders 19-13-7, Capitals 21-15-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-13-7",
+       "a": "21-15-0"
+      },
+      {
+       "k": "East seed",
+       "h": "8th",
+       "a": "11th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-3-2",
+       "a": "8-2-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWLW",
+       "a": "LLWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "21-15-0 v 19-13-7",
+     "11th v 8th in the East"
+    ]
+   }
   }
  },
  "fit": {
   "win": true,
   "fit": "fill"
  },
- "reload": 90,
+ "reload": 91,
  "sitePreview": [
   "1",
   "6",
