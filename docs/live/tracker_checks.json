@@ -1,54 +1,4 @@
 {
- "401874989": {
-  "slot": "10",
-  "league": "seriea",
-  "game": "Milan v Frosinone",
-  "url": "https://scorebuzz.net/football/serie-a/milan-vs-frosinone-401874989/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 37)",
-  "at": "2026-11-22T17:35:41+00:00"
- },
- "401933731": {
-  "slot": "1",
-  "league": "mls",
-  "game": "Nashville v Cincinnati",
-  "url": "https://scorebuzz.net/football/mls/nashville-vs-cincinnati-401933731/",
-  "mode": "built-in (website tracker failed)",
-  "status": "switched",
-  "reason": "no tracker card on the match page",
-  "at": "2026-11-22T22:20:25+00:00"
- },
- "401910029": {
-  "slot": "7",
-  "league": "nba",
-  "game": "Hawks v Pistons",
-  "url": "https://scorebuzz.net/basketball/nba/hawks-vs-pistons-401910029/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-22T22:20:31+00:00"
- },
- "401873075": {
-  "slot": "6",
-  "league": "nfl",
-  "game": "Broncos v Raiders",
-  "url": "https://scorebuzz.net/american-football/nfl/broncos-vs-raiders-401873075/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 47)",
-  "at": "2026-11-22T22:55:51+00:00"
- },
- "401892769": {
-  "slot": "8",
-  "league": "nhl",
-  "game": "Lightning v Sabres",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/lightning-vs-sabres-401892769/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 89)",
-  "at": "2026-11-22T22:55:54+00:00"
- },
  "401873069": {
   "slot": "9",
   "league": "nfl",
@@ -2998,5 +2948,55 @@
   "status": "ok",
   "reason": "ok (contrast 63)",
   "at": "2026-12-29T03:19:39+00:00"
+ },
+ "401893020": {
+  "slot": "10",
+  "league": "nhl",
+  "game": "Senators v Stars",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/senators-vs-stars-401893020/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 93)",
+  "at": "2026-12-30T00:09:21+00:00"
+ },
+ "401893023": {
+  "slot": "11",
+  "league": "nhl",
+  "game": "Penguins v Hurricanes",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/penguins-vs-hurricanes-401893023/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 93)",
+  "at": "2026-12-30T00:09:23+00:00"
+ },
+ "401893021": {
+  "slot": "12",
+  "league": "nhl",
+  "game": "Lightning v Predators",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/lightning-vs-predators-401893021/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 94)",
+  "at": "2026-12-30T00:09:28+00:00"
+ },
+ "401893019": {
+  "slot": "13",
+  "league": "nhl",
+  "game": "Canadiens v Blue Jackets",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/canadiens-vs-blue-jackets-401893019/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 94)",
+  "at": "2026-12-30T00:09:32+00:00"
+ },
+ "401893022": {
+  "slot": "16",
+  "league": "nhl",
+  "game": "Rangers v Red Wings",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/rangers-vs-red-wings-401893022/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 93)",
+  "at": "2026-12-30T00:09:35+00:00"
  }
 }
