@@ -433,55 +433,6 @@
      "go top?"
     ]
    }
-  },
-  "20": {
-   "league": "nba",
-   "event": "401910217",
-   "note": "Portland Trail Blazers vs Brooklyn Nets, 2026-12-30T03:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Trail Blazers have lost four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "17-15",
-       "a": "12-20"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "9th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "L4",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-8",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLL",
-       "a": "WWLWL"
-      }
-     ],
-     "note": "Season series: BKN leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Four defeats in a row",
-     "can the Trail Blazers end it?"
-    ]
-   }
   }
  },
  "fit": {
