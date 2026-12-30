@@ -1,24 +1,4 @@
 {
- "401873069": {
-  "slot": "9",
-  "league": "nfl",
-  "game": "Giants v Jaguars",
-  "url": "https://scorebuzz.net/american-football/nfl/giants-vs-jaguars-401873069/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 42)",
-  "at": "2026-11-22T22:55:57+00:00"
- },
- "401873074": {
-  "slot": "10",
-  "league": "nfl",
-  "game": "Chargers v Jets",
-  "url": "https://scorebuzz.net/american-football/nfl/chargers-vs-jets-401873074/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 44)",
-  "at": "2026-11-22T22:56:01+00:00"
- },
  "401933729": {
   "slot": "10",
   "league": "mls",
@@ -2998,5 +2978,25 @@
   "status": "ok",
   "reason": "ok (contrast 93)",
   "at": "2026-12-30T00:09:35+00:00"
+ },
+ "401910211": {
+  "slot": "18",
+  "league": "nba",
+  "game": "Hawks v Bulls",
+  "url": "https://scorebuzz.net/basketball/nba/hawks-vs-bulls-401910211/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 76)",
+  "at": "2026-12-30T00:17:45+00:00"
+ },
+ "401910212": {
+  "slot": "19",
+  "league": "nba",
+  "game": "Hornets v Magic",
+  "url": "https://scorebuzz.net/basketball/nba/hornets-vs-magic-401910212/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 80)",
+  "at": "2026-12-30T00:17:49+00:00"
  }
 }
