@@ -496,52 +496,42 @@
     ]
    }
   },
-  "12": {
-   "league": "nhl",
-   "event": "401893021",
-   "note": "Tampa Bay Lightning vs Nashville Predators, 2026-12-30T00:00:00Z",
+  "11": {
+   "league": "ncaab",
+   "event": "401918094",
+   "note": "Miami Hurricanes vs NC State Wolfpack, 2026-12-30T01:00:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
    "angle": {
-    "tag": "Losing run",
-    "strap": "Lightning have lost four in a row",
+    "tag": "College Basketball",
+    "strap": "Miami 11-3, NC State 10-4",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "20-14-5",
-       "a": "20-10-9"
+       "h": "11-3",
+       "a": "10-4"
       },
       {
-       "k": "Conf. seed",
-       "h": "6th",
-       "a": "5th"
+       "k": "Atlantic Coast seed",
+       "h": "9th",
+       "a": "12th"
       },
       {
        "k": "Streak",
-       "h": "L4",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-5-2",
-       "a": "5-2-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLL",
-       "a": "WWLWL"
+       "h": "W2",
+       "a": "W1"
       }
-     ],
-     "note": "Season series: NSH leads series 1-0"
+     ]
     }
    },
    "th": {
-    "tag": "Losing run",
+    "tag": "College Basketball",
     "headline": [
-     "Four defeats in a row",
-     "can the Lightning end it?"
+     "10-4 v 11-3",
+     "12th v 9th in the Atlantic Coast"
     ]
    }
   },
