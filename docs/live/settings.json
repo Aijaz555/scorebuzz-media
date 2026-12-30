@@ -124,49 +124,6 @@
     ]
    }
   },
-  "3": {
-   "league": "ncaaf",
-   "event": "401874425",
-   "note": "Clemson Tigers vs Oklahoma State Cowboys, 2026-12-29T22:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "Clemson 8-4, Oklahoma State 8-4",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-4",
-       "a": "8-4"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "4th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "W2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWW",
-       "a": "LWLWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "8-4 v 8-4"
-    ]
-   }
-  },
   "4": {
    "league": "nhl",
    "event": "401893029",
@@ -358,46 +315,44 @@
    }
   },
   "8": {
-   "league": "ncaab",
-   "event": "401913534",
-   "note": "Illinois Fighting Illini vs Seattle U Redhawks, 2026-12-30T00:00:00Z",
+   "league": "pwhl",
+   "event": "401935203",
+   "note": "Vegas Vanguards vs New York Sirens, 2026-12-30T03:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
    "angle": {
-    "tag": "Winning run",
-    "strap": "Illinois have won nine in a row",
+    "tag": "PWHL",
+    "strap": "Vegas Vanguards , New York Sirens ",
     "mod": {
      "type": "duel",
      "title": "Tale of the tape",
      "rows": [
       {
        "k": "Record",
-       "h": "11-1",
-       "a": "11-3"
+       "h": "",
+       "a": ""
       },
       {
        "k": "Conf. seed",
-       "h": "5th",
-       "a": "1st"
+       "h": "0th",
+       "a": "0th"
       },
       {
        "k": "Streak",
-       "h": "W9",
-       "a": "W6"
+       "h": "W1",
+       "a": "L2"
       },
       {
        "k": "Last 5",
-       "h": "WWWWW",
-       "a": "WWWWW"
+       "h": "WWLLW",
+       "a": "WLWLL"
       }
      ]
     }
    },
    "th": {
-    "tag": "Winning run",
+    "tag": "PWHL",
     "headline": [
-     "Nine wins in a row",
-     "can the Seattle U stop it?"
+     " v "
     ]
    }
   },
@@ -743,6 +698,50 @@
     "headline": [
      "Meeting three",
      "NYR lead series 2-0"
+    ]
+   }
+  },
+  "17": {
+   "league": "nba",
+   "event": "401910214",
+   "note": "Dallas Mavericks vs Miami Heat, 2026-12-30T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Mavericks have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-11",
+       "a": "20-12"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "6th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W4",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "7-3",
+       "a": "6-4"
+      }
+     ],
+     "note": "Season series: DAL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Heat stop it?"
     ]
    }
   }
