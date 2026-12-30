@@ -26,6 +26,45 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "sb18869",
+   "event": "7511481",
+   "note": "Kahrabaa Ismailia vs Al Sekka, 2026-12-30T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "20184",
+    "aid": "8912",
+    "fx": "4415426",
+    "lg": "Egypt Division 2 A"
+   }
+  },
+  "2": {
+   "league": "sb18869",
+   "event": "7519930",
+   "note": "Maleyeit Kafr El Zayiat vs El Ismaily, 2026-12-30T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "20169",
+    "aid": "8930",
+    "fx": "4415427",
+    "lg": "Egypt Division 2 A"
+   }
+  },
+  "3": {
+   "league": "sb18869",
+   "event": "7519931",
+   "note": "Masar vs Haras El Hodood, 2026-12-30T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "41676",
+    "aid": "8928",
+    "fx": "4415428",
+    "lg": "Egypt Division 2 A"
+   }
+  },
   "4": {
    "league": "aleague",
    "event": "401892111",
@@ -188,16 +227,16 @@
    }
   },
   "8": {
-   "league": "sb38117",
-   "event": "7371352",
-   "note": "Ayutthaya PK vs Ratchaburi, 2026-12-30T08:00:00Z",
+   "league": "sb1367",
+   "event": "7511164",
+   "note": "Al Saqer vs Hajer, 2026-12-30T12:20:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
    "sb": {
-    "hid": "45416",
-    "aid": "20411",
-    "fx": "4467643",
-    "lg": "Thailand League Cup"
+    "hid": "44144",
+    "aid": "15024",
+    "fx": "4426425",
+    "lg": "Saudi First Division League"
    }
   },
   "9": {
@@ -224,6 +263,45 @@
     "aid": "12809",
     "fx": "4422412",
     "lg": "Malaysia Super League"
+   }
+  },
+  "15": {
+   "league": "sb18869",
+   "event": "7511480",
+   "note": "Baladiyat El Mahalla vs Proxy, 2026-12-30T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "8893",
+    "aid": "37527",
+    "fx": "4415423",
+    "lg": "Egypt Division 2 A"
+   }
+  },
+  "17": {
+   "league": "sb18869",
+   "event": "7519929",
+   "note": "Delta United vs Al Nasr, 2026-12-30T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "44764",
+    "aid": "8944",
+    "fx": "4415430",
+    "lg": "Egypt Division 2 A"
+   }
+  },
+  "20": {
+   "league": "sb18869",
+   "event": "7511171",
+   "note": "El Daklyeh vs El Mansoura, 2026-12-30T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "8899",
+    "aid": "8907",
+    "fx": "4415425",
+    "lg": "Egypt Division 2 A"
    }
   }
  },
@@ -1364,7 +1442,7 @@
   "37819": "7468869:1 7468870:1 7470044:1 7470045:1 7470046:1 7470047:1 7470048:1 7470049:1 7486500:1 7486501:1",
   "37820": "7432796:1 7464352:1 7468871:1 7468872:1 7468873:1 7470050:0 7470051:1 7470052:1 7486502:1 7486503:1",
   "37821": "7341810:1",
-  "37829": "7469597:1 7510521:0 7510578:0 7510579:0 7525590:0 7536848:0 7537251:0",
+  "37829": "7469597:1 7510521:0 7510578:0 7510579:0 7525590:0 7536848:0 7536954:1 7537251:0",
   "37838": "7518814:0 7521399:0 7521413:0 7521864:1 7523558:1 7524237:0 7524845:0 7525685:0 7537350:0 7537351:1",
   "37860": "7359564:1 7359565:1 7359566:1 7359567:1 7359568:1 7359569:1 7359570:1",
   "37867": "7499460:1 7499462:1 7503168:1 7508237:1 7510640:1 7511086:1 7511087:1 7511088:1 7511089:1 7511090:1",
