@@ -190,49 +190,6 @@
     "lg": "Jamaica Premier League"
    }
   },
-  "6": {
-   "league": "ncaaf",
-   "event": "401874428",
-   "note": "Kentucky Wildcats vs Penn State Nittany Lions, 2026-12-30T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "Kentucky 8-4, Penn State 7-5",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-4",
-       "a": "7-5"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "8th",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLW",
-       "a": "WWWLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "7-5 v 8-4"
-    ]
-   }
-  },
   "7": {
    "league": "nba",
    "event": null,
