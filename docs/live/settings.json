@@ -75,6 +75,55 @@
     ]
    }
   },
+  "2": {
+   "league": "nhl",
+   "event": "401893028",
+   "note": "Seattle Kraken vs Philadelphia Flyers, 2026-12-30T02:40:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Kraken have lost four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-14-7",
+       "a": "15-18-7"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "12th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "L4",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-3-5",
+       "a": "5-4-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLL",
+       "a": "WWWLL"
+      }
+     ],
+     "note": "Season series: SEA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Four defeats in a row",
+     "can the Kraken end it?"
+    ]
+   }
+  },
   "3": {
    "league": "ncaaf",
    "event": "401874425",
@@ -115,6 +164,55 @@
     "tag": "NCAAF",
     "headline": [
      "8-4 v 8-4"
+    ]
+   }
+  },
+  "4": {
+   "league": "nhl",
+   "event": "401893029",
+   "note": "Anaheim Ducks vs Toronto Maple Leafs, 2026-12-30T03:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Maple Leafs have lost seven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-18-3",
+       "a": "12-21-7"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "11th",
+       "a": "16th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L7"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-3-1",
+       "a": "1-6-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWW",
+       "a": "LLLLL"
+      }
+     ],
+     "note": "Season series: ANA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Seven defeats in a row",
+     "can the Maple Leafs end it?"
     ]
    }
   },
@@ -645,104 +743,6 @@
     "headline": [
      "Meeting three",
      "NYR lead series 2-0"
-    ]
-   }
-  },
-  "18": {
-   "league": "nba",
-   "event": "401910211",
-   "note": "Atlanta Hawks vs Chicago Bulls, 2026-12-30T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: CHI leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "18-13",
-       "a": "13-18"
-      },
-      {
-       "k": "East seed",
-       "h": "5th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "5-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLL",
-       "a": "WLLWL"
-      }
-     ],
-     "note": "Season series: CHI leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "CHI leads series 1-0"
-    ]
-   }
-  },
-  "19": {
-   "league": "nba",
-   "event": "401910212",
-   "note": "Charlotte Hornets vs Orlando Magic, 2026-12-30T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Hornets have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-18",
-       "a": "17-14"
-      },
-      {
-       "k": "East seed",
-       "h": "11th",
-       "a": "6th"
-      },
-      {
-       "k": "Streak",
-       "h": "W4",
-       "a": "W2"
-      },
-      {
-       "k": "Last 10",
-       "h": "8-2",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWWWW",
-       "a": "LWLWW"
-      }
-     ],
-     "note": "Season series: CHA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Magic stop it?"
     ]
    }
   }
@@ -1937,7 +1937,7 @@
   "38053": "7461059:0",
   "38057": "7488016:1",
   "38065": "7325249:1",
-  "38080": "7487505:0 7510833:0 7510901:1 7510903:0 7525091:0 7525092:1 7525093:1 7525095:1 7525096:1",
+  "38080": "7487505:0 7510833:0 7510901:1 7510903:0 7525091:0 7525092:1 7525093:1 7525095:1 7525096:1 7525097:1",
   "38088": "7389881:1 7389882:1 7389883:1 7389884:1 7389885:1 7389886:1 7389887:1 7389888:1",
   "38102": "7385685:1 7385686:1 7385687:1 7385688:1",
   "38111": "7398812:0 7398814:1 7398815:1 7398816:1 7433672:1 7433673:0 7439416:0 7440103:0 7440309:0 7440335:0",
