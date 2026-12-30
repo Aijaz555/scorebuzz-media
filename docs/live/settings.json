@@ -35,6 +35,104 @@
    "note": "NHL all games, Wednesday, December 30",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "2": {
+   "league": "nhl",
+   "event": "401893031",
+   "note": "Florida Panthers vs Buffalo Sabres, 2026-12-31T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: Series tied 1-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "23-11-5",
+       "a": "20-14-5"
+      },
+      {
+       "k": "East seed",
+       "h": "4th",
+       "a": "7th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-2-2",
+       "a": "7-3-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWW",
+       "a": "WWWWL"
+      }
+     ],
+     "note": "Season series: Series tied 1-1"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "tied 1-1"
+    ]
+   }
+  },
+  "3": {
+   "league": "nba",
+   "event": "401910220",
+   "note": "Detroit Pistons vs New Orleans Pelicans, 2026-12-31T00:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Pelicans have lost eight in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-13",
+       "a": "8-26"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "5th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L8"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "1-9"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLWW",
+       "a": "LLLLL"
+      }
+     ],
+     "note": "Season series: DET leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Eight defeats in a row",
+     "can the Pelicans end it?"
+    ]
+   }
+  },
   "4": {
    "league": "por",
    "event": "401885356",
@@ -434,19 +532,6 @@
     ]
    }
   },
-  "7": {
-   "league": "sb1068",
-   "event": "7365121",
-   "note": "CR Belouizdad vs Constantine, 2026-12-30T19:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "5743",
-    "aid": "5754",
-    "fx": "4434272",
-    "lg": "Algeria Ligue 1"
-   }
-  },
   "8": {
    "league": "ncaab",
    "event": "401921892",
@@ -502,192 +587,6 @@
     "aid": "14462",
     "fx": "4395190",
     "lg": "Liga Portugal 2"
-   }
-  },
-  "10": {
-   "league": "epl",
-   "event": "401879191",
-   "note": "Fulham vs Arsenal, 2026-12-30T19:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "Fulham can leave the bottom three with a win",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "370",
-     "a": "359",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 17,
-       "gd": 14,
-       "gf": 29,
-       "pts": 38
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 18,
-       "gd": 12,
-       "gf": 34,
-       "pts": 35
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 18,
-       "gd": 25,
-       "gf": 37,
-       "pts": 34
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 18,
-       "gd": 13,
-       "gf": 27,
-       "pts": 30
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 17,
-       "gd": 7,
-       "gf": 24,
-       "pts": 30
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 17,
-       "gd": 8,
-       "gf": 31,
-       "pts": 28
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 17,
-       "gd": 12,
-       "gf": 29,
-       "pts": 26
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 17,
-       "gd": 3,
-       "gf": 33,
-       "pts": 26
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 17,
-       "gd": 3,
-       "gf": 26,
-       "pts": 25
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 18,
-       "gd": 1,
-       "gf": 23,
-       "pts": 25
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 18,
-       "gd": 1,
-       "gf": 19,
-       "pts": 24
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 17,
-       "gd": -1,
-       "gf": 22,
-       "pts": 23
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 18,
-       "gd": -7,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 17,
-       "gd": -6,
-       "gf": 17,
-       "pts": 18
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 17,
-       "gd": -9,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 17,
-       "gd": -19,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 17,
-       "gd": -12,
-       "gf": 23,
-       "pts": 14
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 17,
-       "gd": -12,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 17,
-       "gd": -16,
-       "gf": 23,
-       "pts": 13
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 17,
-       "gd": -17,
-       "gf": 18,
-       "pts": 13
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "Can Fulham",
-     "climb out?"
-    ]
    }
   },
   "11": {
@@ -873,192 +772,6 @@
     "headline": [
      "Can Crystal Palace",
      "climb out?"
-    ]
-   }
-  },
-  "13": {
-   "league": "epl",
-   "event": "401879188",
-   "note": "Manchester United vs Sunderland, 2026-12-30T19:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "15th v 17th: both in the bottom six",
-    "mod": {
-     "type": "table",
-     "title": "Premier League · as it stands",
-     "h": "360",
-     "a": "366",
-     "rows": [
-      {
-       "id": "359",
-       "n": "Arsenal",
-       "p": 17,
-       "gd": 14,
-       "gf": 29,
-       "pts": 38
-      },
-      {
-       "id": "382",
-       "n": "Man City",
-       "p": 18,
-       "gd": 12,
-       "gf": 34,
-       "pts": 35
-      },
-      {
-       "id": "331",
-       "n": "Brighton",
-       "p": 18,
-       "gd": 25,
-       "gf": 37,
-       "pts": 34
-      },
-      {
-       "id": "357",
-       "n": "Leeds",
-       "p": 18,
-       "gd": 13,
-       "gf": 27,
-       "pts": 30
-      },
-      {
-       "id": "364",
-       "n": "Liverpool",
-       "p": 17,
-       "gd": 7,
-       "gf": 24,
-       "pts": 30
-      },
-      {
-       "id": "362",
-       "n": "Aston Villa",
-       "p": 17,
-       "gd": 8,
-       "gf": 31,
-       "pts": 28
-      },
-      {
-       "id": "337",
-       "n": "Brentford",
-       "p": 17,
-       "gd": 12,
-       "gf": 29,
-       "pts": 26
-      },
-      {
-       "id": "363",
-       "n": "Chelsea",
-       "p": 17,
-       "gd": 3,
-       "gf": 33,
-       "pts": 26
-      },
-      {
-       "id": "361",
-       "n": "Newcastle",
-       "p": 17,
-       "gd": 3,
-       "gf": 26,
-       "pts": 25
-      },
-      {
-       "id": "306",
-       "n": "Hull",
-       "p": 18,
-       "gd": 1,
-       "gf": 23,
-       "pts": 25
-      },
-      {
-       "id": "367",
-       "n": "Spurs",
-       "p": 18,
-       "gd": 1,
-       "gf": 19,
-       "pts": 24
-      },
-      {
-       "id": "349",
-       "n": "Bournemouth",
-       "p": 17,
-       "gd": -1,
-       "gf": 22,
-       "pts": 23
-      },
-      {
-       "id": "368",
-       "n": "Everton",
-       "p": 18,
-       "gd": -7,
-       "gf": 18,
-       "pts": 19
-      },
-      {
-       "id": "393",
-       "n": "Nottm Forest",
-       "p": 17,
-       "gd": -6,
-       "gf": 17,
-       "pts": 18
-      },
-      {
-       "id": "366",
-       "n": "Sunderland",
-       "p": 17,
-       "gd": -9,
-       "gf": 16,
-       "pts": 17
-      },
-      {
-       "id": "388",
-       "n": "Coventry",
-       "p": 17,
-       "gd": -19,
-       "gf": 18,
-       "pts": 16
-      },
-      {
-       "id": "360",
-       "n": "Man Utd",
-       "p": 17,
-       "gd": -12,
-       "gf": 23,
-       "pts": 14
-      },
-      {
-       "id": "370",
-       "n": "Fulham",
-       "p": 17,
-       "gd": -12,
-       "gf": 15,
-       "pts": 13
-      },
-      {
-       "id": "384",
-       "n": "C Palace",
-       "p": 17,
-       "gd": -16,
-       "gf": 23,
-       "pts": 13
-      },
-      {
-       "id": "373",
-       "n": "Ipswich",
-       "p": 17,
-       "gd": -17,
-       "gf": 18,
-       "pts": 13
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "15th v 17th",
-     "at the bottom"
     ]
    }
   },
