@@ -8,7 +8,7 @@ on:
 jobs:
   golive:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12   # 31 Dec 2026: a full checkout of the 6 GB repo took over 5 min and two runs were cancelled
     strategy:
       fail-fast: false
       matrix:
@@ -22,6 +22,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          sparse-checkout: |
+            tools/live
+            docs/live
+          filter: blob:none
       - uses: actions/setup-node@v4
         with:
           node-version: 20
