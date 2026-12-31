@@ -317,6 +317,49 @@
    "note": "NBA all games, Thursday, December 31",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "10": {
+   "league": "ncaaf",
+   "event": "401874431",
+   "note": "Missouri Tigers vs Baylor Bears, 2027-01-01T00:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "NCAAF",
+    "strap": "Missouri 7-5, Baylor 6-6",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "7-5",
+       "a": "6-6"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "11th",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWL",
+       "a": "WWLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NCAAF",
+    "headline": [
+     "6-6 v 7-5"
+    ]
+   }
+  },
   "14": {
    "league": "nhl",
    "event": null,
