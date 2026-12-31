@@ -328,172 +328,45 @@
    }
   },
   "7": {
-   "league": "ksa",
-   "event": "401900842",
-   "note": "Al Kholood vs Al Hazem, 2026-12-31T15:10:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
+   "league": "ncaaf",
+   "event": "401874396",
+   "note": "UCLA Bruins vs SMU Mustangs, 2026-12-31T19:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
    "angle": {
-    "tag": "Saudi Pro League",
-    "strap": "8th v 14th in the Saudi Pro League",
+    "tag": "NCAAF",
+    "strap": "UCLA 10-3, SMU 7-5",
     "mod": {
-     "type": "table",
-     "title": "Saudi Pro League · as it stands",
-     "h": "22028",
-     "a": "21964",
+     "type": "duel",
+     "title": "Tale of the tape",
      "rows": [
       {
-       "id": "929",
-       "n": "Al Hilal",
-       "p": 16,
-       "gd": 33,
-       "gf": 45,
-       "pts": 43
+       "k": "Record",
+       "h": "10-3",
+       "a": "7-5"
       },
       {
-       "id": "817",
-       "n": "Al Nassr",
-       "p": 16,
-       "gd": 20,
-       "gf": 37,
-       "pts": 40
+       "k": "Conf. seed",
+       "h": "3rd",
+       "a": "6th"
       },
       {
-       "id": "22022",
-       "n": "Al Qadsiah",
-       "p": 16,
-       "gd": 27,
-       "gf": 42,
-       "pts": 37
+       "k": "Streak",
+       "h": "L3",
+       "a": "L3"
       },
       {
-       "id": "8346",
-       "n": "Al Ahli",
-       "p": 16,
-       "gd": 16,
-       "gf": 40,
-       "pts": 34
-      },
-      {
-       "id": "2276",
-       "n": "Al Ittihad",
-       "p": 16,
-       "gd": 13,
-       "gf": 31,
-       "pts": 33
-      },
-      {
-       "id": "793",
-       "n": "Al Shabab",
-       "p": 16,
-       "gd": 8,
-       "gf": 31,
-       "pts": 24
-      },
-      {
-       "id": "130899",
-       "n": "Neom SC",
-       "p": 16,
-       "gd": 3,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "22028",
-       "n": "Al Kholood",
-       "p": 16,
-       "gd": -5,
-       "gf": 27,
-       "pts": 23
-      },
-      {
-       "id": "8363",
-       "n": "Al Ettifaq",
-       "p": 16,
-       "gd": -3,
-       "gf": 22,
-       "pts": 22
-      },
-      {
-       "id": "131746",
-       "n": "Al Diriyah",
-       "p": 16,
-       "gd": -2,
-       "gf": 18,
-       "pts": 20
-      },
-      {
-       "id": "21829",
-       "n": "Al Khaleej",
-       "p": 16,
-       "gd": -12,
-       "gf": 19,
-       "pts": 16
-      },
-      {
-       "id": "21827",
-       "n": "Al Fayha",
-       "p": 16,
-       "gd": -6,
-       "gf": 22,
-       "pts": 15
-      },
-      {
-       "id": "21446",
-       "n": "Al Faisaly",
-       "p": 16,
-       "gd": -12,
-       "gf": 19,
-       "pts": 14
-      },
-      {
-       "id": "21964",
-       "n": "Al Hazem",
-       "p": 16,
-       "gd": -9,
-       "gf": 22,
-       "pts": 13
-      },
-      {
-       "id": "21965",
-       "n": "Al Riyadh",
-       "p": 16,
-       "gd": -25,
-       "gf": 13,
-       "pts": 13
-      },
-      {
-       "id": "18459",
-       "n": "Al Taawoun",
-       "p": 16,
-       "gd": -13,
-       "gf": 11,
-       "pts": 12
-      },
-      {
-       "id": "13033",
-       "n": "Al Fateh",
-       "p": 16,
-       "gd": -18,
-       "gf": 14,
-       "pts": 9
-      },
-      {
-       "id": "21833",
-       "n": "Abha",
-       "p": 16,
-       "gd": -15,
-       "gf": 9,
-       "pts": 5
+       "k": "Last 5",
+       "h": "WWLLL",
+       "a": "LWLLL"
       }
      ]
     }
    },
    "th": {
-    "tag": "Saudi Pro League",
+    "tag": "NCAAF",
     "headline": [
-     "8th v 14th",
-     "10 points apart"
+     "7-5 v 10-3"
     ]
    }
   },
@@ -518,6 +391,201 @@
    "boardRank": "nba",
    "note": "NBA all games, Thursday, December 31",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "10": {
+   "league": "nhl",
+   "event": "401893036",
+   "note": "Detroit Red Wings vs Carolina Hurricanes, 2026-12-31T19:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Red Wings 15-20-5, Hurricanes 30-6-3",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-20-5",
+       "a": "30-6-3"
+      },
+      {
+       "k": "East seed",
+       "h": "14th",
+       "a": "1st"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W3"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-3-2",
+       "a": "8-2-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLWL",
+       "a": "WLWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "30-6-3 v 15-20-5",
+     "1st v 14th in the East"
+    ]
+   }
+  },
+  "11": {
+   "league": "nhl",
+   "event": "401893038",
+   "note": "Columbus Blue Jackets vs Washington Capitals, 2026-12-31T19:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Capitals have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-18-2",
+       "a": "22-15-0"
+      },
+      {
+       "k": "East seed",
+       "h": "12th",
+       "a": "10th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W4"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-4-1",
+       "a": "8-2-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWLLW",
+       "a": "LWWWW"
+      }
+     ],
+     "note": "Season series: WSH leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Blue Jackets stop it?"
+    ]
+   }
+  },
+  "12": {
+   "league": "nhl",
+   "event": "401893037",
+   "note": "Tampa Bay Lightning vs Montreal Canadiens, 2026-12-31T19:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Lightning have lost five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "20-14-6",
+       "a": "20-13-8"
+      },
+      {
+       "k": "East seed",
+       "h": "6th",
+       "a": "5th"
+      },
+      {
+       "k": "Streak",
+       "h": "L5",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-4-3",
+       "a": "5-2-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "WLWWL"
+      }
+     ],
+     "note": "Season series: TB leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Five defeats in a row",
+     "can the Lightning end it?"
+    ]
+   }
+  },
+  "13": {
+   "league": "nhl",
+   "event": "401893035",
+   "note": "Ottawa Senators vs Pittsburgh Penguins, 2026-12-31T19:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: OTT leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "24-11-5",
+       "a": "15-21-3"
+      },
+      {
+       "k": "East seed",
+       "h": "3rd",
+       "a": "15th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-2-2",
+       "a": "5-4-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWLW",
+       "a": "LWLLL"
+      }
+     ],
+     "note": "Season series: OTT leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "OTT leads series 1-0"
+    ]
+   }
   },
   "14": {
    "league": "sb1336",
@@ -555,19 +623,6 @@
     "hid": "43111",
     "aid": "35512",
     "fx": "4479283",
-    "lg": "Football"
-   }
-  },
-  "20": {
-   "league": "sb37868",
-   "event": "7523576",
-   "note": "Hapoel Herzliya vs Kfar Saba 1928, 2026-12-31T16:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "11657",
-    "aid": "41102",
-    "fx": "4439825",
     "lg": "Football"
    }
   }
@@ -1552,7 +1607,7 @@
   "1361": "7406927:1 7406928:1 7431738:1 7432667:1 7433305:1 7433637:1 7435470:1 7435471:1 7469915:1 7483038:1",
   "1365": "7433728:1 7441387:1 7441388:1 7441389:1 7441390:1 7441391:1 7469106:1 7469107:1 7469108:1 7470221:1",
   "1367": "7499126:1 7499127:1 7499128:1 7510560:1 7510561:1 7510869:1 7510870:1 7511164:1 7511165:1 7511166:1",
-  "1368": "7372387:1 7372388:1 7431898:0 7456477:0 7456478:1 7464342:1 7464343:1 7464344:1 7469143:1 7487838:1",
+  "1368": "7372388:1 7431898:0 7456477:0 7456478:1 7464342:1 7464343:1 7464344:1 7469143:1 7487838:1 7487839:1",
   "1370": "7453461:1 7453462:1 7469953:1 7469954:1 7469955:1 7469956:1 7469957:1 7486951:1 7508313:1 7508314:1",
   "1373": "7384148:1 7384149:1 7384150:1 7397036:1 7398140:1 7398141:1 7398142:1 7398143:1 7439193:1 7467998:1",
   "1375": "7384155:1 7384156:1 7384157:1 7384158:1 7384159:1 7398149:1 7398150:1 7398151:1 7398152:1 7398153:1",
@@ -1716,7 +1771,7 @@
   "37829": "7469597:1 7510521:0 7510578:0 7510579:0 7525590:0 7536848:0 7536954:1 7537251:0 7537328:1",
   "37838": "7537353:1 7537354:1 7537484:0 7537485:0 7537486:0 7537555:0 7537667:0 7537691:0 7537692:1 7537694:0",
   "37860": "7359564:1 7359565:1 7359566:1 7359567:1 7359568:1 7359569:1 7359570:1",
-  "37867": "7499462:1 7503168:1 7508237:1 7510640:1 7511086:1 7511087:1 7511088:1 7511089:1 7511090:1 7511092:1",
+  "37867": "7503168:1 7508237:1 7510640:1 7511086:1 7511087:1 7511088:1 7511089:1 7511090:1 7511092:1 7524275:1",
   "37868": "7510641:1 7511093:1 7511095:1 7511096:1 7511097:1 7511098:1 7523575:1 7523576:1 7523578:1 7524278:1",
   "37886": "7432003:0 7432004:1 7432005:1 7432006:1 7432007:1 7432008:1 7460230:0 7470054:1 7470056:1 7470057:1",
   "37887": "7432798:1 7432799:0 7432800:0 7433247:0 7468874:1 7468875:1 7468877:1 7470060:0 7470061:1 7470062:1",
