@@ -168,186 +168,16 @@
    }
   },
   "4": {
-   "league": "sb37867",
-   "event": "7524275",
-   "note": "Nahariya vs Maccabi Nujeidat Ahmad, 2026-12-31T17:00:00Z",
+   "league": "sb1270",
+   "event": "7537558",
+   "note": "Cavalier vs Mount Pleasant, 2026-12-31T20:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
+   "tt": "plain",
    "sb": {
-    "hid": "30266",
-    "aid": "30264",
-    "fx": "4439518",
-    "lg": "Israel Liga Alef North"
-   }
-  },
-  "5": {
-   "league": "ksa",
-   "event": "401900843",
-   "note": "Al Ittihad vs Al Taawoun, 2026-12-31T17:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "angle": {
-    "tag": "Relegation fight",
-    "strap": "Al Taawoun can leave the bottom three with a win",
-    "mod": {
-     "type": "table",
-     "title": "Saudi Pro League · as it stands",
-     "h": "2276",
-     "a": "18459",
-     "rows": [
-      {
-       "id": "929",
-       "n": "Al Hilal",
-       "p": 16,
-       "gd": 33,
-       "gf": 45,
-       "pts": 43
-      },
-      {
-       "id": "817",
-       "n": "Al Nassr",
-       "p": 16,
-       "gd": 20,
-       "gf": 37,
-       "pts": 40
-      },
-      {
-       "id": "22022",
-       "n": "Al Qadsiah",
-       "p": 16,
-       "gd": 27,
-       "gf": 42,
-       "pts": 37
-      },
-      {
-       "id": "8346",
-       "n": "Al Ahli",
-       "p": 16,
-       "gd": 16,
-       "gf": 40,
-       "pts": 34
-      },
-      {
-       "id": "2276",
-       "n": "Al Ittihad",
-       "p": 16,
-       "gd": 13,
-       "gf": 31,
-       "pts": 33
-      },
-      {
-       "id": "8363",
-       "n": "Al Ettifaq",
-       "p": 17,
-       "gd": -2,
-       "gf": 24,
-       "pts": 25
-      },
-      {
-       "id": "793",
-       "n": "Al Shabab",
-       "p": 16,
-       "gd": 8,
-       "gf": 31,
-       "pts": 24
-      },
-      {
-       "id": "130899",
-       "n": "Neom SC",
-       "p": 16,
-       "gd": 3,
-       "gf": 21,
-       "pts": 23
-      },
-      {
-       "id": "22028",
-       "n": "Al Kholood",
-       "p": 16,
-       "gd": -5,
-       "gf": 27,
-       "pts": 23
-      },
-      {
-       "id": "131746",
-       "n": "Al Diriyah",
-       "p": 16,
-       "gd": -2,
-       "gf": 18,
-       "pts": 20
-      },
-      {
-       "id": "21829",
-       "n": "Al Khaleej",
-       "p": 16,
-       "gd": -12,
-       "gf": 19,
-       "pts": 16
-      },
-      {
-       "id": "21827",
-       "n": "Al Fayha",
-       "p": 17,
-       "gd": -7,
-       "gf": 23,
-       "pts": 15
-      },
-      {
-       "id": "21446",
-       "n": "Al Faisaly",
-       "p": 16,
-       "gd": -12,
-       "gf": 19,
-       "pts": 14
-      },
-      {
-       "id": "21964",
-       "n": "Al Hazem",
-       "p": 16,
-       "gd": -9,
-       "gf": 22,
-       "pts": 13
-      },
-      {
-       "id": "21965",
-       "n": "Al Riyadh",
-       "p": 16,
-       "gd": -25,
-       "gf": 13,
-       "pts": 13
-      },
-      {
-       "id": "18459",
-       "n": "Al Taawoun",
-       "p": 16,
-       "gd": -13,
-       "gf": 11,
-       "pts": 12
-      },
-      {
-       "id": "13033",
-       "n": "Al Fateh",
-       "p": 16,
-       "gd": -18,
-       "gf": 14,
-       "pts": 9
-      },
-      {
-       "id": "21833",
-       "n": "Abha",
-       "p": 16,
-       "gd": -15,
-       "gf": 9,
-       "pts": 5
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Relegation fight",
-    "headline": [
-     "Can Al Taawoun",
-     "climb out?"
-    ]
+    "hid": "21459",
+    "aid": "30295",
+    "fx": "4486356",
+    "lg": "Jamaica Premier League"
    }
   },
   "6": {
@@ -713,6 +543,49 @@
     "headline": [
      "Eleven defeats in a row",
      "can the Bucks end it?"
+    ]
+   }
+  },
+  "16": {
+   "league": "ncaaf",
+   "event": "401874430",
+   "note": "Ole Miss Rebels vs USC Trojans, 2026-12-31T20:45:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "NCAAF",
+    "strap": "Ole Miss 8-4, USC 9-3",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-4",
+       "a": "9-3"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "8th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "W2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLWW",
+       "a": "LWLWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NCAAF",
+    "headline": [
+     "9-3 v 8-4"
     ]
    }
   },
