@@ -355,6 +355,50 @@
     ]
    }
   },
+  "8": {
+   "league": "ncaab",
+   "event": "401920583",
+   "note": "Butler Bulldogs vs UConn Huskies, 2027-01-01T00:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "College Basketball",
+    "strap": "Butler 8-6, UConn 9-4",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-6",
+       "a": "9-4"
+      },
+      {
+       "k": "Big East seed",
+       "h": "11th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWL",
+       "a": "WWWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "College Basketball",
+    "headline": [
+     "9-4 v 8-6",
+     "2nd v 11th in the Big East"
+    ]
+   }
+  },
   "9": {
    "league": "nba",
    "event": null,
@@ -372,55 +416,6 @@
    "boardRank": "last",
    "note": "NHL all games, Thursday, December 31",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "15": {
-   "league": "nba",
-   "event": "401910227",
-   "note": "Atlanta Hawks vs Milwaukee Bucks, 2026-12-31T20:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Bucks have lost eleven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-13",
-       "a": "5-29"
-      },
-      {
-       "k": "East seed",
-       "h": "5th",
-       "a": "15th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L11"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "0-10"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLW",
-       "a": "LLLLL"
-      }
-     ],
-     "note": "Season series: ATL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Eleven defeats in a row",
-     "can the Bucks end it?"
-    ]
-   }
   },
   "16": {
    "league": "ncaaf",
