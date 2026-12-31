@@ -118,6 +118,55 @@
     ]
    }
   },
+  "3": {
+   "league": "nhl",
+   "event": "401893039",
+   "note": "Vegas Golden Knights vs St. Louis Blues, 2026-12-31T20:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: STL leads series 1-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "21-9-11",
+       "a": "21-16-4"
+      },
+      {
+       "k": "West seed",
+       "h": "3rd",
+       "a": "8th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "3-2-5",
+       "a": "4-5-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLW",
+       "a": "WWWLL"
+      }
+     ],
+     "note": "Season series: STL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting two",
+     "STL leads series 1-0"
+    ]
+   }
+  },
   "4": {
    "league": "sb37867",
    "event": "7524275",
@@ -302,16 +351,51 @@
    }
   },
   "6": {
-   "league": "sb2024",
-   "event": "7525840",
-   "note": "Naft Missan vs Karbala, 2026-12-31T16:00:00Z",
+   "league": "nba",
+   "event": "401910229",
+   "note": "Indiana Pacers vs Orlando Magic, 2026-12-31T20:00:00Z",
    "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "18739",
-    "aid": "11524",
-    "fx": "4447026",
-    "lg": "Iraq Stars League"
+   "angle": {
+    "tag": "NBA",
+    "strap": "Pacers 15-18, Magic 17-15",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-18",
+       "a": "17-15"
+      },
+      {
+       "k": "East seed",
+       "h": "9th",
+       "a": "6th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "6-4",
+       "a": "6-4"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWLW",
+       "a": "WLWWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "17-15 v 15-18",
+     "6th v 9th in the East"
+    ]
    }
   },
   "7": {
@@ -582,6 +666,103 @@
    "boardRank": "last",
    "note": "NHL all games, Thursday, December 31",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
+  },
+  "15": {
+   "league": "nba",
+   "event": "401910227",
+   "note": "Atlanta Hawks vs Milwaukee Bucks, 2026-12-31T20:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Bucks have lost eleven in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-13",
+       "a": "5-29"
+      },
+      {
+       "k": "East seed",
+       "h": "5th",
+       "a": "15th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "L11"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "0-10"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWLLW",
+       "a": "LLLLL"
+      }
+     ],
+     "note": "Season series: ATL leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Eleven defeats in a row",
+     "can the Bucks end it?"
+    ]
+   }
+  },
+  "17": {
+   "league": "nba",
+   "event": "401910228",
+   "note": "Cleveland Cavaliers vs LA Clippers, 2026-12-31T20:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "NBA",
+    "strap": "Cavaliers 15-18, Clippers 6-26",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "15-18",
+       "a": "6-26"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "8th",
+       "a": "14th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-5",
+       "a": "1-9"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "LWLLL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NBA",
+    "headline": [
+     "6-26 v 15-18"
+    ]
+   }
   }
  },
  "fit": {
