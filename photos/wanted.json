@@ -1,9 +1,9 @@
 [
  {
-  "slug": "gainbridge-fieldhouse",
-  "name": "Gainbridge Fieldhouse",
-  "city": "Indianapolis",
-  "country": ""
+  "slug": "reale-arena",
+  "name": "Reale Arena",
+  "city": "San Sebastian",
+  "country": "Spain"
  },
  {
   "slug": "mortgage-matchup-center",
@@ -12,9 +12,27 @@
   "country": ""
  },
  {
+  "slug": "gainbridge-fieldhouse",
+  "name": "Gainbridge Fieldhouse",
+  "city": "Indianapolis",
+  "country": ""
+ },
+ {
   "slug": "benchmark-international-arena",
   "name": "Benchmark International Arena",
   "city": "Tampa",
+  "country": "USA"
+ },
+ {
+  "slug": "lenovo-center",
+  "name": "Lenovo Center",
+  "city": "Raleigh",
+  "country": "USA"
+ },
+ {
+  "slug": "grand-casino-arena",
+  "name": "Grand Casino Arena",
+  "city": "Saint Paul",
   "country": "USA"
  }
 ]
