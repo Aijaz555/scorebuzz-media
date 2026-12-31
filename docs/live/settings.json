@@ -35,52 +35,117 @@
    "note": "NHL all games, Wednesday, December 30",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "2": {
-   "league": "nhl",
-   "event": "401893031",
-   "note": "Florida Panthers vs Buffalo Sabres, 2026-12-31T00:00:00Z",
+  "4": {
+   "league": "aleaguew",
+   "event": "401913210",
+   "note": "Central Coast Mariners vs Melbourne City, 2026-12-31T05:15:00Z",
    "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
    "angle": {
-    "tag": "Season series",
-    "strap": "Season series: Series tied 1-1",
+    "tag": "Race for the top places",
+    "strap": "3rd v 6th, 2 points apart",
     "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
+     "type": "table",
+     "title": "A-League Women · as it stands",
+     "h": "21991",
+     "a": "20280",
      "rows": [
       {
-       "k": "Record",
-       "h": "23-11-5",
-       "a": "20-14-5"
+       "id": "20282",
+       "n": "Perth Glory",
+       "p": 9,
+       "gd": 7,
+       "gf": 8,
+       "pts": 18
       },
       {
-       "k": "East seed",
-       "h": "4th",
-       "a": "7th"
+       "id": "20288",
+       "n": "Canberra Utd",
+       "p": 8,
+       "gd": 1,
+       "gf": 10,
+       "pts": 18
       },
       {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L1"
+       "id": "21991",
+       "n": "CC Mariners",
+       "p": 8,
+       "gd": 6,
+       "gf": 16,
+       "pts": 13
       },
       {
-       "k": "Last 10",
-       "h": "6-2-2",
-       "a": "7-3-0"
+       "id": "21133",
+       "n": "Wellington",
+       "p": 8,
+       "gd": 6,
+       "gf": 13,
+       "pts": 13
       },
       {
-       "k": "Last 5",
-       "h": "LWLWW",
-       "a": "WWWWL"
+       "id": "20284",
+       "n": "Melbourne V",
+       "p": 7,
+       "gd": 1,
+       "gf": 5,
+       "pts": 12
+      },
+      {
+       "id": "20280",
+       "n": "Melbourne C",
+       "p": 7,
+       "gd": 9,
+       "gf": 13,
+       "pts": 11
+      },
+      {
+       "id": "20281",
+       "n": "Brisbane",
+       "p": 9,
+       "gd": -7,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "20285",
+       "n": "Sydney FC",
+       "p": 8,
+       "gd": -13,
+       "gf": 7,
+       "pts": 7
+      },
+      {
+       "id": "20283",
+       "n": "Western Sydney",
+       "p": 7,
+       "gd": -4,
+       "gf": 7,
+       "pts": 6
+      },
+      {
+       "id": "20286",
+       "n": "Adelaide Utd",
+       "p": 7,
+       "gd": -4,
+       "gf": 6,
+       "pts": 6
+      },
+      {
+       "id": "20287",
+       "n": "Newcastle Jets ",
+       "p": 6,
+       "gd": -2,
+       "gf": 4,
+       "pts": 5
       }
-     ],
-     "note": "Season series: Series tied 1-1"
+     ]
     }
    },
    "th": {
-    "tag": "Season series",
+    "tag": "Race for the top places",
     "headline": [
-     "Meeting three",
-     "tied 1-1"
+     "3rd v 6th",
+     "2 points apart"
     ]
    }
   },
@@ -149,54 +214,6 @@
    "note": "NBA all games, Wednesday, December 30",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "10": {
-   "league": "nhl",
-   "event": "401893032",
-   "note": "Boston Bruins vs Edmonton Oilers, 2026-12-31T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Bruins 21-17-1, Oilers 28-9-4",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "21-17-1",
-       "a": "28-9-4"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "10th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6-0",
-       "a": "8-2-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLWW",
-       "a": "WWWWL"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "28-9-4 v 21-17-1"
-    ]
-   }
-  },
   "11": {
    "league": "ncaaf",
    "event": "401874299",
@@ -238,104 +255,6 @@
     "headline": [
      "13 wins in a row",
      "can the Miami stop it?"
-    ]
-   }
-  },
-  "12": {
-   "league": "nba",
-   "event": "401910221",
-   "note": "Toronto Raptors vs Washington Wizards, 2026-12-31T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: WSH leads series 2-1",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-19",
-       "a": "12-21"
-      },
-      {
-       "k": "East seed",
-       "h": "11th",
-       "a": "14th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "4-6"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLW",
-       "a": "LWLWL"
-      }
-     ],
-     "note": "Season series: WSH leads series 2-1"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting four",
-     "WSH leads series 2-1"
-    ]
-   }
-  },
-  "13": {
-   "league": "nba",
-   "event": "401910222",
-   "note": "Chicago Bulls vs Boston Celtics, 2026-12-31T01:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Celtics have won twelve in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-19",
-       "a": "24-8"
-      },
-      {
-       "k": "East seed",
-       "h": "12th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W12"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "10-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLL",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: BOS leads series 2-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Twelve wins in a row",
-     "can the Bulls stop it?"
     ]
    }
   },
