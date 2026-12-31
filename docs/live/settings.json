@@ -26,6 +26,104 @@
  "top25": 15,
  "pin": null,
  "slots": {
+  "1": {
+   "league": "nhl",
+   "event": "401891812",
+   "note": "Utah Mammoth vs Colorado Avalanche, 2026-12-31T23:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Season series",
+    "strap": "Season series: UTA leads series 2-0",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "21-15-5",
+       "a": "23-10-5"
+      },
+      {
+       "k": "West seed",
+       "h": "7th",
+       "a": "4th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-3-2",
+       "a": "5-3-2"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLLLW",
+       "a": "WLWLW"
+      }
+     ],
+     "note": "Season series: UTA leads series 2-0"
+    }
+   },
+   "th": {
+    "tag": "Season series",
+    "headline": [
+     "Meeting three",
+     "UTA leads series 2-0"
+    ]
+   }
+  },
+  "2": {
+   "league": "nba",
+   "event": "401910231",
+   "note": "Sacramento Kings vs Brooklyn Nets, 2026-12-31T23:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Kings have lost five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "4-27",
+       "a": "12-21"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "15th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "L5",
+       "a": "L2"
+      },
+      {
+       "k": "Last 10",
+       "h": "2-8",
+       "a": "4-6"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "WLWLL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Five defeats in a row",
+     "can the Kings end it?"
+    ]
+   }
+  },
   "3": {
    "league": "nhl",
    "event": "401893039",
