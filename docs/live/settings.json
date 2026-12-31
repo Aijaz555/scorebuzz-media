@@ -173,6 +173,48 @@
     ]
    }
   },
+  "4": {
+   "league": "pwhl",
+   "event": "401935386",
+   "note": "Seattle Torrent vs New York Sirens, 2026-12-31T22:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "PWHL",
+    "strap": "Seattle Torrent , New York Sirens ",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "",
+       "a": ""
+      },
+      {
+       "k": "Conf. seed",
+       "h": "0th",
+       "a": "0th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L3"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "LWLLL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "PWHL",
+    "headline": [
+     " v "
+    ]
+   }
+  },
   "5": {
    "league": "nba",
    "event": "401910230",
@@ -313,19 +355,6 @@
     ]
    }
   },
-  "8": {
-   "league": "sb2491",
-   "event": "7525846",
-   "note": "Gendrim vs SNIM, 2026-12-31T19:50:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "37532",
-    "aid": "12901",
-    "fx": "4479284",
-    "lg": "Football"
-   }
-  },
   "9": {
    "league": "nba",
    "event": null,
@@ -334,201 +363,6 @@
    "boardRank": "nba",
    "note": "NBA all games, Thursday, December 31",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
-  },
-  "10": {
-   "league": "nhl",
-   "event": "401893036",
-   "note": "Detroit Red Wings vs Carolina Hurricanes, 2026-12-31T19:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "NHL",
-    "strap": "Red Wings 15-20-5, Hurricanes 30-6-3",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "15-20-5",
-       "a": "30-6-3"
-      },
-      {
-       "k": "East seed",
-       "h": "14th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-3-2",
-       "a": "8-2-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLWL",
-       "a": "WLWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NHL",
-    "headline": [
-     "30-6-3 v 15-20-5",
-     "1st v 14th in the East"
-    ]
-   }
-  },
-  "11": {
-   "league": "nhl",
-   "event": "401893038",
-   "note": "Columbus Blue Jackets vs Washington Capitals, 2026-12-31T19:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Capitals have won four in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-18-2",
-       "a": "22-15-0"
-      },
-      {
-       "k": "East seed",
-       "h": "12th",
-       "a": "10th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W4"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-4-1",
-       "a": "8-2-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWLLW",
-       "a": "LWWWW"
-      }
-     ],
-     "note": "Season series: WSH leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Four wins in a row",
-     "can the Blue Jackets stop it?"
-    ]
-   }
-  },
-  "12": {
-   "league": "nhl",
-   "event": "401893037",
-   "note": "Tampa Bay Lightning vs Montreal Canadiens, 2026-12-31T19:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Lightning have lost five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "20-14-6",
-       "a": "20-13-8"
-      },
-      {
-       "k": "East seed",
-       "h": "6th",
-       "a": "5th"
-      },
-      {
-       "k": "Streak",
-       "h": "L5",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-4-3",
-       "a": "5-2-3"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLLLL",
-       "a": "WLWWL"
-      }
-     ],
-     "note": "Season series: TB leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Five defeats in a row",
-     "can the Lightning end it?"
-    ]
-   }
-  },
-  "13": {
-   "league": "nhl",
-   "event": "401893035",
-   "note": "Ottawa Senators vs Pittsburgh Penguins, 2026-12-31T19:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: OTT leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "24-11-5",
-       "a": "15-21-3"
-      },
-      {
-       "k": "East seed",
-       "h": "3rd",
-       "a": "15th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L3"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-2-2",
-       "a": "5-4-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLW",
-       "a": "LWLLL"
-      }
-     ],
-     "note": "Season series: OTT leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "OTT leads series 1-0"
-    ]
-   }
   },
   "14": {
    "league": "nhl",
