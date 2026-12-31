@@ -209,55 +209,6 @@
     ]
    }
   },
-  "5": {
-   "league": "nba",
-   "event": "401910230",
-   "note": "Minnesota Timberwolves vs Denver Nuggets, 2026-12-31T21:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: MIN leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "22-12",
-       "a": "18-13"
-      },
-      {
-       "k": "West seed",
-       "h": "4th",
-       "a": "7th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "6-4"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLW",
-       "a": "WWWWL"
-      }
-     ],
-     "note": "Season series: MIN leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "MIN leads series 1-0"
-    ]
-   }
-  },
   "6": {
    "league": "pwhl",
    "event": "401935321",
