@@ -1,0 +1,310 @@
+[
+ {
+  "id": "01-villa-liverpool",
+  "time": "2026-12-31T11:00:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · VILLA PARK",
+  "venue": "Villa Park",
+  "kind": "score",
+  "home": "Aston Villa",
+  "homeScore": 2,
+  "away": "Liverpool",
+  "awayScore": 5,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "headline": "2-0 down. Then FIVE in a row.",
+  "sub": "Mings sent off on 40'. Nyoni, Mac Allister, Chiesa, Koumas and Wirtz turned it round. Liverpool back in the top four.",
+  "caption": "🤯 Aston Villa 2-0 up. Liverpool win 5-2.\n\nPau Torres and a John McGinn penalty put Villa in control, then Tyrone Mings was sent off on 40 minutes. Trey Nyoni pulled one back in first-half stoppage time, and Alexis Mac Allister, Federico Chiesa, Lewis Koumas and Florian Wirtz did the rest. Liverpool are the first Premier League team to win away by three or more after trailing by two, and they're back up to fourth.\n\nWas the red card the turning point? 👇\n\n#LFC #Liverpool #AVFC #PremierLeague"
+ },
+ {
+  "id": "02-ipswich-chelsea",
+  "time": "2026-12-31T11:55:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · PORTMAN ROAD",
+  "venue": "Portman Road",
+  "kind": "score",
+  "home": "Ipswich Town",
+  "homeScore": 0,
+  "away": "Chelsea",
+  "awayScore": 4,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+  "headline": "Caicedo's first-ever double",
+  "sub": "Two set-piece goals for Caicedo, then Rogers and João Pedro (his 9th). Ipswich start 2027 bottom.",
+  "caption": "💪 Moisés Caicedo, goal machine?\n\nThe Chelsea midfielder scored the first brace of his career, both from set pieces, before Morgan Rogers curled in a third and João Pedro headed his ninth of the season. Chelsea have won two in a row and are a point off fifth. Ipswich lost for the first time under caretaker Sone Aluko and will start 2027 bottom of the table.\n\nCan Chelsea get back into the top four race? 👇\n\n#CFC #Chelsea #ITFC #PremierLeague"
+ },
+ {
+  "id": "03-fulham-arsenal",
+  "time": "2026-12-31T13:55:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · CRAVEN COTTAGE",
+  "venue": "Craven Cottage",
+  "kind": "score",
+  "home": "Fulham",
+  "homeScore": 1,
+  "away": "Arsenal",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "headline": "Arsenal go six clear again",
+  "sub": "Bassey scored first, Hincapié and Tzolis replied. Arsenal 41 pts, Man City 35. Fulham: no win in 10.",
+  "caption": "🔴 Behind after 12 minutes. Six points clear by full time.\n\nCalvin Bassey put Fulham ahead at Craven Cottage, but Piero Hincapié levelled and Christos Tzolis won it before half-time, the move starting with a long throw from David Raya. Arsenal finish 2026 on 41 points, six clear of Manchester City. Fulham have now gone 10 league games without a win.\n\nIs this Arsenal's title to lose? 👇\n\n#Arsenal #AFC #FFC #PremierLeague"
+ },
+ {
+  "id": "04-united-sunderland",
+  "time": "2026-12-31T14:50:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · OLD TRAFFORD",
+  "venue": "Old Trafford",
+  "kind": "score",
+  "home": "Man United",
+  "homeScore": 2,
+  "away": "Sunderland",
+  "awayScore": 0,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "headline": "Two wins in a row, for the first time this season",
+  "sub": "Rashford inside two minutes. Bruno had a penalty saved, then scored. United up to 15th, four points clear of the drop.",
+  "caption": "🔴 A week ago Manchester United were bottom. Now they're 15th.\n\nMarcus Rashford scored inside two minutes, Robin Roefs saved a Bruno Fernandes penalty, and then Rashford set up Fernandes for 2-0 midway through the second half. It's the first time United have won back-to-back games this season, and their first back-to-back clean sheets since 2024. Next up: Brighton away on Saturday.\n\nAre United safe now? 👇\n\n#MUFC #ManUnited #SAFC #PremierLeague"
+ },
+ {
+  "id": "05-pl-top-2026",
+  "time": "2026-12-31T16:55:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · END OF 2026",
+  "kind": "list",
+  "headline": "How the top six finish 2026",
+  "rows": [
+   [
+    "1",
+    "Arsenal",
+    "41 pts"
+   ],
+   [
+    "2",
+    "Man City",
+    "35 pts"
+   ],
+   [
+    "3",
+    "Brighton",
+    "34 pts"
+   ],
+   [
+    "4",
+    "Liverpool",
+    "33 pts"
+   ],
+   [
+    "5",
+    "Leeds",
+    "30 pts"
+   ],
+   [
+    "6",
+    "Brentford",
+    "29 pts"
+   ]
+  ],
+  "sub": "All 20 teams have played 18. Chelsea are 7th on 29, Aston Villa 8th on 28.",
+  "caption": "📅 The Premier League table as 2026 ends.\n\nArsenal 41, Man City 35, Brighton 34, Liverpool 33, Leeds 30, Brentford 29, with Chelsea (29) and Aston Villa (28) just behind. Every team has played 18 games. Leeds and Brighton in the top five at New Year is not something many predicted in August.\n\nWho's top on 1 May? 👇\n\n#PremierLeague #PLTable #Arsenal #EPL"
+ },
+ {
+  "id": "06-newcastle-forest",
+  "time": "2026-12-31T17:50:00",
+  "sport": "football",
+  "league": "epl",
+  "label": "PREMIER LEAGUE · ST JAMES' PARK",
+  "venue": "St. James' Park",
+  "kind": "score",
+  "home": "Newcastle",
+  "homeScore": 2,
+  "away": "Nott'm Forest",
+  "awayScore": 2,
+  "status": "FULL TIME",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+  "headline": "Barnes hits 10, Forest hit back",
+  "sub": "Two Harvey Barnes goals in 20 minutes, then Delap and Gibbs-White. Dan Burn sent off in stoppage time.",
+  "caption": "😮 2-0 after 20 minutes. 2-2 after 62.\n\nHarvey Barnes scored twice early on to reach 10 Premier League goals for the season, but Nottingham Forest came back after the break through Liam Delap and captain Morgan Gibbs-White. Newcastle skipper Dan Burn was sent off for violent conduct in stoppage time after a VAR check.\n\nPoint gained or two dropped for Newcastle? 👇\n\n#NUFC #Newcastle #NFFC #PremierLeague"
+ },
+ {
+  "id": "07-scotland-rangers",
+  "time": "2026-12-31T19:40:00",
+  "sport": "football",
+  "league": "spl",
+  "label": "SCOTTISH PREMIERSHIP · WEDNESDAY",
+  "kind": "list",
+  "headline": "Rangers stay four clear of Celtic",
+  "rows": [
+   [
+    "Rangers 3-0 Dundee",
+    "Kim Min-Su 2",
+    "51 pts"
+   ],
+   [
+    "Dundee Utd 1-2 Celtic",
+    "Durán 2",
+    "47 pts"
+   ],
+   [
+    "St Johnstone 0-0 Hearts",
+    "",
+    "39 pts"
+   ]
+  ],
+  "sub": "Dundee had Owen Goodman sent off after 11 minutes at Ibrox. Celtic's Camilo Durán scored the rebound after his penalty was saved.",
+  "caption": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Four points in it at the top in Scotland.\n\nRangers beat 10-man Dundee 3-0 at Ibrox (Kim Min-Su twice, James Penrice), and Celtic won 2-1 at Dundee United, with Camilo Durán scoring both, the second from the rebound after his penalty was saved. Rangers 51, Celtic 47, Hearts 39 after a goalless draw at St Johnstone.\n\nWho wins the league? 👇\n\n#Rangers #Celtic #SPFL #ScottishPremiership"
+ },
+ {
+  "id": "08-pro-bowl-49ers",
+  "time": "2026-12-31T20:35:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "label": "NFL · PRO BOWL GAMES ROSTERS",
+  "kind": "headline",
+  "headline": "The 49ers lead the NFL in Pro Bowlers",
+  "sub": "Nine of their 10 picks are NFC starters. Seven teams got nobody, including the Panthers and the Patriots.",
+  "stat": [
+   "10",
+   "Pro Bowl picks for San Francisco"
+  ],
+  "caption": "🏈 The 2027 Pro Bowl rosters are out, and San Francisco own them.\n\nThe 49ers have an NFL-high 10 selections, and nine of them were named NFC starters. At the other end, seven teams didn't get a single player in, the Carolina Panthers and New England Patriots among them.\n\nWho's the biggest snub? 👇\n\n#ProBowl #49ers #FTTB #NFL"
+ },
+ {
+  "id": "09-celtics-13",
+  "time": "2026-12-31T22:25:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · CELTICS 115-100 BULLS",
+  "venue": "United Center",
+  "kind": "headline",
+  "headline": "13 straight for the Celtics",
+  "sub": "Pritchard 27 off the bench, George 25, Tatum 24 and 10 assists. Their longest run since 16 in a row in 2017-18.",
+  "stat": [
+   "25-8",
+   "no loss since 29 November"
+  ],
+  "caption": "☘️ Make it 13 in a row.\n\nPayton Pritchard scored 27 off the bench, Paul George added 25 and Jayson Tatum scored 18 of his 24 in the third quarter as Boston won 115-100 in Chicago. It's the Celtics' longest regular-season winning streak since a 16-game run in 2017-18, and they haven't lost since 29 November in San Antonio.\n\nHow far can this streak go? 👇\n\n#Celtics #BleedGreen #NBA #Tatum"
+ },
+ {
+  "id": "10-norris-mbe",
+  "time": "2026-12-31T23:20:00",
+  "sport": "racing",
+  "league": "f1",
+  "label": "F1 · NEW YEAR HONOURS",
+  "kind": "headline",
+  "headline": "Lando Norris gets an MBE",
+  "sub": "The 2025 world champion is on the New Year Honours list, alongside former Wales captain Aaron Ramsey.",
+  "caption": "🏁 Lando Norris, MBE.\n\nThe McLaren driver, who won the Formula 1 world title in 2025, has been made an MBE in the New Year Honours. Former Wales captain Aaron Ramsey also gets an MBE.\n\nDoes Norris win a second title in 2027? 👇\n\n#F1 #LandoNorris #McLaren #Formula1"
+ },
+ {
+  "id": "11-kucherov",
+  "time": "2027-01-01T01:10:00",
+  "sport": "nhl",
+  "league": "nhl",
+  "label": "NHL · TAMPA BAY LIGHTNING",
+  "kind": "headline",
+  "headline": "Lightning suspend Kucherov until he's traded",
+  "sub": "Suspended without pay \"until a suitable trade can be arranged\", the team said on Wednesday.",
+  "caption": "😳 This doesn't happen often in the NHL.\n\nThe Tampa Bay Lightning have suspended star winger Nikita Kucherov without pay \"until a suitable trade can be arranged\". Kucherov, who won the Hart Trophy as MVP in 2019 and two Stanley Cups in Tampa, wants out.\n\nWhere should Kucherov end up? 👇\n\n#GoBolts #Lightning #Kucherov #NHL"
+ },
+ {
+  "id": "12-gane-raf",
+  "time": "2027-01-01T03:00:00",
+  "sport": "mma",
+  "league": "ufc",
+  "label": "UFC · CIRYL GANE",
+  "kind": "headline",
+  "headline": "A UFC champion is going wrestling",
+  "sub": "Ciryl Gane will face Cain Velasquez in an RAF match in February: the first active UFC champion to compete in RAF.",
+  "caption": "🤼 Ciryl Gane v Cain Velasquez. But not in the Octagon.\n\nGane will become the first active UFC champion to compete in RAF, the freestyle wrestling league, when he debuts against former UFC heavyweight champion Velasquez in February.\n\nWho wins on the mat? 👇\n\n#UFC #CirylGane #MMA #RAF"
+ },
+ {
+  "id": "13-davis-warriors",
+  "time": "2027-01-01T03:55:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · GOLDEN STATE WARRIORS",
+  "kind": "headline",
+  "headline": "Anthony Davis set for his Warriors debut",
+  "sub": "Golden State expect him to practise Friday and play Saturday v the Nets. Stephen Curry could also be back from his knee injury.",
+  "caption": "🏀 Anthony Davis, Golden State Warrior.\n\nThe Warriors expect Davis to practise on Friday and make his debut on Saturday against the Brooklyn Nets, team sources told ESPN, after his move from Washington. Stephen Curry could also return from a knee injury.\n\nDo Davis and Curry make the Warriors contenders? 👇\n\n#Warriors #DubNation #AnthonyDavis #NBA"
+ },
+ {
+  "id": "14-nba-nye",
+  "time": "2027-01-01T05:45:00",
+  "sport": "nba",
+  "league": "nba",
+  "label": "NBA · NEW YEAR'S EVE",
+  "kind": "list",
+  "headline": "Tonight's late NBA games",
+  "rows": [
+   [
+    "Lakers (25-8)",
+    "at Pelicans (8-27)",
+    "8pm ET"
+   ],
+   [
+    "Heat (20-13)",
+    "at Thunder (19-14)",
+    "8pm ET"
+   ],
+   [
+    "Knicks (17-16)",
+    "at Suns (18-16)",
+    "9pm ET"
+   ]
+  ],
+  "sub": "The Pelicans have lost nine straight. Knicks and Suns both won last night.",
+  "caption": "🎆 NBA to see in the new year.\n\nLakers (25-8) at Pelicans (8-27) and Heat (20-13) at Thunder (19-14) tip off at 8pm ET, then Knicks (17-16) at Suns (18-16) at 9pm ET. New Orleans have lost nine in a row, and the Knicks and Suns are both on the second night of a back-to-back after wins last night.\n\nWhich one are you watching? 👇\n\n#NBA #Lakers #Thunder #Knicks"
+ },
+ {
+  "id": "15-dak-cowboy",
+  "time": "2027-01-01T07:35:00",
+  "sport": "nfl",
+  "league": "nfl",
+  "label": "NFL · DALLAS COWBOYS",
+  "kind": "headline",
+  "headline": "\"I'm a Cowboy\"",
+  "sub": "Dak Prescott has ended the talk about his future: he told the Dallas Morning News he isn't leaving Dallas.",
+  "caption": "⭐ Dak Prescott isn't going anywhere.\n\nThe Cowboys quarterback ended the speculation about his future, telling the Dallas Morning News: \"I'm a Cowboy.\" Dallas host the New York Giants on Sunday.\n\nGood news for Dallas or not? 👇\n\n#Cowboys #DallasCowboys #DakPrescott #NFL"
+ },
+ {
+  "id": "16-cfp-new-years-day",
+  "time": "2027-01-01T08:30:00",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "label": "COLLEGE FOOTBALL PLAYOFF · NEW YEAR'S DAY",
+  "kind": "list",
+  "headline": "Three CFP quarterfinals on New Year's Day",
+  "rows": [
+   [
+    "Cotton Bowl",
+    "#11 Iowa v #3 Notre Dame",
+    "12pm ET"
+   ],
+   [
+    "Peach Bowl",
+    "#8 BYU v #1 Georgia",
+    "4pm ET"
+   ],
+   [
+    "Rose Bowl",
+    "#5 Texas v #4 Wake Forest",
+    "8pm ET"
+   ]
+  ],
+  "sub": "Utah (14-0) wait in the Sugar Bowl semifinal on 15 January for the Cotton Bowl winner.",
+  "caption": "🏈 Three College Football Playoff quarterfinals today.\n\nCotton Bowl: No. 11 Iowa v No. 3 Notre Dame, 12pm ET\nPeach Bowl: No. 8 BYU v No. 1 Georgia, 4pm ET\nRose Bowl: No. 5 Texas v No. 4 Wake Forest, 8pm ET\n\nThe Rose Parade has been postponed, but the game goes ahead as planned. Unbeaten Utah meet the Cotton Bowl winner in the Sugar Bowl on 15 January.\n\nPick your three winners 👇\n\n#CFP #CollegeFootball #RoseBowl #Georgia"
+ }
+]

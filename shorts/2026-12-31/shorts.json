@@ -1,0 +1,823 @@
+[
+ {
+  "id": "s01-epl-board",
+  "sport": "football",
+  "league": "epl",
+  "bed": "hype",
+  "fb": "2026-12-31T13:00:00",
+  "thumb": {
+   "kicker": "Premier League results",
+   "big": "2-5",
+   "hook": "Liverpool's *crazy* comeback",
+   "sticker": "FINAL",
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 16.4,
+    "first": 1.0,
+    "step": 1.9,
+    "kicker": "Premier League · Wednesday 30 December",
+    "title": "Every result",
+    "badge": "FULL TIME",
+    "rows": [
+     {
+      "home": "Coventry",
+      "homeAbbr": "COV",
+      "hs": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "away": "Brentford",
+      "awayAbbr": "BRE",
+      "as": 3,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+     },
+     {
+      "home": "Crystal Palace",
+      "homeAbbr": "CRY",
+      "hs": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "away": "Bournemouth",
+      "awayAbbr": "BOU",
+      "as": 2,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "note": "Cherries' winless run over"
+     },
+     {
+      "home": "Fulham",
+      "homeAbbr": "FUL",
+      "hs": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "away": "Arsenal",
+      "awayAbbr": "ARS",
+      "as": 2,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "note": "Arsenal six clear"
+     },
+     {
+      "home": "Man United",
+      "homeAbbr": "MUN",
+      "hs": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "away": "Sunderland",
+      "awayAbbr": "SUN",
+      "as": 0,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "note": "United up to 15th"
+     },
+     {
+      "home": "Newcastle",
+      "homeAbbr": "NEW",
+      "hs": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "away": "Nott'm Forest",
+      "awayAbbr": "NFO",
+      "as": 2,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "note": "Forest from 2-0 down"
+     },
+     {
+      "home": "Aston Villa",
+      "homeAbbr": "AVL",
+      "hs": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "away": "Liverpool",
+      "awayAbbr": "LIV",
+      "as": 5,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "note": "From 2-0 down"
+     },
+     {
+      "home": "Ipswich",
+      "homeAbbr": "IPS",
+      "hs": 0,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "away": "Chelsea",
+      "awayAbbr": "CHE",
+      "as": 4,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "note": "Caicedo double"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.8,
+    "title": "Result of the night?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "fbtext": "🤯 Liverpool were 2-0 down at Villa Park and won 5-2.\n\nEvery Premier League result from Wednesday: Arsenal came from behind to win 2-1 at Fulham and go six clear, Chelsea won 4-0 at Ipswich, Man United beat Sunderland 2-0, Bournemouth won at Palace, Brentford won at Coventry and Forest fought back to draw 2-2 at Newcastle.\n\nResult of the night? 👇\n\n#PremierLeague #LFC #Arsenal #Reels"
+ },
+ {
+  "id": "s02-ev-pl-comebacks",
+  "sport": "football",
+  "league": "epl",
+  "bed": "drama",
+  "fb": "2026-12-31T16:00:00",
+  "yt": "2026-12-31T17:30:00",
+  "ytBrand": "8486098",
+  "evergreen": true,
+  "thumb": {
+   "kicker": "Premier League history",
+   "big": "3-0",
+   "hook": "Down 3-0... and *won*",
+   "sticker": "RECORD",
+   "emoji": "🤯"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Premier League history",
+    "title": "3-0 down. Still won.",
+    "sub": "The five times it happened up to 2024"
+   },
+   {
+    "type": "list",
+    "dur": 4.8,
+    "label": "The 1990s",
+    "title": "Where it started",
+    "rows": [
+     [
+      "8 Nov 1997",
+      "Leeds 4-3 Derby",
+      "3-0 down"
+     ],
+     [
+      "9 Sep 1998",
+      "West Ham 3-4 Wimbledon",
+      "3-0 down"
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.6,
+    "label": "29 Sep 2001 · White Hart Lane",
+    "value": "3-5",
+    "unit": "",
+    "text": "Spurs led Man United 3-0 at half-time. United scored five."
+   },
+   {
+    "type": "list",
+    "dur": 4.6,
+    "label": "Then a long wait",
+    "title": "Numbers four and five",
+    "rows": [
+     [
+      "25 Oct 2003",
+      "Wolves 4-3 Leicester",
+      "3-0 down"
+     ],
+     [
+      "13 Mar 2024",
+      "Bournemouth 4-3 Luton",
+      "3-0 down"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Did you know?",
+    "title": "Bournemouth's was the first in over 20 years",
+    "sub": "The first four all came between 1997 and 2003"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "30 Dec 2026 · Villa Park",
+    "title": "Liverpool: 2-0 down, won 5-2",
+    "sub": "The first Premier League team to win away by 3+ after trailing by 2"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Greatest comeback ever?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Premier League Comebacks From 3-0 Down 🤯 Spurs 3-5 Man Utd #shorts",
+  "description": "Premier League comebacks from 3-0 down: the five times a team won after trailing by three goals, as counted by the Premier League when Bournemouth beat Luton 4-3 on 13 March 2024. Leeds beat Derby 4-3 in November 1997, Wimbledon won 4-3 at West Ham in September 1998, Manchester United turned 3-0 down at half-time into a 5-3 win at Tottenham in September 2001, and Wolves beat Leicester 4-3 in October 2003. On 30 December 2026 Liverpool came from 2-0 down to win 5-2 at Aston Villa, the first Premier League team to win away by three or more goals after trailing by two.\n\nPremier League scores, table and records: https://scorebuzz.net\n\n#PremierLeague #ManUtd #Liverpool #shorts",
+  "tags": [
+   "premier league comebacks",
+   "biggest premier league comebacks",
+   "won from 3-0 down",
+   "tottenham 3-5 man united",
+   "bournemouth 4-3 luton",
+   "leeds 4-3 derby",
+   "wolves 4-3 leicester",
+   "aston villa vs liverpool",
+   "premier league history",
+   "scorebuzz"
+  ],
+  "fbtext": "🤯 3-0 down in the Premier League... and still won. By 2024 it had happened just five times.\n\nLeeds v Derby (1997), Wimbledon at West Ham (1998), Man United's 5-3 at Spurs after trailing 3-0 at half-time (2001), Wolves v Leicester (2003) and Bournemouth at Luton (2024). Last night Liverpool came from 2-0 down to win 5-2 at Villa.\n\nWhat's the greatest comeback you've seen? 👇\n\n#PremierLeague #PLHistory #MUFC #Reels"
+ },
+ {
+  "id": "s03-pl-relegation",
+  "sport": "football",
+  "league": "epl",
+  "bed": "drama",
+  "fb": "2026-12-31T18:45:00",
+  "thumb": {
+   "kicker": "Premier League relegation",
+   "big": "13",
+   "hook": "Three teams *level* at the bottom",
+   "sticker": "TABLE",
+   "emoji": "😬"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Premier League · end of 2026",
+    "title": "Three teams on 13 points",
+    "sub": "The relegation fight going into 2027"
+   },
+   {
+    "type": "table",
+    "dur": 7.0,
+    "label": "Bottom eight · 18 games played",
+    "cols": [
+     "GD",
+     "PTS"
+    ],
+    "rows": [
+     [
+      13,
+      "Nott'm Forest",
+      "-6",
+      19
+     ],
+     [
+      14,
+      "Everton",
+      "-7",
+      19
+     ],
+     [
+      15,
+      "Man United",
+      "-10",
+      17
+     ],
+     [
+      16,
+      "Sunderland",
+      "-11",
+      17
+     ],
+     [
+      17,
+      "Coventry",
+      "-21",
+      16
+     ],
+     [
+      18,
+      "Fulham",
+      "-13",
+      13
+     ],
+     [
+      19,
+      "Crystal Palace",
+      "-18",
+      13
+     ],
+     [
+      20,
+      "Ipswich",
+      "-21",
+      13
+     ]
+    ],
+    "danger": [
+     18,
+     19,
+     20
+    ],
+    "note": "Ipswich bottom on goal difference"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Man United",
+    "title": "Bottom a week ago. Now 15th.",
+    "sub": "Back-to-back wins for the first time this season"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Fulham",
+    "title": "No win in 10 league games",
+    "sub": "Two wins in 18 all season"
+   },
+   {
+    "type": "list",
+    "dur": 5.0,
+    "label": "Saturday 2 January",
+    "title": "Up next",
+    "rows": [
+     [
+      "Fulham",
+      "at Nott'm Forest",
+      "3pm"
+     ],
+     [
+      "Palace",
+      "at Brentford",
+      "3pm"
+     ],
+     [
+      "Ipswich",
+      "at Arsenal",
+      "3pm"
+     ],
+     [
+      "Coventry",
+      "at Liverpool",
+      "3pm"
+     ],
+     [
+      "Man United",
+      "at Brighton",
+      "12:30pm"
+     ]
+    ],
+    "note": "Times GMT"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Which three go down?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "fbtext": "😬 Fulham, Crystal Palace and Ipswich all finish 2026 on 13 points.\n\nCoventry are on 16, and Man United and Sunderland on 17. A week ago United were bottom; two wins later they're 15th. Fulham haven't won in 10. Saturday: Fulham at Forest, Palace at Brentford, Ipswich at Arsenal, Coventry at Liverpool.\n\nWhich three go down? 👇\n\n#PremierLeague #Relegation #FFC #Reels"
+ },
+ {
+  "id": "s04-utah-14-0",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "anthem",
+  "venue": "State Farm Stadium",
+  "fb": "2026-12-31T21:30:00",
+  "thumb": {
+   "kicker": "College Football Playoff",
+   "big": "14-0",
+   "hook": "Utah are *still* perfect",
+   "sticker": "FINAL",
+   "emoji": "🏈"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "CFP quarterfinal · Fiesta Bowl",
+    "title": "Utah are 14-0",
+    "sub": "And into the College Football Playoff semifinals"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "Fiesta Bowl · Glendale",
+    "home": "Utah",
+    "homeAbbr": "UTAH",
+    "homeScore": 35,
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+    "away": "Miami",
+    "awayAbbr": "MIA",
+    "awayScore": 18,
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+    "status": "FINAL",
+    "note": "Devon Dampier: 2 TD passes + 1 rushing TD, all after half-time"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Wayshawn Parker",
+    "value": "153",
+    "unit": "rushing yards",
+    "text": "16 carries, 2 touchdowns"
+   },
+   {
+    "type": "list",
+    "dur": 5.0,
+    "label": "Wednesday's bowls",
+    "title": "All the results",
+    "rows": [
+     [
+      "Gator Bowl",
+      "Auburn 61-17 Louisville",
+      "Brown 5 TDs"
+     ],
+     [
+      "Music City",
+      "Penn State 27-20 Kentucky",
+      "comeback"
+     ],
+     [
+      "Fiesta (CFP)",
+      "Utah 35-18 Miami",
+      "14-0"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Next for Utah",
+    "title": "Sugar Bowl semifinal, 15 January",
+    "sub": "v the winner of Notre Dame v Iowa in the Cotton Bowl"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Can anyone stop Utah?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "fbtext": "🏈 14-0, and into the College Football Playoff semifinals.\n\nUtah beat Miami 35-18 in the Fiesta Bowl, with Devon Dampier throwing two touchdown passes and running for another after half-time. Earlier, Byrum Brown accounted for five TDs as Auburn crushed Louisville 61-17 in the Gator Bowl, and Penn State came back to beat Kentucky 27-20 in the Music City Bowl.\n\nCan anyone stop Utah? 👇\n\n#CFP #GoUtes #CollegeFootball #Reels"
+ },
+ {
+  "id": "s05-nba-board",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2027-01-01T00:15:00",
+  "yt": "2026-12-31T20:30:00",
+  "ytBrand": "7677948",
+  "thumb": {
+   "kicker": "NBA scores",
+   "big": "13",
+   "hook": "Celtics win *13 straight*",
+   "sticker": "FINAL",
+   "emoji": "☘️"
+  },
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 14.6,
+    "first": 1.0,
+    "step": 1.9,
+    "kicker": "NBA · Wednesday 30 December",
+    "title": "Every result",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Pistons",
+      "homeAbbr": "DET",
+      "hs": 115,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+      "away": "Pelicans",
+      "awayAbbr": "NOP",
+      "as": 97,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+      "note": "Pels: 9 straight losses"
+     },
+     {
+      "home": "Raptors",
+      "homeAbbr": "TOR",
+      "hs": 113,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+      "away": "Wizards",
+      "awayAbbr": "WAS",
+      "as": 100,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+      "note": "Barrett 35"
+     },
+     {
+      "home": "Bulls",
+      "homeAbbr": "CHI",
+      "hs": 100,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+      "away": "Celtics",
+      "awayAbbr": "BOS",
+      "as": 115,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "note": "13 in a row"
+     },
+     {
+      "home": "Suns",
+      "homeAbbr": "PHX",
+      "hs": 123,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+      "away": "76ers",
+      "awayAbbr": "PHI",
+      "as": 117,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+      "note": "Booker 36"
+     },
+     {
+      "home": "Jazz",
+      "homeAbbr": "UTA",
+      "hs": 111,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+      "away": "Knicks",
+      "awayAbbr": "NYK",
+      "as": 115,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+      "note": "Anunoby 25"
+     },
+     {
+      "home": "Warriors",
+      "homeAbbr": "GSW",
+      "hs": 106,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "away": "Rockets",
+      "awayAbbr": "HOU",
+      "as": 105,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+      "note": "Won by one"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Boston Celtics",
+    "title": "13 straight wins",
+    "sub": "Longest run since 16 in a row in 2017-18"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best performance of the night?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "NBA Scores Today: Celtics Win 13 Straight, Booker 36 🏀 #NBA #shorts",
+  "description": "NBA scores from Wednesday 30 December 2026. The Boston Celtics beat the Chicago Bulls 115-100 for their 13th straight win (Payton Pritchard 27, Paul George 25, Jayson Tatum 24 and 10 assists), Devin Booker scored 36 as the Phoenix Suns beat the Philadelphia 76ers 123-117, RJ Barrett had 35 in the Toronto Raptors' 113-100 win over the Washington Wizards, the Detroit Pistons handed the New Orleans Pelicans a ninth straight loss and the New York Knicks won 115-111 in Utah. The Golden State Warriors edged the Houston Rockets 106-105 behind 26 points from Brandin Podziemski.\n\nNBA scores and standings: https://scorebuzz.net\n\n#NBA #Celtics #Suns #shorts",
+  "tags": [
+   "nba scores today",
+   "nba results",
+   "celtics vs bulls",
+   "bulls vs celtics",
+   "suns vs 76ers",
+   "devin booker",
+   "payton pritchard",
+   "celtics win streak",
+   "warriors vs rockets",
+   "rj barrett",
+   "nba shorts",
+   "scorebuzz"
+  ],
+  "fbtext": "🏀 Wednesday in the NBA.\n\nThe Celtics won a 13th straight, beating the Bulls 115-100. Devin Booker scored 36 as the Suns held off the 76ers, RJ Barrett had a season-high 35 for Toronto, the Pelicans lost a ninth in a row in Detroit and the Knicks won in Utah. Golden State edged Houston 106-105.\n\nBest performance of the night? 👇\n\n#NBA #Celtics #Suns #Reels"
+ },
+ {
+  "id": "s06-nye-slate",
+  "sport": "other",
+  "bed": "hype",
+  "fb": "2027-01-01T02:05:00",
+  "thumb": {
+   "kicker": "New Year's Eve",
+   "big": "NYE",
+   "hook": "Tonight's *big* games",
+   "sticker": "TONIGHT",
+   "emoji": "🎆"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Thursday 31 December",
+    "title": "New Year's Eve in US sports",
+    "sub": "What to watch tonight"
+   },
+   {
+    "type": "list",
+    "dur": 5.4,
+    "label": "Tonight · ET",
+    "title": "The big ones",
+    "rows": [
+     [
+      "6pm",
+      "Avalanche at Mammoth",
+      "Winter Classic"
+     ],
+     [
+      "7:30pm",
+      "Baylor v Missouri",
+      "Texas Bowl"
+     ],
+     [
+      "8pm",
+      "Heat at Thunder",
+      "NBA"
+     ],
+     [
+      "8:15pm",
+      "Ravens at Bengals",
+      "NFL"
+     ],
+     [
+      "9pm",
+      "Knicks at Suns",
+      "NBA"
+     ]
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "NFL · Paycor Stadium",
+    "title": "Bengals win = AFC North title",
+    "sub": "Cincinnati are 10-5. The Ravens (5-9-1) are already out."
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "NHL Winter Classic",
+    "title": "Outdoors at Rice-Eccles Stadium",
+    "sub": "Colorado (23-10-5) at Utah (21-15-5), Salt Lake City"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "What are you watching tonight?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "fbtext": "🎆 New Year's Eve, sports edition.\n\nThe Winter Classic (Avalanche at Mammoth, 6pm ET), the Texas Bowl (7:30pm), Heat at Thunder (8pm), Ravens at Bengals on Thursday Night Football (8:15pm) and Knicks at Suns (9pm). Win tonight and Cincinnati are AFC North champions.\n\nWhat are you watching? 👇\n\n#NFL #NHL #NBA #Reels"
+ },
+ {
+  "id": "s07-ev-rose-bowl",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "anthem",
+  "venue": "Rose Bowl",
+  "fb": "2027-01-01T04:50:00",
+  "yt": "2027-01-01T02:00:00",
+  "ytBrand": "7677948",
+  "evergreen": true,
+  "thumb": {
+   "kicker": "Rose Bowl history",
+   "big": "1902",
+   "hook": "The *first* bowl game ever",
+   "sticker": "HISTORY",
+   "emoji": "🌹"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "The Granddaddy of Them All",
+    "title": "The first bowl game ever",
+    "sub": "Rose Bowl: New Year's Day 1902"
+   },
+   {
+    "type": "stat",
+    "dur": 3.6,
+    "label": "1 Jan 1902 · Pasadena",
+    "value": "49-0",
+    "unit": "",
+    "text": "Michigan beat Stanford in the very first Rose Bowl"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Then...",
+    "title": "Chariot races instead",
+    "sub": "Football didn't return until 1916, when the game became an annual fixture"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "1942 · Durham, North Carolina",
+    "title": "Moved across the country",
+    "sub": "After Pearl Harbor the game left Pasadena: Oregon State 20-16 Duke"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Most Rose Bowl wins",
+    "value": "25",
+    "unit": "USC",
+    "text": "in 34 appearances"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "Record crowd · 1973",
+    "title": "106,869 fans",
+    "sub": "USC 42-17 Ohio State"
+   },
+   {
+    "type": "text",
+    "dur": 3.4,
+    "label": "1 January 2027 · CFP quarterfinal",
+    "title": "Texas v Wake Forest",
+    "sub": "No. 5 v No. 4, 8pm ET"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who wins the 2027 Rose Bowl?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "title": "Rose Bowl History: The First Bowl Game Ever (1902) 🌹 #CFP #shorts",
+  "description": "Rose Bowl history: the first Rose Bowl, and the first bowl game ever, was played on New Year's Day 1902, when Michigan beat Stanford 49-0 in Pasadena. Football didn't return until 1916, when the game became an annual fixture, and in 1942 it was moved to Durham, North Carolina, after Pearl Harbor (Oregon State 20-16 Duke). USC have won it 25 times in 34 appearances, and the record crowd is 106,869 in 1973 (USC 42-17 Ohio State). The 2027 Rose Bowl on 1 January is a College Football Playoff quarterfinal: No. 5 Texas v No. 4 Wake Forest.\n\nCollege football scores and CFP bracket: https://scorebuzz.net\n\n#RoseBowl #CFP #CollegeFootball #shorts",
+  "tags": [
+   "rose bowl",
+   "rose bowl history",
+   "rose bowl 2027",
+   "texas vs wake forest",
+   "wake forest vs texas",
+   "college football playoff",
+   "cfp quarterfinal",
+   "first bowl game",
+   "usc rose bowl wins",
+   "college football history",
+   "scorebuzz"
+  ],
+  "fbtext": "🌹 The Rose Bowl was the first bowl game ever played: Michigan 49, Stanford 0, on New Year's Day 1902.\n\nFootball didn't return until 1916, the 1942 game was moved to North Carolina after Pearl Harbor, and USC have won it 25 times. Tomorrow it's a College Football Playoff quarterfinal: No. 5 Texas v No. 4 Wake Forest, 8pm ET.\n\nWho wins it? 👇\n\n#RoseBowl #CFP #HookEm #Reels"
+ },
+ {
+  "id": "s08-nhl-mcdavid",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "hype",
+  "venue": "TD Garden",
+  "fb": "2027-01-01T06:40:00",
+  "thumb": {
+   "kicker": "NHL · Connor McDavid",
+   "big": "18",
+   "hook": "Games *in a row* with a point",
+   "sticker": "STREAK",
+   "emoji": "🔥"
+  },
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "NHL · Wednesday",
+    "title": "McDavid: 18 in a row",
+    "sub": "Games with at least a point"
+   },
+   {
+    "type": "score",
+    "dur": 3.8,
+    "label": "TD Garden · Boston",
+    "home": "Bruins",
+    "homeAbbr": "BOS",
+    "homeScore": 1,
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
+    "away": "Oilers",
+    "awayAbbr": "EDM",
+    "awayScore": 4,
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/edm.png",
+    "status": "FINAL",
+    "note": "Two assists for McDavid. Edmonton: 12 wins in 14."
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Connor McDavid this season",
+    "value": "41",
+    "unit": "of 42 games",
+    "text": "with at least a point"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Career multi-point games",
+    "value": "399",
+    "unit": "",
+    "text": "Now 17th on the NHL's all-time list"
+   },
+   {
+    "type": "list",
+    "dur": 4.8,
+    "label": "Also on Wednesday",
+    "title": "Around the NHL",
+    "rows": [
+     [
+      "Capitals 4-2 Islanders",
+      "Dubois 2",
+      "4 straight"
+     ],
+     [
+      "Panthers 4-3 Sabres",
+      "Tkachuk",
+      "shootout"
+     ],
+     [
+      "Canucks 3-1 Kraken",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who stops McDavid?",
+    "sub": "Tell us below 👇"
+   }
+  ],
+  "fbtext": "🔥 Connor McDavid has a point in 18 straight games, and in 41 of Edmonton's 42 this season.\n\nHe had two assists as the Oilers won 4-1 in Boston for their 12th win in 14, and it was his 399th multi-point game, 17th on the NHL's all-time list. Also Wednesday: the Capitals won a fourth straight and Matthew Tkachuk won a shootout for Florida.\n\nWho stops McDavid? 👇\n\n#Oilers #McDavid #NHL #Reels"
+ }
+]
