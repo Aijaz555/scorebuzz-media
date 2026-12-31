@@ -84,99 +84,6 @@
     ]
    }
   },
-  "3": {
-   "league": "nba",
-   "event": "401910220",
-   "note": "Detroit Pistons vs New Orleans Pelicans, 2026-12-31T00:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Losing run",
-    "strap": "Pelicans have lost eight in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "19-13",
-       "a": "8-26"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "5th",
-       "a": "13th"
-      },
-      {
-       "k": "Streak",
-       "h": "W2",
-       "a": "L8"
-      },
-      {
-       "k": "Last 10",
-       "h": "5-5",
-       "a": "1-9"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWW",
-       "a": "LLLLL"
-      }
-     ],
-     "note": "Season series: DET leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Losing run",
-    "headline": [
-     "Eight defeats in a row",
-     "can the Pelicans end it?"
-    ]
-   }
-  },
-  "4": {
-   "league": "ncaab",
-   "event": "401918098",
-   "note": "Georgia Tech Yellow Jackets vs Duke Blue Devils, 2026-12-31T00:30:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Duke have won eight in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-6",
-       "a": "11-2"
-      },
-      {
-       "k": "Atlantic Coast seed",
-       "h": "14th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W8"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLW",
-       "a": "WWWWW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Eight wins in a row",
-     "can the Georgia Tech stop it?"
-    ]
-   }
-  },
   "5": {
    "league": "crc",
    "event": "401955589",
@@ -519,7 +426,7 @@
    "th": {
     "tag": "PWHL",
     "headline": [
-     " v "
+     "Fleet visit the Sea Lions"
     ]
    }
   },
@@ -1842,7 +1749,7 @@
   "37967": "7359523:1",
   "37969": "7472547:1 7472548:1 7510013:1 7510014:1",
   "37971": "7440141:1 7440142:1 7440143:1 7440144:1",
-  "37980": "7432409:1 7432410:1 7508588:1 7508589:1",
+  "37980": "7432409:1 7432410:1 7508588:1 7508589:1 7537130:1",
   "37984": "7368667:1",
   "37986": "7384825:1 7384826:1 7510922:1 7510923:1",
   "37991": "7432202:0 7523938:0",
