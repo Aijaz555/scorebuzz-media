@@ -207,50 +207,6 @@
    "note": "NBA all games, Wednesday, December 30",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "11": {
-   "league": "ncaaf",
-   "event": "401874299",
-   "note": "Utah Utes vs Miami Hurricanes, 2026-12-31T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Utah have won 13 in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "13-0",
-       "a": "12-2"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "1st",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "W13",
-       "a": "W1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WWWWW",
-       "a": "WWWLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "13 wins in a row",
-     "can the Miami stop it?"
-    ]
-   }
-  },
   "14": {
    "league": "nhl",
    "event": "401893034",
