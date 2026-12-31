@@ -124,55 +124,6 @@
     ]
    }
   },
-  "3": {
-   "league": "nhl",
-   "event": "401893039",
-   "note": "Vegas Golden Knights vs St. Louis Blues, 2026-12-31T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: STL leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "21-9-11",
-       "a": "21-16-4"
-      },
-      {
-       "k": "West seed",
-       "h": "3rd",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "L2"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-2-5",
-       "a": "4-5-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLLW",
-       "a": "WWWLL"
-      }
-     ],
-     "note": "Season series: STL leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "STL leads series 1-0"
-    ]
-   }
-  },
   "4": {
    "league": "pwhl",
    "event": "401935386",
