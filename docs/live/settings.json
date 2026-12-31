@@ -42,6 +42,19 @@
    "note": "NHL all games, Thursday, December 31",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
+  "6": {
+   "league": "sb1275",
+   "event": "7432765",
+   "note": "Doqarah vs Al Ramtha, 2026-12-31T12:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "38773",
+    "aid": "12211",
+    "fx": "4467841",
+    "lg": "Jordan Premier League"
+   }
+  },
   "7": {
    "league": "sb2024",
    "event": "7525837",
@@ -66,6 +79,58 @@
     "aid": "11523",
     "fx": "4447024",
     "lg": "Iraq Stars League"
+   }
+  },
+  "9": {
+   "league": "sb1452",
+   "event": "7469856",
+   "note": "Airbus vs Connahs Q., 2026-12-31T12:30:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "sb": {
+    "hid": "17608",
+    "aid": "17635",
+    "fx": "4395660",
+    "lg": "Football"
+   }
+  },
+  "14": {
+   "league": "sb18869",
+   "event": "7519932",
+   "note": "Team FC vs Dayrout, 2026-12-31T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "41677",
+    "aid": "20161",
+    "fx": "4415432",
+    "lg": "Egypt Division 2 A"
+   }
+  },
+  "15": {
+   "league": "sb1452",
+   "event": "7469854",
+   "note": "Cardiff Metropolitan vs Barry, 2026-12-31T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "17700",
+    "aid": "17612",
+    "fx": "4395658",
+    "lg": "Football"
+   }
+  },
+  "17": {
+   "league": "sb1452",
+   "event": "7486910",
+   "note": "TNS vs Holywell, 2026-12-31T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "17696",
+    "aid": "17656",
+    "fx": "4395665",
+    "lg": "Football"
    }
   }
  },
