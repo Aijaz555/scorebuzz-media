@@ -249,55 +249,6 @@
     ]
    }
   },
-  "16": {
-   "league": "nhl",
-   "event": "401893033",
-   "note": "Vancouver Canucks vs Seattle Kraken, 2026-12-31T02:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: SEA leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-31-2",
-       "a": "16-14-7"
-      },
-      {
-       "k": "West seed",
-       "h": "16th",
-       "a": "12th"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W1"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-8-0",
-       "a": "3-2-5"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWLL",
-       "a": "LLLLW"
-      }
-     ],
-     "note": "Season series: SEA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "SEA leads series 1-0"
-    ]
-   }
-  },
   "17": {
    "league": "nba",
    "event": "401910225",
