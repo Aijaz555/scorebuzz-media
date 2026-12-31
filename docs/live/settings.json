@@ -26,19 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "sb1367",
-   "event": "7511165",
-   "note": "Damac vs Al Jabalain, 2026-12-31T12:40:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "caps",
-   "sb": {
-    "hid": "15023",
-    "aid": "15004",
-    "fx": "",
-    "lg": "Saudi First Division League"
-   }
-  },
   "2": {
    "league": "sb2479",
    "event": "7537711",
@@ -300,19 +287,6 @@
     "lg": "Football"
    }
   },
-  "10": {
-   "league": "sb1336",
-   "event": "7537188",
-   "note": "Sur Club vs Dhofar, 2026-12-31T12:45:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "plain",
-   "sb": {
-    "hid": "13825",
-    "aid": "13819",
-    "fx": "4486102",
-    "lg": "Oman Professional League"
-   }
-  },
   "11": {
    "league": "sb37868",
    "event": "7523578",
@@ -324,6 +298,32 @@
     "aid": "30260",
     "fx": "4439827",
     "lg": "Football"
+   }
+  },
+  "14": {
+   "league": "sb1336",
+   "event": "7537189",
+   "note": "Sohar vs Saham, 2026-12-31T15:20:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "22790",
+    "aid": "13823",
+    "fx": "4486103",
+    "lg": "Oman Professional League"
+   }
+  },
+  "15": {
+   "league": "sb37867",
+   "event": "7511092",
+   "note": "Hapoel Tirat Karmel vs H. Migdal HaEmek, 2026-12-31T16:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "30279",
+    "aid": "22927",
+    "fx": "4439515",
+    "lg": "Israel Liga Alef North"
    }
   },
   "20": {
