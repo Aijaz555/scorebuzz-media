@@ -124,6 +124,49 @@
     ]
    }
   },
+  "3": {
+   "league": "nfl",
+   "event": "401873156",
+   "note": "Cincinnati Bengals vs Baltimore Ravens, 2027-01-01T01:15:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NFL",
+    "strap": "Bengals 10-5, Ravens 5-9-1",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "10-5",
+       "a": "5-9-1"
+      },
+      {
+       "k": "American Football seed",
+       "h": "4th",
+       "a": "12th"
+      },
+      {
+       "k": "Streak",
+       "h": "W1",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WLWLW",
+       "a": "LLLTW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NFL",
+    "headline": [
+     "5-9-1 v 10-5",
+     "12th v 4th in the American Football"
+    ]
+   }
+  },
   "4": {
    "league": "pwhl",
    "event": "401935386",
@@ -212,6 +255,48 @@
     "headline": [
      "Meeting two",
      "MIN leads series 1-0"
+    ]
+   }
+  },
+  "6": {
+   "league": "pwhl",
+   "event": "401935321",
+   "note": "Minnesota Frost vs Hamilton Havoc, 2027-01-01T01:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "angle": {
+    "tag": "PWHL",
+    "strap": "Minnesota Frost , Hamilton Havoc ",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "",
+       "a": ""
+      },
+      {
+       "k": "Conf. seed",
+       "h": "0th",
+       "a": "0th"
+      },
+      {
+       "k": "Streak",
+       "h": "W3",
+       "a": "W1"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWW",
+       "a": "LLWLW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "PWHL",
+    "headline": [
+     " v "
     ]
    }
   },
@@ -308,6 +393,152 @@
     "tag": "NCAAF",
     "headline": [
      "6-6 v 7-5"
+    ]
+   }
+  },
+  "11": {
+   "league": "nhl",
+   "event": "401893040",
+   "note": "Calgary Flames vs Winnipeg Jets, 2027-01-01T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Flames 16-20-4, Jets 20-16-5",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "16-20-4",
+       "a": "20-16-5"
+      },
+      {
+       "k": "West seed",
+       "h": "14th",
+       "a": "9th"
+      },
+      {
+       "k": "Streak",
+       "h": "W2",
+       "a": "L1"
+      },
+      {
+       "k": "Last 10",
+       "h": "4-4-2",
+       "a": "6-4-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLWW",
+       "a": "WLWWL"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "20-16-5 v 16-20-4",
+     "9th v 14th in the West"
+    ]
+   }
+  },
+  "12": {
+   "league": "nba",
+   "event": "401910232",
+   "note": "New Orleans Pelicans vs Los Angeles Lakers, 2027-01-01T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Pelicans have lost nine in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "8-27",
+       "a": "25-8"
+      },
+      {
+       "k": "West seed",
+       "h": "13th",
+       "a": "2nd"
+      },
+      {
+       "k": "Streak",
+       "h": "L9",
+       "a": "W2"
+      },
+      {
+       "k": "Last 10",
+       "h": "1-9",
+       "a": "7-3"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLLLL",
+       "a": "WLLWW"
+      }
+     ],
+     "note": "Season series: LAL lead series 2-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Nine defeats in a row",
+     "can the Pelicans end it?"
+    ]
+   }
+  },
+  "13": {
+   "league": "nba",
+   "event": "401910233",
+   "note": "Oklahoma City Thunder vs Miami Heat, 2027-01-01T01:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Thunder have won four in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-14",
+       "a": "20-13"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "8th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W4",
+       "a": "L4"
+      },
+      {
+       "k": "Last 10",
+       "h": "8-2",
+       "a": "5-5"
+      },
+      {
+       "k": "Last 5",
+       "h": "LWWWW",
+       "a": "WLLLL"
+      }
+     ],
+     "note": "Season series: MIA leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Four wins in a row",
+     "can the Heat stop it?"
     ]
    }
   },
