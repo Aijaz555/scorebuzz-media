@@ -239,6 +239,120 @@
     ]
    }
   },
+  "6": {
+   "league": "aleaguew",
+   "event": "401913209",
+   "note": "Newcastle Jets  vs Wellington Phoenix, 2027-01-01T06:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "angle": {
+    "tag": "A-League Women",
+    "strap": "11th v 4th in the A-League Women",
+    "mod": {
+     "type": "table",
+     "title": "A-League Women · as it stands",
+     "h": "20287",
+     "a": "21133",
+     "rows": [
+      {
+       "id": "20282",
+       "n": "Perth Glory",
+       "p": 9,
+       "gd": 7,
+       "gf": 8,
+       "pts": 18
+      },
+      {
+       "id": "20288",
+       "n": "Canberra Utd",
+       "p": 8,
+       "gd": 1,
+       "gf": 10,
+       "pts": 18
+      },
+      {
+       "id": "20280",
+       "n": "Melbourne C",
+       "p": 8,
+       "gd": 10,
+       "gf": 14,
+       "pts": 14
+      },
+      {
+       "id": "21133",
+       "n": "Wellington",
+       "p": 8,
+       "gd": 6,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "21991",
+       "n": "CC Mariners",
+       "p": 9,
+       "gd": 5,
+       "gf": 16,
+       "pts": 13
+      },
+      {
+       "id": "20284",
+       "n": "Melbourne V",
+       "p": 7,
+       "gd": 1,
+       "gf": 5,
+       "pts": 12
+      },
+      {
+       "id": "20281",
+       "n": "Brisbane",
+       "p": 9,
+       "gd": -7,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "20285",
+       "n": "Sydney FC",
+       "p": 8,
+       "gd": -13,
+       "gf": 7,
+       "pts": 7
+      },
+      {
+       "id": "20283",
+       "n": "Western Sydney",
+       "p": 7,
+       "gd": -4,
+       "gf": 7,
+       "pts": 6
+      },
+      {
+       "id": "20286",
+       "n": "Adelaide Utd",
+       "p": 7,
+       "gd": -4,
+       "gf": 6,
+       "pts": 6
+      },
+      {
+       "id": "20287",
+       "n": "Newcastle Jets ",
+       "p": 6,
+       "gd": -2,
+       "gf": 4,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "A-League Women",
+    "headline": [
+     "11th v 4th",
+     "8 points apart"
+    ]
+   }
+  },
   "7": {
    "league": "nba",
    "event": null,
@@ -261,48 +375,14 @@
     "lg": "Football"
    }
   },
-  "10": {
-   "league": "ncaaf",
-   "event": "401874431",
-   "note": "Missouri Tigers vs Baylor Bears, 2027-01-01T00:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "NCAAF",
-    "strap": "Missouri 7-5, Baylor 6-6",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "7-5",
-       "a": "6-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "11th",
-       "a": "8th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L3"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLLWL",
-       "a": "WWLLL"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "NCAAF",
-    "headline": [
-     "6-6 v 7-5"
-    ]
-   }
+  "9": {
+   "league": "nhl",
+   "event": null,
+   "multi": "nhl",
+   "board": "nhl",
+   "boardRank": "last",
+   "note": "NHL all games, Friday, January 1",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
   "16": {
    "league": "nhl",
@@ -1556,7 +1636,7 @@
   "38117": "7371352:1",
   "38134": "7423674:1 7423675:1",
   "38191": "7412772:1",
-  "38239": "7395145:1 7395451:1 7395757:1 7397831:1 7398917:1 7430472:1 7432738:1 7469699:1 7469704:1 7483054:1",
+  "38239": "7395451:1 7395757:1 7397831:1 7398917:1 7430472:1 7432738:1 7469699:1 7469704:1 7483054:1 7493752:1",
   "38267": "7511204:1 7511205:1 7511206:1 7511208:0 7511209:1",
   "38401": "7373630:0 7373631:1 7374774:0 7374775:0 7397310:0 7397311:1 7397312:0",
   "38402": "7372371:0 7372372:0 7372373:0 7372374:0 7394161:0 7397316:0",
