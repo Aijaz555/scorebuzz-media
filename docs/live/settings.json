@@ -324,17 +324,11 @@
    }
   },
   "5": {
-   "league": "sb1452",
-   "event": "7523602",
-   "note": "Colwyn Bay vs Caernarfon, 2027-01-01T17:15:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "tt": "plain",
-   "sb": {
-    "hid": "9109",
-    "aid": "17625",
-    "fx": "4395662",
-    "lg": "Football"
-   }
+   "league": "ncaab",
+   "event": "401929294",
+   "note": "Utah State Aggies vs Westminster (UT) Griffins, 2027-01-01T21:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "sbtrk": 0
   },
   "6": {
    "league": "champ",
@@ -565,6 +559,147 @@
     "aid": "12897",
     "fx": "4479286",
     "lg": "Football"
+   }
+  },
+  "10": {
+   "league": "nhl",
+   "event": "401893045",
+   "note": "San Jose Sharks vs Philadelphia Flyers, 2027-01-01T21:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "NHL",
+    "strap": "Sharks 21-19-3, Flyers 15-19-7",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "21-19-3",
+       "a": "15-19-7"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "10th",
+       "a": "13th"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L3"
+      },
+      {
+       "k": "Last 10",
+       "h": "8-2-0",
+       "a": "5-4-1"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWL",
+       "a": "WWLLL"
+      }
+     ],
+     "note": "Season series: first meeting"
+    }
+   },
+   "th": {
+    "tag": "NHL",
+    "headline": [
+     "15-19-7 v 21-19-3"
+    ]
+   }
+  },
+  "11": {
+   "league": "nhl",
+   "event": "401893044",
+   "note": "Anaheim Ducks vs New Jersey Devils, 2027-01-01T21:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "angle": {
+    "tag": "Losing run",
+    "strap": "Devils have lost five in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "19-19-3",
+       "a": "27-14-0"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "11th",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "L1",
+       "a": "L5"
+      },
+      {
+       "k": "Last 10",
+       "h": "5-4-1",
+       "a": "4-6-0"
+      },
+      {
+       "k": "Last 5",
+       "h": "LLWWL",
+       "a": "LLLLL"
+      }
+     ],
+     "note": "Season series: NJ leads series 1-0"
+    }
+   },
+   "th": {
+    "tag": "Losing run",
+    "headline": [
+     "Five defeats in a row",
+     "can the Devils end it?"
+    ]
+   }
+  },
+  "12": {
+   "league": "ncaaf",
+   "event": "401874342",
+   "note": "Georgia Bulldogs vs BYU Cougars, 2027-01-01T21:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "sbtrk": 0,
+   "angle": {
+    "tag": "Winning run",
+    "strap": "Georgia have won six in a row",
+    "mod": {
+     "type": "duel",
+     "title": "Tale of the tape",
+     "rows": [
+      {
+       "k": "Record",
+       "h": "12-1",
+       "a": "11-2"
+      },
+      {
+       "k": "Conf. seed",
+       "h": "1st",
+       "a": "3rd"
+      },
+      {
+       "k": "Streak",
+       "h": "W6",
+       "a": "W4"
+      },
+      {
+       "k": "Last 5",
+       "h": "WWWWW",
+       "a": "LWWWW"
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Winning run",
+    "headline": [
+     "Six wins in a row",
+     "can the BYU stop it?"
+    ]
    }
   },
   "15": {
