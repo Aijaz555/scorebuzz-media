@@ -26,55 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "1": {
-   "league": "nhl",
-   "event": "401893042",
-   "note": "Nashville Predators vs Florida Panthers, 2027-01-01T19:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: FLA leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "21-10-9",
-       "a": "24-11-5"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "5th",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "W1",
-       "a": "W3"
-      },
-      {
-       "k": "Last 10",
-       "h": "6-2-2",
-       "a": "7-1-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLW",
-       "a": "WLWWW"
-      }
-     ],
-     "note": "Season series: FLA leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "FLA leads series 1-0"
-    ]
-   }
-  },
   "2": {
    "league": "nhl",
    "event": "401893043",
