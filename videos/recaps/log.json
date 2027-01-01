@@ -1560,5 +1560,50 @@
    "timePKT": "2027-01-01T22:27:00",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=1744918338816066154"
   }
+ },
+ "401879662": {
+  "title": "Derby County vs Blackburn Rovers 1-1 | Points Shared | League Championship Match Recap",
+  "league": "eng.2",
+  "day": "2027-01-01",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2027-01-01T23:22:00",
+  "scheduledUTC": "2027-01-01T18:22:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=1699375373974127605",
+  "afterFinalMin": 90,
+  "note": "match was 73 min past the final whistle when first picked (the 15:00 UTC Championship kick-offs); video ready about 10 min after the build started (four builds ran together).",
+  "fb": {
+   "timePKT": "2027-01-01T23:22:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=-5491223681472248437"
+  }
+ },
+ "401880562": {
+  "title": "Watford vs Queens Park Rangers 0-1 | QPR Take the Points | League Championship Match Recap",
+  "league": "eng.2",
+  "day": "2027-01-01",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2027-01-01T23:52:00",
+  "scheduledUTC": "2027-01-01T18:52:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=4613191303169067469",
+  "afterFinalMin": 120,
+  "note": "match was 73 min past the final whistle when first picked (the 15:00 UTC Championship kick-offs); video ready about 10 min after the build started (four builds ran together); YouTube 30 min after the Derby recap, Facebook at the next time 20 min clear of other posts.",
+  "fb": {
+   "timePKT": "2027-01-02T00:10:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=3556362975828854066"
+  }
+ },
+ "401879657": {
+  "title": "Swansea City vs Charlton Athletic 3-1 | Swansea Take the Points | League Championship Match Recap",
+  "league": "eng.2",
+  "day": "2027-01-01",
+  "channel": "scorebuzz-football",
+  "scheduledPKT": "2027-01-02T00:22:00",
+  "scheduledUTC": "2027-01-01T19:22:00Z",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8486098&openWithPostUuid=3086462578278616358",
+  "afterFinalMin": 150,
+  "note": "match was 73 min past the final whistle when first picked (the 15:00 UTC Championship kick-offs); video ready about 10 min after the build started (four builds ran together); YouTube 30 min after the Watford recap, Facebook at the next time 20 min clear of other posts. Facebook text says 'at home' instead of the stadium name 'Swansea.com Stadium', which Facebook would turn into a link.",
+  "fb": {
+   "timePKT": "2027-01-02T01:05:00",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7677948&openWithPostUuid=9044773750303836266"
+  }
  }
 }
