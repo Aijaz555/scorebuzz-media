@@ -290,50 +290,6 @@
    "note": "NBA all games, Thursday, December 31",
    "ch": "UC1sD0qi1KiGkClI11V7yKig"
   },
-  "8": {
-   "league": "ncaab",
-   "event": "401920583",
-   "note": "Butler Bulldogs vs UConn Huskies, 2027-01-01T00:00:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "sbtrk": 0,
-   "angle": {
-    "tag": "College Basketball",
-    "strap": "Butler 8-6, UConn 9-4",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "8-6",
-       "a": "9-4"
-      },
-      {
-       "k": "Big East seed",
-       "h": "11th",
-       "a": "2nd"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "W1"
-      },
-      {
-       "k": "Last 5",
-       "h": "LLWWL",
-       "a": "WWWLW"
-      }
-     ]
-    }
-   },
-   "th": {
-    "tag": "College Basketball",
-    "headline": [
-     "9-4 v 8-6",
-     "2nd v 11th in the Big East"
-    ]
-   }
-  },
   "10": {
    "league": "ncaaf",
    "event": "401874431",
