@@ -1,14 +1,4 @@
 {
- "401892805": {
-  "slot": "1",
-  "league": "nhl",
-  "game": "Sharks v Golden Knights",
-  "url": "https://scorebuzz.net/ice-hockey/nhl/sharks-vs-golden-knights-401892805/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 88)",
-  "at": "2026-11-27T23:40:38+00:00"
- },
  "401892804": {
   "slot": "2",
   "league": "nhl",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 69)",
   "at": "2027-01-01T20:02:49+00:00"
+ },
+ "401893043": {
+  "slot": "2",
+  "league": "nhl",
+  "game": "Blackhawks v Bruins",
+  "url": "https://scorebuzz.net/ice-hockey/nhl/blackhawks-vs-bruins-401893043/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 80)",
+  "at": "2027-01-01T20:11:19+00:00"
  }
 }
