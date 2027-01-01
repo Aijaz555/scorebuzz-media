@@ -75,55 +75,6 @@
     ]
    }
   },
-  "2": {
-   "league": "nhl",
-   "event": "401893043",
-   "note": "Chicago Blackhawks vs Boston Bruins, 2027-01-01T20:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Season series",
-    "strap": "Season series: BOS leads series 1-0",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "14-22-2",
-       "a": "21-18-1"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "15th",
-       "a": "11th"
-      },
-      {
-       "k": "Streak",
-       "h": "L1",
-       "a": "L1"
-      },
-      {
-       "k": "Last 10",
-       "h": "2-8-0",
-       "a": "3-7-0"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLWL",
-       "a": "LLWWL"
-      }
-     ],
-     "note": "Season series: BOS leads series 1-0"
-    }
-   },
-   "th": {
-    "tag": "Season series",
-    "headline": [
-     "Meeting two",
-     "BOS leads series 1-0"
-    ]
-   }
-  },
   "3": {
    "league": "nba",
    "event": "401910237",
