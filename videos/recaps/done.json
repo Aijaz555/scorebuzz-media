@@ -1303,5 +1303,9 @@
   "day": "2027-01-01",
   "made": 1798828105,
   "skipped": "'Every shot' scene (1:02-1:14): the voice and the caption say 'Stoke City had 14, 4 on target, and scored with 1 of them', but Stoke City did not score (West Bromwich Albion won 1-0, and the panel beside it correctly shows Stoke City 0 goals). Builder fault in build_recap.js line 119: when the HOME side wins with fewer shots, the 'and scored with N of them' clause is attached to the away side's sentence. Rest of the video and the thumbnail were fine (official final score 1-0, shot totals 13 and 14 match ESPN). Not published anywhere."
+ },
+ "401879663": {
+  "day": "2027-01-01",
+  "made": 1798832455
  }
 }
