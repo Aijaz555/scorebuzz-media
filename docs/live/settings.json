@@ -39,19 +39,6 @@
     "lg": "Israel Liga Alef North"
    }
   },
-  "2": {
-   "league": "sb37868",
-   "event": "7524277",
-   "note": "Hapoel Hadera vs Holon Yermiyahu, 2027-01-01T10:20:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
-   "tt": "caps",
-   "sb": {
-    "hid": "11655",
-    "aid": "24163",
-    "fx": "4439824",
-    "lg": "Football"
-   }
-  },
   "3": {
    "league": "sb37867",
    "event": "7523571",
@@ -92,16 +79,173 @@
    }
   },
   "6": {
-   "league": "sb37867",
-   "event": "7524274",
-   "note": "MS Tira vs M. Kiryat Ata-Bialik, 2027-01-01T10:25:00Z",
-   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "league": "ksa",
+   "event": "401900838",
+   "note": "Neom SC vs Al Ahli, 2027-01-01T14:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
    "tt": "plain",
-   "sb": {
-    "hid": "27232",
-    "aid": "37292",
-    "fx": "4439517",
-    "lg": "Israel Liga Alef North"
+   "angle": {
+    "tag": "Saudi Pro League",
+    "strap": "8th v 4th in the Saudi Pro League",
+    "mod": {
+     "type": "table",
+     "title": "Saudi Pro League · as it stands",
+     "h": "130899",
+     "a": "8346",
+     "rows": [
+      {
+       "id": "929",
+       "n": "Al Hilal",
+       "p": 16,
+       "gd": 33,
+       "gf": 45,
+       "pts": 43
+      },
+      {
+       "id": "817",
+       "n": "Al Nassr",
+       "p": 16,
+       "gd": 20,
+       "gf": 37,
+       "pts": 40
+      },
+      {
+       "id": "22022",
+       "n": "Al Qadsiah",
+       "p": 16,
+       "gd": 27,
+       "gf": 42,
+       "pts": 37
+      },
+      {
+       "id": "8346",
+       "n": "Al Ahli",
+       "p": 16,
+       "gd": 16,
+       "gf": 40,
+       "pts": 34
+      },
+      {
+       "id": "2276",
+       "n": "Al Ittihad",
+       "p": 17,
+       "gd": 13,
+       "gf": 33,
+       "pts": 34
+      },
+      {
+       "id": "8363",
+       "n": "Al Ettifaq",
+       "p": 17,
+       "gd": -2,
+       "gf": 24,
+       "pts": 25
+      },
+      {
+       "id": "793",
+       "n": "Al Shabab",
+       "p": 16,
+       "gd": 8,
+       "gf": 31,
+       "pts": 24
+      },
+      {
+       "id": "130899",
+       "n": "Neom SC",
+       "p": 16,
+       "gd": 3,
+       "gf": 21,
+       "pts": 23
+      },
+      {
+       "id": "22028",
+       "n": "Al Kholood",
+       "p": 17,
+       "gd": -7,
+       "gf": 28,
+       "pts": 23
+      },
+      {
+       "id": "131746",
+       "n": "Al Diriyah",
+       "p": 16,
+       "gd": -2,
+       "gf": 18,
+       "pts": 20
+      },
+      {
+       "id": "21964",
+       "n": "Al Hazem",
+       "p": 17,
+       "gd": -7,
+       "gf": 25,
+       "pts": 16
+      },
+      {
+       "id": "21829",
+       "n": "Al Khaleej",
+       "p": 16,
+       "gd": -12,
+       "gf": 19,
+       "pts": 16
+      },
+      {
+       "id": "21827",
+       "n": "Al Fayha",
+       "p": 17,
+       "gd": -7,
+       "gf": 23,
+       "pts": 15
+      },
+      {
+       "id": "21446",
+       "n": "Al Faisaly",
+       "p": 16,
+       "gd": -12,
+       "gf": 19,
+       "pts": 14
+      },
+      {
+       "id": "18459",
+       "n": "Al Taawoun",
+       "p": 17,
+       "gd": -13,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "21965",
+       "n": "Al Riyadh",
+       "p": 16,
+       "gd": -25,
+       "gf": 13,
+       "pts": 13
+      },
+      {
+       "id": "13033",
+       "n": "Al Fateh",
+       "p": 16,
+       "gd": -18,
+       "gf": 14,
+       "pts": 9
+      },
+      {
+       "id": "21833",
+       "n": "Abha",
+       "p": 16,
+       "gd": -15,
+       "gf": 9,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "Saudi Pro League",
+    "headline": [
+     "8th v 4th",
+     "11 points apart"
+    ]
    }
   },
   "7": {
@@ -493,13 +637,17 @@
    }
   },
   "9": {
-   "league": "nhl",
-   "event": null,
-   "multi": "nhl",
-   "board": "nhl",
-   "boardRank": "last",
-   "note": "NHL all games, Friday, January 1",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig"
+   "league": "sb1260",
+   "event": "7486937",
+   "note": "Bnei Yehuda vs H. Akko, 2027-01-01T13:00:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "caps",
+   "sb": {
+    "hid": "11637",
+    "aid": "11645",
+    "fx": "4373128",
+    "lg": "Israel Leumit League"
+   }
   },
   "14": {
    "league": "sb2479",
@@ -525,6 +673,19 @@
     "aid": "41312",
     "fx": "4447025",
     "lg": "Iraq Stars League"
+   }
+  },
+  "17": {
+   "league": "sb2487",
+   "event": "7511158",
+   "note": "Mechal vs Adama City, 2027-01-01T12:30:00Z",
+   "ch": "UCEqYnHP5uOa11Zspr7TNmOA",
+   "tt": "plain",
+   "sb": {
+    "hid": "9565",
+    "aid": "9561",
+    "fx": "4459730",
+    "lg": "Ethiopia Premier League"
    }
   }
  },
@@ -1589,7 +1750,7 @@
   "19082": "7357929:0",
   "19147": "7372643:1 7372645:1 7373899:1",
   "19164": "7537349:0",
-  "19200": "7511879:0 7511880:0 7520261:0 7520262:0 7520263:0 7520264:0 7520265:0 7520266:0 7520267:0 7524095:0",
+  "19200": "7511880:0 7520261:0 7520262:0 7520263:0 7520264:0 7520265:0 7520266:0 7520267:0 7524095:0 7524687:0",
   "19201": "7374333:0",
   "19215": "7261833:0",
   "19228": "7433396:1 7433628:1 7433629:0 7468001:1 7469799:1 7469800:1 7469801:0 7483180:1 7483181:0 7483182:1",
