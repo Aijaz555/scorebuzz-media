@@ -275,55 +275,6 @@
     ]
    }
   },
-  "13": {
-   "league": "nba",
-   "event": "401910235",
-   "note": "Washington Wizards vs San Antonio Spurs, 2027-01-01T22:00:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Spurs have won seven in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "12-22",
-       "a": "30-6"
-      },
-      {
-       "k": "Conf. seed",
-       "h": "14th",
-       "a": "1st"
-      },
-      {
-       "k": "Streak",
-       "h": "L2",
-       "a": "W7"
-      },
-      {
-       "k": "Last 10",
-       "h": "3-7",
-       "a": "9-1"
-      },
-      {
-       "k": "Last 5",
-       "h": "WLWLL",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: first meeting"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Seven wins in a row",
-     "can the Wizards stop it?"
-    ]
-   }
-  },
   "15": {
    "league": "nhl",
    "event": null,
