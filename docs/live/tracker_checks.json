@@ -1,14 +1,4 @@
 {
- "401909326": {
-  "slot": "6",
-  "league": "nba",
-  "game": "Knicks v Heat",
-  "url": "https://scorebuzz.net/basketball/nba/knicks-vs-heat-401909326/",
-  "mode": "website",
-  "status": "ok",
-  "reason": "ok (contrast 65)",
-  "at": "2026-11-28T00:21:06+00:00"
- },
  "401884723": {
   "slot": "3",
   "league": "bundesliga",
@@ -2998,5 +2988,15 @@
   "status": "ok",
   "reason": "ok (contrast 69)",
   "at": "2027-01-02T00:56:10+00:00"
+ },
+ "401910238": {
+  "slot": "4",
+  "league": "nba",
+  "game": "Bucks v 76ers",
+  "url": "https://scorebuzz.net/basketball/nba/bucks-vs-76ers-401910238/",
+  "mode": "website",
+  "status": "ok",
+  "reason": "ok (contrast 83)",
+  "at": "2027-01-02T01:12:19+00:00"
  }
 }
