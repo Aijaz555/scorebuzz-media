@@ -1,0 +1,1029 @@
+[
+ {
+  "id": "s01-leeds-fourth",
+  "sport": "football",
+  "league": "epl",
+  "bed": "anthem",
+  "fb": "2027-01-02T11:55:00",
+  "venue": "Elland Road",
+  "thumb": {
+   "kicker": "Premier League",
+   "big": "3-1",
+   "hook": "Leeds go *fourth*",
+   "sticker": "FINAL",
+   "emoji": "🦚"
+  },
+  "fbtext": "🦚 Leeds are in the top four.\n\nNoah Okafor and Sean Longstaff scored inside 24 minutes and Dominic Calvert-Lewin hit his old club just before half-time as Leeds beat Everton 3-1. Five straight home league wins, 13 unbeaten at Elland Road, and Everton are now winless in nine.\n\nCan Leeds stay in the top four? 👇\n\n#LUFC #Leeds #PremierLeague #Reels",
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "Premier League · Friday night",
+    "title": "Leeds go FOURTH",
+    "sub": "Calvert-Lewin scores against his old club"
+   },
+   {
+    "type": "score",
+    "dur": 4.0,
+    "label": "Elland Road · Full time",
+    "home": "Leeds United",
+    "homeAbbr": "LEE",
+    "homeScore": 3,
+    "away": "Everton",
+    "awayAbbr": "EVE",
+    "awayScore": 1,
+    "status": "FULL TIME",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "note": "Leeds 3-0 up at half-time"
+   },
+   {
+    "type": "list",
+    "dur": 5.0,
+    "label": "The goals",
+    "title": "How it happened",
+    "rows": [
+     [
+      "9'",
+      "Noah Okafor",
+      "LEE"
+     ],
+     [
+      "24'",
+      "Sean Longstaff",
+      "LEE"
+     ],
+     [
+      "45'",
+      "Dominic Calvert-Lewin",
+      "LEE"
+     ],
+     [
+      "80'",
+      "Charly Alcaraz",
+      "EVE"
+     ]
+    ],
+    "note": "Calvert-Lewin left Everton for Leeds"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Leeds at Elland Road",
+    "value": 13,
+    "unit": "games",
+    "text": "unbeaten at home in the league, five straight wins"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Everton",
+    "value": 9,
+    "unit": "games",
+    "text": "without a league win"
+   },
+   {
+    "type": "table",
+    "dur": 6.0,
+    "label": "Premier League · top five",
+    "cols": [
+     "P",
+     "GD",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Arsenal",
+      18,
+      "+15",
+      41
+     ],
+     [
+      2,
+      "Man City",
+      18,
+      "+12",
+      35
+     ],
+     [
+      3,
+      "Brighton",
+      18,
+      "+25",
+      34
+     ],
+     [
+      4,
+      "Leeds",
+      19,
+      "+15",
+      33
+     ],
+     [
+      5,
+      "Liverpool",
+      18,
+      "+10",
+      33
+     ]
+    ],
+    "highlight": [
+     4
+    ],
+    "note": "Liverpool host Coventry today"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Can Leeds stay in the top four?",
+    "sub": "Scores all day at scorebuzz.net"
+   }
+  ]
+ },
+ {
+  "id": "s02-epl-predictions",
+  "sport": "football",
+  "league": "epl",
+  "bed": "hype",
+  "fb": "2027-01-02T14:40:00",
+  "thumb": {
+   "kicker": "Premier League predictions",
+   "big": "9",
+   "hook": "Games this *weekend*",
+   "sticker": "PREDICT",
+   "emoji": "🔮"
+  },
+  "fbtext": "🔮 Premier League predictions: the first full weekend of 2027.\n\nBrighton v Man United opens it at 12:30 GMT, leaders Arsenal host bottom side Ipswich at 3pm, and Sunday has Chelsea v Newcastle and Man City v Spurs.\n\nDrop your scores for all nine 👇\n\n#PremierLeague #PLPredictions #Arsenal #Reels",
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.6,
+    "kicker": "Premier League · Matchweek 19",
+    "title": "Predict ALL 9",
+    "sub": "Comment your scores 👇"
+   },
+   {
+    "type": "board",
+    "dur": 19.5,
+    "first": 1.0,
+    "step": 1.9,
+    "kicker": "Premier League · Sat 2 & Sun 3 Jan",
+    "title": "Your predictions",
+    "badge": "PREDICT",
+    "rows": [
+     {
+      "home": "Brighton",
+      "homeAbbr": "BHA",
+      "hs": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "away": "Man United",
+      "awayAbbr": "MUN",
+      "as": "?",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "note": "12:30 GMT"
+     },
+     {
+      "home": "Arsenal",
+      "homeAbbr": "ARS",
+      "hs": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "away": "Ipswich",
+      "awayAbbr": "IPS",
+      "as": "?",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+      "note": "3pm GMT"
+     },
+     {
+      "home": "Brentford",
+      "homeAbbr": "BRE",
+      "hs": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "away": "Crystal Palace",
+      "awayAbbr": "CRY",
+      "as": "?",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "note": "3pm GMT"
+     },
+     {
+      "home": "Liverpool",
+      "homeAbbr": "LIV",
+      "hs": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "away": "Coventry",
+      "awayAbbr": "COV",
+      "as": "?",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "note": "3pm GMT"
+     },
+     {
+      "home": "Nott'm Forest",
+      "homeAbbr": "NFO",
+      "hs": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "away": "Fulham",
+      "awayAbbr": "FUL",
+      "as": "?",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "note": "3pm GMT"
+     },
+     {
+      "home": "Sunderland",
+      "homeAbbr": "SUN",
+      "hs": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "away": "Hull City",
+      "awayAbbr": "HUL",
+      "as": "?",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+      "note": "3pm GMT"
+     },
+     {
+      "home": "Bournemouth",
+      "homeAbbr": "BOU",
+      "hs": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "away": "Aston Villa",
+      "awayAbbr": "AVL",
+      "as": "?",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "note": "5:30pm GMT"
+     },
+     {
+      "home": "Chelsea",
+      "homeAbbr": "CHE",
+      "hs": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+      "away": "Newcastle",
+      "awayAbbr": "NEW",
+      "as": "?",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "note": "Sun 2pm GMT"
+     },
+     {
+      "home": "Man City",
+      "homeAbbr": "MCI",
+      "hs": "?",
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "away": "Spurs",
+      "awayAbbr": "TOT",
+      "as": "?",
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "note": "Sun 4:30pm GMT"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Drop your scores in the comments",
+    "sub": "Scores all day at scorebuzz.net"
+   }
+  ]
+ },
+ {
+  "id": "s03-nhl-board",
+  "sport": "nhl",
+  "league": "nhl",
+  "bed": "hype",
+  "fb": "2027-01-02T16:30:00",
+  "thumb": {
+   "kicker": "NHL scores",
+   "big": "16",
+   "hook": "Celebrini's streak *ends*",
+   "sticker": "FINAL",
+   "emoji": "🏒"
+  },
+  "fbtext": "🏒 New Year's Day in the NHL.\n\nSteven Stamkos won it in a shootout for Nashville, Quinn Hughes had two goals and an assist in Minnesota's 5-2 win in Pittsburgh, the Devils lost a sixth straight, and Macklin Celebrini's 16-game point streak ended as the Flyers beat the Sharks 2-1.\n\nWho's the best team in hockey right now? 👇\n\n#NHL #Preds #MNWild #Reels",
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 12.5,
+    "first": 1.0,
+    "step": 2.0,
+    "kicker": "NHL · New Year's Day · Fri 1 Jan",
+    "title": "Every result",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Nashville",
+      "homeAbbr": "NSH",
+      "hs": 4,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+      "away": "Florida",
+      "awayAbbr": "FLA",
+      "as": 3,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+      "note": "Stamkos wins it in the shootout"
+     },
+     {
+      "home": "Chicago",
+      "homeAbbr": "CHI",
+      "hs": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+      "away": "Boston",
+      "awayAbbr": "BOS",
+      "as": 2,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+      "note": "Oliver Moore 2 goals"
+     },
+     {
+      "home": "Anaheim",
+      "homeAbbr": "ANA",
+      "hs": 3,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+      "away": "New Jersey",
+      "awayAbbr": "NJ",
+      "as": 1,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+      "note": "Devils lose 6th straight"
+     },
+     {
+      "home": "San Jose",
+      "homeAbbr": "SJ",
+      "hs": 1,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+      "away": "Philadelphia",
+      "awayAbbr": "PHI",
+      "as": 2,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
+      "note": "Celebrini's 16-game streak ends"
+     },
+     {
+      "home": "Pittsburgh",
+      "homeAbbr": "PIT",
+      "hs": 2,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+      "away": "Minnesota",
+      "awayAbbr": "MIN",
+      "as": 5,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+      "note": "Quinn Hughes 2 goals, 1 assist"
+     }
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Macklin Celebrini",
+    "value": 16,
+    "unit": "games",
+    "text": "point streak ended in a 2-1 loss to the Flyers"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Best team in hockey right now?",
+    "sub": "Scores all day at scorebuzz.net"
+   }
+  ]
+ },
+ {
+  "id": "s04-nba-board",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "hype",
+  "fb": "2027-01-02T18:20:00",
+  "thumb": {
+   "kicker": "NBA scores",
+   "big": "9",
+   "hook": "Steals in *one* game",
+   "sticker": "FINAL",
+   "emoji": "🔥"
+  },
+  "fbtext": "🏀 Friday night in the NBA.\n\nThe Spurs won an eighth straight, LeBron had a triple-double at 42, Collin Murray-Boyles scored 28 with nine steals to tie a Raptors record, and Dallas beat Houston without all five of their usual starters.\n\nMost impressive of the night? 👇\n\n#NBA #Spurs #Raptors #Reels",
+  "scenes": [
+   {
+    "type": "board",
+    "dur": 14.0,
+    "first": 1.0,
+    "step": 2.0,
+    "kicker": "NBA · Friday 1 Jan",
+    "title": "Every result",
+    "badge": "FINAL",
+    "rows": [
+     {
+      "home": "Washington",
+      "homeAbbr": "WSH",
+      "hs": 101,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+      "away": "San Antonio",
+      "awayAbbr": "SAS",
+      "as": 120,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+      "note": "Spurs win 8th straight"
+     },
+     {
+      "home": "Detroit",
+      "homeAbbr": "DET",
+      "hs": 119,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+      "away": "Orlando",
+      "awayAbbr": "ORL",
+      "as": 104,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+      "note": "Jenkins 25, 4 straight wins"
+     },
+     {
+      "home": "Toronto",
+      "homeAbbr": "TOR",
+      "hs": 130,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+      "away": "LA Clippers",
+      "awayAbbr": "LAC",
+      "as": 95,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+      "note": "Murray-Boyles 28 pts, 9 steals"
+     },
+     {
+      "home": "Milwaukee",
+      "homeAbbr": "MIL",
+      "hs": 101,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+      "away": "Philadelphia",
+      "awayAbbr": "PHI",
+      "as": 113,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+      "note": "LeBron triple-double at 42"
+     },
+     {
+      "home": "Houston",
+      "homeAbbr": "HOU",
+      "hs": 104,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+      "away": "Dallas",
+      "awayAbbr": "DAL",
+      "as": 114,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+      "note": "Mavs win without all 5 starters"
+     },
+     {
+      "home": "Utah",
+      "homeAbbr": "UTA",
+      "hs": 107,
+      "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+      "away": "Boston",
+      "awayAbbr": "BOS",
+      "as": 121,
+      "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "note": "Paul George 33"
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Raptors record",
+    "title": "9 steals",
+    "sub": "Collin Murray-Boyles tied Doug Christie's Raptors record (Feb 1997) and scored a career-high 28"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Most impressive performance?",
+    "sub": "Scores all day at scorebuzz.net"
+   }
+  ]
+ },
+ {
+  "id": "s05-barca-derby",
+  "sport": "football",
+  "league": "laliga",
+  "bed": "anthem",
+  "fb": "2027-01-02T20:10:00",
+  "venue": "RCDE Stadium",
+  "thumb": {
+   "kicker": "LaLiga · tonight",
+   "big": "17-0-1",
+   "hook": "Barça's *derby* test",
+   "sticker": "TONIGHT",
+   "emoji": "🔵"
+  },
+  "fbtext": "🔵🔴 Barcelona have won 17 of 18 LaLiga games. Tonight they go to Espanyol.\n\nThe Barcelona derby kicks off at 8pm GMT (3pm ET) at the RCDE Stadium. Barça are eight points clear of Real Madrid. Espanyol have 21 points from 17 games.\n\nEspanyol upset or Barça roll on? 👇\n\n#Barça #Espanyol #LaLiga #Reels",
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "LaLiga · tonight",
+    "title": "17 wins from 18",
+    "sub": "Barcelona's first game of 2027: the derby"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Tonight · RCDE Stadium",
+    "title": "Espanyol v Barcelona",
+    "sub": "8pm GMT · 3pm ET"
+   },
+   {
+    "type": "table",
+    "dur": 6.0,
+    "label": "LaLiga · top five",
+    "cols": [
+     "W",
+     "D",
+     "L",
+     "PTS"
+    ],
+    "rows": [
+     [
+      1,
+      "Barcelona",
+      17,
+      0,
+      1,
+      51
+     ],
+     [
+      2,
+      "Real Madrid",
+      14,
+      1,
+      3,
+      43
+     ],
+     [
+      3,
+      "Atlético Madrid",
+      12,
+      2,
+      4,
+      38
+     ],
+     [
+      4,
+      "Real Betis",
+      9,
+      4,
+      4,
+      31
+     ],
+     [
+      5,
+      "Sevilla",
+      8,
+      5,
+      4,
+      29
+     ]
+    ],
+    "highlight": [
+     1
+    ]
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "Barcelona's lead",
+    "value": 8,
+    "unit": "points",
+    "text": "over Real Madrid, who host Getafe on Sunday"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "UK & Ireland",
+    "title": "Live on Disney+",
+    "sub": "Every LaLiga game is now on ESPN on Disney+, starting this weekend"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Espanyol upset or Barça roll on?",
+    "sub": "Scores all day at scorebuzz.net"
+   }
+  ]
+ },
+ {
+  "id": "s06-rose-bowl-today",
+  "sport": "nfl",
+  "league": "ncaaf",
+  "bed": "drama",
+  "fb": "2027-01-02T22:00:00",
+  "venue": "Rose Bowl",
+  "thumb": {
+   "kicker": "College Football Playoff",
+   "big": "1st",
+   "hook": "Rose Bowl *postponed*",
+   "sticker": "TODAY",
+   "emoji": "🌧️"
+  },
+  "fbtext": "🌧️ For the first time in its history, the Rose Bowl Game was postponed.\n\nHeavy rain and flooding in Pasadena pushed No. 4 Wake Forest v No. 5 Texas to today, 4pm ET. The winner gets top seed Georgia, who beat BYU 31-15, in the Orange Bowl on 14 January. Notre Dame beat Iowa 34-21 and meet unbeaten Utah in the Sugar Bowl.\n\nTexas or Wake Forest? 👇\n\n#RoseBowl #HookEm #GoDeacs #Reels",
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "College Football Playoff",
+    "title": "The Rose Bowl was POSTPONED",
+    "sub": "For the first time in its history"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "Why",
+    "title": "Rain and flooding",
+    "sub": "Storms in Pasadena moved No. 4 Wake Forest v No. 5 Texas from Friday night to today"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Rose Bowl · today",
+    "title": "Wake Forest v Texas",
+    "sub": "4pm ET · 9pm GMT"
+   },
+   {
+    "type": "score",
+    "dur": 3.8,
+    "label": "Peach Bowl · quarterfinal",
+    "home": "Georgia",
+    "homeAbbr": "UGA",
+    "homeScore": 31,
+    "away": "BYU",
+    "awayAbbr": "BYU",
+    "awayScore": 15,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+    "note": "Blocked punt TD, 2 Stockton TD passes"
+   },
+   {
+    "type": "score",
+    "dur": 3.8,
+    "label": "Cotton Bowl · quarterfinal",
+    "home": "Notre Dame",
+    "homeAbbr": "ND",
+    "homeScore": 34,
+    "away": "Iowa",
+    "awayAbbr": "IOWA",
+    "awayScore": 21,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+    "note": "CJ Carr: 311 yards, 3 TD"
+   },
+   {
+    "type": "list",
+    "dur": 4.8,
+    "label": "The semifinals",
+    "title": "Who's left",
+    "rows": [
+     [
+      "Sugar",
+      "Notre Dame v Utah",
+      ""
+     ],
+     [
+      "Orange",
+      "Georgia v Rose Bowl winner",
+      "14 Jan"
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Texas or Wake Forest?",
+    "sub": "Scores all day at scorebuzz.net"
+   }
+  ]
+ },
+ {
+  "id": "s07-nfl-playoff-picture",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "drama",
+  "fb": "2027-01-02T23:50:00",
+  "yt": "2027-01-02T21:30:00",
+  "ytBrand": "7677948",
+  "thumb": {
+   "kicker": "NFL playoff picture",
+   "big": "14",
+   "hook": "Seven *seeds* a side",
+   "sticker": "WEEK 17",
+   "emoji": "🏈"
+  },
+  "title": "NFL Playoff Picture Week 17: Bills & 49ers Hold No. 1 Seeds 🏈 #NFL #shorts",
+  "description": "The NFL playoff picture going into Week 17's Saturday games (2 January 2027). In the AFC the Buffalo Bills (13-2) hold the No. 1 seed ahead of the Denver Broncos, Jacksonville Jaguars, Cincinnati Bengals, Kansas City Chiefs, Pittsburgh Steelers and New England Patriots. In the NFC the San Francisco 49ers (13-2) are top, with the Chicago Bears, Carolina Panthers, New York Giants, Detroit Lions, Minnesota Vikings and Seattle Seahawks behind them. The Lions (12-3) and Bears (12-3) meet on Sunday for first place in the NFC North.\n\nNFL scores, standings and playoff picture: https://scorebuzz.net\n\n#NFL #NFLPlayoffs #Bills #shorts",
+  "tags": [
+   "nfl playoff picture",
+   "nfl playoff picture week 17",
+   "nfl standings",
+   "nfl playoff seeds",
+   "afc playoff picture",
+   "nfc playoff picture",
+   "bills",
+   "49ers",
+   "lions vs bears",
+   "chiefs",
+   "nfl shorts",
+   "scorebuzz"
+  ],
+  "fbtext": "🏈 The NFL playoff picture going into Week 17's Saturday games.\n\nAFC: Bills, Broncos, Jaguars, Bengals, Chiefs, Steelers, Patriots.\nNFC: 49ers, Bears, Panthers, Giants, Lions, Vikings, Seahawks.\n\nThe Lions and Bears are both 12-3 and meet on Sunday. Who's your Super Bowl pick? 👇\n\n#NFL #NFLPlayoffs #Bills #Reels",
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NFL · Week 17",
+    "title": "The playoff picture",
+    "sub": "If the season ended today (as of Sat 2 Jan)"
+   },
+   {
+    "type": "table",
+    "dur": 6.0,
+    "label": "AFC seeds",
+    "cols": [
+     "RECORD",
+     ""
+    ],
+    "rows": [
+     [
+      1,
+      "Bills",
+      "13‑2",
+      "z"
+     ],
+     [
+      2,
+      "Broncos",
+      "11‑4",
+      "x"
+     ],
+     [
+      3,
+      "Jaguars",
+      "11‑4",
+      "z"
+     ],
+     [
+      4,
+      "Bengals",
+      "11‑5",
+      "z"
+     ],
+     [
+      5,
+      "Chiefs",
+      "10‑5",
+      ""
+     ],
+     [
+      6,
+      "Steelers",
+      "8‑6‑1",
+      ""
+     ],
+     [
+      7,
+      "Patriots",
+      "8‑7",
+      ""
+     ]
+    ],
+    "highlight": [
+     1
+    ],
+    "note": "z = division title · x = playoff place"
+   },
+   {
+    "type": "table",
+    "dur": 6.0,
+    "label": "NFC seeds",
+    "cols": [
+     "RECORD",
+     ""
+    ],
+    "rows": [
+     [
+      1,
+      "49ers",
+      "13‑2",
+      "z"
+     ],
+     [
+      2,
+      "Bears",
+      "12‑3",
+      "x"
+     ],
+     [
+      3,
+      "Panthers",
+      "9‑6",
+      "z"
+     ],
+     [
+      4,
+      "Giants",
+      "8‑6‑1",
+      ""
+     ],
+     [
+      5,
+      "Lions",
+      "12‑3",
+      "x"
+     ],
+     [
+      6,
+      "Vikings",
+      "10‑5",
+      ""
+     ],
+     [
+      7,
+      "Seahawks",
+      "10‑5",
+      ""
+     ]
+    ],
+    "highlight": [
+     1
+    ],
+    "note": "z = division title · x = playoff place"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Sunday · Soldier Field",
+    "title": "Lions v Bears",
+    "sub": "Both 12-3. The winner goes top of the NFC North."
+   },
+   {
+    "type": "stat",
+    "dur": 3.2,
+    "label": "Best records in the NFL",
+    "value": 13,
+    "unit": "wins",
+    "text": "Bills and 49ers, both 13-2"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who's your Super Bowl pick?",
+    "sub": "Scores all day at scorebuzz.net"
+   }
+  ]
+ },
+ {
+  "id": "s08-nfl-saturday",
+  "sport": "nfl",
+  "league": "nfl",
+  "bed": "hype",
+  "fb": "2027-01-03T01:40:00",
+  "venue": "EverBank Stadium",
+  "thumb": {
+   "kicker": "NFL · Saturday",
+   "big": "2",
+   "hook": "Games *tonight*",
+   "sticker": "TONIGHT",
+   "emoji": "🏈"
+  },
+  "fbtext": "🏈 Saturday NFL starts in under an hour.\n\n4:30pm ET: Commanders (7-7-1) at AFC South champions Jacksonville (11-4).\n8pm ET: Chiefs (10-5), the AFC's No. 5 seed right now, at the Chargers (3-12).\n\nWho are you picking? 👇\n\n#NFL #DUUUVAL #ChiefsKingdom #Reels",
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NFL · Week 17",
+    "title": "Saturday football",
+    "sub": "Two games tonight"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "4:30pm ET · EverBank Stadium",
+    "title": "Commanders at Jaguars",
+    "sub": "Washington 7-7-1 · Jacksonville 11-4"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Jacksonville",
+    "title": "AFC South champions",
+    "sub": "The Jaguars are the AFC's No. 3 seed going into tonight"
+   },
+   {
+    "type": "text",
+    "dur": 3.8,
+    "label": "8pm ET · SoFi Stadium",
+    "title": "Chiefs at Chargers",
+    "sub": "Kansas City 10-5 · LA Chargers 3-12"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "Kansas City",
+    "title": "No. 5 seed",
+    "sub": "The Chiefs hold the AFC's top wild card going into Week 17"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "Who are you picking tonight?",
+    "sub": "Scores all day at scorebuzz.net"
+   }
+  ]
+ },
+ {
+  "id": "s09-lebron-42",
+  "sport": "nba",
+  "league": "nba",
+  "bed": "drama",
+  "fb": "2027-01-03T04:25:00",
+  "yt": "2027-01-03T03:30:00",
+  "ytBrand": "7677948",
+  "venue": "Fiserv Forum",
+  "thumb": {
+   "kicker": "NBA record",
+   "big": "42",
+   "hook": "Oldest *triple-double* ever",
+   "sticker": "RECORD",
+   "emoji": "👑"
+  },
+  "title": "LeBron James Triple-Double at 42 Breaks His Own NBA Record 👑 #NBA #shorts",
+  "description": "LeBron James had 17 points, 11 assists and 11 rebounds in the Philadelphia 76ers' 113-101 win over the Milwaukee Bucks on Friday, 1 January 2027, his first game as a 42-year-old, breaking his own record as the oldest player in NBA history with a triple-double. It was his second straight triple-double after 16 points, 11 assists and 10 rebounds in a 128-85 win at Sacramento. Jaylen Brown scored 30, Tyrese Maxey 28 and Joel Embiid 26 as the 76ers (23-12) finished a 4-1 road trip, while the Bucks lost a 13th straight game.\n\n76ers vs Bucks final score and NBA scores today: https://scorebuzz.net\n\n#LeBronJames #NBA #76ers #shorts",
+  "tags": [
+   "lebron james",
+   "lebron james triple double",
+   "oldest triple double nba",
+   "lebron 42",
+   "76ers vs bucks",
+   "bucks vs 76ers",
+   "philadelphia 76ers",
+   "jaylen brown",
+   "tyrese maxey",
+   "nba records",
+   "nba shorts",
+   "scorebuzz"
+  ],
+  "fbtext": "👑 42 years old. Triple-double.\n\nLeBron had 17 points, 11 assists and 11 rebounds as the 76ers beat the Bucks 113-101, breaking his own record as the oldest player ever to record one. It's his second in a row.\n\nHow long can he keep going? 👇\n\n#LeBronJames #NBA #76ers #Reels",
+  "scenes": [
+   {
+    "type": "hook",
+    "dur": 2.8,
+    "kicker": "NBA · Friday",
+    "title": "42 years old. TRIPLE-DOUBLE.",
+    "sub": "LeBron breaks his own record"
+   },
+   {
+    "type": "list",
+    "dur": 4.6,
+    "label": "LeBron vs the Bucks",
+    "title": "17 · 11 · 11",
+    "rows": [
+     [
+      "17",
+      "Points",
+      ""
+     ],
+     [
+      "11",
+      "Assists",
+      ""
+     ],
+     [
+      "11",
+      "Rebounds",
+      ""
+     ]
+    ],
+    "note": "His first game as a 42-year-old"
+   },
+   {
+    "type": "text",
+    "dur": 3.6,
+    "label": "NBA record",
+    "title": "Oldest ever",
+    "sub": "He broke his own mark as the oldest player with a triple-double"
+   },
+   {
+    "type": "stat",
+    "dur": 3.4,
+    "label": "In a row",
+    "value": 2,
+    "unit": "triple-doubles",
+    "text": "after 16, 11 and 10 in a 128-85 win at Sacramento"
+   },
+   {
+    "type": "score",
+    "dur": 3.8,
+    "label": "Fiserv Forum · Final",
+    "home": "Bucks",
+    "homeAbbr": "MIL",
+    "homeScore": 101,
+    "away": "76ers",
+    "awayAbbr": "PHI",
+    "awayScore": 113,
+    "status": "FINAL",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+    "note": "Brown 30 · Maxey 28 · Embiid 26"
+   },
+   {
+    "type": "cta",
+    "dur": 2.6,
+    "title": "How long can LeBron keep going?",
+    "sub": "Scores all day at scorebuzz.net"
+   }
+  ]
+ }
+]
