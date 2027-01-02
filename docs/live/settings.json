@@ -384,6 +384,133 @@
      "2 points apart"
     ]
    }
+  },
+  "8": {
+   "league": "sb1243",
+   "event": "7372385",
+   "note": "Eastern District vs Lee Man Warriors, 2027-01-02T07:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "caps",
+   "sb": {
+    "hid": "26333",
+    "aid": "28664",
+    "fx": "4429058",
+    "lg": "Hong Kong Premier League"
+   }
+  },
+  "9": {
+   "league": "aleaguew",
+   "event": "401913206",
+   "note": "Western Sydney  vs Adelaide United , 2027-01-02T07:00:00Z",
+   "ch": "UC1sD0qi1KiGkClI11V7yKig",
+   "tt": "plain",
+   "angle": {
+    "tag": "A-League Women",
+    "strap": "9th v 10th in the A-League Women",
+    "mod": {
+     "type": "table",
+     "title": "A-League Women · as it stands",
+     "h": "20283",
+     "a": "20286",
+     "rows": [
+      {
+       "id": "20282",
+       "n": "Perth Glory",
+       "p": 9,
+       "gd": 7,
+       "gf": 8,
+       "pts": 18
+      },
+      {
+       "id": "20288",
+       "n": "Canberra Utd",
+       "p": 8,
+       "gd": 1,
+       "gf": 10,
+       "pts": 18
+      },
+      {
+       "id": "21133",
+       "n": "Wellington",
+       "p": 9,
+       "gd": 7,
+       "gf": 15,
+       "pts": 16
+      },
+      {
+       "id": "20280",
+       "n": "Melbourne C",
+       "p": 8,
+       "gd": 10,
+       "gf": 14,
+       "pts": 14
+      },
+      {
+       "id": "21991",
+       "n": "CC Mariners",
+       "p": 9,
+       "gd": 5,
+       "gf": 16,
+       "pts": 13
+      },
+      {
+       "id": "20284",
+       "n": "Melbourne V",
+       "p": 7,
+       "gd": 1,
+       "gf": 5,
+       "pts": 12
+      },
+      {
+       "id": "20281",
+       "n": "Brisbane",
+       "p": 9,
+       "gd": -7,
+       "gf": 9,
+       "pts": 9
+      },
+      {
+       "id": "20285",
+       "n": "Sydney FC",
+       "p": 8,
+       "gd": -13,
+       "gf": 7,
+       "pts": 7
+      },
+      {
+       "id": "20283",
+       "n": "Western Sydney",
+       "p": 7,
+       "gd": -4,
+       "gf": 7,
+       "pts": 6
+      },
+      {
+       "id": "20286",
+       "n": "Adelaide Utd",
+       "p": 7,
+       "gd": -4,
+       "gf": 6,
+       "pts": 6
+      },
+      {
+       "id": "20287",
+       "n": "Newcastle Jets ",
+       "p": 7,
+       "gd": -3,
+       "gf": 5,
+       "pts": 5
+      }
+     ]
+    }
+   },
+   "th": {
+    "tag": "A-League Women",
+    "headline": [
+     "9th v 10th",
+     "level on points"
+    ]
+   }
   }
  },
  "fit": {
