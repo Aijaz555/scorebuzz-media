@@ -26,55 +26,6 @@
  "top25": 15,
  "pin": null,
  "slots": {
-  "2": {
-   "league": "nba",
-   "event": "401910239",
-   "note": "Houston Rockets vs Dallas Mavericks, 2027-01-02T01:30:00Z",
-   "ch": "UC1sD0qi1KiGkClI11V7yKig",
-   "angle": {
-    "tag": "Winning run",
-    "strap": "Mavericks have won five in a row",
-    "mod": {
-     "type": "duel",
-     "title": "Tale of the tape",
-     "rows": [
-      {
-       "k": "Record",
-       "h": "22-11",
-       "a": "20-11"
-      },
-      {
-       "k": "West seed",
-       "h": "3rd",
-       "a": "4th"
-      },
-      {
-       "k": "Streak",
-       "h": "L3",
-       "a": "W5"
-      },
-      {
-       "k": "Last 10",
-       "h": "4-6",
-       "a": "8-2"
-      },
-      {
-       "k": "Last 5",
-       "h": "LWLLL",
-       "a": "WWWWW"
-      }
-     ],
-     "note": "Season series: Series tied 1-1"
-    }
-   },
-   "th": {
-    "tag": "Winning run",
-    "headline": [
-     "Five wins in a row",
-     "can the Rockets stop it?"
-    ]
-   }
-  },
   "5": {
    "league": "aleague",
    "event": "401892107",
